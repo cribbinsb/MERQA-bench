@@ -1,0 +1,145 @@
+# Question taxonomy
+
+Draft 1, 23 December 2026. The tools follow it; the wording is still to be tested in the trial.
+
+It has two uses:
+1. **Show where a system is strong or weak**, instead of one overall number.
+2. **Test a system only on what it can do.** A system with no audio can skip audio questions, by a fixed rule, not by choice of question.
+
+## 1. What a person records
+
+Only three things. Everything else is worked out from them by a program, so two people are less likely to label the same question differently.
+
+| Field | Values | Meaning |
+|---|---|---|
+| `needs` | one or more of `image`, `motion`, `text`, `speech`, `sound` | The smallest set that's enough to answer |
+| `combine` | true or false | Must two or more devices be used together? |
+| `steps` | a list of `find`, `describe`, `count`, `order`, `compare`, `follow` | The steps needed to reach the answer |
+
+**`needs`**
+- `image`: visible in one good still frame. Objects, colours, clothing, places.
+- `motion`: needs continuous video. Actions, direction, picking up or putting down.
+- `text`: has to be read. Signs, plates, screens.
+- `speech`: what is said, or who says it.
+- `sound`: any other sound.
+
+Test: show someone only the best single frame. If they can answer, it's `image`, not `motion`. Then take each remaining item away in turn. If the question can still be answered, that item doesn't belong.
+
+**`steps`**
+- `find`: locate a moment, person or thing.
+- `describe`: report something about it.
+- `count`, `order`, `compare`: work across several findings.
+- `follow`: keep track of the same person or thing across a gap or between cameras.
+
+For "can't tell" questions, record what would have been needed to answer.
+
+Extra details in a description count only if they're needed to pick out the right moment. "Just after a bus pulls away" adds a second `find`, so the question becomes `combine_facts`, not `search`.
+
+## 2. What the program works out
+
+**Devices**
+
+| Value | Rule |
+|---|---|
+| `single` | One device in scope. A camera and its own microphone count as one |
+| `search_many` | Several in scope, `combine` is false |
+| `combine` | `combine` is true |
+
+**Understanding** (one value each, so chart totals add up)
+
+| Value | Rule, first match wins |
+|---|---|
+| `sound_and_picture` | `needs` has something heard and something seen |
+| `reading` | has `text` |
+| `action` | has `motion` |
+| `still_image` | has `image` |
+| `speech` | has `speech` |
+| `sound` | has `sound` |
+
+**Reasoning**
+
+| Value | Rule, first match wins |
+|---|---|
+| `multi_step` | has `follow`, or three or more `find` steps |
+| `combine_facts` | has `count`, `order` or `compare`, or two `find` steps |
+| `detail` | has `describe` |
+| `search` | a single `find` |
+
+**Haystack size**
+
+How much footage has to be searched: the scope's length added up over all its devices. Six cameras for ten minutes is one hour.
+
+| Value | Footage in scope |
+|---|---|
+| `tiny` | under 5 minutes |
+| `small` | 5 minutes to 1 hour |
+| `medium` | 1 to 10 hours |
+| `large` | 10 to 100 hours |
+| `huge` | 100 to 400 hours, the maximum |
+
+This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are recorded beside it as `similar_hours`, because unrelated footage is easier to rule out.
+
+**Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
+
+**Also worked out:** camera category, question type, and number of devices in scope.
+
+## 3. Examples
+
+| Question | `needs` | `steps` | Devices | Understanding | Reasoning |
+|---|---|---|---|---|---|
+| Find the red van (one camera) | image | find | single | still image | search |
+| Find every time someone picks up the box (six cameras) | motion | find | search many | action | search |
+| When does the car with plate AB12 CDE appear? | text | find | single | reading | search |
+| What is the person who opened the door wearing? | motion | find, describe | single | action | detail |
+| When does someone ask for an ambulance? | speech | find | single | speech | search |
+| How many times does the alarm sound? | sound | find, count | single | sound | combine facts |
+| What is he holding when someone shouts "stop"? | speech, image | find, describe | single | sound and picture | detail |
+| Did the van arrive before the cyclist left? | motion | find, find, order | single | action | combine facts |
+| Which camera does she appear on after leaving the courtyard? | motion | find, follow, describe | combine | action | multi-step |
+
+## 4. Testing a system on what it can do
+
+A system declares what it supports, once, before the run:
+
+```json
+{"system": "example-vision-only", "needs": ["image", "motion", "text"], "combine_devices": false,
+ "max_devices": 6, "max_haystack_hours": 10, "question_types": ["find_all", "find_first", "find_last", "choice", "yes_no"]}
+```
+
+A question is in range only if the system supports everything it requires. The program decides this for whole kinds of question. Nobody can leave out individual questions.
+
+Two scores are always shown together:
+
+| Score | Meaning |
+|---|---|
+| **MERQA score** | All questions. Anything out of range scores 0 |
+| **In-range score** | Only supported questions, always with the share of questions covered |
+
+For example: "MERQA 41. In-range 63, covering 65% of questions." In-range scores can only be compared between systems with the same declaration, or on the questions both support.
+
+**Ready-made profiles**, so common cases are comparable: `everything`, `vision-only`, `audio-only`, `single-camera`, `small-haystack` (up to 1 hour), `search-only` (only `find` question types).
+
+## 5. Showing the results
+
+One report page per run:
+
+1. **Headline:** MERQA score, in-range score and coverage.
+2. **Profile:** one bar for each value on the four axes and each camera category, with its uncertainty and the score from guessing.
+3. **Heatmap: understanding by reasoning.** Shows, for example, good search on still images but poor multi-step on actions.
+4. **Heatmap: devices by understanding.**
+5. **Haystack curve:** score against hours of footage. On development, the same questions are asked at several sizes, so the curve shows the effect of size alone. Cost and time are drawn beside it.
+6. **Two systems side by side**, showing the difference and whether it's bigger than the uncertainty.
+
+Out-of-range cells are hatched. Cells with fewer than 50 questions show the count but no score, so noise isn't read as a result. On held-out, that also stops small cells revealing individual answers.
+
+The heatmaps have 24 and 18 cells, so most held-out cells will be under 50. **Heatmaps are mainly for development; held-out shows the headline and bars.**
+
+## 6. Where it's stored
+
+`needs`, `combine` and `steps` sit in the question file, because held-out answers aren't public and the filter has to work without them. They are for the runner and the report only. **Passing them to the system under test isn't allowed**, since they hint at how to answer. Whether a question is a "can't tell" is never included.
+
+## 7. To settle in the trial
+
+- Do two people record the same three fields? Aim for at least 85% agreement on each.
+- Is `motion` or `image` clear enough in practice?
+- Are any values too rare to be worth keeping?

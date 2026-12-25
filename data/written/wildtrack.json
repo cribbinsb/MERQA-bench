@@ -1,0 +1,1222 @@
+{
+ "clips": [
+  {
+   "id": "wildtrack-cam1",
+   "file": "WILDTRACK/videos/wt-cam-01.mp4",
+   "category": "cctv",
+   "group": "wildtrack",
+   "camera": "camera 1",
+   "licence": "None stated",
+   "page": "https://www.epfl.ch/labs/cvlab/data/data-wildtrack/"
+  },
+  {
+   "id": "wildtrack-cam2",
+   "file": "WILDTRACK/videos/wt-cam-02.mp4",
+   "category": "cctv",
+   "group": "wildtrack",
+   "camera": "camera 2",
+   "licence": "None stated",
+   "page": "https://www.epfl.ch/labs/cvlab/data/data-wildtrack/"
+  },
+  {
+   "id": "wildtrack-cam3",
+   "file": "WILDTRACK/videos/wt-cam-03.mp4",
+   "category": "cctv",
+   "group": "wildtrack",
+   "camera": "camera 3",
+   "licence": "None stated",
+   "page": "https://www.epfl.ch/labs/cvlab/data/data-wildtrack/"
+  },
+  {
+   "id": "wildtrack-cam4",
+   "file": "WILDTRACK/videos/wt-cam-04.mp4",
+   "category": "cctv",
+   "group": "wildtrack",
+   "camera": "camera 4",
+   "licence": "None stated",
+   "page": "https://www.epfl.ch/labs/cvlab/data/data-wildtrack/"
+  }
+ ],
+ "sets": {},
+ "questions": [
+  {
+   "id": "plaza-blue-jumper",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the man in a bright blue jumper carrying some white papers.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      0,
+      5
+     ],
+     [
+      "wildtrack-cam4",
+      3.3,
+      7.2
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-plaid-scarf",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a bearded man in a brown jacket and tan trousers walking across the square with two other men.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      0,
+      3
+     ],
+     [
+      "wildtrack-cam4",
+      0,
+      6
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-green-scarf",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman in a long black coat and a green scarf carrying a brown leather bag.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      3.7,
+      9.7
+     ],
+     [
+      "wildtrack-cam4",
+      7.3,
+      11.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-coffee-woman",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman with long dark hair, a long black coat and a dark red rucksack walking along with a drink in her hand.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      21.5,
+      27
+     ],
+     [
+      "wildtrack-cam4",
+      25,
+      29
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-red-trainers",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the man in a black leather jacket and bright red trainers.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      26.7,
+      30.7
+     ],
+     [
+      "wildtrack-cam4",
+      28.5,
+      32.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-bald",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the bald man walking close past the camera.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      32.5,
+      35
+     ],
+     [
+      "wildtrack-cam4",
+      33.7,
+      36.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-phone-walk",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman looking down at her phone as she walks across the front of the square.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      40.5,
+      46.2
+     ],
+     [
+      "wildtrack-cam4",
+      43.7,
+      48.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-brown-jacket",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a man in a brown hooded jacket with a black rucksack walking across the front of the square on his own.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      44.8,
+      49.8
+     ],
+     [
+      "wildtrack-cam4",
+      48.5,
+      51.7
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-blue-bag",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find two men walking side by side, one of them reaching into a light blue bag.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      56,
+      62.6
+     ],
+     [
+      "wildtrack-cam4",
+      59.8,
+      65.3
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-two-women",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find two women walking side by side, one with long fair hair and a maroon jacket, the other in a navy coat and an orange scarf.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      68,
+      74
+     ],
+     [
+      "wildtrack-cam4",
+      71.7,
+      76.7
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-grey-hair",
+   "clip": "wildtrack-cam4",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a grey-haired man in a dark jacket and a white shirt walking close past the camera with a rucksack on his back.",
+   "views": [
+    [
+     [
+      "wildtrack-cam4",
+      77.8,
+      80.4
+     ],
+     [
+      "wildtrack-cam1",
+      78.8,
+      82
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-scooter",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman in a dark red scarf pushing a kick scooter.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      0.3,
+      2.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-purple-trousers",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the man in bright purple trousers walking off with a black bag in his hand.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      14.5,
+      24
+     ]
+    ]
+   ],
+   "rule": "From when he sets off towards the camera until he leaves the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-maroon-case",
+   "clip": "wildtrack-cam3",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the person in a woolly hat pulling a dark red suitcase on wheels.",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      45.3,
+      49.2
+     ],
+     [
+      "wildtrack-cam2",
+      49.5,
+      54.2
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-black-case",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the person with an orange rucksack wheeling a black suitcase across the square.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      19,
+      31.5
+     ],
+     [
+      "wildtrack-cam3",
+      20,
+      31.5
+     ],
+     [
+      "wildtrack-cam4",
+      24.7,
+      31.5
+     ]
+    ]
+   ],
+   "rule": "Only while they are walking. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-bag-down",
+   "clip": "wildtrack-cam3",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a man in a brown jacket standing with his black holdall on the ground at his feet.",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      60.3,
+      70.3
+     ]
+    ]
+   ],
+   "rule": "From when the bag is on the ground until he picks it up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-pick-bag",
+   "clip": "wildtrack-cam3",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find when a man in a brown jacket bends down and picks his black holdall up off the ground.",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      68.7,
+      70.8
+     ]
+    ]
+   ],
+   "rule": "From when he starts bending until the bag is off the ground.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-yellow-scarf",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman in a black coat with a long, bright yellow scarf.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      67.3,
+      71.6
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-purple-bag",
+   "clip": "wildtrack-cam3",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman in white trousers carrying a shiny purple bag.",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      75,
+      78.2
+     ],
+     [
+      "wildtrack-cam2",
+      77,
+      81.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-stripes",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find the man in a stripy jumper carrying a blue bag.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      59.5,
+      63.5
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-ski-jacket",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman in a blue and white jacket walking right up to the camera and smiling.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      42,
+      46.8
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-close-phone",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a man in a dark hooded top looking at his phone as he walks right past the camera.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      97,
+      103.3
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-shop-bag",
+   "clip": "wildtrack-cam2",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a man walking towards the steps with a white plastic carrier bag in his hand.",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      115.6,
+      120
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-curly",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a woman with long curly fair hair and a purple rucksack walking across the square beside a man in a green jacket.",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      93,
+      99.5
+     ],
+     [
+      "wildtrack-cam4",
+      94,
+      101.7
+     ]
+    ]
+   ],
+   "rule": "From when they come into the foreground until they leave the picture. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-trio",
+   "clip": "wildtrack-cam4",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find three young men who stop and stand together in the foreground for more than ten seconds.",
+   "views": [
+    [
+     [
+      "wildtrack-cam4",
+      96,
+      111
+     ],
+     [
+      "wildtrack-cam1",
+      95,
+      110
+     ]
+    ]
+   ],
+   "rule": "While all three are standing still. Reporting it on any one camera is enough.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-red-coat",
+   "clip": "wildtrack-cam3",
+   "type": "find_all",
+   "q": "Find every time the person in the bright red coat with a furry hood comes close to this camera.",
+   "at": [
+    [
+     24,
+     26.6
+    ],
+    [
+     36.7,
+     40
+    ]
+   ],
+   "rule": "Only when they are in the foreground. Darker maroon jackets do not count.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "plaza-carrier-name",
+   "clip": "wildtrack-cam2",
+   "type": "read_text",
+   "q": "What shop name is printed on the white plastic carrier bag that a man carries towards the steps?",
+   "at": [
+    [
+     115.6,
+     120
+    ]
+   ],
+   "value": "MIGROS",
+   "rule": "Just the name on the bag; capitals do not matter.",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-case-then",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "choice",
+   "q": "Someone with an orange rucksack wheels a black suitcase across the square. What do they do when they get to the concrete cones?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      31,
+      60
+     ],
+     [
+      "wildtrack-cam3",
+      31,
+      60
+     ],
+     [
+      "wildtrack-cam4",
+      31,
+      60
+     ]
+    ]
+   ],
+   "options": [
+    "Stop and stand beside the case",
+    "Sit down on the ground",
+    "Hand the case to someone",
+    "Turn round and walk back"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-case-order",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "yes_no",
+   "q": "Two people wheel suitcases across the square: one with an orange rucksack and a black case, one in a woolly hat with a dark red case. Does the one in the woolly hat come first?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      19,
+      31.5
+     ],
+     [
+      "wildtrack-cam3",
+      20,
+      31.5
+     ],
+     [
+      "wildtrack-cam4",
+      24.7,
+      31.5
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam3",
+      45.3,
+      49.2
+     ],
+     [
+      "wildtrack-cam2",
+      49.5,
+      54.2
+     ]
+    ]
+   ],
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched",
+   "combine": true
+  },
+  {
+   "id": "plaza-grey-cams",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "choice",
+   "q": "A grey-haired man in a dark jacket and white shirt walks close past two of the cameras. Which ones, and in what order?",
+   "views": [
+    [
+     [
+      "wildtrack-cam4",
+      77.8,
+      80.4
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam1",
+      78.8,
+      82
+     ]
+    ]
+   ],
+   "options": [
+    "Camera 4, then camera 1",
+    "Camera 1, then camera 4",
+    "Camera 2, then camera 3",
+    "Camera 3, then camera 2"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "combine": true
+  },
+  {
+   "id": "plaza-purple-cams",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "choice",
+   "q": "A man in bright purple trousers is seen by two of the cameras, first standing with a group and then walking off with a bag. Which ones, and in what order?",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      0,
+      9
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam2",
+      14.5,
+      24
+     ]
+    ]
+   ],
+   "options": [
+    "Camera 3, then camera 2",
+    "Camera 2, then camera 3",
+    "Camera 1, then camera 4",
+    "Camera 4, then camera 1"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "combine": true
+  },
+  {
+   "id": "plaza-phone-bag",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "choice",
+   "q": "A woman looks at her phone as she walks across the front of the square. What colour is her rucksack?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      40.5,
+      46.2
+     ],
+     [
+      "wildtrack-cam4",
+      43.7,
+      48.8
+     ]
+    ]
+   ],
+   "options": [
+    "Mustard yellow",
+    "Bright red",
+    "Pale blue",
+    "Black"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-next-after",
+   "clip": "wildtrack-cam1",
+   "type": "choice",
+   "q": "After the woman with the green scarf and the brown leather bag has gone, which of these people is the next to walk across the foreground?",
+   "at": [
+    [
+     21.5,
+     27
+    ]
+   ],
+   "options": [
+    "A woman in a long black coat with a drink",
+    "A man in bright red trainers",
+    "A bald man in a grey jacket",
+    "A woman looking down at her phone"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "plaza-sitter",
+   "clip": "wildtrack-cam4",
+   "type": "yes_no",
+   "q": "Someone in a coat with a furry hood sits on the ground with their back to this camera. Do they get up at any point?",
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "plaza-van-move",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "yes_no",
+   "q": "Does the small red van parked at the back of the square ever drive off?",
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "plaza-bikes",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "find_all",
+   "q": "Find every time someone rides a bicycle across the square.",
+   "at": [],
+   "rule": "Each ride is one event. Pushed scooters do not count.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "plaza-phone-what",
+   "clip": "wildtrack-cam1",
+   "wide": true,
+   "type": "choice",
+   "q": "What is the woman with the mustard-coloured rucksack looking at on her phone?",
+   "value": "cant_tell",
+   "options": [
+    "A map",
+    "A text message",
+    "A train timetable",
+    "A photo"
+   ],
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  }
+ ]
+}

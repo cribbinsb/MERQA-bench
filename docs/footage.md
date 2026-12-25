@@ -1,0 +1,70 @@
+# Footage
+
+The repository holds no video. Smaller copies of some sources are on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage), and more are being added. Its page lists what's there. Everything else comes from its publishers, under their terms.
+
+## Sources
+
+**Fetch**: *yes* means `merqa fetch` can download it. *By hand* means you must get it yourself and put it at the path in `clips.json`.
+
+| Source | Hours used | Licence as we understand it | Fetch |
+|---|---|---|---|
+| [HoloAssist](https://holoassist.github.io) | 125 | CDLA-Permissive-2.0 | Yes, but as one 184 GB archive |
+| [EgoLife](https://huggingface.co/datasets/lmms-lab/EgoLife) | 114 | MIT on its download page, [S-Lab License 1.0](https://github.com/EvolvingLMMs-Lab/EgoLife/blob/main/LICENSE) (non-commercial, sharing allowed) in its code repository. We follow the stricter | `merqa pack` downloads the pieces and joins them |
+| [MultiSensor-Home](https://huggingface.co/datasets/thanhhff/MultiSensor-Home1) | 94 | CC BY 4.0 | Yes |
+| [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films | 78 | **Unclear:** CC BY-NC-SA 4.0 or CC BY 4.0. We follow the stricter | Yes |
+| [MEVA](https://mevadata.org/), ground cameras | 64 | CC BY 4.0 | Yes |
+| MEVA, drones | 5 | CC BY 4.0 | Yes, from an archive |
+| [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
+| [HD-EPIC](https://hd-epic.github.io/site) | 41 | CC BY-NC 4.0 | Yes |
+| [MINERVA](https://github.com/google-deepmind/neptune) | 34 | Questions CC BY 4.0. Videos belong to their uploaders on YouTube | By hand |
+| [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | 25 | CC BY 4.0 | Yes |
+| [Out the Window](https://github.com/stresearch/otw) | 12 | CC BY 4.0 | By hand |
+| [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos) | 11 | CC0 | Yes |
+| [Okutama-Action](https://github.com/miquelmarti/Okutama-Action) | 0.7 | CC BY-NC-SA 3.0 | By hand |
+| [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA), its own drone footage | 1.8 | Apache 2.0 | Yes |
+| [STARSS23](https://zenodo.org/records/23735039) | 11 | MIT-style | Yes |
+| [AgentVidBench](https://huggingface.co/datasets/agentvidbench/agentvidbench) | 9 | Differs by video, recorded for each clip | Yes |
+| [PIE](https://github.com/aras62/PIE) | 8 | MIT, which [its site](https://data.nvision2.eecs.yorku.ca/PIE_dataset/) says covers the videos too | Yes |
+| Chicago body-worn, from [BWC-VideoText-359](https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359) | 6 | Published by Chicago's police oversight office (COPA) and subject to its disclosure policies. The dataset asks that it isn't used to identify people | Yes |
+| [Toulouse Campus](https://zenodo.org/records/3697806) | 3 | CC BY 4.0 | Yes |
+| [RoundaboutHD](https://researchdata.bath.ac.uk/1574/) | 0.7 | MIT, given on its page for the archive that holds the videos, though labelled "Software" | By hand |
+| Three US police videos | 0.5 | Source not known. We plan to host copies ourselves, and will remove them if there's a problem | By hand for now |
+| [CHAD](https://github.com/TeCSAR-UNCC/CHAD) | 0.4 | Apache 2.0 on the repository. Not stated separately for the video | By hand |
+| [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/) | 0.1 | **Unclear:** none stated; free to download, please cite. We use two-minute pieces from four of its cameras | By hand |
+| [AGH parking](https://qoe.agh.edu.pl/parking-database) | 0.1 | Free to the research community, please cite. Re-hosting not mentioned | By hand |
+
+This table is our reading, not legal advice. Check the publisher's terms before you use or share footage. Some of it shows real incidents, including police use of force.
+
+If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
+
+## Downloading
+
+```bash
+merqa fetch --questions data/candidates/kabr --media media --dry-run   # see how much first
+merqa fetch --questions data/candidates/kabr --media media
+```
+
+All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC has them so far.
+
+About a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources.
+
+## The standard edition
+
+Scores should be made with the **standard edition** of the footage, so that systems are compared on the same pictures. A run on the original files should say so.
+
+- Longest side at most 1,280 pixels, at most 30 frames a second. Nothing is enlarged.
+- AV1 video, with the original sound where the format allows.
+- Files that wouldn't get smaller are left as they are.
+
+```bash
+merqa convert --questions data/candidates --media media --out standard     # one file for each original
+merqa pack data/sources/egolife/pack.json --media media --out standard     # EgoLife only: join its half-minute pieces
+merqa join --questions data/candidates --media standard --out packed       # optional: far fewer files, up to an hour each
+```
+
+- Each command carries on where it stopped if you run it again. Converting everything takes days.
+- `merqa convert --h264` is for software that can't read AV1. The files are larger. The `decord` 0.6.0 library is one that can't; OpenCV, PyAV and ffmpeg can.
+- None of this changes clip times, so questions and answers stay the same.
+- Always give `merqa export` the folder you end up with, using `--media`. Converting renames some files, and joining moves clips into shared ones.
+
+The standard edition is still being made and checked. Some questions that depend on fine detail may turn out not to be answerable at this size, and will be fixed or dropped.

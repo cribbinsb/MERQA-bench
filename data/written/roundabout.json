@@ -1,0 +1,411 @@
+{
+ "sets": {
+  "four": [
+   "roundabout-cam1",
+   "roundabout-cam2",
+   "roundabout-cam3",
+   "roundabout-cam4"
+  ]
+ },
+ "questions": [
+  {
+   "id": "round-mixer-4",
+   "clip": "roundabout-cam4",
+   "type": "find_all",
+   "q": "Find every time a red and white cement mixer lorry comes past on camera 4.",
+   "at": [
+    [
+     88.5,
+     99.3
+    ],
+    [
+     358,
+     368
+    ],
+    [
+     374.5,
+     388
+    ],
+    [
+     407.5,
+     418.7
+    ]
+   ],
+   "rule": "Each lorry is one event, from when it can be seen on or beside the roundabout until it is out of the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "round-mixer-2",
+   "clip": "roundabout-cam2",
+   "type": "count",
+   "q": "How many red and white cement mixer lorries come past on camera 2?",
+   "at": [
+    [
+     0,
+     3.8
+    ],
+    [
+     122,
+     129.5
+    ]
+   ],
+   "value": 2,
+   "rule": "Red tipper lorries do not count.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "round-mixer-3",
+   "clip": "roundabout-cam3",
+   "type": "find_last",
+   "q": "Find the last red and white cement mixer lorry to come past on camera 3.",
+   "at": [
+    [
+     184.7,
+     198.5
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "round-tanker",
+   "wide": true,
+   "type": "find_all",
+   "q": "Find every time a long shiny silver tanker with a dark red cab comes past, on any of the four cameras.",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      191.5,
+      210
+     ]
+    ],
+    [
+     [
+      "roundabout-cam2",
+      132.7,
+      144.5
+     ]
+    ],
+    [
+     [
+      "roundabout-cam3",
+      61.5,
+      73
+     ]
+    ]
+   ],
+   "rule": "Each camera it passes is a separate event, while it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched",
+   "combine": true
+  },
+  {
+   "id": "round-transporter",
+   "clip": "roundabout-cam1",
+   "type": "find_one",
+   "q": "Find a lorry with a bright green cab carrying several cars.",
+   "at": [
+    [
+     26,
+     41.5
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-walker",
+   "clip": "roundabout-cam1",
+   "type": "find_one",
+   "q": "Find a person in a red jacket and a white cap crossing the road on foot.",
+   "at": [
+    [
+     55,
+     68.5
+    ]
+   ],
+   "rule": "From stepping onto the crossing until they reach the near pavement.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-ladder-van",
+   "clip": "roundabout-cam1",
+   "type": "find_one",
+   "q": "Find a white van with ladders on its roof driving away from camera 1.",
+   "at": [
+    [
+     500.5,
+     505.5
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-towed",
+   "clip": "roundabout-cam2",
+   "type": "find_one",
+   "q": "Find a white breakdown truck carrying a black car on its back.",
+   "at": [
+    [
+     201.5,
+     206.5
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-trailer",
+   "clip": "roundabout-cam3",
+   "type": "find_one",
+   "q": "Find a white pickup truck pulling a trailer, both loaded with something bright green.",
+   "at": [
+    [
+     572.7,
+     589
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-ladder-truck",
+   "clip": "roundabout-cam3",
+   "type": "find_one",
+   "q": "Find a dark red vehicle with a long silver ladder on its roof.",
+   "at": [
+    [
+     593.5,
+     599.5
+    ]
+   ],
+   "rule": "While it is in the picture.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-ladder-van-4",
+   "clip": "roundabout-cam4",
+   "type": "find_one",
+   "q": "Find a white van with a red ladder rack on its roof driving away from camera 4.",
+   "at": [
+    [
+     21.8,
+     28.5
+    ],
+    [
+     284.7,
+     291
+    ]
+   ],
+   "rule": "While it is in the picture. There may be more than one; any of them will do.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-school-bus",
+   "in": "four",
+   "type": "yes_no",
+   "q": "Does a yellow school bus come past on any of the four cameras?",
+   "value": "no",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "round-order-1",
+   "clip": "roundabout-cam1",
+   "type": "choice",
+   "q": "Which of these comes past camera 1 first?",
+   "at": [
+    [
+     26,
+     41.5
+    ],
+    [
+     68.5,
+     75.7
+    ],
+    [
+     166.5,
+     175.5
+    ],
+    [
+     191.5,
+     210
+    ]
+   ],
+   "options": [
+    "A lorry carrying cars",
+    "A cement mixer lorry",
+    "An empty red flatbed lorry",
+    "A silver tanker"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "round-order-3",
+   "clip": "roundabout-cam3",
+   "type": "choice",
+   "q": "Which of these comes past camera 3 last?",
+   "at": [
+    [
+     61.5,
+     73
+    ],
+    [
+     138,
+     143
+    ],
+    [
+     184.7,
+     198.5
+    ],
+    [
+     572.7,
+     589
+    ]
+   ],
+   "options": [
+    "A pickup truck pulling a trailer",
+    "A cement mixer lorry",
+    "A breakdown truck with a car on its back",
+    "A silver tanker"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  }
+ ]
+}

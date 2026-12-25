@@ -1,0 +1,116 @@
+# Testing a system
+
+## 1. Export the questions
+
+```bash
+merqa export --questions data/candidates/meva --out runs/mine
+```
+
+This writes three files, and they're all a system may see. Give it nothing else from this repository: `answers.json` and the `taxonomy` fields would help it.
+
+**`questions.json`**
+
+| Field | Meaning |
+|---|---|
+| `id` | A code. Send it back with the reply |
+| `type` | What kind of reply is wanted, see below |
+| `question`, `rule` | The question, and how to settle borderline cases |
+| `options` | For `choice`: four to eight, lettered from A |
+| `scope` | The footage the question covers: clips with `start` and `end`, or a named collection |
+| `use` | What may be used: `video`, `audio` or both |
+| `now` | When the question is asked, if the wording depends on it (UTC) |
+| `time_limit` | Seconds allowed, if there's a limit |
+| `merge_gap` | Occurrences closer than this many seconds count as one, if given |
+
+**`collections.json`** lists the footage in each named collection. An entry is a clip id, meaning the whole clip, or a clip with `start` and `end`.
+
+**`clips.json`** describes each clip:
+
+| Field | Meaning |
+|---|---|
+| `file`, `audio_file` | Paths inside the footage folder. `audio_file` is for sound kept in a separate file |
+| `part` | Where the clip sits in that file, in seconds |
+| `camera`, `has_audio` | The device, and whether the clip has sound |
+| `start_utc`, `timezone` | When the clip starts, and where it was filmed, if known |
+| `clock` | `real`, or `nominal` if times are right between clips of this source but the true date isn't known |
+| `sync_error` | Seconds this clock may be out against other clips |
+| `sync` | Clips with the same name here started at the same moment |
+
+**Names are replaced with codes**, because our own ids say which dataset a clip came from. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
+
+**Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. Indexing the footage once and reusing that is fine.
+
+**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
+
+## 2. Get the times right
+
+There are three kinds of time:
+
+- **Clip time** is what questions' scopes and your replies use: seconds from the start of the clip.
+- **File time** is clip time plus `part.start`.
+- **UTC time** is `start_utc` plus clip time.
+
+A file can hold footage from before or after a question's scope. Staying inside the scope is up to your system: ranges outside it count as wrong, and footage after the end can be misleading.
+
+If your footage has been through `merqa convert` or `merqa join`, export with `--media <that folder>`, so that `file` and `part` match what's really there.
+
+## 3. Write replies
+
+One JSON object per line (`.jsonl`), or a JSON list (`.json`).
+
+| Type | Reply |
+|---|---|
+| `find_all` | `ranges`: every occurrence, or `[]` if there are none |
+| `find_first`, `find_last`, `find_one` | `ranges`: only the most confident counts. `find_first` and `find_last` accept `[]` for "it never happens" |
+| `count` | `answer`: a whole number or `cant_tell` |
+| `yes_no` | `answer`: `yes`, `no` or `cant_tell` |
+| `choice` | `answer`: the option's letter, such as `A`, or `cant_tell` |
+| `read_text` | `answer`: the text or `cant_tell` |
+
+- Each range needs `clip`, `start` and `end`. `confidence` is optional; without it, all ranges are equal and keep the order you sent.
+- **`cant_tell` means the footage doesn't settle the question for anyone.** It isn't a way to say "I'm not sure". It isn't accepted on `find` questions.
+- `ranges` may also be sent with an answer, as evidence. That doesn't change the main score, but it's reported.
+- `seconds` is how long the reply took. It's needed only if the question has a `time_limit`; no question does yet.
+- One bad range makes the whole reply invalid, and an invalid or missing reply scores 0.
+
+## 4. Score
+
+```bash
+merqa score replies.jsonl --questions data/candidates/meva --out runs/mine
+```
+
+It lists problems with the replies, prints the score, and writes `scores.json` and `report.html`. [scoring.md](scoring.md) explains the numbers.
+
+**Always compare with the baselines**, which need no footage: `merqa baselines --questions ...`. They include always saying "can't tell", always saying yes or no, and covering the whole scope with ranges.
+
+## Systems that can't do everything
+
+Use the same `--profile` when exporting and scoring. It's a ready-made name (`vision-only`, `audio-only`, `single-camera`, `small-haystack`, `search-only`) or a JSON file:
+
+```json
+{"system": "my-system", "needs": ["image", "motion", "text"], "combine_devices": false, "max_haystack_hours": 10}
+```
+
+Questions outside the profile score 0 in the MERQA score, and are left out of the in-range score. [taxonomy.md](../taxonomy.md) has all the fields. A profile covers whole kinds of question; there is no way to skip single ones.
+
+## If your system was trained on some of this footage
+
+Say so in the profile. It changes no score, but the results then show the questions that use that footage apart from the rest.
+
+```json
+{"system": "my-system", "trained_on": {"otw": "all", "meva": ["MEVA/videos/2018-03-07.17-30-00.17-35-00.bus.G331.r13.avi"]}}
+```
+
+Name sources, with `"all"` or a list of files. Each source's recordings are listed in `data/sources/<source>/clips.json`. A question counts if its events are in a listed file, or for questions without events, if any of its footage is.
+
+## Long result lists
+
+F1 punishes a `find_all` list for every wrong range, so it depends on where you stop. To test the search itself, send the whole ranked list with `confidence` and read the average precision instead. The F1 score will then be low. Send a shorter list to be scored properly.
+
+## Comparing two systems
+
+```bash
+merqa compare runs/a/scores.json runs/b/scores.json
+```
+
+This gives the difference and its 95% range. Both runs must cover the same questions with the same labels, and the same `--profile`. If the labels have changed since, `merqa rescore runs/a runs/b --questions ...` scores the saved replies again without running anything.

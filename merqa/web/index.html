@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MERQA-bench explorer</title>
+<meta name="description" content="Look through the MERQA-bench questions and play the footage they ask about.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script>try { const t = localStorage.theme; if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#"><img src="icon.svg" alt="" width="26" height="26"><span>MERQA-bench <b>explorer</b></span></a>
+  <label class="search"><span class="hide">Search the questions</span><input id="search" type="search" placeholder="Search the questions, e.g. red van" autocomplete="off"></label>
+  <label class="check"><input type="checkbox" id="repeats"> Include repeats</label>
+  <label class="check"><input type="checkbox" id="spoil"> Always show answers</label>
+  <button id="reset" class="reset" type="button" title="Clear the search and all filters, and put every setting back">Reset</button>
+  <button id="theme" class="quiet" type="button">Dark</button>
+</header>
+<main id="browse">
+  <section class="over" aria-labelledby="count">
+    <div class="overhead">
+      <h1 id="count">Loading the questions…</h1>
+      <div class="seg" role="group" aria-label="Chart">
+        <button type="button" data-view="field">Footage to search</button><button type="button" data-view="table">Two-way table</button>
+      </div>
+    </div>
+    <div class="controls" id="controls"></div>
+    <div id="chart"></div>
+  </section>
+  <div class="body">
+    <aside id="facets" aria-label="Filters"></aside>
+    <section class="results" aria-label="Questions">
+      <div class="resulthead"><div id="chips"></div><label class="sort">Order <select id="sort"><option value="mix">Mixed</option><option value="small">Least footage first</option><option value="big">Most footage first</option><option value="source">By source</option></select></label></div>
+      <div id="cards"></div><div id="more"></div>
+    </section>
+  </div>
+</main>
+<main id="detail" hidden></main>
+<div id="tip" role="status" hidden></div>
+</body>
+</html>

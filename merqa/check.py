@@ -1,0 +1,219 @@
+"""Reject bad questions, answers and replies before anything is scored."""
+import re
+from collections import defaultdict
+
+from .score import CANT_TELL, clean_reply, length, overlap, tiling_score, views
+from .taxonomy import CATEGORIES, FIND_TYPES, MAX_HOURS, NEEDS, STEPS, TYPES, place
+
+LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
+MAX_TILING = 0.3
+CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
+             "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
+QUESTION_KEYS = {"id", "type", "category", "question", "rule", "merge_gap", "scope", "use", "now", "options",
+                 "taxonomy", "time_limit", "nest"}
+ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance"}
+NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
+COMPLETE = ("source", "watched")  # who says the labels are complete
+
+
+def check_clip(c):
+    e = [f"unknown field {k}" for k in set(c) - CLIP_KEYS]
+    for k in ("dataset", "group", "part"):
+        if not c.get(k):
+            e.append(f"missing {k}")
+    if not c.get("video") and not c.get("audio"):
+        e.append("needs video or audio")
+    if (c.get("category") == "audio_only") != (not c.get("video")):
+        e.append("audio_only is for clips with no video, and only those")
+    if c.get("category") not in CATEGORIES:
+        e.append(f"bad category {c.get('category')}")
+    if not isinstance(c.get("has_audio"), bool):
+        e.append("has_audio must be true or false")
+    if c.get("start_utc") and not c["start_utc"].endswith("Z"):
+        e.append("start_utc must be in UTC and end in Z")
+    if c.get("start_utc") and c.get("clock") not in ("real", "nominal"):
+        e.append("clock must be real, or nominal if the true date or time zone isn't known")
+    if c.get("part") and not 0 <= c["part"]["start"] < c["part"]["end"]:
+        e.append("part must have start before end")
+    if not (c.get("video") or c.get("audio") or {}).get("licence"):
+        e.append("missing licence")
+    return e
+
+
+def check_question(ds, q):
+    e = [f"unknown field {k}" for k in set(q) - QUESTION_KEYS]
+    if q.get("type") not in TYPES:
+        return e + [f"bad type {q.get('type')}"]
+    if q.get("category") not in CATEGORIES:
+        e.append(f"bad category {q.get('category')}")
+    if not str(q.get("question", "")).strip():
+        e.append("missing question")
+    if q["type"] != "choice" and not str(q.get("rule", "")).strip():
+        e.append("missing rule")
+    t = q.get("taxonomy") or {}
+    if not t.get("needs") or set(t["needs"]) - set(NEEDS):
+        e.append("bad taxonomy needs")
+    if not t.get("steps") or set(t["steps"]) - set(STEPS):
+        e.append("bad taxonomy steps")
+    if not isinstance(t.get("combine"), bool):
+        e.append("taxonomy combine must be true or false")
+    if q["type"] == "choice":
+        o = q.get("options") or {}
+        if len(o) < 4 or list(o) != list(LETTERS[:len(o)]):
+            e.append("choice needs four to eight options, lettered from A")
+        elif len({str(v).strip().casefold() for v in o.values()}) < len(o):
+            e.append("options repeat")
+    elif q.get("options"):
+        e.append("only choice questions have options")
+    use = q.get("use") or []
+    if not use or set(use) - {"video", "audio"}:
+        e.append("use must list video, audio or both")
+    if not q.get("scope"):
+        return e + ["empty scope"]
+    try:
+        scope = ds.scope(q)
+    except KeyError as x:
+        return e + [f"unknown clip or collection {x}"]
+    parts = defaultdict(list)
+    for c, s, t1 in scope:
+        if not 0 <= s < t1 <= ds.duration(c) + 0.01:
+            e.append(f"scope outside clip {c}")
+        parts[c].append((c, s, t1))
+    if any(overlap(a, b) for v in parts.values() for i, a in enumerate(v) for b in v[:i]):
+        e.append("scope lists the same footage twice")
+    if e:
+        return e
+    if sum(map(length, scope)) > MAX_HOURS * 3600:
+        e.append(f"scope is over {MAX_HOURS} hours")
+    if set(t["needs"]) & {"speech", "sound"}:
+        if "audio" not in use:
+            e.append("needs sound, but audio is not in use")
+        if not any(ds.clips[c]["has_audio"] for c, _, _ in scope):
+            e.append("needs sound, but no clip in scope has any")
+    if "video" in use and not any(ds.clips[c].get("video") for c, _, _ in scope):
+        e.append("video is in use, but no clip in scope has any")
+    if set(t["needs"]) & {"image", "motion", "text"} and "video" not in use:
+        e.append("needs picture, but video is not in use")
+    if t["combine"] and place(ds, q)["n_devices"] < 2:
+        e.append("combine needs at least two devices")
+    return e
+
+
+def check_answer(ds, q, a, tiling=True):
+    e = [f"unknown field {k}" for k in set(a) - ANSWER_KEYS]
+    kind, scope = q["type"], ds.scope(q)
+    if not a.get("group"):
+        e.append("missing group")
+    if not a.get("checking"):
+        e.append("missing checking level")
+    try:
+        events, ignore = [views(x) for x in a.get("events", [])], views(a.get("ignore", []))
+    except (KeyError, TypeError, ValueError):
+        return e + ["events must be lists of clip, start and end"]
+    inside = defaultdict(list)
+    for s in scope:
+        inside[s[0]].append(s)
+    for ev in events:
+        if not ev:
+            e.append("empty event")
+        for v in ev:
+            if length(v) < 0.5:
+                e.append(f"event shorter than 0.5 seconds: {v}")
+            if not any(s[1] - 0.01 <= v[1] and v[2] <= s[2] + 0.01 for s in inside[v[0]]):
+                e.append(f"event outside scope: {v}")
+            if any(overlap(v, i) > 0 for i in ignore):
+                e.append(f"ignore range overlaps an event: {v}")
+    value = a.get("value")
+    if kind in FIND_TYPES:
+        if value is not None:
+            e.append("find questions have no value")
+        if kind == "find_one" and not events:
+            e.append("find_one needs an event")
+    elif value is None:
+        e.append("missing value")
+    elif value != CANT_TELL:
+        if kind == "yes_no" and value not in ("yes", "no"):
+            e.append("value must be yes, no or cant_tell")
+        if kind == "choice" and value not in q["options"]:
+            e.append("value must be the letter of an option, or cant_tell")
+        if kind == "count" and (not isinstance(value, int) or isinstance(value, bool) or value < 0):
+            e.append("value must be a whole number")
+        if kind == "count" and events and value != len(events):
+            e.append(f"count is {value}, but {len(events)} events are listed")
+        if kind == "read_text" and not any(c.isalnum() for c in str(value)):
+            e.append("value must be text")
+    complete = a.get("provenance", {}).get("complete")
+    if (kind in NEEDS_COMPLETE or value in ("no", CANT_TELL)) and complete not in COMPLETE:
+        e.append("needs complete labels")
+    if kind in ("find_first", "find_last") and events and not e:
+        e += check_order(ds, kind, events, ignore)
+    if kind == "find_all" and events and tiling and not e:
+        t = tiling_score(scope, events, ignore)
+        if t > MAX_TILING:
+            e.append(f"tiling scores {t:.2f}, over {MAX_TILING}")
+    return e
+
+
+def check_order(ds, kind, events, ignore):
+    clips = {v[0] for ev in events for v in ev} | {i[0] for i in ignore}
+    if len(clips) > 1 and any(ds.clock(c) is None for c in clips):
+        return ["first or last across clips needs wall-clock times"]
+    zero = {c: ds.clock(c) or 0 if len(clips) > 1 else 0 for c in clips}
+    err = max(ds.clips[c].get("sync_error") or 0 for c in clips) if len(clips) > 1 else 0
+    at = sorted(min(zero[v[0]] + v[1] for v in ev) for ev in events)
+    margin = max(1.0, 2 * err)
+    if len(at) > 1 and (at[1] - at[0] if kind == "find_first" else at[-1] - at[-2]) < margin:
+        return ["the first or last event is too close to the next to be sure"]
+    for i in ignore:
+        s = zero[i[0]] + i[1]
+        if (s < at[0] + margin if kind == "find_first" else s > at[-1] - margin):
+            return ["an unclear moment could change which event is first or last"]
+    return []
+
+
+PRIVATE = re.compile(r"[\w.+-]+@[\w-]+\.\w+|\b\d{3}[-. ]\d{3}[-. ]\d{4}\b|date of birth|home address", re.I)
+
+
+def check_dataset(ds, tier="development", tiling=True):
+    """All problems, as a list of (id, message)."""
+    out = [(c["id"], m) for c in ds.clips.values() for m in check_clip(c)]
+    pairs, words = defaultdict(list), {}
+    for qid, q in ds.questions.items():
+        found = check_question(ds, q)
+        a = ds.answers.get(qid)
+        if a is None:
+            found.append("no answer")
+        elif not found:
+            found += check_answer(ds, q, a, tiling)
+            if a.get("pair_id"):
+                pairs[a["pair_id"]].append(qid)
+        if PRIVATE.search(q.get("question", "")):
+            found.append("may ask for or contain private details")
+        key = (q["question"], str(q["scope"]), str(q.get("options")))
+        if key in words:
+            found.append(f"same as {words[key]}")
+        words.setdefault(key, qid)
+        out += [(qid, m) for m in found]
+    out += [(a, "answer has no question") for a in ds.answers if a not in ds.questions]
+    if tier == "heldout":
+        out += [(q, "both halves of a pair are in held-out") for v in pairs.values() if len(v) > 1 for q in v]
+    return out
+
+
+def check_replies(ds, replies):
+    out, seen = [], set()
+    for n, r in enumerate(replies):
+        qid = r.get("id") if isinstance(r, dict) else None
+        if not isinstance(qid, str) or qid not in ds.questions:
+            out.append((str(qid or f"line {n + 1}"), "unknown question"))
+            continue
+        if qid in seen:
+            out.append((qid, "answered twice; the last one counts"))
+        seen.add(qid)
+        if clean_reply(ds.questions[qid], r) is None:
+            out.append((qid, "invalid or late reply; scores 0"))
+        else:
+            clips = {c for c, _, _ in ds.scope(ds.questions[qid])}
+            if any(x["clip"] not in clips for x in r.get("ranges") or []):
+                out.append((qid, "has ranges outside the scope; they count as wrong"))
+    return out + [(q, "no reply; scores 0") for q in ds.questions if q not in seen]

@@ -1,0 +1,284 @@
+"""Command line. Run `merqa <command> --help` for details."""
+import argparse
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+from . import baselines, check, convert, explore, fetch, hide, join, pack, report, review, suspects
+from .data import Dataset, read_json, write_json
+from .score import compare, score_all
+from .taxonomy import AXES, PROFILES, place, supported
+
+
+def load(a, answers=True, every=None):
+    """One question from each family, unless every copy is asked for."""
+    ds = Dataset.load(a.questions, a.sources)
+    if not (a.every_copy if every is None else every):
+        hide.one_each(ds)
+    if not answers:
+        ds.answers = {}
+    if not ds.questions:
+        raise SystemExit(f"No questions in {a.questions}. The candidates are in data/candidates: add --questions data/candidates")
+    return ds
+
+
+def profile(value):
+    if not value:
+        return {}
+    if value in PROFILES:
+        return {"system": value, **PROFILES[value]}
+    try:
+        return read_json(value)
+    except (OSError, json.JSONDecodeError):
+        raise SystemExit(f"--profile must be one of {', '.join(PROFILES)}, or a JSON file")
+
+
+def cmd_check(a):
+    ds = load(a, every=True)
+    bad = check.check_dataset(ds, a.tier)
+    for i, m in bad[:50]:
+        print(f"{i}: {m}")
+    todo = [x for p in Path(a.questions).rglob("attention.json") for x in read_json(p)]
+    for x in todo[:50]:
+        print(f"{x['id']}: {x['problem']}")
+    print(f"{len(ds.questions)} questions, {len(bad)} problems, {len(todo)} fixes that need another look. Labels version {ds.labels()}")
+    return bool(bad or todo)
+
+
+def cmd_stats(a):
+    ds = load(a, False)
+    rows = [place(ds, q) for q in ds.questions.values()]
+    print(len(rows), "questions")
+    for ax in ("category", *AXES, "type"):
+        c = Counter(r[ax] for r in rows)
+        print(f"{ax}: " + ", ".join(f"{k} {n} ({100 * n / len(rows):.0f}%)" for k, n in c.most_common()))
+
+
+def cmd_export(a):
+    """What a system is given: no taxonomy, answers or nesting."""
+    ds, p = load(a, False), profile(a.profile)
+    if a.media:
+        join.place(ds, a.media)
+    only = set(read_json(a.only)) if a.only else None
+    qs = [q for q in ds.questions.values() if supported(p, q, place(ds, q)) and (only is None or q["id"] in only)]
+    out, used, codes = [], set(), hide.Codes(ds)
+    for q in qs:
+        scope = [{"clip": c, "start": s, "end": e} for c, s, e in ds.scope(q)]
+        used |= {x["clip"] for x in scope}
+        named = [e["collection"] for e in q["scope"] if "collection" in e]
+        out.append({k: q[k] for k in ("id", "type", "question", "rule", "options", "use", "now", "time_limit", "merge_gap") if q.get(k) is not None}
+                   | {"scope": codes.scope(q["scope"] if named else scope)})
+        out[-1].update(id=codes.questions[q["id"]], **{k: codes.text(q[k]) for k in ("question", "rule") if q.get(k)})
+        if q.get("options"):
+            out[-1]["options"] = {k: codes.text(v) for k, v in q["options"].items()}
+    cols = {e["collection"] for q in qs for e in q["scope"] if "collection" in e}
+    keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
+    write_json(Path(a.out, "questions.json"), out)
+    write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope(ds.collections[c]) for c in sorted(cols)})
+    write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
+                                         for i, c in ds.clips.items() if i in used])
+    print(f"{len(out)} of {len(ds.questions)} questions, {len(used)} clips, written to {a.out}")
+
+
+def read_replies(files, ds):
+    """All the replies, the last one for each question. Ones saved by an earlier run are refused if the question has changed since."""
+    out, codes = {}, hide.Codes(ds)
+    for f in files:
+        try:
+            got = read_json(f)
+        except json.JSONDecodeError as x:
+            raise SystemExit(f"{f} isn't valid JSON: {x}")
+        if not isinstance(got, list):
+            raise SystemExit(f"{f} should hold a list of replies")
+        run = Path(f).with_name("scores.json")
+        asked = {r["id"]: r["asked"] for r in read_json(run)["rows"]} if Path(f).name == "replies.jsonl" and run.exists() else {}
+        for r in map(codes.restore, got):
+            i = r.get("id") if isinstance(r, dict) else None
+            i = i if isinstance(i, str) else f"line {len(out) + 1}"
+            old = i in asked and i in ds.questions and asked[i] != ds.asked(ds.questions[i])
+            out[i] = (r, old)
+    stale = [i for i, (_, old) in out.items() if old]
+    if stale:
+        raise SystemExit(f"{len(stale)} saved replies answer questions that have changed since, such as {stale[0]}. Use merqa rescore, or run those questions again")
+    return [r for r, _ in out.values()]
+
+
+def cmd_score(a):
+    ds = load(a)
+    replies = read_replies(a.replies, ds)
+    problems = check.check_replies(ds, replies)
+    for i, m in problems[:20]:
+        print(f"{i}: {m}", file=sys.stderr)
+    res = score_all(ds, replies, profile(a.profile))
+    title = a.title or res["profile"].get("system") or Path(a.replies[0]).stem
+    if a.out:
+        write_json(Path(a.out, "replies.jsonl"), replies)
+        save_score(a.out, res, title)
+    show_score(res, title)
+
+
+def save_score(out, res, title):
+    write_json(Path(out, "scores.json"), {"title": title, **res})
+    Path(out, "report.html").write_text(report.render(res, title))
+
+
+def show_score(res, title):
+    f = lambda x: "–" if x is None else f"{100 * x:.1f}"
+    r = res["merqa_range"]
+    n = len({x["category"] for x in res["rows"]} - {"audio_only"})
+    part = "" if n >= 7 else f" on {n} of 7 categories, so not a full MERQA score"
+    print(f"{title}: MERQA {f(res['merqa'])}{part}" + (f" ({f(r[0])} to {f(r[1])})" if r else "")
+          + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}.")
+    k, t, s = res["ranked"], res["trained"], res["surveillance"]
+    if s["n"]:
+        print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
+    if k["n"]:
+        print(f"  Find-all lists: average precision {f(k['ap'])}; events found in the first 5, 12, 50: {f(k['found5'])}, {f(k['found12'])}, {f(k['found50'])}")
+    if res["profile"].get("trained_on"):
+        print(f"  Declared training footage: {t['n']} questions use it. In-range {f(t['score'])} on those, {f(t['score_without'])} on the rest")
+
+
+def cmd_rescore(a):
+    """Score saved replies against the labels as they are now. Nothing is run again."""
+    for run in a.runs:
+        ds, old = load(a), read_json(Path(run, "scores.json"))
+        asked = {r["id"]: r["asked"] for r in old["rows"]}
+        # A question a system never saw, or saw with other words or footage, can't be scored from its old reply.
+        again = [i for i, q in ds.questions.items() if asked.get(i) != ds.asked(q)]
+        for i in again:
+            del ds.questions[i], ds.answers[i]
+        if not ds.questions:
+            print(f"{run}: none of its questions are still the same")
+            continue
+        res = score_all(ds, read_json(Path(run, "replies.jsonl")), old["profile"])
+        res["needs_rerun"] = again
+        save_score(run, res, old["title"])
+        write_json(Path(run, "rerun.json"), again)
+        left = {r["id"]: r["score"] for r in old["rows"]}
+        moved = sum(abs(r["score"] - left[r["id"]]) > 1e-9 for r in res["rows"])
+        print(f"was {100 * old['merqa']:.1f} on labels {old['labels']}; {moved} question scores changed")
+        show_score(res, old["title"])
+        if again:
+            print(f"  Partial: {len(again)} questions are new or reworded. Run them (merqa export --only {run}/rerun.json), then merqa score {run}/replies.jsonl <new replies> --out {run}")
+
+
+def cmd_suspects(a):
+    ds, runs = load(a), {}
+    for r in a.runs:
+        s = read_json(Path(r, "scores.json"))
+        now = {x["id"] for x in s["rows"] if x["in_range"] and x["id"] in ds.questions and x["asked"] == ds.asked(ds.questions[x["id"]])}
+        if s["title"] in runs:
+            raise SystemExit(f"two runs are called {s['title']}; use one run per system")
+        runs[s["title"]] = ({x["id"]: x for x in read_json(Path(r, "replies.jsonl"))}, now)
+    if len(runs) < 2:
+        raise SystemExit("needs runs from at least two systems")
+    done = [x for f in a.done for x in read_json(f)]
+    items = suspects.find(ds, runs, a.limit, done=done)
+    write_json(a.out, items)
+    print(f"{sum(i['why'] == 'disputed' for i in items)} disputed and {sum(i['why'] == 'agreed' for i in items)} agreed, mixed together in {a.out}")
+
+
+def cmd_baselines(a):
+    ds = load(a)
+    for b in baselines.BASELINES:
+        res = score_all(ds, baselines.run(b, ds), samples=0)
+        print(f"{b:12} {100 * res['merqa']:5.1f}   " + "  ".join(f"{t} {100 * c['score']:.0f}" for t, c in res["axes"]["type"].items()), flush=True)
+        if a.out:
+            write_json(Path(a.out, f"{b}.jsonl"), baselines.run(b, ds))
+
+
+def cmd_compare(a):
+    d = compare(read_json(a.first), read_json(a.second))
+    lo, hi = d["range"] or (None, None)
+    print(f"Second minus first: {100 * d['difference']:+.1f}" + (f" (95% range {100 * lo:+.1f} to {100 * hi:+.1f})" if lo is not None else "")
+          + (". Could be chance." if lo is not None and lo <= 0 <= hi else ""))
+
+
+def cmd_fetch(a):
+    left = fetch.fetch(load(a, False, every=True), a.media, a.deep, a.dry_run)
+    if a.dry_run:
+        return False
+    print(f"{len(left)} files not available" if left else "All files are here")
+    return bool(left)
+
+
+def cmd_convert(a):
+    return bool(convert.convert(load(a, False, every=True), a.media, a.out, a.only, a.h264, a.jobs))
+
+
+def cmd_pack(a):
+    return bool(pack.pack(a.plan, a.media, a.out, a.only, a.jobs))
+
+
+def cmd_join(a):
+    return bool(join.join(load(a, False, every=True), a.media, a.out, a.jobs))
+
+
+def cmd_review(a):
+    ds = join.place(load(a, every=True), a.media)
+    if bool(a.source) == bool(a.suspects):
+        raise SystemExit("give either --source or --suspects")
+    items = review.prepare(ds, read_json(a.suspects)) if a.suspects else review.sample(ds, a.source, a.events, a.scopes)
+    review.serve(ds, items, a.media, a.out, a.who, a.data, a.port, sampled=not a.suspects)
+
+
+def cmd_explore(a):
+    if not (a.media or a.originals):
+        raise SystemExit("Say where the footage is, with --media, --originals or both")
+    allowed, stills, clips = explore.build(a.questions, a.sources, a.out, a.media, a.originals, a.media_url)
+    if a.pictures:
+        explore.pictures(stills, clips, a.out, a.jobs)
+    if a.serve:
+        explore.serve(a.out, allowed, a.media, a.originals, a.port)
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="merqa", description="MERQA-bench tools")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    def add(name, fn, text):
+        s = sub.add_parser(name, help=text, description=text)
+        s.add_argument("--questions", default="data/development", help="folder with one tier's questions and answers")
+        s.add_argument("--sources", default="data/sources")
+        s.add_argument("--every-copy", action="store_true", help="include every version of a question asked over different footage; normally only one is used")
+        s.set_defaults(fn=fn)
+        return s
+    s = add("check", cmd_check, "Check a dataset for errors")
+    s.add_argument("--tier", choices=("development", "heldout", "lockbox"), default="development")
+    add("stats", cmd_stats, "Count questions on every axis")
+    s = add("export", cmd_export, "Write the files a system is given")
+    s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="if the footage is packed, its folder, so clips point into the packed files")
+    s = add("score", cmd_score, "Score a system's replies")
+    s.add_argument("replies", nargs="+", help="if a question is answered twice, the last file wins"); s.add_argument("--profile", help="a ready-made profile or a JSON file"); s.add_argument("--out"); s.add_argument("--title")
+    s = add("rescore", cmd_rescore, "Score saved runs again after the labels change")
+    s.add_argument("runs", nargs="+", help="folders written by merqa score --out")
+    s = add("suspects", cmd_suspects, "List the labels most likely to be wrong, from several systems' runs")
+    s.add_argument("runs", nargs="+", help="one folder per system, written by merqa score --out"); s.add_argument("--out", required=True)
+    s.add_argument("--limit", type=int, default=100); s.add_argument("--done", nargs="*", default=[], help="earlier review files, so nothing is shown twice")
+    s = add("baselines", cmd_baselines, "Score simple replies that need no footage")
+    s.add_argument("--out")
+    s = add("fetch", cmd_fetch, "Download and check the footage")
+    s.add_argument("--media", required=True); s.add_argument("--deep", action="store_true", help="also check hashes"); s.add_argument("--dry-run", action="store_true")
+    s = add("convert", cmd_convert, "Make the standard edition of the footage: 1280 pixels, up to 30 frames a second, AV1")
+    s.add_argument("--media", required=True); s.add_argument("--out", required=True); s.add_argument("--only", nargs="*", help="only files whose path starts with one of these")
+    s.add_argument("--h264", action="store_true", help="for software that can't read AV1; larger files"); s.add_argument("--jobs", type=int, default=5)
+    s = sub.add_parser("pack", help="Join a source's short pieces into fewer, longer files", description="Join a source's short pieces into fewer, longer files"); s.set_defaults(fn=cmd_pack)
+    s.add_argument("plan", help="data/sources/<source>/pack.json"); s.add_argument("--media", required=True, help="where the original pieces are"); s.add_argument("--out", required=True)
+    s.add_argument("--only", nargs="*", help="only files whose path starts with one of these"); s.add_argument("--jobs", type=int, default=1)
+    s = add("join", cmd_join, "Put converted clips into fewer files of up to an hour, without encoding again")
+    s.add_argument("--media", required=True, help="written by merqa convert"); s.add_argument("--out", required=True, help="a different folder, on the same disk"); s.add_argument("--jobs", type=int, default=2)
+    s = add("review", cmd_review, "Check labels against the footage in a browser, and save fixes")
+    s.add_argument("--source", help="check a random sample of this source"); s.add_argument("--suspects", help="check a list from merqa suspects"); s.add_argument("--data", default="data", help="folder whose fixes are added to"); s.add_argument("--media", required=True); s.add_argument("--out", required=True); s.add_argument("--who", required=True)
+    s.add_argument("--events", type=int, default=100); s.add_argument("--scopes", type=int, default=10); s.add_argument("--port", type=int, default=8765)
+    s = add("explore", cmd_explore, "Make a website for looking through the questions and playing their footage")
+    s.add_argument("--media", help="footage made by merqa convert, pack or join"); s.add_argument("--originals", help="original footage, played on this machine only, where there's no converted copy yet")
+    s.add_argument("--media-url", help="make the public version: footage is played from this address, and sources we can't share have none"); s.add_argument("--out", required=True)
+    s.add_argument("--pictures", action="store_true", help="also make the small stills; slow the first time"); s.add_argument("--jobs", type=int, default=4)
+    s.add_argument("--serve", action="store_true", help="then open it on this machine"); s.add_argument("--port", type=int, default=8770)
+    s = sub.add_parser("compare", help="Compare two scores.json files"); s.add_argument("first"); s.add_argument("second"); s.set_defaults(fn=cmd_compare)
+    a = p.parse_args(argv)
+    return int(bool(a.fn(a)))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,847 @@
+{
+ "clips": {
+  "files": "otw/otw/homes/video/*.mp4",
+  "id": "otw-",
+  "category": "general",
+  "licence": "CC-BY-4.0",
+  "page": "https://github.com/stresearch/otw"
+ },
+ "questions": [
+  {
+   "id": "needle-phone",
+   "type": "find_one",
+   "q": "Find the man holding a phone to his ear in a room with pink patterned mouldings on the ceiling and pink pillars.",
+   "views": [
+    [
+     [
+      "otw-00120",
+      0.9,
+      120.9
+     ]
+    ]
+   ],
+   "clip": "otw-00120",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "needle-scooter",
+   "type": "find_one",
+   "q": "Find the person in a green shirt and a helmet on a red scooter in a dirt yard with washing hung out.",
+   "views": [
+    [
+     [
+      "otw-00048",
+      0.9,
+      11.0
+     ]
+    ],
+    [
+     [
+      "otw-00048",
+      24.0,
+      30.9
+     ]
+    ]
+   ],
+   "clip": "otw-00048",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "rule": "Any time while they're in view.",
+   "wide": true
+  },
+  {
+   "id": "needle-pickup",
+   "type": "find_one",
+   "q": "Find when a man lifts a bicycle into the back of a red pickup truck.",
+   "views": [
+    [
+     [
+      "otw-00032",
+      10.0,
+      22.0
+     ]
+    ]
+   ],
+   "clip": "otw-00032",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "needle-earth",
+   "type": "find_one",
+   "q": "Find when a motorcycle stops beside big mounds of red earth.",
+   "views": [
+    [
+     [
+      "otw-00073",
+      1.0,
+      12.0
+     ]
+    ]
+   ],
+   "clip": "otw-00073",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "needle-caps",
+   "type": "find_one",
+   "q": "Find when two men in white caps put a child's bicycle into the boot of a silver car.",
+   "views": [
+    [
+     [
+      "otw-00019",
+      7.9,
+      72.9
+     ],
+     [
+      "otw-00021",
+      7.9,
+      72.9
+     ]
+    ]
+   ],
+   "clip": "otw-00019",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "needle-grain",
+   "type": "find_one",
+   "q": "Find the man in a red shirt beside grain spread out to dry.",
+   "views": [
+    [
+     [
+      "otw-00116",
+      0.9,
+      90.9
+     ]
+    ]
+   ],
+   "clip": "otw-00116",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "rule": "Any time while they're in view.",
+   "wide": true
+  },
+  {
+   "id": "needle-field",
+   "type": "find_one",
+   "q": "Find the person in a green shirt and a red cap with an old black bicycle beside a green crop field.",
+   "views": [
+    [
+     [
+      "otw-00100",
+      0.9,
+      32.0
+     ]
+    ],
+    [
+     [
+      "otw-00100",
+      45.0,
+      63.9
+     ]
+    ]
+   ],
+   "clip": "otw-00100",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "rule": "Any time while they're in view.",
+   "wide": true
+  },
+  {
+   "id": "needle-straw",
+   "type": "find_one",
+   "q": "Find when a woman in a straw hat puts a bicycle into the boot of a white car.",
+   "views": [
+    [
+     [
+      "otw-00020",
+      4.9,
+      25.9
+     ]
+    ]
+   ],
+   "clip": "otw-00020",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "needle-tyre",
+   "type": "find_one",
+   "q": "Find two people at a white pickup truck with a tyre in the back.",
+   "views": [
+    [
+     [
+      "otw-00111",
+      0.9,
+      35.9
+     ]
+    ]
+   ],
+   "clip": "otw-00111",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "rule": "Any time while they're in view.",
+   "wide": true
+  },
+  {
+   "id": "needle-crutches",
+   "type": "find_one",
+   "q": "Find when a dog walks past a woman in a white cap who is leaning on crutches.",
+   "views": [
+    [
+     [
+      "otw-00130",
+      9.5,
+      16.5
+     ]
+    ]
+   ],
+   "clip": "otw-00130",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "wide": true
+  },
+  {
+   "id": "box-door",
+   "type": "choice",
+   "q": "A man in a sun hat puts a big cardboard box into a silver people carrier. Which door does he use?",
+   "views": [
+    [
+     [
+      "otw-00176",
+      0.0,
+      37.0
+     ]
+    ]
+   ],
+   "clip": "otw-00176",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "options": [
+    "A side door",
+    "The boot",
+    "The driver's door",
+    "He leaves it on the roof"
+   ],
+   "wide": true
+  },
+  {
+   "id": "ride-away",
+   "type": "find_one",
+   "q": "Find when someone picks up a bicycle and rides it away.",
+   "views": [
+    [
+     [
+      "otw-00084",
+      7.5,
+      21.5
+     ]
+    ]
+   ],
+   "clip": "otw-00084",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ]
+  },
+  {
+   "id": "white-bag",
+   "type": "find_one",
+   "q": "Find when a man at the boot of a dark car carries a white bag away.",
+   "views": [
+    [
+     [
+      "otw-00162",
+      101.5,
+      124.5
+     ]
+    ]
+   ],
+   "clip": "otw-00162",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ]
+  },
+  {
+   "id": "van-away",
+   "type": "find_one",
+   "q": "Find when a white van drives away.",
+   "views": [
+    [
+     [
+      "otw-00162",
+      187.5,
+      210.5
+     ]
+    ]
+   ],
+   "clip": "otw-00162",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ]
+  },
+  {
+   "id": "drive-boot-silver",
+   "clip": "otw-00522",
+   "type": "find_all",
+   "q": "Find every time the boot of the silver car is open.",
+   "at": [
+    [
+     36,
+     43
+    ],
+    [
+     88.7,
+     96.7
+    ]
+   ],
+   "rule": "From when it starts to open until it is shut.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "drive-in-silver",
+   "clip": "otw-00522",
+   "type": "find_one",
+   "q": "Find when the person with the suitcase gets into the driver’s seat of the silver car.",
+   "at": [
+    [
+     45.2,
+     49
+    ]
+   ],
+   "rule": "From the door opening until it is shut.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-out-silver",
+   "clip": "otw-00522",
+   "type": "find_one",
+   "q": "Find when someone gets out of the silver car.",
+   "at": [
+    [
+     68.3,
+     73
+    ]
+   ],
+   "rule": "From the door opening until it is shut.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-bike-behind",
+   "clip": "otw-00522",
+   "type": "find_one",
+   "q": "Find when someone cycles past in the background, beyond the silver car.",
+   "at": [
+    [
+     44.7,
+     52
+    ]
+   ],
+   "rule": "While the bicycle can be seen.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-phone-silver",
+   "clip": "otw-00522",
+   "type": "find_one",
+   "q": "Find when someone stands beside the silver car looking at a phone, with a suitcase next to them.",
+   "at": [
+    [
+     15.5,
+     30.5
+    ]
+   ],
+   "rule": "While they are standing still with the phone.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-case-end",
+   "clip": "otw-00522",
+   "type": "choice",
+   "q": "Someone puts a black suitcase in the boot of a silver car. Where is the suitcase when the video ends?",
+   "at": [
+    [
+     36,
+     43
+    ],
+    [
+     88.7,
+     111.7
+    ]
+   ],
+   "options": [
+    "Taken away again on foot",
+    "Still in the boot",
+    "Left standing on the drive",
+    "On the back seat of the car"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-silver-moves",
+   "clip": "otw-00522",
+   "type": "yes_no",
+   "q": "Is the silver car driven away?",
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "drive-tailgate",
+   "clip": "otw-00437",
+   "type": "find_last",
+   "q": "Find the last time the tailgate of the pickup truck is opened and shut again.",
+   "at": [
+    [
+     60.7,
+     67
+    ]
+   ],
+   "rule": "From when it starts to open until it is shut.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "drive-in-cab",
+   "clip": "otw-00437",
+   "type": "find_one",
+   "q": "Find when the man in a camouflage T-shirt is sitting inside the pickup truck.",
+   "at": [
+    [
+     32.5,
+     42.5
+    ]
+   ],
+   "rule": "From getting in until he starts to get out.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-case-off",
+   "clip": "otw-00437",
+   "type": "find_one",
+   "q": "Find when the man in a camouflage T-shirt walks away with his suitcase at the end.",
+   "at": [
+    [
+     67.5,
+     72.6
+    ]
+   ],
+   "rule": "From picking the case up behind the truck until he is out of the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-camo-first",
+   "clip": "otw-00437",
+   "type": "choice",
+   "q": "A man puts a suitcase down behind a pickup truck. What does he do next?",
+   "at": [
+    [
+     7.5,
+     19
+    ]
+   ],
+   "options": [
+    "Looks at his phone",
+    "Opens the tailgate",
+    "Gets into the cab",
+    "Walks back for another case"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-golf-to-car",
+   "clip": "otw-00310",
+   "type": "find_one",
+   "q": "Find a man carrying a green golf bag across his back up to a blue car.",
+   "at": [
+    [
+     10.7,
+     19
+    ]
+   ],
+   "rule": "From coming into view until he is behind the car.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-golf-boot",
+   "clip": "otw-00310",
+   "type": "find_all",
+   "q": "Find every time the boot of the blue car is open.",
+   "at": [
+    [
+     20.5,
+     29.7
+    ],
+    [
+     110.5,
+     118.9
+    ]
+   ],
+   "rule": "From when it starts to open until it is shut.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "drive-in-blue",
+   "clip": "otw-00310",
+   "type": "find_one",
+   "q": "Find when the man in a black hooded top is sitting inside the blue car.",
+   "at": [
+    [
+     65.5,
+     81
+    ]
+   ],
+   "rule": "From getting in until he starts to get out.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-calls",
+   "clip": "otw-00310",
+   "type": "count",
+   "q": "How many separate times does the man by the blue car stand with a phone held to his ear?",
+   "at": [
+    [
+     36.4,
+     62.5
+    ],
+    [
+     86,
+     107
+    ]
+   ],
+   "value": 2,
+   "rule": "Just looking at the phone does not count. Two spells are separate if he puts the phone away in between.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "drive-golf-away",
+   "clip": "otw-00310",
+   "type": "find_one",
+   "q": "Find when a man walks down the drive away from a blue car with a golf bag over his shoulder.",
+   "at": [
+    [
+     120.5,
+     128.6
+    ]
+   ],
+   "rule": "From leaving the back of the car until he is out of the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "drive-blue-order",
+   "clip": "otw-00310",
+   "type": "choice",
+   "q": "What does the man do straight after shutting the boot of the blue car for the first time?",
+   "at": [
+    [
+     29.7,
+     62.5
+    ]
+   ],
+   "options": [
+    "Stands by the car using his phone",
+    "Gets into the driver’s seat",
+    "Walks off down the drive",
+    "Opens the bonnet"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merqa"
+version = "0.1.0"
+description = "Multimodal Evidence Retrieval and Question Answering benchmark"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyyaml"]
+test = ["pytest"]
+
+[project.scripts]
+merqa = "merqa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["merqa*"]
+
+[tool.setuptools.package-data]
+merqa = ["web/*", "web/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

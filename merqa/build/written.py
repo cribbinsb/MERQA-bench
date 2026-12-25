@@ -1,0 +1,91 @@
+"""Questions written or converted by hand, one file per source in data/written/<source>.json.
+
+    {"clips": [{"id", "file", "category", ...}],
+     "sets": {"name": [clip ids]},
+     "questions": [{"id", "clip", "type", "q", "at": [[start, end], ...], ...}]}
+
+"clips" can also be {"files": "folder/*.mp4", "id": "source-", "drop": "video", ...}, which adds every file that matches.
+Its "url" can have {} where the path goes, without the first folder.
+"at" lists moments on one clip. For find_one, more than one means any of them is right. When several cameras show the
+same moment, "views" does the same with [[clip, start, end], ...] for each moment.
+"in" names the set to search. "wide": true searches all of the source's clips, and otherwise it's just the one clip.
+For choice, "options" has the right answer first; it's shuffled here.
+
+    python -m merqa.build.written police --media media --out data
+"""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from ..data import read_json
+from .common import LETTERS, Out, probe, rng_for
+
+RULES = {"find_one": "The part where what's described can be seen or heard.",
+         "yes_no": "Answer from this footage only.", "count": "Give a whole number."}
+
+
+def clips(d, source, media):
+    spec = d["clips"]
+    if isinstance(spec, dict):
+        keep = {k: v for k, v in spec.items() if k not in ("files", "drop")}
+        spec = [{**keep, "id": spec["id"] + f.stem.removeprefix(spec.get("drop", "")), "file": str(f.relative_to(media)),
+                 "url": spec["url"].format("/".join(f.relative_to(media).parts[1:])) if spec.get("url") else None} for f in sorted(Path(media).glob(spec["files"]))]
+    with ThreadPoolExecutor(12) as pool:
+        info = list(pool.map(probe, [Path(media, c["file"]) for c in spec]))
+    out = []
+    for c, (secs, audio) in zip(spec, info):
+        video = {"file": c["file"], "url": c.get("url"), "member": c.get("member"), "page": c.get("page"), "bytes": Path(media, c["file"]).stat().st_size, "licence": c["licence"]}
+        out.append({"id": c["id"], "dataset": source, "category": c["category"], "group": c.get("group", c["id"]), "camera": c.get("camera"),
+                    "video": {k: v for k, v in video.items() if v is not None or k in ("url", "page")},
+                    "part": {"start": 0, "end": round(secs, 2)}, "start_utc": None, "has_audio": audio})
+    return out
+
+
+def add(out, d):
+    """Add a file's questions to a source whose clips are already known."""
+    cat = {c: v["category"] for c, v in out.ds.clips.items()}
+    if any(x.get("wide") for x in d["questions"]) and len(cat) > 50:
+        out.ds.collections[f"{out.source}-all"] = list(cat)
+    for name, ids in d.get("sets", {}).items():
+        out.ds.collections[f"{out.source}-{name}"] = ids
+    for x in d["questions"]:
+        views = x.get("views") or [[[x["clip"], s, e]] for s, e in x.get("at", [])]
+        first = x.get("clip") or (views[0][0][0] if views else out.ds.collections[f"{out.source}-{x['in']}"][0])
+        end = out.ds.duration
+        events = [[{"clip": c, "start": s, "end": round(min(e, end(c)), 2)} for c, s, e in v] for v in views]
+        if x.get("wide"):
+            scope = [{"collection": f"{out.source}-all"}] if len(cat) > 50 else [{"clip": c} for c in cat]
+        elif "in" in x:
+            scope = [{"collection": f"{out.source}-{x['in']}"}]
+        else:
+            scope = [{"clip": x["clip"]}]
+        q = {"id": x["id"], "type": x["type"], "category": cat[first], "question": x["q"], "rule": x.get("rule") or RULES.get(x["type"], ""),
+             "scope": scope, "use": x.get("use", ["video", "audio"]),
+             "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
+        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete")}}
+        if x["type"] == "choice":
+            opts = list(x["options"])
+            rng_for(f"options {x['id']}").shuffle(opts)
+            q["options"] = dict(zip(LETTERS, opts))
+            ans["value"] = x["value"] if "value" in x else LETTERS[opts.index(x["options"][0])]
+        elif "value" in x:
+            ans["value"] = x["value"]
+        if x.get("all"):
+            ans["evidence"] = "all"
+        out.add(q, ans)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("source")
+    p.add_argument("--media", required=True)
+    p.add_argument("--out", default="data")
+    a = p.parse_args()
+    d = read_json(Path(a.out, f"written/{a.source}.json"))
+    out = Out(a.source, clips(d, a.source, a.media), a.out)
+    add(out, d)
+    out.save()
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,3631 @@
+{
+ "clips": {
+  "files": "BWC-VideoText-359/*_videos/*.mp4",
+  "id": "chicago-",
+  "drop": "video",
+  "category": "body_worn",
+  "licence": "Chicago COPA public release",
+  "url": "https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359/resolve/main/{}",
+  "page": "https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359"
+ },
+ "sets": {
+  "radio": [
+   "chicago-155",
+   "chicago-184",
+   "chicago-201",
+   "chicago-321"
+  ],
+  "okay": [
+   "chicago-116",
+   "chicago-134",
+   "chicago-157",
+   "chicago-193",
+   "chicago-241",
+   "chicago-279",
+   "chicago-314",
+   "chicago-345"
+  ],
+  "refuse": [
+   "chicago-153",
+   "chicago-157",
+   "chicago-158",
+   "chicago-161",
+   "chicago-185",
+   "chicago-190"
+  ],
+  "between": [
+   "chicago-241",
+   "chicago-248",
+   "chicago-251",
+   "chicago-256",
+   "chicago-280",
+   "chicago-289",
+   "chicago-302"
+  ],
+  "aid": [
+   "chicago-26",
+   "chicago-27",
+   "chicago-28",
+   "chicago-33",
+   "chicago-37",
+   "chicago-41",
+   "chicago-44",
+   "chicago-45"
+  ],
+  "tape": [
+   "chicago-155",
+   "chicago-157",
+   "chicago-158",
+   "chicago-184",
+   "chicago-191",
+   "chicago-269"
+  ],
+  "direction": [
+   "chicago-161",
+   "chicago-190",
+   "chicago-241",
+   "chicago-246",
+   "chicago-248",
+   "chicago-251",
+   "chicago-256",
+   "chicago-280"
+  ],
+  "leave": [
+   "chicago-88",
+   "chicago-168",
+   "chicago-201",
+   "chicago-203",
+   "chicago-219",
+   "chicago-314"
+  ]
+ },
+ "questions": [
+  {
+   "id": "tattoo-2",
+   "type": "find_all",
+   "q": "Find every time someone mentions a Nike tattoo.",
+   "views": [
+    [
+     [
+      "chicago-152",
+      45,
+      54
+     ]
+    ],
+    [
+     [
+      "chicago-154",
+      10,
+      16
+     ]
+    ],
+    [
+     [
+      "chicago-158",
+      17.5,
+      20.5
+     ]
+    ],
+    [
+     [
+      "chicago-159",
+      57,
+      60
+     ]
+    ],
+    [
+     [
+      "chicago-166",
+      38,
+      41
+     ]
+    ],
+    [
+     [
+      "chicago-170",
+      7,
+      29
+     ]
+    ],
+    [
+     [
+      "chicago-176",
+      2,
+      5
+     ]
+    ],
+    [
+     [
+      "chicago-188",
+      53,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "From the start to the end of what's said. Mentions a few seconds apart count as one.",
+   "complete": "source",
+   "wide": true
+  },
+  {
+   "id": "helicopter-1",
+   "type": "find_all",
+   "q": "Find every time someone asks about getting the police helicopter.",
+   "views": [
+    [
+     [
+      "chicago-150",
+      16,
+      17.5
+     ]
+    ],
+    [
+     [
+      "chicago-162",
+      30,
+      35
+     ]
+    ],
+    [
+     [
+      "chicago-167",
+      52,
+      54
+     ]
+    ],
+    [
+     [
+      "chicago-180",
+      3,
+      11
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "From the start to the end of the request.",
+   "complete": "source",
+   "wide": true
+  },
+  {
+   "id": "helicopter-2",
+   "clip": "chicago-150",
+   "type": "choice",
+   "q": "An officer asks for the police helicopter. What does he say about the weather?",
+   "options": [
+    "That it's raining",
+    "That it's foggy",
+    "That it's snowing",
+    "That it's too windy"
+   ],
+   "at": [
+    [
+     16,
+     18
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "chest-1",
+   "type": "find_all",
+   "q": "Find every time someone says that an officer or anyone else has chest pain.",
+   "views": [
+    [
+     [
+      "chicago-134",
+      32,
+      33.5
+     ]
+    ],
+    [
+     [
+      "chicago-139",
+      50,
+      60
+     ]
+    ],
+    [
+     [
+      "chicago-141",
+      10,
+      22
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "From the start to the end of what's said. Mentions a few seconds apart count as one.",
+   "complete": "source",
+   "wide": true
+  },
+  {
+   "id": "seizure-1",
+   "type": "find_all",
+   "q": "Find every time someone says that a person is having a seizure.",
+   "views": [
+    [
+     [
+      "chicago-51",
+      30,
+      39
+     ]
+    ],
+    [
+     [
+      "chicago-52",
+      3,
+      5
+     ]
+    ],
+    [
+     [
+      "chicago-65",
+      30,
+      33
+     ]
+    ],
+    [
+     [
+      "chicago-66",
+      2,
+      15
+     ]
+    ],
+    [
+     [
+      "chicago-72",
+      14,
+      16
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "From the start to the end of what's said. Mentions a few seconds apart count as one.",
+   "complete": "source",
+   "wide": true
+  },
+  {
+   "id": "nissan-1",
+   "type": "choice",
+   "q": "After a shooting at a Subway restaurant, officers say a car picked the suspect up. What car?",
+   "views": [
+    [
+     [
+      "chicago-131",
+      9,
+      54
+     ]
+    ],
+    [
+     [
+      "chicago-133",
+      8,
+      12
+     ]
+    ],
+    [
+     [
+      "chicago-132",
+      38,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A silver Nissan",
+    "A black Toyota",
+    "A white Honda",
+    "A red Ford"
+   ],
+   "wide": true
+  },
+  {
+   "id": "nissan-2",
+   "type": "find_one",
+   "q": "Find an officer explaining over the radio or to a colleague that they chased a suspect from a Subway into an alley, where a car was waiting for him.",
+   "views": [
+    [
+     [
+      "chicago-133",
+      0,
+      18
+     ]
+    ],
+    [
+     [
+      "chicago-131",
+      29,
+      57
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cit-1",
+   "type": "choice",
+   "q": "Someone says a woman had knives but they were taken away from her. What kind of officer is then asked for?",
+   "views": [
+    [
+     [
+      "chicago-345",
+      8,
+      24
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A crisis intervention (CIT) officer",
+    "A dog handler",
+    "A detective",
+    "A female officer"
+   ],
+   "wide": true
+  },
+  {
+   "id": "fire-1",
+   "type": "choice",
+   "q": "Officers at a car crash say they need the fire department. Why?",
+   "views": [
+    [
+     [
+      "chicago-321",
+      43,
+      59
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Someone is stuck in the car",
+    "The car is on fire",
+    "There is fuel on the road",
+    "A power line has come down"
+   ],
+   "wide": true
+  },
+  {
+   "id": "fire-2",
+   "type": "find_one",
+   "q": "Find officers at a crash saying they need the fire department to get someone out of a car.",
+   "views": [
+    [
+     [
+      "chicago-321",
+      43,
+      59
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "gun-back",
+   "type": "find_one",
+   "q": "Find an officer telling a man that his firearm will be given back to him unloaded.",
+   "views": [
+    [
+     [
+      "chicago-185",
+      9,
+      18
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "gun-seat",
+   "type": "choice",
+   "q": "An officer returns a man's firearm to him. Where does the officer say it will be left?",
+   "views": [
+    [
+     [
+      "chicago-185",
+      9,
+      18
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "On his seat",
+    "In the boot of his car",
+    "At the police station",
+    "On the roof of his car"
+   ],
+   "wide": true
+  },
+  {
+   "id": "magazine-1",
+   "type": "choice",
+   "q": "An officer reports finding a gun magazine at 1441 on Lawndale. Where were the shell casings?",
+   "views": [
+    [
+     [
+      "chicago-155",
+      20,
+      27
+     ]
+    ],
+    [
+     [
+      "chicago-184",
+      19,
+      26
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "At 1448 on Lawndale",
+    "At 1441 on Douglas",
+    "At 3511 on Douglas",
+    "At 1434 on Lawndale"
+   ],
+   "wide": true
+  },
+  {
+   "id": "magazine-2",
+   "type": "find_one",
+   "q": "Find an officer asking for a sergeant with tape to close off an area where a magazine and shell casings have been found.",
+   "views": [
+    [
+     [
+      "chicago-155",
+      12,
+      30
+     ]
+    ],
+    [
+     [
+      "chicago-184",
+      12,
+      29
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "traffic-1",
+   "type": "choice",
+   "q": "Officers ask for southbound traffic to be blocked at Lawndale and Douglas. Why?",
+   "views": [
+    [
+     [
+      "chicago-155",
+      39,
+      49
+     ]
+    ],
+    [
+     [
+      "chicago-184",
+      38,
+      46
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "So nobody drives over a magazine lying in the road",
+    "So an ambulance can park",
+    "Because a car has crashed",
+    "Because a crowd is in the road"
+   ],
+   "wide": true
+  },
+  {
+   "id": "move-1",
+   "type": "choice",
+   "q": "Officers parked on Douglas are told to move their cars. Why?",
+   "views": [
+    [
+     [
+      "chicago-182",
+      14,
+      32
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "To make room for an ambulance",
+    "To let a fire engine reach a burning house",
+    "To chase a suspect",
+    "To reopen the road to buses"
+   ],
+   "wide": true
+  },
+  {
+   "id": "dog-1",
+   "type": "find_one",
+   "q": "Find an officer reasoning that nobody can be hiding in a yard because the dog there would be barking.",
+   "views": [
+    [
+     [
+      "chicago-251",
+      40,
+      50
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "searched-for",
+   "clip": "chicago-241",
+   "type": "choice",
+   "q": "How is the man being searched for described over the radio?",
+   "options": [
+    "All in black, holding his side",
+    "In a white shirt, with a limp",
+    "In a red hoodie, carrying a bag",
+    "In shorts, with no shoes"
+   ],
+   "at": [
+    [
+     43,
+     58
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "yard-where",
+   "type": "choice",
+   "q": "Officers are searching for a man between Meade and which other street?",
+   "views": [
+    [
+     [
+      "chicago-241",
+      34,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "McVicker",
+    "Lawndale",
+    "Hermitage",
+    "Bennett"
+   ],
+   "wide": true
+  },
+  {
+   "id": "block-find",
+   "type": "find_one",
+   "q": "Find an officer asking for somebody to block off 7400 Bennett.",
+   "views": [
+    [
+     [
+      "chicago-26",
+      23,
+      27
+     ]
+    ],
+    [
+     [
+      "chicago-26",
+      38,
+      43
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "custody",
+   "type": "choice",
+   "q": "Unit 622 reports having one person in custody. Where?",
+   "views": [
+    [
+     [
+      "chicago-50",
+      34,
+      58
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "In the west alley of 82nd and Hermitage",
+    "In the south alley of West Division",
+    "At 74th and Bennett",
+    "At Lawndale and Douglas"
+   ],
+   "wide": true
+  },
+  {
+   "id": "tripped",
+   "type": "choice",
+   "q": "While a man is handcuffed on the ground, officers disagree about how he fell. What do they disagree about?",
+   "views": [
+    [
+     [
+      "chicago-50",
+      7,
+      22
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Whether he tripped or was pushed",
+    "Whether he jumped or fell",
+    "Whether he was hit by a car or a door",
+    "Whether he was running or walking"
+   ],
+   "wide": true
+  },
+  {
+   "id": "slammed-1",
+   "type": "find_one",
+   "q": "Find bystanders shouting that police slammed a man on the ground and put him in the back of a car.",
+   "views": [
+    [
+     [
+      "chicago-201",
+      13,
+      34
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "grab-gun",
+   "type": "choice",
+   "q": "An officer explains why he shot a man. What does he say the man did?",
+   "views": [
+    [
+     [
+      "chicago-127",
+      36,
+      58
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Grabbed the officer's gun",
+    "Drove at the officer",
+    "Swung a knife",
+    "Pointed a gun from a car"
+   ],
+   "wide": true
+  },
+  {
+   "id": "not-right",
+   "type": "choice",
+   "q": "Officers in the rain discuss an armed man who was stopped. Why was he not arrested?",
+   "views": [
+    [
+     [
+      "chicago-190",
+      0,
+      17
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "He had a concealed carry licence and wasn't the man they wanted",
+    "His gun turned out to be a toy",
+    "He was an off-duty officer",
+    "He ran away"
+   ],
+   "wide": true
+  },
+  {
+   "id": "in-hand",
+   "type": "choice",
+   "q": "A gun is taken from a man. Where does the officer say it was?",
+   "views": [
+    [
+     [
+      "chicago-191",
+      45,
+      54
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "In the man's hand",
+    "Under a car seat",
+    "In a bin",
+    "In the man's waistband"
+   ],
+   "clip": "chicago-191"
+  },
+  {
+   "id": "roof-1",
+   "type": "choice",
+   "q": "Officers in an alley search for a gun while a man has a seizure. Where do they say he threw it?",
+   "views": [
+    [
+     [
+      "chicago-66",
+      18,
+      51
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Onto a garage roof",
+    "Into a bin",
+    "Over a fence into a yard",
+    "Under a parked car"
+   ],
+   "wide": true
+  },
+  {
+   "id": "roof-2",
+   "type": "find_one",
+   "q": "Find an officer saying that a man threw a gun on top of a garage.",
+   "views": [
+    [
+     [
+      "chicago-66",
+      18,
+      51
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "casings",
+   "type": "choice",
+   "q": "Officers watch a motionless man by a door under wooden stairs. Why do they say they must keep watching him?",
+   "views": [
+    [
+     [
+      "chicago-295",
+      20,
+      34
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "He could have a second gun",
+    "He might run away",
+    "He might fall",
+    "He asked them to stay"
+   ],
+   "wide": true
+  },
+  {
+   "id": "taser-colour",
+   "type": "choice",
+   "q": "An officer watching a motionless man on the ground holds up a Taser. What colour is it?",
+   "views": [
+    [
+     [
+      "chicago-295",
+      15,
+      40
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Yellow",
+    "Black",
+    "Red",
+    "Blue"
+   ],
+   "clip": "chicago-295"
+  },
+  {
+   "id": "gate-1",
+   "type": "find_one",
+   "q": "Find an officer with a pistol in his hand pushing open a white picket gate in daylight.",
+   "views": [
+    [
+     [
+      "chicago-14",
+      26,
+      37
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "carport",
+   "type": "choice",
+   "q": "During a daytime search of back yards with Christmas decorations, what is parked under the carport?",
+   "views": [
+    [
+     [
+      "chicago-302",
+      37,
+      45
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A white van",
+    "A red pickup truck",
+    "A motorcycle",
+    "A boat"
+   ],
+   "wide": true
+  },
+  {
+   "id": "semi",
+   "type": "choice",
+   "q": "Officers stand by a crushed silver car at a crash. What large vehicle has stopped on the road behind them?",
+   "views": [
+    [
+     [
+      "chicago-321",
+      0,
+      50
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A semi truck",
+    "A school bus",
+    "A fire engine",
+    "A cement mixer"
+   ],
+   "wide": true
+  },
+  {
+   "id": "comply",
+   "type": "choice",
+   "q": "Officers struggle with a man at the back of a silver car and shout at him. What are they telling him to do?",
+   "views": [
+    [
+     [
+      "chicago-92",
+      0,
+      40
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Let go of a gun",
+    "Get out of the car",
+    "Show his hands",
+    "Lie on his back"
+   ],
+   "wide": true
+  },
+  {
+   "id": "bleed",
+   "type": "find_one",
+   "q": "Find an officer telling an injured man to sit down because someone is helping to stop his bleeding.",
+   "views": [
+    [
+     [
+      "chicago-351",
+      38,
+      58
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "same-radio",
+   "type": "choice",
+   "q": "The same radio messages about a magazine on Lawndale are heard in two of these recordings. Which two?",
+   "views": [
+    [
+     [
+      "chicago-155",
+      0,
+      57
+     ]
+    ],
+    [
+     [
+      "chicago-184",
+      6,
+      46
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "options": [
+    "Chicago-155 and chicago-184",
+    "Chicago-155 and chicago-201",
+    "Chicago-184 and chicago-321",
+    "Chicago-201 and chicago-321"
+   ],
+   "combine": true,
+   "all": true,
+   "in": "radio"
+  },
+  {
+   "id": "miranda",
+   "wide": true,
+   "type": "yes_no",
+   "q": "Does any officer read someone their rights, saying they have the right to remain silent?",
+   "value": "no",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "clip": "chicago-14"
+  },
+  {
+   "id": "s001",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer says a colleague's gun was fired right next to their ear. How do they say the ear is?",
+   "options": [
+    "Fine",
+    "Ringing",
+    "Sore",
+    "Blocked"
+   ],
+   "views": [
+    [
+     [
+      "chicago-269",
+      21,
+      30
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s002",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer calls the dispatcher to make one thing about a shooting clear. What?",
+   "options": [
+    "The other side fired first",
+    "None of the officers was hit",
+    "Only one officer fired",
+    "The gun has been found"
+   ],
+   "views": [
+    [
+     [
+      "chicago-139",
+      2,
+      9
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s003",
+   "wide": true,
+   "type": "choice",
+   "q": "Unit 1024 is asked if it's going to a traffic accident. Why does it say no?",
+   "options": [
+    "It's setting up a search perimeter",
+    "It's guarding some shell casings",
+    "It's taking someone to the station",
+    "It's waiting for a tow truck"
+   ],
+   "views": [
+    [
+     [
+      "chicago-158",
+      31,
+      43
+     ],
+     [
+      "chicago-176",
+      17,
+      21
+     ],
+     [
+      "chicago-187",
+      36,
+      42
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s004",
+   "wide": true,
+   "type": "choice",
+   "q": "A driver asks a colleague to go into a hospital and explain a situation. What does the driver tell the colleague next?",
+   "options": [
+    "To get back in the car",
+    "To take their hat off",
+    "To bring the handcuffs",
+    "To ask for the sergeant"
+   ],
+   "views": [
+    [
+     [
+      "chicago-220",
+      8,
+      19
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s005",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find someone asking units to look out for people arriving at a hospital, because a car that got away may have been hit.",
+   "views": [
+    [
+     [
+      "chicago-135",
+      55,
+      60
+     ],
+     [
+      "chicago-142",
+      42,
+      52
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s006",
+   "clip": "chicago-134",
+   "type": "yes_no",
+   "q": "Two officers in an alley talk about whether they were hit by gunfire. Was either of them?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-134",
+      23,
+      27
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s007",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find officers trying to work out which school the radio is talking about.",
+   "views": [
+    [
+     [
+      "chicago-190",
+      27,
+      50
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s008",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a man complaining that the officer helping him out of a police car is too aggressive.",
+   "views": [
+    [
+     [
+      "chicago-222",
+      8,
+      13
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s009",
+   "clip": "chicago-186",
+   "type": "yes_no",
+   "q": "A colleague twisted an ankle on the way out. Has a doctor looked at it?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s010",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer concluding that a man must still be nearby because he is a long way from home.",
+   "views": [
+    [
+     [
+      "chicago-277",
+      33,
+      38
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s012",
+   "wide": true,
+   "type": "choice",
+   "q": "Two cars being followed after shots near a shop get onto an expressway. At which street, according to the officers?",
+   "options": [
+    "Sacramento",
+    "California",
+    "Kedzie",
+    "Rockwell"
+   ],
+   "views": [
+    [
+     [
+      "chicago-103",
+      45,
+      53
+     ]
+    ],
+    [
+     [
+      "chicago-115",
+      41,
+      55
+     ]
+    ],
+    [
+     [
+      "chicago-102",
+      0,
+      23
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s013",
+   "wide": true,
+   "type": "choice",
+   "q": "Officers at a crash try to work out where the robbery before it took place. Which street name do they come up with?",
+   "options": [
+    "Morgan",
+    "Halsted",
+    "Racine",
+    "Ashland"
+   ],
+   "views": [
+    [
+     [
+      "chicago-321",
+      27,
+      43
+     ]
+    ],
+    [
+     [
+      "chicago-329",
+      35,
+      37
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s015",
+   "wide": true,
+   "type": "choice",
+   "q": "A unit reports a weapon on Avers, then corrects itself. Which street is the weapon really on?",
+   "options": [
+    "Lawndale",
+    "Division",
+    "Grand",
+    "Ridgeway"
+   ],
+   "views": [
+    [
+     [
+      "chicago-146",
+      30,
+      49
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s016",
+   "clip": "chicago-144",
+   "type": "choice",
+   "q": "A passer-by saw someone run south. What was the person wearing?",
+   "options": [
+    "A dark hoodie",
+    "A white T-shirt",
+    "A red jacket",
+    "A grey tracksuit"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s017",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer tells how a man chatted to them and then ran off. Why did the officer lose sight of him?",
+   "options": [
+    "The officer went back to the car",
+    "The officer was talking on the radio",
+    "The officer stopped to pick something up",
+    "The officer went round the other side of the block"
+   ],
+   "views": [
+    [
+     [
+      "chicago-171",
+      33,
+      42
+     ]
+    ],
+    [
+     [
+      "chicago-177",
+      0,
+      10
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s018",
+   "clip": "chicago-251",
+   "type": "yes_no",
+   "q": "Does the officer say that the man they saw had a backpack?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-251",
+      34,
+      37
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s019",
+   "in": "leave",
+   "type": "find_all",
+   "q": "Find every time someone is told to go indoors, move back or leave a place.",
+   "rule": "Instructions a few seconds apart count as one.",
+   "views": [
+    [
+     [
+      "chicago-88",
+      54,
+      60
+     ]
+    ],
+    [
+     [
+      "chicago-168",
+      0.6,
+      1.6
+     ]
+    ],
+    [
+     [
+      "chicago-201",
+      41,
+      46
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s020",
+   "clip": "chicago-345",
+   "type": "yes_no",
+   "q": "Someone asks over the radio for a specially trained officer. Does one get there?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s021",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find officers in a car telling a man that they've already answered his question.",
+   "views": [
+    [
+     [
+      "chicago-219",
+      38,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s022",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer telling someone between two houses to take their hands out of their pockets.",
+   "views": [
+    [
+     [
+      "chicago-244",
+      55.6,
+      58.1
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s023",
+   "wide": true,
+   "type": "choice",
+   "q": "Officers in a car mention a colleague who has twisted an ankle. Where do they say the colleague is?",
+   "options": [
+    "At the police station",
+    "At the hospital",
+    "At home",
+    "In another police car"
+   ],
+   "views": [
+    [
+     [
+      "chicago-186",
+      0,
+      10
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s025",
+   "in": "between",
+   "type": "find_all",
+   "q": "Find every time someone says that the man is between Meade and McVicker.",
+   "rule": "Both street names have to be said. From the first to the last word.",
+   "views": [
+    [
+     [
+      "chicago-241",
+      34,
+      40
+     ]
+    ],
+    [
+     [
+      "chicago-241",
+      58,
+      60
+     ]
+    ],
+    [
+     [
+      "chicago-280",
+      45,
+      49
+     ]
+    ],
+    [
+     [
+      "chicago-302",
+      44,
+      52
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s026",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer describes chasing a man in black clothes towards an alley. At what point did the officer lose sight of him?",
+   "options": [
+    "As he turned a corner",
+    "As he got over a fence",
+    "As he went between two houses",
+    "As he ran behind a van"
+   ],
+   "views": [
+    [
+     [
+      "chicago-309",
+      26,
+      39
+     ]
+    ],
+    [
+     [
+      "chicago-310",
+      35,
+      46
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s027",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer saying that they don't want to take the credit for a colleague's find.",
+   "views": [
+    [
+     [
+      "chicago-356",
+      40,
+      46
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s028",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer who has just shot at someone complaining about the desk work they expect to be given.",
+   "views": [
+    [
+     [
+      "chicago-7",
+      30,
+      42
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s029",
+   "clip": "chicago-126",
+   "type": "count",
+   "q": "How many people are officers still looking for by the end of this recording?",
+   "value": 1,
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s030",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer in a car asking for a short cut and being told they'd have to go round.",
+   "views": [
+    [
+     [
+      "chicago-289",
+      29,
+      34
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s031",
+   "clip": "chicago-257",
+   "type": "yes_no",
+   "q": "A dispatcher reports loud bangs at Chicago and Central. Were they gunshots?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s032",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer comparing a missing man's size to that of the person they are talking to.",
+   "views": [
+    [
+     [
+      "chicago-308",
+      46,
+      54
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s034",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer at a car crash admitting that they don't know the rules for this kind of situation.",
+   "views": [
+    [
+     [
+      "chicago-331",
+      35,
+      39
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s035",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer offering to move back so that the search area can be wider.",
+   "views": [
+    [
+     [
+      "chicago-282",
+      46,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s036",
+   "wide": true,
+   "type": "choice",
+   "q": "Someone who ran from a Mustang hasn't been found. Where was the person last known to be, going from the car?",
+   "options": [
+    "Half a block east and one block south",
+    "Half a block west and one block south",
+    "One block east and half a block north",
+    "One block west and half a block north"
+   ],
+   "views": [
+    [
+     [
+      "chicago-126",
+      33,
+      55
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s037",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer worrying about whether their camera was on when they fired.",
+   "views": [
+    [
+     [
+      "chicago-145",
+      33,
+      40
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s038",
+   "clip": "chicago-256",
+   "type": "yes_no",
+   "q": "An officer is asked when they last had eyes on the man being searched for. Have they seen him at all?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-256",
+      25,
+      32
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s039",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer in a car telling their colleague that the colleague hit them with the car.",
+   "views": [
+    [
+     [
+      "chicago-104",
+      43,
+      48
+     ],
+     [
+      "chicago-116",
+      45,
+      50
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s040",
+   "in": "tape",
+   "type": "find_all",
+   "q": "Find every time someone asks for crime scene tape or for an area to be taped off.",
+   "rule": "A unit answering that it's doing it doesn't count.",
+   "views": [
+    [
+     [
+      "chicago-155",
+      12,
+      18
+     ],
+     [
+      "chicago-184",
+      12,
+      17
+     ]
+    ],
+    [
+     [
+      "chicago-155",
+      20,
+      29
+     ],
+     [
+      "chicago-184",
+      19,
+      28
+     ]
+    ],
+    [
+     [
+      "chicago-269",
+      34,
+      48
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s041",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer in a front garden asks if anyone has picked something up. What?",
+   "options": [
+    "A baton",
+    "A radio",
+    "A flashlight",
+    "A set of keys"
+   ],
+   "views": [
+    [
+     [
+      "chicago-5",
+      52,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s042",
+   "clip": "chicago-347",
+   "type": "choice",
+   "q": "A unit is asked how things are going at Whitworth. What is it dealing with there?",
+   "options": [
+    "A burglary",
+    "A car crash",
+    "A noise complaint",
+    "A missing person"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s044",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer telling someone to put a question to a resident for them because of the language.",
+   "views": [
+    [
+     [
+      "chicago-305",
+      47,
+      56
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s045",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find someone on the radio asking units on Merrill if they are still looking for one more person.",
+   "views": [
+    [
+     [
+      "chicago-8",
+      36,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s046",
+   "wide": true,
+   "type": "choice",
+   "q": "Two cars being followed after shots near a shop get onto an expressway. What does an officer say about them then?",
+   "options": [
+    "Only the Jeep is still being followed closely",
+    "Both of them have been lost",
+    "One of them has crashed into a wall",
+    "They have gone in opposite directions"
+   ],
+   "views": [
+    [
+     [
+      "chicago-103",
+      50,
+      55
+     ]
+    ],
+    [
+     [
+      "chicago-115",
+      41,
+      55
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s047",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer telling a colleague to take a deep breath before they take hold of a man.",
+   "views": [
+    [
+     [
+      "chicago-208",
+      5,
+      12.4
+     ]
+    ],
+    [
+     [
+      "chicago-234",
+      47,
+      54
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s048",
+   "in": "refuse",
+   "type": "find_all",
+   "q": "Find every time a unit on the radio is asked to do something and answers that it won't, or not yet.",
+   "rule": "From the start of the request to the end of the answer.",
+   "views": [
+    [
+     [
+      "chicago-157",
+      31,
+      40
+     ]
+    ],
+    [
+     [
+      "chicago-158",
+      31,
+      43
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s049",
+   "wide": true,
+   "type": "choice",
+   "q": "Two cars are followed after a shooting by a GameStop. One is a red Jeep. What is the other?",
+   "options": [
+    "A white Chrysler",
+    "A white Dodge",
+    "A black Chrysler",
+    "A black Dodge"
+   ],
+   "views": [
+    [
+     [
+      "chicago-98",
+      0,
+      10
+     ],
+     [
+      "chicago-110",
+      0,
+      18
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s050",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer telling a colleague again and again not to rub their eye.",
+   "views": [
+    [
+     [
+      "chicago-231",
+      11,
+      28
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s051",
+   "clip": "chicago-191",
+   "type": "yes_no",
+   "q": "Officers talk about whether to unload a gun that was taken out of a man's hand. Is there a bullet in it?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s052",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer explains how police learned that a man had just hit somebody. How did they?",
+   "options": [
+    "The victim told them in the street",
+    "A shopkeeper called them",
+    "They saw it from their car",
+    "A passing driver flagged them down"
+   ],
+   "views": [
+    [
+     [
+      "chicago-57",
+      46,
+      55
+     ]
+    ],
+    [
+     [
+      "chicago-71",
+      49,
+      57
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s053",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer who has just arrived asking whether anyone is going through the yards yet.",
+   "views": [
+    [
+     [
+      "chicago-189",
+      18,
+      34
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s054",
+   "clip": "chicago-215",
+   "type": "yes_no",
+   "q": "A dispatcher greets a unit on a holiday and gives it its next call. Does it turn out that help was needed there?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s056",
+   "clip": "chicago-241",
+   "type": "choice",
+   "q": "The man being searched for was holding his side as he ran. What did he have there?",
+   "options": [
+    "A gun",
+    "A phone",
+    "A bag of money",
+    "A wound"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s057",
+   "wide": true,
+   "type": "choice",
+   "q": "Officers think a jacket on a car seat is the Lakers jacket they are looking for. Which team does the man say it is?",
+   "options": [
+    "The Nuggets",
+    "The Kings",
+    "The Jazz",
+    "The Suns"
+   ],
+   "views": [
+    [
+     [
+      "chicago-183",
+      25,
+      37
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s058",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer guessing that the person they're looking for may be staying at someone's place by now.",
+   "views": [
+    [
+     [
+      "chicago-256",
+      4,
+      9
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s059",
+   "wide": true,
+   "type": "choice",
+   "q": "A unit is asked to take over from car 1432. What is it told will happen after that?",
+   "options": [
+    "A late car will take over from it",
+    "It will be sent to the hospital",
+    "It will go back to Meade to help search",
+    "It will get the next accident call"
+   ],
+   "views": [
+    [
+     [
+      "chicago-256",
+      42,
+      54
+     ],
+     [
+      "chicago-287",
+      37,
+      47.5
+     ],
+     [
+      "chicago-316",
+      31,
+      43
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s061",
+   "wide": true,
+   "type": "choice",
+   "q": "A unit is asked to bring the people from a stopped car to another corner. What else is it told to do?",
+   "options": [
+    "Keep someone with the car",
+    "Keep the people apart",
+    "Keep its lights on",
+    "Keep off the radio"
+   ],
+   "views": [
+    [
+     [
+      "chicago-160",
+      8,
+      44
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s062",
+   "wide": true,
+   "type": "choice",
+   "q": "Units are told not to come to a scene at night because only two things are still needed. What are they?",
+   "options": [
+    "A sergeant and an ambulance",
+    "A sergeant and some tape",
+    "An ambulance and some gloves",
+    "Some tape and some gloves"
+   ],
+   "views": [
+    [
+     [
+      "chicago-35",
+      45,
+      52
+     ],
+     [
+      "chicago-41",
+      41,
+      45
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s063",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer asks for units to be told not to come up from the south of a crash. What's the reason?",
+   "options": [
+    "They won't be able to get through",
+    "They'd drive over evidence",
+    "The ambulance needs that road",
+    "A helicopter has to land there"
+   ],
+   "views": [
+    [
+     [
+      "chicago-334",
+      28,
+      44
+     ],
+     [
+      "chicago-326",
+      30,
+      48
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s065",
+   "wide": true,
+   "type": "choice",
+   "q": "A passer-by tells police that someone ran south. On which street?",
+   "options": [
+    "Lawndale",
+    "Ridgeway",
+    "Avers",
+    "Hamlin"
+   ],
+   "views": [
+    [
+     [
+      "chicago-144",
+      10,
+      24
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s066",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find someone in a car being warned not to say anything bad because a camera is on.",
+   "views": [
+    [
+     [
+      "chicago-288",
+      54,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s067",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer asks again whether the police helicopter is coming. What is the answer?",
+   "options": [
+    "Not until later in the day",
+    "Not while it's raining",
+    "Not without a supervisor's approval",
+    "Not unless there are more shots"
+   ],
+   "views": [
+    [
+     [
+      "chicago-162",
+      30,
+      37
+     ]
+    ],
+    [
+     [
+      "chicago-180",
+      3,
+      14
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s069",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find a dispatcher telling units at the corners of a search area to stay where they are until they're told otherwise.",
+   "views": [
+    [
+     [
+      "chicago-156",
+      39,
+      50
+     ],
+     [
+      "chicago-174",
+      21,
+      28
+     ],
+     [
+      "chicago-185",
+      40,
+      49
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s071",
+   "clip": "chicago-186",
+   "type": "choice",
+   "q": "How many cars were in the traffic accident at Madison and Springfield?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s072",
+   "clip": "chicago-193",
+   "type": "yes_no",
+   "q": "An officer says that a man shot at them. Was their body camera on when it happened, going by what they say?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-193",
+      53,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s073",
+   "clip": "chicago-146",
+   "type": "choice",
+   "q": "Unit 2532 reports a weapon on the radio. What kind is it?",
+   "options": [
+    "A pistol",
+    "A revolver",
+    "A shotgun",
+    "A rifle"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s074",
+   "clip": "chicago-155",
+   "type": "count",
+   "q": "How many times does anyone in this recording ask for an ambulance?",
+   "value": 0,
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s075",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find someone saying on the radio when a closed train line can be reopened.",
+   "views": [
+    [
+     [
+      "chicago-257",
+      0,
+      13
+     ],
+     [
+      "chicago-288",
+      0,
+      8
+     ]
+    ],
+    [
+     [
+      "chicago-316",
+      51,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s077",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer in a car says the search area could be made smaller once a colleague has done something. What?",
+   "options": [
+    "Got their breath back",
+    "Got hold of a map",
+    "Got to the next street",
+    "Got out of the car"
+   ],
+   "views": [
+    [
+     [
+      "chicago-280",
+      2,
+      7
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s078",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer saying, as they walk about at night, that a man driving off nearly ran them over.",
+   "views": [
+    [
+     [
+      "chicago-122",
+      33,
+      40
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s079",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer asking a colleague what colour a man's hat was.",
+   "views": [
+    [
+     [
+      "chicago-170",
+      18,
+      22
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s080",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer advising a colleague not to move their car until somebody else has been asked.",
+   "views": [
+    [
+     [
+      "chicago-347",
+      31,
+      45
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s081",
+   "clip": "chicago-155",
+   "type": "count",
+   "q": "On how many different house numbers on Lawndale are pieces of evidence reported in this recording?",
+   "value": 2,
+   "rule": "Give a whole number. A whole block isn't a house number.",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s082",
+   "in": "aid",
+   "type": "find_all",
+   "q": "Find every time an officer at the scene asks for an ambulance.",
+   "rule": "Saying that an ambulance is already coming doesn't count.",
+   "views": [
+    [
+     [
+      "chicago-28",
+      3,
+      7
+     ]
+    ],
+    [
+     [
+      "chicago-28",
+      27,
+      28.5
+     ]
+    ],
+    [
+     [
+      "chicago-28",
+      54,
+      60
+     ]
+    ],
+    [
+     [
+      "chicago-33",
+      1,
+      5
+     ]
+    ],
+    [
+     [
+      "chicago-41",
+      43,
+      45
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s083",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer noticing the wheelchair they need as they drive up to a hospital.",
+   "views": [
+    [
+     [
+      "chicago-221",
+      30,
+      34
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s086",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer saying that they have no shears with them.",
+   "views": [
+    [
+     [
+      "chicago-45",
+      10,
+      20
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s087",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer describes a man who talked to them and then ran. What does the officer say about his face?",
+   "options": [
+    "They didn't recognise it",
+    "They recognised it",
+    "They didn't get to see it",
+    "They only saw half of it"
+   ],
+   "views": [
+    [
+     [
+      "chicago-174",
+      54,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s088",
+   "in": "direction",
+   "type": "find_all",
+   "q": "Find every time someone says which way a man ran.",
+   "rule": "A compass direction has to be said. The same radio message on two cameras is one event.",
+   "views": [
+    [
+     [
+      "chicago-246",
+      18,
+      29
+     ]
+    ],
+    [
+     [
+      "chicago-161",
+      25,
+      33
+     ],
+     [
+      "chicago-190",
+      27,
+      35
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s089",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer insisting that a gun magazine on the ground isn't theirs.",
+   "views": [
+    [
+     [
+      "chicago-154",
+      41,
+      51
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s091",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer is told on the radio to hang on for a moment. What does the dispatcher want to find out first?",
+   "options": [
+    "Whether a unit at an open door has someone with them",
+    "Whether a unit at a crash needs a tow truck",
+    "Whether a unit at the school has seen anyone",
+    "Whether a unit at the train line has been relieved"
+   ],
+   "views": [
+    [
+     [
+      "chicago-253",
+      43,
+      51
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s093",
+   "clip": "chicago-116",
+   "type": "yes_no",
+   "q": "A dispatcher asks if anybody has been shot. Is the answer that somebody was?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-116",
+      8,
+      16
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s095",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer reasoning that a man can't have got far because of his size.",
+   "views": [
+    [
+     [
+      "chicago-248",
+      2,
+      8
+     ]
+    ],
+    [
+     [
+      "chicago-252",
+      29,
+      33
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s096",
+   "clip": "chicago-241",
+   "type": "count",
+   "q": "How many times is a car's number plate read out in this recording?",
+   "value": 0,
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s097",
+   "wide": true,
+   "type": "choice",
+   "q": "Unit 642 has just found a car to use. What does it tell the dispatcher about it?",
+   "options": [
+    "It's low on fuel",
+    "It has a flat tyre",
+    "Its radio isn't working",
+    "It has no computer"
+   ],
+   "views": [
+    [
+     [
+      "chicago-59",
+      13,
+      18.5
+     ],
+     [
+      "chicago-73",
+      16,
+      21
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s098",
+   "wide": true,
+   "type": "choice",
+   "q": "An officer at a house asks if there's a ladder. Where can one be seen in the next few seconds?",
+   "options": [
+    "Lying beside a wall",
+    "Leaning on a garage",
+    "Lying on a lawn",
+    "Hanging on a fence"
+   ],
+   "views": [
+    [
+     [
+      "chicago-67",
+      34,
+      43
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s099",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer asking if anyone has a sharper knife.",
+   "views": [
+    [
+     [
+      "chicago-30",
+      13,
+      17
+     ],
+     [
+      "chicago-34",
+      16,
+      24
+     ],
+     [
+      "chicago-40",
+      16,
+      23
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s100",
+   "wide": true,
+   "type": "choice",
+   "q": "Officers rule out a man with a backpack who isn't the person they want. Which street had he come from?",
+   "options": [
+    "Austin",
+    "Moody",
+    "Central",
+    "Laramie"
+   ],
+   "views": [
+    [
+     [
+      "chicago-252",
+      2,
+      24
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s102",
+   "clip": "chicago-225",
+   "type": "yes_no",
+   "q": "An officer tells people to come out of a bus stop. Do they come out before the recording ends?",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "chicago-225",
+      35,
+      60
+     ]
+    ]
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ]
+  },
+  {
+   "id": "s104",
+   "clip": "chicago-5",
+   "type": "yes_no",
+   "q": "An officer asks if anyone has picked something up. Do they get it back?",
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s105",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find an officer asking on the radio if anyone nearby has gloves or a box to put guns in.",
+   "views": [
+    [
+     [
+      "chicago-358",
+      5,
+      20
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s108",
+   "clip": "chicago-283",
+   "type": "choice",
+   "q": "Why does the driver ask whether the colleague has a Taser?",
+   "options": [
+    "The driver's own isn't charged",
+    "The driver left theirs behind",
+    "A supervisor has asked for one",
+    "The man they want has a knife"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s111",
+   "in": "okay",
+   "type": "find_all",
+   "q": "Find every time an officer asks if a colleague is hurt or all right.",
+   "rule": "From the first to the last word. Questions a few seconds apart count as one.",
+   "views": [
+    [
+     [
+      "chicago-116",
+      32,
+      35
+     ]
+    ],
+    [
+     [
+      "chicago-134",
+      4,
+      8.5
+     ]
+    ],
+    [
+     [
+      "chicago-134",
+      44.6,
+      49
+     ]
+    ],
+    [
+     [
+      "chicago-157",
+      3,
+      5
+     ]
+    ],
+    [
+     [
+      "chicago-193",
+      34,
+      45
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s112",
+   "wide": true,
+   "type": "choice",
+   "q": "A man in the back of a police car says he didn't spit on anybody. Where do the officers in front say they heard that he did?",
+   "options": [
+    "From other officers at the scene",
+    "From the dispatcher",
+    "From the ambulance crew",
+    "From a sergeant"
+   ],
+   "views": [
+    [
+     [
+      "chicago-214",
+      14,
+      24
+     ]
+    ],
+    [
+     [
+      "chicago-214",
+      40,
+      49
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "s113",
+   "wide": true,
+   "type": "find_one",
+   "q": "Find someone who is asked on the radio to make a phone call and says they'll do it once things have settled.",
+   "views": [
+    [
+     [
+      "chicago-157",
+      31,
+      40
+     ],
+     [
+      "chicago-186",
+      31,
+      39
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ]
+  },
+  {
+   "id": "s117",
+   "clip": "chicago-158",
+   "type": "yes_no",
+   "q": "An officer checks a colleague's gun. Has it been fired, according to the colleague?",
+   "value": "no",
+   "views": [
+    [
+     [
+      "chicago-158",
+      0,
+      5
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "watched"
+  },
+  {
+   "id": "s119",
+   "wide": true,
+   "type": "choice",
+   "q": "Over the radio, someone asks if an officer who fired was shot at too. What is the first answer?",
+   "options": [
+    "They don't know",
+    "Yes",
+    "No",
+    "Only after the officer fired"
+   ],
+   "views": [
+    [
+     [
+      "chicago-157",
+      16,
+      24
+     ],
+     [
+      "chicago-186",
+      15,
+      20
+     ]
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  }
+ ]
+}

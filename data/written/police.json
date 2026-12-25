@@ -1,0 +1,1788 @@
+{
+ "clips": [
+  {
+   "id": "police-airport",
+   "file": "police/airport_arrest.mp4",
+   "category": "body_worn",
+   "licence": "Unknown: US police footage, source not known"
+  },
+  {
+   "id": "police-house",
+   "file": "police/bc1.mp4",
+   "category": "body_worn",
+   "licence": "Unknown: US police footage, source not known"
+  },
+  {
+   "id": "police-chase",
+   "file": "police/bc2.mp4",
+   "category": "body_worn",
+   "licence": "Unknown: US police footage, source not known"
+  }
+ ],
+ "questions": [
+  {
+   "id": "air-01",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the airport security worker in a royal blue shirt and blue disposable gloves pointing officers towards a witness, near the C and D Gates sign.",
+   "at": [
+    [
+     27,
+     32
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-02",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the man in a dark grey polo shirt with a black backpack pulling a black roller suitcase along the concourse while he tells an officer about an assault.",
+   "at": [
+    [
+     27,
+     65
+    ]
+   ],
+   "needs": [
+    "image",
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-03",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "A man with a black roller suitcase tells an officer about an assault. What does he say the younger woman hit the older woman's face with?",
+   "options": [
+    "A phone",
+    "A suitcase",
+    "A drink bottle",
+    "A handbag"
+   ],
+   "at": [
+    [
+     31,
+     58.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-04",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "A man with a black roller suitcase tells an officer about an assault. What does he say the younger woman did to a second person?",
+   "options": [
+    "Spat in their face",
+    "Pulled their hair",
+    "Took their bag",
+    "Pushed them over"
+   ],
+   "at": [
+    [
+     31,
+     58.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-05",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the witness in a white cowboy hat standing with a red-haired woman in a tan hoodie and black cap.",
+   "at": [
+    [
+     65.1,
+     244
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-06",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when a witness plays her phone video from the start so that an officer's body camera can record the screen.",
+   "at": [
+    [
+     174,
+     207.5
+    ]
+   ],
+   "needs": [
+    "motion",
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-07",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the elderly woman in a blue and white striped shirt holding a white tissue to her cheek, beside a woman in a blue surgical mask.",
+   "at": [
+    [
+     67,
+     108
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-08",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the blonde woman in a grey hoodie holding a white drink cup, who points out which way the suspect went.",
+   "at": [
+    [
+     246.8,
+     254
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-09",
+   "clip": "police-airport",
+   "type": "read_text",
+   "q": "A blonde woman in a grey hoodie points out which way the suspect went. What is printed on the front of her hoodie?",
+   "value": "California Football",
+   "at": [
+    [
+     246.8,
+     254
+    ]
+   ],
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Give the text exactly as shown."
+  },
+  {
+   "id": "air-10",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when an officer goes into a shop where goods have been knocked onto the aisle floor.",
+   "at": [
+    [
+     254.6,
+     277.5
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-11",
+   "clip": "police-airport",
+   "type": "read_text",
+   "q": "An officer goes into a shop where goods have been knocked onto the floor. What is the shop's name on the sign above it?",
+   "value": "Air Essentials",
+   "at": [
+    [
+     254.6,
+     282.8
+    ]
+   ],
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Give the text exactly as shown."
+  },
+  {
+   "id": "air-12",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "An officer goes into a shop where goods have been knocked onto the floor. What does a shop worker in a light blue shirt show them on her phone?",
+   "options": [
+    "A picture of the suspect",
+    "A receipt",
+    "A map of the airport",
+    "A text message from her manager"
+   ],
+   "at": [
+    [
+     254.6,
+     282.8
+    ]
+   ],
+   "needs": [
+    "image",
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-13",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when an officer walks up to a woman in a blue denim jacket and glasses, who is sitting at a gate looking at her phone, and orders her to stand up.",
+   "at": [
+    [
+     0,
+     3.4
+    ],
+    [
+     306.5,
+     322
+    ]
+   ],
+   "needs": [
+    "motion",
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-14",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when officers roll a woman onto her stomach on the carpet at a gate and handcuff her behind her back.",
+   "at": [
+    [
+     366,
+     385.5
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-15",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "A handcuffed woman sitting at a gate is asked how she got into the airport. What does she say?",
+   "options": [
+    "She magically appeared there",
+    "A friend let her in",
+    "She came in with her family",
+    "She walked in through the car park"
+   ],
+   "at": [
+    [
+     465,
+     480
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-16",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find a corporal with glasses standing beside a seated, handcuffed woman with a yellow Taser drawn in his right hand.",
+   "at": [
+    [
+     440,
+     453.3
+    ],
+    [
+     476.4,
+     482.5
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-17",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when officers put a handcuffed woman into a black wheeled restraint chair and strap her in.",
+   "at": [
+    [
+     509,
+     600
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-18",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find the airport worker in a yellow high-visibility vest watching officers strap a woman into a restraint chair.",
+   "at": [
+    [
+     584.5,
+     595
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-19",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "A corporal wheels a woman in a restraint chair towards a gate door and announces a second count of disorderly conduct. What did she do just before?",
+   "options": [
+    "She spat",
+    "She kicked an officer",
+    "She knocked over a sign",
+    "She slipped off the chair"
+   ],
+   "at": [
+    [
+     605,
+     613
+    ]
+   ],
+   "needs": [
+    "motion",
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-20",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when officers and a woman in a restraint chair are inside a stainless steel lift.",
+   "at": [
+    [
+     638.5,
+     664
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-21",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when a woman is lowered onto the ground outdoors beside a white police SUV and an officer bends down to pick up her glasses.",
+   "at": [
+    [
+     695,
+     728.8
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-22",
+   "clip": "police-airport",
+   "type": "count",
+   "q": "While she is on the ground outdoors, how many dollars does the arrested woman say her glasses cost?",
+   "value": 400,
+   "at": [],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "complete": "source"
+  },
+  {
+   "id": "air-23",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when officers put a woman's glasses back on her face as she sits in the back of a police SUV.",
+   "at": [
+    [
+     778,
+     791.8
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-24",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when an officer in the driver's seat realises that the woman in the back has slipped out of her handcuffs, and pulls her out of the vehicle.",
+   "at": [
+    [
+     808,
+     862.5
+    ]
+   ],
+   "needs": [
+    "motion",
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-25",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "After the arrested woman slips out of her handcuffs, what do officers fetch from the SUV and put on her before shutting the rear door?",
+   "options": [
+    "A strap round her legs",
+    "A spit hood",
+    "A second jacket",
+    "A helmet"
+   ],
+   "at": [
+    [
+     827.5,
+     888
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-26",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find when a woman standing beside a police SUV in an indoor vehicle bay is photographed with a phone.",
+   "at": [
+    [
+     915,
+     935
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "air-27",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "At the end, the narrator lists the charges. Which of these is one of them?",
+   "options": [
+    "Vandalism",
+    "Theft",
+    "Trespassing",
+    "Possessing a weapon"
+   ],
+   "at": [
+    [
+     948,
+     960.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "air-28",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "Which happens first?",
+   "options": [
+    "A witness is handed an officer's business card",
+    "An officer looks round a shop with goods on the floor",
+    "A woman is handcuffed on the carpet at a gate",
+    "A woman is strapped into a restraint chair"
+   ],
+   "at": [
+    [
+     230,
+     240
+    ],
+    [
+     254.6,
+     277.5
+    ],
+    [
+     366,
+     385.5
+    ],
+    [
+     509,
+     600
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true
+  },
+  {
+   "id": "hou-01",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find when an officer tightens a black tourniquet on a wounded colleague.",
+   "at": [
+    [
+     132,
+     158
+    ],
+    [
+     308.5,
+     342.5
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "hou-02",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find the woman in a purple top and trousers sitting on a living room floor with her hands raised as officers come in.",
+   "at": [
+    [
+     15,
+     28.5
+    ],
+    [
+     185,
+     193.5
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "hou-03",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find when an officer confronts a person in a black skull-pattern hoodie and black gloves by a kitchen doorway, just before gunfire.",
+   "at": [
+    [
+     23,
+     26.5
+    ],
+    [
+     190.5,
+     197.5
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "hou-04",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find when an officer handcuffs a person in a black skull-pattern hoodie on a kitchen floor.",
+   "at": [
+    [
+     235,
+     256.5
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "hou-05",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find when a person in a bright red T-shirt gives up, lying face down on a driveway beside a grey Dodge Durango.",
+   "at": [
+    [
+     422,
+     463
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "hou-06",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "Where does the wounded officer say he was shot?",
+   "options": [
+    "In his right leg",
+    "In his left leg",
+    "In his right arm",
+    "In his shoulder"
+   ],
+   "at": [
+    [
+     80,
+     106
+    ],
+    [
+     252,
+     276
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-07",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "The suspect in the black hoodie is searched beside a wooden chest. What does he say he has on him?",
+   "options": [
+    "A knife",
+    "A gun",
+    "A phone",
+    "Some keys"
+   ],
+   "at": [
+    [
+     345,
+     365.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-08",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "The suspect in the black hoodie is questioned beside a wooden chest. How many people does he say were involved?",
+   "options": [
+    "Two",
+    "One",
+    "Three",
+    "Four"
+   ],
+   "at": [
+    [
+     345,
+     365.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-09",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "What does a grey-haired officer shout at a red fire truck as it arrives?",
+   "options": [
+    "To clear the road",
+    "To turn off its siren",
+    "To bring a ladder",
+    "To follow a police car"
+   ],
+   "at": [
+    [
+     465,
+     476.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-10",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "While officers are in the smoky house after the shooting, what household sound goes on in the background?",
+   "options": [
+    "An alarm beeping",
+    "A dog barking",
+    "A television",
+    "A telephone ringing"
+   ],
+   "at": [
+    [
+     86,
+     115
+    ],
+    [
+     258,
+     276
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-11",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "What folded item is lying on the wooden floor beside the wounded officer at the front door?",
+   "options": [
+    "A baby stroller",
+    "A wheelchair",
+    "An ironing board",
+    "A stepladder"
+   ],
+   "at": [
+    [
+     28,
+     162.8
+    ],
+    [
+     258,
+     342.1
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-12",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "Before the handcuffed suspect is moved, an officer looks at a white kitchen island. What is on the corner of it?",
+   "options": [
+    "A handgun",
+    "A kitchen knife",
+    "A police radio",
+    "A set of keys"
+   ],
+   "at": [
+    [
+     288,
+     308
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-13",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "What is lying on the kitchen floor beside the suspect in the skull-pattern hoodie as he is handcuffed?",
+   "options": [
+    "A black backpack",
+    "A red toolbox",
+    "A white plastic bag",
+    "A brown handbag"
+   ],
+   "at": [
+    [
+     215,
+     256
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-14",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "What do officers find on the ankles of the suspect in the red T-shirt?",
+   "options": [
+    "Electronic monitors",
+    "Hidden knives",
+    "Bandages",
+    "Handcuffs"
+   ],
+   "at": [
+    [
+     477,
+     506
+    ]
+   ],
+   "needs": [
+    "image",
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-15",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "After the suspect in the red T-shirt is searched, where do officers put him?",
+   "options": [
+    "In the back of a police SUV",
+    "In an ambulance",
+    "In a police van",
+    "Inside the house"
+   ],
+   "at": [
+    [
+     507,
+     542.6
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ]
+  },
+  {
+   "id": "hou-16",
+   "clip": "police-house",
+   "type": "read_text",
+   "q": "What five-digit unit number is on the police SUV that the suspect in the red T-shirt is put into?",
+   "value": "49624",
+   "at": [
+    [
+     507,
+     542.6
+    ]
+   ],
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Give the text exactly as shown."
+  },
+  {
+   "id": "hou-17",
+   "clip": "police-house",
+   "type": "yes_no",
+   "q": "Is the suspect in the black hoodie handcuffed before the tourniquet is put on the wounded officer?",
+   "value": "yes",
+   "at": [
+    [
+     235,
+     256.5
+    ],
+    [
+     308.5,
+     342.5
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ]
+  },
+  {
+   "id": "hou-18",
+   "clip": "police-house",
+   "type": "count",
+   "q": "How many different body cameras does this video use, going by the device numbers shown on screen?",
+   "value": 3,
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "source"
+  },
+  {
+   "id": "hou-19",
+   "clip": "police-house",
+   "type": "count",
+   "q": "How many different suspects are handcuffed in this video?",
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "source"
+  },
+  {
+   "id": "cha-01",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find the dark green Subaru estate car with bright blue wheels parked at a petrol pump.",
+   "at": [
+    [
+     3.8,
+     26
+    ],
+    [
+     32,
+     57.5
+    ],
+    [
+     65.8,
+     74.8
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-02",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find when a driver in a white vest, sitting in a car, can be seen holding a black handgun near his right leg.",
+   "at": [
+    [
+     57.5,
+     65.8
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-03",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find when a man in a white vest and black shorts gets out of the driver's door and runs away.",
+   "at": [
+    [
+     68,
+     75.8
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-04",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find the officer in a tan uniform shirt with a yellow SHERIFF patch on the back.",
+   "at": [
+    [
+     65.8,
+     87.5
+    ]
+   ],
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-05",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find the light blue and white pickup truck with a covered bed, parked at a block of flats.",
+   "at": [
+    [
+     108.5,
+     123.5
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-06",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find when a police SUV pulls into a car park to give officers cover while a person lies on the ground.",
+   "at": [
+    [
+     176.5,
+     191
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-07",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find a person bending down beside a red petrol can and the open rear door of a grey car.",
+   "at": [
+    [
+     26,
+     28.5
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-08",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find the white box truck and dark grey Dodge Charger in the outer lane of a petrol station.",
+   "at": [
+    [
+     8.5,
+     65.8
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-09",
+   "clip": "police-chase",
+   "type": "choice",
+   "q": "What does the driver at the pump say when an officer asks him to turn the car off?",
+   "options": [
+    "No",
+    "I can't find the key",
+    "It is off",
+    "Give me a minute"
+   ],
+   "at": [
+    [
+     31,
+     34.5
+    ],
+    [
+     44.5,
+     57.5
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "cha-10",
+   "clip": "police-chase",
+   "type": "choice",
+   "q": "What does the man shout as he runs along the pavement from the officers?",
+   "options": [
+    "That he has a gun in his hand",
+    "That he has done nothing wrong",
+    "That he needs a doctor",
+    "That they have the wrong person"
+   ],
+   "at": [
+    [
+     81.5,
+     88
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "cha-11",
+   "clip": "police-chase",
+   "type": "choice",
+   "q": "What does the man keep asking for while he is handcuffed at the end?",
+   "options": [
+    "Forgiveness",
+    "Water",
+    "A lawyer",
+    "His phone"
+   ],
+   "at": [
+    [
+     197,
+     223
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "cha-12",
+   "clip": "police-chase",
+   "type": "read_text",
+   "q": "What four-digit unit number is on the rear side panel of the police SUV that pulls into the car park for cover?",
+   "value": "7105",
+   "at": [
+    [
+     176.5,
+     191
+    ]
+   ],
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Give the text exactly as shown."
+  },
+  {
+   "id": "cha-13",
+   "clip": "police-chase",
+   "type": "yes_no",
+   "q": "Does the fleeing man fire his gun before the officers use their Tasers?",
+   "value": "no",
+   "at": [
+    [
+     70.5,
+     78.8
+    ],
+    [
+     95,
+     107.5
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "motion",
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "complete": "source"
+  },
+  {
+   "id": "cha-14",
+   "clip": "police-chase",
+   "type": "count",
+   "q": "How many different body camera serial numbers are shown at the top right during this video?",
+   "value": 4,
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "source"
+  },
+  {
+   "id": "cha-15",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find when a man lying on the ground shouts that he can't move after officers order him to crawl.",
+   "at": [
+    [
+     144.8,
+     165
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-16",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find an officer aiming a pistol from beside the front bumper of a light blue and white pickup truck.",
+   "at": [
+    [
+     113.1,
+     121
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "wide": true
+  },
+  {
+   "id": "cha-17",
+   "clip": "police-chase",
+   "type": "choice",
+   "q": "As the man is handcuffed, what tattoo can be seen on his inner left forearm?",
+   "options": [
+    "A smiley face",
+    "A skull",
+    "A cross",
+    "An eagle"
+   ],
+   "at": [
+    [
+     198,
+     223
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "id": "cha-18",
+   "clip": "police-chase",
+   "type": "choice",
+   "q": "Which happens first?",
+   "options": [
+    "Tasers are fired at a petrol station",
+    "A man runs along a pavement",
+    "A police SUV pulls in to give cover",
+    "A man is handcuffed on the ground"
+   ],
+   "at": [
+    [
+     70.5,
+     78.8
+    ],
+    [
+     78.8,
+     112.5
+    ],
+    [
+     176.5,
+     191
+    ],
+    [
+     200,
+     223
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true
+  },
+  {
+   "id": "more-hydrant",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find the yellow fire hydrant beside officers who are pointing their guns across a road.",
+   "at": [
+    [
+     129,
+     180
+    ]
+   ],
+   "rule": "While the hydrant can be seen; any part of it will do.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-wake",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find officers trying to wake a driver who is asleep at the wheel at a petrol station.",
+   "at": [
+    [
+     9,
+     26.5
+    ],
+    [
+     36.5,
+     45
+    ]
+   ],
+   "rule": "Any part of their attempts will do.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-suv-arrives",
+   "clip": "police-chase",
+   "type": "find_one",
+   "q": "Find when a black and white police car drives past a yellow fire hydrant.",
+   "at": [
+    [
+     177.8,
+     180.5
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-dog",
+   "clip": "police-chase",
+   "type": "yes_no",
+   "q": "Is a police dog seen at any point?",
+   "value": "no",
+   "rule": "It must be seen, not just mentioned.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted",
+   "complete": "watched"
+  },
+  {
+   "id": "more-beside-door",
+   "clip": "police-house",
+   "type": "choice",
+   "q": "What is hanging up outside, near the front door of the house the officers go into?",
+   "at": [
+    [
+     10.5,
+     14
+    ],
+    [
+     177,
+     181
+    ]
+   ],
+   "options": [
+    "An American flag",
+    "A wind chime",
+    "A hanging basket",
+    "A Christmas wreath"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-blue-hydrant",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find the bright blue fire hydrant at the side of a road.",
+   "at": [
+    [
+     385,
+     387
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-driving",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find an officer driving along with a hand on the steering wheel.",
+   "at": [
+    [
+     366,
+     382.5
+    ]
+   ],
+   "rule": "From the start of the drive until the officer gets out.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-belt",
+   "clip": "police-house",
+   "type": "find_one",
+   "q": "Find when an officer does up the seat belt of a man in a red T-shirt.",
+   "at": [
+    [
+     527,
+     531
+    ]
+   ],
+   "rule": "From reaching for the buckle until it is fastened.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-green-phone",
+   "clip": "police-airport",
+   "type": "find_one",
+   "q": "Find a woman with long fair hair holding a phone in a bright green case.",
+   "at": [
+    [
+     115.8,
+     128
+    ]
+   ],
+   "rule": "While the phone is in view.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-gate",
+   "clip": "police-airport",
+   "type": "read_text",
+   "q": "A handcuffed woman is wheeled through a doorway in a restraint chair. Which gate number is on the sign above it?",
+   "at": [
+    [
+     613.5,
+     617
+    ]
+   ],
+   "value": "C-18",
+   "rule": "The letter and number; the word \"Gate\" is not needed.",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-car-make",
+   "clip": "police-airport",
+   "type": "choice",
+   "q": "An officer sits at the wheel of a police car parked by the aircraft. What make is it, going by the badge on the steering wheel?",
+   "at": [
+    [
+     804.5,
+     809
+    ]
+   ],
+   "options": [
+    "Chevrolet",
+    "Ford",
+    "Dodge",
+    "Toyota"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  },
+  {
+   "id": "more-shoe-shop",
+   "clip": "police-airport",
+   "type": "read_text",
+   "q": "A woman with long fair hair stands talking to officers with a phone in a green case in her hand. What is the name of the shop behind her?",
+   "at": [
+    [
+     115.8,
+     123
+    ]
+   ],
+   "value": "Johnston & Murphy",
+   "rule": "The name on the shop front; capitals do not matter.",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "converted"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+"""Simple replies that need no footage. A real system must beat all of them."""
+from collections import Counter
+
+from .score import CANT_TELL, tiles
+from .taxonomy import FIND_TYPES
+
+
+def _ranges(rs):
+    return [{"clip": c, "start": s, "end": e} for c, s, e in rs]
+
+
+def cant_tell(ds, q):
+    return {"ranges": []} if q["type"] in FIND_TYPES else {"answer": CANT_TELL, "ranges": []}
+
+
+def always(word):
+    def f(ds, q):
+        if q["type"] == "yes_no":
+            return {"answer": word, "ranges": []}
+        if q["type"] == "choice":
+            return {"answer": "A", "ranges": []}
+        return {"answer": 1, "ranges": []} if q["type"] == "count" else cant_tell(ds, q)
+    return f
+
+
+def commonest(ds, q):
+    """The commonest answer to each question type. It looks at the answers, so it's an upper limit."""
+    if q["type"] in FIND_TYPES:
+        return {"ranges": []}
+    if not hasattr(ds, "_common"):
+        ds._common = {}
+        for t in {x["type"] for x in ds.questions.values()}:
+            c = Counter(str(ds.answers[i].get("value")) for i, x in ds.questions.items() if x["type"] == t)
+            ds._common[t] = c.most_common(1)[0][0]
+    return {"answer": ds._common[q["type"]], "ranges": []}
+
+
+def tiling(ds, q):
+    base = {} if q["type"] in FIND_TYPES else {"answer": "yes" if q["type"] == "yes_no" else "A" if q["type"] == "choice" else 1}
+    return {**base, "ranges": _ranges(tiles(ds.scope(q)))}
+
+
+def whole_scope(ds, q):
+    return {**tiling(ds, q), "ranges": _ranges(ds.scope(q))}
+
+
+def perfect(ds, q):
+    """The right answers. Used to test the scorer."""
+    a = ds.answers[q["id"]]
+    out = {"ranges": [v for e in a.get("events", []) for v in e]}
+    if q["type"] in ("find_first", "find_last") and out["ranges"]:
+        from .score import target, views
+        out["ranges"] = _ranges(target(ds, q["type"], [views(e) for e in a["events"]])[:1])
+    if q["type"] not in FIND_TYPES:
+        out["answer"] = a["value"]
+    return out
+
+
+BASELINES = {"cant-tell": cant_tell, "always-yes": always("yes"), "always-no": always("no"),
+             "commonest": commonest, "tiling": tiling, "whole-scope": whole_scope, "perfect": perfect}
+
+
+def run(name, ds):
+    return [{"id": i, **BASELINES[name](ds, q)} for i, q in ds.questions.items()]

@@ -1,2 +1,101 @@
 # MERQA-bench
-Multimodal Evidence Retrieval and Question Answering Benchmark
+
+**Multimodal Evidence Retrieval and Question Answering Benchmark**
+
+MERQA-bench tests how well a system finds things in video and audio, and answers questions about them. The footage comes from CCTV, homes, body-worn and head-worn cameras, cars, drones, films and online video. A question may cover one short clip or more than 200 hours.
+
+- **Scored entirely by program.** No language model judges answers.
+- **Finding counts as much as answering.** Many questions ask when something happens, and are scored on the times given.
+- **Every question says exactly which footage it covers**, and "can't tell" is sometimes the right answer.
+- **Built for partial systems too.** A system that can't hear, or can't search ten hours, can declare that and still get a fair in-range score.
+
+**[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
+
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,467 candidate questions. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+
+## What's in it
+
+| Category | Questions | Footage from |
+|---|---|---|
+| Body-worn and head-worn | 1,733 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
+| Fixed CCTV and street | 1,278 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Indoor cameras | 714 | STARSS23, MultiSensor-Home |
+| General video | 418 | MINERVA, Out the Window, AgentVidBench |
+| Vehicle | 413 | L2D, PIE |
+| Film | 271 | MF2, MINERVA |
+| Drone | 1,380 | KABR, MEVA drones, Okutama-Action, ReVA |
+| Sound only (scored apart) | 260 | NOTSOFAR-1 meetings |
+
+922 of the drone questions are ReVA's own, with its published answers. They're simple, and each covers 24 seconds of a flight.
+
+Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
+
+Example questions:
+
+- *Find every time a vehicle makes a U-turn on any camera on 15 March.*
+- *How many times does this happen in this recording: someone sits down?*
+- *The person wearing the camera puts the lens cover on in this recording. What does the instructor say straight afterwards?*
+
+## Quick start
+
+You need Python 3.10 or later. Converting footage, checking labels and most importers also need `ffmpeg`.
+
+```bash
+pip install -e .[build,test]
+pytest
+
+Q="--questions data/candidates/kabr"        # one source; use data/candidates for everything
+merqa stats $Q                              # what's in it
+merqa fetch $Q --media media --dry-run      # how much footage it needs
+merqa fetch $Q --media media                # download it from the original publisher
+merqa export $Q --out runs/mine             # the files your system is given
+# ... run your system and write replies.jsonl ...
+merqa score replies.jsonl $Q --out runs/mine    # writes scores.json and report.html
+merqa baselines $Q                          # scores from replies that need no footage
+```
+
+A reply is one JSON object per line. Times are seconds from the start of the clip.
+
+```json
+{"id": "q1", "ranges": [{"clip": "kabr-...", "start": 130.0, "end": 140.0, "confidence": 0.9}]}
+{"id": "q2", "answer": "B"}
+{"id": "q3", "answer": "cant_tell"}
+```
+
+To look through the questions and play their footage in a browser, use `merqa explore`; see [docs/exploring.md](docs/exploring.md).
+
+[docs/running.md](docs/running.md) explains the files and how to connect a system.
+
+## Footage
+
+This repository holds questions, answers and tools, **not video**. Smaller AV1 copies are being added to [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage), one source at a time, where the licence allows; its page lists what's there so far. `merqa fetch` downloads the originals from their publishers where it can. Some sources have to be fetched by hand, and a few may not be redistributed. [docs/footage.md](docs/footage.md) lists every source with its licence.
+
+## Know before you use it
+
+- **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
+- **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each answer's `provenance.route` says which.
+- **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
+- **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
+- **All the answers here are public.** Use this version for development, not for ranking systems.
+- **Some footage is distressing.** The body-worn recordings include real shootings, injuries and arrests. Don't use any of it to identify people. To ask for something to be removed, write to bernandocribbenza@gmail.com.
+
+## Documentation
+
+| Document | For |
+|---|---|
+| [docs/running.md](docs/running.md) | Testing a system: exported files, replies, partial systems, comparing runs |
+| [docs/exploring.md](docs/exploring.md) | Looking through the questions and footage in a browser |
+| [docs/scoring.md](docs/scoring.md) | How replies are scored, and what the numbers mean |
+| [docs/format.md](docs/format.md) | The data files: clips, collections, questions and answers |
+| [docs/footage.md](docs/footage.md) | Sources, licences, downloading and converting |
+| [docs/labels.md](docs/labels.md) | Checking and fixing labels, and rebuilding questions |
+| [CITATIONS.md](CITATIONS.md) | The datasets this is built on, and how to credit them |
+| [taxonomy.md](taxonomy.md) | How questions are grouped, and declaring what a system can do |
+| [plan.md](plan.md) | The full plan, rules and stages |
+
+## Licence
+
+- **Code:** [Apache License 2.0](LICENSE).
+- **Questions we wrote:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), so non-commercial use with credit.
+- **Questions and labels taken from other datasets** keep those datasets' terms. [data/LICENSE.md](data/LICENSE.md) says which is which.
+- **Footage** isn't included. Its publishers' terms are in [docs/footage.md](docs/footage.md).

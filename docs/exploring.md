@@ -1,0 +1,40 @@
+# Exploring the questions
+
+`merqa explore` makes a website for looking through the questions and playing the footage they ask about. You can filter by anything in the [taxonomy](../taxonomy.md), try to answer a question, then see the answer marked on the timeline.
+
+The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays there once it's on Hugging Face, so some sources only show the question for now.
+
+## On your own machine
+
+```bash
+merqa explore --questions data/candidates --media standard --out runs/explorer --pictures --serve
+```
+
+- `--media` is the folder made by `merqa convert`, `merqa pack` or `merqa join`.
+- `--originals` can name the folder of original footage. Those files are played where there's no converted copy yet, if a browser can play them.
+- `--pictures` makes a small still for each card. It's slow the first time.
+- `--serve` opens the site at http://127.0.0.1:8770, for this machine only. After converting more footage, run the command again.
+
+Browsers must be able to play AV1. Chrome, Edge and Firefox can. Safari only can on newer Apple devices.
+
+## On the web
+
+```bash
+merqa explore --questions data/candidates --media standard --media-url https://huggingface.co/datasets/<owner>/<name>/resolve/main --out site --pictures
+```
+
+The `site` folder is plain files, so GitHub Pages or any other host will do. The footage isn't copied into it, but played from the address you give, which must be open to everyone.
+
+- MINERVA is played by YouTube's own player.
+- Some sources show the question but no footage, because their terms for the video are unclear or it's distressing. `WITHHELD` in `merqa/explore.py` lists them.
+- **The site holds every answer.** It only accepts questions from a `candidates` or `development` folder, so held-out answers can't be published by mistake.
+
+## Keys
+
+| Key | Does |
+|---|---|
+| Space | Play or pause |
+| Left, right | Back or forward 5 seconds; with Shift, 1 second |
+| `,` and `.` | Previous or next marked moment |
+| `p` and `n` | Previous or next question |
+| Escape | Back to all the questions |

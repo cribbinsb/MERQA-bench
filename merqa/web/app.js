@@ -1,0 +1,132 @@
+// The browsing page: filters, charts and cards. The address holds everything chosen, so any view can be shared.
+import { AXES, db, h, has, hours, label, num, plural, start } from './data.js';
+import { Field, legend, table } from './field.js';
+import { Detail } from './detail.js';
+
+const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'type', 'category', 's', 'made'];
+const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, sort: 'mix', picked: {}, q: null });
+let S = CLEAR(), pool = [], list = [], field, shown = 0, detail, scrolled = 0;
+const store = (k, v) => { try { if (v === undefined) return localStorage[k]; localStorage[k] = v; } catch { return undefined; } };
+
+function read() {
+  const p = new URLSearchParams(location.hash.slice(1)); S = CLEAR();
+  for (const k of ['view', 'lanes', 'rows', 'cols', 'text', 'sort', 'q']) if (p.get(k)) S[k] = p.get(k);
+  if (!LANES.includes(S.lanes)) S.lanes = 'understanding';
+  for (const k of ['rows', 'cols']) if (!AXES[S[k]]) S[k] = CLEAR()[k];
+  S.repeats = p.has('repeats');
+  for (const a in AXES) if (p.get('in.' + a)) S.picked[a] = new Set(p.get('in.' + a).split(','));
+}
+export function address(over = {}) {
+  const s = { ...S, ...over }, d = CLEAR(), p = new URLSearchParams();
+  for (const k of ['view', 'lanes', 'rows', 'cols', 'text', 'sort', 'q']) if (s[k] && s[k] !== d[k]) p.set(k, s[k]);
+  if (s.repeats) p.set('repeats', '1');
+  for (const a in s.picked) if (s.picked[a].size) p.set('in.' + a, [...s.picked[a]].join(','));
+  return '#' + p.toString().replaceAll('%2C', ',');
+}
+const go = (over, quiet) => { const a = address(over); if (quiet) { history.replaceState(null, '', a); render(); } else if (a !== (location.hash || '#')) location.hash = a; };
+
+function toggle(axis, v) {
+  const set = new Set(S.picked[axis]); set.has(v) ? set.delete(v) : set.add(v);
+  go({ picked: { ...S.picked, [axis]: set } });
+}
+const words = () => S.text.toLowerCase().split(/\s+/).filter(Boolean);
+const passes = (q, w, skip) => w.every(x => q.low.includes(x) || q.id === x) && Object.entries(S.picked).every(([a, set]) => a === skip || !set.size || [...set].some(v => has(q, a, v)));
+
+function filter() {
+  const w = words(); pool = db.questions.filter(q => S.repeats || q.main); list = pool.filter(q => passes(q, w));
+  const by = { mix: (a, b) => a.mix - b.mix, small: (a, b) => a.h - b.h || a.mix - b.mix, big: (a, b) => b.h - a.h || a.mix - b.mix, source: (a, b) => label('s', a.s).localeCompare(label('s', b.s)) || a.mix - b.mix };
+  list.sort(by[S.sort] || by.mix);
+}
+
+function facets() {
+  const w = words(), box = $('facets'), open = Object.fromEntries([...box.querySelectorAll('details')].map(d => [d.dataset.axis, d.open]));
+  box.replaceChildren(...Object.entries(AXES).map(([axis, a], i) => {
+    const rest = pool.filter(q => passes(q, w, axis)), n = {}, all = {};
+    for (const q of rest) for (const v of a.many ? q[axis] : [q[axis]]) n[v] = (n[v] || 0) + 1;
+    for (const q of pool) for (const v of a.many ? q[axis] : [q[axis]]) all[v] = (all[v] || 0) + 1;
+    const values = Object.keys(a.values).filter(v => all[v]), max = Math.max(...values.map(v => all[v])), set = S.picked[axis];
+    if (axis === 'play' && values.length < 2) return '';
+    return h('details', { 'data-axis': axis, open: open[axis] ?? (i < 6 || !!set?.size) }, h('summary', { title: a.about || null }, a.name, set?.size ? h('em', {}, set.size) : ''),
+      h('div', { class: 'vals' }, values.map(v => h('button', { type: 'button', 'aria-pressed': String(!!set?.has(v)), title: a.values[v][1] || null, onclick: () => toggle(axis, v), 'data-v': v },
+        h('span', { class: 'name' }, a.values[v][0]), h('span', { class: 'n' }, num(n[v] || 0)), h('span', { class: 'track' }, h('i', { style: { width: 100 * all[v] / max + '%' } }), h('b', { style: { width: 100 * (n[v] || 0) / max + '%' } }))))));
+  }).filter(Boolean));
+}
+
+const pickAxis = (name, value, keys, change) => h('label', {}, name, h('select', { onchange: e => change(e.target.value) }, keys.map(k => h('option', { value: k, selected: k === value }, AXES[k].name))));
+
+function chart() {
+  document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === S.view)));
+  const keys = Object.keys(AXES).filter(k => k !== 'play');
+  if (S.view === 'table') {
+    $('controls').replaceChildren(pickAxis('Rows', S.rows, keys, v => go({ rows: v })), pickAxis('Columns', S.cols, keys, v => go({ cols: v })), h('p', {}, 'Choose a number to see those questions. Where a question can have several values, it’s counted under each.'));
+    field = null;
+    table($('chart'), S.rows, S.cols, list, (r, c) => go({ picked: { ...S.picked, [S.rows]: new Set([r]), [S.cols]: S.rows === S.cols ? new Set([r]) : new Set([c]) } }));
+  } else {
+    $('controls').replaceChildren(pickAxis('Rows', S.lanes, LANES, v => go({ lanes: v })), legend(), h('p', {}, 'Each dot is a question. Dots spread sideways where they’re crowded. Choose one to open it, or a heading to filter.'));
+    field ??= new Field($('chart'), { open: q => go({ q: q.id }), toggle });
+    field.update(S.lanes, pool, new Set(list), S.picked);
+  }
+}
+
+const gauge = q => { const i = Object.keys(AXES.haystack.values).indexOf(q.haystack); return h('span', { class: 'gauge', title: `${label('haystack', q.haystack)} haystack` }, [0, 1, 2, 3, 4].map(k => h('i', { class: k <= i ? 'on' : '' }))); };
+function card(q) {
+  const img = q.still && h('img', { src: `stills/${q.still}.jpg`, alt: '', loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() });
+  return h('a', { class: `card ${q.sense}`, href: address({ q: q.id }) },
+    h('div', { class: 'pic' + (q.category === 'audio_only' ? ' wave' : '') }, img, h('span', { class: 'type' }, label('type', q.type)), q.play === 'none' && h('span', { class: 'none' }, 'No footage here yet')),
+    h('div', { class: 'text' }, h('p', {}, q.q), h('div', { class: 'meta' }, h('span', { class: 'sense' }, label('understanding', q.understanding)), h('span', {}, label('reasoning', q.reasoning)), h('span', { class: 'src' }, label('s', q.s)), h('span', { class: 'len' }, gauge(q), hours(q.h)))));
+}
+function more() {
+  const next = list.slice(shown, shown + 48); shown += next.length;
+  $('cards').append(...next.map(card)); $('more').hidden = shown >= list.length;
+}
+
+function render() {
+  const main = pool.length;
+  filter();
+  $('browse').hidden = !!S.q; $('detail').hidden = !S.q;
+  resettable();
+  if (S.q) {
+    const q = db.byId.get(S.q);
+    detail ??= new Detail($('detail'), { address, spoil: () => $('spoil').checked });
+    detail.show(q, S.q, list); document.title = q ? q.q : 'MERQA-bench explorer'; scrollTo(0, 0); return;
+  }
+  detail?.close(); document.title = 'MERQA-bench explorer';
+  if ($('search').value !== S.text && document.activeElement !== $('search')) $('search').value = S.text;
+  $('repeats').checked = S.repeats; $('sort').value = S.sort;
+  $('count').replaceChildren(...(list.length === pool.length ? [h('b', {}, num(pool.length)), ' questions'] : [h('b', {}, num(list.length)), ` of ${num(pool.length)} questions`]));
+  const chips = Object.entries(S.picked).flatMap(([a, set]) => [...set].map(v => h('button', { type: 'button', class: 'chip', 'aria-label': `Remove ${AXES[a].name}: ${label(a, v)}`, onclick: () => toggle(a, v) }, h('span', {}, AXES[a].name), label(a, v), h('i', {}, '×'))));
+  if (chips.length || S.text) chips.push(h('button', { type: 'button', class: 'quiet', onclick: () => { $('search').value = ''; go({ picked: {}, text: '' }); } }, 'Clear all'));
+  $('chips').replaceChildren(...(chips.length ? chips : [h('span', { class: 'hint' }, 'Choose filters to narrow these down')]));
+  facets(); chart();
+  shown = 0; $('cards').replaceChildren(); more();
+  if (!list.length) $('cards').append(h('p', { class: 'empty' }, 'No questions match. Remove a filter, or try fewer words.'));
+}
+
+// Everything goes back to how the page first opens, apart from the light or dark theme.
+const resettable = () => { $('reset').disabled = address() === '#' && !$('spoil').checked; };
+function reset() {
+  $('search').value = ''; $('spoil').checked = false; store('spoil', '0'); $('facets').replaceChildren(); scrolled = 0;
+  if (address() !== '#') location.hash = '#'; else render();
+  scrollTo(0, 0);
+}
+
+function theme(t) { document.documentElement.dataset.theme = t; $('theme').textContent = t === 'dark' ? 'Light' : 'Dark'; $('theme').setAttribute('aria-label', `Use the ${t === 'dark' ? 'light' : 'dark'} theme`); }
+
+async function main() {
+  theme(store('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  $('theme').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; store('theme', t); theme(t); if (!S.q) chart(); else detail?.redraw(); };
+  $('spoil').checked = store('spoil') === '1'; $('spoil').onchange = e => { store('spoil', e.target.checked ? '1' : '0'); resettable(); if (S.q) detail.reveal(e.target.checked); };
+  $('reset').onclick = reset;
+  try { await start(); } catch (e) { $('count').textContent = 'The questions didn’t load. Reload the page to try again.'; console.error(e); return; }
+  let wait; $('search').oninput = e => { clearTimeout(wait); wait = setTimeout(() => go({ text: e.target.value.trim(), q: null }, true), 160); };
+  // A quiet change doesn't fire hashchange, so read the address here.
+  const old = history.replaceState.bind(history); history.replaceState = (...a) => { old(...a); read(); };
+  $('repeats').onchange = e => go({ repeats: e.target.checked }); $('sort').onchange = e => go({ sort: e.target.value });
+  document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => go({ view: b.dataset.view }));
+  let was = null;
+  addEventListener('hashchange', () => { const y = scrollY; if (!S.q) scrolled = y; was = S.q; read(); render(); if (was && !S.q) scrollTo(0, scrolled); });
+  let size; addEventListener('resize', () => { clearTimeout(size); size = setTimeout(() => S.q ? detail?.redraw() : chart(), 120); });
+  new IntersectionObserver(e => { if (e[0].isIntersecting && list.length && !S.q) more(); }, { rootMargin: '900px' }).observe($('more'));
+  read(); await document.fonts.load('500 12px "Barlow Semi Condensed"').catch(() => {}); render();
+}
+main();

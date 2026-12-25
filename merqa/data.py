@@ -1,0 +1,96 @@
+"""Load and save datasets: clips, collections, questions and answers."""
+import hashlib
+import json
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+
+def read_json(path):
+    path = Path(path)
+    if path.suffix == ".jsonl":
+        with open(path) as f:
+            return [json.loads(line) for line in f if line.strip()]
+    with open(path) as f:
+        return json.load(f)
+
+
+def write_json(path, value):
+    """Lists are written one record per line, so changes are easy to review."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w") as f:
+        if path.suffix == ".jsonl":
+            f.writelines(json.dumps(v, ensure_ascii=False) + "\n" for v in value)
+        elif isinstance(value, list):
+            f.write("[\n" + ",\n".join(json.dumps(v, ensure_ascii=False) for v in value) + "\n]\n")
+        else:
+            json.dump(value, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
+
+ASKED = ("id", "type", "question", "rule", "options", "use", "now", "time_limit", "merge_gap")
+
+
+def by_id(records):
+    out = {}
+    for r in records:
+        if r["id"] in out:
+            raise ValueError(f"duplicate id: {r['id']}")
+        out[r["id"]] = r
+    return out
+
+
+@dataclass
+class Dataset:
+    clips: dict = field(default_factory=dict)
+    collections: dict = field(default_factory=dict)  # name -> list of scope entries
+    questions: dict = field(default_factory=dict)
+    answers: dict = field(default_factory=dict)
+
+    @classmethod
+    def load(cls, questions_dir, sources_dir, answers=True):
+        """Load every clips*.json and collections*.json, and one tier's questions and answers."""
+        q, s = Path(questions_dir), Path(sources_dir)
+        clips = [c for p in sorted(s.rglob("clips*.json*")) for c in read_json(p)]
+        cols = {}
+        for p in sorted(s.rglob("collections*.json")):
+            for name, entries in read_json(p).items():
+                if name in cols:
+                    raise ValueError(f"duplicate collection: {name}")
+                cols[name] = entries
+        ans = [a for p in sorted(q.rglob("answers*.json*")) for a in read_json(p)] if answers else []
+        qs = [x for p in sorted(q.rglob("questions*.json*")) for x in read_json(p)]
+        return cls(by_id(clips), cols, by_id(qs), by_id(ans))
+
+    def scope(self, question):
+        """The question's scope as a list of (clip, start, end), with collections expanded."""
+        out = []
+        for e in question["scope"]:
+            for x in self.collections[e["collection"]] if "collection" in e else [e]:
+                if isinstance(x, str):
+                    x = {"clip": x}
+                out.append((x["clip"], float(x.get("start", 0)), float(x.get("end", self.duration(x["clip"])))))
+        return out
+
+    def duration(self, clip):
+        part = self.clips[clip]["part"]
+        return part["end"] - part["start"]
+
+    def asked(self, question):
+        """Fingerprint of everything a system is told. If it changes, old replies no longer apply."""
+        return digest([{k: question[k] for k in ASKED if question.get(k) is not None}, self.scope(question)])
+
+    def labels(self):
+        """Fingerprint of the questions and answers together. Scores compare only when it matches."""
+        keep = ("events", "ignore", "value", "evidence")
+        return digest(sorted([i, self.asked(q), q["category"], q["taxonomy"], {k: self.answers[i].get(k) for k in keep}] for i, q in self.questions.items()))
+
+    def clock(self, clip):
+        """Wall-clock time of the clip's first second, as a number, or None."""
+        t = self.clips[clip].get("start_utc")
+        return datetime.fromisoformat(t).timestamp() if t else None

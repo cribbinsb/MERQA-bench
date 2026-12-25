@@ -1,0 +1,233 @@
+"""Make a website for looking through the questions and playing the footage they ask about.
+
+The result is plain files, so any web host will do. Footage is played from a folder on this machine, or from wherever --media-url says.
+It shows the answers, so it refuses questions that are meant to stay private.
+"""
+import hashlib
+import json
+import shutil
+import subprocess
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import unquote, urlparse
+
+from . import hide, join
+from .data import Dataset
+from .taxonomy import place
+
+WEB = Path(__file__).parent / "web"
+OPEN = {"candidates", "development"}
+NAMES = {
+    "agentvid": "AgentVidBench", "agh": "AGH parking", "chad": "CHAD", "chicago": "Chicago body-worn", "cuts": "Cut short", "egolife": "EgoLife", "haystack": "Mixed haystacks",
+    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA",
+    "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "reva": "ReVA", "roundabout": "RoundaboutHD",
+    "starss23": "STARSS23", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",
+}
+# On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
+WITHHELD = {"agentvid", "agh", "chad", "chicago", "police", "wildtrack"}
+YOUTUBE = {"minerva"}  # on a public site, played by YouTube itself
+NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
+KINDS = {".js": "text/javascript", ".css": "text/css", ".html": "text/html; charset=utf-8", ".json": "application/json", ".jpg": "image/jpeg", ".woff2": "font/woff2", ".mp4": "video/mp4", ".wav": "audio/wav", ".svg": "image/svg+xml"}
+
+
+def short(name):
+    return hashlib.sha256(name.encode()).hexdigest()[:12]
+
+
+def root(ds, i):
+    """The question this one was first made from."""
+    while True:
+        up = (ds.answers.get(i) or {}).get("provenance", {}).get("from") or (ds.questions.get(i) or {}).get("nest")
+        if not up or up == i:
+            return i
+        i = up
+
+
+def where(ds, media, originals, public):
+    """For each clip: how it's played, the file, the part of the file, and a local file to take a still from."""
+    raw = {i: dict(c) for i, c in ds.clips.items()}
+    if media:
+        join.place(ds, media)
+    out = {}
+    for i, c in ds.clips.items():
+        first, f = raw[i], (c.get("video") or c["audio"])["file"]
+        o = (first.get("video") or first["audio"])["file"]
+        kind, at, local, sound = None, first["part"]["start"], None, (first.get("audio") or {}).get("file") if first.get("video") else None
+        if media and Path(media, f).exists():
+            kind, at, local = "s", c["part"]["start"], Path(media, f)
+            sound = sound and next((k + ":" + sound for k, d in (("s", media), ("o", originals)) if d and Path(d, sound).exists() and not (public and k == "o")), None)
+        elif originals and Path(originals, o).exists():
+            f, local = o, Path(originals, o)
+            if not public and local.suffix.lower() in (".mp4", ".wav") and c["dataset"] not in NOT_IN_BROWSERS:
+                kind, sound = "o", sound and "o:" + sound
+            else:
+                sound = None
+        else:
+            sound = None
+        page = (first.get("video") or first["audio"]).get("page")
+        if public and c["dataset"] in YOUTUBE and "watch?v=" in (page or ""):
+            local = None  # its uploader's, so not even a still
+            kind, f, at = "y", page.split("watch?v=")[1], first["part"]["start"]
+        elif public and c["dataset"] in WITHHELD:
+            kind, local = None, None
+        out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "sound": sound if kind else None, "page": page}
+    ds.clips = raw
+    return out
+
+
+def build(questions, sources, out, media=None, originals=None, url=None):
+    parts = set(Path(questions).resolve().parts)
+    if not parts & OPEN:
+        raise SystemExit(f"This site shows the answers, so it only takes questions from a folder called {' or '.join(sorted(OPEN))}")
+    ds, one = Dataset.load(questions, sources), Dataset.load(questions, sources)
+    main = set(hide.one_each(one).questions)
+    labels, files, public = ds.labels(), where(ds, media, originals, bool(url)), bool(url)
+    family = defaultdict(list)
+    for i in ds.questions:
+        family[root(ds, i)].append(i)
+    rows, details, stills, used, cols = [], defaultdict(dict), {}, set(), set()
+    for p in sorted(Path(questions).rglob("questions.json")):
+        source = p.parent.name
+        for q in json.loads(p.read_text()):
+            i, a, at = q["id"], ds.answers[q["id"]], place(ds, q)
+            scope = ds.scope(q)
+            clips = sorted({c for c, _, _ in scope})
+            used.update(clips)
+            cols |= {e["collection"] for e in q["scope"] if "collection" in e}
+            pick = min(clips, key=lambda c: (files[c]["local"] is None, short(i + c)))
+            if files[pick]["local"]:
+                stills[pick] = files[pick]
+            rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack")},
+                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
+                         "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
+                         "cant": a.get("value") == "cant_tell"})
+            d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
+            d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
+            if len(kin := family[root(ds, i)]) > 1:
+                d["kin"] = [k for k in kin if k != i]
+            details[source][i] = d
+    clips = {}
+    for c in sorted(used):
+        x, f = ds.clips[c], files[c]
+        v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
+             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "page": f["page"]}
+        clips[c] = {k: y for k, y in v.items() if y}
+    out = Path(out)
+    (out / "data").mkdir(parents=True, exist_ok=True)
+    if public:  # stills from an earlier local version may show footage we can't share
+        for f in (out / "stills").glob("*.jpg"):
+            if f.name not in {short(c) + ".jpg" for c in stills}:
+                f.unlink()
+    shutil.copytree(WEB, out, dirs_exist_ok=True)
+
+    def save(name, value):
+        (out / "data" / name).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")))
+    for s, d in details.items():
+        save(f"{s}.json", d)
+    save("clips.json", clips)
+    save("collections.json", {c: ds.collections[c] for c in sorted(cols)})
+    save("index.json", {"labels": labels, "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
+    ready = sum(f["kind"] is not None for c, f in files.items() if c in used)
+    print(f"{len(rows)} questions, {len(used)} clips, {ready} of them ready to play, written to {out}")
+    return {(k, f) for x in files.values() for k, f in [(x["kind"], x["file"]), tuple((x["sound"] or ":").split(":", 1))] if k in ("s", "o")}, stills, clips
+
+
+def pictures(stills, clips, out, jobs=4):
+    """A small still for each question's card, and a waveform for sound with no picture. Ones already made are kept."""
+    box = Path(out, "stills")
+    box.mkdir(parents=True, exist_ok=True)
+    todo = [(c, f) for c, f in sorted(stills.items()) if not (box / f"{short(c)}.jpg").exists()]
+    bad = []
+
+    def run(x):
+        c, f = x
+        dst = box / f"{short(c)}.jpg"
+        tmp = box / f"{short(c)}.part.jpg"
+        if clips[c].get("aud"):
+            how = ["-i", str(f["local"]), "-filter_complex", "aformat=channel_layouts=mono,showwavespic=s=1200x240:colors=white:scale=sqrt", "-frames:v", "1"]
+        else:
+            how = ["-ss", str(f["at"] + 0.35 * clips[c]["len"]), "-i", str(f["local"]), "-frames:v", "1", "-an", "-vf", "scale=400:-2"]
+        r = subprocess.run(["nice", "-n", "19", "ffmpeg", "-v", "error", "-nostdin", "-y", "-threads", "2", *how, "-pix_fmt", "yuvj420p", "-q:v", "6", str(tmp)], capture_output=True, text=True)
+        if r.returncode or not tmp.exists():
+            bad.append(c)
+        else:
+            tmp.replace(dst)
+    with ThreadPoolExecutor(jobs) as pool:
+        for n, _ in enumerate(pool.map(run, todo), 1):
+            if n % 200 == 0:
+                print(f"{n} of {len(todo)} pictures", flush=True)
+    print(f"{len(todo) - len(bad)} pictures made, {len(bad)} failed" + (f", such as {bad[0]}" if bad else ""), flush=True)
+
+
+def serve(out, allowed, media, originals, port=8770):
+    """A small local server. Python's own can't send part of a file, which players need for jumping about."""
+    out, roots = Path(out).resolve(), {"s": media, "o": originals}
+
+    class H(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+
+        def log_message(self, *a):
+            pass
+
+        def fail(self, code):
+            self.send_response(code)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+        def find(self):
+            path = unquote(urlparse(self.path).path).lstrip("/") or "index.html"
+            if path.startswith("media/"):
+                _, kind, name = (path.split("/", 2) + ["", ""])[:3]
+                return Path(roots[kind], name) if (kind, name) in allowed and roots.get(kind) else None
+            p = (out / path).resolve()
+            return p if p.is_relative_to(out) and p.is_file() else None
+
+        def do_HEAD(self):
+            self.do_GET(False)
+
+        def do_GET(self, body=True):
+            if self.headers.get("Host") not in {f"{h}:{port}" for h in ("127.0.0.1", "localhost")}:  # other websites can't point a name at us
+                return self.fail(403)
+            p = self.find()
+            if not p or not p.is_file():
+                return self.fail(404)
+            size, a, r = p.stat().st_size, 0, self.headers.get("Range", "")
+            b, code = size - 1, 200
+            if r.startswith("bytes=") and "," not in r:
+                x, _, y = r[6:].partition("-")
+                try:
+                    a, b = (int(x), min(int(y or b), b)) if x else (max(0, size - int(y)), b)
+                except ValueError:
+                    return self.fail(400)
+                if a > b:
+                    return self.fail(416)
+                code = 206
+            self.send_response(code)
+            self.send_header("Content-Type", KINDS.get(p.suffix.lower(), "application/octet-stream"))
+            self.send_header("Content-Length", str(b - a + 1))
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Cache-Control", "no-cache" if p.suffix in (".html", ".js", ".css", ".json") else "max-age=3600")
+            if code == 206:
+                self.send_header("Content-Range", f"bytes {a}-{b}/{size}")
+            self.end_headers()
+            if not body:
+                return
+            try:
+                with open(p, "rb") as f:
+                    f.seek(a)
+                    left = b - a + 1
+                    while left and (chunk := f.read(min(left, 1 << 18))):
+                        self.wfile.write(chunk)
+                        left -= len(chunk)
+            except (BrokenPipeError, ConnectionResetError):  # the player jumped somewhere else
+                self.close_connection = True
+
+    server = ThreadingHTTPServer(("127.0.0.1", port), H)
+    server.daemon_threads = True
+    print(f"Open http://127.0.0.1:{port}. Press Ctrl+C to stop.", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
