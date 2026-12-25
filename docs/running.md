@@ -36,7 +36,7 @@ This writes three files, and they're all a system may see. Give it nothing else 
 | `sync_error` | Seconds this clock may be out against other clips |
 | `sync` | Clips with the same name here started at the same moment |
 
-**`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. No question depends on it so far. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
+**`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. 51 MEVA questions depend on it, such as which other camera shows the same thing, or how far apart two places are. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
 
 **Names are replaced with codes**, because our own ids say which dataset a clip came from. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
 
