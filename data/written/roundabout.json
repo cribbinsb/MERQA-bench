@@ -5,6 +5,40 @@
    "roundabout-cam2",
    "roundabout-cam3",
    "roundabout-cam4"
+  ],
+  "layout-four": [
+   "roundabout-cam1",
+   "roundabout-cam2",
+   "roundabout-cam3",
+   "roundabout-cam4"
+  ],
+  "layout-speed-01": [
+   "roundabout-cam2",
+   "roundabout-cam1"
+  ],
+  "layout-speed-02": [
+   "roundabout-cam4",
+   "roundabout-cam3"
+  ],
+  "layout-speed-03": [
+   "roundabout-cam4",
+   "roundabout-cam3"
+  ],
+  "layout-speed-04": [
+   "roundabout-cam1",
+   "roundabout-cam2"
+  ],
+  "layout-speed-05": [
+   "roundabout-cam2",
+   "roundabout-cam3"
+  ],
+  "layout-speed-06": [
+   "roundabout-cam1",
+   "roundabout-cam2"
+  ],
+  "layout-speed-07": [
+   "roundabout-cam1",
+   "roundabout-cam2"
   ]
  },
  "questions": [
@@ -406,6 +440,993 @@
     "video"
    ],
    "route": "converted"
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-01",
+   "clip": "roundabout-cam1",
+   "q": "A white pickup truck drives past camera 1 at about 0:44. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     34.13,
+     54.13
+    ]
+   ],
+   "options": [
+    "West",
+    "North",
+    "East",
+    "South"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-02",
+   "clip": "roundabout-cam1",
+   "q": "A red minivan drives past camera 1 at about 4:04. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     237.4,
+     251.53
+    ]
+   ],
+   "options": [
+    "West",
+    "North",
+    "East",
+    "South"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-03",
+   "clip": "roundabout-cam4",
+   "q": "A white pickup truck drives past camera 4 at about 2:50. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     163.33,
+     177.67
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-04",
+   "clip": "roundabout-cam4",
+   "q": "A red lorry drives past camera 4 at about 1:16. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     67.2,
+     84.0
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-05",
+   "clip": "roundabout-cam2",
+   "q": "A red SUV drives past camera 2 at about 6:17. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     371.8,
+     382.2
+    ]
+   ],
+   "options": [
+    "West",
+    "North",
+    "East",
+    "South"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-06",
+   "clip": "roundabout-cam2",
+   "q": "A white van drives past camera 2 at about 5:39. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     331.07,
+     346.2
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-07",
+   "clip": "roundabout-cam2",
+   "q": "A teal SUV drives past camera 2 at about 6:00. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     347.93,
+     373.0
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-08",
+   "clip": "roundabout-cam3",
+   "q": "A white pickup truck drives past camera 3 at about 6:13. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     366.2,
+     380.27
+    ]
+   ],
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-09",
+   "clip": "roundabout-cam3",
+   "q": "A red lorry drives past camera 3 at about 3:12. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     184.93,
+     198.0
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-10",
+   "clip": "roundabout-cam2",
+   "q": "A teal SUV drives past camera 2 at about 3:08. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     179.27,
+     196.33
+    ]
+   ],
+   "options": [
+    "West",
+    "North",
+    "East",
+    "South"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-11",
+   "clip": "roundabout-cam3",
+   "q": "A white SUV drives past camera 3 at about 3:20. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     188.53,
+     212.13
+    ]
+   ],
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-12",
+   "clip": "roundabout-cam3",
+   "q": "A red lorry drives past camera 3 at about 6:28. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     382.33,
+     394.33
+    ]
+   ],
+   "options": [
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-13",
+   "clip": "roundabout-cam3",
+   "q": "A white van drives past camera 3 at about 8:44. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     516.87,
+     530.13
+    ]
+   ],
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-14",
+   "clip": "roundabout-cam3",
+   "q": "A white van drives past camera 3 at about 2:12. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     128.47,
+     135.4
+    ]
+   ],
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-15",
+   "clip": "roundabout-cam2",
+   "q": "A black pickup truck drives past camera 2 at about 5:03. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     291.53,
+     315.13
+    ]
+   ],
+   "options": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-way-16",
+   "clip": "roundabout-cam4",
+   "q": "A grey pickup truck drives past camera 4 at about 7:00. Which way does it go when it leaves the roundabout?",
+   "at": [
+    [
+     412.13,
+     427.2
+    ]
+   ],
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "rule": "The camera layout says where each camera is and which way it points. Choose the nearest direction.",
+   "steps": [
+    "find",
+    "describe"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-far-01",
+   "in": "layout-four",
+   "clip": "roundabout-cam2",
+   "q": "At about 5:23, a red lorry is on one camera and a white pickup truck is on another. About how far apart are those two cameras?",
+   "views": [
+    [
+     [
+      "roundabout-cam2",
+      319.93,
+      332.6
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      311.33,
+      326.0
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "0.6 km",
+    "0.8 km",
+    "1.5 km",
+    "2.2 km"
+   ],
+   "rule": "The camera layout says where each camera is. Ignore parked vehicles. Measure in a straight line and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-far-02",
+   "in": "layout-four",
+   "clip": "roundabout-cam1",
+   "q": "At about 4:09, a red minivan is on one camera and a red pickup truck is on another. About how far apart are those two cameras?",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      237.4,
+      251.53
+     ]
+    ],
+    [
+     [
+      "roundabout-cam4",
+      246.13,
+      258.4
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "2.2 km",
+    "0.6 km",
+    "0.8 km",
+    "1.5 km"
+   ],
+   "rule": "The camera layout says where each camera is. Ignore parked vehicles. Measure in a straight line and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-far-03",
+   "in": "layout-four",
+   "clip": "roundabout-cam2",
+   "q": "At about 5:58, a white pickup truck is on one camera and a red SUV is on another. About how far apart are those two cameras?",
+   "views": [
+    [
+     [
+      "roundabout-cam2",
+      350.6,
+      364.53
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      350.8,
+      366.27
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "0.6 km",
+    "0.8 km",
+    "1.5 km",
+    "2.2 km"
+   ],
+   "rule": "The camera layout says where each camera is. Ignore parked vehicles. Measure in a straight line and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-far-04",
+   "in": "layout-four",
+   "clip": "roundabout-cam1",
+   "q": "At about 7:02, a white van is on one camera and a grey pickup truck is on another. About how far apart are those two cameras?",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      415.87,
+      431.2
+     ]
+    ],
+    [
+     [
+      "roundabout-cam4",
+      412.13,
+      427.2
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "2.2 km",
+    "0.6 km",
+    "0.8 km",
+    "1.5 km"
+   ],
+   "rule": "The camera layout says where each camera is. Ignore parked vehicles. Measure in a straight line and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-01",
+   "in": "layout-speed-01",
+   "clip": "roundabout-cam2",
+   "q": "A red car drives past camera 2 at about 3:51, and later past camera 1. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam2",
+      223.67,
+      237.47
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      277.87,
+      291.33
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "35 km/h",
+    "10 km/h",
+    "20 km/h",
+    "55 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-02",
+   "in": "layout-speed-02",
+   "clip": "roundabout-cam4",
+   "q": "A red lorry drives past camera 4 at about 5:42, and later past camera 3. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam4",
+      337.27,
+      346.13
+     ]
+    ],
+    [
+     [
+      "roundabout-cam3",
+      466.2,
+      479.87
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "20 km/h",
+    "10 km/h",
+    "35 km/h",
+    "55 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-03",
+   "in": "layout-speed-03",
+   "clip": "roundabout-cam4",
+   "q": "A white van drives past camera 4 at about 0:52, and later past camera 3. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam4",
+      44.33,
+      59.8
+     ]
+    ],
+    [
+     [
+      "roundabout-cam3",
+      128.47,
+      135.4
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "35 km/h",
+    "10 km/h",
+    "20 km/h",
+    "55 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-04",
+   "in": "layout-speed-04",
+   "clip": "roundabout-cam1",
+   "q": "A silver SUV drives past camera 1 at about 0:15, and later past camera 2. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      8.13,
+      21.2
+     ]
+    ],
+    [
+     [
+      "roundabout-cam2",
+      45.2,
+      59.07
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "55 km/h",
+    "10 km/h",
+    "20 km/h",
+    "35 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-05",
+   "in": "layout-speed-05",
+   "clip": "roundabout-cam2",
+   "q": "A red lorry drives past camera 2 at about 5:26, and later past camera 3. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam2",
+      319.93,
+      332.6
+     ]
+    ],
+    [
+     [
+      "roundabout-cam3",
+      382.33,
+      394.33
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "55 km/h",
+    "10 km/h",
+    "20 km/h",
+    "35 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-06",
+   "in": "layout-speed-06",
+   "clip": "roundabout-cam1",
+   "q": "A gold SUV drives past camera 1 at about 4:58, and later past camera 2. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      291.67,
+      305.33
+     ]
+    ],
+    [
+     [
+      "roundabout-cam2",
+      336.53,
+      349.0
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "55 km/h",
+    "10 km/h",
+    "20 km/h",
+    "35 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-speed-07",
+   "in": "layout-speed-07",
+   "clip": "roundabout-cam1",
+   "q": "A white pickup truck drives past camera 1 at about 5:19, and later past camera 2. About how fast did it travel from one to the other, on average?",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      311.33,
+      326.0
+     ]
+    ],
+    [
+     [
+      "roundabout-cam2",
+      350.6,
+      364.53
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "55 km/h",
+    "10 km/h",
+    "20 km/h",
+    "35 km/h",
+    "80 km/h"
+   ],
+   "rule": "The camera layout says where each camera is. Use the straight line between the two cameras and the time between passing them, including any waiting. Choose the nearest speed.",
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "combine": true
   }
  ]
 }

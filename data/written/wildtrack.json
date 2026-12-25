@@ -37,7 +37,14 @@
    "page": "https://www.epfl.ch/labs/cvlab/data/data-wildtrack/"
   }
  ],
- "sets": {},
+ "sets": {
+  "layout-square": [
+   "wildtrack-cam1",
+   "wildtrack-cam2",
+   "wildtrack-cam3",
+   "wildtrack-cam4"
+  ]
+ },
  "questions": [
   {
    "id": "plaza-blue-jumper",
@@ -1217,6 +1224,596 @@
    ],
    "route": "converted",
    "complete": "watched"
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-01",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 0:24, about how far is the woman in a long black coat with a drink in her hand from the person with an orange rucksack and a black suitcase?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      23,
+      25
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam1",
+      23,
+      25
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "5 metres",
+    "2 metres",
+    "10 metres",
+    "20 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-02",
+   "in": "layout-square",
+   "clip": "wildtrack-cam4",
+   "q": "At 0:30.5, about how far is the man in a black leather jacket and bright red trainers from the person with an orange rucksack and a black suitcase?",
+   "views": [
+    [
+     [
+      "wildtrack-cam4",
+      29.5,
+      31.5
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam4",
+      29.5,
+      31.5
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "10 metres",
+    "2 metres",
+    "5 metres",
+    "20 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-03",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 0:46, about how far is the woman with a mustard-coloured rucksack who is looking at her phone from the man in a brown hooded jacket walking on his own?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      45,
+      47
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam1",
+      45,
+      47
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "5 metres",
+    "2 metres",
+    "10 metres",
+    "20 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-04",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 0:43, about how far is the woman with a mustard-coloured rucksack who is looking at her phone from the woman in a blue and white jacket?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      42,
+      44
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam2",
+      42,
+      44
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "20 metres",
+    "2 metres",
+    "5 metres",
+    "10 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-05",
+   "in": "layout-square",
+   "clip": "wildtrack-cam4",
+   "q": "At 0:49.5, about how far is the man in a brown hooded jacket walking on his own from the person in a woolly hat pulling a dark red suitcase?",
+   "views": [
+    [
+     [
+      "wildtrack-cam4",
+      48.5,
+      50.5
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam2",
+      48.5,
+      50.5
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "20 metres",
+    "2 metres",
+    "5 metres",
+    "10 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-06",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 1:00, about how far is the man reaching into a light blue bag from the man in a stripy jumper carrying a blue bag?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      59,
+      61
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam2",
+      59,
+      61
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "20 metres",
+    "2 metres",
+    "5 metres",
+    "10 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-07",
+   "in": "layout-square",
+   "clip": "wildtrack-cam2",
+   "q": "At 0:23, about how far is the man in bright purple trousers from the person with an orange rucksack and a black suitcase?",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      22,
+      24
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam1",
+      22,
+      24
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "20 metres",
+    "2 metres",
+    "5 metres",
+    "10 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-apart-08",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 1:13, about how far is the woman in a navy coat and an orange scarf from the person with an orange rucksack and a black suitcase?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      72,
+      74
+     ]
+    ],
+    [
+     [
+      "wildtrack-cam1",
+      72,
+      74
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "10 metres",
+    "2 metres",
+    "5 metres",
+    "20 metres"
+   ],
+   "rule": "The camera layout says where each camera is. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-01",
+   "in": "layout-square",
+   "clip": "wildtrack-cam3",
+   "q": "At 0:05, about how far is the man in bright purple trousers from camera 3?",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      4,
+      6
+     ]
+    ]
+   ],
+   "options": [
+    "4 metres",
+    "8 metres",
+    "15 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-02",
+   "in": "layout-square",
+   "clip": "wildtrack-cam1",
+   "q": "At 0:06, about how far is the woman in a long black coat and a green scarf from camera 3?",
+   "views": [
+    [
+     [
+      "wildtrack-cam1",
+      5,
+      7
+     ]
+    ]
+   ],
+   "options": [
+    "15 metres",
+    "4 metres",
+    "8 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-03",
+   "in": "layout-square",
+   "clip": "wildtrack-cam2",
+   "q": "At 0:53, about how far is the person in a woolly hat pulling a dark red suitcase from camera 1?",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      52,
+      54
+     ]
+    ]
+   ],
+   "options": [
+    "28 metres",
+    "4 metres",
+    "8 metres",
+    "15 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-04",
+   "in": "layout-square",
+   "clip": "wildtrack-cam2",
+   "q": "At 1:03, about how far is the man in a stripy jumper carrying a blue bag from camera 3?",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      62,
+      64
+     ]
+    ]
+   ],
+   "options": [
+    "8 metres",
+    "4 metres",
+    "15 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-05",
+   "in": "layout-square",
+   "clip": "wildtrack-cam2",
+   "q": "At 0:44.5, about how far is the woman in a blue and white jacket from camera 3?",
+   "views": [
+    [
+     [
+      "wildtrack-cam2",
+      43.5,
+      45.5
+     ]
+    ]
+   ],
+   "options": [
+    "8 metres",
+    "4 metres",
+    "15 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-06",
+   "in": "layout-square",
+   "clip": "wildtrack-cam3",
+   "q": "At 0:50, about how far is the person with an orange rucksack and a black suitcase from camera 1?",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      49,
+      51
+     ]
+    ]
+   ],
+   "options": [
+    "15 metres",
+    "4 metres",
+    "8 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
+  },
+  {
+   "needs": [
+    "image"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "type": "choice",
+   "id": "layout-camera-07",
+   "in": "layout-square",
+   "clip": "wildtrack-cam3",
+   "q": "At 1:05, about how far is the man in a brown jacket standing with a black holdall at his feet from camera 2?",
+   "views": [
+    [
+     [
+      "wildtrack-cam3",
+      64,
+      66
+     ]
+    ]
+   ],
+   "options": [
+    "15 metres",
+    "4 metres",
+    "8 metres",
+    "28 metres"
+   ],
+   "rule": "The camera layout says where each camera is. They may not be in that camera's picture. Measure along the ground and choose the nearest distance.",
+   "steps": [
+    "find",
+    "compare"
+   ]
   }
  ]
 }

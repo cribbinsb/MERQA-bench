@@ -11,7 +11,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from .common import LETTERS, Out, existing, fair, probe, rng_for, share_out
+from .common import LETTERS, Out, existing, fair, last_options, probe, rng_for, share_out
 
 URL = "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos/resolve/main/{}"
 FPS = 30000 / 1001
@@ -60,7 +60,7 @@ def main():
         acts[c] = labels(x)
         animal[c] = next(ET.parse(x).getroot().iter("track")).get("label").lower()
         flights[n].append(c)
-    out, old = Out("kabr", clips, a.out), existing(a.out, "kabr")
+    out, old, last = Out("kabr", clips, a.out), existing(a.out, "kabr"), last_options(a.out, "kabr")
     for c in acts:
         end, keep = out.ds.duration(c), []
         for k in DOES:
@@ -140,11 +140,15 @@ def main():
             can = [(x, y, z) for x, y, z in runs3(c) if sum(w == x[0] for w, *_ in acts[c]) == 1]
             if can:
                 x, y, z = rng.choice(can)
-                o = [(y[0], z[0]), *fair(rng, follow[x[0]], (y[0], z[0]), share)]
-                if len(o) >= 4:
+                say = lambda v, w: f"{DOES[v][2]}, then {DOES[w][2][0].lower()}{DOES[w][2][1:]}"
+                pairs = {say(v, w): (v, w) for v in DOES for w in DOES}
+                o = [pairs.get(t) for t in last.get(f"kabr-{name(j)}", {}).values()]
+                if (y[0], z[0]) not in o or None in o:
+                    o = [(y[0], z[0]), *fair(rng, follow[x[0]], (y[0], z[0]), share)]
                     rng.shuffle(o)
+                if len(o) >= 4:
                     if ask(kind, name(j), "choice", f"There is one spell when the animal in the middle of the picture {DOES[x[0]][1]}. Which two things does it do straight afterwards, in order?", ["find", "order", "describe"],
-                        {"value": LETTERS[o.index((y[0], z[0]))], "events": [view(c, *y[1:]), view(c, *z[1:])], "evidence": "all", "provenance": {"cue_end": round(x[2], 2)}}, [y[0]], c=c, options={l: f"{DOES[v][2]}, then {DOES[w][2][0].lower()}{DOES[w][2][1:]}" for l, (v, w) in zip(LETTERS, o)}):
+                        {"value": LETTERS[o.index((y[0], z[0]))], "events": [view(c, *y[1:]), view(c, *z[1:])], "evidence": "all", "provenance": {"cue_end": round(x[2], 2)}}, [y[0]], c=c, options={l: say(v, w) for l, (v, w) in zip(LETTERS, o)}):
                         share_out(share, o, (y[0], z[0]))
         elif kind == "longest":
             t = Counter()

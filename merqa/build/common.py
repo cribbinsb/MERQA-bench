@@ -36,6 +36,12 @@ def existing(out, source):
     return old | ({x["id"] for x in read_json(f)} if f.exists() else set()) | {x["question"] for x in Fixes(out, source).all if "question" in x}
 
 
+def last_options(out, source):
+    """The last build's options, by question. Wrong answers are drawn to balance the whole set, so drawing them again would change them."""
+    f = Path(out, f"candidates/{source}/questions.json")
+    return {q["id"]: q["options"] for q in read_json(f) if "options" in q} if f.exists() else {}
+
+
 def save(ds, source, out, fixes):
     """Apply question fixes, write the questions and answers, and say what changed."""
     todo, folder = fixes.apply(ds), Path(out, "candidates", source)

@@ -11,19 +11,19 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,551 candidate questions. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,603 candidate questions. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,733 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,362 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Fixed CCTV and street | 1,404 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
 | Indoor cameras | 714 | STARSS23, MultiSensor-Home |
 | General video | 418 | MINERVA, Out the Window, AgentVidBench |
 | Vehicle | 413 | L2D, PIE |
 | Film | 271 | MF2, MINERVA |
-| Drone | 1,380 | KABR, MEVA drones, Okutama-Action, ReVA |
+| Drone | 1,390 | KABR, MEVA drones, Okutama-Action, ReVA |
 | Sound only (scored apart) | 260 | NOTSOFAR-1 meetings |
 
 922 of the drone questions are ReVA's own, with its published answers. They're simple, and each covers 24 seconds of a flight.

@@ -16,7 +16,7 @@ from ..check import check_dataset
 from ..data import Dataset, read_json, write_json
 from ..fixes import Fixes
 from . import written
-from .common import LETTERS, Out, existing, fair, rng_for, save, settle, share_out, utc
+from .common import LETTERS, Out, existing, fair, last_options, rng_for, save, settle, share_out, utc
 
 FPS, SYNC, MIN_HEIGHT = 30, 1.0, 50
 ZONE = "America/Indiana/Indianapolis"  # where MEVA was filmed; its file names are in local time
@@ -90,7 +90,7 @@ def make_clip(name, key, size):
 
 
 class Builder:
-    def __init__(self, labels, clips, fixes, old=()):
+    def __init__(self, labels, clips, fixes, old=(), options=None):
         self.clips, self.ds = clips, Dataset({c["id"]: c for c in clips.values()})
         self.events = defaultdict(lambda: defaultdict(list))  # activity -> clip id -> [(start, end)]
         for name, ev in labels.items():
@@ -102,7 +102,7 @@ class Builder:
         for a in ACTS:
             for c in self.ds.clips:
                 self.events[a][c] = [e for e in fixes.label(a, c, self.events[a].get(c, ())) if e[0] < self.ds.duration(c)]
-        self.old, self.collections, self.seen = set(old), {}, set()
+        self.old, self.options, self.collections, self.seen = set(old), dict(options or {}), {}, set()
 
     def inside(self, act, ids):
         """Events in these clips. Ones that overlap in time may be one event seen twice, so they are joined.
@@ -189,7 +189,7 @@ class Builder:
         # The same question over growing scopes, for the haystack curve.
         for act in RARE:
             find, _, rule, need = ACTS[act]
-            busiest = max((s for s in scopes if kind_of(s[0]) == "clip"), key=lambda s: (f"meva-nest-{act}-{s[0]}" in self.old, len(self.events[act].get(s[2][0], ()))))
+            busiest = max((s for s in scopes if kind_of(s[0]) == "clip"), key=lambda s: (f"meva-nest-{act}-{s[0]}" in self.old and bool(self.inside(act, s[2])[0]), len(self.events[act].get(s[2][0], ()))))
             clip = busiest[2][0]
             for n, p, ids in scopes:
                 if clip in ids:
@@ -222,6 +222,7 @@ class Builder:
             ev, small, raw = self.inside(act, ids)
             if raw and made[k] - zero[k] >= NUMBER[k]:
                 continue
+            kept = known(k, act, n)  # these were balanced as a set last time, so the running balance below only picks new ones
             many, ok = len({self.ds.clips[c]["camera"] for c in ids}) > 1, False
             S = lambda: self.scope(n, ids)
             if k in ("find_all", "count") and not raw and hours[n] >= 0.08 and zero[k] < NUMBER[k] // 10 and (k == "find_all" or not many):
@@ -238,7 +239,7 @@ class Builder:
             elif k == "yes_no" and hours[n] >= 0.08:
                 v = "yes" if 1 <= len(ev) <= 3 else "no" if not raw else None
                 other = {"yes": "no", "no": "yes"}.get(v)
-                if v and yes[v] < NUMBER[k] / 2 and yes[v, act] <= yes[other, act] and yes[v, kind_of(n)] <= yes[other, kind_of(n)] + 1:
+                if v and (kept or yes[v] < NUMBER[k] / 2 and yes[v, act] <= yes[other, act] and yes[v, kind_of(n)] <= yes[other, kind_of(n)] + 1):
                     ok = self.add(f"any-{act}-{n}", k, f"Is there any footage of {noun} {p}?", rule, S(), [need], ["find"], ev, v, label=act)
                     for x in (v, (v, act), (v, kind_of(n))):
                         yes[x] += ok
@@ -261,11 +262,13 @@ class Builder:
                 cams = sorted({self.ds.clips[c]["camera"] for c in ids})
                 top = per_cam.most_common(2)
                 if len(cams) >= 4 and top[0][1] >= 2 and (len(top) == 1 or top[0][1] >= top[1][1] + 2):
-                    wrong = fair(rng, {c: 0.2 + busy[c] for c in cams}, top[0][0], share)
-                    if len(wrong) < 3:
-                        continue
-                    opts = [top[0][0], *wrong]
-                    rng.shuffle(opts)
+                    opts = [o.removeprefix("Camera ") for o in self.options.get(f"meva-which-{act}-{n}", {}).values()]
+                    if top[0][0] not in opts or set(opts) - set(cams):
+                        wrong = fair(rng, {c: 0.2 + busy[c] for c in cams}, top[0][0], share)
+                        if len(wrong) < 3:
+                            continue
+                        opts = [top[0][0], *wrong]
+                        rng.shuffle(opts)
                     ok = self.add(f"which-{act}-{n}", "choice", f"Looking at the footage {p}, which camera most often shows {noun}?", rule, S(), [need],
                                   ["find", "count", "compare"], [e for e in ev if self.ds.clips[e[0]["clip"]]["camera"] == top[0][0]],
                                   LETTERS[opts.index(top[0][0])], True, dict(zip(LETTERS, (f"Camera {o}" for o in opts))))
@@ -308,7 +311,7 @@ def main():
     labels = read_labels(a.sizes)
     clips = {n: make_clip(n, *keys[n]) for n in labels}
     fixes = Fixes(a.out, "meva")
-    b = Builder(labels, clips, fixes, existing(a.out, "meva"))
+    b = Builder(labels, clips, fixes, existing(a.out, "meva"), last_options(a.out, "meva"))
     print(dict(b.build()))
     hand = Path(a.out, "written/meva.json")
     if hand.exists():  # these can use clips without labels, so they join only after the labelled questions are built
