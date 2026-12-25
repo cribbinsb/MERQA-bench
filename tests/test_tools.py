@@ -280,6 +280,20 @@ def test_explorer_site(tmp_path):
     assert get("media/s/other.mp4").status == 404 and get("../s/clips.json").status == 404 and get("", Host="elsewhere.example").status == 403
 
 
+def test_explorer_warns_before_distressing_footage(tmp_path):
+    ds, _ = saved(tmp_path)
+    (tmp_path / "q").rename(tmp_path / "candidates")
+    for n, c in enumerate(ds.clips.values()):
+        c["video"], c["dataset"] = {"file": f"set/{n}.mp4", "licence": "CC0"}, "police" if n % 2 else "other"
+        (tmp_path / "media/set").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "media/set" / f"{n}.mp4").write_bytes(b"x")
+    write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
+    _, stills, clips = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media", url="https://x.example")
+    police = {i for i, c in clips.items() if c["d"] == "police"}
+    assert police and all(clips[i]["k"] == "s" and clips[i]["warn"] for i in police) and not police & set(stills)
+    assert len(police) < len(clips) and not any("warn" in c for i, c in clips.items() if i not in police)
+
+
 def test_explorer_keeps_private_things_private(tmp_path):
     saved(tmp_path)
     with pytest.raises(SystemExit):  # not a folder of public questions

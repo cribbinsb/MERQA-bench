@@ -27,6 +27,7 @@ The `site` folder is plain files, so GitHub Pages or any other host will do. The
 
 - MINERVA is played by YouTube's own player.
 - Some sources show the question but no footage, because their terms for the video are unclear or it's distressing. `WITHHELD` in `merqa/explore.py` lists them.
+- The police videos play, but only after a warning. They have no still on their cards. `WARN`, in the same file, sets which sources get a warning and what it says.
 - **The site holds every answer.** It only accepts questions from a `candidates` or `development` folder, so held-out answers can't be published by mistake.
 
 ## Keys

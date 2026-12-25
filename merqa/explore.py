@@ -26,7 +26,9 @@ NAMES = {
     "starss23": "STARSS23", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",
 }
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
-WITHHELD = {"agentvid", "agh", "chad", "chicago", "police", "wildtrack"}
+WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
+# These have no still, and don't load until the viewer has read this and chosen to watch.
+WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
 YOUTUBE = {"minerva"}  # on a public site, played by YouTube itself
 NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
 KINDS = {".js": "text/javascript", ".css": "text/css", ".html": "text/html; charset=utf-8", ".json": "application/json", ".jpg": "image/jpeg", ".woff2": "font/woff2", ".mp4": "video/mp4", ".wav": "audio/wav", ".svg": "image/svg+xml"}
@@ -72,6 +74,8 @@ def where(ds, media, originals, public):
             kind, f, at = "y", page.split("watch?v=")[1], first["part"]["start"]
         elif public and c["dataset"] in WITHHELD:
             kind, local = None, None
+        if c["dataset"] in WARN:
+            local = None
         out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "sound": sound if kind else None, "page": page}
     ds.clips = raw
     return out
@@ -112,7 +116,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
         v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
-             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "page": f["page"]}
+             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "page": f["page"], "warn": WARN.get(x["dataset"])}
         clips[c] = {k: y for k, y in v.items() if y}
     out = Path(out)
     (out / "data").mkdir(parents=True, exist_ok=True)

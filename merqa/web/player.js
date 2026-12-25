@@ -8,6 +8,8 @@ export function ahead(a, b) {
   return a.sync && a.sync === b.sync ? 0 : null;
 }
 
+const agreed = new Set();  // warnings already accepted, until the page is reloaded
+
 export class Player {
   constructor(box, { moved, open }) {
     this.moved = moved; this.openClip = open; this.views = []; this.marks = []; this.rate = 1; this.t = 0;
@@ -36,6 +38,7 @@ export class Player {
 
   // ids: the first is the main one. t: where to start.
   load(clips, ids, t, { scope, still, play = false } = {}) {
+    this.again = () => { this.stop(); this.load(clips, ids, this.t, { scope, still, play: true }); };
     const same = ids.join() === this.views.map(v => v.id).join();
     this.scope = scope || []; this.t = Math.max(0, t);
     if (same && this.media.length) { this.seek(t); if (play) this.start(); return; }
@@ -52,6 +55,7 @@ export class Player {
   screen(v, i, still) {
     const c = v.clip, name = h('span', { class: 'cam' }, c.cam ? String(c.cam) : 'Camera ' + (i + 1));
     if (!c.k) return h('div', { class: 'screen off' }, h('div', { class: 'note' }, h('b', {}, db.index.public ? 'This footage isn’t shown here' : 'This footage can’t be played yet'), h('p', {}, db.index.public ? 'You can get it from its publisher.' : 'It’s still waiting to be converted to AV1.'), c.page && h('a', { href: c.page, target: '_blank', rel: 'noopener' }, 'Go to the publisher')));
+    if (c.warn && !agreed.has(c.warn)) return h('div', { class: 'screen off' }, h('div', { class: 'note warn' }, h('b', {}, 'This footage may be distressing'), h('p', {}, c.warn), h('button', { type: 'button', onclick: () => { agreed.add(c.warn); this.again(); } }, 'Show the footage')));
     if (c.k === 'y') {
       const f = h('iframe', { allow: 'autoplay; fullscreen; encrypted-media', allowfullscreen: true, title: 'YouTube video' }); v.frame = f;
       return h('div', { class: 'screen' }, f, h('a', { class: 'cam', href: `${c.page}&t=${Math.floor(this.t)}s`, target: '_blank', rel: 'noopener' }, 'Open on YouTube'));
