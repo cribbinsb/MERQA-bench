@@ -51,6 +51,7 @@ class Dataset:
     collections: dict = field(default_factory=dict)  # name -> list of scope entries
     questions: dict = field(default_factory=dict)
     answers: dict = field(default_factory=dict)
+    layouts: dict = field(default_factory=dict)  # dataset -> where its cameras are, for the few that have it
 
     @classmethod
     def load(cls, questions_dir, sources_dir, answers=True):
@@ -65,7 +66,7 @@ class Dataset:
                 cols[name] = entries
         ans = [a for p in sorted(q.rglob("answers*.json*")) for a in read_json(p)] if answers else []
         qs = [x for p in sorted(q.rglob("questions*.json*")) for x in read_json(p)]
-        return cls(by_id(clips), cols, by_id(qs), by_id(ans))
+        return cls(by_id(clips), cols, by_id(qs), by_id(ans), {p.parent.name: read_json(p) for p in sorted(s.rglob("cameras.json"))})
 
     def scope(self, question):
         """The question's scope as a list of (clip, start, end), with collections expanded."""

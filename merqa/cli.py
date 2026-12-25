@@ -2,7 +2,7 @@
 import argparse
 import json
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from . import baselines, check, convert, explore, fetch, hide, join, pack, report, review, suspects
@@ -76,9 +76,14 @@ def cmd_export(a):
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
     write_json(Path(a.out, "questions.json"), out)
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope(ds.collections[c]) for c in sorted(cols)})
-    write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
+    write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
                                          for i, c in ds.clips.items() if i in used])
-    print(f"{len(out)} of {len(ds.questions)} questions, {len(used)} clips, written to {a.out}")
+    cams = defaultdict(set)
+    for i in used:
+        cams[ds.clips[i]["dataset"]].add(ds.clips[i].get("camera"))
+    sites = [{**v, "site": hide.code("p", d), "cameras": [c for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
+    write_json(Path(a.out, "cameras.json"), sites)
+    print(f"{len(out)} of {len(ds.questions)} questions, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
 
 
 def read_replies(files, ds):
@@ -135,6 +140,8 @@ def show_score(res, title):
         print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
     if k["n"]:
         print(f"  Find-all lists: average precision {f(k['ap'])}; events found in the first 5, 12, 50: {f(k['found5'])}, {f(k['found12'])}, {f(k['found50'])}")
+    if res["profile"].get("camera_layout"):
+        print("  The system used the camera layouts.")
     if res["profile"].get("trained_on"):
         print(f"  Declared training footage: {t['n']} questions use it. In-range {f(t['score'])} on those, {f(t['score_without'])} on the rest")
 
@@ -189,7 +196,10 @@ def cmd_baselines(a):
 
 
 def cmd_compare(a):
-    d = compare(read_json(a.first), read_json(a.second))
+    one, two = read_json(a.first), read_json(a.second)
+    d = compare(one, two)
+    if len({bool(x["profile"].get("camera_layout")) for x in (one, two)}) > 1:
+        print("Only one of these runs used the camera layouts.")
     lo, hi = d["range"] or (None, None)
     print(f"Second minus first: {100 * d['difference']:+.1f}" + (f" (95% range {100 * lo:+.1f} to {100 * hi:+.1f})" if lo is not None else "")
           + (". Could be chance." if lo is not None and lo <= 0 <= hi else ""))

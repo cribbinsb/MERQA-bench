@@ -228,6 +228,22 @@ def test_export_uses_codes_and_score_turns_them_back(tmp_path, capsys):
     assert "MERQA 100.0" in capsys.readouterr().out
 
 
+def test_export_gives_camera_layouts(tmp_path):
+    from merqa.check import check_layout
+    ds, args = saved(tmp_path)
+    used = {c for q in ds.questions.values() for c, _, _ in ds.scope(q)}
+    name = ds.clips[min(used)]["dataset"]
+    every = {c.get("camera") for c in ds.clips.values() if c["dataset"] == name}
+    layout = {"areas": {"yard": "outside"}, "cameras": [{"camera": c, "sees": ["yard"], "heading": 90} for c in every]}
+    write_json(tmp_path / f"s/{name}/cameras.json", layout)
+    assert check_layout(ds, name, layout) == []
+    assert check_layout(ds, name, {**layout, "areas": {}}) and check_layout(ds, name, {**layout, "cameras": layout["cameras"][1:]})
+    cli.main(["export", *args, "--out", str(tmp_path / "e")])
+    (site,), clips = (json.loads((tmp_path / "e" / f"{n}.json").read_text()) for n in ("cameras", "clips"))
+    mine = [c for c in clips if c.get("site") == site["site"]]
+    assert mine and {c["camera"] for c in mine} == {c["camera"] for c in site["cameras"]} and name not in json.dumps(site["site"])
+
+
 def test_only_one_of_a_family_is_asked():
     from merqa.data import Dataset
     from merqa.hide import one_each

@@ -1,0 +1,367 @@
+{
+ "about": "x and y are metres east and north of a point in the middle of the site. height is metres above the ground there, roughly. heading is where the camera points, in degrees clockwise from north. view_angle is how wide the view is, in degrees. sees lists the areas in view, some of them small and far away.",
+ "source": "MEVA's camera calibration and site plan, CC BY 4.0",
+ "areas": {
+  "bus lot": "tarmac around the bus station, in the south-west of the site",
+  "bus shelter": "the covered platform on the south side of the bus station",
+  "bus station": "inside the bus station's waiting room",
+  "subway stairs": "steps down into the subway, just north of the bus station",
+  "subway": "the underground room at the bottom of the subway stairs",
+  "road 1": "the main road's southern stretch, between the bus station and the hospital",
+  "road 2": "the main road's middle stretch, north-east of the bus station",
+  "road 3": "the main road's northern stretch and the roundabout, south-west of the school",
+  "parking 1": "the large car park in the middle of the site, east of the main road",
+  "parking 2": "the small car park south of the school gym",
+  "parking 3": "the parking and road south-east of the school",
+  "carport": "the shelter by the admin building, on the east of the site",
+  "loading dock": "garage doors and a loading bay facing the east end of the hospital",
+  "plaza": "the paved area at the school's main entrance, west of the gym",
+  "school north": "the pavement and road along the school's north side",
+  "cafe": "the cafe inside the school, by the doors to the plaza",
+  "gym": "the gym inside the school",
+  "school doors": "the stairs and outside doors in the school's north wing",
+  "school hall": "the corridor with lockers in the school",
+  "admin hallway": "a stairwell and corridor inside the admin building"
+ },
+ "cameras": [
+  {
+   "camera": "G299",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "gym"
+   ]
+  },
+  {
+   "camera": "G300",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "school north"
+   ],
+   "x": 55,
+   "y": 105,
+   "height": 6,
+   "heading": 328,
+   "view_angle": 50,
+   "note": "Was moved or turned during the recordings: its heading was sometimes 279."
+  },
+  {
+   "camera": "G301",
+   "at": "hospital",
+   "indoors": false,
+   "sees": [
+    "loading dock"
+   ],
+   "x": 69,
+   "y": -131,
+   "height": 11,
+   "heading": 45,
+   "view_angle": 58
+  },
+  {
+   "camera": "G326",
+   "at": "admin building",
+   "indoors": true,
+   "sees": [
+    "admin hallway"
+   ]
+  },
+  {
+   "camera": "G328",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "parking 2",
+    "parking 3",
+    "carport"
+   ],
+   "x": 62,
+   "y": 81,
+   "height": 6,
+   "heading": 152,
+   "view_angle": 67
+  },
+  {
+   "camera": "G329",
+   "at": "admin building",
+   "indoors": true,
+   "sees": [
+    "admin hallway"
+   ]
+  },
+  {
+   "camera": "G330",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "gym"
+   ]
+  },
+  {
+   "camera": "G331",
+   "at": "bus station",
+   "indoors": true,
+   "sees": [
+    "bus station"
+   ]
+  },
+  {
+   "camera": "G336",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "road 3",
+    "road 2",
+    "road 1",
+    "parking 1",
+    "bus lot"
+   ],
+   "x": 6,
+   "y": 85,
+   "height": 9,
+   "heading": 185,
+   "view_angle": 47
+  },
+  {
+   "camera": "G339",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "road 1",
+    "road 2",
+    "road 3",
+    "parking 1",
+    "parking 2",
+    "bus lot",
+    "carport"
+   ],
+   "x": 51,
+   "y": 55,
+   "height": 13,
+   "heading": 220,
+   "note": "Turns between several views, so the heading is only one of them and it sees some of these areas at a time."
+  },
+  {
+   "camera": "G340",
+   "at": "bus station",
+   "indoors": false,
+   "sees": [
+    "bus lot",
+    "road 2",
+    "parking 1"
+   ],
+   "x": -16,
+   "y": -81,
+   "height": 6,
+   "heading": 58,
+   "view_angle": 34
+  },
+  {
+   "camera": "G341",
+   "at": "hospital",
+   "indoors": false,
+   "sees": [
+    "bus lot"
+   ],
+   "x": 31,
+   "y": -113,
+   "height": 15,
+   "heading": 300,
+   "view_angle": 32
+  },
+  {
+   "camera": "G419",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "school doors"
+   ]
+  },
+  {
+   "camera": "G420",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "school doors"
+   ]
+  },
+  {
+   "camera": "G421",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "cafe"
+   ]
+  },
+  {
+   "camera": "G423",
+   "at": "school",
+   "indoors": true,
+   "sees": [
+    "school hall"
+   ],
+   "note": "Moved between two spots in the corridor during the recordings."
+  },
+  {
+   "camera": "G424",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "parking 3",
+    "parking 2",
+    "parking 1",
+    "road 1",
+    "road 2",
+    "bus lot"
+   ],
+   "x": 84,
+   "y": 86,
+   "height": 7,
+   "heading": 203,
+   "view_angle": 27
+  },
+  {
+   "camera": "G436",
+   "at": "hospital",
+   "indoors": false,
+   "sees": [
+    "road 1",
+    "road 2",
+    "road 3"
+   ],
+   "x": 21,
+   "y": -130,
+   "height": 13,
+   "heading": 350,
+   "view_angle": 29
+  },
+  {
+   "camera": "G474",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "road 3",
+    "road 2"
+   ],
+   "x": 6,
+   "y": 85,
+   "height": 9,
+   "heading": 185,
+   "note": "Thermal camera beside G336, pointing the same way."
+  },
+  {
+   "camera": "G475",
+   "at": "bus station",
+   "indoors": false,
+   "sees": [
+    "bus lot",
+    "road 2"
+   ],
+   "x": -16,
+   "y": -81,
+   "height": 6,
+   "heading": 58,
+   "note": "Thermal camera beside G340, pointing the same way."
+  },
+  {
+   "camera": "G476",
+   "at": "hospital",
+   "indoors": false,
+   "sees": [
+    "bus lot"
+   ],
+   "x": 31,
+   "y": -113,
+   "height": 15,
+   "heading": 300,
+   "note": "Thermal camera beside G341, pointing the same way."
+  },
+  {
+   "camera": "G479",
+   "at": "hospital",
+   "indoors": false,
+   "sees": [
+    "loading dock"
+   ],
+   "x": 69,
+   "y": -131,
+   "height": 11,
+   "heading": 45,
+   "note": "Thermal camera beside G301, pointing the same way."
+  },
+  {
+   "camera": "G505",
+   "at": "bus station",
+   "indoors": false,
+   "sees": [
+    "bus shelter",
+    "bus lot"
+   ],
+   "x": -20,
+   "y": -83,
+   "height": 6,
+   "heading": 179,
+   "view_angle": 66
+  },
+  {
+   "camera": "G506",
+   "at": "bus station",
+   "indoors": false,
+   "sees": [
+    "bus shelter"
+   ],
+   "x": -20,
+   "y": -93,
+   "height": 7,
+   "heading": 353,
+   "view_angle": 67
+  },
+  {
+   "camera": "G508",
+   "at": "subway",
+   "indoors": true,
+   "sees": [
+    "subway"
+   ]
+  },
+  {
+   "camera": "G509",
+   "at": "subway",
+   "indoors": false,
+   "sees": [
+    "subway stairs"
+   ],
+   "x": -28,
+   "y": -41,
+   "height": 4,
+   "heading": 336,
+   "view_angle": 71
+  },
+  {
+   "camera": "G638",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "plaza"
+   ],
+   "x": 10,
+   "y": 85,
+   "height": 8,
+   "heading": 126,
+   "view_angle": 66
+  },
+  {
+   "camera": "G639",
+   "at": "school",
+   "indoors": false,
+   "sees": [
+    "school north"
+   ],
+   "x": 48,
+   "y": 104,
+   "height": 11,
+   "heading": 284
+  }
+ ]
+}

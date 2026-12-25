@@ -117,7 +117,7 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
             "haystack": "Haystack size", "type": "Question type"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
-    limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on")}
+    limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on", "camera_layout")}
     seen = (f"<p><b>Declared training footage:</b> {tr['n']} of these questions use footage the system was trained on. In-range score on those: {pct(tr['score'])}. On the rest: {pct(tr['score_without'])}.</p>"
             if res["profile"].get("trained_on") else "")
     said = f"<p>Declared limits: {escape(', '.join(f'{k} {v}' for k, v in limits.items()))}</p>" if limits else ""

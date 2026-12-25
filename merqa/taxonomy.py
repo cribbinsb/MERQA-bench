@@ -75,7 +75,7 @@ PROFILES = {
     "small-haystack": {"max_haystack_hours": 1},
     "search-only": {"question_types": list(FIND_TYPES)},
 }
-PROFILE_KEYS = {"system", "needs", "combine_devices", "max_devices", "max_haystack_hours", "question_types", "trained_on"}
+PROFILE_KEYS = {"system", "needs", "combine_devices", "max_devices", "max_haystack_hours", "question_types", "trained_on", "camera_layout"}
 
 
 def supported(profile, question, placed):

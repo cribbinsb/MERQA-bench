@@ -4,6 +4,7 @@
 data/
   sources/<source>/clips.json          the footage
   sources/<source>/collections.json    named groups of clips, shared by many questions
+  sources/<source>/cameras.json        where the cameras are, for sources that have it
   sources/<source>/pack.json           how short pieces are joined, for sources that need it
   candidates/<source>/questions.json   questions
   candidates/<source>/answers.json     answers, never shown to a system
@@ -35,6 +36,21 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`start_utc`** is always UTC and ends in `Z`. It's missing or `null` if the time was never published.
 - **`clock`**: `real`, or `nominal` if the date or time zone is made up. Nominal times are still right between clips of the same source.
 - **`sync`**: clips with the same name here started at the same moment, even if nobody knows when that was.
+
+## Camera layout
+
+`cameras.json` says where a source's cameras are. Only MEVA has one so far.
+
+```json
+{"areas": {"loading dock": "garage doors and a loading bay facing the east end of the hospital"},
+ "cameras": [{"camera": "G301", "at": "hospital", "indoors": false, "sees": ["loading dock"],
+              "x": 69, "y": -131, "height": 11, "heading": 45, "view_angle": 58}]}
+```
+
+- **`x`, `y`**: metres east and north of a point on the site. `height` is in metres.
+- **`heading`**: where the camera points, in degrees clockwise from north. `view_angle` is how wide its view is.
+- **`sees`**: areas in view, each described in `areas`. Cameras that share an area overlap.
+- **`note`**: anything unusual, such as a camera that turns. Positions are left out where they aren't known, as with most indoor cameras.
 
 ## Question
 

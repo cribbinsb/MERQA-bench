@@ -27,6 +27,7 @@ h1, h2, p { margin: 0 }
 .reset { padding: 6px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--lift); font-weight: 500; font-size: 15px } .reset:hover { border-color: var(--ink) } .reset:disabled { opacity: .5; cursor: default; border-color: var(--line) }
 .quiet { font-weight: 500; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line) }
 .quiet:hover { text-decoration-color: currentColor }
+.project { display: flex; align-items: center; gap: 8px; margin-left: auto; padding: 7px 14px; border-radius: 6px; background: var(--ink); color: var(--panel); font-weight: 500; font-size: 15px; text-decoration: none; white-space: nowrap } .project:hover { opacity: .85 }
 
 .over { background: var(--panel); padding: 26px 28px 20px; border-bottom: 1px solid var(--line) }
 .overhead { display: flex; align-items: center; justify-content: space-between; gap: 12px 30px; flex-wrap: wrap }

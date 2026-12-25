@@ -341,7 +341,7 @@ def compare(a, b, samples=1000):
     """Difference in MERQA score between two results on the same questions, b minus a."""
     if a.get("labels") != b.get("labels"):
         raise ValueError("the two results used different versions of the labels; run merqa rescore on both")
-    declared = lambda x: {k: v for k, v in (x.get("profile") or {}).items() if k not in ("system", "trained_on")}
+    declared = lambda x: {k: v for k, v in (x.get("profile") or {}).items() if k not in ("system", "trained_on", "camera_layout")}
     if declared(a) != declared(b):
         raise ValueError("the two runs declared different capabilities; score both with the same profile")
     left = {r["id"]: r for r in a["rows"]}

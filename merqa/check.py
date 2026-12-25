@@ -174,9 +174,21 @@ def check_order(ds, kind, events, ignore):
 PRIVATE = re.compile(r"[\w.+-]+@[\w-]+\.\w+|\b\d{3}[-. ]\d{3}[-. ]\d{4}\b|date of birth|home address", re.I)
 
 
+def check_layout(ds, name, v):
+    """A layout has every camera of its dataset once, and only names areas it describes."""
+    have, cams = {c.get("camera") for c in ds.clips.values() if c["dataset"] == name}, [c["camera"] for c in v["cameras"]]
+    e = [f"camera {c} is listed twice" for c in set(cams) if cams.count(c) > 1] + [f"no camera {c} in the clips" for c in set(cams) - have] + [f"camera {c} is missing" for c in have - set(cams)]
+    for c in v["cameras"]:
+        e += [f"camera {c['camera']} sees {x}, which isn't described" for x in c.get("sees", []) if x not in v["areas"]]
+        if not 0 <= c.get("heading", 0) < 360:
+            e.append(f"camera {c['camera']} has a bad heading")
+    return e
+
+
 def check_dataset(ds, tier="development", tiling=True):
     """All problems, as a list of (id, message)."""
     out = [(c["id"], m) for c in ds.clips.values() for m in check_clip(c)]
+    out += [(f"{n} cameras", m) for n, v in ds.layouts.items() for m in check_layout(ds, n, v)]
     pairs, words = defaultdict(list), {}
     for qid, q in ds.questions.items():
         found = check_question(ds, q)
