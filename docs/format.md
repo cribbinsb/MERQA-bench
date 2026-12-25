@@ -39,7 +39,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 
 ## Camera layout
 
-`cameras.json` says where a source's cameras are. Only MEVA has one so far.
+`cameras.json` says where a source's cameras are. MEVA, RoundaboutHD, WILDTRACK, CHAD, MultiSensor-Home and Toulouse Campus have one. The first three come from camera calibration. The others are read off the publisher's map or floor plan, so they're rough, and CHAD and MultiSensor-Home have directions but no positions.
 
 ```json
 {"areas": {"loading dock": "garage doors and a loading bay facing the east end of the hospital"},
@@ -48,7 +48,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 ```
 
 - **`x`, `y`**: metres east and north of a point on the site. `height` is in metres.
-- **`heading`**: where the camera points, in degrees clockwise from north. `view_angle` is how wide its view is.
+- **`heading`**: where the camera points, in degrees clockwise from north. Where north isn't known, `about` says which direction counts as 0, and `x` and `y` follow it too. `view_angle` is how wide its view is.
 - **`sees`**: areas in view, each described in `areas`. Cameras that share an area overlap.
 - **`note`**: anything unusual, such as a camera that turns. Positions are left out where they aren't known, as with most indoor cameras.
 

@@ -1,0 +1,247 @@
+{
+ "about": "x and y are metres right and up from the main building's entrance path, on the publisher's map. heading is where the camera points, in degrees clockwise from the top of that map, which may not be north. All of it is read off the map by eye, taking a parking bay as 2.5 metres wide. Cameras around the main building are placed to within a few metres, and the others to within about 30.",
+ "source": "The camera maps on the Toulouse Campus Surveillance Dataset's web page",
+ "areas": {
+  "main building front": "the main building's entrance, the path from it, two blue parking bays, and the road past them",
+  "main road": "the road past the front of the main building, seen from one end, with the front in the distance",
+  "walkway": "a paved walkway lined with posts, south-west of the main building on the map",
+  "west road": "the road and green to the left of the main building on the map",
+  "west road north": "the bend and crossing at the top end of the west road",
+  "west car park": "a car park below the west road",
+  "south road": "a side road running up towards the main building from the bottom of the map",
+  "south walkway": "a paved path beside a low building, at the bottom left of the map"
+ },
+ "cameras": [
+  {
+   "camera": "C1",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -32,
+   "y": -2,
+   "heading": 60
+  },
+  {
+   "camera": "C2",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 3,
+   "y": -7,
+   "heading": 0
+  },
+  {
+   "camera": "C3",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 14,
+   "y": 27,
+   "heading": 195
+  },
+  {
+   "camera": "C4",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 9,
+   "y": 28,
+   "heading": 195
+  },
+  {
+   "camera": "C6",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "main road"
+   ],
+   "x": 46,
+   "y": 2,
+   "heading": 270
+  },
+  {
+   "camera": "C7",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -13,
+   "y": 28,
+   "heading": 155
+  },
+  {
+   "camera": "C8",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "walkway"
+   ],
+   "x": -65,
+   "y": -48,
+   "heading": 125
+  },
+  {
+   "camera": "C9",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "west road"
+   ],
+   "x": -141,
+   "y": -1,
+   "heading": 0
+  },
+  {
+   "camera": "C10",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "west road north"
+   ],
+   "x": -142,
+   "y": 115,
+   "heading": 180
+  },
+  {
+   "camera": "C11",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "west car park"
+   ],
+   "x": -118,
+   "y": -74,
+   "heading": 195
+  },
+  {
+   "camera": "C12",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "south road"
+   ],
+   "x": 39,
+   "y": -127,
+   "heading": 0
+  },
+  {
+   "camera": "C13",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "south walkway"
+   ],
+   "x": -65,
+   "y": -121,
+   "heading": 90
+  },
+  {
+   "camera": "C14",
+   "at": "elsewhere on the campus",
+   "indoors": false,
+   "sees": [
+    "main road"
+   ],
+   "x": -74,
+   "y": 9,
+   "heading": 90
+  },
+  {
+   "camera": "C15",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 11,
+   "y": -7,
+   "heading": 340
+  },
+  {
+   "camera": "C17",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -44,
+   "y": 26,
+   "heading": 105
+  },
+  {
+   "camera": "C18",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 7,
+   "y": -8,
+   "heading": 350
+  },
+  {
+   "camera": "C21",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -3,
+   "y": -7,
+   "heading": 10
+  },
+  {
+   "camera": "C22",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -6,
+   "y": -4,
+   "heading": 30
+  },
+  {
+   "camera": "C23",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -7,
+   "y": 28,
+   "heading": 175
+  },
+  {
+   "camera": "C24",
+   "at": "main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": -25,
+   "y": -4,
+   "heading": 55
+  },
+  {
+   "camera": "C25",
+   "at": "in front of the main building",
+   "indoors": false,
+   "sees": [
+    "main building front"
+   ],
+   "x": 20,
+   "y": 2,
+   "heading": 295
+  }
+ ]
+}

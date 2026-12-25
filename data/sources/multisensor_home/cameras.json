@@ -1,0 +1,112 @@
+{
+ "about": "heading is where the camera points, in degrees clockwise from the top of the publisher's floor plan of that home, which may not be north. Headings are to the nearest 45 degrees. The two homes are different places.",
+ "source": "The floor plans published with MultiSensor-Home",
+ "areas": {
+  "home 1 living room": "the sofa, low table and television in home 1",
+  "home 1 dining area": "the dining table in home 1, open to the living room",
+  "home 2 entrance": "the door into home 2, and the floor beside it",
+  "home 2 sofa area": "the sofa, low table and television in home 2",
+  "home 2 kitchen": "the counter and sink in home 2",
+  "home 2 dining area": "the dining table in home 2, by the windows"
+ },
+ "cameras": [
+  {
+   "camera": "home 1 camera 1",
+   "at": "living room, top right corner by the balcony",
+   "indoors": true,
+   "sees": [
+    "home 1 living room"
+   ],
+   "heading": 225
+  },
+  {
+   "camera": "home 1 camera 2",
+   "at": "living room, top left corner by the balcony",
+   "indoors": true,
+   "sees": [
+    "home 1 living room"
+   ],
+   "heading": 135
+  },
+  {
+   "camera": "home 1 camera 3",
+   "at": "living room, bottom left corner behind the television",
+   "indoors": true,
+   "sees": [
+    "home 1 living room"
+   ],
+   "heading": 45
+  },
+  {
+   "camera": "home 1 camera 4",
+   "at": "dining area, top left corner",
+   "indoors": true,
+   "sees": [
+    "home 1 dining area",
+    "home 1 living room"
+   ],
+   "heading": 135
+  },
+  {
+   "camera": "home 1 camera 5",
+   "at": "dining area, by the kitchen door",
+   "indoors": true,
+   "sees": [
+    "home 1 dining area",
+    "home 1 living room"
+   ],
+   "heading": 45
+  },
+  {
+   "camera": "home 2 camera 1",
+   "at": "near the entrance, at the bottom left",
+   "indoors": true,
+   "sees": [
+    "home 2 entrance"
+   ],
+   "heading": 315
+  },
+  {
+   "camera": "home 2 camera 2",
+   "at": "bottom right corner by the windows",
+   "indoors": true,
+   "sees": [
+    "home 2 dining area",
+    "home 2 kitchen",
+    "home 2 sofa area",
+    "home 2 entrance"
+   ],
+   "heading": 315
+  },
+  {
+   "camera": "home 2 camera 3",
+   "at": "top right corner by the windows",
+   "indoors": true,
+   "sees": [
+    "home 2 kitchen",
+    "home 2 dining area"
+   ],
+   "heading": 180
+  },
+  {
+   "camera": "home 2 camera 4",
+   "at": "top left corner beside the television",
+   "indoors": true,
+   "sees": [
+    "home 2 sofa area",
+    "home 2 kitchen"
+   ],
+   "heading": 135
+  },
+  {
+   "camera": "home 2 camera 5",
+   "at": "behind the sofa, on the left",
+   "indoors": true,
+   "sees": [
+    "home 2 sofa area",
+    "home 2 kitchen"
+   ],
+   "heading": 45
+  }
+ ]
+}

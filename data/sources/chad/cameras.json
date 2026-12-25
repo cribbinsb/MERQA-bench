@@ -1,0 +1,52 @@
+{
+ "about": "heading is where the camera points, in degrees clockwise from the top of the publisher's overhead picture, which may not be north. The shops are along the top edge. Headings are read off the picture, so they're rough.",
+ "source": "The overhead picture published with CHAD",
+ "areas": {
+  "car park": "the parking bays and the tarmac between them",
+  "patio": "the cafe's outdoor tables behind a hedge, to the right of the middle of the shops",
+  "shop front": "the pavement along the shops, to the left of the patio"
+ },
+ "cameras": [
+  {
+   "camera": "camera 1",
+   "at": "above the shops, in the middle",
+   "indoors": false,
+   "sees": [
+    "car park",
+    "patio"
+   ],
+   "heading": 180
+  },
+  {
+   "camera": "camera 2",
+   "at": "on the grass at the bottom right",
+   "indoors": false,
+   "sees": [
+    "car park",
+    "patio"
+   ],
+   "heading": 335
+  },
+  {
+   "camera": "camera 3",
+   "at": "on the grass at the bottom left",
+   "indoors": false,
+   "sees": [
+    "car park",
+    "patio"
+   ],
+   "heading": 45
+  },
+  {
+   "camera": "camera 4",
+   "at": "beside the shops at the top left",
+   "indoors": false,
+   "sees": [
+    "shop front",
+    "car park",
+    "patio"
+   ],
+   "heading": 100
+  }
+ ]
+}

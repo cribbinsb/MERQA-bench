@@ -1,0 +1,64 @@
+{
+ "about": "x and y are metres east and north of a point midway along the road. height is metres above the ground. heading is where the camera points, in degrees clockwise from north. view_angle is how wide the view is, in degrees. The four roundabouts are along one road, and no two cameras overlap.",
+ "source": "RoundaboutHD's fitted camera models",
+ "areas": {
+  "roundabout 1": "the westernmost roundabout",
+  "roundabout 2": "the second from the west roundabout",
+  "roundabout 3": "the third from the west roundabout",
+  "roundabout 4": "the easternmost roundabout"
+ },
+ "cameras": [
+  {
+   "camera": "camera 1",
+   "at": "roundabout 1",
+   "indoors": false,
+   "sees": [
+    "roundabout 1"
+   ],
+   "x": -1083,
+   "y": -8,
+   "height": 8,
+   "heading": 255,
+   "view_angle": 81
+  },
+  {
+   "camera": "camera 2",
+   "at": "roundabout 2",
+   "indoors": false,
+   "sees": [
+    "roundabout 2"
+   ],
+   "x": -464,
+   "y": -8,
+   "height": 8,
+   "heading": 256,
+   "view_angle": 79
+  },
+  {
+   "camera": "camera 3",
+   "at": "roundabout 3",
+   "indoors": false,
+   "sees": [
+    "roundabout 3"
+   ],
+   "x": 393,
+   "y": 37,
+   "height": 8,
+   "heading": 168,
+   "view_angle": 79
+  },
+  {
+   "camera": "camera 4",
+   "at": "roundabout 4",
+   "indoors": false,
+   "sees": [
+    "roundabout 4"
+   ],
+   "x": 1155,
+   "y": -20,
+   "height": 8,
+   "heading": 78,
+   "view_angle": 80
+  }
+ ]
+}

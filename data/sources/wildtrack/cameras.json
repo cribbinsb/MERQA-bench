@@ -1,0 +1,61 @@
+{
+ "about": "x and y are metres from a point on the square. heading is where the camera points, in degrees clockwise from the y direction, which isn't north. height is metres above the ground. view_angle is how wide the view is, in degrees.",
+ "source": "WILDTRACK's camera calibration",
+ "areas": {
+  "square": "the open paved square outside the building, which every camera sees from a different side"
+ },
+ "cameras": [
+  {
+   "camera": "camera 1",
+   "at": "edge of the square",
+   "indoors": false,
+   "sees": [
+    "square"
+   ],
+   "x": 9.1,
+   "y": -5.8,
+   "height": 2.9,
+   "heading": 332,
+   "view_angle": 58
+  },
+  {
+   "camera": "camera 2",
+   "at": "edge of the square",
+   "indoors": false,
+   "sees": [
+    "square"
+   ],
+   "x": -1.1,
+   "y": 23.8,
+   "height": 2.0,
+   "heading": 147,
+   "view_angle": 59
+  },
+  {
+   "camera": "camera 3",
+   "at": "edge of the square",
+   "indoors": false,
+   "sees": [
+    "square"
+   ],
+   "x": 9.0,
+   "y": 17.7,
+   "height": 2.6,
+   "heading": 205,
+   "view_angle": 58
+  },
+  {
+   "camera": "camera 4",
+   "at": "edge of the square",
+   "indoors": false,
+   "sees": [
+    "square"
+   ],
+   "x": 9.0,
+   "y": -5.8,
+   "height": 2.8,
+   "heading": 301,
+   "view_angle": 58
+  }
+ ]
+}
