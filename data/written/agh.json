@@ -1,1 +1,963 @@
-{"clips": [{"id": "agh-1", "file": "AGH_Parking_ALPR/agh_src1_hrc0.mp4", "category": "cctv", "group": "agh-1", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-4", "file": "AGH_Parking_ALPR/agh_src4_hrc0.mp4", "category": "cctv", "group": "agh-4", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-5", "file": "AGH_Parking_ALPR/agh_src5_hrc0.mp4", "category": "cctv", "group": "agh-5", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-6", "file": "AGH_Parking_ALPR/agh_src6_hrc0.mp4", "category": "cctv", "group": "agh-6", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-7", "file": "AGH_Parking_ALPR/agh_src7_hrc0.mp4", "category": "cctv", "group": "agh-7", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-8", "file": "AGH_Parking_ALPR/agh_src8_hrc0.mp4", "category": "cctv", "group": "agh-8", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-10", "file": "AGH_Parking_ALPR/agh_src10_hrc0.mp4", "category": "cctv", "group": "agh-10", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-11", "file": "AGH_Parking_ALPR/agh_src11_hrc0.mp4", "category": "cctv", "group": "agh-11", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-12", "file": "AGH_Parking_ALPR/agh_src12_hrc0.mp4", "category": "cctv", "group": "agh-12", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-13", "file": "AGH_Parking_ALPR/agh_src13_hrc0.mp4", "category": "cctv", "group": "agh-13", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-15", "file": "AGH_Parking_ALPR/agh_src15_hrc0.mp4", "category": "cctv", "group": "agh-15", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-18", "file": "AGH_Parking_ALPR/agh_src18_hrc0.mp4", "category": "cctv", "group": "agh-18", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-20", "file": "AGH_Parking_ALPR/agh_src20_hrc0.mp4", "category": "cctv", "group": "agh-20", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-21", "file": "AGH_Parking_ALPR/agh_src21_hrc0.mp4", "category": "cctv", "group": "agh-21", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-22", "file": "AGH_Parking_ALPR/agh_src22_hrc0.mp4", "category": "cctv", "group": "agh-22", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-23", "file": "AGH_Parking_ALPR/agh_src23_hrc0.mp4", "category": "cctv", "group": "agh-23", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-24", "file": "AGH_Parking_ALPR/agh_src24_hrc0.mp4", "category": "cctv", "group": "agh-24", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-25", "file": "AGH_Parking_ALPR/agh_src25_hrc0.mp4", "category": "cctv", "group": "agh-25", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-26", "file": "AGH_Parking_ALPR/agh_src26_hrc0.mp4", "category": "cctv", "group": "agh-26", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-27", "file": "AGH_Parking_ALPR/agh_src27_hrc0.mp4", "category": "cctv", "group": "agh-27", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-28", "file": "AGH_Parking_ALPR/agh_src28_hrc0.mp4", "category": "cctv", "group": "agh-28", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}, {"id": "agh-30", "file": "AGH_Parking_ALPR/agh_src30_hrc0.mp4", "category": "cctv", "group": "agh-30", "camera": "car park barrier", "licence": "AGH public test set; free for research, please cite", "page": "https://qoe.agh.edu.pl/parking-database"}], "questions": [{"id": "red-1", "type": "find_all", "q": "Find every red car that uses the barrier.", "views": [[["agh-4", 0, 20.52]], [["agh-23", 0, 20.52]], [["agh-24", 0, 20.0]]], "clip": "agh-4", "needs": ["image"], "steps": ["find"], "use": ["video"], "rule": "Going in or out. Ignore cars passing on the road behind.", "complete": "source", "wide": true}, {"id": "red-2", "type": "choice", "q": "Three red cars use the barrier. How many of them are driving out?", "views": [[["agh-4", 0, 20.52]], [["agh-23", 0, 20.52]], [["agh-24", 0, 20.0]]], "clip": "agh-4", "needs": ["motion"], "steps": ["find", "find", "find", "count"], "use": ["video"], "options": ["One", "None", "Two", "All three"], "all": true, "wide": true}, {"id": "austria", "type": "find_one", "q": "Find the vehicle whose number plate isn't from Poland.", "views": [[["agh-30", 0, 20.52]]], "clip": "agh-30", "needs": ["text"], "steps": ["find", "compare"], "use": ["video"], "rule": "Any time while it's in view.", "wide": true}, {"id": "spare", "type": "find_one", "q": "Find the off-roader with a spare wheel on its back door driving out.", "views": [[["agh-26", 0, 20.52]]], "clip": "agh-26", "needs": ["image"], "steps": ["find"], "use": ["video"], "rule": "Any time while it's in view.", "wide": true}, {"id": "make-2", "type": "choice", "q": "What make is the white van waiting at the barrier?", "views": [[["agh-30", 0, 20.52]]], "clip": "agh-30", "needs": ["text", "image"], "steps": ["find", "describe"], "use": ["video"], "options": ["Citroen", "Renault", "Ford", "Opel"], "wide": true}, {"id": "van-red", "type": "yes_no", "q": "Does a red van use the barrier?", "views": [], "clip": "agh-1", "needs": ["image"], "steps": ["find"], "use": ["video"], "value": "no", "complete": "source", "rule": "Going in or out. Ignore the road behind.", "wide": true}, {"id": "horse", "type": "yes_no", "q": "Is there a horse in any of these recordings?", "views": [], "clip": "agh-1", "needs": ["image"], "steps": ["find"], "use": ["video"], "value": "no", "complete": "source", "wide": true}, {"id": "out", "type": "count", "q": "How many vehicles drive out of the car park through the barrier?", "views": [[["agh-1", 0, 20.52]], [["agh-6", 0, 20.32]], [["agh-11", 0, 20.4]], [["agh-12", 0, 20.52]], [["agh-21", 0, 20.52]], [["agh-24", 0, 20.0]], [["agh-26", 0, 20.52]], [["agh-27", 0, 20.52]]], "clip": "agh-1", "needs": ["motion"], "steps": ["find", "count"], "use": ["video"], "value": 8, "rule": "Vehicles driving out have their backs to the camera. Count one in each recording at most.", "complete": "source", "wide": true}]}
+{
+"clips": [
+{
+"id": "agh-1",
+"file": "AGH_Parking_ALPR/agh_src1_hrc0.mp4",
+"category": "cctv",
+"group": "agh-1",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-4",
+"file": "AGH_Parking_ALPR/agh_src4_hrc0.mp4",
+"category": "cctv",
+"group": "agh-4",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-5",
+"file": "AGH_Parking_ALPR/agh_src5_hrc0.mp4",
+"category": "cctv",
+"group": "agh-5",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-6",
+"file": "AGH_Parking_ALPR/agh_src6_hrc0.mp4",
+"category": "cctv",
+"group": "agh-6",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-7",
+"file": "AGH_Parking_ALPR/agh_src7_hrc0.mp4",
+"category": "cctv",
+"group": "agh-7",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-8",
+"file": "AGH_Parking_ALPR/agh_src8_hrc0.mp4",
+"category": "cctv",
+"group": "agh-8",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-10",
+"file": "AGH_Parking_ALPR/agh_src10_hrc0.mp4",
+"category": "cctv",
+"group": "agh-10",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-11",
+"file": "AGH_Parking_ALPR/agh_src11_hrc0.mp4",
+"category": "cctv",
+"group": "agh-11",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-12",
+"file": "AGH_Parking_ALPR/agh_src12_hrc0.mp4",
+"category": "cctv",
+"group": "agh-12",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-13",
+"file": "AGH_Parking_ALPR/agh_src13_hrc0.mp4",
+"category": "cctv",
+"group": "agh-13",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-15",
+"file": "AGH_Parking_ALPR/agh_src15_hrc0.mp4",
+"category": "cctv",
+"group": "agh-15",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-18",
+"file": "AGH_Parking_ALPR/agh_src18_hrc0.mp4",
+"category": "cctv",
+"group": "agh-18",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-20",
+"file": "AGH_Parking_ALPR/agh_src20_hrc0.mp4",
+"category": "cctv",
+"group": "agh-20",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-21",
+"file": "AGH_Parking_ALPR/agh_src21_hrc0.mp4",
+"category": "cctv",
+"group": "agh-21",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-22",
+"file": "AGH_Parking_ALPR/agh_src22_hrc0.mp4",
+"category": "cctv",
+"group": "agh-22",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-23",
+"file": "AGH_Parking_ALPR/agh_src23_hrc0.mp4",
+"category": "cctv",
+"group": "agh-23",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-24",
+"file": "AGH_Parking_ALPR/agh_src24_hrc0.mp4",
+"category": "cctv",
+"group": "agh-24",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-25",
+"file": "AGH_Parking_ALPR/agh_src25_hrc0.mp4",
+"category": "cctv",
+"group": "agh-25",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-26",
+"file": "AGH_Parking_ALPR/agh_src26_hrc0.mp4",
+"category": "cctv",
+"group": "agh-26",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-27",
+"file": "AGH_Parking_ALPR/agh_src27_hrc0.mp4",
+"category": "cctv",
+"group": "agh-27",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-28",
+"file": "AGH_Parking_ALPR/agh_src28_hrc0.mp4",
+"category": "cctv",
+"group": "agh-28",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+},
+{
+"id": "agh-30",
+"file": "AGH_Parking_ALPR/agh_src30_hrc0.mp4",
+"category": "cctv",
+"group": "agh-30",
+"camera": "car park barrier",
+"licence": "AGH public test set; free for research, please cite",
+"page": "https://qoe.agh.edu.pl/parking-database"
+}
+],
+"questions": [
+{
+"id": "plate-1",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 439HA.",
+"views": [
+[
+[
+"agh-5",
+0,
+19.24
+]
+]
+],
+"clip": "agh-5",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-2",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 539JK.",
+"views": [
+[
+[
+"agh-7",
+0,
+20.36
+]
+]
+],
+"clip": "agh-7",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-3",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 731GW.",
+"views": [
+[
+[
+"agh-11",
+0,
+20.4
+]
+]
+],
+"clip": "agh-11",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-4",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 992ES.",
+"views": [
+[
+[
+"agh-13",
+0,
+19.24
+]
+]
+],
+"clip": "agh-13",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-5",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 3527L.",
+"views": [
+[
+[
+"agh-18",
+0,
+20.0
+]
+]
+],
+"clip": "agh-18",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-6",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 9195N.",
+"views": [
+[
+[
+"agh-22",
+0,
+20.52
+]
+]
+],
+"clip": "agh-22",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-7",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KR 9764S.",
+"views": [
+[
+[
+"agh-25",
+0,
+20.52
+]
+]
+],
+"clip": "agh-25",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "plate-8",
+"type": "find_one",
+"q": "Find the vehicle with the number plate KRA 3HP2.",
+"views": [
+[
+[
+"agh-26",
+0,
+20.52
+]
+]
+],
+"clip": "agh-26",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "read-1",
+"type": "read_text",
+"q": "What is the number plate of the white van waiting at the barrier?",
+"views": [
+[
+[
+"agh-30",
+0,
+20.52
+]
+]
+],
+"clip": "agh-30",
+"needs": [
+"image",
+"text"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"value": "W67045W",
+"rule": "Letters and digits only; spaces don't matter.",
+"wide": true
+},
+{
+"id": "read-2",
+"type": "read_text",
+"q": "What is the number plate of the vehicle with URBAN CRUISER written across its back?",
+"views": [
+[
+[
+"agh-12",
+0,
+20.52
+]
+]
+],
+"clip": "agh-12",
+"needs": [
+"image",
+"text"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"value": "KR960MF",
+"rule": "Letters and digits only; spaces don't matter.",
+"wide": true
+},
+{
+"id": "read-3",
+"type": "read_text",
+"q": "What is the number plate of the red car that drives out of the car park?",
+"views": [
+[
+[
+"agh-24",
+0,
+20.0
+]
+]
+],
+"clip": "agh-24",
+"needs": [
+"image",
+"text"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"value": "KR9611U",
+"rule": "Letters and digits only; spaces don't matter.",
+"wide": true
+},
+{
+"id": "read-4",
+"type": "read_text",
+"q": "What is the number plate of the grey Toyota hatchback that comes in?",
+"views": [
+[
+[
+"agh-8",
+0,
+20.52
+]
+]
+],
+"clip": "agh-8",
+"needs": [
+"image",
+"text"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"value": "KR642LU",
+"rule": "Letters and digits only; spaces don't matter.",
+"wide": true
+},
+{
+"id": "read-5",
+"type": "read_text",
+"q": "What is the number plate of the pale gold Renault that comes in?",
+"views": [
+[
+[
+"agh-10",
+0,
+20.6
+]
+]
+],
+"clip": "agh-10",
+"needs": [
+"image",
+"text"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"value": "KR701KN",
+"rule": "Letters and digits only; spaces don't matter.",
+"wide": true
+},
+{
+"id": "red-1",
+"type": "find_all",
+"q": "Find every red car that uses the barrier.",
+"views": [
+[
+[
+"agh-4",
+0,
+20.52
+]
+],
+[
+[
+"agh-23",
+0,
+20.52
+]
+],
+[
+[
+"agh-24",
+0,
+20.0
+]
+]
+],
+"clip": "agh-4",
+"needs": [
+"image"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Going in or out. Ignore cars passing on the road behind.",
+"complete": "source",
+"wide": true
+},
+{
+"id": "red-2",
+"type": "choice",
+"q": "Three red cars use the barrier. How many of them are driving out?",
+"views": [
+[
+[
+"agh-4",
+0,
+20.52
+]
+],
+[
+[
+"agh-23",
+0,
+20.52
+]
+],
+[
+[
+"agh-24",
+0,
+20.0
+]
+]
+],
+"clip": "agh-4",
+"needs": [
+"motion"
+],
+"steps": [
+"find",
+"find",
+"find",
+"count"
+],
+"use": [
+"video"
+],
+"options": [
+"One",
+"None",
+"Two",
+"All three"
+],
+"all": true,
+"wide": true
+},
+{
+"id": "austria",
+"type": "find_one",
+"q": "Find the vehicle whose number plate isn't from Poland.",
+"views": [
+[
+[
+"agh-30",
+0,
+20.52
+]
+]
+],
+"clip": "agh-30",
+"needs": [
+"text"
+],
+"steps": [
+"find",
+"compare"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "spare",
+"type": "find_one",
+"q": "Find the off-roader with a spare wheel on its back door driving out.",
+"views": [
+[
+[
+"agh-26",
+0,
+20.52
+]
+]
+],
+"clip": "agh-26",
+"needs": [
+"image"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"rule": "Any time while it's in view.",
+"wide": true
+},
+{
+"id": "make-1",
+"type": "choice",
+"q": "What make is the car with the number plate KR 9195N?",
+"views": [
+[
+[
+"agh-22",
+0,
+20.52
+]
+]
+],
+"clip": "agh-22",
+"needs": [
+"text",
+"image"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"options": [
+"Opel",
+"Fiat",
+"Skoda",
+"Peugeot"
+],
+"wide": true
+},
+{
+"id": "make-2",
+"type": "choice",
+"q": "What make is the white van waiting at the barrier?",
+"views": [
+[
+[
+"agh-30",
+0,
+20.52
+]
+]
+],
+"clip": "agh-30",
+"needs": [
+"text",
+"image"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"options": [
+"Citroen",
+"Renault",
+"Ford",
+"Opel"
+],
+"wide": true
+},
+{
+"id": "make-3",
+"type": "choice",
+"q": "What make is the car with the number plate KR 992ES?",
+"views": [
+[
+[
+"agh-13",
+0,
+19.24
+]
+]
+],
+"clip": "agh-13",
+"needs": [
+"text",
+"image"
+],
+"steps": [
+"find",
+"describe"
+],
+"use": [
+"video"
+],
+"options": [
+"Mazda",
+"Toyota",
+"Volkswagen",
+"Seat"
+],
+"wide": true
+},
+{
+"id": "van-red",
+"type": "yes_no",
+"q": "Does a red van use the barrier?",
+"views": [],
+"clip": "agh-1",
+"needs": [
+"image"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"value": "no",
+"complete": "source",
+"rule": "Going in or out. Ignore the road behind.",
+"wide": true
+},
+{
+"id": "horse",
+"type": "yes_no",
+"q": "Is there a horse in any of these recordings?",
+"views": [],
+"clip": "agh-1",
+"needs": [
+"image"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"value": "no",
+"complete": "source",
+"wide": true
+},
+{
+"id": "plate-there-1",
+"type": "yes_no",
+"q": "Does a vehicle with the number plate KR 731GN use the barrier?",
+"views": [],
+"clip": "agh-1",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"value": "no",
+"complete": "source",
+"rule": "Every character has to match.",
+"wide": true
+},
+{
+"id": "plate-there-2",
+"type": "yes_no",
+"q": "Does a vehicle with the number plate KR 537CW use the barrier?",
+"views": [
+[
+[
+"agh-6",
+0,
+20.32
+]
+]
+],
+"clip": "agh-6",
+"needs": [
+"text"
+],
+"steps": [
+"find"
+],
+"use": [
+"video"
+],
+"value": "yes",
+"rule": "Every character has to match.",
+"wide": true
+},
+{
+"id": "out",
+"type": "count",
+"q": "How many vehicles drive out of the car park through the barrier?",
+"views": [
+[
+[
+"agh-1",
+0,
+20.52
+]
+],
+[
+[
+"agh-6",
+0,
+20.32
+]
+],
+[
+[
+"agh-11",
+0,
+20.4
+]
+],
+[
+[
+"agh-12",
+0,
+20.52
+]
+],
+[
+[
+"agh-21",
+0,
+20.52
+]
+],
+[
+[
+"agh-24",
+0,
+20.0
+]
+],
+[
+[
+"agh-26",
+0,
+20.52
+]
+],
+[
+[
+"agh-27",
+0,
+20.52
+]
+]
+],
+"clip": "agh-1",
+"needs": [
+"motion"
+],
+"steps": [
+"find",
+"count"
+],
+"use": [
+"video"
+],
+"value": 8,
+"rule": "Vehicles driving out have their backs to the camera. Count one in each recording at most.",
+"complete": "source",
+"wide": true
+}
+]
+}

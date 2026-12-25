@@ -22,7 +22,7 @@ PICK = {
     "police": r"(air|hou|cha)-\d+",
     "chicago": r"(?!same-radio|searched-for|in-hand|taser-colour|helicopter-2).*",
     "chad": r"sedan|paddle|paddle-colour|chair|chair-before|chase|curb|minivan|bike-minivan|hair",
-    "agh": r"make-\d",
+    "agh": r"plate-\d|read-[12]|make-\d",
     "otw": r"needle-.*",
     "minerva": r"vcMxTGsmAS4-(0885|4693).*|-hJg2ScKAr4-35e6.*|1QiiEPNv9wM-ddfb.*|QALo9woiXLU-5d2b.*|e1Os-U5XA-E-6074.*|-18ZO2Pda2A-6e05.*|8dSWPmf0hnQ-1602.*"
                r"|iqaM4QNusng-3616.*|-0XB0BWhzNc-(2ed4|6b7a).*|3zrHa2Qh0I0-eb48.*|mv5_b50V9x8-3bc2.*|H5tOnBKITXo-1729.*|Mm1BoOVUT-U-ce07.*|no-O694RwVw-5b55.*|SKnkzv8GFeg-5175.*"
