@@ -29,7 +29,8 @@ This writes three files, and they're all a system may see. Give it nothing else 
 | Field | Meaning |
 |---|---|
 | `file`, `audio_file` | Paths inside the footage folder. `audio_file` is for sound kept in a separate file |
-| `part` | Where the clip sits in that file, in seconds |
+| `part` | Where the clip sits in `file`, in seconds. If there's only an `audio_file`, where it sits in that |
+| `audio_start` | Where the clip starts in `audio_file`, in seconds. It isn't always `part.start`, because joining moves the video and not the sound |
 | `camera`, `has_audio` | The device, and whether the clip has sound |
 | `start_utc`, `timezone` | When the clip starts, and where it was filmed, if known |
 | `clock` | `real`, or `nominal` if times are right between clips of this source but the true date isn't known |
@@ -49,7 +50,7 @@ This writes three files, and they're all a system may see. Give it nothing else 
 There are three kinds of time:
 
 - **Clip time** is what questions' scopes and your replies use: seconds from the start of the clip.
-- **File time** is clip time plus `part.start`.
+- **File time** is clip time plus `part.start`. In a separate `audio_file`, it's clip time plus `audio_start`.
 - **UTC time** is `start_utc` plus clip time.
 
 A file can hold footage from before or after a question's scope. Staying inside the scope is up to your system: ranges outside it count as wrong, and footage after the end can be misleading.

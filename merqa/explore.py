@@ -76,7 +76,7 @@ def where(ds, media, originals, public):
             kind, local = None, None
         if c["dataset"] in WARN:
             local = None
-        out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "sound": sound if kind else None, "page": page}
+        out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "sound": sound if kind else None, "sound_at": first["part"]["start"], "page": page}
     ds.clips = raw
     return out
 
@@ -116,7 +116,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
         v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
-             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "page": f["page"], "warn": WARN.get(x["dataset"])}
+             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "warn": WARN.get(x["dataset"])}
         clips[c] = {k: y for k, y in v.items() if y}
     out = Path(out)
     (out / "data").mkdir(parents=True, exist_ok=True)

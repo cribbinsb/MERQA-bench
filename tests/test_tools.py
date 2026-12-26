@@ -190,6 +190,27 @@ def test_hostile_replies_do_not_stop_scoring(tmp_path, capsys):
     assert cli.main(["score", str(tmp_path / "r.jsonl"), *args]) == 0
 
 
+def test_sound_in_its_own_file_keeps_its_place_when_the_video_is_joined(tmp_path):
+    from merqa.data import Dataset
+    ds, _ = saved(tmp_path)
+    for n, c in enumerate(ds.clips.values()):
+        c.update(video={"file": f"{n}.mp4", "licence": "CC0"}, audio={"file": f"{n}.wav", "licence": "CC0"})
+    write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
+    length = {i: c["part"]["end"] - c["part"]["start"] for i, c in ds.clips.items()}
+    start = {i: c["part"]["start"] for i, c in ds.clips.items()}
+    write_json(tmp_path / "media/packed.json", {f"{n}.mp4": {"file": "packed/d.mp4", "at": 500} for n in range(len(ds.clips))})
+    for n in range(len(ds.clips)):
+        (tmp_path / f"media/{n}.wav").write_bytes(b"x")
+    (tmp_path / "media/packed").mkdir()
+    (tmp_path / "media/packed/d.mp4").write_bytes(b"x")
+    (tmp_path / "q").rename(tmp_path / "candidates")
+    _, _, clips = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media")
+    assert clips and all(c["at"] == start[i] + 500 and c.get("aa", 0) == start[i] and c["a"].endswith(".wav") for i, c in clips.items())
+    cli.main(["export", "--questions", str(tmp_path / "candidates"), "--sources", str(tmp_path / "s"), "--media", str(tmp_path / "media"), "--out", str(tmp_path / "x")])
+    out = json.loads((tmp_path / "x/clips.json").read_text())
+    assert out and all(c["part"]["start"] - c["audio_start"] == 500 for c in out)
+
+
 def test_joined_clips_with_sound(tmp_path):
     import shutil
     import subprocess

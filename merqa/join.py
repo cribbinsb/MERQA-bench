@@ -143,6 +143,7 @@ def place(ds, media):
         if not w and c.get("video") and not Path(media, c["video"]["file"]).exists() and Path(media, c["video"]["file"]).with_suffix(".mp4").exists():
             c["video"] = {**c["video"], "file": str(Path(c["video"]["file"]).with_suffix(".mp4"))}  # renamed by merqa convert
         if w:
+            c["audio_start"] = c["part"]["start"]  # sound in its own file isn't joined, so it stays where it was
             c["video"] = {k: v for k, v in c["video"].items() if k not in ("url", "bytes", "sha256", "member")} | {"file": w["file"]}
             c["part"] = {k: round(v + w["at"], 3) for k, v in c["part"].items()}
     return ds

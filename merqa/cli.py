@@ -77,6 +77,7 @@ def cmd_export(a):
     write_json(Path(a.out, "questions.json"), out)
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope(ds.collections[c]) for c in sorted(cols)})
     write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
+                                         | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
                                          for i, c in ds.clips.items() if i in used])
     cams = defaultdict(set)
     for i in used:

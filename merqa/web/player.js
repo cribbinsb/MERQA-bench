@@ -73,7 +73,7 @@ export class Player {
   }
 
   loud() { this.media.forEach((m, i) => { m.muted = this.muted || (m.side ? m.view !== this.views[0] : i > 0); }); this.sound.setAttribute('aria-pressed', String(!this.muted && !this.sound.disabled)); this.sound.textContent = this.muted ? 'Sound off' : 'Sound'; }
-  spot(m) { return m.view.clip.at + this.t + m.view.shift; }
+  spot(m) { return ((m.side ? m.view.clip.aa : m.view.clip.at) || 0) + this.t + m.view.shift; }
   inside(m) { const t = this.t + m.view.shift; return t >= 0 && t < m.view.clip.len; }
 
   seek(t) {
