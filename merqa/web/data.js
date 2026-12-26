@@ -19,7 +19,10 @@ export const AXES = {
     find: ['Find', ''], describe: ['Describe', ''], count: ['Count', ''], order: ['Order', ''], compare: ['Compare', ''], follow: ['Follow', 'Keep track of the same person or thing across a gap or between cameras'] } },
   s: { name: 'Source', about: 'The dataset it was built from', values: {} },
   made: { name: 'How it was made', about: '', values: {
-    generated: ['Generated', 'By program, from a dataset’s labels'], imported: ['Imported', 'Taken ready-made from a dataset'], converted: ['Reworked', 'Adapted from earlier questions, or asked again over other footage'], written: ['Written', 'Written for this benchmark'] } },
+    generated: ['Generated', 'By program, from a dataset’s labels'], imported: ['Imported', 'Taken ready-made from a dataset'], converted: ['Reworked', 'Adapted from an earlier question, or from a dataset’s own'], written: ['Written', 'Written for this benchmark'] } },
+  review: { name: 'Review', about: 'Whether anybody has checked it since it was written. Being built from labels, or checked by its writer, doesn’t count', values: {
+    passed: ['Passed by a person', 'A person checked the present version and found it right'], passed_model: ['Passed by a model', 'An AI model checked the present version and found it right. No person has'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
+    outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not reviewed', 'Nobody has checked it since it was written'] } },
   play: { name: 'Footage here', about: 'Whether the footage can be played on this page', values: { all: ['All of it', ''], some: ['Some of it', ''], none: ['None yet', ''] } },
 };
 export const SENSE = { still_image: 'eyes', action: 'eyes', reading: 'eyes', speech: 'ears', sound: 'ears', sound_and_picture: 'both' };
@@ -43,14 +46,14 @@ export async function start() {
 }
 
 export async function detail(q) {
-  const [d, clips, cols] = await Promise.all([load(`data/${q.s}.json`), load('data/clips.json'), load('data/collections.json')]);
+  const [d, clips, cols, origins] = await Promise.all([load(`data/${q.s}.json`), load('data/clips.json'), load('data/collections.json'), load('data/origins.json')]);
   const x = d[q.id], scope = [];
   for (const c of Object.values(clips)) c.at ??= 0;
   for (const e of x.scope) for (let c of e.collection ? cols[e.collection] : [e]) {
     if (typeof c === 'string') c = { clip: c };
     scope.push({ clip: c.clip, start: c.start ?? 0, end: c.end ?? clips[c.clip].len });
   }
-  return { ...x, scope, clips };
+  return { ...x, scope, clips, from: { ...origins[x.from?.key], ...x.from } };
 }
 
 export const has = (q, axis, v) => AXES[axis].many ? q[axis].includes(v) : q[axis] === v;

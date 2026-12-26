@@ -3,7 +3,7 @@ import { AXES, db, h, has, hours, label, num, plural, start } from './data.js';
 import { Field, legend, table } from './field.js';
 import { Detail } from './detail.js';
 
-const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'type', 'category', 's', 'made'];
+const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'type', 'category', 's', 'made', 'review'];
 const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, sort: 'mix', picked: {}, q: null });
 let S = CLEAR(), pool = [], list = [], field, shown = 0, detail, scrolled = 0;
 const store = (k, v) => { try { if (v === undefined) return localStorage[k]; localStorage[k] = v; } catch { return undefined; } };

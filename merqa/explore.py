@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlparse
 
 from . import hide, join
 from .data import Dataset
+from .history import History
 from .taxonomy import place
 
 WEB = Path(__file__).parent / "web"
@@ -88,7 +89,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     ds, one = Dataset.load(questions, sources), Dataset.load(questions, sources)
     main = set(hide.one_each(one).questions)
     labels, files, public = ds.labels(), where(ds, media, originals, bool(url)), bool(url)
-    family = defaultdict(list)
+    past, family = History(Path(sources).parent), defaultdict(list)
     for i in ds.questions:
         family[root(ds, i)].append(i)
     rows, details, stills, used, cols = [], defaultdict(dict), {}, set(), set()
@@ -106,9 +107,13 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
-                         "cant": a.get("value") == "cant_tell"})
+                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "review": past.status(i)})
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
+            d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
+                  "log": [{k: x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}
+            if past.reviews.get(i):
+                d["reviews"] = [{k: v for k, v in r.items() if k != "question" and v} | {"version": r["version"]} for r in past.reviews[i]]
             if len(kin := family[root(ds, i)]) > 1:
                 d["kin"] = [k for k in kin if k != i]
             details[source][i] = d
@@ -131,6 +136,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for s, d in details.items():
         save(f"{s}.json", d)
     save("clips.json", clips)
+    save("origins.json", past.origins)
     save("collections.json", {c: ds.collections[c] for c in sorted(cols)})
     save("index.json", {"labels": labels, "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)

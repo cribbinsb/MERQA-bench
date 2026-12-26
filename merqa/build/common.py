@@ -45,6 +45,8 @@ def last_options(out, source):
 def save(ds, source, out, fixes):
     """Apply question fixes, write the questions and answers, and say what changed."""
     todo, folder = fixes.apply(ds), Path(out, "candidates", source)
+    for a in ds.answers.values():
+        a["provenance"].setdefault("origin", source)  # its entry in data/origins.json
     old = {}
     if (folder / "questions.json").exists():
         a = {x["id"]: x for x in read_json(folder / "answers.json")}

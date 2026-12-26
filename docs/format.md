@@ -11,6 +11,9 @@ data/
   candidates/<source>/attention.json   fixes that no longer fit and need another look
   written/<source>.json                questions written by hand, before import
   fixes/<source>.jsonl                 corrections, applied on every rebuild
+  history/<source>.jsonl               every change to every question
+  reviews/<source>.jsonl               who has checked which question, and what they found
+  origins.json                         where each group of questions came from
 ```
 
 `candidates` holds everything until labels have been checked. Checked questions will move to `development`, which is the default folder for the tools; until then, pass `--questions data/candidates`.
@@ -81,6 +84,49 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`value`**: the answer, for types other than `find`.
 - **`evidence`**: `all` if every event is needed to support the answer. The default is any one.
 - **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last or a count need it, and so do the answers "no" and "can't tell".
+- **`provenance.route`** says how the question was made: `generated` from labels, `imported`, `converted` from an earlier question, or `written`.
+- **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset.
+- **`provenance.checked`** is how the writer checked the answer. It isn't a review.
+
+## History
+
+Every question has a version number, starting at 1. The version goes up whenever the question, options, rule, footage to search, taxonomy or answer changes. Each change is a line in `history/<source>.jsonl`:
+
+```json
+{"question": "...", "version": 2, "date": "2027-01-05", "change": "changed", "by": "...", "why": "...", "content": "1f0c...", "was": {"value": "A"}}
+```
+
+- **`change`** is `added`, `changed`, `retired` or `restored`. A retired question keeps its history, and its id isn't used for anything else.
+- **`was`** holds the old value of each part that changed.
+- **`content`** is a fingerprint. `merqa check` fails if a question no longer matches its last line, so nothing can change without a reason being recorded.
+- Version 1 is the first one published. Changes to drafts before 25 December 2026 weren't kept question by question.
+- `was` can give away answers, so a held-out question's history has to stay private with it.
+
+## Origins
+
+`origins.json` says, for each group of questions: the dataset (`name`, `url`), who wrote the question (`wrote`), where the answer comes from (`answers`), what we changed (`changed`) and the `terms`.
+
+## Reviews
+
+A review is a check made after a question was written, by somebody looking for mistakes. Each is a line in `reviews/<source>.jsonl`:
+
+```json
+{"question": "...", "version": 1, "date": "2026-12-26", "by": "...", "kind": "person", "saw": "footage", "verdict": "bad", "note": "..."}
+```
+
+- **`verdict`** is `right`, `wrong`, `unclear`, or `bad` for a poor question, whatever its answer. All but `right` need a note.
+- **`part`** marks a review of only some of the answer, such as one moment of several. It can raise a doubt, but it can't pass a question.
+- **`version`** is what the reviewer saw. 0 is an unpublished draft.
+
+A question's status is worked out from the reviews of its present version:
+
+| Status | Means |
+|---|---|
+| `passed` | A person found it right, and nobody found a problem |
+| `passed_model` | The same, but only AI models have checked it |
+| `doubted` | A reviewer found a problem or couldn't confirm it |
+| `outdated` | Only earlier versions were reviewed |
+| `unreviewed` | Nobody has checked it |
 
 ## Times in questions
 

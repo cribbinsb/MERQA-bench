@@ -131,7 +131,7 @@ def main():
                       "rule": f"\"I\" and \"me\" mean Jake, who wears the camera. {WHO} The question is asked when the footage ends. The first day is dated 1 January 2000.",
                       "now": f"2000-01-{day:02}T{int(now) // 3600:02}:{int(now) % 3600 // 60:02}:{int(now) % 60:02}Z",
                       "scope": scope, "use": ["video", "audio"], "taxonomy": {"needs": ["image", "speech"] if x["need_audio"] or TALK.search(text) else ["image"], "combine": False, "steps": steps}},
-                     {"value": x["answer"].strip(), "events": [[v] for v in views], "group": f"ego-day{tday}", "provenance": {"route": "imported", "complete": None}})
+                     {"value": x["answer"].strip(), "events": [[v] for v in views], "group": f"ego-day{tday}", "provenance": {"route": "imported", "origin": "egolifeqa", "source_label": str(x["ID"]), "complete": None}})
         made["jake"] += ok
     for n, x in enumerate(read_json(a.multi)):
         if not isinstance(x["contexts"], dict):
@@ -168,7 +168,7 @@ def main():
         day = spans[0][0]
         made[kind] += out.add({"id": f"six-{n}", "type": "choice", "category": "body_worn", "question": text, "options": dict(zip(LETTERS, o)), "rule": WHO, "scope": [{"collection": f"egolife-all-day{day}"}], "use": ["video", "audio"],
                                "taxonomy": {"needs": ["speech", "image"] if kind == "single_span" else ["motion"], "combine": kind == "concurrency", "steps": ["find", "describe"] if kind == "single_span" else ["find", "find", "compare"]}},
-                              {"value": LETTERS[o.index(right)], "events": [views], "group": f"ego-day{day}", "provenance": {"route": "imported", "complete": None}})
+                              {"value": LETTERS[o.index(right)], "events": [views], "group": f"ego-day{day}", "provenance": {"route": "converted" if kind == "single_span" else "imported", "origin": "ma-egoqa-who" if kind == "single_span" else "ma-egoqa", "source_label": f"number {n}, counting from 0", "complete": None}})
     print(dict(made), "left out:", dict(left))
     out.save()
 

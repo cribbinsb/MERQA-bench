@@ -1210,7 +1210,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s002",
@@ -1238,7 +1241,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s003",
@@ -1276,7 +1282,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s004",
@@ -1304,7 +1313,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s005",
@@ -1330,7 +1342,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s006",
@@ -1354,7 +1369,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s007",
@@ -1375,7 +1393,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s008",
@@ -1396,7 +1417,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s009",
@@ -1411,7 +1435,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s010",
@@ -1432,7 +1459,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s012",
@@ -1474,7 +1504,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s013",
@@ -1509,7 +1542,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s015",
@@ -1537,7 +1573,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s016",
@@ -1558,7 +1597,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s017",
@@ -1593,7 +1635,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s018",
@@ -1617,7 +1662,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s019",
@@ -1654,7 +1702,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s020",
@@ -1669,7 +1720,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s021",
@@ -1690,7 +1744,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s022",
@@ -1711,7 +1768,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s023",
@@ -1739,7 +1799,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s025",
@@ -1783,7 +1846,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s026",
@@ -1818,7 +1884,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s027",
@@ -1839,7 +1908,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s028",
@@ -1860,7 +1932,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s029",
@@ -1875,7 +1950,10 @@
     "find",
     "count"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s030",
@@ -1896,7 +1974,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s031",
@@ -1911,7 +1992,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s032",
@@ -1932,7 +2016,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s034",
@@ -1953,7 +2040,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s035",
@@ -1974,7 +2064,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s036",
@@ -2002,7 +2095,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s037",
@@ -2023,7 +2119,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s038",
@@ -2047,7 +2146,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s039",
@@ -2073,7 +2175,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s040",
@@ -2120,7 +2225,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s041",
@@ -2148,7 +2256,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s042",
@@ -2169,7 +2280,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s044",
@@ -2190,7 +2304,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s045",
@@ -2211,7 +2328,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s046",
@@ -2246,7 +2366,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s047",
@@ -2274,7 +2397,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s048",
@@ -2304,7 +2430,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s049",
@@ -2337,7 +2466,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s050",
@@ -2358,7 +2490,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s051",
@@ -2373,7 +2508,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s052",
@@ -2408,7 +2546,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s053",
@@ -2429,7 +2570,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s054",
@@ -2444,7 +2588,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s056",
@@ -2465,7 +2612,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s057",
@@ -2493,7 +2643,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s058",
@@ -2514,7 +2667,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s059",
@@ -2552,7 +2708,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s061",
@@ -2580,7 +2739,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s062",
@@ -2613,7 +2775,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s063",
@@ -2646,7 +2811,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s065",
@@ -2674,7 +2842,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s066",
@@ -2695,7 +2866,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s067",
@@ -2730,7 +2904,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s069",
@@ -2761,7 +2938,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s071",
@@ -2782,7 +2962,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s072",
@@ -2806,7 +2989,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s073",
@@ -2827,7 +3013,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s074",
@@ -2842,7 +3031,10 @@
     "find",
     "count"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s075",
@@ -2875,7 +3067,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s077",
@@ -2903,7 +3098,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s078",
@@ -2924,7 +3122,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s079",
@@ -2945,7 +3146,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s080",
@@ -2966,7 +3170,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s081",
@@ -2982,7 +3189,10 @@
     "find",
     "count"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s082",
@@ -3033,7 +3243,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s083",
@@ -3054,7 +3267,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s086",
@@ -3075,7 +3291,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s087",
@@ -3103,7 +3322,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s088",
@@ -3138,7 +3360,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s089",
@@ -3159,7 +3384,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s091",
@@ -3187,7 +3415,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s093",
@@ -3211,7 +3442,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s095",
@@ -3239,7 +3473,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s096",
@@ -3254,7 +3491,10 @@
     "find",
     "count"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s097",
@@ -3287,7 +3527,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s098",
@@ -3316,7 +3559,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription + frames",
+   "origin": "chicago-speech"
   },
   {
    "id": "s099",
@@ -3347,7 +3593,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s100",
@@ -3375,7 +3624,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s102",
@@ -3399,7 +3651,10 @@
    "steps": [
     "find",
     "follow"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript (same words in chicago-201) + frames",
+   "origin": "chicago-speech"
   },
   {
    "id": "s104",
@@ -3414,7 +3669,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s105",
@@ -3435,7 +3693,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s108",
@@ -3456,7 +3717,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s111",
@@ -3507,7 +3771,10 @@
    "steps": [
     "find"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s112",
@@ -3542,7 +3809,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s113",
@@ -3568,7 +3838,10 @@
    ],
    "steps": [
     "find"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   },
   {
    "id": "s117",
@@ -3592,7 +3865,10 @@
     "find",
     "describe"
    ],
-   "complete": "watched"
+   "complete": "watched",
+   "route": "written",
+   "checked": "human transcript",
+   "origin": "chicago-speech"
   },
   {
    "id": "s119",
@@ -3625,7 +3901,10 @@
    "steps": [
     "find",
     "describe"
-   ]
+   ],
+   "route": "written",
+   "checked": "human transcript + second transcription",
+   "origin": "chicago-speech"
   }
  ]
 }

@@ -52,7 +52,7 @@ def main():
             made[m] += out.add({"id": key(c), "type": "choice", "category": "film", "question": "Which one of these is true of this film?", "options": dict(zip(LETTERS, o)), "rule": "Exactly one is true.",
                                 "scope": [{"clip": f"film-{m:02}"}], "use": ["video", "audio"],
                                 "taxonomy": {"needs": ["motion", "speech"], "combine": False, "steps": ["find", "find", "order"] if order else ["find", "find", "compare"] if c[4] != "Single" else ["find", "describe"]}},
-                               {"value": LETTERS[o.index(c[1])], "events": [], "provenance": {"route": "imported", "complete": None}})
+                               {"value": LETTERS[o.index(c[1])], "events": [], "provenance": {"route": "converted", "source_label": f"film {m}, claims {', '.join(map(str, sorted([c[0], *(x[0] for x in three)])))}", "complete": None}})
     print(sum(made.values()), "questions on", len(made), "films")
     out.save()
 

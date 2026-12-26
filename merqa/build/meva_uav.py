@@ -100,7 +100,7 @@ def main():
                 for t in tags:
                     spread[t] += made[kind] - before
 
-    whole, hand = [{"collection": "meva_uav-all"}], {"route": "written", "complete": "watched"}
+    whole, hand = [{"collection": "meva_uav-all"}], {"route": "written", "origin": "meva_uav-written", "complete": "watched"}
     for text, at in MOMENTS:
         ask("moment", text, "find_one", f"Find the moment when {text}.", ["motion"], ["find"], {"events": [[view(drone(n), s, e)] for n, s, e in at], "provenance": hand}, whole, "Give the time in the drone footage.")
     ask("moment", "lands", "find_all", "Find every time a drone lands.", ["motion"], ["find"], {"events": [[view(drone(n), s, e)] for n, s, e in LANDS], "ignore": [view(drone(n), s, e) for n, s, e in NEAR], "provenance": hand},

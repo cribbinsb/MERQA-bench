@@ -9,6 +9,7 @@ Its "url" can have {} where the path goes, without the first folder.
 "at" lists moments on one clip. For find_one, more than one means any of them is right. When several cameras show the
 same moment, "views" does the same with [[clip, start, end], ...] for each moment.
 "in" names the set to search. "wide": true searches all of the source's clips, and otherwise it's just the one clip.
+"origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
 For choice, "options" has the right answer first; it's shuffled here.
 
     python -m merqa.build.written police --media media --out data
@@ -62,7 +63,7 @@ def add(out, d):
         q = {"id": x["id"], "type": x["type"], "category": cat[first], "question": x["q"], "rule": x.get("rule") or RULES.get(x["type"], ""),
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
-        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete")}}
+        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **({"checked": x["checked"]} if x.get("checked") else {})}}
         if x["type"] == "choice":
             opts = list(x["options"])
             rng_for(f"options {x['id']}").shuffle(opts)

@@ -155,7 +155,7 @@ def main():
         ids = [i for i in ids if i in said]
         if ids:
             ev = [[view(name[said[i]["video_id"]], said[i]["start_timestamp"], said[i]["end_timestamp"])] for i in ids]
-            ask("moment", text, "find_one", f"Find the moment when someone {text}.", ["motion"], ["find"], {"events": ev, "provenance": {"route": "written"}}, everyone, "The someone is whoever is wearing the camera.")
+            ask("moment", text, "find_one", f"Find the moment when someone {text}.", ["motion"], ["find"], {"events": ev, "provenance": {"route": "written", "origin": "hdepic-written"}}, everyone, "The someone is whoever is wearing the camera.")
         else:
             print("  no narration for:", text)
 

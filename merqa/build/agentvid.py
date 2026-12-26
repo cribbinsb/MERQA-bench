@@ -70,7 +70,7 @@ def main():
             needs = [x for x in needs if x not in ("speech", "sound")] or ["image"]
         out.add({"id": f"{q['question_id']:03}", "type": "choice", "category": "general", "question": q["question_text"].strip(), "options": dict(zip(LETTERS, o)),
                  "scope": [{"clip": clip}], "use": ["video", "audio"], "taxonomy": {"needs": needs, "combine": False, "steps": steps if len(steps) > 1 else ["find", "describe"]}},
-                {"value": "cant_tell" if gone else LETTERS[o.index(right)], "events": [], "provenance": {"route": "imported", "complete": "source" if gone else None}})
+                {"value": "cant_tell" if gone else LETTERS[o.index(right)], "events": [], "provenance": {"route": "converted", "source_label": str(q["question_id"]), "complete": "source" if gone else None}})
         if gone:
             print("can't tell:", q["question_id"], q["question_text"][:160].replace("\n", " "), "|", right)
     out.save()

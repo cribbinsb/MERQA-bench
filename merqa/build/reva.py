@@ -104,7 +104,7 @@ def main():
 
     def ask(kind, key, type, text, steps, ans, scope, needs=("image",), combine=False, came="", **q):
         made[kind] += out.add({"id": key, "type": type, "category": "drone", "question": text, "scope": scope, "use": ["video"], "taxonomy": {"needs": list(needs), "combine": combine, "steps": steps}, **q},
-                              {**ans, "provenance": {"route": "written", **({"from": came} if came else {})}})
+                              {**ans, "provenance": {"route": "written", "origin": "reva-written", **({"from": came} if came else {})}})
 
     for k, (what, _) in PLACES.items():
         needs = ("image", "text") if k in ("moravian", "jets") else ("image",)

@@ -11,6 +11,7 @@ from urllib.parse import parse_qs, urlparse
 
 from . import fixes
 from .data import digest
+from .history import History
 
 PAD = 5
 PAGE = """<!DOCTYPE html><meta charset=utf-8><title>Check labels</title><style>
@@ -149,6 +150,22 @@ def decide(ds, i, r, who):
     return whole("change", answer={k: a[k] for k in ("events", "ignore", "value") if k in a})
 
 
+def verdict(i, r, value):
+    """The line a decision adds to a question's reviews, or None for a missed moment that was added, which comes with a verdict of its own."""
+    v, note = r["verdict"], r.get("note") or ""
+    if v == "add":
+        return None
+    if v == "drop":
+        return {"verdict": "bad", "note": note or "Marked as a bad question"}
+    if i["part"] == "answer":
+        got = v if v == "unclear" else "right" if str(v) == str(value) else "wrong"
+        return {"verdict": got, "note": note or {"right": "", "wrong": f"The reviewer answered {v}"}.get(got, "Can't tell from the footage")}
+    if i["part"] == "event" and not i["labelled"]:
+        v = {"right": "wrong", "wrong": "right"}.get(v, v)  # it asked about a moment that isn't in the answer
+    at = f"{i['views'][0]['clip']}, {i['views'][0]['start']:.1f} to {i['views'][0]['end']:.1f} s"
+    return {"verdict": v, "part": True, "note": note or ("" if v == "right" else f"{at}: " + {"wrong": "the answer is wrong here", "unclear": "can't tell from the footage"}[v])}
+
+
 def replay(ds, data, sources):
     """Apply question fixes saved since the last rebuild, so new ones build on them."""
     for s in sources:
@@ -168,6 +185,7 @@ def replay(ds, data, sources):
 def serve(ds, items, media, out, who, data, port=8765, sampled=True):
     out, cache, lock, by = Path(out), Path(tempfile.mkdtemp()), threading.Lock(), {i["k"]: i for i in items}
     replay(ds, data, {i["source"] for i in items})
+    past = History(data)
     done = {}
     if out.exists():
         done = {r["k"]: r for r in map(json.loads, out.read_text().splitlines()) if r["who"] == who and r["verdict"] != "add"}
@@ -237,9 +255,12 @@ def serve(ds, items, media, out, who, data, port=8765, sampled=True):
                 try:
                     if i["k"] in done:
                         raise ValueError("Already answered.")
+                    row = verdict(i, r, (ds.answers.get(i["id"]) or {}).get("value"))
                     fix = decide(ds, i, r, who)
                     if fix:
                         fixes.append(fixes.path(data, i["source"]), fix)
+                    if row and i["id"] in past.source:
+                        past.add_review({"question": i["id"], "version": past.version(i["id"]), "by": who, "kind": "person", "saw": "footage", **row})
                 except ValueError as x:
                     return self.send(json.dumps({"error": str(x)}).encode())
                 rec = {**{k: i.get(k) for k in ("k", "part", "id", "source", "label", "question", "views", "why", "score")}, **{k: r.get(k) for k in ("verdict", "note", "from", "to")},

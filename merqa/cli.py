@@ -3,9 +3,10 @@ import argparse
 import json
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
-from . import baselines, check, convert, explore, fetch, hide, join, pack, report, review, suspects
+from . import baselines, check, convert, explore, fetch, hide, history, join, pack, report, review, suspects
 from .data import Dataset, read_json, write_json
 from .score import compare, score_all
 from .taxonomy import AXES, PROFILES, place, supported
@@ -42,8 +43,68 @@ def cmd_check(a):
     todo = [x for p in Path(a.questions).rglob("attention.json") for x in read_json(p)]
     for x in todo[:50]:
         print(f"{x['id']}: {x['problem']}")
-    print(f"{len(ds.questions)} questions, {len(bad)} problems, {len(todo)} fixes that need another look. Labels version {ds.labels()}")
-    return bool(bad or todo)
+    h = history.History(Path(a.sources).parent)
+    lost = h.problems(ds) if h.log else []
+    for i, m in lost[:50]:
+        print(f"{i}: {m}")
+    print(f"{len(ds.questions)} questions, {len(bad)} problems, {len(todo)} fixes that need another look, {len(lost)} problems with histories. Labels version {ds.labels()}")
+    return bool(bad or todo or lost)
+
+
+def cmd_history(a):
+    """One question's origin, versions and reviews, or a count of them all."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    if not a.id:
+        for title, c in (("Reviews", Counter(h.status(i) for i in ds.questions)), ("Versions", Counter(f"version {h.version(i)}" for i in ds.questions)),
+                         ("Wrote the question", Counter(h.origin(x).get("wrote", "not recorded") for x in ds.answers.values()))):
+            print(f"{title}:\n" + "\n".join(f"  {n:5} {k}" for k, n in c.most_common()))
+        print(f"{sum(map(h.retired, h.log))} questions retired")
+        return
+    i = hide.Codes(ds).back.get(a.id, a.id)
+    if i not in h.log:
+        raise SystemExit(f"No question called {a.id}")
+    if i in ds.questions:
+        print(f"{i}, version {h.version(i)}, {h.status(i)}\n{ds.questions[i]['question']}\n")
+        for k, v in h.origin(ds.answers[i]).items():
+            print(f"{k}: {v}")
+    print("\nChanges")
+    for x in h.log[i]:
+        print(f"  version {x['version']}, {x['date']}, {x['change']} by {x['by']}: {x['why']}" + "".join(f"\n    {k} was {json.dumps(v, ensure_ascii=False)}" for k, v in x.get("was", {}).items()))
+    print("\nReviews" if h.reviews.get(i) else "\nNobody has reviewed it")
+    for r in h.reviews.get(i, []):
+        print(f"  version {r['version']}, {r['date']}, {r['verdict']}{' (part of it)' if r.get('part') else ''}, by {r['by']} ({r['kind']}, saw {r['saw']}): {r.get('note') or ''}")
+
+
+def cmd_record(a):
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    todo = h.pending(ds)
+    c = Counter(x[1] for x in todo)
+    print(", ".join(f"{n} {k}" for k, n in c.items()) or "Nothing has changed")
+    if not a.dry_run and todo:
+        before = Dataset()
+        if set(c) - {"added"}:
+            before = Dataset.load(Path(a.before, "candidates"), Path(a.before, "sources")) if a.before else h.previous(a.questions, a.sources)
+        try:
+            h.record(ds, before, a.who, a.why)
+        except ValueError as x:
+            raise SystemExit(f"{x}. Commit each round of changes before making the next, or give the folder with --before")
+
+
+def cmd_reviewed(a):
+    """Add a reviewer's verdicts. All of them are checked before any is saved."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    back, rows = hide.Codes(ds).back, []
+    for n, r in enumerate(read_json(a.verdicts), 1):
+        i = back.get(r.get("id"), r.get("id"))
+        day = r.get("date") or a.date or date.today().isoformat()
+        rows.append({"question": i, "version": r.get("version") or h.version(i, day), "date": day, "by": a.who, "kind": a.kind, "saw": r.get("saw") or a.saw, "verdict": r.get("verdict"),
+                     **({"part": True} if r.get("part") else {}), "note": r.get("note") or ""})
+        bad = "unknown question" if i not in ds.questions else "that version didn't exist" if not 1 <= rows[-1]["version"] <= h.version(i) else history.review_problem(rows[-1])
+        if bad:
+            raise SystemExit(f"{a.verdicts}, number {n} ({r.get('id')}): {bad}. Nothing was saved")
+    for r in rows:
+        h.add_review(r)
+    print(f"{len(rows)} reviews added: " + ", ".join(f"{n} {k}" for k, n in Counter(r["verdict"] for r in rows).most_common()))
 
 
 def cmd_stats(a):
@@ -256,6 +317,14 @@ def main(argv=None):
         return s
     s = add("check", cmd_check, "Check a dataset for errors")
     s.add_argument("--tier", choices=("development", "heldout", "lockbox"), default="development")
+    s = add("history", cmd_history, "Show a question's origin, versions and reviews, or count them all")
+    s.add_argument("id", nargs="?")
+    s = add("record", cmd_record, "Add new and changed questions to their histories. Run it after every rebuild, before committing")
+    s.add_argument("--who", required=True, help="who made the change"); s.add_argument("--why", required=True, help="what changed, and why"); s.add_argument("--dry-run", action="store_true", help="only count them")
+    s.add_argument("--before", help="a data folder from before the change; normally the last git commit is used")
+    s = add("reviewed", cmd_reviewed, "Add a reviewer's verdicts to the questions' records")
+    s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note'); s.add_argument("--who", required=True, help="the person or model")
+    s.add_argument("--kind", choices=history.KINDS, required=True); s.add_argument("--saw", choices=history.SAW, required=True, help="what they had to go on"); s.add_argument("--date", help="when; the version of that day is the one reviewed")
     add("stats", cmd_stats, "Count questions on every axis")
     s = add("export", cmd_export, "Write the files a system is given")
     s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="if the footage is packed, its folder, so clips point into the packed files")

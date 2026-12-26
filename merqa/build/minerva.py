@@ -1,6 +1,6 @@
 """Import MINERVA's multiple-choice questions, for the videos that could be downloaded.
 
-One wrong option is dropped, so every question has four. The taxonomy values are guesses from
+Questions, options and answers are unchanged, apart from the options' order. The taxonomy values are guesses from
 MINERVA's own question types, and need a person to confirm them.
 
     python -m merqa.build.minerva --questions minerva.json --videos MINERVA/youtube --out data
