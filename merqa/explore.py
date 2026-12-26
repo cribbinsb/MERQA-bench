@@ -29,7 +29,7 @@ NAMES = {
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
 WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
-YOUTUBE = {"minerva"}  # on a public site, played by YouTube itself
+YOUTUBE = {"minerva", "police"}  # on a public site, played by YouTube itself
 NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
 KINDS = {".js": "text/javascript", ".css": "text/css", ".html": "text/html; charset=utf-8", ".json": "application/json", ".jpg": "image/jpeg", ".woff2": "font/woff2", ".mp4": "video/mp4", ".wav": "audio/wav", ".svg": "image/svg+xml"}
 

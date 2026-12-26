@@ -25,9 +25,9 @@ merqa explore --questions data/candidates --media standard --media-url https://h
 
 The `site` folder is plain files, so GitHub Pages or any other host will do. The footage isn't copied into it, but played from the address you give, which must be open to everyone.
 
-- MINERVA is played by YouTube's own player.
+- MINERVA and the police videos are played by YouTube's own player.
 - Some sources show the question but no footage, because their terms for the video are unclear or it's distressing. `WITHHELD` in `merqa/explore.py` lists them.
-- The police videos play, but only after a warning. They have no still on their cards. `WARN`, in the same file, sets which sources get a warning and what it says.
+- The police videos only play after a warning. They have no still on their cards. `WARN`, in the same file, sets which sources get a warning and what it says.
 - **The site holds every answer.** It only accepts questions from a `candidates` or `development` folder, so held-out answers can't be published by mistake.
 
 ## Keys
