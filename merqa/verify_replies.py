@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 here, run = Path(__file__).parent, Path(sys.argv[1])
-bad, done, waiting = [], 0, []
+bad, done, waiting, unready = [], 0, [], []
 f = run / "self-test.json"
 try:
     if set(json.loads(f.read_text())) < {"model", "beeps", "square_turns_round_at", "text"}:
@@ -17,7 +17,7 @@ except (OSError, ValueError) as e:
 for b in sorted(here.glob("batch-*")):
     f = run / f"{b.name}.json"
     if not f.exists():
-        waiting.append(b.name)
+        (waiting if (b / "packets.json").exists() else unready).append(b.name)
         continue
     try:
         rows = {r["packet"]: r for r in json.loads(f.read_text())}
@@ -50,5 +50,11 @@ for b in sorted(here.glob("batch-*")):
         else:
             done += 1
 print("\n".join(bad[:40]) or "No problems")
-print(f"{done} good replies, {len(bad)} problems, {len(waiting)} batches to do" + (f": next is {waiting[0]}" if waiting else ""))
-sys.exit(bool(bad or waiting))
+print(f"{done} good replies, {len(bad)} problems, {len(waiting) + len(unready)} batches to do")
+if waiting:
+    print("Next: " + ", ".join(waiting[:8]))
+if unready:
+    print(f"Not ready yet, clips still being made: {len(unready)}, from {unready[0]}")
+if not (bad or waiting or unready):
+    print("This run is finished")
+sys.exit(bool(bad or waiting or unready))
