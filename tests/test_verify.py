@@ -171,3 +171,15 @@ def test_hearing_is_shown_by_the_count_or_the_times():
     assert hear(beeps=5) and hear(beeps=6, beep_times=[1, 2, 3, 6, 7, 8])
     assert not hear(beeps=6) and not hear(beeps=None)
     assert not hear(beeps=6, beep_times=[1, 2, 3, 4, 7, 8]) and not hear(beeps=11, beep_times=list(range(11))) and not hear(beeps=3, beep_times=[1, 6, 7])
+
+
+def test_a_question_about_all_of_a_recording_shows_all_that_its_answer_rests_on():
+    ds, events = dataset(1), [[{"clip": "c0", "start": s, "end": s + 4}] for s in (10, 60)]
+    q, a = ds.questions["t-0"], {**ds.answers["t-0"], "events": events}
+    both = lambda cuts: all(any(s <= x[0]["start"] and e >= x[0]["end"] for _, s, e in cuts) for x in events)
+    assert both(verify.cut_for(ds, q, a, None))
+    yes = {**q, "type": "yes_no"}
+    assert not both(verify.cut_for(ds, yes, a, None))  # one example is enough
+    most = {**q, "taxonomy": {**q["taxonomy"], "steps": ["find", "compare"]}}
+    assert verify.cut_for(ds, most, a, None) == [("c0", 0, 100)]
+    assert both(verify.cut_for(ds, {**most, "type": "yes_no"}, a, None))

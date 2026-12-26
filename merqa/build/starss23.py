@@ -117,7 +117,7 @@ def main():
             ask("same", f"same-{n((k, c))}-{SOUNDS[m][0]}", k, "yes_no", f"One person {('claps', 'laughs', 'knocks', 'plays a musical instrument')[(2, 4, 12, 9).index(k)]} in this recording. "
                 f"Does that same person also {('laugh', 'clap')[m == 2]}?", ["sound", "image"], ["find", "find", "compare"],
                 {"value": "yes" if yes else "no", "events": [view(c, e) for e in acts[c][k]] + ([view(c, e) for e in events(b1[next(iter(a1))])] if yes else [])}, "Answer from this footage only.", c=c) and spread.update({("same", yes): 1})
-    for (k, c), rng in jobs("where", [j for j in each if j[0] not in (8,)], lambda j: f"where-{n(j)}", 8):
+    for (k, c), rng in jobs("where", [j for j in each if j[0] not in (8, 12)], lambda j: f"where-{n(j)}", 8):
         s, e = acts[c][k][0]
         az = [d for w in raw[c][k].values() for f, d in w.items() if s <= f / 10 < e]
         x = [0.5 - d / 360 for d in az]

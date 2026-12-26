@@ -53,7 +53,11 @@ def answer_ok(q, a):
 
 def cut_for(ds, q, a, rng):
     """The stretches that the answer rests on, as (clip, start, end), in order of time. None if they're too long to check quickly."""
-    evs = a["events"] if a.get("evidence") == "all" else a["events"][:1]
+    steps, places = q["taxonomy"]["steps"], ds.scope(q)
+    if q["type"] == "choice" and "compare" in steps and len(places) == 1:  # such as what an animal does most: only the whole recording can tell
+        return places if places[0][2] - places[0][1] <= TOTAL else None
+    one = q["type"] == "yes_no" and "compare" not in steps  # one example is enough to answer yes
+    evs = a["events"][:1] if one and a.get("evidence") != "all" else a["events"]
     if q["type"] == "find_one":
         v = rng.choice(evs[0])
         lo, hi = next(((s, e) for c, s, e in ds.scope(q) if c == v["clip"] and s - 0.1 <= v["start"] <= e), (0, ds.duration(v["clip"])))

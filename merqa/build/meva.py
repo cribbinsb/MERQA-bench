@@ -60,6 +60,7 @@ RARE = ("vehicle_makes_u_turn", "person_rides_bicycle", "person_purchases", "per
         "person_loads_vehicle", "person_unloads_vehicle", "vehicle_picks_up_person", "vehicle_drops_off_person",
         "person_reads_document", "person_interacts_with_laptop", "person_closes_facility_door")
 PLACES = {"admin": "the administration building", "bus": "the bus station", "hospital": "the hospital", "school": "the school"}
+SITE = " \"The hospital\" is the name of a group of cameras. Its building may have another name on its sign."
 NUMBER = {"count": 110, "find_all": 270, "find_first": 55, "find_last": 55, "yes_no": 120, "order": 60, "which": 50, "earliest": 30}
 
 
@@ -132,6 +133,8 @@ class Builder:
 
     def add(self, key, kind, text, rule, scope, needs, steps, events=(), value=None, combine=False, options=None, nest=None, ignore=(), label=None):
         ids = self.ids(scope)
+        if PLACES["hospital"] in text:
+            rule += SITE
         if kind.startswith("find"):
             rule += SMALL
         qid = "meva-" + key

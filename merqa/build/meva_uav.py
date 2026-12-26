@@ -7,6 +7,7 @@ Run it after the meva importer, which lists the ground clips.
 """
 import argparse
 import hashlib
+import re
 from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -39,7 +40,7 @@ VIEWS = {
     24: [("front", 24, 500), ("purple", 519, 620)], 26: [("front", 0, 156), ("ground", 168, 179)], 27: [("front", 100, 607)], 28: [("front", 0, 110)], 29: [("front", 0, 170)],
 }
 CLASH = [{"clouds", "station"}, {"clouds", "front"}, {"front", "station"}, {"front", "purple"}, {"front", "rubble"}]  # both could be said of the same picture
-SKY = {5: [("yes", 0, 40), ("no", 60, 561)], 18: [("yes", 0, 222), ("no", 229, 460)]}  # clouds fill the top half of the picture
+SKY = {5: [("yes", 0, 40), ("no", 60, 561)], 18: [("yes", 0, 222), ("no", 229, 460)]}  # above the horizon, which is about two fifths of the way down; tilted down, there's a thin strip of sky at most
 BUS = {2: [("no", 0, 561)], 10: [("no", 0, 150), ("yes", 212, 390)], 12: [("no", 36, 624)], 14: [("no", 0, 340)], 18: [("yes", 60, 460)]}  # a bus standing at the station
 ANCHORS = [  # drone clip, when, what happens then
     (10, 210, "a white bus pulls up at the bus station"), (18, 228, "the camera tilts down from the clouds to the car park"), (3, 371, "the drone lands in the grass"),
@@ -138,7 +139,7 @@ def main():
             {"value": LETTERS[o.index(what)], "events": [[x], [seen]], "evidence": "all"}, both(j), rule, True, options=dict(zip(LETTERS, (LOOKS[k] for k in o))))
     for kind, table, ask_, note, limits in (
             ("bus", BUS, "does the drone footage show a bus standing at the bus station", "The bus station is the low white building with a long flat canopy.", (6, 12)),
-            ("sky", SKY, "does the sky fill the top half of the drone's picture", "", (10, 12))):
+            ("sky", SKY, "does the sky fill at least a quarter of the drone's picture", "", (10, 12))):
         for (j, what, x, seen), key, rng in jobs(kind, during(table), [(lambda x: x[1], limits[0]), (lambda x: x[0][0], limits[1]), (lambda x: x[0][2], 4), (lambda x: x[0][1], 3)]):
             cam, (find, _, rule, need) = ground[j[1]]["camera"], ACTS[j[2]]
             ask(kind, key, "yes_no", f"On ground camera {cam}, there's one time when {find}. At that moment, {ask_}?", sorted({need, "image"}), ["find", "describe"],
@@ -170,7 +171,7 @@ def main():
         rng.shuffle(o)
         noun = lambda k: ACTS[k][1][0].upper() + ACTS[k][1][1:]
         ask("after", key, "choice", f"In the drone footage, {j[2]}. Which of these is the first to start on ground camera {ground[j[1]]['camera']} after that?", ["motion"], ["find", "order", "describe"],
-            {"value": LETTERS[o.index(act)], "events": [[view(j[0], t - 4, t + 2)], [view(j[1], s, e)]], "evidence": "all"}, both(j), " ".join(dict.fromkeys(ACTS[k][2] for k in o)), True, options=dict(zip(LETTERS, map(noun, o))))
+            {"value": LETTERS[o.index(act)], "events": [[view(j[0], t - 4, t + 2)], [view(j[1], s, e)]], "evidence": "all"}, both(j), " ".join(dict.fromkeys(s.strip() for k in o for s in re.findall(r"[^.]+\.", ACTS[k][2]))), True, options=dict(zip(LETTERS, map(noun, o))))
     print(dict(made), {k[2]: v for k, v in spread.items() if k[0] == "view" and k[1] == 0})
     out.save()
     f = Path(a.out, "sources/meva_uav/clips.json")

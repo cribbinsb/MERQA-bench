@@ -16,8 +16,8 @@ from .common import LETTERS, Out, existing, fair_four, like, probe, rng_for, tal
 URL = "https://huggingface.co/datasets/thanhhff/MultiSensor-Home{0}/resolve/main/MultiSensor-Home{0}.zip"
 # label: (find wording, noun wording, needs)
 ACTS = {
-    "TurnOnLamp": ("someone turns on a lamp", "Someone turns on a lamp", "motion"), "TurnOffLamp": ("someone turns off a lamp", "Someone turns off a lamp", "motion"),
-    "OpenCurtain": ("someone opens a curtain", "Someone opens a curtain", "motion"), "CloseCurtain": ("someone closes a curtain", "Someone closes a curtain", "motion"),
+    "TurnOnLamp": ("someone turns on a light", "Someone turns on a light", "motion"), "TurnOffLamp": ("someone turns off a light", "Someone turns off a light", "motion"),
+    "OpenCurtain": ("someone opens a curtain or blind", "Someone opens a curtain or blind", "motion"), "CloseCurtain": ("someone closes a curtain or blind", "Someone closes a curtain or blind", "motion"),
     "CleanVacuum": ("someone uses a vacuum cleaner", "Someone uses a vacuum cleaner", "motion"), "WatchTV": ("someone watches television", "Someone watches television", "image"),
     "ReadBook": ("someone reads a book", "Someone reads a book", "image"), "UseLaptop": ("someone uses a laptop", "Someone uses a laptop", "image"),
     "UsePhone": ("someone uses a phone", "Someone uses a phone", "image"), "AdjustAC": ("someone adjusts the air conditioning", "Someone adjusts the air conditioning", "motion"),
