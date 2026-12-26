@@ -143,7 +143,7 @@ def clock(t):
     return f"{int(t) // 60}:{t % 60:04.1f}"
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None):
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True):
     """Write batches of packets to out, and what they stand for to key, which the checker mustn't see."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
@@ -228,13 +228,11 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         if made() < want:
             print(f"Only {made()} of {want} traps could be made for {kind} questions about what's {group}" + (", so their results won't count" if made() < ENOUGH else ""))
     rng.shuffle(todo)
-    keys, work, batches = {}, [], defaultdict(list)
+    keys, batches = {}, defaultdict(list)
     for n, x in enumerate(todo):
         q, a = ds.questions[x["question"]], ds.answers[x["question"]]
         p, b = digest([seed, out.name, x["question"], x["trap"], x.get("n"), "packet"])[:10], f"batch-{n // per_batch + 1:03}"
         labels = "abcdef"[:len(x["cuts"])]
-        for l, (c, s, e) in zip(labels, x["cuts"]):
-            work.append((find(ds.clips[c], media, originals), s, e - s, out / b / f"{p}-{l}"))
         packet = {"packet": p, "kind": x["kind"], "question": q["question"], "rule": (q.get("rule") or "").replace("If the footage can't settle it, the answer is \"can't tell\".", "").replace("from the start of the clip", "from the start of the recording").strip(), "clips": [f"{p}-{l}" for l in labels]}
         if x["kind"] == "answer":
             packet |= {"type": q["type"], **({"options": q["options"]} if q.get("options") else {})}
@@ -246,20 +244,29 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
                     y["recording_started_utc"] = y.pop("utc")
         batches[b].append(packet)
         keys[p] = {**x, "batch": b, "version": history.version(x["question"]), "value": a.get("value")}
-    for b in batches:
-        (out / b).mkdir(parents=True)
-    with ThreadPoolExecutor(jobs) as pool:
-        list(pool.map(lambda w: cut(*w), work))
-    for b, ps in batches.items():
-        write_json(out / b / "packets.json", ps)
-    (out / "replies").mkdir()
+    (out / "replies").mkdir(parents=True)
     self_test(out / "self-test")
     shutil.copy(WHERE.parent / "docs/verifying.md", out / "PLAN.md")
     shutil.copy(WHERE / "verify_replies.py", out / "check_replies.py")
-    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys})
+    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys, "show": batches})
     c = Counter((x["kind"], x["trap"]) for x in todo)
     print(f"{len(todo)} packets in {len(batches)} batches: {c['spot', False]} spot and {c['answer', False]} answer, plus {c['spot', True] + c['answer', True]} traps")
-    print("Left out: " + ", ".join(f"{n} {k}" for k, n in skipped.most_common()))
+    print("Left out: " + ", ".join(f"{n} {k}" for k, n in skipped.most_common()), flush=True)
+    if clips:
+        cut_batches(ds, out, key, media, originals, jobs)
+
+
+def cut_batches(ds, out, key, media, originals, jobs=4):
+    """Cut the clips of every batch that isn't there yet, so it can be stopped and run again. A batch's packets.json comes last, once it's whole."""
+    k, out = read_json(key), Path(out)
+    with ThreadPoolExecutor(jobs) as pool:
+        for b, ps in k["show"].items():
+            if (out / b / "packets.json").exists():
+                continue
+            (out / b).mkdir(exist_ok=True)
+            work = [(find(ds.clips[c], media, originals), s, e - s, out / b / n) for p in ps for n, (c, s, e) in zip(p["clips"], k["packets"][p["packet"]]["cuts"])]
+            list(pool.map(lambda w: cut(*w), work))
+            write_json(out / b / "packets.json", ps)
 
 
 def self_test(folder):
