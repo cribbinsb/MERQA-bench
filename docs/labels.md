@@ -70,6 +70,8 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 
 - **Keep the key files away from the model.** They hold the answers.
 - A run counts only if it gets 90% of the traps right, out of at least 10, for each kind of question. It must also pass a self-test of seeing movement, and of hearing for questions about sound.
+- A trap shows a question with another question's clips, so the right reply is "not shown". General questions, such as "What does the animal do most?", get clips from another kind of place, since any similar clip could answer them. These catch guessing, but are easier to spot than the others.
+- `--ids` takes a JSON list of questions, to check some again or send the disputed ones to a stronger model.
 - A question passes when two runs find it right and nobody has an open issue with it. A disagreement raises an issue.
 - Everything a model was shown and said is kept in `data/runs`, whether or not the run counted.
 - The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, and it doesn't yet cover counts, orders, lists, "no" or "can't tell".

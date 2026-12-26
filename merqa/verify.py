@@ -8,6 +8,7 @@ A batch of replies counts only if it gets the traps right. docs/verifying.md is 
 """
 import json
 import random
+import re
 import shutil
 import subprocess
 from collections import Counter, defaultdict
@@ -22,8 +23,19 @@ EVENT, SHORT, TOTAL, VIEWS, DECOYS, TRAPS = 60, 8, 180, 3, 3, 0.2
 NOT_YET = {"agh", "chad", "chicago", "police", "wildtrack"}  # distressing, or their terms are unclear, so not sent to an outside model
 LAYOUT = ("-layout",)  # these need the map of the cameras
 UNFAIR = {"egolife": "needs people's names, but faces are blurred", "cuts": "a copy of another question", "haystack": "a copy of another question"}
+PLACES = [{"kabr", "okutama", "reva"}, {"l2d", "pie"}, {"hdepic", "holoassist", "multisensor_home", "egolife", "starss23", "notsofar"}, {"meva", "meva_uav", "roundabout", "toulouse"}, {"l2d", "pie", "roundabout", "toulouse"}]  # sources whose footage could suit each other's questions
 GATE, ENOUGH, AGREE = 0.9, 10, 2  # share of traps to get right, out of at least this many; runs that must agree
 WHERE = Path(__file__).parent
+
+
+def plain(q):
+    """The question without its numbers. If others say the same, it's so general that footage from a similar place may well answer it."""
+    return re.sub(r"\d+", "#", q["question"])
+
+
+def elsewhere(a, b):
+    """Whether footage from source b can't suit a general question from source a. Mixed collections, such as films, might suit anything."""
+    return any(b in x for x in PLACES) and not any(a in x and b in x for x in PLACES) and any(a in x for x in PLACES)
 
 
 def heard(q):
@@ -131,7 +143,7 @@ def clock(t):
     return f"{int(t) // 60}:{t % 60:04.1f}"
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4):
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None):
     """Write batches of packets to out, and what they stand for to key, which the checker mustn't see."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
@@ -140,7 +152,12 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         raise SystemExit("--out and --key must be new")
     one_each(ds)
     rng, picked, skipped = random.Random(f"verify {seed}"), [], Counter()
+    ids, again = ids and set(ids), again or bool(ids)
+    if ids and ids - set(ds.questions):
+        raise SystemExit(f"no such questions: {sorted(ids - set(ds.questions))[:5]}")
     for i, q in ds.questions.items():
+        if ids and i not in ids:
+            continue
         a = ds.answers[i]
         source = {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}
         kind = "spot" if spot_ok(q, a) else "answer" if answer_ok(q, a) else None
@@ -178,6 +195,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         four = [target, *more]
         r.shuffle(four)
         todo.append({"question": i, "kind": kind, "trap": False, "cuts": four, "target": four.index(target)})
+    same = Counter(map(plain, ds.questions.values()))
     sense = lambda x: heard(ds.questions[x["question"]])
     for kind, group in sorted({(x["kind"], sense(x)) for x in todo}):  # each is judged by its own traps, so each needs enough
         real = [x for x in todo if (x["kind"], sense(x)) == (kind, group) and not x["trap"]]
@@ -199,14 +217,21 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
                 wrong = {(v["clip"], v["start"], v["end"]) for b in ds.answers.values() if b["provenance"].get("label") == ds.answers[x["question"]]["provenance"].get("label") is not None for ev in b["events"] for v in ev}
                 clean = lambda y: len(y["cuts"]) <= len(x["cuts"]) and not any(c == d and s < f and e > g for c, s, e in y["cuts"] for d, g, f in wrong)
                 every = [y for y in every if clean(y)] or every
+                if same[plain(q)] > 1:  # "What does the animal do most?" can be answered from any clip with an animal
+                    other = [y for y in every if elsewhere(source(x), source(y))]
+                    if other:
+                        todo.append({"question": x["question"], "kind": kind, "trap": True, "n": n, "general": True, "cuts": rng.choice(other)["cuts"], "times": x["cuts"]})
+                    continue
                 other = [y for y in every if source(y) == source(x) and not {c for c, _, _ in y["cuts"]} & {c for c, _, _ in x["cuts"]}] or [y for y in every if source(y) != source(x)]
                 if other:
                     todo.append({"question": x["question"], "kind": kind, "trap": True, "n": n, "cuts": rng.choice(other)["cuts"], "times": x["cuts"]})
+        if made() < want:
+            print(f"Only {made()} of {want} traps could be made for {kind} questions about what's {group}" + (", so their results won't count" if made() < ENOUGH else ""))
     rng.shuffle(todo)
     keys, work, batches = {}, [], defaultdict(list)
     for n, x in enumerate(todo):
         q, a = ds.questions[x["question"]], ds.answers[x["question"]]
-        p, b = digest([seed, x["question"], x["trap"], x.get("n"), "packet"])[:10], f"batch-{n // per_batch + 1:03}"
+        p, b = digest([seed, out.name, x["question"], x["trap"], x.get("n"), "packet"])[:10], f"batch-{n // per_batch + 1:03}"
         labels = "abcdef"[:len(x["cuts"])]
         for l, (c, s, e) in zip(labels, x["cuts"]):
             work.append((find(ds.clips[c], media, originals), s, e - s, out / b / f"{p}-{l}"))

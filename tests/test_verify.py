@@ -9,7 +9,7 @@ from merqa.history import ORIGIN, History
 
 def dataset(n=24):
     clips = {f"c{i}": {"id": f"c{i}", "dataset": "d", "category": "cctv", "group": f"g{i}", "part": {"start": 0, "end": 100}, "video": {"file": f"{i}.mp4"}} for i in range(n)}
-    qs = {f"t-{i}": {"id": f"t-{i}", "type": "find_one" if i % 2 else "choice", "category": "cctv", "question": f"Q{i}?", "rule": "r", "options": dict(zip("ABCD", "abcd")), "scope": [{"clip": f"c{i}"}], "use": ["video"],
+    qs = {f"t-{i}": {"id": f"t-{i}", "type": "find_one" if i % 2 else "choice", "category": "cctv", "question": f"What does {chr(97 + i)} do?", "rule": "r", "options": dict(zip("ABCD", "abcd")), "scope": [{"clip": f"c{i}"}], "use": ["video"],
                       "taxonomy": {"needs": ["image"], "combine": False, "steps": ["find"]}} for i in range(n)}
     ans = {i: {"id": i, "value": "A", "events": [[{"clip": f"c{i[2:]}", "start": 40, "end": 44}]], "group": "g", "checking": "x", "provenance": {"source": "t", "origin": "t"}} for i in qs}
     return Dataset(clips, {}, qs, ans)
@@ -127,3 +127,10 @@ def test_moments_that_were_not_shown_stay():
     for bad in (at(1, 5, 99), at(4, 5, 9)):
         with pytest.raises(ValueError):
             repair.changed({"type": "count"}, a, k, {"moments": [bad]})
+
+
+def test_general_questions_get_traps_from_elsewhere():
+    from merqa.verify import elsewhere, plain
+    assert plain({"question": "What passes camera 4 at 9:49?"}) == plain({"question": "What passes camera 12 at 0:52?"})
+    assert elsewhere("kabr", "l2d") and elsewhere("l2d", "hdepic")
+    assert not elsewhere("l2d", "pie") and not elsewhere("roundabout", "l2d") and not elsewhere("kabr", "minerva") and not elsewhere("minerva", "kabr")

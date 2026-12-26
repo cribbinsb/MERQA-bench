@@ -1,0 +1,6171 @@
+{
+ "verifier": "gemini-helium-medium-1880d618",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "square_turns_round_at": 3.5,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "seen": {
+   "traps": 35,
+   "traps_right": 25,
+   "counted": false
+  },
+  "heard": {
+   "traps": 12,
+   "traps_right": 12,
+   "counted": true
+  }
+ },
+ "seed": "1",
+ "code": "642b6a696234",
+ "checks": [
+  {
+   "packet": "0062c66b31",
+   "question": "roundabout-next-646-cam1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam2",
+     48.87,
+     76.93
+    ]
+   ],
+   "reply": {
+    "packet": "0062c66b31",
+    "answer": "not_shown",
+    "seen": "Only camera 2 (starting at 0:48.9) is shown, with several silver/white SUVs passing through the roundabout (e.g. at 0:00, 0:08-0:09, and 0:12-0:15). Camera 1 at 0:31 is not shown, so it cannot be determined which SUV is the same or which camera it passes next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "0329f1448c",
+   "question": "notsofar-said-animals-mtg-32185",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32185",
+     61.59,
+     78.35
+    ]
+   ],
+   "reply": {
+    "packet": "0329f1448c",
+    "answer": "yes",
+    "seen": "At 0:08-0:12 in the audio, a male speaker says \"about a thousand little fluffy animals, little fluffy sea animals to be able to give out to people that walk into the mall\".",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "03ac0f6c61",
+   "question": "multisensor_home-first-home2-01-01-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-01-01-part2-cam1",
+     35.97,
+     69.66
+    ],
+    [
+     "home2-01-01-part2-cam2",
+     35.97,
+     69.66
+    ],
+    [
+     "home2-01-01-part2-cam3",
+     35.97,
+     69.66
+    ]
+   ],
+   "reply": {
+    "packet": "03ac0f6c61",
+    "answer": "C",
+    "seen": "Across synchronized cameras a, b and c: at 00:08-00:10 the person walks to the door and switches the room light off; at 00:12-00:16 they open the door and leave; at 00:22-00:25 they return; at 00:27-00:28 they switch the light back on.",
+    "question_problem": "They turn off and on the overhead room light with a wall switch, not a lamp. Suggest saying 'light' instead of 'lamp'."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0448e25775",
+   "question": "starss23-any-bell-room25-mix017",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room25-mix017",
+     0.0,
+     10.4
+    ]
+   ],
+   "reply": {
+    "packet": "0448e25775",
+    "answer": "not_shown",
+    "seen": "360-degree view of a living room starting at 0:00.0 (0:00-0:09). A person in a maroon top stands on the left near a table, two people sit near a low yellow table in the center, and another stands in a doorway on the right. No bell is seen or heard ringing in this short clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "057d998269",
+   "question": "pie-order-pie-3-04",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-04",
+     72.63,
+     89.57
+    ],
+    [
+     "pie-3-04",
+     102.57,
+     140.67
+    ],
+    [
+     "pie-3-04",
+     344.83,
+     361.27
+    ]
+   ],
+   "reply": {
+    "packet": "057d998269",
+    "answer": "D",
+    "seen": "Clip a: right turn at 0:08-0:11. Clip b: left turn at a T-junction at 0:08-0:11, then another left turn at a T-junction at 0:30-0:33. Clip c: right turn onto a streetcar avenue at 0:09-0:12. Order: right, left, left, right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "08a368b0f4",
+   "question": "notsofar-which-inside",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30900",
+     181.44,
+     197.78
+    ]
+   ],
+   "reply": {
+    "packet": "08a368b0f4",
+    "answer": "C",
+    "seen": "Clip a is from meeting 30900 starting at 3:01.4. At 0:10-0:11 a speaker clearly says 'this is inside the company' and another speaker repeats 'inside'.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "08e87b2e87",
+   "question": "notsofar-said-software-mtg-32073",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32073",
+     218.29,
+     233.27
+    ]
+   ],
+   "reply": {
+    "packet": "08e87b2e87",
+    "answer": "yes",
+    "seen": "In the audio clip for meeting 32073 (starting at 3:38.3), a speaker clearly says at 0:09–0:11: 'will have to build the software to manage that, okay?'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0a9a17e128",
+   "question": "multisensor_home-next-home1-07-229-part1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home2-01-01-part2-cam1",
+     35.97,
+     69.66
+    ],
+    [
+     "home2-01-01-part2-cam2",
+     35.97,
+     69.66
+    ],
+    [
+     "home2-01-01-part2-cam3",
+     35.97,
+     69.66
+    ]
+   ],
+   "reply": {
+    "packet": "0a9a17e128",
+    "answer": "C",
+    "seen": "In a, b, and c (all 0:00.0), a man is already seated on the sofa at 0:00 (visible in b). At 0:01 he stands up, walks to the door, turns off the light at 0:10, and opens the door to leave the room at 0:13-0:17. He re-enters at 0:23-0:25 and turns the light back on at 0:28.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "0b165b9a7a",
+   "question": "roundabout-next-731-cam3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam2",
+     529.8,
+     563.13
+    ]
+   ],
+   "reply": {
+    "packet": "0b165b9a7a",
+    "answer": "B",
+    "seen": "The clip from camera 2 (starting at 8:49.8, ~57 s after 7:53) shows a red-cab dump truck/lorry filled with gravel driving through the roundabout from 0:10 to 0:16 (~9:00-9:06 in the recording). Note that cameras 1 and 4 are not shown, so this assumes the lorry did not pass them earlier.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0cd494c87b",
+   "question": "okutama-any-run-2.2.8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-8",
+     11.27,
+     33.980000000000004
+    ]
+   ],
+   "reply": {
+    "packet": "0cd494c87b",
+    "answer": "yes",
+    "seen": "A person in a white top stretches and walks slowly to the right from 0:00 to 0:13. Starting at 0:10 near the bottom right, a person in grey moves quickly left across the dirt infield past the dark patch and exits the left side around 0:19-0:20, covering most of the field width in ~9 seconds, appearing to jog/run.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0d217d89ee",
+   "question": "multisensor_home-any-home2-07-189-part2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home2-01-16-part2-cam1",
+     0.0,
+     78.05
+    ],
+    [
+     "home2-01-16-part2-cam2",
+     0.0,
+     78.05
+    ],
+    [
+     "home2-01-16-part2-cam3",
+     0.0,
+     78.05
+    ]
+   ],
+   "reply": {
+    "packet": "0d217d89ee",
+    "answer": "not_shown",
+    "seen": "Clips a, b, and c (all starting at 0:47.2, showing cameras 1, 2, and 3) play loud music throughout with no people visible and no curtain being closed. Cameras 4 and 5 and the first 47 seconds are not shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0ea4dbd5ec",
+   "question": "hdepic-next-d3fbc833f4",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p08-04",
+     139.1,
+     193.08
+    ]
+   ],
+   "reply": {
+    "packet": "0ea4dbd5ec",
+    "answer": "not_shown",
+    "seen": "The clip (starting at 11:56.5) shows the person brushing a chicken leg on foil, spraying/oiling it, logging on a phone, preheating the oven, and putting the chicken in the oven at 0:45-0:49. Baking potatoes remain untouched in a bowl on the left and are not added to any dish.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0ef3f78ff3",
+   "question": "pie-order-pie-2-01",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-2-01",
+     407.53,
+     443.23
+    ],
+    [
+     "pie-2-01",
+     459.57,
+     479.63
+    ],
+    [
+     "pie-2-01",
+     526.3,
+     543.07
+    ]
+   ],
+   "reply": {
+    "packet": "0ef3f78ff3",
+    "answer": "G",
+    "seen": "Dashcam clips show four turns in order: a (starts 6:47.5) turns left at a traffic light beside orange/red brick buildings (0:09-0:14), then turns right at a stop sign in front of a red glass cube building (0:27-0:31); b (starts 7:39.6) turns left at a T-intersection onto a multi-lane road (0:09-0:14); c (starts 8:46.3) turns right at a downtown traffic light intersection (0:09-0:13). Order: left, right, left, right (option G).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1035845900",
+   "question": "hdepic-weigh-b0a291c9c4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-09",
+     1031.97,
+     1066.02
+    ]
+   ],
+   "reply": {
+    "packet": "1035845900",
+    "answer": "B",
+    "seen": "At 0:18-0:29 the person scoops sweetcorn from a can into a bowl on digital kitchen scales; the reading rises to about 90 g at 0:25 and settles near 97-99 g at 0:26-0:30, closest to option B (99 g).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "11b6f85a25",
+   "question": "minerva-QNFQvX-MQgI-71ab37069fa2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "minerva-iQGTWM1jkgE",
+     0.0,
+     34
+    ]
+   ],
+   "reply": {
+    "packet": "11b6f85a25",
+    "answer": "not_shown",
+    "seen": "The entire clip (0:00 to 0:33) shows a man playing Risk: Global Domination and talking about his YouTube schedule on a lobby screen. No Tic-Tac-Toe boards or green circles appear at all.",
+    "question_problem": "Wrong video content appears to be attached to this question (Risk game footage instead of Tic-Tac-Toe boards). Also there is a stray comma in \"presented after, the speaker asks\"."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "11b935233b",
+   "question": "hdepic-order-4f1fd15b01",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p01-08",
+     228.07,
+     245.01
+    ],
+    [
+     "hdepic-p01-08",
+     368.03,
+     437.07
+    ],
+    [
+     "hdepic-p01-12",
+     1276.94,
+     1297.91
+    ],
+    [
+     "hdepic-p01-12",
+     1326.95,
+     1349.94
+    ]
+   ],
+   "reply": {
+    "packet": "11b935233b",
+    "answer": "F",
+    "seen": "a (first recording, 3:48): at 0:06–0:12 spoons instant yeast from a small glass jar into a bowl. b (first recording, 6:08): at 0:09–0:30 measures bread flour from a green bag and plain flour from a red bag into a white bowl. c (second recording, 21:17): at 0:08–0:15 spoons yoghurt from a tub into a pan of cooked meat. d (second recording, 22:07): at 0:08–0:18 stirs and spoons tahini from a jar into the pan. Order: instant yeast, flour, yoghurt, tahini (F).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "11f598ca6e",
+   "question": "pie-order-pie-3-03",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "pie-3-08",
+     431.37,
+     458.53
+    ],
+    [
+     "pie-3-08",
+     500.63,
+     536.8
+    ]
+   ],
+   "reply": {
+    "packet": "11f598ca6e",
+    "answer": "not_shown",
+    "seen": "In clip a (starts 2:00.8), the filming car makes a left turn at 0:08-0:11 and a left turn at 0:20-0:23. In clip b (starts 5:36.7), it makes a left turn at 0:08-0:12 and a right turn at 0:26-0:31. That is left, left, left, right, which is not among options A-H, and there is a 3+ minute gap between the two clips.",
+    "question_problem": "The four turns shown across clips a and b are left, left, left, right, which is not listed among the options A-H (and the question does not specify which stretch of road)."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "120efbb26a",
+   "question": "multisensor_home-first-home1-08-256-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-08-256-part1-cam1",
+     0.0,
+     73.77
+    ],
+    [
+     "home1-08-256-part1-cam2",
+     0.0,
+     73.77
+    ],
+    [
+     "home1-08-256-part1-cam3",
+     0.0,
+     73.77
+    ]
+   ],
+   "reply": {
+    "packet": "120efbb26a",
+    "answer": "D",
+    "seen": "All three cameras start at 0:00.0. In a (cam 1) at 0:00-0:02, a person in a white long-sleeved shirt and dark trousers walks out through the doorway on the right (leaving the room). Around 0:26-0:29 (cam 1) they step briefly back to the doorway and out again. At 0:44-0:55 (cams 1, 2, 3) they enter the room, walk to the brown sofa, sit down at 0:53, and open/use a laptop from 0:55 onward (audio plays at 0:58). Nobody drinks in the clips. Leaving the room starts first at 0:00.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "1263f97133",
+   "question": "roundabout-colour-cam4-239",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     388.53,
+     423.0
+    ]
+   ],
+   "reply": {
+    "packet": "1263f97133",
+    "answer": "B",
+    "seen": "Starting around 0:17–0:28 (6:45.5–6:56.5 in the recording, with 6:48 at ~0:19.5), a concrete mixer lorry with a red cab and a red-and-white striped drum enters from the top-right road, drives around the roundabout past the monument, and exits bottom-left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1458fbecb0",
+   "question": "okutama-any-hug-2.2.8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-8",
+     21.28,
+     39.29
+    ]
+   ],
+   "reply": {
+    "packet": "1458fbecb0",
+    "answer": "unclear",
+    "seen": "High-angle top-down drone footage of a dirt baseball field. Two people (one in white, one in dark clothes) are close together near a small grey cart/box on the right from 0:03 to 0:13, then slightly apart at 0:14–0:17. From straight overhead and at this distance, it is too unclear to tell whether they hug or are handling gear.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "147f884d49",
+   "question": "pie-longest-pie-4-06",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-06",
+     42.73,
+     64.63
+    ],
+    [
+     "pie-4-06",
+     124.33000000000001,
+     150.23
+    ],
+    [
+     "pie-4-06",
+     347.73,
+     392.53
+    ],
+    [
+     "pie-4-06",
+     455.27,
+     485.2
+    ]
+   ],
+   "reply": {
+    "packet": "147f884d49",
+    "answer": "D",
+    "seen": "Clip a (0:52 stop): stopped behind a black Honda Accord from 0:09 to 0:20 (~11 s). Clip b (2:14 stop): stopped behind a black sedan from 0:10 to 0:19 (~9 s). Clip c (5:57 stop): stopped behind a grey Lexus at a red light from 0:09 to 0:41 (~32 s total), creeping forward slightly at 0:20–0:21 and 0:31–0:32. Clip d (7:45 stop): stopped behind a grey Lexus from 0:09 to 0:24 (~15 s).",
+    "question_problem": "In clip c (5:57), the car creeps forward briefly twice (at 0:20 and 0:31) during the same red light (~32 s total); the rule does not state whether a brief creep splits a stop into shorter stops (which would make 7:45 longest at ~15 s)."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "156fe97c6e",
+   "question": "roundabout-colour-cam4-276",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     448.73,
+     476.47
+    ]
+   ],
+   "reply": {
+    "packet": "156fe97c6e",
+    "answer": "B",
+    "seen": "At 0:10-0:15 (around 7:39-7:44 in the recording), a white cargo van drives through the roundabout from bottom left to top right. Later vehicles include an orange sedan (0:19-0:21) and a teal SUV (0:23-0:25), not vans.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "15beebff0c",
+   "question": "l2d-after-0-050-811",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-050",
+     858.6,
+     891.8
+    ]
+   ],
+   "reply": {
+    "packet": "15beebff0c",
+    "answer": "yes",
+    "seen": "Car waits at a red traffic light behind a silver Mercedes (0:00-0:11), moves forward at 0:12, and makes a left turn (roughly a quarter circle) through the intersection at 0:23-0:28 onto the road beside the tram tracks.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1682f81530",
+   "question": "starss23-any-phone-room2-mix004",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room2-mix004",
+     77.5,
+     100.5
+    ]
+   ],
+   "reply": {
+    "packet": "1682f81530",
+    "answer": "not_shown",
+    "seen": "360-degree view of a quiet meeting room from 0:00 to 0:22 with two people seated at a round table and a third using a laptop on the left. No telephone rings in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "16dc069c57",
+   "question": "meva_uav-view-c574f3ce4a",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-20",
+     479.8,
+     494.77
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G421",
+     287.8,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "16dc069c57",
+    "answer": "A",
+    "seen": "a (drone, 0:00-0:14): films a building with a big light/white flat roof and a circular round drive with a flagpole in front of it. b (G421, 0:00-0:11): indoor lobby with two people seated on the upper left; around 0:08-0:09 the person on the right moves/picks up something small, though too far away to confirm its size.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "16ee4b8898",
+   "question": "l2d-longest-0-050",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-050",
+     0.0,
+     20.3
+    ],
+    [
+     "l2d-0-050",
+     436.1,
+     456.1
+    ],
+    [
+     "l2d-0-050",
+     801.0,
+     877.6
+    ],
+    [
+     "l2d-0-050",
+     908.3,
+     927.9
+    ]
+   ],
+   "reply": {
+    "packet": "16ee4b8898",
+    "answer": "B",
+    "seen": "a (from 0:00.0): stopped at red light from 0:00 until ~0:17 (~17 s). b (from 7:16.1): stopped behind a white van from ~0:08 to ~0:16 (~8 s). c (from 13:21.0): stopped behind a silver Mercedes from ~0:09 until ~1:12 (~63 s). d (from 15:08.3): stopped behind a grey VW Golf from ~0:09 to ~0:15 (~6 s). Option B (stop starting about 13:31) is clearly longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "176daac93b",
+   "question": "okutama-any-shake-1.1.6",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "okutama-2-2-2",
+     2.6799999999999997,
+     28.06
+    ]
+   ],
+   "reply": {
+    "packet": "176daac93b",
+    "answer": "not_shown",
+    "seen": "Top-down overhead drone view of a baseball field from 0:00 to 0:24. People sit near a red bench by the right foul line (0:17–0:24) and two people are near a white tarp on the left (0:10–0:23), with no visible handshake or hand-holding.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "18af269299",
+   "question": "multisensor_home-next-home1-06-170-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-06-170-part1-cam1",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam2",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam3",
+     26.009999999999998,
+     72.28
+    ]
+   ],
+   "reply": {
+    "packet": "18af269299",
+    "answer": "E",
+    "seen": "In clips a, b, and c (all starting 0:26), the man finishes operating the corner unit at 00:00-00:10, walks to the couch, sits down at 00:14, and immediately picks up the open laptop from the coffee table at 00:16-00:18 and uses it (music begins playing at 00:19-00:20).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "191e9f9a52",
+   "question": "roundabout-next-697-cam2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam3",
+     519.73,
+     545.07
+    ]
+   ],
+   "reply": {
+    "packet": "191e9f9a52",
+    "answer": "not_shown",
+    "seen": "Camera 3 (from 8:39.7) shows a roundabout. A white van circles at 0:00–0:09, a white sedan crosses at 0:10–0:14, and a dark red car drives around the top of the roundabout from right to left at 0:11–0:17. Camera 2 at 7:57 and cameras 1 and 4 are not shown, so it cannot be confirmed whether this is the same red car or which camera it passes next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "1a2551e3d5",
+   "question": "kabr-next-130123-0029-60",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "kabr-120123-0001-17",
+     0.0,
+     70.5
+    ]
+   ],
+   "reply": {
+    "packet": "1a2551e3d5",
+    "answer": "not_shown",
+    "seen": "Two giraffes stand in sandy scrubland from 0:00 to about 1:07; the giraffe in the middle stands still with its head up throughout most of the clip while others enter from the lower left around 0:47-1:06. Right at the end (1:07-1:10) the middle giraffe begins to walk, and the clip cuts off before showing what it does afterwards.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "1af702d308",
+   "question": "l2d-after-0-500-1076",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-500",
+     1099.8,
+     1138.2
+    ]
+   ],
+   "reply": {
+    "packet": "1af702d308",
+    "answer": "yes",
+    "seen": "The clip starts at 18:19.8 while the car is stopped at a traffic light. It moves into the intersection (0:16–0:30), waits for oncoming traffic, and makes a left turn at the junction (0:31–0:34).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1bb2a4bf22",
+   "question": "otw-drive-blue-order",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00310",
+     19.7,
+     66.5
+    ]
+   ],
+   "reply": {
+    "packet": "1bb2a4bf22",
+    "answer": "A",
+    "seen": "In 1bb2a4bf22-a (starting 0:19.7), a man in a black hoodie and plaid shorts closes the boot of the blue car at 0:09-0:10, walks to the driver's side, and stands beside the car using his phone from 0:12 to 0:41 (holding it to his ear at 0:17-0:41) before opening the door and getting in at 0:42-0:46.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1cb1d97eba",
+   "question": "multisensor_home-next-home1-05-126-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-126-part2-cam1",
+     25.78,
+     47.18
+    ],
+    [
+     "home1-05-126-part2-cam2",
+     25.78,
+     47.18
+    ],
+    [
+     "home1-05-126-part2-cam3",
+     25.78,
+     47.18
+    ]
+   ],
+   "reply": {
+    "packet": "1cb1d97eba",
+    "answer": "B",
+    "seen": "Across synchronized cameras a, b and c: from 00:00 to 00:14 a person lies on a lounge chair looking at a phone. At 00:15-00:17 they stand up from the chair, then walk to the coffee table at 00:18-00:20 to set the phone down.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1cf86754f0",
+   "question": "toulouse-next-1-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c13",
+     177.32,
+     196.6
+    ]
+   ],
+   "reply": {
+    "packet": "1cf86754f0",
+    "answer": "not_shown",
+    "seen": "Only camera C13 (starting 2:57.3) is shown; a motorcycle drives left to right at 0:09-0:12 (about 3:06-3:09 in the recording). Camera C6 at 2:09 and the other candidate cameras are not shown, so I cannot tell if it is the same motorcycle or which camera it appeared on next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "1d3da3de5b",
+   "question": "notsofar-which-musical",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-31016",
+     298.44,
+     313.45
+    ]
+   ],
+   "reply": {
+    "packet": "1d3da3de5b",
+    "answer": "F",
+    "seen": "In the audio for meeting 31016, at 0:08–0:11 a speaker says \"Let's move over to the musical theater side, if we have enough time for that.\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1e80e6ba93",
+   "question": "minerva-1QiiEPNv9wM-ddfb8377db30",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-1QiiEPNv9wM",
+     137,
+     161
+    ]
+   ],
+   "reply": {
+    "packet": "1e80e6ba93",
+    "answer": "A",
+    "seen": "At 0:13-0:14 (and visible again at 0:17-0:19), the man on the left wearing the black 'Surplus of Popes' t-shirt puts on a red-and-white Canadian hat with 'CANADA' and a maple leaf on the front and a pair of floppy red moose antlers protruding from the sides.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1e94b95bc6",
+   "question": "multisensor_home-first-home1-05-147-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-147-part2-cam1",
+     0.0,
+     47.69
+    ],
+    [
+     "home1-05-147-part2-cam1",
+     52.98,
+     73.94
+    ],
+    [
+     "home1-05-147-part2-cam2",
+     0.0,
+     47.69
+    ],
+    [
+     "home1-05-147-part2-cam2",
+     52.98,
+     73.94
+    ],
+    [
+     "home1-05-147-part2-cam3",
+     0.0,
+     47.69
+    ],
+    [
+     "home1-05-147-part2-cam3",
+     52.98,
+     73.94
+    ]
+   ],
+   "reply": {
+    "packet": "1e94b95bc6",
+    "answer": "C",
+    "seen": "a, c, and e (0:00.0-0:47.0): the room is completely empty throughout, with off-camera door and movement sounds. b, d, and f (start at 0:53.0): a man walks out of the room at 0:00 (0:53.0) and closes the door at 0:03, then opens the door and comes back into the room at 0:11 (1:04.0). Drinking, standing up, and adjusting the air conditioning are not shown in these clips.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "217cfd735e",
+   "question": "kabr-longest-120123-0001-13",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0001-13",
+     0.0,
+     5.43
+    ]
+   ],
+   "reply": {
+    "packet": "217cfd735e",
+    "answer": "A",
+    "seen": "From 0:00 to 0:04, the giraffe in the middle of the frame walks steadily toward the left across reddish dirt past bushes without stopping, trotting, or feeding.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "21828bedf8",
+   "question": "pie-longest-pie-3-18",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "pie-3-08",
+     431.37,
+     458.53
+    ],
+    [
+     "pie-3-08",
+     500.63,
+     536.8
+    ]
+   ],
+   "reply": {
+    "packet": "21828bedf8",
+    "answer": "not_shown",
+    "seen": "Clip a (0:05–0:31 in recording) shows a brief ~3 s wait for a pedestrian around 0:05–0:08 before turning left. Clip b (3:22–3:57 in recording) shows slow rolling/brief stops for pedestrians and a cyclist at 0:00–0:08 and a stop sign at 0:23–0:26. The stops around 0:45 and 1:12 are not shown in these clips.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "21d4a75e70",
+   "question": "notsofar-which-professional",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-31026",
+     89.92,
+     104.9
+    ]
+   ],
+   "reply": {
+    "packet": "21d4a75e70",
+    "answer": "C",
+    "seen": "In the audio for meeting 31026, at 0:09–0:12 a speaker says \"Sure. So I'm thinking for their professional team we should build also a bunch of facilities, right?\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "21e4bed407",
+   "question": "l2d-after-0-200-894",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-200",
+     903.8,
+     931.1
+    ]
+   ],
+   "reply": {
+    "packet": "21e4bed407",
+    "answer": "yes",
+    "seen": "Starting at 15:03.8, the car waits at a red light from 00:00 to 00:14, moves forward when the light turns green at 00:15-00:20, and makes a right turn onto a side street at 00:21-00:23.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "23a560431d",
+   "question": "okutama-any-hug-2.2.10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-10",
+     11.420000000000002,
+     33.46
+    ]
+   ],
+   "reply": {
+    "packet": "23a560431d",
+    "answer": "unclear",
+    "seen": "High overhead drone shot of about 7 people moving around a table and blue chairs on a grass field (0:00-0:21). Two people stand very close near the center (0:12-0:21), but from this top-down altitude it is too far and small to tell whether they are hugging or just standing/handling equipment.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2454d344f9",
+   "question": "kabr-any-feed-160123flight2-0001-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-160123flight2-0001-16",
+     0.0,
+     32.30000000000018
+    ]
+   ],
+   "reply": {
+    "packet": "2454d344f9",
+    "answer": "yes",
+    "seen": "At 0:00-0:02 a zebra stands near a bush in the middle of the frame; the camera pans left to another animal at 0:03-0:05, pans back at 0:06, and then from 0:07 to 0:31 stays centered on a zebra with its head down feeding on sparse grass/vegetation on the ground.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "26710f07c4",
+   "question": "l2d-longest-1-190",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-190",
+     204.4,
+     224.4
+    ],
+    [
+     "l2d-1-190",
+     265.0,
+     303.9
+    ],
+    [
+     "l2d-1-190",
+     523.2,
+     578.7
+    ]
+   ],
+   "reply": {
+    "packet": "26710f07c4",
+    "answer": "C",
+    "seen": "Clip a (stop around 3:34, option B): car stops at 0:09 behind an oncoming white van and is still stopped when the clip ends at 0:19 (~10s shown, end not shown). Clip b (stop around 4:35, option A): stops behind a silver VW Polo from 0:08 to 0:16 (~8s), reverses, then stops briefly from 0:25 to 0:35 (~10s, option D around 4:53). Clip c (stop around 8:53, option C): stops at a red traffic light at 0:09 and resumes at 0:52 (~43s).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "26de0809c8",
+   "question": "okutama-any-hug-2.1.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-1-2",
+     1.0099999999999998,
+     21.68
+    ]
+   ],
+   "reply": {
+    "packet": "26de0809c8",
+    "answer": "not_shown",
+    "seen": "High overhead drone view of a baseball field from 0:00 to 0:20. People walk around the infield and foul line; two distant figures stand close together at the top edge at 0:19–0:20, too far away to confirm a hug, and no clear hug appears in this 20 s clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "279147a46a",
+   "question": "pie-longest-pie-1-03",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-1-03",
+     83.67,
+     104.93
+    ],
+    [
+     "pie-1-03",
+     117.83,
+     184.43
+    ],
+    [
+     "pie-1-03",
+     370.23,
+     395.53
+    ]
+   ],
+   "reply": {
+    "packet": "279147a46a",
+    "answer": "not_shown",
+    "seen": "a (option D, ~1:33): car stops at a stop sign from 00:09-00:18 (~9 s). b (option B, ~2:07): car stops at a red light from 00:09-00:41 (~32 s). c (option A, ~6:20): car stops from 00:09-00:21 (~12 s). Option C (stop around 2:45) has no clip provided, so it cannot be compared.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "27b4140cc3",
+   "question": "kabr-longest-120123-0001-29",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0001-29",
+     4.279999999999999,
+     43.00999999999999
+    ]
+   ],
+   "reply": {
+    "packet": "27b4140cc3",
+    "answer": "B",
+    "seen": "The giraffe in the middle of the frame walks out from behind a bush at 00:00-00:06 (~6 s) and then stands still with its head up looking around from 00:07-00:38 (~31 s).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "27d23fb54c",
+   "question": "pie-order-pie-2-01",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "pie-6-06",
+     197.03,
+     231.5
+    ],
+    [
+     "pie-6-06",
+     255.87,
+     321.77
+    ],
+    [
+     "pie-6-06",
+     447.37,
+     502.53
+    ]
+   ],
+   "reply": {
+    "packet": "27d23fb54c",
+    "answer": "not_shown",
+    "seen": "All three dashboard camera clips (a starting 6:47.5, b starting 7:39.6, c starting 8:46.3) only show the car waiting in traffic and driving straight through intersections. None of the four turns are shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2844e28aeb",
+   "question": "pie-order-pie-3-05",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-05",
+     183.1,
+     203.47
+    ],
+    [
+     "pie-3-05",
+     242.8,
+     260.9
+    ],
+    [
+     "pie-3-05",
+     293.9,
+     313.7
+    ],
+    [
+     "pie-3-05",
+     438.77,
+     455.7
+    ]
+   ],
+   "reply": {
+    "packet": "2844e28aeb",
+    "answer": "F",
+    "seen": "Clip a: left turn past an orange van at 0:05-0:12. Clip b: right turn onto a streetcar street at 0:08-0:13. Clip c: right turn onto a side street at 0:11-0:15. Clip d: right turn at a signalized intersection onto a wide streetcar road at 0:09-0:12. Order: left, right, right, right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "28c083c030",
+   "question": "otw-first-00458",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00458",
+     0.0,
+     11.33
+    ],
+    [
+     "otw-00458",
+     20.29,
+     40.48999999999978
+    ]
+   ],
+   "reply": {
+    "packet": "28c083c030",
+    "answer": "unclear",
+    "seen": "View looking down through window bars and tree foliage at a dark car. In a (starts 0:00.0): a man walks to the rear at 0:01, opens the boot at 0:02, leans into the boot at 0:03-0:05, and closes it at 0:05.6-0:06.2; the bars and leaves obscure his hands so it is not possible to tell whether he puts something in (A) or takes something out (B) first. In b (starts 0:20.3): he returns at 0:11-0:13 holding a phone to his ear (D) and reopens/leans into the boot at 0:15-0:19.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "29dc7c3d77",
+   "question": "otw-first-00292",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00292",
+     38.92,
+     66.13
+    ]
+   ],
+   "reply": {
+    "packet": "29dc7c3d77",
+    "answer": "not_shown",
+    "seen": "A person walks up to the rear of the SUV at 00:09-00:10, opens the boot at 00:16-00:17, pulls out a wheeled bag at 00:19-00:22, and closes the boot at 00:22-00:23. No one is clearly seen talking on a phone in this clip, so whether that happened earlier or later in the recording cannot be determined.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2a575a34ea",
+   "question": "otw-first-00526",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00526",
+     6.18,
+     21.52
+    ],
+    [
+     "otw-00526",
+     32.91,
+     55.92
+    ]
+   ],
+   "reply": {
+    "packet": "2a575a34ea",
+    "answer": "C",
+    "seen": "In clip a (starts 0:06.2), the woman opens the car boot at 0:04-0:06, puts a rolling turquoise crate inside at 0:09-0:11, and closes the boot at 0:12. In clip b (starts 0:32.9), she opens the boot again at 0:09-0:10, takes the crate out at 0:11-0:15, and closes it at 0:17-0:19. Opening the boot starts first.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2b34b82fa3",
+   "question": "minerva-S4uJa0eY3QQ-ebd38e57a3f4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-S4uJa0eY3QQ",
+     94,
+     109
+    ]
+   ],
+   "reply": {
+    "packet": "2b34b82fa3",
+    "answer": "C",
+    "seen": "00:01-00:07 shows a falcon flying straight down a forest gravel road to a gloved hand. 00:08-00:13 cuts to a paved tree-lined park path with 4 stone benches visible (2 on the left, 2 on the right) as a falcon lands on a handler's glove. No white object drifting across the air is clearly visible.",
+    "question_problem": "The two falcon descents are in separate cuts rather than happening together, and no 'white object drifting across the air' is clearly visible. Also 'stone structures' is vague compared to 'stone benches'."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2b638dee17",
+   "question": "l2d-longest-0-970",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-970",
+     74.9,
+     110.3
+    ],
+    [
+     "l2d-0-970",
+     600.7,
+     632.8
+    ],
+    [
+     "l2d-0-970",
+     720.7,
+     773.8
+    ],
+    [
+     "l2d-0-970",
+     881.4,
+     921.1
+    ]
+   ],
+   "reply": {
+    "packet": "2b638dee17",
+    "answer": "C",
+    "seen": "a (D, ~1:24, starts 1:14.9): stops behind a white SUV from about 0:09 to 0:30 (~21 s). b (A, ~10:10, starts 10:00.7): already stopped behind a black Audi SUV from 0:00 to 0:27 (~27 s visible before moving at 0:28-0:31; note the stop began before 10:00.7 rather than at 10:10). c (C, ~12:10, starts 12:00.7): stops at a red light from about 0:02 to 0:50 (~48 s) before the light turns green at 0:49. d (B, ~14:51, starts 14:41.4): stops behind a white BMW from about 0:09 to 0:37 (~28 s). Stop C is clearly longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2c888f473c",
+   "question": "meva-order-person_transfers_object-hand_interacts_with_person-cam-G508-2018-03-07",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     31.270000000000003,
+     45.97
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     95.0,
+     117.63
+    ]
+   ],
+   "reply": {
+    "packet": "2c888f473c",
+    "answer": "unclear",
+    "seen": "a (22:05:30Z): two people exit the red pickup truck at bottom left (0:00-0:06) and walk past it toward the white car (0:07-0:14). b (22:23:25Z): two people walk side by side across the parking lot toward the parked cars (0:00-0:22). Both pairs are too small and distant to tell which clip shows handing an object and which shows touching with a hand.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2d88c8df3e",
+   "question": "starss23-where-laugh-room22-mix010",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room22-mix010",
+     23.200000000000003,
+     38.2
+    ]
+   ],
+   "reply": {
+    "packet": "2d88c8df3e",
+    "answer": "unclear",
+    "seen": "360-degree view of four people seated around a low table in a living room (0:00-0:14) with blurred faces. No audio was audible in this clip, so I cannot hear who laughs or which quarter of the picture the sound comes from.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2e47a249ab",
+   "question": "kabr-longest-160123flight2-0001-19",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "kabr-120123-0997-13",
+     0.0,
+     11.57
+    ]
+   ],
+   "reply": {
+    "packet": "2e47a249ab",
+    "answer": "A",
+    "seen": "From 0:00 to 0:11 four zebras are on a sandy bank beside water. The two zebras near the middle of the frame both stand still with their heads up for almost the entire clip.",
+    "question_problem": "There are two zebras side by side in the middle of the picture rather than a single animal, though both stand still with their heads up for nearly the whole clip."
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "2ef0669c8d",
+   "question": "notsofar-which-situation",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32104",
+     354.04,
+     372.49
+    ]
+   ],
+   "reply": {
+    "packet": "2ef0669c8d",
+    "answer": "H",
+    "seen": "0:00-0:17 in meeting 32104 audio: a man discusses meeting preparation and clearly says 'I don't want a situation where Linda does not know what's going on, I don't want a situation where Ron doesn't know what's going on' at about 0:10 and 0:13.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2f6ee2a80d",
+   "question": "multisensor_home-first-home2-09-251-part3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home1-06-170-part1-cam1",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam2",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam3",
+     26.009999999999998,
+     72.28
+    ]
+   ],
+   "reply": {
+    "packet": "2f6ee2a80d",
+    "answer": "not_shown",
+    "seen": "All three synchronized cameras (0:00.0 to ~0:45) show a person walking around holding a bottle/container, setting it down near the corner around 0:08-0:09, then sitting on the sofa with a laptop at 0:12-0:16 while music plays. None of the four listed actions (closing a curtain, standing up, leaving the room, or drinking) occur in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "302784f392",
+   "question": "reva-route-0147",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0124",
+     18,
+     69
+    ]
+   ],
+   "reply": {
+    "packet": "302784f392",
+    "answer": "not_shown",
+    "seen": "Drone flight 0147 from 0:00 to 0:50 flies over railway tracks, trees, brown-roofed industrial buildings (0:05–0:25), white railcars (0:27–0:40), and a gravel yard with piles (0:40–0:50). None of the three listed landmarks (red-tiled roof building, bright green pond, or curved-row car park) appear in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "308421f75a",
+   "question": "l2d-longest-0-150",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "l2d-0-780",
+     1011.3,
+     1040.7
+    ]
+   ],
+   "reply": {
+    "packet": "308421f75a",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:15 the car waits stopped behind a white Seat Alhambra at a red traffic light, then drives off and merges onto the highway through 0:28. Only the stop beginning at 0:00 is shown; the stops at 7:21, 8:26 and 16:04 are not in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "30a88528ac",
+   "question": "okutama-any-shake-1.1.6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-6",
+     32.68,
+     49.01
+    ]
+   ],
+   "reply": {
+    "packet": "30a88528ac",
+    "answer": "not_shown",
+    "seen": "Overhead drone view of a baseball outfield from 0:00 to 0:15. People walk and stand apart near a small wheeled cart pushed by a person in a red jacket; nobody shakes or holds hands in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "313b7b7a02",
+   "question": "toulouse-next-2-20809",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c14",
+     120.36000000000001,
+     146.56
+    ]
+   ],
+   "reply": {
+    "packet": "313b7b7a02",
+    "answer": "A",
+    "seen": "In clip a (camera C8, starting at 3:39.1), two white vans turn onto the side road (0:10-0:21), and then a cyclist rides toward the camera on that side road at 0:23-0:25 (about 4:02-4:04 in the recording). The other cameras listed are not shown.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "335ba4cf3d",
+   "question": "pie-longest-pie-3-18",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-18",
+     5.0,
+     92.77
+    ],
+    [
+     "pie-3-18",
+     201.87,
+     289.23
+    ]
+   ],
+   "reply": {
+    "packet": "335ba4cf3d",
+    "answer": "B",
+    "seen": "a (starts 0:05.0): car stops at 0:10-0:23 (~13 s, around 0:15), at 0:40-0:50 (~10 s, around 0:45, then rolls and stops 0:54-0:57), and at 1:07-1:21 (~14 s, around 1:12). b (starts 3:21.9): car stops at a red light by McDonald's from 0:10 to 1:20 (~70 s, starting around 3:31), clearly the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "35790d947c",
+   "question": "pie-order-pie-3-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-07",
+     294.57,
+     312.1
+    ],
+    [
+     "pie-3-07",
+     377.33,
+     394.87
+    ],
+    [
+     "pie-3-07",
+     486.77,
+     525.03
+    ]
+   ],
+   "reply": {
+    "packet": "35790d947c",
+    "answer": "B",
+    "seen": "a (starts 4:54.6): turns right at the stop sign by the domed building at 0:07-0:12. b (starts 6:17.3): turns right by the construction silo at 0:08-0:11. c (starts 8:06.8): turns left by the Welcome Home construction sign at 0:09-0:12, then turns left at the T-junction onto the brick street at 0:30-0:33. Order: right, right, left, left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "35f1f06f57",
+   "question": "notsofar-said-subway-mtg-32024",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32024",
+     240.4,
+     255.39
+    ]
+   ],
+   "reply": {
+    "packet": "35f1f06f57",
+    "answer": "yes",
+    "seen": "In the audio clip, at 0:08-0:10 a man clearly says 'It could also give them the experience of being on the subway.'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "38e94a629e",
+   "question": "kabr-longest-120123-0997-13",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0997-13",
+     0.0,
+     11.57
+    ]
+   ],
+   "reply": {
+    "packet": "38e94a629e",
+    "answer": "A",
+    "seen": "From 0:00 to 0:11, four zebras are near a watering hole; the two zebras in the middle stay mostly still and stand with their heads up from 0:05 to 0:11 (neither grooms itself nor trots/runs).",
+    "question_problem": "Two zebras are close to the middle of the frame, making it slightly ambiguous which animal is meant, though both spend most of the clip standing still."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "39e317c8b7",
+   "question": "meva_uav-view-098b1137aa",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G509",
+     162.77,
+     190.37
+    ],
+    [
+     "mevauav-10",
+     81.77,
+     109.37
+    ]
+   ],
+   "reply": {
+    "packet": "39e317c8b7",
+    "answer": "B",
+    "seen": "a (G509): at 0:11-0:21 a person in a tan jacket and hat walks down the stairs next to a man in a grey jacket and puts their hand on his shoulder/back. b (drone, synced): throughout 0:00-0:27 the drone films a car park, a row of dark fir trees, and the low white bus station building on the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3aebd6b81b",
+   "question": "otw-first-00185",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00185",
+     0.0,
+     17.009999999999998
+    ],
+    [
+     "otw-00185",
+     28.08,
+     45.83
+    ]
+   ],
+   "reply": {
+    "packet": "3aebd6b81b",
+    "answer": "C",
+    "seen": "a (0:00.0): a person in a red shirt carries a cardboard box out of a garage (0:02–0:06) to a blue sedan whose boot is already open when it appears (0:07), puts the box into the boot (0:08–0:10), and closes the boot (0:11–0:13). b (0:28.1): the person exits the car (0:01–0:07), opens the boot (0:09–0:11), and takes the box out (0:12–0:14). Putting something into the vehicle (C) starts first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3b460d739f",
+   "question": "okutama-any-shake-1.1.5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-5",
+     1.0099999999999998,
+     16.05
+    ]
+   ],
+   "reply": {
+    "packet": "3b460d739f",
+    "answer": "not_shown",
+    "seen": "High overhead drone shot of a grassy field; from 0:04 to 0:14 a few people walk onto the field and unfold a white sheet while another walks in from the right. No handshaking or holding hands is visible in this 15 s clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "3ba08cd87f",
+   "question": "starss23-same-laugh-room3-mix002-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room3-mix002",
+     36.5,
+     52.5
+    ]
+   ],
+   "reply": {
+    "packet": "3ba08cd87f",
+    "answer": "not_shown",
+    "seen": "0:00-0:15 (from 0:36.5 in recording): four people are seated in a room with a man at a laptop on the far left and a woman in a yellow sweater gesturing while talking (0:04-0:12). No laughter is heard and no clapping is seen in this short clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "3c0ea35a85",
+   "question": "kabr-longest-120123-0001-13",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "kabr-120123-0001-29",
+     4.279999999999999,
+     43.00999999999999
+    ]
+   ],
+   "reply": {
+    "packet": "3c0ea35a85",
+    "answer": "D",
+    "seen": "A giraffe walks out from behind a bush from 0:00 to 0:05, then stands still with its head up from 0:06 to 0:38.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "3cedc01839",
+   "question": "meva_uav-sky-1c04832e81",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G508",
+     35.13,
+     50.13
+    ],
+    [
+     "mevauav-18",
+     25.130000000000003,
+     40.13
+    ]
+   ],
+   "reply": {
+    "packet": "3cedc01839",
+    "answer": "no",
+    "seen": "a (G508): at 0:09-0:12 the person in the green hooded jacket sitting on the bench stands up. b (drone, synced): at 0:09-0:12 the horizon line of distant trees sits slightly above halfway up the frame, so the sky fills about the top 40% of the picture rather than the full top half.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "3f2736640b",
+   "question": "multisensor_home-first-home1-03-64-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-03-64-part1-cam1",
+     0.0,
+     76.78
+    ],
+    [
+     "home1-03-64-part1-cam2",
+     0.0,
+     76.78
+    ],
+    [
+     "home1-03-64-part1-cam3",
+     0.0,
+     76.78
+    ]
+   ],
+   "reply": {
+    "packet": "3f2736640b",
+    "answer": "D",
+    "seen": "In synchronized clips a, b, and c (starting 0:00): the man stands up at 00:03, opens the curtain at 00:07-00:17, flips the switch to turn off the lamp at 00:27, sits down on the couch at 00:31-00:32, and picks up food to eat at 00:34-00:37. Opening the curtain happens first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3f94b7eb39",
+   "question": "roundabout-colour-cam4-115",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     167.33,
+     194.67
+    ]
+   ],
+   "reply": {
+    "packet": "3f94b7eb39",
+    "answer": "A",
+    "seen": "Clip starts at 2:47.3, so 3:04 is about 0:16.7. A white pickup exits right at 0:00 (2:47). Around 0:15-0:17 a dark/black pickup truck drives on the far side of the roundabout, and another black pickup enters from the left around 0:20-0:22. No teal or orange pickup appears.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3f9aca3bab",
+   "question": "meva_uav-sky-a8b93cd6e7",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G340",
+     71.67,
+     90.3
+    ],
+    [
+     "mevauav-18",
+     61.67,
+     80.3
+    ]
+   ],
+   "reply": {
+    "packet": "3f9aca3bab",
+    "answer": "no",
+    "seen": "a (G340): driver's door of the white SUV opens around 0:13 and a person in dark clothes steps out at 0:18. b (drone, synced to the same real-world time): throughout 0:00-0:18 the cloudy sky fills roughly the top third (~35%) of the frame, with the horizon line well above the vertical midpoint, so the sky does not fill the top half.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "410c404a62",
+   "question": "roundabout-colour-cam4-345",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     553.47,
+     582.73
+    ]
+   ],
+   "reply": {
+    "packet": "410c404a62",
+    "answer": "B",
+    "seen": "A dark grey pickup truck drives past camera 4 entering from bottom left at 00:10 and exiting toward top right at 00:16 (about 9:23.5 to 9:29.5). An earlier dark pickup passes at 00:00-00:07, followed by a dark sedan at 00:17-00:22, a red hatchback at 00:24-00:25, and a blue sedan at 00:26-00:28.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "41e50f9b37",
+   "question": "multisensor_home-any-home1-05-125-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-125-part1-cam1",
+     0.0,
+     18.439999999999998
+    ],
+    [
+     "home1-05-125-part1-cam2",
+     0.0,
+     18.439999999999998
+    ],
+    [
+     "home1-05-125-part1-cam3",
+     0.0,
+     18.439999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "41e50f9b37",
+    "answer": "yes",
+    "seen": "In all three camera angles, a person in a white shirt gets up from the sofa (0:02) and walks to the large window. Camera 3 (c) clearly shows them opening the right curtain (0:06–0:09) and then the left curtain (0:10–0:13), letting daylight flood the room (also reflected by the lighting change in a and b).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4318f746d5",
+   "question": "notsofar-which-kitchen",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30865",
+     96.53,
+     111.45
+    ]
+   ],
+   "reply": {
+    "packet": "4318f746d5",
+    "answer": "D",
+    "seen": "Audio-only clip from Meeting 30865 starting at 1:36.5. At 0:00-0:05 a speaker asks Walter whether they should go more electrical or food type; at 0:06-0:10 Walter replies they should give people a choice with a few electrical items and 'some of kitchen items' (the word 'kitchen' is clearly heard at about 0:09).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "433ba8b86b",
+   "question": "starss23-any-bell-room25-mix017",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room3-mix007",
+     232.0,
+     250.0
+    ]
+   ],
+   "reply": {
+    "packet": "433ba8b86b",
+    "answer": "unclear",
+    "seen": "Three people sit around a meeting table in a 360-degree view (0:00-0:17). At 0:07-0:13 the person in black picks up a small white object from the table, briefly holds it near their face/across the table, and sets it back down, but there is no audible bell ring and it is too small/unclear to confirm whether it is a bell being rung.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4349d830e6",
+   "question": "okutama-any-run-1.2.5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-5",
+     4.609999999999999,
+     21.95
+    ]
+   ],
+   "reply": {
+    "packet": "4349d830e6",
+    "answer": "not_shown",
+    "seen": "Overhead drone clip from 0:00 to 0:16. People exit a silver minivan and walk away slowly (0:00–0:10), two people walk on the brick path at bottom left (0:07–0:11), and three people walk near a bench on the field (0:00–0:16). Nobody is running in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "45dad99a19",
+   "question": "reva-route-0185",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0185",
+     5,
+     57
+    ]
+   ],
+   "reply": {
+    "packet": "45dad99a19",
+    "answer": "F",
+    "seen": "a (drone flight 0185, 0:00-0:51): starts over a park and green pond; the wide brown river first appears at the top right at 0:05-0:06, the motorway beside the river first appears at the top right at 0:22, and the large office building with a flat grey roof first enters at the top around 0:40-0:41.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "45e6aff298",
+   "question": "l2d-after-1-050-978",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "l2d-1-010",
+     427.9,
+     516.6
+    ]
+   ],
+   "reply": {
+    "packet": "45e6aff298",
+    "answer": "yes",
+    "seen": "Car is stopped behind a black van (0:00-0:15), pulls left around it (0:16-0:19), drives straight through a traffic-light intersection after waiting at a red light (0:43-1:16), and then makes a 90-degree turn to the right onto a tree-lined side street at 1:21-1:24.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "499960defa",
+   "question": "l2d-longest-1-020",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-020",
+     184.8,
+     205.7
+    ],
+    [
+     "l2d-1-020",
+     486.5,
+     506.3
+    ],
+    [
+     "l2d-1-020",
+     652.6,
+     713.9
+    ],
+    [
+     "l2d-1-020",
+     965.4,
+     989.9
+    ]
+   ],
+   "reply": {
+    "packet": "499960defa",
+    "answer": "not_shown",
+    "seen": "a (option B, ~3:14): car stops behind a dark sedan by cones/gas station from about 0:08 to 0:17 (~9 s). b (option A, ~8:16): car stops behind a dark sedan on a tram street from about 0:09 to 0:16 (~7 s). c (option C, ~11:02): car stops behind a dark hatchback near a dump truck/orange van from about 0:06 to 0:57 (~51 s). d (option D, ~16:15): car is already stopped at a T-junction at 0:00 and remains stopped until the clip ends at 0:24 (at least 24 s), so the start and end of stop D are not shown and its total duration cannot be compared with C.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "4a05391185",
+   "question": "kabr-longest-160123flight2-0001-19",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-160123flight2-0001-19",
+     0.0,
+     58.52
+    ]
+   ],
+   "reply": {
+    "packet": "4a05391185",
+    "answer": "C",
+    "seen": "From 0:00 to about 0:51 the zebra in the middle of the picture keeps its head down feeding on sparse grass/vegetation on the reddish ground. From about 0:52 to 0:58 it lifts its head slightly and walks slowly to the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4ccf1438cd",
+   "question": "toulouse-during-2-bike-brake-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c24",
+     48.88,
+     68.15
+    ]
+   ],
+   "reply": {
+    "packet": "4ccf1438cd",
+    "answer": "B",
+    "seen": "In clip a (camera C24, starts 0:48.9), a cyclist in a maroon jacket rides in from the bottom left at 0:09 and brakes to a stop at 0:15-0:16 while a squealing bicycle brake sounds around 0:11-0:14.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4d6efe545d",
+   "question": "holoassist-next-r007-01-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r007-01",
+     26.58,
+     50.1
+    ]
+   ],
+   "reply": {
+    "packet": "4d6efe545d",
+    "answer": "G",
+    "seen": "The camera wearer detaches the lens cover at 0:06-0:09, puts the lens cover back on at 0:11-0:13, then turns the camera on at 0:15-0:18 (LCD lights up showing EOS), and turns it off at 0:20-0:21.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4e90e1a002",
+   "question": "l2d-after-1-030-237",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "l2d-1-050",
+     986.8,
+     1095.3
+    ]
+   ],
+   "reply": {
+    "packet": "4e90e1a002",
+    "answer": "not_shown",
+    "seen": "Clip starts at 4:03.3 and runs about 1:48 (to ~5:51.3). From 0:00 to 0:15 the car waits at a red light by a tram crossing. From 0:15 to 1:36 it drives straight along a multi-lane boulevard past roadworks. At 1:36-1:43 (~5:39-5:46) it makes one right turn onto a slip road/ramp, then continues straight until the clip ends at 1:48. The second turn is not shown in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4f7dc04786",
+   "question": "roundabout-colour-cam4-359",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "roundabout-cam2",
+     504.20000000000005,
+     537.07
+    ]
+   ],
+   "reply": {
+    "packet": "4f7dc04786",
+    "answer": "B",
+    "seen": "a (camera 4, starts 9:32.1): at 0:20-0:25 (about 9:52-9:57 in the recording) a dump truck/lorry drives through the roundabout with a blue cab and a grey/silver dump bed filled with gravel.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "5191e49ed2",
+   "question": "starss23-where-clap-room18-mix007",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room18-mix007",
+     4.550000000000001,
+     19.15
+    ]
+   ],
+   "reply": {
+    "packet": "5191e49ed2",
+    "answer": "A",
+    "seen": "In the 360-degree room view, a man in a blue/grey sweater walks from the back door across to the far left edge of the picture and raises his hands to clap at 0:11–0:14 (in the far left quarter).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "530101fd06",
+   "question": "multisensor_home-any-home2-01-16-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-01-16-part2-cam1",
+     0.0,
+     78.05
+    ],
+    [
+     "home2-01-16-part2-cam2",
+     0.0,
+     78.05
+    ],
+    [
+     "home2-01-16-part2-cam3",
+     0.0,
+     78.05
+    ]
+   ],
+   "reply": {
+    "packet": "530101fd06",
+    "answer": "not_shown",
+    "seen": "Clips a (hallway), b (living room), and c (kitchen) run from 0:00 to 1:17 with loud music playing. The television in clip b is on displaying a music video, but no person appears in any of the three cameras to watch it.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "533f30b763",
+   "question": "kabr-longest-120123-0002-27",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0002-27",
+     0.0,
+     20.65
+    ]
+   ],
+   "reply": {
+    "packet": "533f30b763",
+    "answer": "B",
+    "seen": "From 0:00 to 0:20, the giraffe in the center of the frame walks out from behind a bush (0:00-0:05, ~5 s), stands still with its head up near a dry bush (0:06-0:10, ~5 s), walks right behind another green bush (0:11-0:14, ~4 s), lowers its neck to feed/browse (0:15-0:18, ~4 s), and raises its head (0:19-0:20, ~2 s). It spends the most time walking (~9 s).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5449396bde",
+   "question": "okutama-any-lie-1.1.4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-4",
+     0.0,
+     9.67
+    ]
+   ],
+   "reply": {
+    "packet": "5449396bde",
+    "answer": "not_shown",
+    "seen": "High overhead drone shot panning along the edge of a grassy baseball field and concrete bleachers from 0:00 to 0:09. A few people stand or walk near a white sheet and a bench; nobody is lying down.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "549093bfdf",
+   "question": "meva_uav-bus-7cae6dd726",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     369.43,
+     387.57
+    ],
+    [
+     "meva-2018-03-07-17-00-05-17-05-05-hospital-G341",
+     145.43,
+     163.57
+    ]
+   ],
+   "reply": {
+    "packet": "549093bfdf",
+    "answer": "not_shown",
+    "seen": "Both clip a (drone, 00:00-00:17) and clip b (G341, 00:00-00:17) are synchronized and clearly show a white bus standing at the bus station throughout. However, nobody is seen getting into a vehicle in G341 during this clip (only people walking out of the building at 00:02 and 00:07 and sitting on a bench at 00:12).",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "56e7586455",
+   "question": "l2d-longest-0-120",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-120",
+     329.6,
+     353.5
+    ],
+    [
+     "l2d-0-120",
+     703.2,
+     753.2
+    ],
+    [
+     "l2d-0-120",
+     889.7,
+     928.7
+    ],
+    [
+     "l2d-0-120",
+     1079.0,
+     1099.8999999999999
+    ]
+   ],
+   "reply": {
+    "packet": "56e7586455",
+    "answer": "D",
+    "seen": "Measured stop durations: a (option C, ~5:39) stops 00:09-00:20 (~11 s); b (option D, ~11:53) stops at red light 00:09-00:46 (~37 s); c (option B, ~14:59) stops 00:08-00:36 (~28 s); d (option A, ~18:09) stops 00:09-00:19 (~10 s). Option D lasts longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "57da4e8187",
+   "question": "l2d-after-1-050-978",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-050",
+     986.8,
+     1095.3
+    ]
+   ],
+   "reply": {
+    "packet": "57da4e8187",
+    "answer": "yes",
+    "seen": "From 0:00 to 0:15 (starting 16:26.8), the car waits at a red light at a tram crossing. It drives straight along the road until 1:36, then makes a right turn at the junction from 1:37 to 1:42.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "582d5c2ae0",
+   "question": "kabr-next-130123-0029-60",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0029-60",
+     0.0,
+     15.32000000000005
+    ]
+   ],
+   "reply": {
+    "packet": "582d5c2ae0",
+    "answer": "D",
+    "seen": "0:00-0:02: three zebras in the middle of the frame walk slowly to the left. 0:03-0:09: the zebra in the middle stands still with its head up looking around. 0:10-0:14: it trots/runs away with the other two toward the trees on the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "58abd16f2c",
+   "question": "minerva-pQgxiQAMTTo-89a71697124e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-pQgxiQAMTTo",
+     412,
+     438
+    ]
+   ],
+   "reply": {
+    "packet": "58abd16f2c",
+    "answer": "D",
+    "seen": "a (0:12-0:25): the left image titled \"USING BIOLOGICAL SYSTEMS\" shows a pink cell containing DNA, mRNA exiting, tRNA molecules attaching to the mRNA, and amino acid beads being chained together. tDNA is not shown.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5ad97695db",
+   "question": "minerva--45ykBNkhpc-628693226778",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--45ykBNkhpc",
+     15,
+     30
+    ]
+   ],
+   "reply": {
+    "packet": "5ad97695db",
+    "answer": "B",
+    "seen": "From 0:10.6 to 0:14.4 in this clip (starting at 0:15.0 in the recording), a yellow gantry/arch above the racetrack clearly displays the word \"RAUCH\" 3 times. The word \"ENERGY\" does not appear on signs above the racetrack in this clip.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "5c7f5bf1ff",
+   "question": "reva-route-0258",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0258",
+     0.0,
+     9
+    ],
+    [
+     "reva-0258",
+     27,
+     59
+    ]
+   ],
+   "reply": {
+    "packet": "5c7f5bf1ff",
+    "answer": "C",
+    "seen": "Clip a (starts 0:00) shows a baseball diamond from 00:00-00:04. Clip b (starts 0:27) shows a train of turquoise wagons among trees from 00:00-00:31 (0:27-0:58) and then long black heaps in rows at the construction yard upper-left coming into view around 00:12-00:15 (0:39-0:42).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5ca1150a93",
+   "question": "starss23-same-laugh-room11-mix004-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room11-mix004",
+     6.5,
+     21.5
+    ]
+   ],
+   "reply": {
+    "packet": "5ca1150a93",
+    "answer": "not_shown",
+    "seen": "0:00-0:14 (from 0:06.5 in recording): two people are in a meeting room; the person in a green shirt in the foreground sits in a chair holding their hands near their face/head then leaning forward with elbows on knees, and another person sits at a desk in the background. No laughter is heard and no clapping is seen in this short excerpt.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "5d070fd9ea",
+   "question": "hdepic-next-8edb9da81e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p06-05",
+     944.99,
+     979.98
+    ]
+   ],
+   "reply": {
+    "packet": "5d070fd9ea",
+    "answer": "H",
+    "seen": "At 0:04–0:14 the person spoons salt from a white bottle with a blue cap into the frying pan. Immediately after, at 0:18–0:30, they open a glass jar with a green lid containing bright reddish-orange powder (chilli powder) and spoon it into the pan.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5e31e7c44c",
+   "question": "notsofar-said-fitness-mtg-30999",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30999",
+     262.14,
+     277.3
+    ]
+   ],
+   "reply": {
+    "packet": "5e31e7c44c",
+    "answer": "yes",
+    "seen": "At 00:09-00:10 in the audio recording, a speaker clearly says the word 'fitness' in the phrase 'the fitness area'.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5e8cdc49ec",
+   "question": "kabr-any-run-130123-0029-60",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0029-60",
+     0.0,
+     7.1
+    ]
+   ],
+   "reply": {
+    "packet": "5e8cdc49ec",
+    "answer": "yes",
+    "seen": "From 0:00 to 0:02 the zebra in the middle of the frame trots briskly to the left across the open sandy ground before slowing down and stopping by 0:03–0:06.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "615fbe6da0",
+   "question": "toulouse-next-2-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c12",
+     110.48,
+     147.88
+    ]
+   ],
+   "reply": {
+    "packet": "615fbe6da0",
+    "answer": "not_shown",
+    "seen": "Only camera C12 is provided (starts at 1:50.5, duration 0:36). A motorcycle rides toward the camera down a wet street and turns left out of view from 0:23 to 0:32 (recording time ~2:14-2:23). Cameras C9, C11, and C13 are not shown, so it is not possible to tell whether the motorcycle appeared on one of those cameras earlier between 1:51 and 2:14.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "61c2641e30",
+   "question": "meva-any-vehicle_picks_up_person-site-bus-2018-03-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-25-00-17-30-00-bus-G506",
+     28.1,
+     73.0
+    ]
+   ],
+   "reply": {
+    "packet": "61c2641e30",
+    "answer": "not_shown",
+    "seen": "Camera G506 (starting at 0:28.1) shows two men walking out to the left at 0:00-0:14 and a person in a maroon top walking from a parked white SUV toward the right at 0:28-0:44. No vehicle arrives, picks someone up, and leaves in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "61c3bc6539",
+   "question": "okutama-any-lie-1.2.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-2",
+     1.3399999999999999,
+     25.69
+    ]
+   ],
+   "reply": {
+    "packet": "61c3bc6539",
+    "answer": "unclear",
+    "seen": "High-altitude drone footage of a baseball field (0:00-0:23). Some small figures near the dugout/left foul line and white tarp (visible around 0:09-0:23) are low to the ground, but they are too small and far away to tell reliably whether anyone is lying down versus sitting or crouching.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "623325d69d",
+   "question": "multisensor_home-next-home1-05-122-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-122-part2-cam1",
+     23.090000000000003,
+     47.1
+    ],
+    [
+     "home1-05-122-part2-cam2",
+     23.090000000000003,
+     47.1
+    ],
+    [
+     "home1-05-122-part2-cam3",
+     23.090000000000003,
+     47.1
+    ]
+   ],
+   "reply": {
+    "packet": "623325d69d",
+    "answer": "C",
+    "seen": "All three cameras (from 0:23.1): a person in a white long-sleeved shirt sits in an armchair reading a book (0:00-0:15), closes the book (0:15-0:17), then stands up (0:18-0:19) before walking to the coffee table to put the book down (0:21).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "63d0cea1bf",
+   "question": "holoassist-next-z034-10-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z034-10",
+     173.3,
+     217.3
+    ]
+   ],
+   "reply": {
+    "packet": "63d0cea1bf",
+    "answer": "B",
+    "seen": "0:00-0:12: person removes the game card from the Nintendo Switch and inserts another one. 0:15: instructor asks them to change the microSD card under the kickstand. 0:25-0:38: person opens the kickstand, swaps the microSD memory card, and closes the kickstand. 0:40: instructor asks them to turn the console on.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "64acbbf651",
+   "question": "notsofar-which-position",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32109",
+     148.83,
+     163.86
+    ]
+   ],
+   "reply": {
+    "packet": "64acbbf651",
+    "answer": "H",
+    "seen": "In clip a (meeting 32109, starting at 2:28.8), a male speaker clearly asks at 0:09-0:10 'why you left your last position'.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "65b439cfe7",
+   "question": "notsofar-which-college",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32334",
+     330.0,
+     345.13
+    ]
+   ],
+   "reply": {
+    "packet": "65b439cfe7",
+    "answer": "D",
+    "seen": "In meeting 32334 (option D), at 0:09-0:10 a man says: \"I've been contacted by a local college. They're having a very good year and they're going into the playoffs...\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6664c4bd26",
+   "question": "pie-order-pie-3-08",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-08",
+     431.37,
+     458.53
+    ],
+    [
+     "pie-3-08",
+     500.63,
+     536.8
+    ]
+   ],
+   "reply": {
+    "packet": "6664c4bd26",
+    "answer": "C",
+    "seen": "a (7:11.4): car turns left at 0:09-0:11 and turns left again at 0:20-0:23. b (8:20.6): car turns left at 0:08-0:12 and turns right at 0:28-0:32. Order is left, left, left, right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "68951f8e59",
+   "question": "starss23-where-phone-room7-mix004",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room7-mix004",
+     274.5,
+     290.0
+    ]
+   ],
+   "reply": {
+    "packet": "68951f8e59",
+    "answer": "unclear",
+    "seen": "360-degree view of a room with two women seated (one left-center, one right-center). I could not hear a telephone ring or determine the sound direction from this clip, and there is no visual cue showing which quarter of the frame a ringing phone is in.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "6a8f0776bb",
+   "question": "minerva-9hLit9A8gso-12ccdbb4d357",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-9hLit9A8gso",
+     50,
+     94
+    ]
+   ],
+   "reply": {
+    "packet": "6a8f0776bb",
+    "answer": "unclear",
+    "seen": "Clip starts at 0:50.0, so 01:00-01:30 is 0:10-0:40 in the clip. It consists of six montage shots: 0:10 shows 5 alpacas by a fence, 0:11-0:13 shows 1 close-up tan alpaca, 0:14-0:17 shows 4 alpacas with a woman, 0:18-0:23 shows 3 dark brown alpacas, 0:24-0:34 shows 1 brown alpaca named Shadow Dancer in leaves, and 0:35-0:40 shows 1 brown alpaca in fog. Because shots cut between close-ups, it is unclear which alpacas repeat across cuts (raw shot-by-shot sum is 15, or 14 if the last two are the same).",
+    "question_problem": "Counting distinct alpacas across montage cuts is ambiguous because the same animals may reappear in different close-up shots; wording should specify whether to count unique animals or total appearances."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "6afce8fb80",
+   "question": "l2d-after-1-300-1016",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-300",
+     1027.7,
+     1055.3
+    ]
+   ],
+   "reply": {
+    "packet": "6afce8fb80",
+    "answer": "yes",
+    "seen": "The clip starts at 17:07.7 with the filming car stopped at a red light at a large junction. The light turns green around 0:14-0:15, the car drives forward from 0:16-0:19, and makes a roughly quarter-circle turn to the left onto a bridge from 0:20-0:23.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6cfca0d801",
+   "question": "kabr-any-groom-110123-0977-5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-110123-0977-5",
+     0.0,
+     8.9
+    ]
+   ],
+   "reply": {
+    "packet": "6cfca0d801",
+    "answer": "yes",
+    "seen": "Two Grevy's zebras stand near bushes. The zebra in the middle walks slightly forward at 0:00-0:01, then from 0:01 to 0:04.7 turns its head back and grooms its right shoulder/side with its muzzle before straightening its head at 0:05.2.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6e60ac60e2",
+   "question": "pie-order-pie-3-03",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-03",
+     120.80000000000001,
+     140.6
+    ],
+    [
+     "pie-3-03",
+     336.73,
+     354.03
+    ],
+    [
+     "pie-3-03",
+     436.03,
+     453.1
+    ],
+    [
+     "pie-3-03",
+     511.63,
+     529.6
+    ]
+   ],
+   "reply": {
+    "packet": "6e60ac60e2",
+    "answer": "A",
+    "seen": "a (starts 2:00.8): turns left at 0:09-0:15 onto Dundas St W past Greens Vegetarian Restaurant. b (starts 5:36.7): turns right at 0:08-0:12 around Med-West Medical Centre. c (starts 7:16.0): turns right at 0:08-0:11 at Nassau St. d (starts 8:31.6): turns left at 0:08-0:12 at the mural building. Order: left, right, right, left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "719dd73980",
+   "question": "roundabout-next-583-cam1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam2",
+     504.20000000000005,
+     537.07
+    ]
+   ],
+   "reply": {
+    "packet": "719dd73980",
+    "answer": "A",
+    "seen": "Only camera 2 is shown (starting at 8:24.2). A white pickup truck drives through the roundabout from the top/top-left toward the left exit at 0:23-0:32 (8:47-8:56 in the recording). Cameras 1, 3, and 4 are not included.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "72ca119348",
+   "question": "reva-route-0197",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0130",
+     0.0,
+     43
+    ]
+   ],
+   "reply": {
+    "packet": "72ca119348",
+    "answer": "F",
+    "seen": "Blue tennis courts are in view from 00:00, and the football field with red end zones comes into view at 00:12-00:15. No children's play area appears before either of them, so it must come last in the order (F).",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "72ce70a9aa",
+   "question": "starss23-any-tap-room17-mix003",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room17-mix003",
+     47.1,
+     66.6
+    ]
+   ],
+   "reply": {
+    "packet": "72ce70a9aa",
+    "answer": "unclear",
+    "seen": "a (room17, 360-degree camera, silent): at 0:06-0:08 a person in a dark hoodie walks over to the sink counter on the far right, stands facing it with their back/side blocking the tap from 0:09 to 0:18, and turns away at 0:19. With no audio and the view blocked from afar, it is impossible to tell whether the tap runs.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "734f986ecc",
+   "question": "okutama-any-shake-2.1.8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-1-8",
+     24.57,
+     39.6
+    ]
+   ],
+   "reply": {
+    "packet": "734f986ecc",
+    "answer": "unclear",
+    "seen": "a (drone 2, starts 0:24.6): high-altitude aerial shot panning across a baseball field with a few distant people (one pulling a drag mat, a small group by a bench, and a few along the foul line). Too far away to tell if any two people shake or hold hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "742c0fb0d9",
+   "question": "toulouse-during-2-bike-brake-16",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-1-c13",
+     132.04,
+     151.4
+    ]
+   ],
+   "reply": {
+    "packet": "742c0fb0d9",
+    "answer": "unclear",
+    "seen": "Camera C24 (0:00–0:18) shows a paved walkway, bike racks, and a white modern building. A dark-clothed person on a moped/scooter rides past from left to right at 0:09–0:12, and pedestrians walk by. Only camera C24 is provided and I cannot hear non-speech brake squeal audio to match the moment across the four cameras.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "74ece38219",
+   "question": "starss23-same-clap-room11-mix004-laugh",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room2-mix004",
+     77.5,
+     100.5
+    ]
+   ],
+   "reply": {
+    "packet": "74ece38219",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:22 three people sit quietly in a meeting room (one on the far left with a laptop, two facing each other across a small table). No clapping or laughing is visible, and no speech transcript appears for this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "751a546181",
+   "question": "meva_uav-view-b5f5bc4555",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G336",
+     247.89999999999998,
+     274.9
+    ],
+    [
+     "mevauav-20",
+     139.9,
+     166.9
+    ]
+   ],
+   "reply": {
+    "packet": "751a546181",
+    "answer": "A",
+    "seen": "In clip a (G336, 0:00-0:26), a white car drives around the circular drive and stops briefly while a person gets out before driving on. In the synchronized drone clip b (0:00-0:26), the drone films the TRIO ACADEMY building with a big white roof and the round drive in front of it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "75656ac481",
+   "question": "reva-route-0130",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0130",
+     0.0,
+     43
+    ]
+   ],
+   "reply": {
+    "packet": "75656ac481",
+    "answer": "D",
+    "seen": "The drone starts over blue and red tennis courts (0:00), then moves past a baseball field to reveal a red running track (0:11-0:12), and finally flies across houses to reveal a football stadium with dark purple/blue stands and MORAVIAN end zones (0:32-0:36).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7716d63623",
+   "question": "meva-which-person_closes_facility_door-site-school-2018-03-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-20-00-16-25-01-school-G638",
+     0.0,
+     13.5
+    ]
+   ],
+   "reply": {
+    "packet": "7716d63623",
+    "answer": "not_shown",
+    "seen": "Single 13s clip from camera G638 shows three people walking into a recessed school doorway alcove behind a brick pillar (0:00-0:10). No door being closed by hand is clearly visible, and none of the other seven cameras are shown to compare which shows it most often.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "78670fcb8c",
+   "question": "multisensor_home-next-home1-07-229-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-07-229-part1-cam1",
+     0.0,
+     73.59
+    ],
+    [
+     "home1-07-229-part1-cam2",
+     0.0,
+     73.59
+    ],
+    [
+     "home1-07-229-part1-cam3",
+     0.0,
+     73.59
+    ]
+   ],
+   "reply": {
+    "packet": "78670fcb8c",
+    "answer": "H",
+    "seen": "All three cameras show the same moment: the person in a white shirt walks in and sits on the sofa at 0:03-0:04, then immediately looks down and uses a phone from 0:04 to 1:07 before standing up and walking off at 1:08-1:13.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "79bd08a0dd",
+   "question": "starss23-same-laugh-room10-mix006-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room10-mix006",
+     37.0,
+     52.0
+    ]
+   ],
+   "reply": {
+    "packet": "79bd08a0dd",
+    "answer": "unclear",
+    "seen": "In the 360 sound-treated room view, one person sits at a desk on the left and another sits on a green sofa on the right with minimal visible movement from 0:00-0:14. No audio could be heard in this clip, so it is impossible to tell who laughs or whether they clap.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "7d01c3cc55",
+   "question": "okutama-any-shake-1.1.9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-9",
+     0.0,
+     13.68
+    ]
+   ],
+   "reply": {
+    "packet": "7d01c3cc55",
+    "answer": "unclear",
+    "seen": "Very high overhead drone view of a grassy field next to bleachers/track (0:00-0:13). People appear as tiny dots, including a small group near the top center (0:06-0:13), far too small to tell whether anyone shakes or holds hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "7e9daf2627",
+   "question": "meva_uav-view-3bf1c26b6a",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-05-11-00-05-school-G424",
+     259.63,
+     285.17
+    ],
+    [
+     "mevauav-04",
+     191.63,
+     217.17
+    ]
+   ],
+   "reply": {
+    "packet": "7e9daf2627",
+    "answer": "C",
+    "seen": "Clips a (G424) and b (drone) cover the same timestamp (starting 2018-03-07T15:59:24.6Z). In clip b (0:00-0:25), the drone films a car park, a row of dark fir trees near the bottom center, and a bus station with a white canopy on the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8002ee8cf4",
+   "question": "multisensor_home-first-home1-05-131-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-131-part2-cam1",
+     0.0,
+     73.77
+    ],
+    [
+     "home1-05-131-part2-cam2",
+     0.0,
+     73.77
+    ],
+    [
+     "home1-05-131-part2-cam3",
+     0.0,
+     73.77
+    ]
+   ],
+   "reply": {
+    "packet": "8002ee8cf4",
+    "answer": "A",
+    "seen": "Across all three cameras (starting at 0:00.0), a man in a white shirt is already sitting on the couch reading a book from 0:00 to 0:34. He stands up at 0:41 and adjusts the air conditioning unit at 0:51-0:54. Reading a book starts first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "81a0c8e9aa",
+   "question": "roundabout-colour-cam4-34",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     0.0,
+     53.67
+    ]
+   ],
+   "reply": {
+    "packet": "81a0c8e9aa",
+    "answer": "A",
+    "seen": "Clip a starts at 0:34.3 in the recording. A white van drives past camera 4 around the roundabout at 0:09-0:12 in the clip (about 0:43-0:46 in the recording). No other van passes at 0:18 (0:52 in the recording); a black SUV passes at 0:13-0:20, followed by a green car-carrier truck (0:21-0:36) and a white R+L Carriers box truck (0:38-0:46).",
+    "question_problem": "The question asks for the van at about 0:52, but the only van in the clip passes at about 0:43-0:46 (0:09-0:12 in the clip), about 6-9 seconds earlier."
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "820fa67a0b",
+   "question": "minerva-aYlI5KCynCM-3593fba6be8f",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "minerva-9120Php3Kh4",
+     176,
+     222
+    ]
+   ],
+   "reply": {
+    "packet": "820fa67a0b",
+    "answer": "not_shown",
+    "seen": "a (0:00-0:45): completely unrelated Scrabble video discussing \"11L bingos, tournament games\", Chris Cree playing \"ANNUALIZING\", and Webster's Ninth vs Eighth New Collegiate Dictionary. Does not show \"Ask David Bergman\" or photographers.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "83bfe71160",
+   "question": "notsofar-which-position",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "notsofar-mtg-30865",
+     96.53,
+     111.45
+    ]
+   ],
+   "reply": {
+    "packet": "83bfe71160",
+    "answer": "not_shown",
+    "seen": "Only meeting 32109 (starting at 2:28.8) is provided as an audio clip. Speakers discuss electrical versus food/kitchen gift items and surprises, and nobody says the word 'position'. The other seven meetings (A-G) are not shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "848b6931f3",
+   "question": "holoassist-any-r106-02-lens",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r106-02",
+     15.05,
+     36.95
+    ]
+   ],
+   "reply": {
+    "packet": "848b6931f3",
+    "answer": "yes",
+    "seen": "The person wearing the camera detaches the lens from a Canon DSLR body (0:02–0:05), sets both down, and then reattaches the lens to the camera body (0:10–0:14).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "848d321625",
+   "question": "starss23-same-laugh-room11-mix004-clap",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room17-mix003",
+     47.1,
+     66.6
+    ]
+   ],
+   "reply": {
+    "packet": "848d321625",
+    "answer": "unclear",
+    "seen": "360-degree view of a lecture room (starting at 0:06.5) with one person in a yellow hat seated at a table and another standing near the whiteboard who walks to the right counter at 0:06-0:19. I could not hear laughter or clapping in this clip to tell which person laughs or whether they also clap.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8629987388",
+   "question": "minerva-0WDXJ9g7KAw-67046ddf25ae",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0WDXJ9g7KAw",
+     73,
+     186
+    ]
+   ],
+   "reply": {
+    "packet": "8629987388",
+    "answer": "D",
+    "seen": "In the 3D animation, a bald man in a suit talks into a transmitter behind a barrier from 0:00 to 1:52. As the camera rises past the ledge (from about 0:36 onward), his right knee (on the viewer's left) is raised vertically pointing up.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "86c7a67936",
+   "question": "minerva-cxHtplim5Ic-daaeafc7c0f0",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-cxHtplim5Ic",
+     163,
+     185
+    ]
+   ],
+   "reply": {
+    "packet": "86c7a67936",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:21 the clip cuts back and forth between a man talking to/kissing a woman (0:06-0:09 and 0:18) and facing another man (0:04-0:05, 0:10-0:17). He glances away and leans/walks toward the stairs at 0:12-0:16, but he never kisses the other man in this clip.",
+    "question_problem": "Minor wording redundancy: \"Before the man kisses the other man, what does he do before this?\" could be simplified to \"Before the man kisses the other man, what does he do?\""
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "8700245626",
+   "question": "holoassist-first-r086-02",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r086-02",
+     32.25,
+     142.83
+    ],
+    [
+     "holo-r086-02",
+     255.99,
+     282.12
+    ]
+   ],
+   "reply": {
+    "packet": "8700245626",
+    "answer": "A",
+    "seen": "In a (starts 0:32.2), the person takes the GoPro action camera out of the case (0:00-0:09), turns it on (0:10-0:19, A), removes and reinserts the battery (0:20-1:03, D), and then removes the battery and changes the microSD memory card (1:04-1:47, C). In b (starts 4:16.0), they detach the yellow hand grip (B). Turning on the action camera starts first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "88696b837e",
+   "question": "roundabout-next-618-cam3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam2",
+     386.47,
+     416.4
+    ]
+   ],
+   "reply": {
+    "packet": "88696b837e",
+    "answer": "B",
+    "seen": "a (camera 2, starts 6:26.5): at 0:10-0:15 (about 6:36.5-6:41.5 in the recording) a grey dump truck/lorry with a dark grey/black load passes camera 2 through the roundabout. Camera 3 is not included in the packet to confirm it is the same lorry.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "893a291f59",
+   "question": "meva-order-person_transfers_object-hand_interacts_with_person-cam-G508-2018-03-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-05-00-17-10-00-bus-G508",
+     29.869999999999997,
+     46.13
+    ],
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G508",
+     204.93,
+     221.3
+    ]
+   ],
+   "reply": {
+    "packet": "893a291f59",
+    "answer": "yes",
+    "seen": "a (G508, starts 0:29.9, UTC 22:05:29.9Z): around 0:08-0:10 two people standing on the left of the underpass turn toward each other and appear to hand/show an object. b (G508, starts 3:24.9, UTC 22:23:24.9Z): around 0:02 a person walking on the left toward the stairs extends an arm toward the person beside them. The event in a happens about 18 minutes before b.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "89a7fec0f4",
+   "question": "l2d-after-1-010-424",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-010",
+     427.9,
+     516.6
+    ]
+   ],
+   "reply": {
+    "packet": "89a7fec0f4",
+    "answer": "yes",
+    "seen": "Car is stopped behind a dark van at 00:00-00:15, passes it and goes straight (00:16-00:41), waits at a red light (00:42-01:09), drives straight across the junction (01:10-01:18), and then makes a clear quarter-circle turn to the right at 01:21-01:24.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8a0142f8d1",
+   "question": "reva-route-0125",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0125",
+     0.0,
+     25
+    ],
+    [
+     "reva-0125",
+     35,
+     54
+    ]
+   ],
+   "reply": {
+    "packet": "8a0142f8d1",
+    "answer": "B",
+    "seen": "Clip a (starts 0:00.0): railway tracks are visible at the top from 0:00 to 0:11, and round tanks of brown water come into view at 0:16–0:24. Clip b (starts 0:35.0): after showing the brown water tank at 0:00–0:09, the camera tilts up at 0:10–0:11 (~0:45 in recording) to reveal the horizon and a bright sky. Order: B.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8a7f4d4ff6",
+   "question": "roundabout-colour-cam1-15",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     0.0,
+     53.67
+    ]
+   ],
+   "reply": {
+    "packet": "8a7f4d4ff6",
+    "answer": "B",
+    "seen": "0:20-0:36 (passing through the roundabout right at 0:29): a large car-carrier lorry with a green cab drives past carrying silver and white cars. A white box truck with a dark green cab arrives later at 0:38-0:44.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8b4be3aac3",
+   "question": "notsofar-said-spokesperson-mtg-30871",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30871",
+     215.35,
+     230.76
+    ]
+   ],
+   "reply": {
+    "packet": "8b4be3aac3",
+    "answer": "yes",
+    "seen": "In clip a (meeting 30871, starting at 3:35.3), a male speaker clearly says 'spokesperson' at 0:10 while discussing possibly having a celebrity spokesperson promote a product.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8b4fcacf9c",
+   "question": "toulouse-next-1-7",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c13",
+     132.04,
+     151.4
+    ]
+   ],
+   "reply": {
+    "packet": "8b4fcacf9c",
+    "answer": "not_shown",
+    "seen": "Only camera C13 (starting 2:12.0) is provided, showing a motorcycle riding right-to-left past the building at 00:09-00:11 (2:21-2:23). Clips from C6, C3, C25, and C8 are not shown, so it cannot be verified whether this is the same motorcycle or which listed camera it appeared on next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "8d43ab9938",
+   "question": "meva-order-person_unloads_vehicle-vehicle_makes_u_turn-site-school-2018-03-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     31.270000000000003,
+     45.97
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     95.0,
+     117.63
+    ]
+   ],
+   "reply": {
+    "packet": "8d43ab9938",
+    "answer": "yes",
+    "seen": "Both clips are from G328 in the same recording. In clip a (starts 0:31.3), two people unload items from a parked red/maroon pickup truck on the left (0:00-0:14). In clip b (starts 1:35.0), a maroon SUV drives in from the right (0:04) and makes a U-turn around the open lot area (0:10-0:16) to head back the way it came. So the unloading starts before the U-turn.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8fcab6a09f",
+   "question": "starss23-where-knock-room17-mix012",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room17-mix012",
+     9.7,
+     24.4
+    ]
+   ],
+   "reply": {
+    "packet": "8fcab6a09f",
+    "answer": "unclear",
+    "seen": "360-degree view of room17 (0:00-0:14): a person in a dark jacket and hat walks out the grey door on the right (0:00-0:02), a woman stands near the far-right counter (0:03-0:13), a man in a beige sweater stands right of middle, and a seated person plays guitar near the center. I cannot hear a clear knock or determine spatial direction from the audio.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "91b904fb16",
+   "question": "notsofar-which-playing",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30979",
+     221.01,
+     235.87
+    ]
+   ],
+   "reply": {
+    "packet": "91b904fb16",
+    "answer": "F",
+    "seen": "In clip a (meeting 30979, starting at 3:41.0), a male speaker clearly says 'playing' at 0:09-0:10 while asking about reaching out to local radio stations to get them playing the Spices music more often.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9311b2f2a5",
+   "question": "l2d-after-1-030-237",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-030",
+     243.3,
+     297.7
+    ]
+   ],
+   "reply": {
+    "packet": "9311b2f2a5",
+    "answer": "A",
+    "seen": "a (front camera, starts 4:03.3): waits at a red light from 0:00-0:15, then turns left at 0:17-0:22 onto the bridge, drives straight to the left-turn lane, and turns left again at 0:41-0:49 onto the ramp toward Osnabrück.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "943fb4ed68",
+   "question": "reva-route-0124",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0124",
+     18,
+     69
+    ]
+   ],
+   "reply": {
+    "packet": "943fb4ed68",
+    "answer": "B",
+    "seen": "The warehouse with a long brown roof comes into view first at 00:05-00:10, then the train of white wagons appears at 00:26-00:30, and finally the yard with a pile of grey gravel appears at 00:40-00:44.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "96eb5bdd89",
+   "question": "hdepic-next-315f8808c0",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-04",
+     139.1,
+     193.08
+    ]
+   ],
+   "reply": {
+    "packet": "96eb5bdd89",
+    "answer": "not_shown",
+    "seen": "The person brushes a raw chicken thigh on foil (0:00-0:09), sprays it with a green-cap cooking spray bottle (0:11-0:15), checks their phone (0:16-0:29), turns on the oven (0:31-0:35), and puts the chicken into the oven (0:44-0:51). None of the listed options (avocado, mixed seeds, carrots, tabbouleh salad, chicken thighs) goes into the dish after the cooking spray.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "96ef779170",
+   "question": "multisensor_home-any-home2-07-189-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-07-189-part2-cam1",
+     47.18,
+     71.75
+    ],
+    [
+     "home2-07-189-part2-cam2",
+     47.18,
+     71.75
+    ],
+    [
+     "home2-07-189-part2-cam3",
+     47.18,
+     71.75
+    ]
+   ],
+   "reply": {
+    "packet": "96ef779170",
+    "answer": "no",
+    "seen": "All three cameras start at 0:47.2 (0:00-0:24). In b (cam 2) a person in a grey hoodie gets up from the sofa at 0:02 and walks to the kitchen window. In c (cam 3) at 0:09-0:19 they pull the cord of white horizontal venetian blinds to lower and close them over the window, then walk away. No fabric curtain is closed.",
+    "question_problem": "The clip shows someone lowering horizontal venetian blinds with a cord, not closing a fabric curtain. The question should say 'window blinds' or clarify whether blinds count as curtains."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "9777e426ad",
+   "question": "starss23-same-instrument-room17-mix011-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room17-mix011",
+     6.300000000000001,
+     22.3
+    ]
+   ],
+   "reply": {
+    "packet": "9777e426ad",
+    "answer": "not_shown",
+    "seen": "During 00:00-00:15 (starting at 0:06.3), a person in a black top at the left-center desk plays an acoustic guitar. They are not seen or heard laughing in this 15 s clip, so it cannot be determined whether they laugh elsewhere in the recording.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "97ab09bfcb",
+   "question": "multisensor_home-first-home2-09-251-part3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-09-251-part3-cam1",
+     0.0,
+     59.56
+    ],
+    [
+     "home2-09-251-part3-cam2",
+     0.0,
+     59.56
+    ],
+    [
+     "home2-09-251-part3-cam3",
+     0.0,
+     59.56
+    ]
+   ],
+   "reply": {
+    "packet": "97ab09bfcb",
+    "answer": "D",
+    "seen": "Across the three synchronized cameras (all starting 0:00.0): the person in a grey hoodie opens/pours a bottle into a glass (0:03-0:12) and drinks from it (0:13-0:16, D), stands up (0:21-0:22, B), closes the window blinds/curtain (0:32-0:40, A on camera 3), and leaves the room through the door (0:52-0:56, C). Drinking starts first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "981ba1cba7",
+   "question": "starss23-same-clap-room14-mix003-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room14-mix003",
+     19.9,
+     36.3
+    ]
+   ],
+   "reply": {
+    "packet": "981ba1cba7",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:15 (starting 0:19.9), a person kneeling on the left claps at 0:10-0:12 while another plays guitar in the center and a third sits at a laptop on the right. No laughter from the clapper is heard during this 15-second excerpt, so the full recording is needed to answer.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "9841b5538e",
+   "question": "roundabout-colour-cam4-359",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     572.13,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "9841b5538e",
+    "answer": "B",
+    "seen": "Clip starts at 9:32.1, so 9:49 is about 0:16.9. From 0:10 to 0:18, a dump lorry with a dark blue cab and grey/silver bed drives through the roundabout from bottom-left toward the top exit, continuing around the far side from 0:18 to 0:25.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "987cdde6d0",
+   "question": "notsofar-which-general",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30901",
+     246.74,
+     261.88
+    ]
+   ],
+   "reply": {
+    "packet": "987cdde6d0",
+    "answer": "G",
+    "seen": "a (meeting 30901, 4:06.7, audio): at 0:09-0:10 a male speaker says \"it's a little too general\" in response to another speaker saying \"everyone\".",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9ba354bbe5",
+   "question": "minerva-aYlI5KCynCM-3593fba6be8f",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-aYlI5KCynCM",
+     0.0,
+     11
+    ]
+   ],
+   "reply": {
+    "packet": "9ba354bbe5",
+    "answer": "not_shown",
+    "seen": "The 11-second clip (0:00-0:10) only shows the opening intro where the other photographer says he has hijacked David Bergman's show to give him a challenge. The moment when David Bergman tells him to check out his show next Monday is not shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "9c3fc2cc5c",
+   "question": "reva-route-0197",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0197",
+     0.0,
+     31
+    ]
+   ],
+   "reply": {
+    "packet": "9c3fc2cc5c",
+    "answer": "C",
+    "seen": "In clip a (drone flight 0197), the football field with red end zones (JETS/EDISON) is already visible at 0:00. Blue sports courts (basketball then tennis) first come into view at top right at 0:08-0:09. A children's play area with yellow/blue equipment first appears at top right around 0:21.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9c579e1f3e",
+   "question": "starss23-same-instrument-room17-mix011-laugh",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room17-mix003",
+     47.1,
+     66.6
+    ]
+   ],
+   "reply": {
+    "packet": "9c579e1f3e",
+    "answer": "not_shown",
+    "seen": "In this 19-second clip of room17 (starts 0:06.3), one man sits at the center desk in a blue shirt and yellow cap while another man stands by the right door putting on a strap/bag (0:00-0:05) and walking to the far-right counter (0:06-0:19). Nobody plays a musical instrument in this clip, so it does not show whether the musician laughs.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9d45087983",
+   "question": "hdepic-next-315f8808c0",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p02-18",
+     1392.04,
+     1485.99
+    ]
+   ],
+   "reply": {
+    "packet": "9d45087983",
+    "answer": "not_shown",
+    "seen": "The person scrapes chopped red peppers/tomatoes into a bowl (0:00-0:15), squeezes lemon juice over them (0:16-0:32), washes and dries hands (0:33-0:55), puts red onions in the fridge and throws away packaging (0:57-1:12), reads a recipe sheet (1:14-1:19), shakes seasoning from a white bottle with a red cap onto their hand and adds it (1:21-1:28), and uses a black grinder (1:30-1:33). No olive oil cooking spray or any of the listed options (avocado, mixed seeds, carrots, tabbouleh salad, chicken thighs) appear.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9d52894278",
+   "question": "hdepic-weigh-51c738d7f3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-09",
+     969.06,
+     984.03
+    ]
+   ],
+   "reply": {
+    "packet": "9d52894278",
+    "answer": "C",
+    "seen": "First-person glasses view (0:00-0:14). At 0:00-0:08 the person tares a black digital kitchen scale with a bowl on it (display drops from 509 g to 0 g). At 0:10-0:12 they place lettuce leaves into the bowl and the blue display reads around 154-174 g (small/soft in the fisheye view), closest to option C (174 g). At 0:13-0:14 they write down the measurement on paper.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9da4f9d78a",
+   "question": "kabr-next-110123-0980-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-110123-0980-2",
+     0.0,
+     40.04000000000008
+    ]
+   ],
+   "reply": {
+    "packet": "9da4f9d78a",
+    "answer": "A",
+    "seen": "At 0:00-0:02 the zebra has its head down feeding, then from 0:03-0:06 it stands still with its head raised up. Straight afterwards, from 0:07-0:33 it lowers its head and feeds on dry grass, and from 0:34-0:39 it walks away to the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9e2c79fb10",
+   "question": "okutama-order-2.2.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-2",
+     2.6799999999999997,
+     28.06
+    ]
+   ],
+   "reply": {
+    "packet": "9e2c79fb10",
+    "answer": "unclear",
+    "seen": "Overhead drone view of a dirt baseball/softball field from high altitude (0:00-0:24). At 0:10-0:24 two tiny figures sit or lie on a white tarp on the left grass edge; at 0:14-0:23 a figure in white runs diagonally across the dirt infield; at 0:17-0:24 two or three dark-clothed figures stand close together near the upper foul-line bench. The figures are too small and directly overhead to reliably confirm whether they are lying down or hugging, or determine their exact order.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "9f671b8066",
+   "question": "minerva-gBQLXfLJxH4-fd5c97dcd928",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-gBQLXfLJxH4",
+     21,
+     36
+    ]
+   ],
+   "reply": {
+    "packet": "9f671b8066",
+    "answer": "C",
+    "seen": "0:00-0:08 (0:21-0:29 in recording): two men speak in front of a green screen. At 0:09-0:14 (0:30-0:35 in recording): they sit at a table and the blonde man in a blue shirt and denim jeans asks 'Can beer make you smarter?' (also shown in subtitles).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9f81419e06",
+   "question": "hdepic-next-d3fbc833f4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-11",
+     716.53,
+     851.99
+    ]
+   ],
+   "reply": {
+    "packet": "9f81419e06",
+    "answer": "G",
+    "seen": "At 0:00-0:14 the person scrapes baking potatoes from a white plate into the pan and stirs them. At 1:34-1:39 they add a spoonful of white salt from a jar (not one of the options). At 1:59-2:10 they pick up chopped green coriander from the blue cutting board and add it to the pan.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9fd5a26c10",
+   "question": "kabr-longest-120123-0008-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0008-4",
+     0.0,
+     7.970000000000001
+    ]
+   ],
+   "reply": {
+    "packet": "9fd5a26c10",
+    "answer": "A",
+    "seen": "A giraffe in the middle of the frame walks briefly from 0:00 to 0:02, lowers its neck at 0:03, and spends 0:04 to 0:07 feeding on leaves from a bush/tree.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "a0df0b2242",
+   "question": "roundabout-colour-cam1-426",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     472.27,
+     499.8
+    ]
+   ],
+   "reply": {
+    "packet": "a0df0b2242",
+    "answer": "A",
+    "seen": "At 00:01-00:06 (7:53-7:58) a white pickup truck drives around the roundabout from upper left to left exit. At 00:17 (8:09) a black sedan enters from bottom-left. At 00:22 (8:14) a black pickup truck exits on the left road heading bottom-left.",
+    "question_problem": "No pickup truck drives past at 8:09 exactly: a white pickup truck passes at 7:53-7:58 (about 11 s early) and a black pickup truck passes at 8:14 (about 5 s late), while the car at 8:09 is a black sedan. Name a tighter time or direction (e.g. 'around 8:14 exiting left')."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a16acfb10d",
+   "question": "pie-order-pie-3-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-10",
+     74.43,
+     91.67
+    ],
+    [
+     "pie-3-10",
+     104.2,
+     121.37
+    ],
+    [
+     "pie-3-10",
+     216.27,
+     234.47
+    ],
+    [
+     "pie-3-10",
+     477.17,
+     498.07
+    ]
+   ],
+   "reply": {
+    "packet": "a16acfb10d",
+    "answer": "H",
+    "seen": "a (1:14.4): at Yonge and Yorkville the camera car turns left from 00:08 to 00:13. b (1:44.2): at the next intersection the car turns left from 00:08 to 00:12. c (3:36.3): stopped behind a taxi and cyclists, the car turns right onto Bloor from 00:08 to 00:13. d (7:57.2): at Bloor W by the museum crystal building, the car turns left behind a white Purolator van from 00:09 to 00:16. Order: left, left, right, left (H).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a36ae3c1b5",
+   "question": "pie-longest-pie-5-01",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-5-01",
+     64.7,
+     120.93
+    ],
+    [
+     "pie-5-01",
+     212.53,
+     240.63
+    ],
+    [
+     "pie-5-01",
+     458.73,
+     496.97
+    ]
+   ],
+   "reply": {
+    "packet": "a36ae3c1b5",
+    "answer": "B",
+    "seen": "a (starts 1:04.7): car stops at a construction intersection light from 0:09-0:51 (~42 s, starting about 1:14). b (starts 3:32.5): stops at Castlefield Ave light from 0:09-0:23 (~14 s, starting about 3:42). c (starts 7:38.7): stops behind a silver BMW from 0:09-0:21 (~12 s, about 7:48) and again from 0:27-0:32 (~5 s, about 8:05). The 1:14 stop is clearly longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a371a4739a",
+   "question": "minerva-7Mn9jqmcD6w-911b51edbb3e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-7Mn9jqmcD6w",
+     119,
+     138
+    ]
+   ],
+   "reply": {
+    "packet": "a371a4739a",
+    "answer": "C",
+    "seen": "At 0:16, as the woman with dark braided hair says \"I've seen it before\", her eyes look up and to the viewer's left, which is up and to her right (C).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a41fe25b78",
+   "question": "minerva-9120Php3Kh4-43e5a1eb1971",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-9120Php3Kh4",
+     176,
+     222
+    ]
+   ],
+   "reply": {
+    "packet": "a41fe25b78",
+    "answer": "E",
+    "seen": "At 0:09–0:38 the letters 'ANNUALI' added to 'ZING' are displayed on green tiles. At 0:39–0:41, when the play is ruled 'UNACCEPTABLE', those added tiles turn red (green to red, E).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "a482893038",
+   "question": "pie-order-pie-4-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-10",
+     457.28,
+     468.97
+    ],
+    [
+     "pie-4-10",
+     481.73,
+     498.2
+    ],
+    [
+     "pie-4-10",
+     531.93,
+     548.67
+    ],
+    [
+     "pie-4-10",
+     572.07,
+     589.47
+    ]
+   ],
+   "reply": {
+    "packet": "a482893038",
+    "answer": "D",
+    "seen": "a (7:37.3): the car turns left at an intersection onto a street with streetcar tracks (0:02–0:06). b (8:01.7): after waiting for pedestrians (0:00–0:08), the car turns right (0:09–0:12). c (8:51.9): after driving straight across an intersection, the car turns left onto a 30 km/h residential street (0:09–0:12). d (9:32.1): after stopping at a stop sign, the car turns left past a modern brown-and-white house (0:09–0:12). Order: left, right, left, left (D).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a54ceb7de1",
+   "question": "l2d-after-0-780-987",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-780",
+     1011.3,
+     1040.7
+    ]
+   ],
+   "reply": {
+    "packet": "a54ceb7de1",
+    "answer": "yes",
+    "seen": "Car waits at a red light behind a white Seat Alhambra MPV in a right-turn lane (0:00-0:14), then follows the right-turn arrow/lane (0:15-0:24), making roughly a quarter-circle turn to the right onto the main road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a5b77c6f74",
+   "question": "meva_uav-bus-8dcea27651",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     343.57,
+     364.5
+    ],
+    [
+     "meva-2018-03-07-17-00-01-17-05-01-admin-G326",
+     123.57,
+     144.5
+    ]
+   ],
+   "reply": {
+    "packet": "a5b77c6f74",
+    "answer": "yes",
+    "seen": "In clip b (G326), at 00:10 a man in a black cap, black jacket over grey hoodie, and jeans walks up the stairs holding a phone to the right side of his head. In clip a (drone) at the same moment (00:10), a white bus is standing at the bus station (low white building with long flat canopy on the left).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ab4d35fdbe",
+   "question": "toulouse-next-2-207",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c14",
+     120.36000000000001,
+     146.56
+    ]
+   ],
+   "reply": {
+    "packet": "ab4d35fdbe",
+    "answer": "not_shown",
+    "seen": "Only clip ab4d35fdbe-a (camera C14, starting at 2:00.4) is shown: a white SNEF van turns onto the campus road at 0:10-0:15, a second white utility van with a roof ladder turns in at 0:17-0:22, and a cyclist passes at 0:23-0:25. Camera C8 at 1:57 and cameras C2, C24, and C23 are not shown, so I cannot tell which car was on C8 or which listed camera it appears on next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "addc52d6a1",
+   "question": "multisensor_home-next-home2-08-226-part1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home1-05-122-part2-cam1",
+     23.090000000000003,
+     47.1
+    ],
+    [
+     "home1-05-122-part2-cam2",
+     23.090000000000003,
+     47.1
+    ],
+    [
+     "home1-05-122-part2-cam3",
+     23.090000000000003,
+     47.1
+    ]
+   ],
+   "reply": {
+    "packet": "addc52d6a1",
+    "answer": "not_shown",
+    "seen": "In a, b, and c (all start at 0:26.1), a man is already sitting in the lounge chair reading a blue book/magazine from 0:00 to 0:15. He closes it at 0:15, sets it on the ottoman at 0:17, stands up at 0:18, and places it on the coffee table at 0:21. Because he is already sitting when the clips start, the moment he sat down is not shown, so it is unclear whether reading a book (A) or standing up (E) was the next event after sitting down.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "af88f92fcc",
+   "question": "starss23-any-clap-room26-mix013",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room26-mix013",
+     52.8,
+     70.5
+    ]
+   ],
+   "reply": {
+    "packet": "af88f92fcc",
+    "answer": "unclear",
+    "seen": "In the 360 room view, two people play at a low table (orange top on left, dark top on right). At 0:08-0:11 the person in the dark top raises both arms then one arm, and nobody clearly claps on camera. No audio could be heard in this clip to rule out clapping.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "b0e6a63787",
+   "question": "pie-longest-pie-6-05",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-6-05",
+     195.3,
+     237.23
+    ],
+    [
+     "pie-6-05",
+     325.67,
+     354.43
+    ],
+    [
+     "pie-6-05",
+     383.67,
+     421.2
+    ],
+    [
+     "pie-6-05",
+     479.93,
+     534.23
+    ]
+   ],
+   "reply": {
+    "packet": "b0e6a63787",
+    "answer": "B",
+    "seen": "Measured stop durations behind streetcars: c (option D, ~6:33) stops 00:10-00:32 (~22 s); a (option C, ~3:25) stops 00:09-00:36 (~27 s); b (option A, ~5:35) stops 00:09-00:24 (~15 s); d (option B, ~8:09) stops 00:10-00:48 (~38 s). Option B lasts longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b1dcce002c",
+   "question": "l2d-longest-0-470",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-470",
+     705.8,
+     789.8
+    ],
+    [
+     "l2d-0-470",
+     1127.9,
+     1180.9
+    ],
+    [
+     "l2d-0-470",
+     1188.8,
+     1207.9
+    ]
+   ],
+   "reply": {
+    "packet": "b1dcce002c",
+    "answer": "D",
+    "seen": "a (D, ~11:55, starts 11:45.8): stops at a red light from about 0:09 to 1:20 (~71 s) before the light turns green at 1:19. b (starts 18:47.9): covers both B (~18:57) and A (~19:29); the car stops around 0:16-0:27 (~11-12 s) and again around 0:38-0:48 (~10 s, near 19:29). c (C, ~19:58, starts 19:48.8): reverses slightly at 0:05-0:09 and stops facing a curb/lawn from 0:09 to the end of the clip at 0:18 (~9 s shown, still stopped when the clip ends). Of the complete stops shown, D (~71 s) is clearly the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b40d20aeb9",
+   "question": "okutama-any-hug-1.2.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-2",
+     10.350000000000001,
+     27.36
+    ]
+   ],
+   "reply": {
+    "packet": "b40d20aeb9",
+    "answer": "unclear",
+    "seen": "High overhead drone view of a baseball field from 0:00 to 0:16. A small cluster of 3–4 people stands very close together near the right foul line (0:06–0:16), too small and far away to tell whether any two of them are hugging.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "b423c44463",
+   "question": "okutama-any-shake-1.1.9",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "okutama-1-2-2",
+     10.350000000000001,
+     27.36
+    ]
+   ],
+   "reply": {
+    "packet": "b423c44463",
+    "answer": "unclear",
+    "seen": "Wide aerial drone shot of a baseball diamond (0:00-0:16). Several people stand close together on the right side near the baseline before two walk away (0:10-0:16), but everyone is far too small and distant to tell whether any two people shake or hold hands.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b5977ba2b2",
+   "question": "starss23-same-clap-room14-mix003-laugh",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room3-mix002",
+     36.5,
+     52.5
+    ]
+   ],
+   "reply": {
+    "packet": "b5977ba2b2",
+    "answer": "not_shown",
+    "seen": "360-degree view of four people sitting around a table in a room from 0:19.9 to 0:35.9. No audio was audible in this clip and faces are blurred. The person in a yellow sweater on the right moves their hands while gesturing at 0:04-0:11, but I cannot confirm from this short clip alone whether the person who claps in the whole recording also laughs.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b5bf367cbb",
+   "question": "pie-order-pie-1-02",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-1-02",
+     436.67,
+     475.1
+    ],
+    [
+     "pie-1-02",
+     489.67,
+     507.07
+    ],
+    [
+     "pie-1-02",
+     552.77,
+     570.83
+    ]
+   ],
+   "reply": {
+    "packet": "b5bf367cbb",
+    "answer": "H",
+    "seen": "Dashcam clips show four turns in order: a (starts 7:16.7) turns left at the brick clock tower onto a side street (0:08-0:11), then turns right at a stop sign (0:30-0:34); b (starts 8:09.7) turns right at a stop-sign T-intersection (0:04-0:12); c (starts 9:12.8) turns left onto a main street with tram tracks (0:09-0:13). Order: left, right, right, left (option H).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b774c80931",
+   "question": "multisensor_home-any-home2-03-94-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-03-94-part2-cam1",
+     0.0,
+     65.44
+    ],
+    [
+     "home2-03-94-part2-cam2",
+     0.0,
+     65.44
+    ],
+    [
+     "home2-03-94-part2-cam3",
+     0.0,
+     65.44
+    ]
+   ],
+   "reply": {
+    "packet": "b774c80931",
+    "answer": "yes",
+    "seen": "b (home 2 camera 2): from 0:00-0:04 a person lies on a sofa facing an off TV; at 0:05 the TV turns on and plays video and audio through 1:04 while the person remains on the sofa watching it. a and c show an empty doorway and kitchen with TV audio audible from about 0:08 onward.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b96eaef406",
+   "question": "kabr-longest-120123-0006-13",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0006-13",
+     0.0,
+     9.67
+    ]
+   ],
+   "reply": {
+    "packet": "b96eaef406",
+    "answer": "A",
+    "seen": "a (drone flight 0006, 0:00-0:09): a giraffe stands in the middle of the frame with its head in the top of a tree from 0:00-0:03 (~4 s, feeding/standing), then turns and walks to the right away from the tree from 0:04-0:09 (~5-6 s). Walking takes slightly more time than feeding in this short clip.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "bacfe215a7",
+   "question": "starss23-same-clap-room3-mix007-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room3-mix007",
+     232.0,
+     250.0
+    ]
+   ],
+   "reply": {
+    "packet": "bacfe215a7",
+    "answer": "not_shown",
+    "seen": "360-degree view of a meeting room starting at 3:52.0 (0:00-0:17). Three people sit around tables (one in yellow/dark shirt on a laptop on the far left, one in a dark top moving papers/a cup around 0:09-0:13, and one in a plaid shirt gesturing slightly). Nobody claps and nobody laughs in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "bad21453b2",
+   "question": "toulouse-next-2-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c24",
+     167.56,
+     340.16999999999996
+    ]
+   ],
+   "reply": {
+    "packet": "bad21453b2",
+    "answer": "not_shown",
+    "seen": "Only one clip from camera C24 (starting at 2:47.6) is provided, showing a car park where a white hatchback (0:07-0:14), silver minivan (0:15-0:24), brownish car (0:25-0:32), and motorcycle (1:48-1:59) move through. Camera C12 at 1:44 is not shown, nor are cameras C9, C8, or C14, so the car cannot be identified or tracked across cameras.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "bbd26d6774",
+   "question": "holoassist-next-z073-01-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z073-01",
+     89,
+     115.2
+    ]
+   ],
+   "reply": {
+    "packet": "bbd26d6774",
+    "answer": "G",
+    "seen": "The person takes the lens cover off at 0:05-0:07, puts the lens cover back on at 0:10-0:13, and then immediately turns on the camera at 0:18-0:21 (LCD screen lights up) before turning it off at 0:23-0:25.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bcfd659dbc",
+   "question": "meva_uav-after-78acd9fb78",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G340",
+     233.5,
+     252.47
+    ],
+    [
+     "mevauav-18",
+     214,
+     234
+    ]
+   ],
+   "reply": {
+    "packet": "bcfd659dbc",
+    "answer": "C",
+    "seen": "In drone clip b (starting 9.5 s before G340 clip a), the camera tilts down from the clouds to the car park starting around 00:10 (00:00.5 in clip a). On G340 clip a, a red car drives forward to the right at 00:00-00:05 (not reversing), and at 00:09-00:15 a man in a black jacket carries a large black duffel bag across the foreground.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bdee007ce3",
+   "question": "kabr-longest-120123-0007-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0007-3",
+     0.0,
+     9.84
+    ]
+   ],
+   "reply": {
+    "packet": "bdee007ce3",
+    "answer": "A",
+    "seen": "Throughout the 9-second drone clip (0:00–0:09), the giraffe in the middle of the picture stands still with its head up on a dry hillside, with only minor head and tail movements.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bf0bbecb9b",
+   "question": "meva_uav-view-a76b2d5ad1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     210.0,
+     227.0
+    ],
+    [
+     "meva-2018-03-07-17-00-01-17-05-01-bus-G505",
+     0.0,
+     7.0
+    ]
+   ],
+   "reply": {
+    "packet": "bf0bbecb9b",
+    "answer": "C",
+    "seen": "On b (G505, starts 22:00:01Z), a white coach bus with blue stripes is parked and someone opens its front side door and begins stepping down at 0:02-0:04 (22:00:03Z-22:00:05Z). During the same time, a (drone, covers 21:59:51Z-22:00:07Z) films a car park with parked cars, a row of dark fir trees in the lower center-left, and a white bus station/shelter with a bus parked on the left (option C).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bf5a78465f",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     594,
+     620
+    ]
+   ],
+   "reply": {
+    "packet": "bf5a78465f",
+    "answer": "unclear",
+    "seen": "At 0:06 (10:00 in recording) the narrator introduces an electron and proton circling in a magnetic field. The red proton loops counter-clockwise roughly once in ~9 seconds (~0.11 rot/s, e.g., 0:08 near top to 0:17 near top). The blue electron loops much faster clockwise, but at 1 frame per second it aliases between frames, so its exact rotation rate relative to the proton cannot be reliably distinguished among options A/B/D/E.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c00a988810",
+   "question": "meva_uav-view-c574f3ce4a",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G509",
+     162.77,
+     190.37
+    ],
+    [
+     "mevauav-10",
+     81.77,
+     109.37
+    ]
+   ],
+   "reply": {
+    "packet": "c00a988810",
+    "answer": "not_shown",
+    "seen": "The camera labels in 'about' appear swapped relative to the footage: a (labelled drone, 0:00-0:27) actually shows a fixed ground camera looking down concrete stairs into an underpass where two people walk down (0:08-0:27) without picking anything up; b (labelled G421, 0:00-0:27) actually shows an aerial drone view of a campus car park, dark fir trees, and a white bus shelter/station (with a small roundabout near a tan building far upper right). Neither picking up an object nor any of options A-D match.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c00e21f248",
+   "question": "okutama-any-shake-2.2.11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-11",
+     21.26,
+     36.6
+    ]
+   ],
+   "reply": {
+    "packet": "c00e21f248",
+    "answer": "unclear",
+    "seen": "High-altitude drone clip over a baseball/sports field at dusk (0:00-0:14). A small group of people stands far away on the outfield grass (0:00-0:01, 0:05-0:10) and the camera blurs/pans away at 0:02-0:04 and 0:11-0:14; the people are far too small and blurry to tell whether anyone shakes or holds hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c06e3d4e11",
+   "question": "hdepic-order-b1f91a36b7",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p03-13",
+     992.0,
+     1008.99
+    ],
+    [
+     "hdepic-p03-13",
+     1977.05,
+     1996.09
+    ],
+    [
+     "hdepic-p03-13",
+     2615.02,
+     2646.04
+    ],
+    [
+     "hdepic-p03-20",
+     1540.0,
+     1558.99
+    ]
+   ],
+   "reply": {
+    "packet": "c06e3d4e11",
+    "answer": "A",
+    "seen": "Clip a (2024-02-17 19:42:15Z): adds salt to mushrooms in a pan at 0:14–0:16. Clip b (2024-02-17 19:58:40Z): pours semolina flour onto the counter at 0:10–0:15. Clip c (2024-02-17 20:09:18Z): spoons tomato sauce onto a pizza base at 0:08–0:27. Clip d (2024-02-18 19:31:36Z): places plant-based burger/mince into a frying pan at 0:11–0:13.",
+    "question_problem": "Clip d is from a different day (2024-02-18) than clips a–c (2024-02-17) and shows a different setup (boiling pasta in a pot alongside the frying pan), yet the question treats all four ingredients as going into one dish."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c1151a2029",
+   "question": "hdepic-next-b89b0117c8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p02-18",
+     1392.04,
+     1485.99
+    ]
+   ],
+   "reply": {
+    "packet": "c1151a2029",
+    "answer": "C",
+    "seen": "At 0:00–0:04 the person scrapes chopped cherry tomatoes into a white bowl, scrapes a small remaining bit off the board (0:05–0:15), and at 0:16–0:32 squeezes a lemon half (lemon juice) directly into the bowl. Salt is not added until 1:21–1:28. So lemon juice (C) goes in next.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "c1369bfd88",
+   "question": "roundabout-colour-cam4-34",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     34.33,
+     63.8
+    ]
+   ],
+   "reply": {
+    "packet": "c1369bfd88",
+    "answer": "A",
+    "seen": "At 0:18 in the clip (about 0:52 in the recording), a white van enters the roundabout near the top building, travels around the top-left of the circle from 0:19 to 0:22, and exits on the far left at 0:23-0:24.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c1a3192bbd",
+   "question": "meva_uav-bus-a76b2d5ad1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     210.0,
+     227.0
+    ],
+    [
+     "meva-2018-03-07-17-00-01-17-05-01-bus-G505",
+     0.0,
+     7.0
+    ]
+   ],
+   "reply": {
+    "packet": "c1a3192bbd",
+    "answer": "yes",
+    "seen": "Clip b (G505, starts 22:00:01Z): the front side door of the parked white-and-blue bus opens at 0:01–0:03 and a passenger steps out at 0:04–0:06. Clip a (drone, starts 21:59:51Z, running to 22:00:07Z): throughout the entire clip, the white bus is clearly standing at the low white bus station building with the long flat canopy on the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c1abc8e0b4",
+   "question": "multisensor_home-first-home2-04-116-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-04-116-part2-cam1",
+     0.0,
+     87.78
+    ],
+    [
+     "home2-04-116-part2-cam2",
+     0.0,
+     87.78
+    ],
+    [
+     "home2-04-116-part2-cam3",
+     0.0,
+     87.78
+    ]
+   ],
+   "reply": {
+    "packet": "c1abc8e0b4",
+    "answer": "C",
+    "seen": "Cameras b and c (from 0:00.0): person walks to the dining table and sits down at 0:05 (first), eats snacks from a bag from 0:09 to 1:02, stands up at 1:03, and opens the window blinds/curtains at 1:17.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c2352eeee4",
+   "question": "okutama-any-shake-1.1.5",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "okutama-1-2-2",
+     10.350000000000001,
+     27.36
+    ]
+   ],
+   "reply": {
+    "packet": "c2352eeee4",
+    "answer": "unclear",
+    "seen": "High aerial drone view of a baseball field (0:00-0:16). A small group of people stand near home plate on the right and some walk left around 0:08-0:14, but they are too small and far away to tell whether anyone shakes or holds hands.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c4a3c850f1",
+   "question": "pie-order-pie-6-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-6-07",
+     107.83,
+     127.3
+    ],
+    [
+     "pie-6-07",
+     192.0,
+     208.5
+    ],
+    [
+     "pie-6-07",
+     277.5,
+     294.3
+    ],
+    [
+     "pie-6-07",
+     410.57,
+     428.03
+    ]
+   ],
+   "reply": {
+    "packet": "c4a3c850f1",
+    "answer": "A",
+    "seen": "a: turns left at the 7-Eleven / Dundas St intersection (0:08-0:14). b: turns right at the Little Big Mart intersection (0:09-0:11). c: turns left at the intersection with the green apartment building (0:07-0:11). d: turns left at the Pizza Pizza intersection (0:08-0:12). Order: left, right, left, left (A).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c5bf955f79",
+   "question": "kabr-any-run-130123-0029-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0029-3",
+     0.0,
+     12.649999999999977
+    ]
+   ],
+   "reply": {
+    "packet": "c5bf955f79",
+    "answer": "yes",
+    "seen": "At 0:00-0:01 the zebra stands near bushes, walks left from 0:02-0:07, then clearly trots and runs left across the sandy ground from 0:08-0:12 alongside two other zebras.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c663078f35",
+   "question": "pie-order-pie-4-06",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-06",
+     291.4,
+     333.47
+    ],
+    [
+     "pie-4-06",
+     392.3,
+     410.0
+    ],
+    [
+     "pie-4-06",
+     480.33,
+     498.23
+    ]
+   ],
+   "reply": {
+    "packet": "c663078f35",
+    "answer": "F",
+    "seen": "In clip a (4:51.4), the filming car makes a left turn at 0:08-0:15 and another left turn at 0:33-0:36 onto Yorkville Ave. In clip b (6:32.3), it makes a left turn at 0:08-0:12 onto Bay St. In clip c (8:00.3), it makes a right turn at 0:08-0:13. Order: left, left, left, right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c66a66891f",
+   "question": "l2d-after-1-160-622",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-160",
+     655.3,
+     754.0
+    ]
+   ],
+   "reply": {
+    "packet": "c66a66891f",
+    "answer": "not_shown",
+    "seen": "The clip starts at 10:55.3 (33 s after 10:22). The car waits at a light (0:00-0:17), drives straight across an arch bridge (0:18-1:26), and takes one right exit/turn at 1:29-1:33 before the clip ends at 1:38. The second turn after the 10:22 stop is not shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c72ae91c49",
+   "question": "meva_uav-after-05c9e95de0",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-03",
+     357,
+     377
+    ],
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     137.27,
+     152.4
+    ]
+   ],
+   "reply": {
+    "packet": "c72ae91c49",
+    "answer": "D",
+    "seen": "In clip a (drone, starts 15:57:12Z), the drone lands in the grass at 0:13-0:14 (about 15:57:25Z-15:57:26Z). In clip b (G341, starts 15:57:21.3Z), 15:57:25Z corresponds to about 0:04. Starting at 0:04-0:06, a person in a dark top and light pants turns and sits down on the white bench in front of the Brush Creek Public Transit building, seated by 0:07. No vehicles appear in clip b.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c7326c6d5d",
+   "question": "starss23-same-clap-room11-mix004-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room11-mix004",
+     28.0,
+     44.0
+    ]
+   ],
+   "reply": {
+    "packet": "c7326c6d5d",
+    "answer": "unclear",
+    "seen": "From 0:00 to 0:15, two people sit on the right side of the room (one in a green hoodie, one in dark clothes further back). Around 0:11–0:15 the person in the green hoodie appears to bring their hands together, but without being able to hear non-speech audio (clapping or laughing) I cannot tell whether that same person also laughs.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c8f9ef8255",
+   "question": "roundabout-next-353-cam4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam3",
+     587.87,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "c8f9ef8255",
+    "answer": "not_shown",
+    "seen": "Only camera 3 (9:47.9) is shown, not camera 4 (9:09). In camera 3 a white pickup truck with a dark trailer clears the right side at 0:00, a white pickup drives around the far side of the roundabout (0:00-0:08), a black utility van with ladders drives through (0:06-0:11), and a white SUV enters from the left at 0:10. No matching white van can be confirmed.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c9483ad02c",
+   "question": "starss23-same-clap-room10-mix007-laugh",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room2-mix004",
+     77.5,
+     100.5
+    ]
+   ],
+   "reply": {
+    "packet": "c9483ad02c",
+    "answer": "not_shown",
+    "seen": "In this 22 s clip from room10 (starting 1:29.0), three people sit quietly in a meeting room (one on the left with a laptop, two at a round table). Nobody claps and nobody laughs in this footage.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "cadbb9ab03",
+   "question": "reva-route-0226",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0125",
+     0.0,
+     25
+    ],
+    [
+     "reva-0125",
+     35,
+     54
+    ]
+   ],
+   "reply": {
+    "packet": "cadbb9ab03",
+    "answer": "not_shown",
+    "seen": "a (from 0:10.0, 0:00-0:24): drone flies over an industrial yard, railway tracks, white storage tanks, and a wastewater treatment plant with circular settling tanks. b (from 0:47.0, 0:00-0:18): shows the wastewater treatment plant, then pans up to a river, wooded hill, and power lines, then back down to a parking lot and intersection. Neither clip shows a big blue play area, two sandy baseball infields, or a swimming pool.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "caf6359951",
+   "question": "starss23-same-clap-room10-mix007-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room10-mix007",
+     89.0,
+     104.0
+    ]
+   ],
+   "reply": {
+    "packet": "caf6359951",
+    "answer": "not_shown",
+    "seen": "In this 14 s clip from room10 (starting 1:29.0), one person sits at a desk/table on the left and another sits on a teal couch on the right looking at a phone. Nobody claps and nobody laughs in this clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "cbe8d1095a",
+   "question": "notsofar-said-financial-mtg-32048",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32048",
+     328.4,
+     343.93
+    ]
+   ],
+   "reply": {
+    "packet": "cbe8d1095a",
+    "answer": "yes",
+    "seen": "At 00:09-00:10 in the audio recording, a speaker clearly says the word 'financial' in the phrase 'if we participate to their financial losses'.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cc33478a0a",
+   "question": "meva-look-cooler-choice",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-12-10-00-00-10-05-00-school-G299",
+     108.0,
+     133.0
+    ],
+    [
+     "meva-2018-03-12-10-00-00-10-05-00-school-G330",
+     107.0,
+     133.0
+    ]
+   ],
+   "reply": {
+    "packet": "cc33478a0a",
+    "answer": "C",
+    "seen": "a (G299, 1:48.0): at 0:11-0:18 two people walk across the sports hall, one in a green top and one in black with a black cap carrying a round red/orange drinks cooler with a white lid. b (G330, 1:47.0): from the opposite side at 0:10-0:20 the person in black clearly carries the red/orange cylindrical drinks cooler.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cd4b04baad",
+   "question": "multisensor_home-any-home2-04-100-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-04-100-part2-cam1",
+     23.64,
+     40.33
+    ],
+    [
+     "home2-04-100-part2-cam2",
+     23.64,
+     40.33
+    ],
+    [
+     "home2-04-100-part2-cam3",
+     23.64,
+     40.33
+    ]
+   ],
+   "reply": {
+    "packet": "cd4b04baad",
+    "answer": "not_shown",
+    "seen": "All three synchronized cameras (starting at 0:23.6) show a person walking to the wall switch beside the door, turning off the overhead ceiling lights at about 0:11, and leaving through the door at 0:14-0:15. No lamp is turned off in these clips, and only part of the recording from 3 of 5 cameras is shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ce90eacd32",
+   "question": "kabr-longest-120123-0001-17",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0001-17",
+     0.0,
+     70.5
+    ]
+   ],
+   "reply": {
+    "packet": "ce90eacd32",
+    "answer": "B",
+    "seen": "The giraffe in the middle of the picture stands still with its head up from 00:00-01:07 (~67 s), taking only a couple of slow steps at the very end (01:08-01:10).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cf3161f860",
+   "question": "notsofar-which-bringing",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32175",
+     281.04,
+     298.96
+    ]
+   ],
+   "reply": {
+    "packet": "cf3161f860",
+    "answer": "C",
+    "seen": "0:00-0:17 in meeting 32175 audio: at about 0:10 and 0:13 a woman clearly says 'in charge of for the next meeting of bringing all this information that it's new ideas we're bringing in.'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cf894da56d",
+   "question": "kabr-next-160123flight1-0002-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-160123flight1-0002-11",
+     62.31,
+     221.22
+    ]
+   ],
+   "reply": {
+    "packet": "cf894da56d",
+    "answer": "B",
+    "seen": "The zebra that stays in the middle of the frame walks slowly forward/down-left from 0:07 to 0:14. Straight afterwards it feeds on grass or leaves with its head down from 0:15 to 2:13, and then lifts its head and stands still with its head up from 2:14 to 2:35 (before lowering its head again at 2:36).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cfb174fe06",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "minerva-9hLit9A8gso",
+     361,
+     381
+    ]
+   ],
+   "reply": {
+    "packet": "cfb174fe06",
+    "answer": "not_shown",
+    "seen": "The clip shows alpacas walking out of a barn into a fenced pasture (0:00-0:06), followed by a woman in a teal sweater with glasses talking about raising 27 alpacas and showing her blue ribbons (0:07-0:19). Nothing about an electron, proton, or rotations per second appears.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "d20863881c",
+   "question": "reva-route-0147",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0147",
+     0.0,
+     28
+    ],
+    [
+     "reva-0147",
+     48,
+     67
+    ]
+   ],
+   "reply": {
+    "packet": "d20863881c",
+    "answer": "E",
+    "seen": "Clip a (starts 0:00.0): a bright green pond is in view from 0:00 to 0:17, followed by a large building with a black flat roof and terracotta/brick-red framed front section coming into view at 0:17–0:27. Clip b (starts 0:48.0): a car park with curved rows comes into view around 0:07–0:18 (0:55–1:06 in recording). Order: bright green pond, red-roofed building, curved-row car park (E).",
+    "question_problem": "The building at 0:17–0:27 in clip a has a flat black main roof with red/terracotta structural framing around the front courtyard section rather than a true red-tiled roof; saying 'a building with a reddish-framed roof' would be more accurate."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d25e5a67f2",
+   "question": "starss23-same-clap-room17-mix011-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room17-mix011",
+     128.9,
+     143.5
+    ]
+   ],
+   "reply": {
+    "packet": "d25e5a67f2",
+    "answer": "not_shown",
+    "seen": "360-degree view of a lecture/meeting room starting at 2:08.9 (0:00-0:14). Several people stand and sit quietly around desks and near the door. No one claps or laughs in this silent clip.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "d2dffb7b4b",
+   "question": "multisensor_home-next-home2-08-226-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-08-226-part1-cam1",
+     26.119999999999997,
+     72.15
+    ],
+    [
+     "home2-08-226-part1-cam2",
+     26.119999999999997,
+     72.15
+    ],
+    [
+     "home2-08-226-part1-cam3",
+     26.119999999999997,
+     72.15
+    ]
+   ],
+   "reply": {
+    "packet": "d2dffb7b4b",
+    "answer": "H",
+    "seen": "All three camera views start at 0:26.1. In clip b (clearest angle), the person enters and turns on the light (0:00-0:03), walks to the table (0:04-0:11), sits down (0:12-0:14), and then opens and uses the laptop for the rest of the clip (0:15-0:45).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d2e9b539c3",
+   "question": "pie-longest-pie-6-05",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "pie-6-07",
+     107.83,
+     127.3
+    ],
+    [
+     "pie-6-07",
+     192.0,
+     208.5
+    ],
+    [
+     "pie-6-07",
+     277.5,
+     294.3
+    ],
+    [
+     "pie-6-07",
+     410.57,
+     428.03
+    ]
+   ],
+   "reply": {
+    "packet": "d2e9b539c3",
+    "answer": "C",
+    "seen": "a (3:15.3): car is already stopped at the intersection from 0:00 to 0:09 (~9-10 s) waiting for an orange sweeper/tractor to cross, then turns left at 0:10 (~3:25). b (5:25.7): car stops briefly (~3 s, 0:06-0:09) to yield to red cars before turning right at 0:10 (~5:35). c (6:23.7): car slows and turns left at 0:07-0:11 without coming to a full stop. d (7:59.9): car slows slightly and turns left at 0:07-0:12 without stopping.",
+    "question_problem": "In clip a (3:15.3), 3:25 is roughly when the stop ends rather than begins. In clips c (6:23.7) and d (7:59.9), the car only slows for left turns and never makes a full stop in the shown windows. The question could better describe each stop or give the actual start time."
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "d3a25825dc",
+   "question": "minerva-9hLit9A8gso-2e038ccae691",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-9hLit9A8gso",
+     361,
+     381
+    ]
+   ],
+   "reply": {
+    "packet": "d3a25825dc",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:06 alpacas walk in a pasture; from 0:07 to 0:14 a woman in a teal sweater speaks; from 0:15 to 0:19 blue and purple award ribbons are shown on a table. No bedroom or matching object from the options is shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "d3e2d8a5ab",
+   "question": "minerva-2dKCBcRehFY-4ed9e5bdd0ed",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-2dKCBcRehFY",
+     85,
+     115
+    ]
+   ],
+   "reply": {
+    "packet": "d3e2d8a5ab",
+    "answer": "not_shown",
+    "seen": "0:00-0:05 show dogs walking past (#2 blue, #1 red, #4 black/white, #5 orange, #6 black). 0:06-0:25 show handlers behind the traps bending down to load them, with orange dog #5 still standing outside at 0:25. At 0:26 the clip cuts to the front of the traps (6, 5, 4, 2, 1), so the loading order is not shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "d83b69abeb",
+   "question": "notsofar-said-careful-mtg-32319",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32319",
+     201.43,
+     216.32
+    ]
+   ],
+   "reply": {
+    "packet": "d83b69abeb",
+    "answer": "yes",
+    "seen": "At 0:09-0:10 a woman says: \"Yeah, we also have to be careful of insurance for that, but just make it simple.\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d9bd61c4ed",
+   "question": "kabr-any-feed-130123-0012-29",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0012-29",
+     0.0,
+     2.0700000000001637
+    ]
+   ],
+   "reply": {
+    "packet": "d9bd61c4ed",
+    "answer": "not_shown",
+    "seen": "The clip is only 2 seconds long (0:00–0:01) and shows four hyenas/wild canines on rocky bare dirt. The animal in the middle walks slowly to the right with its head angled toward bare dirt, not feeding on grass or leaves during this short excerpt.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "da3c00fecc",
+   "question": "minerva-iQGTWM1jkgE-6efabed46f59",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-iQGTWM1jkgE",
+     0.0,
+     34
+    ]
+   ],
+   "reply": {
+    "packet": "da3c00fecc",
+    "answer": "E",
+    "seen": "Starting at 0:08 the host introduces himself on the Add Players screen. His player slot (Pete, Bhutan, bottom right) starts pink (0:09-0:16), then cycles to purple (0:17), blue (0:18-0:20), green (0:21), yellow (0:22), and orange (0:23-0:25). Ordering the four listed colors gives purple, blue, yellow, orange.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "da93b5450d",
+   "question": "okutama-any-lie-1.2.11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-11",
+     0.0,
+     5.9399999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "da93b5450d",
+    "answer": "not_shown",
+    "seen": "Angled drone view of a baseball field from 0:00 to 0:05 showing several people standing, walking, and pushing blue carts around a table; one person near the dirt edge may be kneeling or sitting, but nobody is lying down.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "db104902c2",
+   "question": "hdepic-weigh-c4d66258f5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-25",
+     13.329999999999998,
+     28.39
+    ]
+   ],
+   "reply": {
+    "packet": "db104902c2",
+    "answer": "unclear",
+    "seen": "00:00-00:03: the person taps a small metal cup over a bowl next to a white jar on the digital scale. 00:03-00:08: they remove the white jar, put the small metal cup on the scale, and remove it. 00:09-00:12: they place the orange sriracha bottle on the scale and take it off without pouring any out. 00:12-00:14: they place a glass bottle on the scale. The blue backlit scale display is completely blown out and unreadable, and no pouring or second weighing of the sriracha is shown in this clip.",
+    "question_problem": "The rule says the scales can differ from the answer by a few grams, but several options are only 1-2 g apart (D: 5 g, E: 6 g, A: 8 g, B: 10 g). Spacing the options further apart would stop multiple choices from falling within the stated tolerance."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "dc3892cf5f",
+   "question": "okutama-any-shake-2.1.8",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "okutama-2-2-10",
+     11.420000000000002,
+     33.46
+    ]
+   ],
+   "reply": {
+    "packet": "dc3892cf5f",
+    "answer": "not_shown",
+    "seen": "High overhead drone shot of a grassy field with several people near a table, bench, and blue carts from 0:00 to 0:21; they walk around and move items, too far up to see hands, and no handshaking or holding hands is shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "dcb94c72f4",
+   "question": "pie-order-pie-4-02",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-02",
+     164.6,
+     214.97
+    ],
+    [
+     "pie-4-02",
+     223.7,
+     240.83
+    ]
+   ],
+   "reply": {
+    "packet": "dcb94c72f4",
+    "answer": "F",
+    "seen": "a (starts 2:44.6): turns left at College St (0:06-0:11), left just past the clock tower/fire station (0:23-0:26), and right at a stop-sign intersection (0:41-0:45). b (starts 3:43.7): turns left at the T-junction stop sign (0:06-0:11). Order: left, left, right, left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "dd50b1e72f",
+   "question": "okutama-any-lie-2.2.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-2",
+     2.6799999999999997,
+     26.02
+    ]
+   ],
+   "reply": {
+    "packet": "dd50b1e72f",
+    "answer": "not_shown",
+    "seen": "In this 23-second aerial clip of a baseball field (starting at 0:02.7), people appear around a white tarp on the left (0:10-0:22), near a bench at top (0:17-0:22), and moving across the infield. Nobody is clearly lying down in this clip, and the rest of the recording is not shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "de6281557f",
+   "question": "roundabout-colour-cam4-330",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     533.4,
+     560.53
+    ]
+   ],
+   "reply": {
+    "packet": "de6281557f",
+    "answer": "C",
+    "seen": "From 0:13 to 0:22 (about 9:06–9:15 in the recording, with 9:09 at ~0:15.6), a white cargo van with small blue decals enters from the top road, drives around the roundabout past the monument, and exits to the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "de898c7efc",
+   "question": "l2d-after-0-050-811",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "l2d-0-780",
+     1011.3,
+     1040.7
+    ]
+   ],
+   "reply": {
+    "packet": "de898c7efc",
+    "answer": "no",
+    "seen": "Clip starts at 14:18.6 (0:00-0:28). The car waits behind a white SEAT minivan at a red light until 0:15, then gets a green right-arrow signal and follows the minivan turning right (~quarter circle) onto the main road/dual carriageway from 0:16 to 0:24. Its turn is to the right, not the left.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "df0d6522c1",
+   "question": "l2d-longest-0-780",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-780",
+     136.4,
+     157.3
+    ],
+    [
+     "l2d-0-780",
+     293.5,
+     320.2
+    ],
+    [
+     "l2d-0-780",
+     365.6,
+     405.2
+    ],
+    [
+     "l2d-0-780",
+     977.8,
+     1030.3
+    ]
+   ],
+   "reply": {
+    "packet": "df0d6522c1",
+    "answer": "B",
+    "seen": "Clip a stops at about 0:12 and jumps to a different view at 0:17 (clip ends at 0:20, ~8 s shown). Clip b stops at a red light from about 0:09 to 0:23 (~14 s). Clip c stops behind a dark hatchback from about 0:09 to 0:36 (~27 s). Clip d stops behind a white Seat at a red light from about 0:09 to 0:49 (~40 s), the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "df13162a49",
+   "question": "kabr-longest-120123-0994-5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0994-5",
+     0.0,
+     5.9699999999998
+    ]
+   ],
+   "reply": {
+    "packet": "df13162a49",
+    "answer": "unclear",
+    "seen": "In this 6-second clip (0:00.0-0:05.4), the zebra walks slowly left from 0:00.0-0:02.2 and then stands with its head lowered near sparse dirt/grass from 0:02.7-0:05.4. The split is too close and the clip too short to tell which activity takes the most time overall.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "e146d549fa",
+   "question": "minerva-l0E7Uzz1DqU-be9ed712b3d9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-l0E7Uzz1DqU",
+     828,
+     844
+    ]
+   ],
+   "reply": {
+    "packet": "e146d549fa",
+    "answer": "not_shown",
+    "seen": "At 0:08-0:10, Whalers player #33 catches a lob and dunks the ball. From 0:11 to 0:15 the video cuts to a close-up of #33 jogging back and ends before Griswold's next possession or turnover.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "e1b6fe7788",
+   "question": "l2d-longest-0-150",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-150",
+     0.0,
+     42.7
+    ],
+    [
+     "l2d-0-150",
+     431.5,
+     472.9
+    ],
+    [
+     "l2d-0-150",
+     496.9,
+     520.1
+    ],
+    [
+     "l2d-0-150",
+     954.5,
+     974.6
+    ]
+   ],
+   "reply": {
+    "packet": "e1b6fe7788",
+    "answer": "D",
+    "seen": "a (0:00.0): car is stopped facing green garage doors from 0:00 to 0:39 (~39 s) before reversing out. b (7:11.5): car stops around 0:07–0:09 in a car park and remains stopped until 0:37 (~28–30 s), then there is a jump cut at 0:38 to a different parked view facing 'mein real' (0:38–0:40). c (8:16.9): car stops at 0:09 for a pedestrian in a pink jacket and moves forward at 0:20 (~11 s). d (15:54.5): car stops at a crosswalk around 0:08–0:09 and moves at 0:17–0:18 (~9 s). Stop D lasts longest in the continuous footage shown.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e2fd2e9668",
+   "question": "okutama-any-shake-1.1.1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-1",
+     0.9399999999999995,
+     21.32
+    ]
+   ],
+   "reply": {
+    "packet": "e2fd2e9668",
+    "answer": "not_shown",
+    "seen": "Angled drone shot of a dirt baseball infield from 0:00 to 0:19 with scattered people standing, walking, and sitting near the dugout fence. Too far away to see hands, and no handshaking or holding hands is visible.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "e4766a803f",
+   "question": "toulouse-next-2-20809",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c8",
+     219.08,
+     250.0
+    ]
+   ],
+   "reply": {
+    "packet": "e4766a803f",
+    "answer": "not_shown",
+    "seen": "a (C8, starts 3:39.1): at 0:09-0:13 (about 3:48-3:52 in the recording) a cyclist wearing a backpack rides from left to right behind bollards, with their body blurred out. There is no clip from C9 at 3:25 to match the bicycle, nor clips from C15, C21, or C17 to check which camera it appears on next.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "e47bcd552c",
+   "question": "minerva-QNFQvX-MQgI-71ab37069fa2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-QNFQvX-MQgI",
+     281,
+     297
+    ]
+   ],
+   "reply": {
+    "packet": "e47bcd552c",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:15, the speaker explains the center square and says 'Want to see them all? Want to hear them all? I mentioned this is a music channel...' and the clip ends before any of the 14 Tic-Tac-Toe boards are presented.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ebafcccbc2",
+   "question": "minerva-TfI9nEKdGfg-7604d2a26a47",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-TfI9nEKdGfg",
+     141,
+     158
+    ]
+   ],
+   "reply": {
+    "packet": "ebafcccbc2",
+    "answer": "not_shown",
+    "seen": "The clip shows a galette crepe on a plate (0:00-0:02), a woman in a red turtleneck (0:02), a man in a striped sweater scraping melted raclette cheese onto a plate and eating it next to the woman (0:03-0:14), and snails in shells (0:15-0:16). Neither Bobby with a guide nor any tall building is shown.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ec56c0cf89",
+   "question": "meva_uav-view-3c5d8fb323",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     264.43,
+     293.23
+    ],
+    [
+     "mevauav-04",
+     195.43,
+     224.23
+    ]
+   ],
+   "reply": {
+    "packet": "ec56c0cf89",
+    "answer": "C",
+    "seen": "Clips a and b start at the exact same UTC time. On G341 clip a, a person in a white shirt rides a bicycle across the lot from 00:10 to 00:21. During that time, drone clip b shows a car park, a row of dark fir trees and the bus station.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "eddc75f73a",
+   "question": "starss23-any-phone-room2-mix004",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room3-mix002",
+     36.5,
+     52.5
+    ]
+   ],
+   "reply": {
+    "packet": "eddc75f73a",
+    "answer": "not_shown",
+    "seen": "During this 15-second clip from 1:17.5, four people sit around a curved table in a 360-degree view and the person in yellow talks and gestures from 00:04 to 00:12. No telephone rings in this clip, so whether one rings elsewhere in the recording is not shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "edf4053c6b",
+   "question": "l2d-longest-0-330",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-330",
+     329.7,
+     404.6
+    ],
+    [
+     "l2d-0-330",
+     570.1,
+     600.9
+    ],
+    [
+     "l2d-0-330",
+     993.6,
+     1016.6
+    ],
+    [
+     "l2d-0-330",
+     1061.1,
+     1085.8
+    ]
+   ],
+   "reply": {
+    "packet": "edf4053c6b",
+    "answer": "A",
+    "seen": "a (starts 5:29.7, option A ~5:39): stops at red light around 0:08 and starts moving at 1:12 (~64 s). b (starts 9:30.1, option B ~9:40): stops around 0:08 and starts moving at 0:28 (~20 s). c (starts 16:33.6, option D ~16:43): stops behind black Hyundai around 0:09 and moves at 0:20 (~11 s). d (starts 17:41.1, option C ~17:51): stops behind BMW around 0:08 and moves at 0:20 (~12 s). Option A is by far the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "eedf98aa96",
+   "question": "multisensor_home-any-home1-05-125-part1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home1-06-170-part1-cam1",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam2",
+     26.009999999999998,
+     72.28
+    ],
+    [
+     "home1-06-170-part1-cam3",
+     26.009999999999998,
+     72.28
+    ]
+   ],
+   "reply": {
+    "packet": "eedf98aa96",
+    "answer": "not_shown",
+    "seen": "All three cameras start at 0:00.0 (0:00-0:45). A person in a grey/white raglan top and dark shorts enters from the left holding a remote, stands briefly by the sofa/window area (0:02-0:08), sits on the brown sofa at 0:14, and uses a laptop while music plays from 0:19 to 0:45. The beige curtains over the sliding glass door (visible in c) stay closed throughout; nobody opens a curtain in these clips.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "ef3c768198",
+   "question": "notsofar-which-inside",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "notsofar-mtg-32319",
+     201.43,
+     216.32
+    ]
+   ],
+   "reply": {
+    "packet": "ef3c768198",
+    "answer": "not_shown",
+    "seen": "In the audio clip for meeting 30900 (starting at 3:01.4), speakers discuss a western-style movie, robotic horses for kids to ride, and insurance (0:00–0:14). The word 'inside' is not said in this clip, and the other seven meetings are not provided.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "efcd4df4ce",
+   "question": "kabr-next-120123-0997-42",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0997-42",
+     22.270000000000003,
+     46.78
+    ]
+   ],
+   "reply": {
+    "packet": "efcd4df4ce",
+    "answer": "G",
+    "seen": "The smaller zebra in the middle stands still with its head up from 00:04 to 00:14. Straight afterwards, from 00:15 to 00:22, it turns and walks away toward the green bushes, then stops and stands still with its head up beside a bush at 00:23-00:24.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "f1d1371ac6",
+   "question": "okutama-any-run-2.2.8",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "okutama-2-2-10",
+     11.420000000000002,
+     33.46
+    ]
+   ],
+   "reply": {
+    "packet": "f1d1371ac6",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:21 (drone 2, starting 0:11.3), several people on a grassy field stand still, sit, or walk slowly around tables and carts. Nobody is running in this excerpt, and the rest of the recording is not shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f2632616c3",
+   "question": "notsofar-which-dancing",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30831",
+     244.14,
+     258.98
+    ]
+   ],
+   "reply": {
+    "packet": "f2632616c3",
+    "answer": "E",
+    "seen": "a (meeting 30831, starts 4:04.1): at 0:09-0:10 and again at 0:13 a speaker says \"I love Dancing with the Stars\" (also mentioning \"ballroom dancer\"), clearly saying the word \"dancing\" in meeting 30831.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f4d4f20267",
+   "question": "reva-route-0226",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0226",
+     10,
+     38
+    ],
+    [
+     "reva-0226",
+     47,
+     66
+    ]
+   ],
+   "reply": {
+    "packet": "f4d4f20267",
+    "answer": "E",
+    "seen": "In clip a (starts 0:10.0), a single baseball infield appears at 0:02-0:07, then the big blue play area first enters view on the upper left at 0:08, and the outdoor swimming pool complex first enters view at 0:21. In clip b (starts 0:47.0), two sandy baseball infields side by side first enter view at the top at 0:09-0:11.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f534a04913",
+   "question": "multisensor_home-first-home2-01-01-part2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "home2-04-116-part2-cam1",
+     0.0,
+     87.78
+    ],
+    [
+     "home2-04-116-part2-cam2",
+     0.0,
+     87.78
+    ],
+    [
+     "home2-04-116-part2-cam3",
+     0.0,
+     87.78
+    ]
+   ],
+   "reply": {
+    "packet": "f534a04913",
+    "answer": "not_shown",
+    "seen": "All three cameras (from 0:36.0, 0:00-1:27): person in a black jacket and white shirt is already in the room, walks to the dining table and sits down (0:05), eats snacks from a bag (0:09-1:02), stands up and pushes the chair in (1:03-1:08), then walks to the window and pulls up the blinds to look outside (1:16-1:27). None of turning on/off a lamp, entering the room, or leaving the room happens in these clips.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f65fb59401",
+   "question": "meva_uav-bus-d2b95fb46a",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     317.23,
+     333.73
+    ],
+    [
+     "meva-2018-03-07-17-00-01-17-05-01-bus-G505",
+     97.23,
+     113.73
+    ]
+   ],
+   "reply": {
+    "packet": "f65fb59401",
+    "answer": "yes",
+    "seen": "b (G505): at 0:09-0:13 a man in a tan jacket loads a bag into the open side luggage bay of the white and blue coach bus. a (drone, synced): throughout 0:00-0:16 a white bus is parked right beside the low white bus station building with the long flat canopy on the left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f69eae690a",
+   "question": "hdepic-next-2df5d64531",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-03",
+     605.01,
+     715.07
+    ]
+   ],
+   "reply": {
+    "packet": "f69eae690a",
+    "answer": "C",
+    "seen": "a (glasses p08, starts 10:05.0): at 0:03-0:10 the person pours olive oil onto a spoon and drips it onto cottage cheese on a plate. At 0:18 they carry the bottle over a frying pan of red onions, then scan its barcode with a phone (0:24-0:54) and log it in an app (0:57-1:21). At 1:24-1:29 they stir the onions in the pan, and at 1:37-1:44 they pour beaten eggs into the pan.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f7058e8182",
+   "question": "starss23-where-knock-room13-mix004",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room13-mix004",
+     35.8,
+     50.5
+    ]
+   ],
+   "reply": {
+    "packet": "f7058e8182",
+    "answer": "unclear",
+    "seen": "In the 360 room view, three people sit around the room. At 0:11-0:13 the person left of the middle stands up briefly and leans toward the back corner, and another person moves slightly right of the middle. No knocking sound could be heard and no knocking motion is clearly visible.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "f71c587f56",
+   "question": "minerva-p00zsi71t6I-c7f98255907d",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-p00zsi71t6I",
+     651,
+     668
+    ]
+   ],
+   "reply": {
+    "packet": "f71c587f56",
+    "answer": "unclear",
+    "seen": "In the embedded clip from Musicians Inspired (0:10-0:13), the staff shows 2 notes (C, G) at 0:10 and a maximum of 3 notes (C, D, G) at 0:11-0:13. On the keyboard below, the pianist's hand remains in roughly the same position near C-D-G across the frames, and I cannot clearly determine how many notes are actually played/pressed.",
+    "question_problem": "The phrase \"the number of notes that the pianist played\" is slightly ambiguous about whether it counts keys depressed simultaneously or sequentially in that brief embedded clip versus the full recommended video."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "f822cee9f9",
+   "question": "kabr-longest-120123-0002-27",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "kabr-110123-0977-5",
+     0.0,
+     8.9
+    ]
+   ],
+   "reply": {
+    "packet": "f822cee9f9",
+    "answer": "A",
+    "seen": "a (0:00-0:08.5): the zebra in the middle walks briefly at 0:00-0:01, stands still while turning its head back to groom its right side at 0:01-0:04.7, then stands still with its head up from 0:05 to 0:08.5. Standing still with its head up is the closest listed option.",
+    "question_problem": "Grooming itself takes about half of the clip (0:01-0:05) and is not listed among the options, making A ('stands still with its head up') slightly imprecise; adding grooming as an option or clarifying the time would make it fairer."
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "f92ce61468",
+   "question": "pie-longest-pie-6-06",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-6-06",
+     197.03,
+     231.5
+    ],
+    [
+     "pie-6-06",
+     255.87,
+     321.77
+    ],
+    [
+     "pie-6-06",
+     447.37,
+     502.53
+    ]
+   ],
+   "reply": {
+    "packet": "f92ce61468",
+    "answer": "A",
+    "seen": "Clip a (starts 3:17.0): car stops around 0:09–0:10 (~3:26–3:27) and moves again at 0:29–0:30 (~3:46–3:47), ~20 s. Clip b (starts 4:15.9): stops at 0:09–0:10 (~4:25) until 0:34–0:35 (~4:50), ~25 s; then stops at 0:42–0:43 (~4:58) until 0:59–1:00 (~5:15), ~17 s. Clip c (starts 7:27.4): stops behind a red scooter at 0:09–0:10 (~7:36–7:37) and moves again at 0:50–0:51 (~8:17–8:18), ~41 s. Longest stop is A (~7:37).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f964dfea78",
+   "question": "multisensor_home-any-home2-04-100-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-04-100-part1-cam1",
+     0.0,
+     105.54
+    ],
+    [
+     "home2-04-100-part1-cam2",
+     0.0,
+     105.54
+    ],
+    [
+     "home2-04-100-part1-cam3",
+     0.0,
+     105.54
+    ]
+   ],
+   "reply": {
+    "packet": "f964dfea78",
+    "answer": "yes",
+    "seen": "In clip b (home 2 camera 2), a person in dark clothes sits on the sofa facing a turned-on television from 0:00 to 1:45, watching the screen while music and a Japanese commercial play (also audible in a and c).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fac843cca3",
+   "question": "holoassist-next-z146-07-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z146-07",
+     51,
+     118.3
+    ]
+   ],
+   "reply": {
+    "packet": "fac843cca3",
+    "answer": "B",
+    "seen": "a (headset z146, starts 0:51.0): from 0:00-0:13 the person loads white paper into the printer tray and closes it; from 0:21-1:02 they open the front cover, pull out the black toner/ink cartridge, insert the replacement grey cartridge, and close the cover.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fad17baa46",
+   "question": "meva_uav-after-5ded77f8d6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-22",
+     313,
+     333
+    ],
+    [
+     "meva-2018-03-11-11-30-01-11-35-01-school-G638",
+     121.93,
+     137.17
+    ]
+   ],
+   "reply": {
+    "packet": "fad17baa46",
+    "answer": "A",
+    "seen": "In clip a (drone, starts 5:13.0 in recording at 15:26:29Z), the drone descends and lands on the road around 0:13-0:14 (15:31:55-56Z). In clip b (G638, starts 2:01.9 in recording at 15:30:01Z, so 15:32:02.9Z), a person opens a building door and walks inside at 0:00-0:02. No vehicles are seen.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fad85c1fd7",
+   "question": "meva_uav-bus-a76b2d5ad1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "mevauav-03",
+     357,
+     377
+    ],
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     137.27,
+     152.4
+    ]
+   ],
+   "reply": {
+    "packet": "fad85c1fd7",
+    "answer": "not_shown",
+    "seen": "a (drone, from 3:30.0 / 21:59:51Z): flies over two operators and a silver SUV on grass (0:00–0:07), then descends and lands on the grass (0:08–0:19), never showing the bus station. b (G505, from 0:00.0 / 22:00:01Z): shows the Brush Creek Public Transit bus station with pedestrians outside (0:00–0:14), with no vehicles and no vehicle door opening. Neither event is shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "fda5be1eb0",
+   "question": "multisensor_home-any-home2-05-125-part2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-05-125-part2-cam1",
+     1.42,
+     17.53
+    ],
+    [
+     "home2-05-125-part2-cam2",
+     1.42,
+     17.53
+    ],
+    [
+     "home2-05-125-part2-cam3",
+     1.42,
+     17.53
+    ]
+   ],
+   "reply": {
+    "packet": "fda5be1eb0",
+    "answer": "not_shown",
+    "seen": "Across cameras 1, 2, and 3 (0:00–0:15, starting at 0:01.4), a person in a grey top enters a dark room at 0:05 and flips a wall switch at 0:10–0:11, turning on the overhead ceiling lights. No freestanding lamp is turned on in these three camera clips (cameras 4 and 5 are not shown).",
+    "question_problem": "If the question meant turning on the room's overhead ceiling light rather than a freestanding lamp, 'someone turns on a light' would be clearer wording."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "feda5b1a41",
+   "question": "pie-order-pie-6-02",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-6-02",
+     33.37,
+     53.7
+    ],
+    [
+     "pie-6-02",
+     59.269999999999996,
+     78.97
+    ],
+    [
+     "pie-6-02",
+     115.07,
+     131.53
+    ],
+    [
+     "pie-6-02",
+     174.37,
+     192.87
+    ]
+   ],
+   "reply": {
+    "packet": "feda5b1a41",
+    "answer": "F",
+    "seen": "a (0:33.4): car turns left around 0:09-0:14 toward the Metro supermarket. b (0:59.3): car turns left around 0:11-0:15 past the Metro supermarket. c (1:55.1): car turns left around 0:08-0:12 at the brick Organic building. d (2:54.4): car turns right around 0:09-0:13 past the Scotiabank and utility trucks. Order is left, left, left, right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ff8bc20816",
+   "question": "notsofar-said-section-mtg-32344",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32344",
+     116.52,
+     131.57
+    ]
+   ],
+   "reply": {
+    "packet": "ff8bc20816",
+    "answer": "yes",
+    "seen": "In the audio clip, the speaker discusses office layout and at 0:10 clearly says the exact word \"section\" (\"also have a section where we have more conjoined desks\").",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-26"
+}

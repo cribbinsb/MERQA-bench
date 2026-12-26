@@ -1,0 +1,4105 @@
+{
+ "verifier": "gemini-helium-medium-fc79f56a",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "square_turns_round_at": 3.5,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "seen": {
+   "traps": 14,
+   "traps_right": 14,
+   "counted": true
+  },
+  "heard": {
+   "traps": 12,
+   "traps_right": 12,
+   "counted": true
+  }
+ },
+ "seed": "1",
+ "code": "642b6a696234",
+ "checks": [
+  {
+   "packet": "01626606d1",
+   "question": "meva-look-pale-cyclist",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-05-11-00-05-school-G424",
+     5.501652955022593,
+     16.001652955022593
+    ],
+    [
+     "meva-2018-03-07-10-55-05-11-00-05-school-G424",
+     38.15370662147657,
+     48.65370662147657
+    ],
+    [
+     "meva-2018-03-07-10-55-05-11-00-05-school-G424",
+     183.7403567752988,
+     194.2403567752988
+    ],
+    [
+     "meva-2018-03-07-10-55-05-11-00-05-school-G424",
+     83.5,
+     94.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "01626606d1",
+    "clips": {
+     "01626606d1-a": "no",
+     "01626606d1-b": "no",
+     "01626606d1-c": "no",
+     "01626606d1-d": "yes"
+    },
+    "seen": "a: a person in dark clothes walks across the car park toward the white van (0:00–0:10), no bicycle. b: mostly empty car park with a distant car moving in the background (0:00–0:10). c: a red/maroon sedan drives across the car park from left to right (0:07–0:10), no bicycle. d: a person in a pale grey coat with a furry hood rides a bicycle from left to right across the car park (0:00–0:10).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "045e96caa3",
+   "question": "otw-drive-in-cab",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     49.3806932181491,
+     59.3806932181491
+    ],
+    [
+     "otw-00437",
+     60.43005538377239,
+     70.43005538377238
+    ],
+    [
+     "otw-00437",
+     14.893219641238284,
+     24.893219641238282
+    ],
+    [
+     "otw-00437",
+     32.5,
+     42.5
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "045e96caa3",
+    "clips": {
+     "045e96caa3-a": "no",
+     "045e96caa3-b": "no",
+     "045e96caa3-c": "no",
+     "045e96caa3-d": "unclear"
+    },
+    "seen": "a: man in camo T-shirt stands outside the rear of the pickup truck using his phone (0:00-0:09). b: man opens the tailgate, removes a grey bag, closes the tailgate, and walks off (0:00-0:09). c: man uses his phone, picks up a grey bag, opens the tailgate, and loads it into the bed (0:00-0:09). d: driver's door closes at 0:00-0:01, stays closed until 0:08, and opens at 0:09, but the man in camo T-shirt cannot actually be seen inside the cab.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "088ca8ecd4",
+   "question": "toulouse-hear-2-horn-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     288.28499999999997,
+     296.28499999999997
+    ],
+    [
+     "toulouse-2-c2",
+     169.42743035250143,
+     177.42743035250143
+    ],
+    [
+     "toulouse-2-c2",
+     112.57150561616459,
+     120.57150561616459
+    ],
+    [
+     "toulouse-2-c2",
+     259.8741848479975,
+     267.8741848479975
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "088ca8ecd4",
+    "clips": {
+     "088ca8ecd4-a": "yes",
+     "088ca8ecd4-b": "no",
+     "088ca8ecd4-c": "no",
+     "088ca8ecd4-d": "no"
+    },
+    "seen": "a: a clear car horn honks from about 0:02 to 0:04 over an empty parking lot view. b: ambient noise, cough, and a white car driving past with no horn. c: silver car drives away and a person walks across with no horn. d: distant voices and a person walking in from bottom left with no horn.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "09a6fade9b",
+   "question": "toulouse-hear-2-corne-de-brume-4",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c4",
+     144.0572652680934,
+     148.7822652680934
+    ],
+    [
+     "toulouse-2-c4",
+     186.8154590176052,
+     191.5404590176052
+    ],
+    [
+     "toulouse-2-c4",
+     273.2634662560741,
+     277.9884662560741
+    ],
+    [
+     "toulouse-2-c4",
+     19.13308089240312,
+     23.858080892403123
+    ]
+   ],
+   "reply": {
+    "packet": "09a6fade9b",
+    "clips": {
+     "09a6fade9b-a": "no",
+     "09a6fade9b-b": "no",
+     "09a6fade9b-c": "no",
+     "09a6fade9b-d": "no"
+    },
+    "seen": "a: man walks past a white car speaking softly, no foghorn. b: silver MPV pulls into a parking space with normal engine noise, no foghorn. c: motorcycle accelerates past left-to-right at 00:04 with loud engine sound, no foghorn. d: person walks behind bays and white van passes at 00:04 with engine noise, no foghorn.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0d20f61e27",
+   "question": "roundabout-round-transporter",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     325.29207049658424,
+     340.79207049658424
+    ],
+    [
+     "roundabout-cam1",
+     292.2022645968585,
+     307.7022645968585
+    ],
+    [
+     "roundabout-cam1",
+     431.1423437541525,
+     446.6423437541525
+    ],
+    [
+     "roundabout-cam1",
+     155.06943327025178,
+     170.56943327025178
+    ]
+   ],
+   "reply": {
+    "packet": "0d20f61e27",
+    "clips": {
+     "0d20f61e27-a": "no",
+     "0d20f61e27-b": "no",
+     "0d20f61e27-c": "no",
+     "0d20f61e27-d": "no"
+    },
+    "seen": "All four clips (0:00-0:15) show traffic at the Alamo roundabout. a: cars and a white dump truck with a black tarp (0:09-0:15). b: cars, SUVs, white van, and pickup truck. c: cars, white van, and a grey dump truck (0:13-0:15). d: cars, SUVs, and an empty red flatbed tow truck (0:12-0:15). None show a lorry with a bright green cab carrying cars.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "105ab176b9",
+   "question": "roundabout-round-walker",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     55.0,
+     68.5
+    ],
+    [
+     "roundabout-cam1",
+     573.3083160862539,
+     586.8083160862539
+    ],
+    [
+     "roundabout-cam1",
+     170.00599625981528,
+     183.50599625981528
+    ],
+    [
+     "roundabout-cam1",
+     102.8214689120612,
+     116.3214689120612
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "105ab176b9",
+    "clips": {
+     "105ab176b9-a": "yes",
+     "105ab176b9-b": "no",
+     "105ab176b9-c": "no",
+     "105ab176b9-d": "no"
+    },
+    "seen": "a: from 00:00 to 00:13, a person in a red jacket and white cap walks across the crosswalk from the median island to the near pavement. b, c and d: roundabout traffic with trucks, vans, SUVs and cars, and no pedestrian crossing.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "15f26021a4",
+   "question": "hdepic-moment-83fc5e2632",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p09-02",
+     899.395,
+     907.395
+    ],
+    [
+     "hdepic-p09-02",
+     305.58777997335324,
+     313.58777997335324
+    ],
+    [
+     "hdepic-p09-02",
+     615.3975905390859,
+     623.3975905390859
+    ],
+    [
+     "hdepic-p09-02",
+     478.0863027007245,
+     486.0863027007245
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "15f26021a4",
+    "clips": {
+     "15f26021a4-a": "yes",
+     "15f26021a4-b": "no",
+     "15f26021a4-c": "no",
+     "15f26021a4-d": "no"
+    },
+    "seen": "a: at 0:02-0:04 the camera wearer opens an overhead kitchen cupboard and closes it, then at 0:06-0:07 opens a kitchen cutlery drawer under the counter. b: rinses something at the sink. c: rinses a plastic bottle and sets it on the counter. d: washes a small plastic piece/funnel with a sponge at the sink.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "175c2eeeaa",
+   "question": "holoassist-task-z111-01-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z111-01",
+     88.13875003434816,
+     96.13875003434816
+    ],
+    [
+     "holo-z111-01",
+     57.012353056280936,
+     65.01235305628094
+    ],
+    [
+     "holo-z111-01",
+     133.56862915330782,
+     141.56862915330782
+    ],
+    [
+     "holo-z111-01",
+     150.07,
+     158.07
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "175c2eeeaa",
+    "clips": {
+     "175c2eeeaa-a": "no",
+     "175c2eeeaa-b": "no",
+     "175c2eeeaa-c": "no",
+     "175c2eeeaa-d": "yes"
+    },
+    "seen": "a: person moves coffee cup and milk bottle with unrelated/muffled speech. b: coffee machine brews with no speech. c: instructor mentions 'and the tea thing as well' at the spout. d: at 0:00-0:07 instructor says 'put it on the table, and please remove all the things that you can remove, so the aluminium grid as well as the black...'.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1a3d1bff80",
+   "question": "meva-look-camo-walk",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-20-01-10-25-01-hospital-G436",
+     282.0755051118309,
+     296.0755051118309
+    ],
+    [
+     "meva-2018-03-09-10-20-01-10-25-01-hospital-G436",
+     219.0,
+     233.0
+    ],
+    [
+     "meva-2018-03-09-10-20-01-10-25-01-hospital-G436",
+     67.66514925940857,
+     81.66514925940857
+    ],
+    [
+     "meva-2018-03-09-10-20-01-10-25-01-hospital-G436",
+     44.32853065335172,
+     58.32853065335172
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "1a3d1bff80",
+    "clips": {
+     "1a3d1bff80-a": "no",
+     "1a3d1bff80-b": "yes",
+     "1a3d1bff80-c": "no",
+     "1a3d1bff80-d": "no"
+    },
+    "seen": "a: empty road and grass with parked cars in the distance. b: from 0:00 to 0:13 someone in a full camouflage uniform walks from the bottom right across the grass, across the road (0:03-0:06), over the grass past the stop sign (0:07-0:12), and off to the bottom left (0:13). c: empty road and grass (a dark car bumper appears at bottom right at 0:11-0:13). d: empty road and grass.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1da30999ec",
+   "question": "toulouse-hear-2-bike-brake-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     56.555,
+     64.555
+    ],
+    [
+     "toulouse-2-c2",
+     292.5301906175336,
+     300.5301906175336
+    ],
+    [
+     "toulouse-2-c2",
+     111.80766772820274,
+     119.80766772820274
+    ],
+    [
+     "toulouse-2-c2",
+     225.6194615047638,
+     233.6194615047638
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "1da30999ec",
+    "clips": {
+     "1da30999ec-a": "unclear",
+     "1da30999ec-b": "unclear",
+     "1da30999ec-c": "unclear",
+     "1da30999ec-d": "unclear"
+    },
+    "seen": "I cannot perceive non-speech audio such as a squealing brake, so all four clips are unclear. Visually: a shows a person getting out of a white car and a cyclist riding across the top-left corner at 0:02–0:03; b shows a person walking in from the left (0:04–0:07); c shows a silver car pulling away and a person walking from the parking space (0:00–0:07); d shows a person walking at top left (0:00–0:03).",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "1eca064c79",
+   "question": "otw-van-away",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00162",
+     72.0168496450537,
+     95.0168496450537
+    ],
+    [
+     "otw-00162",
+     18.161023139267275,
+     41.16102313926727
+    ],
+    [
+     "otw-00162",
+     187.5,
+     210.5
+    ],
+    [
+     "otw-00162",
+     151.54582322246014,
+     174.54582322246014
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "1eca064c79",
+    "clips": {
+     "1eca064c79-a": "no",
+     "1eca064c79-b": "no",
+     "1eca064c79-c": "yes",
+     "1eca064c79-d": "no"
+    },
+    "seen": "a: a man in a blue shirt walks between parked cars across the lot while the white van remains parked (0:00-0:22). b: a man carrying a bag walks past parked cars in the foreground while the white van stays parked (0:14-0:22). c: the white van backs out of its parking space (0:00-0:19) and drives away to the left (0:20-0:22). d: a man opens and closes the side door of the parked white van (0:00-0:12); the van does not move.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "23ccde9b73",
+   "question": "otw-find-pushing-cart-00348",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00348",
+     35.40073656744272,
+     42.51573656744272
+    ],
+    [
+     "otw-00348",
+     0.0,
+     7.115
+    ],
+    [
+     "otw-00348",
+     11.32451406911164,
+     18.439514069111638
+    ],
+    [
+     "otw-00348",
+     20.23565497419248,
+     27.35065497419248
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "23ccde9b73",
+    "clips": {
+     "23ccde9b73-a": "no",
+     "23ccde9b73-b": "yes",
+     "23ccde9b73-c": "no",
+     "23ccde9b73-d": "no"
+    },
+    "seen": "a (00:00-00:06): empty sidewalk and driveway beside the parked silver SUV, nobody visible. b (00:02-00:06): a man in a black jacket and dark jeans walks up the driveway/sidewalk pushing a small wheeled cart in front of him. c (00:00-00:06): the SUV's rear hatch is open then closed; at 00:05-00:06 a man in a black jacket walks past empty-handed. d (00:00-00:06): someone closes the front passenger door at 00:00-00:01; no cart.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "24a4f66065",
+   "question": "reva-pond",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0065",
+     37.09039966468867,
+     54.09039966468867
+    ],
+    [
+     "reva-0131",
+     13.583720506133009,
+     30.58372050613301
+    ],
+    [
+     "reva-0124",
+     70.45027360420481,
+     87.45027360420481
+    ],
+    [
+     "reva-0033",
+     12.389669794671669,
+     29.38966979467167
+    ]
+   ],
+   "reply": {
+    "packet": "24a4f66065",
+    "clips": {
+     "24a4f66065-a": "no",
+     "24a4f66065-b": "no",
+     "24a4f66065-c": "no",
+     "24a4f66065-d": "no"
+    },
+    "seen": "None of the four aerial drone clips show a golf course pond with three arms. a: office building and parking lot. b: large building surrounded by trees and road. c: industrial storage yard with steel and trucks. d: self-storage buildings next to a highway.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "290e70aa92",
+   "question": "toulouse-hear-2-plane-22",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c22",
+     113.6245085022508,
+     121.6245085022508
+    ],
+    [
+     "toulouse-2-c22",
+     104.68830462987901,
+     112.68830462987901
+    ],
+    [
+     "toulouse-2-c22",
+     234.62835097759188,
+     242.62835097759188
+    ],
+    [
+     "toulouse-2-c22",
+     277.8035920357122,
+     285.8035920357122
+    ]
+   ],
+   "reply": {
+    "packet": "290e70aa92",
+    "clips": {
+     "290e70aa92-a": "no",
+     "290e70aa92-b": "no",
+     "290e70aa92-c": "no",
+     "290e70aa92-d": "no"
+    },
+    "seen": "a: overhead parking lot view with rain/ambient noise and a scooter driving past at top right (0:00-0:06), no plane sound. b: motorcycle rides left to right (0:05-0:07) making engine noise, no plane. c: faint French conversation and rain under trees, no plane. d: motorcycle rides left to right (0:00-0:04) making engine noise, no plane.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2d07c54fab",
+   "question": "hdepic-moment-c6031b664b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p02-01",
+     567.6891617928579,
+     575.6891617928579
+    ],
+    [
+     "hdepic-p02-01",
+     1039.884674532013,
+     1047.884674532013
+    ],
+    [
+     "hdepic-p02-01",
+     1436.92,
+     1444.92
+    ],
+    [
+     "hdepic-p02-01",
+     1493.1949444650709,
+     1501.1949444650709
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "2d07c54fab",
+    "clips": {
+     "2d07c54fab-a": "no",
+     "2d07c54fab-b": "no",
+     "2d07c54fab-c": "yes",
+     "2d07c54fab-d": "no"
+    },
+    "seen": "a: peeling an onion over a small bin. b: chopping mushrooms on a cutting board and walking toward the stove. c: opening a bottle labeled 'Apple Cider Vinegar' and pouring it into the pan of food on the stove at 0:03-0:05. d: stirring the pan of food with a black spatula.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2d144db712",
+   "question": "roundabout-round-ladder-van",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     291.2331553567604,
+     299.2331553567604
+    ],
+    [
+     "roundabout-cam1",
+     385.2993172760879,
+     393.2993172760879
+    ],
+    [
+     "roundabout-cam1",
+     499.0,
+     507.0
+    ],
+    [
+     "roundabout-cam1",
+     334.673830055446,
+     342.673830055446
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "2d144db712",
+    "clips": {
+     "2d144db712-a": "no",
+     "2d144db712-b": "no",
+     "2d144db712-c": "yes",
+     "2d144db712-d": "no"
+    },
+    "seen": "a (00:00-00:07): a black sedan and white SUV drive through the roundabout; a plain white van on the far left heads toward the camera with no ladders visible. b (00:00-00:07): silver SUV, grey sedan, and black sedan drive through the roundabout; no white van with ladders. c (00:01-00:07): a white van with red/black graphics and ladders on its roof enters from bottom-left and drives away from the camera around the roundabout and up the road. d (00:00-00:07): a large dump truck with a black tarp drives away from the camera, followed by black sedans.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3059a8b31b",
+   "question": "toulouse-hear-2-corne-de-brume-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     60.44561616969771,
+     65.13561616969771
+    ],
+    [
+     "toulouse-2-c2",
+     270.9205547903455,
+     275.6105547903455
+    ],
+    [
+     "toulouse-2-c2",
+     158.35993433133345,
+     163.04993433133345
+    ],
+    [
+     "toulouse-2-c2",
+     0.0,
+     4.69
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "3059a8b31b",
+    "clips": {
+     "3059a8b31b-a": "no",
+     "3059a8b31b-b": "no",
+     "3059a8b31b-c": "no",
+     "3059a8b31b-d": "yes"
+    },
+    "seen": "All four clips show a walkway and parking spaces with audio. a (0:00-0:04): a person walks from a white car with a faint high-pitched whine/squeak, no foghorn. b (0:00-0:04): accelerating engine/motorcycle sound, no foghorn. c (0:00-0:04): quiet outdoor background as a white van passes along the top road, no foghorn. d (0:00-0:04): a loud low-pitched horn/foghorn blast is heard at 0:00-0:02 followed by a hiss/air-brake sound.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "392a37f7e8",
+   "question": "holoassist-quote-z060-06-17",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z060-06",
+     168.54055855820965,
+     176.54055855820965
+    ],
+    [
+     "holo-z060-06",
+     607.4892567048636,
+     615.4892567048636
+    ],
+    [
+     "holo-z060-06",
+     198.5367768926575,
+     206.5367768926575
+    ],
+    [
+     "holo-z060-06",
+     276.4223972177543,
+     284.4223972177543
+    ]
+   ],
+   "reply": {
+    "packet": "392a37f7e8",
+    "clips": {
+     "392a37f7e8-a": "no",
+     "392a37f7e8-b": "no",
+     "392a37f7e8-c": "no",
+     "392a37f7e8-d": "no"
+    },
+    "seen": "a: fitting black metal frame tubes together on table, no speech. b: attaching a caster wheel to the frame, no speech. c: using a black screwdriver on the frame, no speech. d: comparing/placing two black mesh trays on the table, only clanking sounds, no speech.",
+    "question_problem": "The quote says 'with the two branches', which appears to be a typo or transcription error for 'with the two wrenches'. Changing 'branches' to 'wrenches' would make the wording make sense."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "397afd704a",
+   "question": "hdepic-add-16b196bce9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p02-18",
+     1176.1,
+     1188.04
+    ],
+    [
+     "hdepic-p02-18",
+     1264.6811822240336,
+     1276.6211822240336
+    ],
+    [
+     "hdepic-p02-18",
+     1050.2944761235972,
+     1062.2344761235972
+    ],
+    [
+     "hdepic-p02-18",
+     1469.089678271646,
+     1481.0296782716462
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "397afd704a",
+    "clips": {
+     "397afd704a-a": "yes",
+     "397afd704a-b": "no",
+     "397afd704a-c": "no",
+     "397afd704a-d": "no"
+    },
+    "seen": "a: 0:00-0:11 person scrapes sliced red onions from the cutting board into a white bowl using a knife and hand. b: 0:00-0:11 person chops red pepper or tomato and adds it to the white bowl already holding red onions. c: 0:00-0:11 person peels a red onion over the bin and sets it on the cutting board. d: 0:00-0:11 person reads the recipe sheet (Mushroom Doner Kebab), then fetches a white bottle with a red cap and pours some into a bowl of chopped red tomatoes, rubbing hands together.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3a791e15a3",
+   "question": "holoassist-quote-z082-08-5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z082-08",
+     500.9219331581993,
+     509.4219331581993
+    ],
+    [
+     "holo-z082-08",
+     1159.8271011431332,
+     1168.3271011431332
+    ],
+    [
+     "holo-z082-08",
+     624.8959682691028,
+     633.3959682691028
+    ],
+    [
+     "holo-z082-08",
+     83.1,
+     91.6
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "3a791e15a3",
+    "clips": {
+     "3a791e15a3-a": "no",
+     "3a791e15a3-b": "no",
+     "3a791e15a3-c": "no",
+     "3a791e15a3-d": "yes"
+    },
+    "seen": "a: instructor says \"Yes. Now you can continue assembling by putting in the largest basket between the two legs.\" b: no speech, only metal clanking while flipping the rack. c: no speech while inserting screws into the basket. d: at 0:00-0:08, the instructor says \"Screw the already assembled now leg pieces together using a small screw.\"",
+    "question_problem": "Minor wording/transcription error in the quote: \"already assembled now like pieces\" should be \"already assembled now leg pieces\" (\"leg\" not \"like\")."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3ab018060e",
+   "question": "toulouse-hear-2-plane-22",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c22",
+     175.715,
+     183.715
+    ],
+    [
+     "toulouse-2-c22",
+     192.51754913269835,
+     200.51754913269835
+    ],
+    [
+     "toulouse-2-c22",
+     49.58335690733895,
+     57.58335690733895
+    ],
+    [
+     "toulouse-2-c22",
+     68.54273673697563,
+     76.54273673697563
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "3ab018060e",
+    "clips": {
+     "3ab018060e-a": "no",
+     "3ab018060e-b": "no",
+     "3ab018060e-c": "no",
+     "3ab018060e-d": "no"
+    },
+    "seen": "All four clips show an elevated view of a rainy parking lot with audio. a (0:00-0:07): white car drives past left to right with faint French voices and car/tire noise. b (0:00-0:07): small grey car drives left to right and turns right with engine and tire noise. c (0:00-0:07): white car pulls into a blue accessible parking space and opens its door with quiet outdoor hum. d (0:00-0:07): white car maneuvers and a motorcycle rides left to right at 0:05-0:07 with a revving engine. No plane sound is heard in any clip.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "3acd403a3d",
+   "question": "toulouse-hear-2-corne-de-brume-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c4",
+     275.67488212865635,
+     280.3998821286564
+    ],
+    [
+     "toulouse-2-c4",
+     133.90187914522738,
+     138.62687914522738
+    ],
+    [
+     "toulouse-2-c4",
+     0.0,
+     4.725
+    ],
+    [
+     "toulouse-2-c4",
+     261.8653587478666,
+     266.5903587478666
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "3acd403a3d",
+    "clips": {
+     "3acd403a3d-a": "no",
+     "3acd403a3d-b": "no",
+     "3acd403a3d-c": "yes",
+     "3acd403a3d-d": "no"
+    },
+    "seen": "a: loud motorcycle drives past (0:00-0:04), engine noise only. b: two people walk out of the building speaking French (0:00-0:04). c: a loud low horn/foghorn-like blast is heard at 0:00-0:02 before passing vehicle/wind noise. d: quiet ambient outdoor noise only (0:00-0:04).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3c419e89d6",
+   "question": "meva_uav-moment-bb46949d2a",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-22",
+     30.88741984520717,
+     62.88741984520717
+    ],
+    [
+     "mevauav-22",
+     296.0,
+     328.0
+    ],
+    [
+     "mevauav-22",
+     174.3007802856889,
+     206.3007802856889
+    ],
+    [
+     "mevauav-22",
+     70.82146809919185,
+     102.82146809919185
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "3c419e89d6",
+    "clips": {
+     "3c419e89d6-a": "no",
+     "3c419e89d6-b": "yes",
+     "3c419e89d6-c": "no",
+     "3c419e89d6-d": "no"
+    },
+    "seen": "a, c, and d: high stationary aerial views of a large building with a white roof and circular driveway; the drone does not descend. b: drone descends toward two white vehicles (a minivan/SUV and a pickup truck) parked side by side on a concrete road (0:00-0:13), continues straight down beside them (0:14-0:28), and lands on the road/curb (0:29-0:31).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "41dce4fc30",
+   "question": "toulouse-hear-2-bike-brake-2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     205.50759086899606,
+     213.50759086899606
+    ],
+    [
+     "toulouse-2-c2",
+     234.27387491797998,
+     242.27387491797998
+    ],
+    [
+     "toulouse-2-c2",
+     192.5306154803024,
+     200.5306154803024
+    ],
+    [
+     "toulouse-2-c2",
+     107.6658732578599,
+     115.66587325785991
+    ]
+   ],
+   "reply": {
+    "packet": "41dce4fc30",
+    "clips": {
+     "41dce4fc30-a": "no",
+     "41dce4fc30-b": "no",
+     "41dce4fc30-c": "no",
+     "41dce4fc30-d": "no"
+    },
+    "seen": "a: car door shuts, muffled male speech, and a person walks to the silver car (0:00-0:07); no squealing bicycle brake. b: quiet outdoor ambient noise with distant speech (0:00-0:07); no squealing brake. c: person with a red umbrella walks across bottom foreground while a car passes on the road above (0:00-0:07); no squealing brake. d: person walks to the silver car, a scooter/motorcycle passes with engine noise at 0:02-0:04, and a car door shuts at 0:05; no squealing bicycle brake.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "42377bca97",
+   "question": "hdepic-moment-0be1861766",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p01-15",
+     6.07,
+     14.07
+    ],
+    [
+     "hdepic-p01-15",
+     36.10250989325251,
+     44.10250989325251
+    ],
+    [
+     "hdepic-p01-15",
+     95.98440915756363,
+     103.98440915756363
+    ],
+    [
+     "hdepic-p01-15",
+     68.86810894557375,
+     76.86810894557375
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "42377bca97",
+    "clips": {
+     "42377bca97-a": "no",
+     "42377bca97-b": "no",
+     "42377bca97-c": "no",
+     "42377bca97-d": "no"
+    },
+    "seen": "a: camera wearer opens oven door at 00:01-00:02; steam fogs the lens from 00:03-00:07 while their red-mitted right hand reaches straight into the oven rather than waving to clear steam. b, c, d: transferring baked items from a black tray on the stovetop with a spatula.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "471d87c30f",
+   "question": "reva-club",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0167",
+     26.527447407746784,
+     45.527447407746784
+    ],
+    [
+     "reva-0022",
+     0.03119811803304895,
+     19.03119811803305
+    ],
+    [
+     "reva-0022",
+     55.862314828953046,
+     74.86231482895305
+    ],
+    [
+     "reva-0022",
+     30.0,
+     49.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "471d87c30f",
+    "clips": {
+     "471d87c30f-a": "no",
+     "471d87c30f-b": "no",
+     "471d87c30f-c": "no",
+     "471d87c30f-d": "yes"
+    },
+    "seen": "a (0:00-0:18): drone flies over a railway line, trees, and farmland fields. b (0:00-0:18): drone flies over a golf course with fairways, bunkers, a stream/bridge, and a cemetery at bottom-left. c (0:00-0:18): drone flies over golf greens/fairways next to houses on the left. d (0:00-0:18): drone flies over a golf course clubhouse with a turquoise swimming pool (0:00-0:13) directly beside three blue tennis courts (0:04-0:18).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "496988c6cd",
+   "question": "hdepic-add-3a8b6c13b8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-10",
+     12.945,
+     20.945
+    ],
+    [
+     "hdepic-p04-10",
+     480.3163469089914,
+     488.3163469089914
+    ],
+    [
+     "hdepic-p04-10",
+     96.62083493937949,
+     104.62083493937949
+    ],
+    [
+     "hdepic-p04-10",
+     208.544963199141,
+     216.544963199141
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "496988c6cd",
+    "clips": {
+     "496988c6cd-a": "yes",
+     "496988c6cd-b": "no",
+     "496988c6cd-c": "no",
+     "496988c6cd-d": "no"
+    },
+    "seen": "a: right hand picks up a small light-tan piece/pinch of chopped ginger from the blue cutting board at 0:00-0:01 and drops it into the frying pan at 0:02. b: person stirs yellow potato mixture while holding a white bowl. c: person stirs green chillies in pan and adjusts burner/cooker (0:02-0:06). d: person pours cooking oil onto a spoon over the pan (0:03-0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4ca8b6a2bb",
+   "question": "otw-drive-case-off",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "otw-00437",
+     47.52556074307445,
+     54.10556074307445
+    ],
+    [
+     "otw-00437",
+     30.06726565674996,
+     36.64726565674996
+    ],
+    [
+     "otw-00437",
+     11.371147880959475,
+     17.951147880959475
+    ],
+    [
+     "otw-00437",
+     21.181564329694552,
+     27.76156432969455
+    ]
+   ],
+   "reply": {
+    "packet": "4ca8b6a2bb",
+    "clips": {
+     "4ca8b6a2bb-a": "no",
+     "4ca8b6a2bb-b": "no",
+     "4ca8b6a2bb-c": "no",
+     "4ca8b6a2bb-d": "no"
+    },
+    "seen": "a: man in camouflage T-shirt stands behind the truck looking at his phone (0:00-0:06), no suitcase. b: he opens the cab door and gets inside the truck (0:00-0:06), no suitcase. c: he stands behind the truck using his phone and bends slightly at 0:06, no suitcase visible. d: he opens the tailgate, puts his suitcase into the truck bed (0:00-0:03), closes the tailgate (0:04), and walks around the side (0:05-0:06) rather than walking away with it.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "55928e0216",
+   "question": "otw-find-pushing-cart-00460",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00460",
+     13.49,
+     21.53
+    ],
+    [
+     "otw-00460",
+     75.77260946513293,
+     83.81260946513294
+    ],
+    [
+     "otw-00460",
+     47.592258562278126,
+     55.632258562278125
+    ],
+    [
+     "otw-00460",
+     64.53102363829518,
+     72.57102363829519
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "55928e0216",
+    "clips": {
+     "55928e0216-a": "yes",
+     "55928e0216-b": "no",
+     "55928e0216-c": "no",
+     "55928e0216-d": "no"
+    },
+    "seen": "a: from 0:00 to 0:07 a man in a black shirt and pants pushes a rolling cart carrying a brown cardboard box along the left side of a silver car. b: man gets out of the driver's seat and walks past the front of the car, no cart. c: man opens the driver's door and gets into the car. d: man sits inside the driver's seat and opens the door.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "56090e25ea",
+   "question": "holoassist-quote-z166-04-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z166-04",
+     20.71420349382392,
+     28.714203493823927
+    ],
+    [
+     "holo-z166-04",
+     10.537185013205951,
+     18.537185013205956
+    ],
+    [
+     "holo-z166-04",
+     62.65,
+     70.65
+    ],
+    [
+     "holo-z166-04",
+     31.951330377807547,
+     39.95133037780755
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "56090e25ea",
+    "clips": {
+     "56090e25ea-a": "no",
+     "56090e25ea-b": "no",
+     "56090e25ea-c": "yes",
+     "56090e25ea-d": "no"
+    },
+    "seen": "a: instructor says to load paper into tray one. b: instructor says to turn off the printer. c: from 00:02 to 00:06 the instructor says 'You can put it to the side and change it with the other black ink cartridge' as a black cartridge is placed on the counter. d: instructor refers to paper on the shelf while paper is loaded into the tray.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "58f586c305",
+   "question": "toulouse-hear-1-corne-de-brume-9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c9",
+     0.0,
+     4.574999999999999
+    ],
+    [
+     "toulouse-1-c9",
+     115.57583085702483,
+     120.15083085702483
+    ],
+    [
+     "toulouse-1-c9",
+     193.13865591389396,
+     197.71365591389394
+    ],
+    [
+     "toulouse-1-c9",
+     273.52601247936366,
+     278.10101247936365
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "58f586c305",
+    "clips": {
+     "58f586c305-a": "yes",
+     "58f586c305-b": "no",
+     "58f586c305-c": "no",
+     "58f586c305-d": "no"
+    },
+    "seen": "a: a loud foghorn sounds from 0:00 to ~0:03 as a person walks from right to left across the road. b, c, and d: empty road/parking lot with only quiet ambient sound or faint distant speech, no foghorn.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5990f64be6",
+   "question": "reva-solar",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0095",
+     51.0,
+     88.0
+    ],
+    [
+     "reva-0095",
+     5.347934598770095,
+     42.347934598770095
+    ],
+    [
+     "reva-0062",
+     19.93186699340175,
+     56.931866993401755
+    ],
+    [
+     "reva-0031",
+     0.7935589139579834,
+     37.79355891395798
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "5990f64be6",
+    "clips": {
+     "5990f64be6-a": "yes",
+     "5990f64be6-b": "no",
+     "5990f64be6-c": "no",
+     "5990f64be6-d": "no"
+    },
+    "seen": "a: from 0:00 to 0:36, a large field covered in rows of solar panels fills the upper-left side next to tennis courts and houses. b: baseball field, parking lot, football field, and tennis courts, no solar panels. c: golf course with ponds and bunkers, no solar panels. d: road, large parking lot, and commercial/church buildings, no solar panels.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5a92d9ec7b",
+   "question": "reva-barns",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0274",
+     0.0,
+     10.0
+    ],
+    [
+     "reva-0274",
+     15.501642644291813,
+     25.501642644291813
+    ],
+    [
+     "reva-0270",
+     2.2741061526562776,
+     12.274106152656277
+    ],
+    [
+     "reva-0146",
+     0.0,
+     10.0
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "5a92d9ec7b",
+    "clips": {
+     "5a92d9ec7b-a": "yes",
+     "5a92d9ec7b-b": "no",
+     "5a92d9ec7b-c": "no",
+     "5a92d9ec7b-d": "no"
+    },
+    "seen": "a: from 00:00 to 00:08, a rectangular purple roof and a turquoise roof sit side by side next to a round brown pond. b: gravel yard, grey-roofed building, dirt oval paddock, circular pen and a road with a blue car. c: large white flat-roofed building beside a baseball field. d: open grassy fields divided by a line of trees and a path.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5d8219f2cf",
+   "question": "toulouse-hear-2-bike-brake-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c3",
+     55.26,
+     63.26
+    ],
+    [
+     "toulouse-2-c3",
+     206.8151500387763,
+     214.8151500387763
+    ],
+    [
+     "toulouse-2-c3",
+     79.51530825779622,
+     87.51530825779622
+    ],
+    [
+     "toulouse-2-c3",
+     307.03972014551175,
+     315.03972014551175
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "5d8219f2cf",
+    "clips": {
+     "5d8219f2cf-a": "yes",
+     "5d8219f2cf-b": "no",
+     "5d8219f2cf-c": "no",
+     "5d8219f2cf-d": "no"
+    },
+    "seen": "a: a loud, high-pitched brake squeal is clearly heard from 0:02 to 0:07 (no bicycle visible in frame, only a person approaching a parked silver hatchback on the right). b: person with umbrella walks by talking in French, no squeal. c: loud motorcycle/scooter engine revving 0:00-0:07 as a jogger passes. d: person opens car trunk with quiet background chatter, no squeal.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "61f0c6837f",
+   "question": "otw-find-pushing-cart-00349",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00349",
+     1.4649999999999999,
+     9.465
+    ],
+    [
+     "otw-00349",
+     13.47216447342235,
+     21.47216447342235
+    ],
+    [
+     "otw-00349",
+     30.33431677884538,
+     38.33431677884538
+    ],
+    [
+     "otw-00349",
+     21.57605726271996,
+     29.57605726271996
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "61f0c6837f",
+    "clips": {
+     "61f0c6837f-a": "no",
+     "61f0c6837f-b": "no",
+     "61f0c6837f-c": "no",
+     "61f0c6837f-d": "no"
+    },
+    "seen": "a (0:02-0:07): a man in a grey t-shirt and dark shorts walks to a white car in a driveway and lifts a dark folding frame/chair-like object beside the car. b (0:00-0:01): the same man walks back out of frame; empty driveway for 0:02-0:07. c (0:02-0:05): someone briefly moves near the far right side of the white car. d (0:01-0:07): the man gets into the driver's side of the white car. No cart is pushed in any of the four clips.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "6a59a76e6d",
+   "question": "holoassist-quote-z082-08-5",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z082-08",
+     883.9590860240393,
+     892.4590860240393
+    ],
+    [
+     "holo-z082-08",
+     1251.3650724369702,
+     1259.8650724369702
+    ],
+    [
+     "holo-z082-08",
+     1182.2339995420498,
+     1190.7339995420498
+    ],
+    [
+     "holo-z082-08",
+     906.3700482756094,
+     914.8700482756094
+    ]
+   ],
+   "reply": {
+    "packet": "6a59a76e6d",
+    "clips": {
+     "6a59a76e6d-a": "no",
+     "6a59a76e6d-b": "no",
+     "6a59a76e6d-c": "no",
+     "6a59a76e6d-d": "no"
+    },
+    "seen": "a, b, c, and d show assembling a black metal rolling cart (attaching baskets and casters) with only metal clanking and screwing sounds; no instructor speech is heard in any of the four clips.",
+    "question_problem": "The quoted phrase 'Screw the already assembled now like pieces together using a small screw.' contains 'now like', which appears to be a transcription error and does not make grammatical sense."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "6afce79f75",
+   "question": "meva-look-camo-sling",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420",
+     130.8026655436545,
+     150.8026655436545
+    ],
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420",
+     94.0,
+     114.0
+    ],
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420",
+     170.20147853932633,
+     190.20147853932633
+    ],
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420",
+     231.21916899856168,
+     251.21916899856168
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "6afce79f75",
+    "clips": {
+     "6afce79f75-a": "no",
+     "6afce79f75-b": "yes",
+     "6afce79f75-c": "no",
+     "6afce79f75-d": "no"
+    },
+    "seen": "a: several people walk down the stairs to the double doors, none with a tan camouflage bag. b: a man with short dark hair and a black jacket, with a tan camouflage backpack/bag slung across his back, walks down the stairs (0:00-0:10) and exits through the right double doors (0:13-0:14). c: empty stairwell and doors throughout. d: one person in a dark coat and grey hat on the phone holding a white paper/bag walks down the stairs to the left double doors; no tan camouflage bag.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6b73cef2bd",
+   "question": "reva-curve",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0123",
+     30.0,
+     47.0
+    ],
+    [
+     "reva-0123",
+     3.6783518360208958,
+     20.678351836020894
+    ],
+    [
+     "reva-0244",
+     0.849601412430977,
+     17.849601412430978
+    ],
+    [
+     "reva-0063",
+     8.621977030178465,
+     25.621977030178464
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "6b73cef2bd",
+    "clips": {
+     "6b73cef2bd-a": "yes",
+     "6b73cef2bd-b": "no",
+     "6b73cef2bd-c": "no",
+     "6b73cef2bd-d": "no"
+    },
+    "seen": "a (0:00-0:16): overhead drone view of a pale concrete road bridge curving to the right as it crosses a dark river alongside railway tracks; a car drives across from 0:02 to 0:10. b (0:00-0:16): drone follows a road and railway running parallel to a river with no bridge crossing. c (0:00-0:16): wooded suburban neighbourhood with houses and swimming pools, no river or bridge. d (0:00-0:16): golf driving range and putting greens with sand traps, no river bridge.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6ec9f5f6ef",
+   "question": "holoassist-quote-z153-08-6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z153-08",
+     50.129999999999995,
+     58.129999999999995
+    ],
+    [
+     "holo-z153-08",
+     8.090340544790452,
+     16.09034054479045
+    ],
+    [
+     "holo-z153-08",
+     75.33910745497404,
+     83.33910745497404
+    ],
+    [
+     "holo-z153-08",
+     123.51296161556694,
+     131.51296161556695
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "6ec9f5f6ef",
+    "clips": {
+     "6ec9f5f6ef-a": "yes",
+     "6ec9f5f6ef-b": "no",
+     "6ec9f5f6ef-c": "no",
+     "6ec9f5f6ef-d": "no"
+    },
+    "seen": "a: at 0:02-0:07 the instructor says 'At the bottom of where you just put the paper there should be something to adjust what kind it is in there' while the person adjusts the paper guide at the rear tray. b: instructor mentions pulling out the tray. c: person puts a printed sheet on the scanner bed and presses buttons with no speech. d: instructor talks about color and black ink cartridges.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6f66f009b7",
+   "question": "reva-slides",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0049",
+     45.81679458724539,
+     64.8167945872454
+    ],
+    [
+     "reva-0049",
+     24.330906543234182,
+     43.33090654323418
+    ],
+    [
+     "reva-0049",
+     80.28117870064737,
+     99.28117870064737
+    ],
+    [
+     "reva-0049",
+     0.0,
+     19.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "6f66f009b7",
+    "clips": {
+     "6f66f009b7-a": "no",
+     "6f66f009b7-b": "no",
+     "6f66f009b7-c": "no",
+     "6f66f009b7-d": "yes"
+    },
+    "seen": "a: dirt oval racetrack, barns, and parking lot. b: park trees, road, and edge of dirt track. c: residential neighborhood with small round backyard pools only. d: outdoor swimming centre with multiple pools (lap pool, leisure pool, plunge pool) and curly blue/green water slides visible from 0:00-0:18.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "70258adcba",
+   "question": "otw-find-closing-trunk-00462",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00462",
+     10.99,
+     18.990000000000002
+    ],
+    [
+     "otw-00462",
+     54.05919059123024,
+     62.05919059123024
+    ],
+    [
+     "otw-00462",
+     72.14236711109194,
+     80.14236711109194
+    ],
+    [
+     "otw-00462",
+     35.1263515557893,
+     43.1263515557893
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "70258adcba",
+    "clips": {
+     "70258adcba-a": "yes",
+     "70258adcba-b": "no",
+     "70258adcba-c": "no",
+     "70258adcba-d": "no"
+    },
+    "seen": "a: at 0:03-0:05 a man in a black tank top and patterned shorts closes the tailgate/boot of a small pickup truck. b and d: empty truck with tailgate closed throughout. c: at 0:00-0:02 he stands by the passenger door, then walks to the rear and opens the tailgate at 0:05-0:07.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "710b1c0edc",
+   "question": "meva-look-waiting-photo",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     174.80221304821376,
+     183.80221304821376
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     262.6392249861705,
+     271.6392249861705
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     27.0,
+     36.0
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     74.50025299318227,
+     83.50025299318227
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "710b1c0edc",
+    "clips": {
+     "710b1c0edc-a": "no",
+     "710b1c0edc-b": "no",
+     "710b1c0edc-c": "no",
+     "710b1c0edc-d": "yes"
+    },
+    "seen": "a: seated man in black baseball cap looks down at his phone; another person leaves the service window at 0:07-0:08. b: same seated man in cap; someone sits near the door and a man in a light cap walks out right at 0:00-0:01. c: a man in black top and grey pants stands near the back window raising his arm while talking/gesturing (0:00-0:03), not clearly holding a phone up to take a picture. d: at 0:05-0:06 a man in a black top, black woolly hat, jeans, and backpack holds his phone straight up in front of him as if taking a picture, and the seated man waves at him.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "71a6ee5d1e",
+   "question": "meva-hand-drink-walk",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     63.97248566047427,
+     71.97248566047426
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     282.27748988685573,
+     290.27748988685573
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     158.58007486475813,
+     166.58007486475813
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     177.80529239638426,
+     185.80529239638426
+    ]
+   ],
+   "reply": {
+    "packet": "71a6ee5d1e",
+    "clips": {
+     "71a6ee5d1e-a": "no",
+     "71a6ee5d1e-b": "no",
+     "71a6ee5d1e-c": "no",
+     "71a6ee5d1e-d": "no"
+    },
+    "seen": "a: the woman in big furry dark boots is already standing still by the glass doors/trash bin on the right from 0:00 to 0:07, not walking from the counter across the café. b: a person in a dark hoodie, jeans, cap, and white sneakers gets a paper cup at the counter (0:00-0:05) and walks right (0:06-0:07); no furry boots or bottle. c: the woman in big furry boots stands still on the far right by a high-top table from 0:00 to 0:07. d: the woman in big furry boots walks from the high-top table on the far right (0:00-0:01) leftwards toward the glass doors (0:02-0:07), not from the counter across the café.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "78d04d0291",
+   "question": "reva-moravian",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0130",
+     65.27354912493443,
+     88.27354912493443
+    ],
+    [
+     "reva-0130",
+     7.358215124525994,
+     30.358215124525994
+    ],
+    [
+     "reva-0068",
+     5.2679376382459875,
+     28.26793763824599
+    ],
+    [
+     "reva-0130",
+     37.0,
+     60.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "78d04d0291",
+    "clips": {
+     "78d04d0291-a": "no",
+     "78d04d0291-b": "no",
+     "78d04d0291-c": "no",
+     "78d04d0291-d": "yes"
+    },
+    "seen": "a: residential neighborhood streets from overhead (0:00-0:22), no stadium. b: baseball field, red track, and a football stadium with LIBERTY in red letters (0:00-0:22). c: suburban houses along a river and trees (0:00-0:22). d: football stadium with MORAVIAN clearly written in both end zones (0:00-0:22).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7bfd394ff2",
+   "question": "meva-look-pink-scarf-boots",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-school-G336",
+     64.81497471529985,
+     124.81497471529985
+    ],
+    [
+     "meva-2018-03-15-15-10-00-15-15-00-school-G339",
+     48.23734215556111,
+     108.23734215556111
+    ],
+    [
+     "meva-2018-03-15-15-40-00-15-45-00-bus-G508",
+     0.0,
+     60.0
+    ],
+    [
+     "meva-2018-03-15-15-10-00-15-15-00-school-G336",
+     82.05054708106158,
+     142.05054708106158
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "7bfd394ff2",
+    "clips": {
+     "7bfd394ff2-a": "no",
+     "7bfd394ff2-b": "no",
+     "7bfd394ff2-c": "yes",
+     "7bfd394ff2-d": "no"
+    },
+    "seen": "a: outdoor driveway roundabout with cars, pedestrian, and cyclist. b: outdoor parking lot and walkways. c: woman in a black coat, bright pink-red scarf, and tall black boots sits on a wooden bench in a grey underpass reading/holding paper for the entire 00:00-00:59 clip. d: outdoor driveway roundabout.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "803705e10d",
+   "question": "roundabout-round-ladder-van-4",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     84.89410079843913,
+     92.89410079843913
+    ],
+    [
+     "roundabout-cam4",
+     489.87740345029465,
+     497.87740345029465
+    ],
+    [
+     "roundabout-cam4",
+     234.2733565777623,
+     242.2733565777623
+    ],
+    [
+     "roundabout-cam4",
+     588.7735011600901,
+     596.7735011600901
+    ]
+   ],
+   "reply": {
+    "packet": "803705e10d",
+    "clips": {
+     "803705e10d-a": "no",
+     "803705e10d-b": "no",
+     "803705e10d-c": "no",
+     "803705e10d-d": "no"
+    },
+    "seen": "a: a turquoise van drives away to the top right while a white van drives toward the camera on the left. b: silver pickup, black sedan and small dark/white/blue/red car. c: white and dark SUVs driving toward the camera. d: dark truck, white SUV and cars. No white van with a red ladder rack drives away in any clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8120b836e3",
+   "question": "meva_uav-moment-0c8ed70ea6",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "mevauav-27",
+     401.19847718758297,
+     407.19847718758297
+    ],
+    [
+     "mevauav-27",
+     279.9263775477488,
+     285.9263775477488
+    ],
+    [
+     "mevauav-27",
+     339.8964416253684,
+     345.8964416253684
+    ],
+    [
+     "mevauav-27",
+     241.07635584050703,
+     247.07635584050703
+    ]
+   ],
+   "reply": {
+    "packet": "8120b836e3",
+    "clips": {
+     "8120b836e3-a": "no",
+     "8120b836e3-b": "no",
+     "8120b836e3-c": "no",
+     "8120b836e3-d": "no"
+    },
+    "seen": "All four clips (a, b, c, d, each 0:00-0:05) show high-altitude hovering shots over the Trio Academy building and circular drive. None shows a drone taking off or a person standing with a controller.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "812308ffeb",
+   "question": "hdepic-add-32b57a0922",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-04",
+     1840.5549999999998,
+     1848.5549999999998
+    ],
+    [
+     "hdepic-p07-04",
+     730.7278429379621,
+     738.7278429379621
+    ],
+    [
+     "hdepic-p07-04",
+     1873.6685698637082,
+     1881.6685698637082
+    ],
+    [
+     "hdepic-p07-04",
+     647.6099285387489,
+     655.6099285387489
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "812308ffeb",
+    "clips": {
+     "812308ffeb-a": "yes",
+     "812308ffeb-b": "no",
+     "812308ffeb-c": "no",
+     "812308ffeb-d": "no"
+    },
+    "seen": "a: at 0:02–0:05 the person picks up a cardboard tray of sliced mushrooms and dumps them into the frying pan on the stove, then picks up a second tray at 0:06–0:07 (the specific mushroom variety is not labelled on camera). b: slicing mushrooms on a board and placing them into a tray on a scale, plus reaching into a colander of whole mushrooms (0:00–0:07). c: stirring mushrooms already in the frying pan (0:00–0:07). d: slicing mushrooms on the chopping board (0:00–0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8273f740f9",
+   "question": "holoassist-quote-r200-01-86",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-r200-01",
+     491.8599179447812,
+     499.8599179447812
+    ],
+    [
+     "holo-r200-01",
+     188.2891612929641,
+     196.2891612929641
+    ],
+    [
+     "holo-r200-01",
+     329.8088649002356,
+     337.8088649002356
+    ],
+    [
+     "holo-r200-01",
+     111.30095574370672,
+     119.30095574370672
+    ]
+   ],
+   "reply": {
+    "packet": "8273f740f9",
+    "clips": {
+     "8273f740f9-a": "no",
+     "8273f740f9-b": "no",
+     "8273f740f9-c": "no",
+     "8273f740f9-d": "no"
+    },
+    "seen": "a: instructor says to remove the shift arm from the mounting bracket; hands pull the shift arm off. b: instructor mentions putting a washer on and screwing it in by hand. c: instructor mentions lifting it up while a yellow remote buzzes to raise the blue hydraulic table. d: instructor says to bring it to the bottom, raise it up, and attach it while hands use a ratchet.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "848cb9589f",
+   "question": "reva-barns",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0274",
+     15.080825250243308,
+     25.080825250243308
+    ],
+    [
+     "reva-0238",
+     0.40121669802355764,
+     10.401216698023557
+    ],
+    [
+     "reva-0021",
+     46.73673133680231,
+     56.73673133680231
+    ],
+    [
+     "reva-0119",
+     44.67298829296848,
+     54.67298829296848
+    ]
+   ],
+   "reply": {
+    "packet": "848cb9589f",
+    "clips": {
+     "848cb9589f-a": "no",
+     "848cb9589f-b": "no",
+     "848cb9589f-c": "no",
+     "848cb9589f-d": "no"
+    },
+    "seen": "None of the four aerial drone clips show a purple roof, turquoise roof, or round brown pond. a: gray-roofed building and dirt paddock. b: residential house with dark gray roof and woods. c: golf course and cemetery. d: road intersection near a baseball diamond and golf green.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "872643aac1",
+   "question": "reva-kidney",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0242",
+     24.847310374728366,
+     35.847310374728366
+    ],
+    [
+     "reva-0061",
+     29.57309401791626,
+     40.57309401791626
+    ],
+    [
+     "reva-0236",
+     9.0,
+     20.0
+    ],
+    [
+     "reva-0225",
+     38.86377422477301,
+     49.86377422477301
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "872643aac1",
+    "clips": {
+     "872643aac1-a": "no",
+     "872643aac1-b": "no",
+     "872643aac1-c": "yes",
+     "872643aac1-d": "no"
+    },
+    "seen": "a: road, tennis courts, golf green, and stone building with grey roof; no pool. b: wooded neighborhood with small light-blue rectangular and oval backyard pools; no kidney-shaped pool or red roof. c: from 0:00 to 0:09, a dark blue kidney-shaped swimming pool surrounded by lounge chairs sits right next to a white building with a bright red roof section. d: rural property with a pond, barn/sheds with dark/white roofs, and a small round above-ground pool.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "886126d25a",
+   "question": "holoassist-task-z111-01-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z111-01",
+     75.45665004759938,
+     83.45665004759938
+    ],
+    [
+     "holo-z111-01",
+     93.3578651338785,
+     101.3578651338785
+    ],
+    [
+     "holo-z111-01",
+     128.21088532426734,
+     136.21088532426734
+    ],
+    [
+     "holo-z111-01",
+     46.82756840543584,
+     54.82756840543584
+    ]
+   ],
+   "reply": {
+    "packet": "886126d25a",
+    "clips": {
+     "886126d25a-a": "no",
+     "886126d25a-b": "no",
+     "886126d25a-c": "no",
+     "886126d25a-d": "no"
+    },
+    "seen": "None of the clips contain the specified instruction. a: coffee machine pours espresso, no speech. b: person pours milk into coffee, no speech. c: instructor talks about the drip tray and raising the spout, not putting it on the table or removing the grid/black parts. d: person places a cup and presses a button, no speech.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "88c207568f",
+   "question": "meva-hand-steps-down",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G299",
+     280.1344540577183,
+     296.6344540577183
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G299",
+     136.5,
+     153.0
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G299",
+     238.78888237562373,
+     255.28888237562373
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G299",
+     166.8769575502884,
+     183.3769575502884
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "88c207568f",
+    "clips": {
+     "88c207568f-a": "no",
+     "88c207568f-b": "yes",
+     "88c207568f-c": "no",
+     "88c207568f-d": "no"
+    },
+    "seen": "a: the person in black is already standing on the gym floor holding a phone from 0:00 to 0:16. b: the person in black walks down the steps in the front left corner (0:00-0:14) and stops beside the rail at the bottom while using their phone (0:15-0:16). c: the person in black stands at the bottom throughout while three other people walk up the steps (0:03-0:09). d: the person in black stands at the bottom holding a phone throughout.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "890740a16d",
+   "question": "meva-look-white-steps-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     98.68769431773855,
+     106.68769431773855
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     143.40437760466284,
+     151.40437760466284
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     38.465248896530476,
+     46.465248896530476
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     231.27996013939045,
+     239.27996013939045
+    ]
+   ],
+   "reply": {
+    "packet": "890740a16d",
+    "clips": {
+     "890740a16d-a": "no",
+     "890740a16d-b": "no",
+     "890740a16d-c": "no",
+     "890740a16d-d": "no"
+    },
+    "seen": "a: people walk on the outdoor steps wearing dark/grey jackets and one waist-length white/light top, no long white coat. b: a person in a dark brown jacket stands on the steps while a man in grey walks past. c: people pass in dark, red, black/white, and tan/grey jackets. d: only the person in a dark brown jacket stands on the steps using a phone.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8939cd19a5",
+   "question": "hdepic-moment-07e0fa515b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-20",
+     377.41,
+     385.41
+    ],
+    [
+     "hdepic-p05-20",
+     264.7663148176958,
+     272.7663148176958
+    ],
+    [
+     "hdepic-p05-20",
+     92.0568658258934,
+     100.0568658258934
+    ],
+    [
+     "hdepic-p05-20",
+     125.76669234352073,
+     133.76669234352073
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "8939cd19a5",
+    "clips": {
+     "8939cd19a5-a": "yes",
+     "8939cd19a5-b": "no",
+     "8939cd19a5-c": "no",
+     "8939cd19a5-d": "no"
+    },
+    "seen": "a: while the microwave is already running and lit (0:00–0:02), the wearer presses the button once at 0:03 (single beep) to add time (display is too small to confirm the exact 30-second increment). b: the wearer puts a plate and spoon on the table and drinks water (0:00–0:07), not touching the microwave. c: the wearer puts a bowl into the off microwave (0:00–0:02), closes the door (0:03), and presses the button four times (0:04–0:05) to initially start it. d: the wearer scrapes a yellow bowl into the bin and walks to the dishwasher (0:00–0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "89f77c8f73",
+   "question": "toulouse-hear-2-plane-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c10",
+     128.01,
+     145.22
+    ],
+    [
+     "toulouse-2-c10",
+     90.02133544917432,
+     107.23133544917432
+    ],
+    [
+     "toulouse-2-c10",
+     264.7227466346376,
+     281.9327466346376
+    ],
+    [
+     "toulouse-2-c10",
+     55.43771445914628,
+     72.64771445914629
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "89f77c8f73",
+    "clips": {
+     "89f77c8f73-a": "yes",
+     "89f77c8f73-b": "no",
+     "89f77c8f73-c": "no",
+     "89f77c8f73-d": "no"
+    },
+    "seen": "a: a plane is clearly heard roaring overhead from about 0:01 to 0:16, and a small plane is visible in the upper-right sky at 0:15–0:16. b: quiet ambient outdoor sound with no plane heard (0:00–0:16). c: a scooter/moped drives across the road making moped noise (0:00–0:07), no plane. d: a white utility van drives past in the right lane (0:10–0:16), no plane.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8aa79b04ae",
+   "question": "reva-pond",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0065",
+     1.0,
+     18.0
+    ],
+    [
+     "reva-0094",
+     8.752201211121148,
+     25.752201211121147
+    ],
+    [
+     "reva-0151",
+     2.7604185203084053,
+     19.760418520308406
+    ],
+    [
+     "reva-0065",
+     37.133977265847086,
+     54.133977265847086
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "8aa79b04ae",
+    "clips": {
+     "8aa79b04ae-a": "yes",
+     "8aa79b04ae-b": "no",
+     "8aa79b04ae-c": "no",
+     "8aa79b04ae-d": "no"
+    },
+    "seen": "a: overhead drone view of a golf course pond (0:00-0:12) with three distinct rounded lobes/arms extending outward beside sand bunkers and a curved cart path. b: aerial view of a baseball field and parking lot, no pond. c: aerial view of a lake shoreline with a sandy beach and playground. d: aerial view of a flat commercial building roof and parking lots.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8ffade4be6",
+   "question": "meva-hand-drink-walk",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     33.5,
+     41.5
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     212.8359838435571,
+     220.8359838435571
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     165.57186963186493,
+     173.57186963186493
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     72.48707405283805,
+     80.48707405283805
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "8ffade4be6",
+    "clips": {
+     "8ffade4be6-a": "yes",
+     "8ffade4be6-b": "no",
+     "8ffade4be6-c": "no",
+     "8ffade4be6-d": "no"
+    },
+    "seen": "a (0:00-0:07): a woman in dark patterned clothes and big furry boots walks across the café from the counter area toward the glass doors while lifting a bottle to drink from 0:01 to 0:06, stopping at the doors by 0:07. b (0:00-0:07): woman in a light blue sweater walks from the counter; no woman in furry boots. c (0:00-0:07): woman in furry boots stands still near the far-right window without walking or drinking. d (0:00-0:07): woman in furry boots stands still by the glass doors throughout without walking across.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9f7ce0816f",
+   "question": "meva-look-football-arm",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-01-17-35-01-bus-G505",
+     163.0,
+     178.0
+    ],
+    [
+     "meva-2018-03-07-17-30-01-17-35-01-bus-G505",
+     84.48756893020979,
+     99.48756893020979
+    ],
+    [
+     "meva-2018-03-07-17-30-01-17-35-01-bus-G505",
+     106.31888129364859,
+     121.31888129364859
+    ],
+    [
+     "meva-2018-03-07-17-30-01-17-35-01-bus-G505",
+     253.520221650012,
+     268.520221650012
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "9f7ce0816f",
+    "clips": {
+     "9f7ce0816f-a": "no",
+     "9f7ce0816f-b": "no",
+     "9f7ce0816f-c": "no",
+     "9f7ce0816f-d": "no"
+    },
+    "seen": "a: parked coach bus with khaki-pants attendant by the luggage bay; a man in a dark jacket (empty hands) and a person in a patterned scarf board, and a man in grey hoodie/beanie looks at his phone in the foreground. b: people in red/maroon/purple board the bus; no football. c: only the khaki-pants attendant stands by the luggage bay. d: a man in black cap, dark top, and khaki pants waits on the platform, two men enter at bottom right at 0:13-0:14. No one carries a football in any clip.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "a093127db2",
+   "question": "meva-hand-box-down",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     59.95855858379947,
+     71.25855858379948
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     228.97155729903736,
+     240.27155729903737
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     270.7,
+     282.0
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     18.96348054346541,
+     30.26348054346542
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "a093127db2",
+    "clips": {
+     "a093127db2-a": "no",
+     "a093127db2-b": "no",
+     "a093127db2-c": "yes",
+     "a093127db2-d": "no"
+    },
+    "seen": "a, b, and d: empty stairwell throughout 0:00–0:10. c: from 0:00 to 0:07 a man in a plaid shirt and tan trousers carries a big white box down the stairs alongside a second man in a red plaid shirt carrying a smaller dark box, reaching the bottom around 0:07 before turning back up the stairs at 0:08–0:10.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a11a114819",
+   "question": "holoassist-task-r091-01-36",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r091-01",
+     242.31821577831803,
+     250.31821577831803
+    ],
+    [
+     "holo-r091-01",
+     254.3,
+     262.3
+    ],
+    [
+     "holo-r091-01",
+     162.12952165870425,
+     170.12952165870425
+    ],
+    [
+     "holo-r091-01",
+     146.4634192353373,
+     154.4634192353373
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "a11a114819",
+    "clips": {
+     "a11a114819-a": "no",
+     "a11a114819-b": "yes",
+     "a11a114819-c": "no",
+     "a11a114819-d": "no"
+    },
+    "seen": "a: hand holds a bolt on the engine with no matching speech (0:00-0:07). b: at 0:02-0:07 the instructor says \"Oh, it is there. Just kidding. Go ahead, keep going. That's my fault.\" c: hands remove and examine a ratchet wrench while the instructor mentions reversing it (0:00-0:07). d: hands flip the switch on the ratchet while the instructor says \"flip that the other way\" (0:00-0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a2aaf5df34",
+   "question": "roundabout-round-transporter",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     502.27151695027527,
+     517.7715169502753
+    ],
+    [
+     "roundabout-cam1",
+     26.0,
+     41.5
+    ],
+    [
+     "roundabout-cam1",
+     334.2001618790019,
+     349.7001618790019
+    ],
+    [
+     "roundabout-cam1",
+     540.4388025965266,
+     555.9388025965266
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "a2aaf5df34",
+    "clips": {
+     "a2aaf5df34-a": "no",
+     "a2aaf5df34-b": "yes",
+     "a2aaf5df34-c": "no",
+     "a2aaf5df34-d": "no"
+    },
+    "seen": "a and d: only ordinary cars, vans, and pickups at the roundabout. b: a car-carrier lorry with a bright green cab carrying several cars drives around the roundabout from 0:00-0:15. c: a white dump truck with a black tarp drives through from 0:00-0:11.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a3151b7978",
+   "question": "meva_uav-moment-9dac9e67bc",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-18",
+     448.9501528532371,
+     456.9501528532371
+    ],
+    [
+     "mevauav-18",
+     114.91727016295265,
+     122.91727016295265
+    ],
+    [
+     "mevauav-18",
+     222.5,
+     230.5
+    ],
+    [
+     "mevauav-18",
+     25.492551503975598,
+     33.4925515039756
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "a3151b7978",
+    "clips": {
+     "a3151b7978-a": "no",
+     "a3151b7978-b": "no",
+     "a3151b7978-c": "yes",
+     "a3151b7978-d": "no"
+    },
+    "seen": "a: static drone shot already tilted down on the bus station and car park with almost no sky (0:00–0:07). b: static drone shot showing cloudy sky above, bus station, and car park without tilting (0:00–0:07). c: camera clearly tilts down from mostly cloudy sky (0:00–0:01) to the bus station and car park (0:05–0:07). d: camera pans slightly right across the car park and sky without tilting down (0:00–0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a7572d656a",
+   "question": "toulouse-hear-1-corne-de-brume-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c10",
+     115.56792782869958,
+     120.18292782869958
+    ],
+    [
+     "toulouse-1-c10",
+     0.0,
+     4.615
+    ],
+    [
+     "toulouse-1-c10",
+     27.82172565767317,
+     32.43672565767317
+    ],
+    [
+     "toulouse-1-c10",
+     110.7292465197055,
+     115.3442465197055
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "a7572d656a",
+    "clips": {
+     "a7572d656a-a": "no",
+     "a7572d656a-b": "yes",
+     "a7572d656a-c": "no",
+     "a7572d656a-d": "no"
+    },
+    "seen": "a: white van drives off to the left, no foghorn. b: a loud foghorn sounds from 0:00 to ~0:03 over the empty road view. c: a person walks on the right side near the bollards, no foghorn. d: a white van drives from right to left across the roundabout, no foghorn.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a759806d5c",
+   "question": "meva-look-white-steps-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     185.26089075725233,
+     193.26089075725233
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     155.52033341672868,
+     163.52033341672868
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     120.91780837643341,
+     128.9178083764334
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G639",
+     58.0,
+     66.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "a759806d5c",
+    "clips": {
+     "a759806d5c-a": "no",
+     "a759806d5c-b": "no",
+     "a759806d5c-c": "no",
+     "a759806d5c-d": "yes"
+    },
+    "seen": "a, b, c: only a person in dark clothes is visible on the outdoor steps from 0:00 to 0:07. d: a person wearing a long white coat enters from the right at 0:01, walks up the steps past the handrail, and goes out of sight behind the brick wall by 0:06.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "abdd402b62",
+   "question": "hdepic-add-6e3cb45b11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-24",
+     213.97961580083003,
+     221.97961580083003
+    ],
+    [
+     "hdepic-p05-24",
+     84.99909960771353,
+     92.99909960771353
+    ],
+    [
+     "hdepic-p05-24",
+     114.965,
+     122.965
+    ],
+    [
+     "hdepic-p05-24",
+     36.02801423412195,
+     44.02801423412195
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "abdd402b62",
+    "clips": {
+     "abdd402b62-a": "no",
+     "abdd402b62-b": "no",
+     "abdd402b62-c": "yes",
+     "abdd402b62-d": "no"
+    },
+    "seen": "a: counter view with sliced carrots and covered pan, nothing added. b: person holds white chopping board with spring onions next to stove, peeks in pan at 0:00, recovers it, and sets board back on counter at 0:06-0:07 without adding anything. c: person uncovers pan at 0:00-0:01 and scrapes the chopped spring onions and garlic from the white board into the pan at 0:03-0:04, then stirs at 0:05-0:07. d: person shifts the pan and checks another lid (0:00-0:02), then turns back toward counter.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ac5dab2951",
+   "question": "meva-look-magenta-pole",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-16-50-00-16-55-00-school-G421",
+     190.73770092510216,
+     250.73770092510216
+    ],
+    [
+     "meva-2018-03-07-11-00-01-11-05-01-school-G419",
+     237.34806761410007,
+     297.34806761410005
+    ],
+    [
+     "meva-2018-03-07-16-50-00-16-55-00-school-G421",
+     0.0,
+     60.0
+    ],
+    [
+     "meva-2018-03-07-11-05-00-11-10-00-bus-G508",
+     122.94123258013713,
+     182.94123258013713
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "ac5dab2951",
+    "clips": {
+     "ac5dab2951-a": "no",
+     "ac5dab2951-b": "no",
+     "ac5dab2951-c": "yes",
+     "ac5dab2951-d": "no"
+    },
+    "seen": "a: woman in dark pink top stands at the coffee table (lower right) handling cups, no pole or broom. b: stairwell where a man walks downstairs at 0:14-0:21. c: woman in dark pink zip-up top and jeans sweeps the café floor with a long push broom from 0:00-0:41. d: empty hallway/underpass.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b07073322b",
+   "question": "otw-drive-case-off",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     48.90408382492588,
+     55.484083824925875
+    ],
+    [
+     "otw-00437",
+     14.11356571449204,
+     20.69356571449204
+    ],
+    [
+     "otw-00437",
+     36.52049210896942,
+     43.10049210896942
+    ],
+    [
+     "otw-00437",
+     66.05,
+     72.63
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "b07073322b",
+    "clips": {
+     "b07073322b-a": "no",
+     "b07073322b-b": "no",
+     "b07073322b-c": "no",
+     "b07073322b-d": "yes"
+    },
+    "seen": "a (0:00-0:06): man in camouflage T-shirt stands behind the truck using his phone. b (0:00-0:06): he puts his phone away and grips the suitcase handle at 0:04-0:06 without walking away. c (0:00-0:06): rear of truck is empty; he opens the far cab door at 0:05-0:06. d (0:00-0:06): he shuts the tailgate at 0:00, picks up the suitcase at 0:01-0:03, and walks away along the side of the truck out of the bottom-right frame by 0:06.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b170d1081d",
+   "question": "holoassist-quote-z166-04-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z166-04",
+     43.902947711653646,
+     51.90294771165365
+    ],
+    [
+     "holo-z166-04",
+     1.3375400541690428,
+     9.33754005416905
+    ],
+    [
+     "holo-z166-04",
+     35.812357298238375,
+     43.81235729823838
+    ],
+    [
+     "holo-z166-04",
+     75.46134131179225,
+     83.46134131179227
+    ]
+   ],
+   "reply": {
+    "packet": "b170d1081d",
+    "clips": {
+     "b170d1081d-a": "no",
+     "b170d1081d-b": "no",
+     "b170d1081d-c": "no",
+     "b170d1081d-d": "no"
+    },
+    "seen": "a: instructor opens paper tray and says the ink cartridges are on the drawer on top of the printer (0:00-0:07). b: instructor pans to the printer and asks to turn it on (0:00-0:07). c: instructor loads paper, closes the drawer, and says the next step is to change the black ink before cutting off at 0:07; the target sentence is not spoken. d: instructor closes the front cover and says it is over and to press the stop button (0:00-0:07).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b1bf24e0b7",
+   "question": "otw-find-dismounting-bike-00044",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00044",
+     11.263145444021667,
+     18.748145444021667
+    ],
+    [
+     "otw-00044",
+     0.0,
+     7.485
+    ],
+    [
+     "otw-00044",
+     18.803940051209693,
+     26.288940051209693
+    ],
+    [
+     "otw-00044",
+     26.636245018031463,
+     34.121245018031466
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "b1bf24e0b7",
+    "clips": {
+     "b1bf24e0b7-a": "no",
+     "b1bf24e0b7-b": "no",
+     "b1bf24e0b7-c": "no",
+     "b1bf24e0b7-d": "no"
+    },
+    "seen": "a: empty street with a parked black SUV; a bicycle wheel briefly leaves the far right edge at 00:00. b: a person in a dark jacket walks a yellow bicycle onto the driveway at 00:01-00:03 and gets on to ride away at 00:04-00:07 (mounting, not dismounting). c and d: static street with the parked black SUV and no movement.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "b2dd2101fa",
+   "question": "reva-site",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0243",
+     5.092288547818898,
+     24.092288547818896
+    ],
+    [
+     "reva-0037",
+     44.52043319670501,
+     63.52043319670501
+    ],
+    [
+     "reva-0250",
+     5.094096326540139,
+     24.09409632654014
+    ],
+    [
+     "reva-0037",
+     17.0,
+     36.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "b2dd2101fa",
+    "clips": {
+     "b2dd2101fa-a": "no",
+     "b2dd2101fa-b": "no",
+     "b2dd2101fa-c": "no",
+     "b2dd2101fa-d": "yes"
+    },
+    "seen": "a: aerial view of wooded suburban houses and a Y-junction road (0:00–0:18), no building site or roundabout. b: aerial view of finished residential streets and houses (0:00–0:18). c: aerial view of sports fields, a highway, and a railway bridge (0:00–0:18). d: aerial view of a dirt building site with a finished concrete roundabout/cul-de-sac and rows of concrete house foundations with no houses built on them (0:00–0:18); one dark-roofed building is visible at the top-right edge near the paved road (0:05–0:18).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b5e6a8ebca",
+   "question": "reva-site",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0037",
+     45.97712869835558,
+     64.97712869835559
+    ],
+    [
+     "reva-0123",
+     15.309388899723,
+     34.309388899723004
+    ],
+    [
+     "reva-0021",
+     6.947643983676624,
+     25.947643983676624
+    ],
+    [
+     "reva-0049",
+     42.73509609991563,
+     61.73509609991563
+    ]
+   ],
+   "reply": {
+    "packet": "b5e6a8ebca",
+    "clips": {
+     "b5e6a8ebca-a": "no",
+     "b5e6a8ebca-b": "no",
+     "b5e6a8ebca-c": "no",
+     "b5e6a8ebca-d": "no"
+    },
+    "seen": "a (0:00-0:18): established residential neighbourhood with finished houses, trees, and solar panels along a straight road; no building site or roundabout. b (0:00-0:18): road and railway parallel to a river approaching a pale curved road bridge. c (0:00-0:18): green golf course with fairways, bunkers, and a clubhouse. d (0:00-0:18): dirt race track next to a white-roofed barn/building and parking lot. None show a building site with a finished roundabout and house foundations.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b7dac3ebfb",
+   "question": "holoassist-quote-z060-06-17",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z060-06",
+     159.69494890128368,
+     167.69494890128368
+    ],
+    [
+     "holo-z060-06",
+     705.2464005884319,
+     713.2464005884319
+    ],
+    [
+     "holo-z060-06",
+     626.05,
+     634.05
+    ],
+    [
+     "holo-z060-06",
+     262.0178607234238,
+     270.0178607234238
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "b7dac3ebfb",
+    "clips": {
+     "b7dac3ebfb-a": "no",
+     "b7dac3ebfb-b": "no",
+     "b7dac3ebfb-c": "yes",
+     "b7dac3ebfb-d": "no"
+    },
+    "seen": "a: hands attach metal leg poles to the cart frame (0:00-0:07), no speech. b: hands tighten caster wheels with two wrenches (0:00-0:07), no speech. c: camera shows the assembled black rolling cart while the instructor says at 0:00-0:07 \"So you can check to see if the shelf is level and if it is, you can tighten the wheels with the two wrenches\" (question writes \"branches\" for \"wrenches\"). d: hands drive a screw into the frame (0:00-0:07), no speech.",
+    "question_problem": "Minor transcription error: \"branches\" should be \"wrenches\"."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b9a048f822",
+   "question": "hdepic-moment-c6031b664b",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p02-01",
+     134.31738399854322,
+     142.31738399854322
+    ],
+    [
+     "hdepic-p02-01",
+     724.8155897581423,
+     732.8155897581423
+    ],
+    [
+     "hdepic-p02-01",
+     538.6124308114473,
+     546.6124308114473
+    ],
+    [
+     "hdepic-p02-01",
+     1065.8812244511112,
+     1073.8812244511112
+    ]
+   ],
+   "reply": {
+    "packet": "b9a048f822",
+    "clips": {
+     "b9a048f822-a": "no",
+     "b9a048f822-b": "no",
+     "b9a048f822-c": "no",
+     "b9a048f822-d": "no"
+    },
+    "seen": "a: slicing tomatoes on a cutting board (0:00–0:07). b: peeling garlic over a small bin (0:00–0:07). c: stirring red food in a frying pan, putting the spatula down, adjusting the stove knob (0:00–0:05), then walking back to pick up an onion (0:06–0:07); does not touch or pour any bottle into the pan. d: rinsing a spoon and hands in the kitchen sink (0:00–0:07).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "ba4a793002",
+   "question": "holoassist-quote-z025-04-21",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z025-04",
+     484.1966331505302,
+     493.4266331505302
+    ],
+    [
+     "holo-z025-04",
+     180.30096289919862,
+     189.53096289919864
+    ],
+    [
+     "holo-z025-04",
+     653.52,
+     662.75
+    ],
+    [
+     "holo-z025-04",
+     541.5698930281831,
+     550.7998930281831
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "ba4a793002",
+    "clips": {
+     "ba4a793002-a": "no",
+     "ba4a793002-b": "no",
+     "ba4a793002-c": "yes",
+     "ba4a793002-d": "no"
+    },
+    "seen": "c: from 0:01 to 0:08 the instructor says 'Please, with the wrench, go over all the screws and make sure that they are all tightly screwed in.' a, b, and d: only metal/screw/wrench handling noises with no speech.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c12cb28072",
+   "question": "okutama-van",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-8",
+     6.751966547817697,
+     46.861966547817694
+    ],
+    [
+     "okutama-1-2-7",
+     16.004309869054076,
+     56.114309869054075
+    ],
+    [
+     "okutama-2-2-8",
+     1.158957137766336,
+     41.268957137766336
+    ],
+    [
+     "okutama-2-2-6",
+     0.0,
+     40.11
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "c12cb28072",
+    "clips": {
+     "c12cb28072-a": "no",
+     "c12cb28072-b": "no",
+     "c12cb28072-c": "no",
+     "c12cb28072-d": "unclear"
+    },
+    "seen": "a: overhead view of a baseball field with people standing/walking near equipment, no white car. b: angled (not straight above) drone view of a silver/white minivan and people walking, nobody lying down. c: straight-above dirt infield with people walking, no car. d: straight-above view of a parked white car; two figures are near the rear bumper and a person in blue is near the front beside a light rectangle, but from straight above it is unclear whether anyone is actually lying on the ground rather than crouching or working.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c45dd7c036",
+   "question": "meva-look-red-hood-out",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+     179.0,
+     187.0
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+     47.41606762815792,
+     55.41606762815792
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+     19.445694428781344,
+     27.445694428781344
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+     66.07431047104826,
+     74.07431047104826
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "c45dd7c036",
+    "clips": {
+     "c45dd7c036-a": "yes",
+     "c45dd7c036-b": "no",
+     "c45dd7c036-c": "no",
+     "c45dd7c036-d": "no"
+    },
+    "seen": "a (0:01-0:07): a woman wearing a dark red hooded top and a tan shoulder bag walks down the stairwell corridor behind a woman in black, pulls her hood up at 0:04-0:05, and heads out through the exit area with red-painted framing at 0:07. b, c, and d (0:00-0:07 each): empty stairwell corridor with no people visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c4d7628e49",
+   "question": "toulouse-hear-2-plane-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c11",
+     53.16052954505732,
+     62.270529545057336
+    ],
+    [
+     "toulouse-2-c11",
+     34.908795332594956,
+     44.01879533259497
+    ],
+    [
+     "toulouse-2-c11",
+     18.824444575174436,
+     27.93444457517445
+    ],
+    [
+     "toulouse-2-c11",
+     113.96116426062744,
+     123.07116426062746
+    ]
+   ],
+   "reply": {
+    "packet": "c4d7628e49",
+    "clips": {
+     "c4d7628e49-a": "unclear",
+     "c4d7628e49-b": "no",
+     "c4d7628e49-c": "no",
+     "c4d7628e49-d": "unclear"
+    },
+    "seen": "All four 8-second clips show the same static camera C11 view of grass, parked cars, trees, and buildings, so detection is audio-only. a (0:00-0:08): low outdoor traffic/roar rumble that could be distant road traffic or a faint aircraft overhead (unclear). b (0:00-0:08): clear motorbike/scooter engine accelerating past with rising pitch. c (0:00-0:08): distant vehicle/engine whine passing on the road. d (0:00-0:08): steady low outdoor rumble similar to distant traffic or possibly a distant plane (unclear).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c6db0a7274",
+   "question": "roundabout-round-ladder-van-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam4",
+     300.958138569734,
+     308.958138569734
+    ],
+    [
+     "roundabout-cam4",
+     218.19486698634185,
+     226.19486698634185
+    ],
+    [
+     "roundabout-cam4",
+     173.55950778065636,
+     181.55950778065636
+    ],
+    [
+     "roundabout-cam4",
+     21.15,
+     29.15
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "c6db0a7274",
+    "clips": {
+     "c6db0a7274-a": "no",
+     "c6db0a7274-b": "no",
+     "c6db0a7274-c": "no",
+     "c6db0a7274-d": "yes"
+    },
+    "seen": "a: a white SUV without a ladder rack drives away from camera 4 (0:00-0:07). b: a white Range Rover-style SUV, yellow Jeep, and maroon sedan drive past (0:00-0:07). c: a black SUV drives past (0:00-0:07). d: a white work van with a red/orange ladder rack on its roof drives away from camera 4 into the roundabout (0:01-0:05), followed by a white utility truck with traffic cones (0:06-0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c8702e0733",
+   "question": "meva-look-camo-car",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-hospital-G301",
+     235.0,
+     289.0
+    ],
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-hospital-G301",
+     2.6716262094534855,
+     56.671626209453486
+    ],
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-hospital-G301",
+     148.45344912873045,
+     202.45344912873045
+    ],
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-hospital-G301",
+     87.79747427078387,
+     141.79747427078388
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "c8702e0733",
+    "clips": {
+     "c8702e0733-a": "yes",
+     "c8702e0733-b": "no",
+     "c8702e0733-c": "no",
+     "c8702e0733-d": "no"
+    },
+    "seen": "a: from 0:00 a person in full camouflage uniform walks down the steps to the dark grey hatchback outside the garage doors, gets in/out around 0:20-0:24 and again opens/closes the door around 0:35-0:43, then walks back up the steps out of sight at 0:52-0:53. b and d: empty scene with parked cars only. c: a dark minivan drives past along the road at 0:16-0:20, nobody in camouflage.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c9e2dc7599",
+   "question": "toulouse-hear-2-corne-de-brume-2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     325.04126437755133,
+     329.7312643775513
+    ],
+    [
+     "toulouse-2-c2",
+     236.67299155444107,
+     241.36299155444107
+    ],
+    [
+     "toulouse-2-c2",
+     47.97287516629419,
+     52.662875166294185
+    ],
+    [
+     "toulouse-2-c2",
+     136.9048024229669,
+     141.5948024229669
+    ]
+   ],
+   "reply": {
+    "packet": "c9e2dc7599",
+    "clips": {
+     "c9e2dc7599-a": "no",
+     "c9e2dc7599-b": "no",
+     "c9e2dc7599-c": "no",
+     "c9e2dc7599-d": "no"
+    },
+    "seen": "No foghorn is heard in any clip. a: person in dark clothes walks across the walkway from 0:00 to 0:04 with footsteps and ambient noise. b: empty walkway with distant voices. c: silver car drives across from 0:01 to 0:04 with tire noise. d: two people walk across the lot from 0:00 to 0:04 with ambient speech.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "cc15cc71c5",
+   "question": "holoassist-quote-z050-09-6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z050-09",
+     61.11289815882491,
+     69.11289815882492
+    ],
+    [
+     "holo-z050-09",
+     869.8560846216008,
+     877.8560846216008
+    ],
+    [
+     "holo-z050-09",
+     991.3914376735628,
+     999.3914376735628
+    ],
+    [
+     "holo-z050-09",
+     234.635,
+     242.635
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "cc15cc71c5",
+    "clips": {
+     "cc15cc71c5-a": "no",
+     "cc15cc71c5-b": "no",
+     "cc15cc71c5-c": "no",
+     "cc15cc71c5-d": "yes"
+    },
+    "seen": "a: screwing black metal bars with a red screwdriver, no speech. b: instructor says to start by making the top bolt go down for more space (0:00-0:07). c: tightening caster wheels with two wrenches, no speech. d: at 0:01-0:06 the instructor says 'You should put the two curved parts on the table facing each other with the shorter side up' (word 'curved' instead of 'longer').",
+    "question_problem": "The quote says 'the two longer parts', whereas in clip d the instructor says 'the two curved parts'. Changing 'longer' to 'curved' would match the audio."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ccc59d5471",
+   "question": "meva_uav-moment-ca5dcbaa90",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-10",
+     426.0,
+     439.0
+    ],
+    [
+     "mevauav-10",
+     62.86111121329358,
+     75.86111121329358
+    ],
+    [
+     "mevauav-10",
+     349.92203647695436,
+     362.92203647695436
+    ],
+    [
+     "mevauav-10",
+     320.4316823206382,
+     333.4316823206382
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "ccc59d5471",
+    "clips": {
+     "ccc59d5471-a": "yes",
+     "ccc59d5471-b": "no",
+     "ccc59d5471-c": "no",
+     "ccc59d5471-d": "no"
+    },
+    "seen": "a: the drone descends and flies low toward the end wall of a tan brick building, coming to a stop low over a lawn covered in fallen leaves (0:06-0:12). b, c, d: the drone hovers high above a large car park and campus buildings throughout (0:00-0:12).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cd4fb700d1",
+   "question": "hdepic-moment-e271c98c93",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p01-07",
+     155.45595721790255,
+     163.45595721790255
+    ],
+    [
+     "hdepic-p01-07",
+     52.55,
+     60.55
+    ],
+    [
+     "hdepic-p01-07",
+     25.587123302517305,
+     33.587123302517305
+    ],
+    [
+     "hdepic-p01-07",
+     9.499879807155983,
+     17.499879807155985
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "cd4fb700d1",
+    "clips": {
+     "cd4fb700d1-a": "no",
+     "cd4fb700d1-b": "yes",
+     "cd4fb700d1-c": "no",
+     "cd4fb700d1-d": "no"
+    },
+    "seen": "a: looking down a dark hallway toward a lit room (0:00-0:07). b: standing at the open fridge holding a milk jug in the left hand, the camera wearer picks up a can from the door shelf at 0:01 and tilts the top/lid of the can toward the fridge light at 0:03-0:07 to inspect it. c: pouring water and walking to a trash bin/shelf in a dark kitchen (0:00-0:07). d: opening a cupboard and moving pots/pans on the drying rack by the window (0:00-0:07).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d34f3e34a4",
+   "question": "otw-drive-in-silver",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00522",
+     16.27576085746972,
+     24.27576085746972
+    ],
+    [
+     "otw-00522",
+     97.44752322073664,
+     105.44752322073664
+    ],
+    [
+     "otw-00522",
+     66.87438997075466,
+     74.87438997075466
+    ],
+    [
+     "otw-00522",
+     43.1,
+     51.1
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "d34f3e34a4",
+    "clips": {
+     "d34f3e34a4-a": "no",
+     "d34f3e34a4-b": "no",
+     "d34f3e34a4-c": "no",
+     "d34f3e34a4-d": "yes"
+    },
+    "seen": "a: a person stands beside the silver car with a black rolling suitcase looking at a phone (0:00–0:07). b: the person in a black '26' jersey wheels the suitcase away from the back of the car (0:00–0:07). c: the person opens the driver's door and gets out of the silver car (0:02–0:06). d: the person in the '26' jersey walks from the rear of the car, opens the driver's door (0:02–0:03), gets in (0:03–0:04), and closes the door (0:05).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d5ce51fc5f",
+   "question": "hdepic-add-32b57a0922",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p07-04",
+     1146.3700715193677,
+     1154.3700715193677
+    ],
+    [
+     "hdepic-p07-04",
+     1610.2146152529463,
+     1618.2146152529463
+    ],
+    [
+     "hdepic-p07-04",
+     873.2941735867869,
+     881.2941735867869
+    ],
+    [
+     "hdepic-p07-04",
+     1449.4081772365316,
+     1457.4081772365316
+    ]
+   ],
+   "reply": {
+    "packet": "d5ce51fc5f",
+    "clips": {
+     "d5ce51fc5f-a": "no",
+     "d5ce51fc5f-b": "no",
+     "d5ce51fc5f-c": "no",
+     "d5ce51fc5f-d": "no"
+    },
+    "seen": "None of the clips show mushrooms being added to the dish. a: person carries a jug of soaking mushrooms to the sink colander. b: person puts a bowl in a cabinet and looks at the recipe. c: person slices mushrooms on a cutting board (excluded by rule). d: person fetches a black tablet from the table.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "d922286140",
+   "question": "toulouse-hear-2-plane-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c11",
+     66.53462377738994,
+     75.64462377738995
+    ],
+    [
+     "toulouse-2-c11",
+     37.95441010326563,
+     47.064410103265644
+    ],
+    [
+     "toulouse-2-c11",
+     328.675820634595,
+     337.78582063459504
+    ],
+    [
+     "toulouse-2-c11",
+     139.6,
+     148.71
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "d922286140",
+    "clips": {
+     "d922286140-a": "no",
+     "d922286140-b": "no",
+     "d922286140-c": "no",
+     "d922286140-d": "yes"
+    },
+    "seen": "a: quiet distant ambient sound (0:00-0:08), no plane heard or seen. b: revving motorcycle/scooter sound (0:00-0:08), no plane. c: low vehicle rumble (0:00-0:08), no plane seen or clearly identifiable. d: clear overhead plane/jet noise from 0:00 to 0:08, and a small white plane is visible crossing the sky above the buildings around 0:01-0:05.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "df414d73ca",
+   "question": "reva-tents",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0063",
+     39.11228642162215,
+     56.11228642162215
+    ],
+    [
+     "reva-0147",
+     11.808625157524036,
+     28.808625157524034
+    ],
+    [
+     "reva-0271",
+     2.3354297409686438,
+     19.335429740968642
+    ],
+    [
+     "reva-0071",
+     13.177357265505869,
+     30.17735726550587
+    ]
+   ],
+   "reply": {
+    "packet": "df414d73ca",
+    "clips": {
+     "df414d73ca-a": "no",
+     "df414d73ca-b": "no",
+     "df414d73ca-c": "no",
+     "df414d73ca-d": "no"
+    },
+    "seen": "a (0:00-0:16): overhead drone view of a golf course with ponds, bridges, and bunkers. b (0:00-0:16): green pond/reservoir, curved road, and brick/glass building. c (0:00-0:16): red running track around a football/soccer field with blue bleachers and tennis courts. d (0:00-0:16): toll plaza, highway, and commercial rooftop. None show white tents or a baseball field.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e0555e2a8a",
+   "question": "holoassist-quote-z153-08-6",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z153-08",
+     78.84685312058343,
+     86.84685312058343
+    ],
+    [
+     "holo-z153-08",
+     20.08972020879461,
+     28.08972020879461
+    ],
+    [
+     "holo-z153-08",
+     141.6114864475203,
+     149.6114864475203
+    ],
+    [
+     "holo-z153-08",
+     166.7786175505232,
+     174.7786175505232
+    ]
+   ],
+   "reply": {
+    "packet": "e0555e2a8a",
+    "clips": {
+     "e0555e2a8a-a": "no",
+     "e0555e2a8a-b": "no",
+     "e0555e2a8a-c": "no",
+     "e0555e2a8a-d": "no"
+    },
+    "seen": "a: person closes scanner lid and presses HP printer buttons with no speech. b: person pulls out output tray and loads white paper with only paper shuffling sounds, no speech. c: person opens front ink cartridge door and reaches inside with mechanical clicks, no speech. d: person closes cartridge door and at 0:06 an instructor says 'Well done. Now please close everything...' rather than the sentence about adjusting paper.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e21241a45a",
+   "question": "meva-look-letter-hoodie",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+     217.41338461154098,
+     230.41338461154098
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+     144.86690055822908,
+     157.86690055822908
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+     275.0,
+     288.0
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+     45.4323622390293,
+     58.4323622390293
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "e21241a45a",
+    "clips": {
+     "e21241a45a-a": "no",
+     "e21241a45a-b": "no",
+     "e21241a45a-c": "yes",
+     "e21241a45a-d": "no"
+    },
+    "seen": "a: two people in dark jackets go down the stairs and exit behind a third person in dark clothes. b: empty stairwell and doorway. c: from 00:00 to 00:11 a person in a white hooded top with black lettering down the back goes down the stairs and exits through the right double doors. d: a person in a tan jacket and patterned beanie comes down the stairs at 00:10-00:12.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e22b7b52f5",
+   "question": "holoassist-quote-r200-01-86",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r200-01",
+     309.19173247472577,
+     317.19173247472577
+    ],
+    [
+     "holo-r200-01",
+     454.4934307844681,
+     462.4934307844681
+    ],
+    [
+     "holo-r200-01",
+     375.15,
+     383.15
+    ],
+    [
+     "holo-r200-01",
+     260.77313957539263,
+     268.77313957539263
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "e22b7b52f5",
+    "clips": {
+     "e22b7b52f5-a": "no",
+     "e22b7b52f5-b": "no",
+     "e22b7b52f5-c": "yes",
+     "e22b7b52f5-d": "no"
+    },
+    "seen": "a: person holds an orange lift remote and speaker says to take a few steps back and move it down. b: person drops a small washer on the blue lift table and looks under it. c: from 0:00 to 0:07 the speaker says \"So then you want to, um, unscrew that bolt that you put in earlier.\" d: person unscrews the bolt with a ratchet wrench.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e4d6f108e4",
+   "question": "reva-tents",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0130",
+     47.12158072660219,
+     64.12158072660219
+    ],
+    [
+     "reva-0038",
+     35.493772235265915,
+     52.493772235265915
+    ],
+    [
+     "reva-0229",
+     15.0,
+     32.0
+    ],
+    [
+     "reva-0112",
+     23.186201532856494,
+     40.186201532856494
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "e4d6f108e4",
+    "clips": {
+     "e4d6f108e4-a": "no",
+     "e4d6f108e4-b": "no",
+     "e4d6f108e4-c": "yes",
+     "e4d6f108e4-d": "no"
+    },
+    "seen": "a: overhead drone view of a football field labeled MORAVIAN, houses, streets, and small car parks; no tents or baseball field. b: overhead drone view of a suburban neighborhood and roads with no tents or baseball field. c: huge white event tents are set up in a car park next to semi-trailers (0:00-0:16) directly beside grass and dirt baseball fields. d: overhead view of a pond, a green field, and a small parking lot with one dark truck; no white tents.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e73a636a81",
+   "question": "holoassist-quote-r119-02-7",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r119-02",
+     451.8291639389369,
+     459.8291639389369
+    ],
+    [
+     "holo-r119-02",
+     145.13527344676115,
+     153.13527344676115
+    ],
+    [
+     "holo-r119-02",
+     394.78883219798024,
+     402.78883219798024
+    ],
+    [
+     "holo-r119-02",
+     75.385,
+     83.385
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "e73a636a81",
+    "clips": {
+     "e73a636a81-a": "no",
+     "e73a636a81-b": "no",
+     "e73a636a81-c": "no",
+     "e73a636a81-d": "yes"
+    },
+    "seen": "d: at 0:01-0:05 an instructor clearly says \"Just push it all the way down, the black thing... the lock.\" a and c: only handling sounds with no speech. b: brief murmur around 0:04-0:06 mentioning \"the bars\", not the requested quote.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ea843ab145",
+   "question": "otw-white-bag",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00162",
+     101.5,
+     124.5
+    ],
+    [
+     "otw-00162",
+     66.14216276033642,
+     89.14216276033642
+    ],
+    [
+     "otw-00162",
+     41.019473693871646,
+     64.01947369387165
+    ],
+    [
+     "otw-00162",
+     138.3886863053351,
+     161.3886863053351
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "ea843ab145",
+    "clips": {
+     "ea843ab145-a": "yes",
+     "ea843ab145-b": "no",
+     "ea843ab145-c": "no",
+     "ea843ab145-d": "no"
+    },
+    "seen": "a: a man in a grey shirt and red shorts stands at the boot of the dark car (0:00–0:08), takes out a large white bag at 0:08–0:09, and carries it away toward the bottom right (0:09–0:21). b: the same man stands empty-handed between the dark SUV and sedan, then walks toward the side of the dark car (0:13–0:22). c: the same man walks across the lot toward the dark car carrying a pink/reddish bag (0:00–0:13). d: a person in a dark top and grey trousers walks up to the white van and opens its side door (0:04–0:22).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "eb4d5e95d1",
+   "question": "starss23-both-door-bell",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room21-mix028",
+     8.05,
+     16.05
+    ],
+    [
+     "starss-room21-mix028",
+     63.67565128703832,
+     71.67565128703832
+    ],
+    [
+     "starss-room21-mix028",
+     54.92390803686644,
+     62.92390803686644
+    ],
+    [
+     "starss-room21-mix028",
+     71.79804061086729,
+     79.79804061086729
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "eb4d5e95d1",
+    "clips": {
+     "eb4d5e95d1-a": "unclear",
+     "eb4d5e95d1-b": "unclear",
+     "eb4d5e95d1-c": "unclear",
+     "eb4d5e95d1-d": "unclear"
+    },
+    "seen": "All four clips (0:00–0:07 each) show the same 360-degree view of a living room/kitchen with a person sitting near the window and (in a at 0:07) someone standing near a door. Because the question asks about two overlapping sounds (a door/cupboard opening or closing while a bell is rung) and I cannot hear non-speech audio in these clips, all four are unclear.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ed7c03edf9",
+   "question": "toulouse-hear-2-horn-2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c2",
+     84.01733252719798,
+     92.01733252719798
+    ],
+    [
+     "toulouse-2-c2",
+     70.18806074887007,
+     78.18806074887007
+    ],
+    [
+     "toulouse-2-c2",
+     137.21929263125483,
+     145.21929263125483
+    ],
+    [
+     "toulouse-2-c2",
+     249.24155798335053,
+     257.2415579833505
+    ]
+   ],
+   "reply": {
+    "packet": "ed7c03edf9",
+    "clips": {
+     "ed7c03edf9-a": "no",
+     "ed7c03edf9-b": "no",
+     "ed7c03edf9-c": "no",
+     "ed7c03edf9-d": "no"
+    },
+    "seen": "a: parked cars outside building with faint ambient sound, no car horn. b: silver car drives off and motorcycle passes left-to-right at 00:00-00:06 with engine noise, no car horn. c: two people talk while walking across parking lot, no car horn. d: faint speech while person walks along top path, no car horn.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f56fa5ed06",
+   "question": "meva-look-magenta-pole",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-16-50-00-16-55-00-school-G421",
+     191.2962171290114,
+     251.2962171290114
+    ],
+    [
+     "meva-2018-03-07-11-00-01-11-05-01-bus-G509",
+     108.49672380147103,
+     168.49672380147103
+    ],
+    [
+     "meva-2018-03-07-17-00-00-17-05-00-bus-G509",
+     165.4120639339133,
+     225.4120639339133
+    ],
+    [
+     "meva-2018-03-07-11-10-00-11-15-00-school-G299",
+     31.788093688932257,
+     91.78809368893226
+    ]
+   ],
+   "reply": {
+    "packet": "f56fa5ed06",
+    "clips": {
+     "f56fa5ed06-a": "no",
+     "f56fa5ed06-b": "no",
+     "f56fa5ed06-c": "no",
+     "f56fa5ed06-d": "no"
+    },
+    "seen": "a: indoor cafe lobby (0:00-0:59); a woman in a dark pink zip-up top handles cups/lids at a table on the bottom right, with no pole or broom. b: outdoor stairwell into a tunnel; a man in a dark suit jacket walks up (0:28-0:44). c: same stairwell; a bald man walks up and a person in a grey jacket and beanie walks down (0:00-0:20). d: empty indoor basketball gym (0:00-0:59).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f7daabe07b",
+   "question": "toulouse-hear-1-corne-de-brume-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c11",
+     14.648706139713653,
+     19.113706139713653
+    ],
+    [
+     "toulouse-1-c11",
+     94.42543359263937,
+     98.89043359263937
+    ],
+    [
+     "toulouse-1-c11",
+     0.0,
+     4.465
+    ],
+    [
+     "toulouse-1-c11",
+     22.692247050937805,
+     27.157247050937805
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "f7daabe07b",
+    "clips": {
+     "f7daabe07b-a": "no",
+     "f7daabe07b-b": "no",
+     "f7daabe07b-c": "yes",
+     "f7daabe07b-d": "no"
+    },
+    "seen": "a: parking lot with ambient wind and distant traffic noise, no horn. b: same static view with soft ambient traffic noise, no horn. c: steady low-mid pitched horn blast (sounds like a foghorn or loud distant vehicle horn) plays from 0:00 to about 0:02 and fades out. d: static view with wind/rushing traffic noise, no horn.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f85909bdb0",
+   "question": "roundabout-round-walker",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     455.46487045485895,
+     468.96487045485895
+    ],
+    [
+     "roundabout-cam1",
+     304.53468096923274,
+     318.03468096923274
+    ],
+    [
+     "roundabout-cam1",
+     243.51009023565663,
+     257.01009023565666
+    ],
+    [
+     "roundabout-cam1",
+     86.30821941657618,
+     99.80821941657618
+    ]
+   ],
+   "reply": {
+    "packet": "f85909bdb0",
+    "clips": {
+     "f85909bdb0-a": "no",
+     "f85909bdb0-b": "no",
+     "f85909bdb0-c": "no",
+     "f85909bdb0-d": "no"
+    },
+    "seen": "a, b, and c (0:00-0:13): traffic moves through the roundabout with no pedestrians crossing the road. d (0:00-0:13): a person in a red jacket and light cap walks along the concrete sidewalk on the far right away from the crossing, never stepping onto the road.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f94322fdec",
+   "question": "meva_uav-moment-0c8ed70ea6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "mevauav-27",
+     50.783208045802546,
+     56.783208045802546
+    ],
+    [
+     "mevauav-27",
+     552.6029731887945,
+     558.6029731887945
+    ],
+    [
+     "mevauav-27",
+     370.9059861416779,
+     376.9059861416779
+    ],
+    [
+     "mevauav-27",
+     0.0,
+     6.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "f94322fdec",
+    "clips": {
+     "f94322fdec-a": "no",
+     "f94322fdec-b": "no",
+     "f94322fdec-c": "no",
+     "f94322fdec-d": "yes"
+    },
+    "seen": "a, b and c: high-altitude drone footage hovering above campus buildings and parking lots. d: at 00:00-00:03 the drone sits on grass in front of a person holding a controller, then takes off upward at 00:01-00:02 and flies over them at 00:03-00:05.",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-26"
+}
