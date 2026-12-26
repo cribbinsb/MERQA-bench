@@ -68,7 +68,8 @@ The clips are cut from longer footage. `about` gives each one's camera and where
 Work out your own answer first, then look at the options.
 
 - `choice`: the option's letter. `yes_no`: `yes` or `no`. `read_text`: exactly what's written.
-- `not_shown`: the clips don't contain what's needed to answer.
+- `not_shown`: the clips don't contain what's needed to answer. If the question asks whether something happens in a whole recording and these clips don't show it, use this.
+- Several clips may show the same moment from different cameras. One that shows it is enough.
 - `unclear`: it's there, but you can't make it out.
 
 ```json
@@ -85,7 +86,11 @@ Fill this in for either kind if the **question itself** is poor, whatever its an
 - It's a matter of opinion, or the wording doesn't make sense.
 - The rule doesn't settle a case that comes up here, such as whether a short pause makes it two events.
 
-Don't use it only because the clips were hard to see.
+**It's about the question, not the packet.** Whoever answers the question gets the whole recording, and is told which camera and what time each one is from. So these are **not** problems:
+
+- The clips were hard to see, short, or don't show something. That's `unclear` or `not_shown`.
+- There's no date, clock or camera name in the picture. Take the question's word for those.
+- You're only shown part of a recording that the question asks about.
 
 ### Saving
 

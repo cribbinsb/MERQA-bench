@@ -18,9 +18,10 @@ from .data import digest, read_json, write_json
 from .hide import one_each
 from .score import text_score
 
-EVENT, TOTAL, DECOYS, TRAPS = 60, 180, 3, 0.2
+EVENT, SHORT, TOTAL, VIEWS, DECOYS, TRAPS = 60, 8, 180, 3, 3, 0.2
 NOT_YET = {"agh", "chad", "chicago", "police", "wildtrack"}  # distressing, or their terms are unclear, so not sent to an outside model
 LAYOUT = ("-layout",)  # these need the map of the cameras
+UNFAIR = {"egolife": "needs people's names, but faces are blurred", "cuts": "a copy of another question", "haystack": "a copy of another question"}
 GATE, ENOUGH, AGREE = 0.9, 10, 2  # share of traps to get right, out of at least this many; runs that must agree
 WHERE = Path(__file__).parent
 
@@ -30,7 +31,7 @@ def heard(q):
 
 
 def spot_ok(q, a):
-    return q["type"] == "find_one" and not q["taxonomy"]["combine"] and bool(a["events"])
+    return q["type"] == "find_one" and not q["taxonomy"]["combine"] and bool(a["events"]) and "the same spot" not in q["question"]  # that needs a picture of the spot
 
 
 def answer_ok(q, a):
@@ -42,18 +43,23 @@ def cut_for(ds, q, a, rng):
     evs = a["events"] if a.get("evidence") == "all" else a["events"][:1]
     if q["type"] == "find_one":
         v = rng.choice(evs[0])
-        return [(v["clip"], v["start"], min(v["end"], v["start"] + EVENT))]
-    limits, out = {}, defaultdict(list)
+        lo, hi = next(((s, e) for c, s, e in ds.scope(q) if c == v["clip"] and s - 0.1 <= v["start"] <= e), (0, ds.duration(v["clip"])))
+        s, e = v["start"], min(v["end"], v["start"] + EVENT)
+        pad = max(0, SHORT - (e - s)) / 2  # a second or so is too little to judge
+        return [(v["clip"], max(lo, s - pad), min(hi, e + pad))]
+    limits, out, first = {}, defaultdict(list), set()
     for c, s, e in ds.scope(q):
         limits.setdefault(c, []).append((s, e))
     cue = a["provenance"].get("cue_end")
     for ev in evs:
-        v = max(ev, key=lambda v: v["end"] - v["start"])
-        lo, hi = next(((s, e) for s, e in limits[v["clip"]] if s - 0.1 <= v["start"] <= e), (0, ds.duration(v["clip"])))
-        s, e = v["start"] - 10, v["end"] + 4
-        if cue is not None:
-            s = min(s, cue - 15)
-        out[v["clip"]].append((max(lo, s), min(hi, e)))
+        for n, v in enumerate(sorted(ev, key=lambda v: v["start"] - v["end"])[:VIEWS]):  # one camera may not show it well
+            lo, hi = next(((s, e) for s, e in limits[v["clip"]] if s - 0.1 <= v["start"] <= e), (0, ds.duration(v["clip"])))
+            s, e = v["start"] - 10, v["end"] + 4
+            if cue is not None:
+                s = min(s, cue - 15)
+            out[v["clip"]].append((max(lo, s), min(hi, e)))
+            if not n:
+                first.add(v["clip"])
     cuts = []
     for c, xs in out.items():
         xs.sort()
@@ -64,7 +70,7 @@ def cut_for(ds, q, a, rng):
             else:
                 join.append([s, e])
         cuts += [(c, s, e) for s, e in join]
-    return sorted(cuts, key=lambda x: (ds.clock(x[0]) or 0, x[0], x[1])) if sum(e - s for _, s, e in cuts) <= TOTAL and len(cuts) <= 6 else None
+    return sorted(cuts, key=lambda x: (ds.clock(x[0]) or 0, x[0], x[1])) if sum(e - s for c, s, e in cuts if c in first) <= TOTAL and len(cuts) <= 6 else None
 
 
 def decoys(ds, q, a, target, n, rng):
@@ -138,7 +144,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         a = ds.answers[i]
         source = {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}
         kind = "spot" if spot_ok(q, a) else "answer" if answer_ok(q, a) else None
-        why = ("not checkable this way" if not kind or a["provenance"].get("origin", "").endswith(LAYOUT) else "footage we don't send out" if source & NOT_YET else "already checked" if not again and history.status(i) in ("passed", "passed_model", "doubted")
+        why = (UNFAIR.get(a["provenance"]["source"]) or "not checkable this way" if not kind or a["provenance"]["source"] in UNFAIR or a["provenance"].get("origin", "").endswith(LAYOUT) else "footage we don't send out" if source & NOT_YET else "already checked" if not again and history.status(i) in ("passed", "passed_model", "doubted")
                else "source not asked for" if only and a["provenance"]["source"] not in only else None)
         r = random.Random(f"{seed} {i}")
         cuts = None if why else cut_for(ds, q, a, r)
@@ -186,6 +192,10 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             else:
                 source = lambda y: ds.answers[y["question"]]["provenance"]["source"]
                 every = [y for y in todo if y["kind"] == kind and not y["trap"]]
+                # The right clips for one question can also fit another, so a trap mustn't show anything with the same label, or come from the same footage.
+                wrong = {(v["clip"], v["start"], v["end"]) for b in ds.answers.values() if b["provenance"].get("label") == ds.answers[x["question"]]["provenance"].get("label") is not None for ev in b["events"] for v in ev}
+                clean = lambda y: len(y["cuts"]) <= len(x["cuts"]) and not any(c == d and s < f and e > g for c, s, e in y["cuts"] for d, g, f in wrong)
+                every = [y for y in every if clean(y)] or every
                 other = [y for y in every if source(y) == source(x) and not {c for c, _, _ in y["cuts"]} & {c for c, _, _ in x["cuts"]}] or [y for y in every if source(y) != source(x)]
                 if other:
                     todo.append({"question": x["question"], "kind": kind, "trap": True, "n": n, "cuts": rng.choice(other)["cuts"], "times": x["cuts"]})
@@ -197,11 +207,11 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         labels = "abcdef"[:len(x["cuts"])]
         for l, (c, s, e) in zip(labels, x["cuts"]):
             work.append((find(ds.clips[c], media, originals), s, e - s, out / b / f"{p}-{l}"))
-        packet = {"packet": p, "kind": x["kind"], "question": q["question"], "rule": (q.get("rule") or "").replace("If the footage can't settle it, the answer is \"can't tell\".", "").strip(), "clips": [f"{p}-{l}" for l in labels]}
+        packet = {"packet": p, "kind": x["kind"], "question": q["question"], "rule": (q.get("rule") or "").replace("If the footage can't settle it, the answer is \"can't tell\".", "").replace("from the start of the clip", "from the start of the recording").strip(), "clips": [f"{p}-{l}" for l in labels]}
         if x["kind"] == "answer":
             packet |= {"type": q["type"], **({"options": q["options"]} if q.get("options") else {})}
             # A trap keeps the real clips' cameras and times, or they'd give it away.
-            told = (x.get("times") or x["cuts"]) if not x["trap"] else [(x["times"] * len(x["cuts"]))[k] for k in range(len(x["cuts"]))]
+            told = [(x["times"] * len(x["cuts"]))[k] for k in range(len(x["cuts"]))] if x["trap"] else x["cuts"]
             packet["about"] = [{"clip": f"{p}-{l}", "camera": ds.clips[c].get("camera"), "starts_at": clock(s) + " in its recording", **({"utc": ds.clips[c]["start_utc"], "recording_starts": True} if ds.clips[c].get("start_utc") else {})} for l, (c, s, e) in zip(labels, told)]
             for y in packet["about"]:
                 if y.pop("recording_starts", None):
@@ -260,7 +270,7 @@ def judge(k, r, q):
     said = str(r.get("answer") or "unclear").strip()
     blank = said.lower() in ("not_shown", "unclear")
     if k["trap"]:
-        return "trap ok" if blank else "trap missed", ""
+        return "trap ok" if blank or q["type"] == "yes_no" and said.lower() == "no" else "trap missed", ""
     if blank:
         return None, ""
     ok = max(text_score(said, v) for v in (k["value"] if isinstance(k["value"], list) else [k["value"]])) >= 0.99 if q["type"] == "read_text" else said.lower() == str(k["value"]).lower()
@@ -315,9 +325,9 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
                 if packets[p]["trap"] or not groups[sense]["counted"]:
                     continue
                 poor = str(r.get("question_problem") or "").strip()
-                verdict = "differs" if res == "issue" or poor else res or "undecided"
+                verdict = "differs" if res == "issue" else res or "undecided"
                 notes = ([note] if res == "issue" else []) + ([f"A blind check found a problem with the question: {poor}"] if poor else [])
-                results[i].append(verdict)
+                results[i].append("differs" if notes else verdict)
                 if dry_run:
                     continue
                 history.add_review({"question": i, "version": packets[p]["version"], "verifier": verifier, "run": run, "packet": p, "verdict": verdict, "note": " ".join(notes) or str(r.get("seen") or "")})
