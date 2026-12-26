@@ -37,7 +37,7 @@ export class Detail {
     this.player = new Player(stage, { moved: (c, t) => { this.map?.playing(c); this.spot = { clip: c, t }; }, open: (c, t) => this.open(c, t) });
     this.angles = h('div', { class: 'angles' }); stage.append(this.angles);
     this.map = new FootageMap(stage, (c, t) => this.open(c, t)); 
-    side.append(this.asked(), this.answer = h('section', { class: 'answer' }), this.takes(), this.about());
+    side.append(this.standing(), this.asked(), this.answer = h('section', { class: 'answer' }), this.takes(), this.about());
     this.map.set(d.scope, d.clips); this.player.mark([]);
     this.first(); this.reveal(this.spoil());
   }
@@ -120,7 +120,7 @@ export class Detail {
 
   takes() {
     const q = this.q, row = a => { const vs = AXES[a].many ? q[a] : [q[a]]; return [h('dt', { title: AXES[a].about }, AXES[a].name), h('dd', {}, vs.map(v => h('a', { href: this.address({ q: null, text: '', picked: { [a]: new Set([v]) } }), title: 'See all of these' }, label(a, v))), vs.length === 1 && AXES[a].values[vs[0]]?.[1] ? h('small', {}, AXES[a].values[vs[0]][1]) : '')]; };
-    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['understanding', 'reasoning', 'haystack', 'devices', 'type', 'category', 'needs', 'steps'].map(row)));
+    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['verification', 'understanding', 'reasoning', 'haystack', 'devices', 'type', 'category', 'needs', 'steps'].map(row)));
   }
 
   about() {
@@ -131,15 +131,22 @@ export class Detail {
       ...this.past());
   }
 
+  // At the top of every question: its version, whether it's been verified, and by what.
+  standing() {
+    const { q, d } = this, now = (d.reviews || []).filter(r => r.version === q.v), who = [...new Set(now.map(r => r.by))];
+    return h('p', { class: `standing ${q.verification}` }, h('b', {}, label('verification', q.verification)), ` Version ${q.v}, ${d.log.at(-1)?.date || ''}. ${who.length ? `Checked by ${who.join(', ')}. ` : 'Checked by nothing yet. '}`,
+      h('button', { type: 'button', onclick: () => { const x = this.box.querySelector('.past'); x.open = true; this.box.querySelector('#past').scrollIntoView({ behavior: 'smooth' }); } }, `History (${plural(d.log.length, 'change')}, ${plural(d.reviews?.length || 0, 'check')})`));
+  }
+
   // Where the question came from, every change to it, and who has checked it.
   past() {
-    const { q, d } = this, f = d.from, verdict = { right: 'Right', wrong: 'Wrong', unclear: 'Couldn’t confirm it', bad: 'A poor question' }, saw = { footage: 'saw the footage', frames: 'saw still frames', transcript: 'read the transcript', 'text only': 'saw only the text' };
+    const { q, d } = this, f = d.from, verdict = { right: 'Right', wrong: 'Wrong', unclear: 'Couldn’t confirm it', bad: 'A poor question' }, saw = { footage: 'saw the footage', frames: 'saw still frames', transcript: 'read the transcript', 'text only': 'saw only the text', labels: 'looked at the labels, not the footage' };
     const old = (k, v) => v == null ? 'none' : typeof v === 'string' || typeof v === 'number' ? String(v) : k === 'options' ? Object.entries(v).map(([l, t]) => `${l}: ${t}`).join('; ') : null;
     const rows = [['From', f.url ? h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.name) : f.name], ['ID there', f.id], ['Question by', f.wrote], ['Answer by', f.answers], ['What we changed', f.changed], ['Writer’s check', f.checked], ['Terms', f.terms]].filter(r => r[1]);
     return [h('h2', {}, 'Where it came from'), h('dl', {}, rows.flatMap(([a, b]) => [h('dt', {}, a), h('dd', {}, b)])),
-      h('h2', {}, 'Reviews'), h('p', {}, h('b', {}, label('review', q.review)), h('small', {}, AXES.review.values[q.review][1])),
+      h('h2', { id: 'past' }, 'Verification and history'), h('p', {}, h('b', {}, label('verification', q.verification)), h('small', {}, AXES.verification.values[q.verification][1])),
       h('details', { class: 'past' }, h('summary', {}, `${d.reviews ? plural(d.reviews.length, 'review') + ' and ' : ''}${plural(d.log.length, 'change')}`), h('p', { class: 'hint' }, 'These can give away the answer.'),
-      d.reviews ? h('h3', {}, 'Reviews') : '', d.reviews ? h('ul', { class: 'log' }, [...d.reviews].reverse().map(r => h('li', {}, `${verdict[r.verdict]}${r.part ? ', for part of it' : ''}`, h('small', {}, `${r.date}, ${r.version ? `version ${r.version}` : 'an unpublished draft'}. ${r.by} (${r.kind === 'person' ? 'a person' : 'an AI model'}) ${saw[r.saw]}.`), r.note && h('p', {}, r.note)))) : '',
+      d.reviews ? h('h3', {}, 'Reviews') : '', d.reviews ? h('ul', { class: 'log' }, [...d.reviews].reverse().map(r => h('li', {}, `${verdict[r.verdict]}${r.part ? ', for part of it' : ''}`, h('small', {}, `${r.date}, ${r.version ? `version ${r.version}` : 'an unpublished draft'}. ${r.by} (${{ person: 'a person', model: 'an AI model', program: 'an automatic check' }[r.kind]}) ${saw[r.saw]}.`), r.note && h('p', {}, r.note)))) : '',
       h('h3', {}, 'Changes'), h('ul', { class: 'log' }, [...d.log].reverse().map(x => h('li', {}, `Version ${x.version}: ${x.why}`, h('small', {}, `${x.date}, ${x.change} by ${x.by}`), Object.entries(x.was || {}).map(([k, v]) => h('p', {}, old(k, v) === null ? `The ${k} changed` : `The ${k} was: ${old(k, v)}`))))))];
   }
 }

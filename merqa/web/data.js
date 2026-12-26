@@ -1,5 +1,8 @@
 // The questions, what each axis means, and small helpers everything else uses.
 export const AXES = {
+  verification: { name: 'Verification', about: 'Whether anything has checked it since it was written. Being built from labels, or checked by its writer, doesn’t count', values: {
+    passed: ['Passed by a person', 'A person checked the present version and found it right'], passed_model: ['Passed by a model', 'An AI model checked the present version and found it right. No person has'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
+    outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not verified', 'Nothing has checked it since it was written'] } },
   understanding: { name: 'Understanding', about: 'What has to be understood to answer', values: {
     still_image: ['Still image', 'One good frame is enough'], action: ['Action', 'Needs moving pictures: actions, direction, picking up or putting down'], reading: ['Reading', 'Something has to be read, such as a sign or a plate'],
     speech: ['Speech', 'What is said, or who says it'], sound: ['Other sound', 'Any sound that isn’t speech'], sound_and_picture: ['Sound and picture', 'Needs something heard and something seen'] } },
@@ -20,9 +23,6 @@ export const AXES = {
   s: { name: 'Source', about: 'The dataset it was built from', values: {} },
   made: { name: 'How it was made', about: '', values: {
     generated: ['Generated', 'By program, from a dataset’s labels'], imported: ['Imported', 'Taken ready-made from a dataset'], converted: ['Reworked', 'Adapted from an earlier question, or from a dataset’s own'], written: ['Written', 'Written for this benchmark'] } },
-  review: { name: 'Review', about: 'Whether anybody has checked it since it was written. Being built from labels, or checked by its writer, doesn’t count', values: {
-    passed: ['Passed by a person', 'A person checked the present version and found it right'], passed_model: ['Passed by a model', 'An AI model checked the present version and found it right. No person has'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
-    outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not reviewed', 'Nobody has checked it since it was written'] } },
   play: { name: 'Footage here', about: 'Whether the footage can be played on this page', values: { all: ['All of it', ''], some: ['Some of it', ''], none: ['None yet', ''] } },
 };
 export const SENSE = { still_image: 'eyes', action: 'eyes', reading: 'eyes', speech: 'ears', sound: 'ears', sound_and_picture: 'both' };

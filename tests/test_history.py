@@ -109,3 +109,29 @@ def test_review_page_decisions():
     assert review.verdict(a, {"verdict": "A"}, "B")["verdict"] == "wrong" and review.verdict(a, {"verdict": "drop"}, "B")["verdict"] == "bad"
     assert review.verdict(e, {"verdict": "right"}, None)["part"] and review.verdict({**e, "labelled": False}, {"verdict": "right"}, None)["verdict"] == "wrong"
     assert review.verdict(e, {"verdict": "add"}, None) is None
+
+
+def test_verification_is_part_of_the_taxonomy(h):
+    from merqa.taxonomy import place
+    ds = build()
+    for q in ds.questions.values():
+        q["taxonomy"] = {"needs": ["image"], "combine": False, "steps": ["find"]}
+    ds.clips["c"].update(category="cctv", dataset="d")
+    h.add_review({"question": "t-0", "version": 1, "by": "p", "kind": "program", "saw": "labels", "verdict": "right"})
+    h.add_review({"question": "t-1", "version": 1, "by": "p", "kind": "program", "saw": "labels", "verdict": "unclear", "note": "n"})
+    h.add_review({"question": "t-2", "version": 1, "by": "p", "kind": "person", "saw": "footage", "verdict": "right"})
+    h.mark(ds)
+    assert [place(ds, ds.questions[f"t-{i}"])["verification"] for i in range(3)] == ["unreviewed", "doubted", "passed"]
+
+
+def test_audit_finds_one_event_counted_twice(h):
+    from merqa import audit
+    at = lambda *x: [[{"clip": "c", "start": s, "end": e}] for s, e in x]
+    ds = build(t_0={"events": at((0, 10), (18, 30))}, t_1={"events": at((0, 10), (50, 60))})
+    for q in ds.questions.values():
+        q["type"] = "count"
+    for a in ds.answers.values():
+        a["provenance"]["label"] = "person_interacts_with_laptop"
+    assert [x[1] for x in audit.run(ds, h)] == ["t-0"]
+    ds.questions["t-0"]["rule"] = "Spells less than 5 seconds apart are one."
+    assert audit.run(ds, h) == []

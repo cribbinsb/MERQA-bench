@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import baselines, check, convert, explore, fetch, hide, history, join, pack, report, review, suspects
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, report, review, suspects
 from .data import Dataset, read_json, write_json
 from .score import compare, score_all
 from .taxonomy import AXES, PROFILES, place, supported
@@ -17,6 +17,13 @@ def load(a, answers=True, every=None):
     ds = Dataset.load(a.questions, a.sources)
     if not (a.every_copy if every is None else every):
         hide.one_each(ds)
+    history.History(Path(a.sources).parent).mark(ds)
+    if getattr(a, "verified", None):
+        ok = ("passed",) if a.verified == "person" else ("passed", "passed_model")
+        ds.questions = {i: q for i, q in ds.questions.items() if ds.verification[i] in ok}
+        ds.answers = {i: x for i, x in ds.answers.items() if i in ds.questions}
+        if not ds.questions:
+            raise SystemExit("No questions have been verified yet")
     if not answers:
         ds.answers = {}
     if not ds.questions:
@@ -88,6 +95,16 @@ def cmd_record(a):
             h.record(ds, before, a.who, a.why)
         except ValueError as x:
             raise SystemExit(f"{x}. Commit each round of changes before making the next, or give the folder with --before")
+
+
+def cmd_audit(a):
+    """Run the automatic checks and save the doubts they raise."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    new = audit.run(ds, h)
+    for name, i, note in new:
+        if not a.dry_run:
+            h.add_review({"question": i, "version": h.version(i), "by": name, "kind": "program", "saw": "labels", "verdict": "unclear", "part": True, "note": note})
+    print(f"{len(new)} new doubts" + "".join(f"\n  {n:4} {k}" for k, n in Counter(x[0] for x in new).items()))
 
 
 def cmd_reviewed(a):
@@ -313,6 +330,8 @@ def main(argv=None):
         s.add_argument("--questions", default="data/development", help="folder with one tier's questions and answers")
         s.add_argument("--sources", default="data/sources")
         s.add_argument("--every-copy", action="store_true", help="include every version of a question asked over different footage; normally only one is used")
+        if name in ("stats", "export", "score", "baselines"):
+            s.add_argument("--verified", choices=("person", "any"), help="only questions that have passed a review by a person, or by a person or a model")
         s.set_defaults(fn=fn)
         return s
     s = add("check", cmd_check, "Check a dataset for errors")
@@ -322,6 +341,8 @@ def main(argv=None):
     s = add("record", cmd_record, "Add new and changed questions to their histories. Run it after every rebuild, before committing")
     s.add_argument("--who", required=True, help="who made the change"); s.add_argument("--why", required=True, help="what changed, and why"); s.add_argument("--dry-run", action="store_true", help="only count them")
     s.add_argument("--before", help="a data folder from before the change; normally the last git commit is used")
+    s = add("audit", cmd_audit, "Run the automatic checks, and put any doubts on the questions' records")
+    s.add_argument("--dry-run", action="store_true")
     s = add("reviewed", cmd_reviewed, "Add a reviewer's verdicts to the questions' records")
     s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note'); s.add_argument("--who", required=True, help="the person or model")
     s.add_argument("--kind", choices=history.KINDS, required=True); s.add_argument("--saw", choices=history.SAW, required=True, help="what they had to go on"); s.add_argument("--date", help="when; the version of that day is the one reviewed")

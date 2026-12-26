@@ -13,6 +13,8 @@ AXES = {
     "reasoning": ("search", "detail", "combine_facts", "multi_step"),
     "haystack": ("tiny", "small", "medium", "large", "huge"),
 }
+VERIFICATION = ("passed", "passed_model", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
+AXES["verification"] = VERIFICATION
 MAX_HOURS = 400
 
 
@@ -61,6 +63,7 @@ def place(ds, question):
         "understanding": understanding(t["needs"]),
         "reasoning": reasoning(t["steps"]),
         "haystack": haystack(hours),
+        "verification": ds.verification.get(question["id"], "unreviewed"),
         "hours": hours,
         "similar_hours": similar,
         "n_devices": n,

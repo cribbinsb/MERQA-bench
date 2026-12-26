@@ -53,6 +53,8 @@ class Dataset:
     answers: dict = field(default_factory=dict)
     layouts: dict = field(default_factory=dict)  # dataset -> where its cameras are, for the few that have it
 
+    verification: dict = field(default_factory=dict)  # question id -> its status, from the reviews; see history.py
+
     @classmethod
     def load(cls, questions_dir, sources_dir, answers=True):
         """Load every clips*.json and collections*.json, and one tier's questions and answers."""

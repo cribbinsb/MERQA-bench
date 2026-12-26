@@ -3,7 +3,7 @@ import { AXES, db, h, has, hours, label, num, plural, start } from './data.js';
 import { Field, legend, table } from './field.js';
 import { Detail } from './detail.js';
 
-const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'type', 'category', 's', 'made', 'review'];
+const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'type', 'category', 's', 'made', 'verification'];
 const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, sort: 'mix', picked: {}, q: null });
 let S = CLEAR(), pool = [], list = [], field, shown = 0, detail, scrolled = 0;
 const store = (k, v) => { try { if (v === undefined) return localStorage[k]; localStorage[k] = v; } catch { return undefined; } };
@@ -46,7 +46,7 @@ function facets() {
     for (const q of pool) for (const v of a.many ? q[axis] : [q[axis]]) all[v] = (all[v] || 0) + 1;
     const values = Object.keys(a.values).filter(v => all[v]), max = Math.max(...values.map(v => all[v])), set = S.picked[axis];
     if (axis === 'play' && values.length < 2) return '';
-    return h('details', { 'data-axis': axis, open: open[axis] ?? (i < 6 || !!set?.size) }, h('summary', { title: a.about || null }, a.name, set?.size ? h('em', {}, set.size) : ''),
+    return h('details', { 'data-axis': axis, open: open[axis] ?? (i < 7 || !!set?.size) }, h('summary', { title: a.about || null }, a.name, set?.size ? h('em', {}, set.size) : ''),
       h('div', { class: 'vals' }, values.map(v => h('button', { type: 'button', 'aria-pressed': String(!!set?.has(v)), title: a.values[v][1] || null, onclick: () => toggle(axis, v), 'data-v': v },
         h('span', { class: 'name' }, a.values[v][0]), h('span', { class: 'n' }, num(n[v] || 0)), h('span', { class: 'track' }, h('i', { style: { width: 100 * all[v] / max + '%' } }), h('b', { style: { width: 100 * (n[v] || 0) / max + '%' } }))))));
   }).filter(Boolean));
@@ -72,7 +72,7 @@ const gauge = q => { const i = Object.keys(AXES.haystack.values).indexOf(q.hayst
 function card(q) {
   const img = q.still && h('img', { src: `stills/${q.still}.jpg`, alt: '', loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() });
   return h('a', { class: `card ${q.sense}`, href: address({ q: q.id }) },
-    h('div', { class: 'pic' + (q.category === 'audio_only' ? ' wave' : '') }, img, h('span', { class: 'type' }, label('type', q.type)), q.play === 'none' && h('span', { class: 'none' }, 'No footage here yet')),
+    h('div', { class: 'pic' + (q.category === 'audio_only' ? ' wave' : '') }, img, h('span', { class: 'type' }, label('type', q.type)), h('span', { class: `seal ${q.verification}` }, label('verification', q.verification)), q.play === 'none' && h('span', { class: 'none' }, 'No footage here yet')),
     h('div', { class: 'text' }, h('p', {}, q.q), h('div', { class: 'meta' }, h('span', { class: 'sense' }, label('understanding', q.understanding)), h('span', {}, label('reasoning', q.reasoning)), h('span', { class: 'src' }, label('s', q.s)), h('span', { class: 'len' }, gauge(q), hours(q.h)))));
 }
 function more() {

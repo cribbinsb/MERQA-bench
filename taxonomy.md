@@ -81,6 +81,20 @@ This is separate from the reasoning axis. "Find the man in the yellow hat" is a 
 
 **Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
 
+**Verification**
+
+Whether the question and its answer have been checked since they were written, worked out from the reviews of its present version. A change to the question or answer starts it again.
+
+| Value | Rule, first match wins |
+|---|---|
+| `doubted` | A person, model or automatic check found a problem or couldn't confirm it |
+| `passed` | A person found it right |
+| `passed_model` | An AI model found it right, and no person has checked it |
+| `outdated` | Only an earlier version was checked |
+| `unreviewed` | Nothing has checked it |
+
+`merqa score --verified person` and `--verified any` use only questions that have passed. [docs/format.md](docs/format.md) explains the reviews behind this.
+
 **Also worked out:** camera category, question type, and number of devices in scope.
 
 ## 3. Examples
@@ -124,7 +138,7 @@ For example: "MERQA 41. In-range 63, covering 65% of questions." In-range scores
 One report page per run:
 
 1. **Headline:** MERQA score, in-range score and coverage.
-2. **Profile:** one bar for each value on the four axes and each camera category, with its uncertainty and the score from guessing.
+2. **Profile:** one bar for each value on the five axes and each camera category, with its uncertainty and the score from guessing.
 3. **Heatmap: understanding by reasoning.** Shows, for example, good search on still images but poor multi-step on actions.
 4. **Heatmap: devices by understanding.**
 5. **Haystack curve:** score against hours of footage. On development, the same questions are asked at several sizes, so the curve shows the effect of size alone. Cost and time are drawn beside it.

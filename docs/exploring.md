@@ -4,7 +4,7 @@
 
 The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays there once it's on Hugging Face, so some sources only show the question for now.
 
-Each question's page also says where it came from, who has reviewed it and what has changed. The **Review** filter picks out the ones that have passed, or are in doubt.
+Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt.
 
 ## On your own machine
 

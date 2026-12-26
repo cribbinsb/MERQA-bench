@@ -105,6 +105,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     past, family = History(Path(sources).parent), defaultdict(list)
     for i in ds.questions:
         family[root(ds, i)].append(i)
+    past.mark(ds)
     rows, details, stills, used, cols = [], defaultdict(dict), {}, set(), set()
     for p in sorted(Path(questions).rglob("questions.json")):
         source = p.parent.name
@@ -117,10 +118,10 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             pick = min(clips, key=lambda c: (files[c]["local"] is None, short(i + c)))
             if files[pick]["local"]:
                 stills[pick] = files[pick]
-            rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack")},
+            rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
-                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "review": past.status(i)})
+                         "cant": a.get("value") == "cant_tell", "v": past.version(i)})
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},

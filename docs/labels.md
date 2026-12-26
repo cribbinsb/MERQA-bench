@@ -35,6 +35,7 @@ merqa history $Q reva-qa-train_008979
 merqa history $Q
 ```
 
+- `merqa audit` runs automatic checks on the labels, such as one event counted twice, and records any doubts. Run it after every rebuild.
 - Commit after each `merqa record`, because it gets the old values from the last commit.
 - A fixed question's history takes its reason from the fix.
 - `merqa review` records its verdicts itself.

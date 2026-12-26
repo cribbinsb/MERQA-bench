@@ -114,7 +114,7 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
         more += [(f"Find-all lists ({rk['n']} questions): average precision", rk["ap"]), ("… events found in the first 5 ranges", rk["found5"]), ("… in the first 12", rk["found12"]),
                  ("… in the first 50", rk["found50"]), ("… lists that find at least half the events", rk["reached_half"])]
     axes = {"category": "Camera category", "understanding": "Understanding", "reasoning": "Reasoning", "devices": "Devices",
-            "haystack": "Haystack size", "type": "Question type"}
+            "haystack": "Haystack size", "verification": "Verification of the answers", "type": "Question type"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
     limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on", "camera_layout")}

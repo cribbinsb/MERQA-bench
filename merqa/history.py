@@ -6,7 +6,7 @@ data/history/<source>.jsonl has a line for every change to a question or its ans
 
 data/reviews/<source>.jsonl has a line for every time somebody checked a question after it was written, and is only ever added to:
     {"question": "...", "version": 1, "date": "...", "by": "...", "kind": "person", "saw": "footage", "verdict": "right", "note": "..."}
-    kind is person or model. verdict is right, wrong, unclear, or bad (a poor question, whatever the answer).
+    kind is person, model or program. A program can raise a doubt but not pass a question. verdict is right, wrong, unclear, or bad (a poor question, whatever the answer).
     "part": true means that only some of it was checked, so "right" isn't enough to pass. Version 0 is a draft from before the first published version.
 
 data/origins.json says where each group of questions came from, who wrote them and what we changed. An answer's provenance.origin names its entry.
@@ -23,9 +23,8 @@ from .fixes import Fixes
 
 ASKED = ("type", "category", "question", "rule", "options", "scope", "use", "now", "time_limit", "merge_gap", "taxonomy")
 ANSWER = ("value", "events", "ignore", "evidence")
-CHANGES, VERDICTS, KINDS = ("added", "changed", "retired", "restored"), ("right", "wrong", "unclear", "bad"), ("person", "model")
-SAW = ("footage", "frames", "transcript", "text only")
-STATUS = ("unreviewed", "outdated", "doubted", "passed_model", "passed")
+CHANGES, VERDICTS, KINDS = ("added", "changed", "retired", "restored"), ("right", "wrong", "unclear", "bad"), ("person", "model", "program")
+SAW = ("footage", "frames", "transcript", "text only", "labels")
 ORIGIN = ("name", "wrote", "answers", "changed", "terms")
 
 
@@ -88,8 +87,13 @@ class History:
         newest = [r for v in said.values() for r in v]
         if any(r["verdict"] != "right" for r in newest):
             return "doubted"
-        whole = {r["kind"] for r in newest if not r.get("part")}
+        whole = {r["kind"] for r in newest if not r.get("part")} - {"program"}
         return "passed" if "person" in whole else "passed_model" if whole else "outdated" if any(r["version"] < now for r in rows) else "unreviewed"
+
+    def mark(self, ds):
+        """Put every question's status where the taxonomy finds it."""
+        ds.verification = {i: self.status(i) for i in ds.questions}
+        return ds
 
     def rebuild(self, ds, qid, version):
         """The content of an earlier version, worked back from the present one."""

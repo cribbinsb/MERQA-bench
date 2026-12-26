@@ -115,6 +115,7 @@ A review is a check made after a question was written, by somebody looking for m
 ```
 
 - **`verdict`** is `right`, `wrong`, `unclear`, or `bad` for a poor question, whatever its answer. All but `right` need a note.
+- **`kind`** is `person`, `model` or `program`. A program can raise a doubt, but it can't pass a question.
 - **`part`** marks a review of only some of the answer, such as one moment of several. It can raise a doubt, but it can't pass a question.
 - **`version`** is what the reviewer saw. 0 is an unpublished draft.
 
