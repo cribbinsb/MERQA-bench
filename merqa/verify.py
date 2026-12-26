@@ -24,6 +24,7 @@ NOT_YET = {"agh", "chad", "chicago", "police", "wildtrack"}  # distressing, or t
 LAYOUT = ("-layout",)  # these need the map of the cameras
 UNFAIR = {"egolife": "needs people's names, but faces are blurred", "cuts": "a copy of another question", "haystack": "a copy of another question"}
 PLACES = [{"kabr", "okutama", "reva"}, {"l2d", "pie"}, {"hdepic", "holoassist", "multisensor_home", "egolife", "starss23", "notsofar"}, {"meva", "meva_uav", "roundabout", "toulouse"}, {"l2d", "pie", "roundabout", "toulouse"}]  # sources whose footage could suit each other's questions
+FEW = 30  # make at least this many traps for each group, so that one or two unlucky misses don't sink it
 GATE, ENOUGH, AGREE = 0.9, 10, 2  # share of traps to get right, out of at least this many; runs that must agree
 WHERE = Path(__file__).parent
 
@@ -129,7 +130,7 @@ def cut(src, start, length, out):
     """A small H.264 clip, and a sheet of stills with their times for a checker that can't play video."""
     pic, snd, base = src
     at = ["-ss", f"{base + start:.3f}", "-t", f"{length:.3f}"]
-    run = lambda *x: subprocess.run(["ffmpeg", "-v", "error", "-y", "-threads", "2", *x], check=True)
+    run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
     if pic:
         run(*at, "-i", str(pic), *([*at, "-i", str(snd)] if snd else []), "-map", "0:v:0", "-map", "1:a:0" if snd else "0:a:0?", "-vf", "scale=w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2,fps=min(source_fps\\,30)",
             "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
@@ -155,10 +156,9 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     ids, again = ids and set(ids), again or bool(ids)
     if ids and ids - set(ds.questions):
         raise SystemExit(f"no such questions: {sorted(ids - set(ds.questions))[:5]}")
-    for i, q in ds.questions.items():
-        if ids and i not in ids:
-            continue
-        a = ds.answers[i]
+    def look(i, again):
+        """(why it can't be checked or None, kind, clips to show)"""
+        q, a = ds.questions[i], ds.answers[i]
         source = {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}
         kind = "spot" if spot_ok(q, a) else "answer" if answer_ok(q, a) else None
         why = (UNFAIR.get(a["provenance"]["source"]) or "not checkable this way" if not kind or a["provenance"]["source"] in UNFAIR or a["provenance"].get("origin", "").endswith(LAYOUT) else "footage we don't send out" if source & NOT_YET else "already checked" if not again and history.status(i) in ("passed", "passed_model", "doubted")
@@ -169,10 +169,16 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             why = "moments too long"
         if not why and any(not find(ds.clips[c], media, originals) for c, _, _ in cuts):
             why = "footage not here"
+        return why, kind, cuts
+
+    for i in ds.questions:
+        if ids and i not in ids:
+            continue
+        why, kind, cuts = look(i, again)
         if why:
             skipped[why] += 1
             continue
-        picked.append((i, kind, cuts, a["provenance"]["source"]))
+        picked.append((i, kind, cuts, ds.answers[i]["provenance"]["source"]))
     rng.shuffle(picked)
     if limit:  # an even spread over the sources
         seen = Counter()
@@ -197,9 +203,20 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         todo.append({"question": i, "kind": kind, "trap": False, "cuts": four, "target": four.index(target)})
     same = Counter(map(plain, ds.questions.values()))
     sense = lambda x: heard(ds.questions[x["question"]])
+    spare = []  # when only a few questions are checked, traps are made from others as well
+    if len(todo) < 300:
+        known = {x["question"] for x in todo}
+        for i in rng.sample(sorted(ds.questions), len(ds.questions)):
+            c = Counter((x["kind"], sense(x)) for x in spare)
+            if i in known or not (kind := "spot" if spot_ok(ds.questions[i], ds.answers[i]) else "answer" if answer_ok(ds.questions[i], ds.answers[i]) else None) or c[kind, heard(ds.questions[i])] >= 40:
+                continue
+            why, kind, cuts = look(i, True)
+            if not why:
+                spare.append({"question": i, "kind": kind, "trap": False, "cuts": cuts, "target": 0})
     for kind, group in sorted({(x["kind"], sense(x)) for x in todo}):  # each is judged by its own traps, so each needs enough
         real = [x for x in todo if (x["kind"], sense(x)) == (kind, group) and not x["trap"]]
-        want = max(ENOUGH + 2, -int(-TRAPS * len(real)))
+        want = max(FEW, -int(-TRAPS * len(real)))
+        real += [x for x in spare if (x["kind"], sense(x)) == (kind, group)][:max(0, want - len(real))]
         made = lambda: sum(x["trap"] and (x["kind"], sense(x)) == (kind, group) for x in todo)
         for n, x in enumerate(rng.sample(real, len(real)) * want):
             if made() >= want:
@@ -212,7 +229,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
                     todo.append({"question": x["question"], "kind": kind, "trap": True, "n": n, "cuts": four})
             else:
                 source = lambda y: ds.answers[y["question"]]["provenance"]["source"]
-                every = [y for y in todo if y["kind"] == kind and not y["trap"]]
+                every = [y for y in todo + spare if y["kind"] == kind and not y["trap"]]
                 # The right clips for one question can also fit another, so a trap mustn't show anything with the same label, or come from the same footage.
                 wrong = {(v["clip"], v["start"], v["end"]) for b in ds.answers.values() if b["provenance"].get("label") == ds.answers[x["question"]]["provenance"].get("label") is not None for ev in b["events"] for v in ev}
                 clean = lambda y: len(y["cuts"]) <= len(x["cuts"]) and not any(c == d and s < f and e > g for c, s, e in y["cuts"] for d, g, f in wrong)

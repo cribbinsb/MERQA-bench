@@ -325,6 +325,7 @@ def main():
         written.add(extra, d)
         for r in extra.rejected:
             print("  rejected", *r)
+    b.ds.collections.update(b.collections)  # corrected questions are checked against these
     save(b.ds, "meva", a.out, fixes)
     used = {e["collection"] for q in b.ds.questions.values() for e in q["scope"] if "collection" in e}
     out = Path(a.out)

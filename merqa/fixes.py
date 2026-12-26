@@ -129,6 +129,8 @@ class Fixes:
                 q2.update(f.get("fields", {}))
                 a2.update(f.get("answer", {}))
                 a2["provenance"]["fixed"] = f["who"]
+                if q2.get("options") != q.get("options"):
+                    a2["provenance"]["drawn"] = q["options"]  # the next build needs what the importer drew, not the correction
                 bad = check_dataset(Dataset(ds.clips, ds.collections, {qid: q2}, {qid: a2}))
                 why = next((f"after the fix: {m}" for i, m in bad if i == qid), None)
             if why:

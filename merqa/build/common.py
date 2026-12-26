@@ -39,7 +39,11 @@ def existing(out, source):
 def last_options(out, source):
     """The last build's options, by question. Wrong answers are drawn to balance the whole set, so drawing them again would change them."""
     f = Path(out, f"candidates/{source}/questions.json")
-    return {q["id"]: q["options"] for q in read_json(f) if "options" in q} if f.exists() else {}
+    if not f.exists():
+        return {}
+    g = f.with_name("answers.json")
+    drawn = {a["id"]: a["provenance"].get("drawn") for a in read_json(g)} if g.exists() else {}
+    return {q["id"]: drawn.get(q["id"]) or q["options"] for q in read_json(f) if "options" in q}
 
 
 def save(ds, source, out, fixes):
@@ -131,7 +135,7 @@ class Out:
     def add(self, q, a):
         q["id"] = a["id"] = f"{self.source}-{q['id']}"
         a.setdefault("checking", "extended")
-        a.setdefault("provenance", {}).update(source=self.source)
+        a["provenance"] = {**a.get("provenance", {}), "source": self.source}  # its own copy, as importers share one between questions
         a.setdefault("group", self.ds.clips[self.ds.scope(q)[0][0]]["group"])
         if self.source in INTO_SOURCES and re.search(r"\b\d{1,2}:\d\d\b", " ".join([q["question"], *(q.get("options") or {}).values()])) and INTO not in (q.get("rule") or ""):
             q["rule"] = f"{q.get('rule') or ''} {INTO}".strip()
