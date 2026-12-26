@@ -74,7 +74,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 
 - **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Almost none have been reviewed.** Only a handful have been checked by anyone since they were written, and none has passed yet. `merqa history --questions data/candidates` gives the latest count.
+- **Most haven't been checked.** Leaving out copies, 1,121 of 5,899 questions have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. Another 301 have an open problem, and most of the rest are counts, orders, lists and "can't tell" questions, which that check doesn't cover. `merqa history --questions data/candidates` gives the current numbers.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
 - **All the answers here are public.** Use this version for development, not for ranking systems.
