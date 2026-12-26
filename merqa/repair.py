@@ -14,7 +14,7 @@ from . import fixes
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
-from .verify import NOT_YET, WHERE, clock, cut, cut_for, find, self_passed, self_test
+from .verify import NOT_YET, WHERE, clock, cut, cut_for, find, self_passed, self_test, whole
 
 AROUND, TOTAL = 20, 300
 METHOD = "Shown a question, its answer, the reported problem and the footage around it, it repairs the question with the smallest change it can."
@@ -96,6 +96,9 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         write_json(out / b / "packets.json", ps)
     with ThreadPoolExecutor(jobs) as pool:
         list(pool.map(lambda w: cut(*w), work))
+        bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0], w[2]), work)) if why]
+    if bad:
+        raise SystemExit(f"bad clips: {'; '.join(bad[:5])}")
     (out / "replies").mkdir(parents=True, exist_ok=True)
     self_test(out / "self-test")
     shutil.copy(WHERE.parent / "docs/repairing.md", out / "PLAN.md")

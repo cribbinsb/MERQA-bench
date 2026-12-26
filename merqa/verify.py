@@ -114,7 +114,7 @@ def decoys(ds, q, a, target, n, rng):
 
 
 def find(c, media, originals):
-    """(picture or None, sound or None, where the clip starts in each) from the footage on this machine."""
+    """(picture or None, sound or None, where the clip starts in the picture, and in the sound, whether it has sound) from the footage on this machine."""
     def there(f):
         for r in (media, originals):
             if r and f:
@@ -123,21 +123,36 @@ def find(c, media, originals):
                         return p
     v, a = c.get("video"), c.get("audio")
     pic, snd = there(v and v["file"]), there(a and a["file"])
-    return None if (v and not pic) or (a and not snd) else (pic, snd, c["part"]["start"])
+    # Sound in its own file isn't packed, so it can start somewhere else.
+    return None if (v and not pic) or (a and not snd) else (pic, snd, c["part"]["start"], c.get("audio_start", c["part"]["start"]), bool(c.get("has_audio")))
 
 
 def cut(src, start, length, out):
     """A small H.264 clip, and a sheet of stills with their times for a checker that can't play video."""
-    pic, snd, base = src
-    at = ["-ss", f"{base + start:.3f}", "-t", f"{length:.3f}"]
+    pic, snd, base, sbase, sound = src
+    at, sat = (["-ss", f"{b + start:.3f}", "-t", f"{length:.3f}"] for b in (base, sbase))
     run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
     if pic:
-        run(*at, "-i", str(pic), *([*at, "-i", str(snd)] if snd else []), "-map", "0:v:0", "-map", "1:a:0" if snd else "0:a:0?", "-vf", "scale=w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2,fps=min(source_fps\\,30)",
+        # Footage without sound gets a silent track, because some models refuse a clip that has none.
+        run(*at, "-i", str(pic), *([*sat, "-i", str(snd)] if snd else [] if sound else ["-f", "lavfi", "-t", f"{length:.3f}", "-i", "anullsrc=r=24000:cl=stereo"]), "-map", "0:v:0", "-map", "0:a:0" if sound and not snd else "1:a:0", "-vf", "scale=w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2,fps=min(source_fps\\,30)",
             "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
         n = min(24, max(4, int(length * 2)))
         run("-i", f"{out}.mp4", "-vf", f"fps={n / length:.5f},scale=640:-2,drawtext=text='%{{pts\\:hms}}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.7,tile=4x{-(-n // 4)}", "-frames:v", "1", "-q:v", "4", f"{out}.jpg")
     else:
-        run(*at, "-i", str(snd), "-map", "0:a:0", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", f"{out}.m4a")
+        run(*sat, "-i", str(snd), "-map", "0:a:0", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", f"{out}.m4a")
+
+
+def whole(out, src, length):
+    """What's wrong with a clip that was cut, or None. A clip that lost its picture or sound would make the check worthless."""
+    f = next((x for e in (".mp4", ".m4a") if (x := Path(f"{out}{e}")).exists()), None)
+    if not f:
+        return "it wasn't made"
+    got = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration,nb_frames", "-of", "json", str(f)], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout or "{}").get("streams", [])
+    long = {x["codec_type"]: float(x.get("duration") or 0) for x in got if int(x.get("nb_frames") or 0) > 1}
+    for kind, need in (("video", src[0]), ("audio", True)):
+        if need and long.get(kind, 0) < 0.7 * length - 0.5:
+            return f"{kind} lasts {long.get(kind, 0):.1f} s of {length:.1f}"
+    return None
 
 
 def clock(t):
@@ -283,6 +298,9 @@ def cut_batches(ds, out, key, media, originals, jobs=4):
             (out / b).mkdir(exist_ok=True)
             work = [(find(ds.clips[c], media, originals), s, e - s, out / b / n) for p in ps for n, (c, s, e) in zip(p["clips"], k["packets"][p["packet"]]["cuts"])]
             list(pool.map(lambda w: cut(*w), work))
+            bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0], w[2]), work)) if why]
+            if bad:
+                raise ValueError(f"{b} has bad clips: {'; '.join(bad[:5])}")
             write_json(out / b / "packets.json", ps)
 
 

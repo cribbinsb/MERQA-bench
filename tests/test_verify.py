@@ -1,3 +1,4 @@
+import subprocess
 import json
 
 import pytest
@@ -20,6 +21,8 @@ def made(tmp_path, monkeypatch):
     monkeypatch.setattr(verify, "ENOUGH", 1)
     for m in (verify, repair):
         monkeypatch.setattr(m, "cut", lambda src, start, length, out: None)
+    for m in (verify, repair):
+        monkeypatch.setattr(m, "whole", lambda out, src, length: None)
     media, ds = tmp_path / "media", dataset()
     media.mkdir()
     for i in range(24):
@@ -134,3 +137,30 @@ def test_general_questions_get_traps_from_elsewhere():
     assert plain({"question": "What passes camera 4 at 9:49?"}) == plain({"question": "What passes camera 12 at 0:52?"})
     assert elsewhere("kabr", "l2d") and elsewhere("l2d", "hdepic")
     assert not elsewhere("l2d", "pie") and not elsewhere("roundabout", "l2d") and not elsewhere("kabr", "minerva") and not elsewhere("minerva", "kabr")
+
+
+def test_clips_keep_their_picture_and_sound(tmp_path):
+    """The sound can be in a file of its own that starts at another time, and a clip that lost it is refused."""
+    run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *map(str, x)], check=True)
+    run("-f", "lavfi", "-i", "testsrc=s=160x120:r=10:d=30", tmp_path / "long.mp4")
+    run("-f", "lavfi", "-i", "sine=d=10", tmp_path / "short.wav")
+    src = (tmp_path / "long.mp4", tmp_path / "short.wav", 20, 0, True)
+    verify.cut(src, 2, 4, tmp_path / "a")
+    assert verify.whole(tmp_path / "a", src, 4) is None
+    wrong = (tmp_path / "long.mp4", tmp_path / "short.wav", 20, 20, True)
+    try:
+        verify.cut(wrong, 2, 4, tmp_path / "b")
+    except subprocess.CalledProcessError:
+        return
+    assert "audio" in verify.whole(tmp_path / "b", wrong, 4)
+
+
+def test_voided_verdicts_do_not_count(made):
+    tmp, ds, h = made
+    runs = [reply(tmp, "run1"), reply(tmp, "run2")]
+    verify.grade(ds, h, tmp / "key.json", runs, ["model one", "model two"], "agent 1")
+    i = next(i for i in ds.questions if h.status(i) == "passed_model")
+    r = h.reviews[i][0]
+    h.void(r["run"], [r["packet"]], "The clip had no sound")
+    assert h.status(i) == "unreviewed" and len(h.reviews[i]) == 2
+    assert type(h)(h.data).status(i) == "unreviewed"

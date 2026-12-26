@@ -141,8 +141,16 @@ class History:
         for f in sorted(self.data.glob("issues/*.jsonl")):
             for x in read_json(f):
                 self.raised[x["question"]].append(self.named(x))
+        # Verdicts that turned out to rest on a faulty check. They stay on record, but count for nothing.
+        f = self.data / "voided.jsonl"
+        self.voided = {(x["run"], p): x["why"] for x in (read_json(f) if f.exists() else []) for p in x["packets"]}
         f = self.data / "origins.json"
         self.origins = read_json(f) if f.exists() else {}
+
+    def void(self, run, packets, why):
+        """Stop some of a run's verdicts from counting, because the check itself was faulty."""
+        append(self.data / "voided.jsonl", [{"run": run, "packets": sorted(packets), "why": why, "date": date.today().isoformat()}])
+        self.voided |= {(run, p): why for p in packets}
 
     def named(self, x):
         """A line with its verifier's name, kind and what it saw filled in. Files keep only the verifier's id."""
@@ -189,7 +197,7 @@ class History:
         """The reviews of the present version that still count. A checker's verdict on the whole question replaces what they said before it, and a person who finds it right overrules the models before them."""
         now, said = self.version(qid), {}
         for r in self.reviews.get(qid, []):
-            if r["version"] != now:
+            if r["version"] != now or (r.get("run"), r.get("packet")) in self.voided:
                 continue
             me = r["by"] if r["kind"] == "person" else (r["verifier"], r.get("run"))
             if r["kind"] == "person" and r["verdict"] == "right" and not r.get("part"):
@@ -369,7 +377,7 @@ class History:
         return out
 
 
-GROWS = ("history", "records", "reviews", "issues", "verifiers.jsonl", "prompts", "runs")
+GROWS = ("history", "records", "reviews", "issues", "voided.jsonl", "verifiers.jsonl", "prompts", "runs")
 
 
 def shrunk(data):

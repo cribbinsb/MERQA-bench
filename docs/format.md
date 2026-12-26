@@ -125,6 +125,7 @@ A review is a check made after a question was written, by somebody looking for m
   - `differs`: a blind check disagreed, which raises an issue for somebody to settle
   - `undecided`: a blind check couldn't say, which counts neither way
 - **`verifier`** says who or what did the check, by its id in the list below.
+- **`voided.jsonl`** lists verdicts that no longer count because the check itself was faulty, and why. They stay in `reviews`.
 - **`run`** is the sitting it was part of, for a model. `runs/<run>.json` has everything the model was shown and said, and how it did on the traps.
 - **`part`** marks a review of only some of the answer, such as one moment of several. It can raise a doubt, but it can't pass a question.
 - **`version`** is what the reviewer saw. 0 is an unpublished draft.
