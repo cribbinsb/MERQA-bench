@@ -315,6 +315,13 @@ def test_explorer_warns_before_distressing_footage(tmp_path):
     assert len(police) < len(clips) and not any("warn" in c for i, c in clips.items() if i not in police)
 
 
+def test_explorer_says_where_to_get_footage():
+    c = lambda d, **v: explore.publisher({"dataset": d, "camera": "camera 2", "part": {"start": 0, "end": 9}, "video": v}, {"meva": {"url": "https://m.example"}})
+    assert c("meva", file="MEVA/a/b.mp4", url="https://m.example/x.tar", member="./a/b.mp4") == {"set": "MEVA", "home": "https://m.example", "file": "a/b.mp4", "get": "https://m.example/x.tar", "inside": True}
+    assert c("chad", file="CHAD/v/1.mp4", url=None, page="https://c.example") == {"set": "CHAD", "home": "https://c.example", "file": "v/1.mp4"}
+    assert "camera 2" in c("wildtrack", file="WILDTRACK/ours.mp4")["file"] and "file" not in c("egolife", file="egolife/ours.mp4", packed=True)
+
+
 def test_explorer_keeps_private_things_private(tmp_path):
     saved(tmp_path)
     with pytest.raises(SystemExit):  # not a folder of public questions

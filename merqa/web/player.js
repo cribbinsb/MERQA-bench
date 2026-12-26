@@ -52,9 +52,15 @@ export class Player {
     this.seek(t); if (play) this.start();
   }
 
+  // Which dataset and file a clip is, so that people can get it themselves.
+  source(s) {
+    const link = (href, text) => href ? h('a', { href, target: '_blank', rel: 'noopener' }, text) : text;
+    return h('dl', {}, [['Dataset', s.set && link(s.home, s.set)], ['File', s.file && (s.from ? `${s.file}, from ${clock(s.from)}` : s.file)], ['Download', s.get && link(s.get, s.inside ? 'The archive it’s in' : 'This file')], ['Original', s.page && link(s.page, 'Where the video was first published')]].filter(r => r[1]).flatMap(([a, b]) => [h('dt', {}, a), h('dd', {}, b)]));
+  }
+
   screen(v, i, still) {
     const c = v.clip, name = h('span', { class: 'cam' }, c.cam ? String(c.cam) : 'Camera ' + (i + 1));
-    if (!c.k) return h('div', { class: 'screen off' }, h('div', { class: 'note' }, h('b', {}, db.index.public ? 'This footage isn’t shown here' : 'This footage can’t be played yet'), h('p', {}, db.index.public ? 'You can get it from its publisher.' : 'It’s still waiting to be converted to AV1.'), c.page && h('a', { href: c.page, target: '_blank', rel: 'noopener' }, 'Go to the publisher')));
+    if (!c.k) return h('div', { class: 'screen off' }, h('div', { class: 'note' }, h('b', {}, db.index.public ? 'This footage isn’t shown here' : 'This footage can’t be played yet'), !db.index.public && h('p', {}, 'It’s still waiting to be converted to AV1.'), this.source(c.src || {})));
     if (c.warn && !agreed.has(c.warn)) return h('div', { class: 'screen off' }, h('div', { class: 'note warn' }, h('b', {}, 'This footage may be distressing'), h('p', {}, c.warn), h('button', { type: 'button', onclick: () => { agreed.add(c.warn); this.again(); } }, 'Show the footage')));
     if (c.k === 'y') {
       const f = h('iframe', { allow: 'autoplay; fullscreen; encrypted-media', allowfullscreen: true, title: 'YouTube video' }); v.frame = f;

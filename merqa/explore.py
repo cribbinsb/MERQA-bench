@@ -31,6 +31,7 @@ WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
 WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
 YOUTUBE = {"minerva", "police"}  # on a public site, played by YouTube itself
+OUR_FILE_NAMES = {"wildtrack": "The video of {camera}. We use two minutes of it"}  # our copies don't have the publisher's names
 NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
 KINDS = {".js": "text/javascript", ".css": "text/css", ".html": "text/html; charset=utf-8", ".json": "application/json", ".jpg": "image/jpeg", ".woff2": "font/woff2", ".mp4": "video/mp4", ".wav": "audio/wav", ".svg": "image/svg+xml"}
 
@@ -46,6 +47,18 @@ def root(ds, i):
         if not up or up == i:
             return i
         i = up
+
+
+def publisher(c, origins):
+    """Where to get a clip that isn't shown: its dataset, the file's name there, and links to both, as far as they're known."""
+    v, d = c.get("video") or c["audio"], c["dataset"]
+    page, url, home = v.get("page"), v.get("url"), (origins.get({"egolife": "egolifeqa"}.get(d, d)) or {}).get("url")
+    home = home or (page if page and "watch?v=" not in page else None)
+    out = {"set": "BWC-VideoText-359" if d == "chicago" else NAMES.get(d, d), "home": home, "file": None if v.get("packed") else (v.get("member") or v["file"].split("/", 1)[-1]).removeprefix("./"),
+           "get": url, "from": c["part"]["start"] if not v.get("packed") else None, "inside": bool(v.get("member")), "page": page if page != home else None}
+    if d in OUR_FILE_NAMES:
+        out["file"] = OUR_FILE_NAMES[d].format(camera=c.get("camera"))
+    return {k: x for k, x in out.items() if x}
 
 
 def where(ds, media, originals, public):
@@ -121,7 +134,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
         v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
-             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "warn": WARN.get(x["dataset"])}
+             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "src": None if f["kind"] else publisher(x, past.origins), "warn": WARN.get(x["dataset"])}
         clips[c] = {k: y for k, y in v.items() if y}
     out = Path(out)
     (out / "data").mkdir(parents=True, exist_ok=True)
