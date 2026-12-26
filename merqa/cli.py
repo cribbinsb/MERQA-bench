@@ -51,7 +51,7 @@ def cmd_check(a):
     for x in todo[:50]:
         print(f"{x['id']}: {x['problem']}")
     h = history.History(Path(a.sources).parent)
-    lost = h.problems(ds) if h.log else []
+    lost = (h.problems(ds) if h.log else []) + [(f, "has lost or changed something since the last commit, but it should only grow") for f in history.shrunk(h.data)]
     for i, m in lost[:50]:
         print(f"{i}: {m}")
     print(f"{len(ds.questions)} questions, {len(bad)} problems, {len(todo)} fixes that need another look, {len(lost)} problems with histories. Labels version {ds.labels()}")
@@ -70,6 +70,11 @@ def cmd_history(a):
     i = hide.Codes(ds).back.get(a.id, a.id)
     if i not in h.log:
         raise SystemExit(f"No question called {a.id}")
+    if a.version:
+        if (i, a.version) not in h.records:
+            raise SystemExit(f"{i} has no version {a.version}")
+        print(json.dumps(h.at(i, a.version), indent=1, ensure_ascii=False))
+        return
     if i in ds.questions:
         print(f"{i}, version {h.version(i)}, {h.status(i)}" + "".join(f"\n  {c['verdict']}: version {c['version']}, by {c['by']} ({c['kind']}){' for part of it' if c['part'] else ''}" for c in h.verified(i)["checks"]) + f"\n{ds.questions[i]['question']}\n")
         for k, v in h.origin(ds.answers[i]).items():
@@ -90,13 +95,7 @@ def cmd_record(a):
     c = Counter(x[1] for x in todo)
     print(", ".join(f"{n} {k}" for k, n in c.items()) or "Nothing has changed")
     if not a.dry_run and todo:
-        before = Dataset()
-        if set(c) - {"added"}:
-            before = Dataset.load(Path(a.before, "candidates"), Path(a.before, "sources")) if a.before else h.previous(a.questions, a.sources)
-        try:
-            h.record(ds, before, a.who, a.why)
-        except ValueError as x:
-            raise SystemExit(f"{x}. Commit each round of changes before making the next, or give the folder with --before")
+        h.record(ds, a.who, a.why)
 
 
 def cmd_audit(a):
@@ -423,10 +422,9 @@ def main(argv=None):
     s = add("check", cmd_check, "Check a dataset for errors")
     s.add_argument("--tier", choices=("development", "heldout", "lockbox"), default="development")
     s = add("history", cmd_history, "Show a question's origin, versions and reviews, or count them all")
-    s.add_argument("id", nargs="?")
+    s.add_argument("id", nargs="?"); s.add_argument("--version", type=int, help="print this version in full")
     s = add("record", cmd_record, "Add new and changed questions to their histories. Run it after every rebuild, before committing")
     s.add_argument("--who", required=True, help="who made the change"); s.add_argument("--why", required=True, help="what changed, and why"); s.add_argument("--dry-run", action="store_true", help="only count them")
-    s.add_argument("--before", help="a data folder from before the change; normally the last git commit is used")
     s = add("audit", cmd_audit, "Run the automatic checks, and log what they find as issues")
     s.add_argument("--dry-run", action="store_true")
     s = add("verifier", cmd_verifier, "List what checks questions, or add to the list: a person, or an AI model with its prompt")

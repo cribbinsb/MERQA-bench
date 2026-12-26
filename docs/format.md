@@ -11,6 +11,7 @@ data/
   candidates/<source>/attention.json   fixes that no longer fit and need another look
   written/<source>.json                questions written by hand, before import
   fixes/<source>.jsonl                 corrections, applied on every rebuild
+  records/<source>.jsonl               every version of every question and answer, in full
   history/<source>.jsonl               every change to every question
   reviews/<source>.jsonl               who has checked which question, and what they found
   verifiers.jsonl                      who and what checks questions: people, AI models with their prompts, and programs
@@ -140,6 +141,15 @@ A question's status is worked out from its open issues and the reviews of its pr
 | `flagged` | It has an open issue |
 | `outdated` | Only earlier versions were reviewed |
 | `unreviewed` | Nobody has checked it |
+
+## Nothing is overwritten
+
+**A version of a question never changes.** `records/<source>.jsonl` holds each one in full with its answer, and a correction adds a new version beside the old one. Retired questions stay too. `merqa history ID --version 1` prints any version.
+
+- `candidates/` holds only the newest version of each question, in the form the tools read. It's made from the importers and fixes.
+- `records`, `history`, `reviews`, `issues`, `verifiers.jsonl`, `prompts` and `runs` only grow. `merqa check` fails if any of them has lost or changed something since the last commit, or if a version doesn't match its fingerprint.
+- A question that searches a named collection has a fingerprint of what was in it, in `footage`. `records/footage.jsonl` lists the contents.
+- Reviews and issues name a question and a version, so it's always clear what was checked.
 
 ## Verifiers
 

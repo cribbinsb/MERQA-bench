@@ -26,7 +26,7 @@ def made(tmp_path, monkeypatch):
         (media / f"{i}.mp4").touch()
     write_json(tmp_path / "data/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
     h = History(tmp_path / "data")
-    h.record(ds, Dataset(), "me", "first")
+    h.record(ds, "me", "first")
     verify.prepare(ds, h, tmp_path / "out", tmp_path / "key.json", media, None)
     return tmp_path, ds, h
 
@@ -109,11 +109,11 @@ def test_a_repair_makes_a_new_version_that_must_be_checked_again(made):
     assert repair.finish(ds, h, tmp / "fix.json", folder, "m") == {"fix": 1, "fine": 1} and h.status("t-2") == "flagged" and not (h.data / "fixes").exists()
     repair.finish(ds, h, tmp / "fix.json", folder, "m", "agent 1", apply=True)
     assert h.status("t-2") == "doubted" and h.status("t-4") == "unreviewed"
-    new, old = dataset(), dataset()
+    new = dataset()
     from merqa.fixes import Fixes
     assert Fixes(h.data, "t").apply(new) == [] and new.answers["t-2"]["value"] == "B"
     assert new.answers["t-2"]["events"][0][0] == {"clip": "c2", "start": 41, "end": 45}
-    h.record(new, old, "rebuild", "fixes")
+    h.record(new, "rebuild", "fixes")
     assert h.version("t-2") == 2 and h.status("t-2") == "outdated" and h.log["t-2"][-1]["why"] == "it starts later" and History(h.data).problems(new) == []
 
 

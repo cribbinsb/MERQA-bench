@@ -1,4 +1,9 @@
-"""Each question's version, changelog, origin and reviews.
+"""Each question's versions, changelog, origin and reviews. Everything here only grows: nothing is changed or deleted, and merqa check fails if it is.
+
+data/records/<source>.jsonl holds every version of every question in full, with its answer. A version is never edited. A correction adds a new one:
+    {"question": "...", "version": 1, "content": "<fingerprint>", "record": {"question": "...", "options": {...}, "value": "A", ...}}
+    Where a question searches a named collection, "footage" is the fingerprint of what was in it, listed in data/records/footage.jsonl.
+    The files in data/candidates are only the newest version of each, in the form the tools read.
 
 data/history/<source>.jsonl has a line for every change to a question or its answer, and is only ever added to:
     {"question": "...", "version": 2, "date": "2026-12-25", "change": "changed", "by": "...", "why": "...", "content": "<fingerprint>", "was": {"value": "A"}}
@@ -26,7 +31,6 @@ data/origins.json says where each group of questions came from, who wrote them a
 import json
 import re
 import subprocess
-import tempfile
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -118,6 +122,12 @@ class History:
 
     def __init__(self, data):
         self.data, self.log, self.reviews, self.raised, self.source = Path(data), defaultdict(list), defaultdict(list), defaultdict(list), {}
+        self.records, self.footage = {}, {}
+        for f in sorted(self.data.glob("records/*.jsonl")):
+            if f.stem == "footage":
+                self.footage = {x["footage"]: x["scope"] for x in read_json(f)}
+            else:
+                self.records |= {(x["question"], x["version"]): x for x in read_json(f)}
         for f in sorted(self.data.glob("history/*.jsonl")):
             for x in read_json(f):
                 self.log[x["question"]].append(x)
@@ -245,15 +255,9 @@ class History:
         ds.verification = {i: self.verified(i) for i in ds.questions}
         return ds
 
-    def rebuild(self, ds, qid, version):
-        """The content of an earlier version, worked back from the present one."""
-        now = content(ds, ds.questions[qid], ds.answers[qid])
-        for x in reversed(self.log[qid]):
-            if x["version"] <= version:
-                break
-            for k, v in x.get("was", {}).items():
-                now.pop(k, None) if v is None else now.update({k: v})
-        return now
+    def at(self, qid, version):
+        """A version of a question, in full."""
+        return self.records[qid, version]["record"]
 
     def pending(self, ds):
         """What has changed since the history was last written, as (question, change, content, version)."""
@@ -269,19 +273,9 @@ class History:
                 out.append((i, "changed", now, log[-1]["version"] + 1))
         return out + [(i, "retired", self.log[i][-1]["content"], self.log[i][-1]["version"]) for i, s in self.source.items() if s in sources and i not in ds.questions and not self.retired(i)]
 
-    def previous(self, questions, sources):
-        """The dataset as last committed to git."""
-        with tempfile.TemporaryDirectory() as d:
-            here = Path(questions).resolve()
-            top = Path(subprocess.run(["git", "-C", str(here), "rev-parse", "--show-toplevel"], capture_output=True, text=True, check=True).stdout.strip())
-            paths = [str(Path(p).resolve().relative_to(top)) for p in (questions, sources)]
-            tar = subprocess.run(["git", "-C", str(top), "archive", "HEAD", *paths], capture_output=True, check=True).stdout
-            subprocess.run(["tar", "-x", "-C", d], input=tar, check=True)
-            return Dataset.load(Path(d, paths[0]), Path(d, paths[1]))
-
-    def record(self, ds, before, by, why, on=None):
-        """Add a line for everything that has changed. before is the dataset as it was, which gives the old values."""
-        rows, fixed = defaultdict(list), {}
+    def record(self, ds, by, why, on=None):
+        """Add a new version of everything that has changed. The versions before it stay as they are."""
+        rows, kept, seen, fixed = defaultdict(list), defaultdict(list), [], {}
         for s in {a["provenance"]["source"] for a in ds.answers.values()}:
             fixed |= {f["question"]: f for f in Fixes(self.data, s).all if "question" in f}
         for i, change, now, n in self.pending(ds):
@@ -290,17 +284,22 @@ class History:
             if not (f and (f["do"] == "drop" and change == "retired" or f["do"] == "change" and i in ds.answers and ds.answers[i]["provenance"].get("fixed"))):
                 f = None
             x = {"question": i, "version": n, "date": on or date.today().isoformat(), "change": change, "by": f["who"] if f else by, "why": f and f.get("why") or why, "content": now}
-            if change != "added":
-                if i not in before.questions and change != "restored":
-                    raise ValueError(f"{i} has changed, but the version before it wasn't given")
-                old = content(before, before.questions[i], before.answers[i]) if i in before.questions else {}
-                if change != "restored" and digest(old) != self.log[i][-1]["content"]:
-                    raise ValueError(f"{i}: the version given as the one before isn't the last one in its history")
-                new = content(ds, ds.questions[i], ds.answers[i]) if i in ds.questions else {}
-                was = {k: old.get(k) for k in [*old, *(k for k in new if k not in old)] if old.get(k) != new.get(k)}
-                if old and was:
-                    x["was"] = was
+            if change != "retired":
+                new = content(ds, ds.questions[i], ds.answers[i])
+                kept[source].append({"question": i, "version": n, "content": now, "record": new})
+                if new.get("footage") and new["footage"] not in self.footage:
+                    self.footage[new["footage"]] = ds.scope(ds.questions[i])
+                    seen.append({"footage": new["footage"], "scope": self.footage[new["footage"]]})
+                if n > 1:
+                    old = self.at(i, n - 1)
+                    was = {k: old.get(k) for k in [*old, *(k for k in new if k not in old)] if old.get(k) != new.get(k)}
+                    if was:
+                        x["was"] = was
             rows[source].append(x)
+        append(self.data / "records/footage.jsonl", seen)
+        for s, v in kept.items():
+            append(self.data / f"records/{s}.jsonl", v)
+            self.records |= {(x["question"], x["version"]): x for x in v}
         for s, v in rows.items():
             append(self.data / f"history/{s}.jsonl", v)
             for x in v:
@@ -325,6 +324,7 @@ class History:
         """Questions with no history, a history that doesn't match, or no origin, as a list of (id, message)."""
         say = {"added": "has no history", "changed": "has changed since its history was written", "retired": "is gone, but its history doesn't say so", "restored": "is back, but its history says it was retired"}
         out = [(i, f"{say[c]}; run merqa record") for i, c, _, _ in self.pending(ds)]
+        sound = {k for k, v in self.footage.items() if digest(v) == k}
         for i, log in self.log.items():
             n = 0
             for x in log:
@@ -332,6 +332,12 @@ class History:
                 if x["change"] not in CHANGES or x["version"] != want or (x["change"] == "added") != (x is log[0]) or not x.get("by") or not x.get("why") or not x.get("date"):
                     out.append((i, f"bad line in its history: version {x['version']}, {x['change']}"))
                 n = x["version"]
+            for x in log:
+                kept = self.records.get((i, x["version"]))
+                if not kept or kept["content"] != x["content"] or digest(kept["record"]) != x["content"]:
+                    out.append((i, f"version {x['version']} isn't on record, or has been changed"))
+                elif kept["record"].get("footage") and kept["record"]["footage"] not in sound:
+                    out.append((i, f"what version {x['version']} searched isn't on record, or has been changed"))
             if [x["date"] for x in log] != sorted(x["date"] for x in log):
                 out.append((i, "its history is out of order"))
         for i, a in ds.answers.items():
@@ -361,3 +367,23 @@ class History:
                 if bad:
                     out.append((i, f"bad review: {bad}"))
         return out
+
+
+GROWS = ("history", "records", "reviews", "issues", "verifiers.jsonl", "prompts", "runs")
+
+
+def shrunk(data):
+    """Files that have lost or changed something since the last commit. They should only ever be added to."""
+    data = Path(data).resolve()
+    git = lambda *x: subprocess.run(["git", "-C", str(data), *x], capture_output=True)
+    names = git("ls-tree", "-r", "-z", "--name-only", "HEAD", "--", *GROWS)
+    if names.returncode:
+        return []  # not a git repository, or nothing committed
+    names, out = [n for n in names.stdout.decode().split("\0") if n], []
+    changed = {n for n in git("diff", "-z", "--name-only", "--relative", "HEAD", "--", *GROWS).stdout.decode().split("\0") if n}
+    for n in names:
+        if n in changed:
+            f, old = data / n, git("show", f"HEAD:./{n}").stdout
+            if not f.exists() or not f.read_bytes().startswith(old) or f.suffix != ".jsonl":
+                out.append(n)
+    return out

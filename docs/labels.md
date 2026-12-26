@@ -45,7 +45,7 @@ merqa history $Q
 - `merqa audit` runs automatic checks on the labels, such as one event counted twice, and logs what it finds as issues. Run it after every rebuild.
 - A verdict can settle issues as well: add `"issues": {"1f0c22ab": {"outcome": "confirmed", "note": "..."}}` to its line.
 - You can also log issues from a question's page in the explorer.
-- Commit after each `merqa record`, because it gets the old values from the last commit.
+- `merqa record` adds a new version of each changed question, and keeps the old one. Never edit `data/records` or `data/history` by hand.
 - A fixed question's history takes its reason from the fix.
 - `merqa review` records its verdicts itself.
 - If a question changes after it was reviewed, the review counts as out of date.

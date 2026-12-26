@@ -34,12 +34,32 @@ STEPS = {
     ("assemble", "seat"): "fits the seat", ("disassemble", "seat"): "takes the seat off", ("inspect", "computer_tower"): "looks over the computer",
 }
 SMALL = {"screw", "hex_socket_head", "allen_wrench", "hexagonal_wrench", "hexagon_cap_nut", "hex_nut", "washer", "screwdriver", "bracket", "joy_con_controller", "nintendo_switch", "bolt", "gopro", "battery"}
+# What an instructor is asking for, so that no two options ask for the same thing in other words. The first match counts within a group; a line that matches two groups has no clear meaning.
+ASKS = {
+    "finish": r"\bstop\b|\bover\b|everything (for|from) (this|the) task|(you are|task is) done|that is it|very well done|nice work|close everything|thank you very much\.?$",
+    "memory card": r"\bsd\b|sd[_ ]card|microsd", "battery": r"\bbattery\b(?! is)", "ink": r"\bink\b|printer cartridge|(black|gate) (cartridge|one)", "game card": r"\bgame c",
+    "off or asleep": r"turn(ed|s)?\b.*\boff\b|power (it|to it) off|\bsleep|turn of the|turn it out", "on": r"turn(s)?( the \w+| it)? on\b(?! the (table|side))",
+    "load paper": r"\b(load|add|put)\b.*\bpaper\b", "take paper": r"\b(remove|unload|take out|pick up)\b.*\b(papers?|original)\b", "copy": r"\b(make|to) (a )?(white and black )?copy\b|copy of it",
+    "coffee": r"\bcup of (the )?coffee|make the cup", "milk": r"\b(milk|cream)\b", "stir": r"\bstir\b", "drip tray": r"\b(drip|drink) tray", "capsules": r"\bcapsules?\b",
+    "lens cover": r"\blens cover|\bcover\b", "lens": r"\blens\b(?! cover)", "mount": r"\b(strap|strip|handheld|ahndheld|handout|grip|tripod|mount|attachment)\b", "screw": r"\b(screw|bolt|tighten)",
+}
+VAGUE = {"attach", "reattach", "put", "take", "remove", "turn", "change", "detach", "plug", "replace", "reinstall", "place", "press", "open", "close", "insert", "install"}
 WHO = "The person means whoever is wearing the camera."
 WANT = {"quote": 90, "task": 40, "before": 45, "deep": 70, "says": 60, "next": 60, "first": 30, "drops": 30, "fixed": 25, "asks": 20, "rare": 16, "yes": 25, "no": 25}
 
 
 def words(t):
     return re.findall(r"[a-z']+", t.lower())
+
+
+def asks(q):
+    """Which of ASKS a line is about. None if it could mean two things, or if it asks for something without saying what. Otherwise its own words, since it's about something else."""
+    hits = [k for k, x in ASKS.items() if re.search(x, q.lower())]
+    if "lens cover" in hits and not re.search(r"\blens\b(?! cover)", re.sub(r"lens cover", "", q.lower())):
+        hits = [k for k in hits if k != "lens"]
+    if len(hits) == 1:
+        return hits[0]
+    return None if hits or VAGUE & set(words(q)) else " ".join(words(q))
 
 
 def main():
@@ -210,10 +230,13 @@ def main():
             continue
         x, right = r["steps"][i], r["said"][k]
         same_job = [q for c2 in tasks[r["task"]] for q in told[c2]]  # these also came straight after a step
-        near_it = {y[2] for y in r["said"] if abs(y[0] - right[0]) < 12}
-        wrong = sorted({y[2] for y in same_job if y[2] not in near_it and y[2] != right[2]
-                        and len(set(words(y[2])) & set(words(right[2]))) < 0.5 * len(set(words(y[2])))})
-        if len(wrong) >= 3:
+        near_it = {asks(y[2]) for y in r["said"] if abs(y[0] - right[0]) < 20}
+        meant = defaultdict(set)  # one option for each thing asked for, and none for anything else said around then
+        for y in same_job:
+            if asks(y[2]) in ASKS and asks(y[2]) not in near_it:
+                meant[asks(y[2])].add(y[2])
+        if asks(right[2]) and len(meant) >= 3:
+            wrong = [rng.choice(sorted(meant[m])) for m in sorted(meant)]
             o = [right[2], *rng.sample(wrong, min(7, len(wrong)))]
             rng.shuffle(o)
             ask("says", f"says-{qkey(j)}", "choice", f"The person wearing the camera {x[2]} in this recording. What does the instructor say straight afterwards?", ["motion", "speech"], ["find", "order", "describe"],

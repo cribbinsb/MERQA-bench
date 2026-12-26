@@ -1,10 +1,11 @@
 import json
+import subprocess
 
 import pytest
 
 from merqa import cli, review
 from merqa.data import Dataset, read_json, write_json
-from merqa.history import ORIGIN, History, append, content, digest
+from merqa.history import ORIGIN, History, append, content, digest, shrunk
 
 
 def build(n=3, **change):
@@ -20,7 +21,7 @@ def build(n=3, **change):
 def h(tmp_path):
     write_json(tmp_path / "origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
     x = History(tmp_path)
-    x.record(build(), Dataset(), "me", "first", "2026-01-01")
+    x.record(build(), "me", "first", "2026-01-01")
     return x
 
 
@@ -32,11 +33,11 @@ def test_versions_follow_changes(h):
     one, two = build(), build(t_0={"value": "no"})
     assert h.problems(one) == [] and h.pending(two)[0][:2] == ("t-0", "changed")
     assert "run merqa record" in h.problems(two)[0][1]
-    h.record(two, one, "me", "it was wrong", "2026-01-02")
+    h.record(two, "me", "it was wrong", "2026-01-02")
     fresh = History(h.data)
     assert fresh.problems(two) == [] and [fresh.version(f"t-{i}") for i in range(3)] == [2, 1, 1]
     assert fresh.log["t-0"][-1]["was"] == {"value": "yes"}
-    assert digest(fresh.rebuild(two, "t-0", 1)) == fresh.log["t-0"][0]["content"] == digest(content(one, one.questions["t-0"], one.answers["t-0"]))
+    assert digest(fresh.at("t-0", 1)) == fresh.log["t-0"][0]["content"] == digest(content(one, one.questions["t-0"], one.answers["t-0"]))
     assert fresh.version("t-0", "2026-01-01") == 1
 
 
@@ -47,22 +48,32 @@ def test_a_change_to_a_collection_counts(h):
 
 
 def test_retired_and_restored(h):
-    h.record(build(2), build(), "me", "poor", "2026-01-02")
+    h.record(build(2), "me", "poor", "2026-01-02")
     assert h.retired("t-2") and h.version("t-2") == 1 and h.problems(build(2)) == []
-    h.record(build(), build(2), "me", "fine after all", "2026-01-03")
+    h.record(build(), "me", "fine after all", "2026-01-03")
     assert h.version("t-2") == 2 and not h.retired("t-2") and h.problems(build()) == []
 
 
-def test_the_old_version_must_match(h):
-    with pytest.raises(ValueError):
-        h.record(build(t_0={"value": "no"}), build(t_0={"value": "cant_tell"}), "me", "x")
-    assert h.version("t-0") == 1
+def test_old_versions_are_kept_and_cannot_change(h):
+    git = lambda *x: subprocess.run(["git", "-C", str(h.data), "-c", "user.name=x", "-c", "user.email=x@example.org", *x], check=True, capture_output=True)
+    git("init"), git("add", "."), git("commit", "-m", "x")
+    new = build(t_0={"value": "no"})
+    h.record(new, "me", "wrong")
+    assert h.at("t-0", 1)["value"] == "yes" and h.at("t-0", 2)["value"] == "no" and shrunk(h.data) == [] and History(h.data).problems(new) == []
+    f = h.data / "records/t.jsonl"
+    whole = f.read_text()
+    f.write_text(whole.replace('"yes"', '"no"', 1))
+    assert shrunk(h.data) == ["records/t.jsonl"] and "version 1 isn't on record" in str(History(h.data).problems(new))
+    f.write_text("\n".join(whole.splitlines()[1:]))
+    assert shrunk(h.data) == ["records/t.jsonl"]
+    f.unlink()
+    assert shrunk(h.data) == ["records/t.jsonl"]
 
 
 def test_fixes_give_their_own_reason(h):
     append(h.data / "fixes/t.jsonl", [{"question": "t-0", "do": "change", "was": "x", "answer": {"value": "no"}, "who": "ann", "why": "nobody there"}])
     new = build(t_0={"value": "no", "provenance": {"source": "t", "origin": "t", "fixed": "ann"}})
-    got = h.record(new, build(), "me", "rebuilt")
+    got = h.record(new, "me", "rebuilt")
     assert [(x["by"], x["why"]) for x in got] == [("ann", "nobody there")]
 
 
@@ -80,7 +91,7 @@ def test_review_status(h):
     assert h.status("t-0") == "passed"
     say("bad", "bob", "person")
     assert h.status("t-0") == "doubted"
-    h.record(build(t_0={"value": "no"}), build(), "me", "x")
+    h.record(build(t_0={"value": "no"}), "me", "x")
     assert h.status("t-0") == "outdated"
     for bad in ({"version": 3}, {"verdict": "ok"}, {"note": "", "verdict": "wrong"}, {"question": "t-9"}, {"verifier": "nobody"}, {"verifier": who(h, "p", "program")}):
         with pytest.raises(ValueError):
@@ -130,7 +141,7 @@ def test_verification_is_part_of_the_taxonomy(h):
     assert [place(ds, ds.questions[f"t-{i}"])["verification"] for i in range(3)] == ["unreviewed", "doubted", "passed"]
     got = place(ds, ds.questions["t-2"])
     assert got["version"] == 1 and [(c["kind"], c["by"], c["version"], c["current"]) for c in got["checks"]] == [("person", "p", 1, True)]
-    h.record(build(t_2={"value": "no"}), build(), "me", "x")
+    h.record(build(t_2={"value": "no"}), "me", "x")
     assert h.verified("t-2")["status"] == "outdated" and h.verified("t-2")["version"] == 2 and [(c["version"], c["current"]) for c in h.verified("t-2")["checks"]] == [(1, False)]
 
 
@@ -164,7 +175,7 @@ def test_issues_block_passing_until_settled(h):
         h.settle(one["issue"], "confirmed", "n", h.person("ann"))
     h.settle(two["issue"], "confirmed", "it is", h.person("ann"))
     assert h.status("t-0") == "doubted" and h.problems(build()) == []
-    h.record(build(t_0={"value": "no"}), build(), "me", "reworded")
+    h.record(build(t_0={"value": "no"}), "me", "reworded")
     fresh = History(h.data)
     assert fresh.status("t-0") == "outdated" and [x["outcome"] for x in fresh.issues("t-0")] == ["dismissed", "confirmed"]
     with pytest.raises(ValueError):
