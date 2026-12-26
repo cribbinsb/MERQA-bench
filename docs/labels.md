@@ -59,7 +59,7 @@ Three steps, so a wrong question is repaired where it can be, and never passed b
 Q="--questions data/candidates"
 # 1. Blind check. The model gets clips and questions, never the answers. Some packets are traps.
 merqa verify $Q --media media --out check1 --key check1-key.json --limit 100
-#    A model follows check1/PLAN.md, twice. Then mark both runs. Try --dry-run first.
+#    A model follows check1/PROMPT.md, which has it do everything twice. Then mark both runs. Try --dry-run first.
 merqa verify $Q --key check1-key.json --replies check1/replies/run1 check1/replies/run2 --models exact-name exact-name --agent "Program 1.0"
 # 2. Repair what has an open issue. This time the model sees the answer.
 merqa repair $Q --media media --out repair1 --key repair1-key.json

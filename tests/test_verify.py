@@ -1,5 +1,6 @@
 import subprocess
 import json
+from collections import defaultdict
 
 import pytest
 
@@ -183,3 +184,73 @@ def test_a_question_about_all_of_a_recording_shows_all_that_its_answer_rests_on(
     most = {**q, "taxonomy": {**q["taxonomy"], "steps": ["find", "compare"]}}
     assert verify.cut_for(ds, most, a, None) == [("c0", 0, 100)]
     assert both(verify.cut_for(ds, {**most, "type": "yes_no"}, a, None))
+
+
+def test_one_sided_check(tmp_path, monkeypatch):
+    """Claims are mixed with empty stretches, "at least" is all it can show, and a missed moment or a wrong claim is logged."""
+    monkeypatch.setattr(verify, "ENOUGH", 1)
+    media = tmp_path / "media"
+    media.mkdir()
+    clips = {f"c{i}": {"id": f"c{i}", "dataset": "d", "category": "cctv", "group": f"g{i}", "part": {"start": 0, "end": 900}, "video": {"file": f"{i}.mp4"}} for i in range(3)}
+    for i in range(3):
+        (media / f"{i}.mp4").touch()
+    view = lambda c, s: [{"clip": c, "start": s, "end": s + 4}]
+    base = {"category": "cctv", "rule": "r", "use": ["video"], "taxonomy": {"needs": ["motion"], "combine": False, "steps": ["find"]}}
+    scope = [{"clip": c} for c in clips]
+    qs = {"t-all": {**base, "id": "t-all", "type": "find_all", "question": "Find every time someone sits down on any camera on 5 March.", "scope": scope},
+          "t-last": {**base, "id": "t-last", "type": "find_last", "question": "Find the last time someone sits down on camera c1.", "scope": [{"clip": "c1"}]},
+          "t-count": {**base, "id": "t-count", "type": "count", "question": "Count the separate times that someone claps in this recording.", "scope": [{"clip": "c2"}]},
+          "t-long": {**base, "id": "t-long", "type": "choice", "question": "Which is true?", "options": {"A": "a", "B": "b"}, "scope": scope}}
+    ev = {"t-all": [view(f"c{n % 3}", 50 + 90 * n) for n in range(8)], "t-last": [view("c1", 140), view("c1", 410)], "t-count": [view("c2", 100), view("c2", 300)], "t-long": []}
+    ans = {i: {"id": i, "events": ev[i], "group": "g", "checking": "x", "provenance": {"source": "t", "origin": "t"}, **({"value": 2} if i == "t-count" else {"value": "A"} if i == "t-long" else {})} for i in qs}
+    ds = Dataset(clips, {}, qs, ans)
+    write_json(tmp_path / "data/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
+    h = History(tmp_path / "data")
+    h.record(ds, "me", "first")
+    verify.prepare(ds, h, tmp_path / "out", tmp_path / "key.json", media, None, clips=False, wide=True)
+    k = read_json(tmp_path / "key.json")
+    P = k["packets"]
+    shown = [p for b in k["show"].values() for p in b]
+    assert {p["kind"] for p in shown} == {"each", "read"} and not any(i in json.dumps(shown) for i in qs) and "claims" not in json.dumps(shown)
+    claimed = {tuple(c[:2]) for x in P.values() if x["kind"] == "each" for cut, cl in zip(x["cuts"], x["claims"]) for c in cl or ()}
+    assert claimed == {("t-all", n) for n in range(8)} | {("t-last", 1), ("t-count", 0), ("t-count", 1)}  # only the last one matters to t-last
+    for x in P.values():
+        for (c, s, e), cl in zip(x["cuts"], x.get("claims", ())):
+            hit = [v for i in ("t-all", "t-count") if (i == "t-count") == ("claps" in x["shows"]) for w in ev[i] for v in w if v["clip"] == c and v["start"] < e and v["end"] > s]
+            assert bool(hit) == (cl is not None)
+
+    def run(name, wrong=None, extra=False):
+        rows = defaultdict(list)
+        for x_id, x in P.items():
+            r = {"packet": x_id, "seen": "somebody does it over there", "question_problem": None}
+            if x["kind"] == "each":
+                r["clips"] = {f"{x_id}-{l}": "no" if cl and wrong in [tuple(c[:2]) for c in cl] else "yes" if cl or extra and x is first else "no" for l, cl in zip("abcdef", x["claims"])}
+            rows[x["batch"]].append(r)
+        for b, r in rows.items():
+            write_json(tmp_path / "out/replies" / name / f"{b}.json", r)
+        write_json(tmp_path / "out/replies" / name / "self-test.json", {"model": "m", "beeps": None, "square_turns_round_at": 4, "text": "K7"})
+        return tmp_path / "out/replies" / name
+    first = next(x for x in P.values() if x["kind"] == "each")
+    runs = [run("run1", wrong=("t-count", 1)), run("run2")]
+    verify.grade(ds, h, tmp_path / "key.json", runs, ["one", "two"], "agent 1")
+    h = History(tmp_path / "data")
+    assert {i: h.status(i) for i in qs} == {"t-all": "evidence_model", "t-last": "evidence_model", "t-count": "flagged", "t-long": "unreviewed"}
+    assert h.verified("t-all")["confirmed"] == 8 and h.problems(ds) == []
+    order = [x.split() for x in (tmp_path / "out/todo.txt").read_text().splitlines()]
+    assert sorted(map(tuple, order)) == sorted((b, r) for b in k["show"] for r in ("run1", "run2"))
+    # The same run marked twice is still one run, and two runs must agree on a moment.
+    h2 = History(tmp_path / "data2")
+    write_json(tmp_path / "data2/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
+    h2.record(ds, "me", "first")
+    for _ in range(2):
+        verify.grade(ds, h2, tmp_path / "key.json", runs[1:], ["two"], "agent 1")
+    h2 = History(tmp_path / "data2")
+    assert not h2.confirmed("t-all") and h2.status("t-all") == "unreviewed"
+    # Saying "no" to everything counts for nothing.
+    for name in ("run3", "run4"):
+        run(name)
+        for f in (tmp_path / "out/replies" / name).glob("batch-*.json"):
+            write_json(f, [{**r, "clips": dict.fromkeys(r["clips"], "no")} if "clips" in r else r for r in read_json(f)])
+    n = len(h2.issues("t-all"))
+    verify.grade(ds, h2, tmp_path / "key.json", [tmp_path / "out/replies/run3", tmp_path / "out/replies/run4"], ["a", "b"], "agent 1")
+    assert len(h2.issues("t-all")) == n

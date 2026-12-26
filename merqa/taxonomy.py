@@ -13,7 +13,7 @@ AXES = {
     "reasoning": ("search", "detail", "combine_facts", "multi_step"),
     "haystack": ("tiny", "small", "medium", "large", "huge"),
 }
-VERIFICATION = ("passed", "passed_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
+VERIFICATION = ("passed", "passed_model", "evidence_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
 AXES["verification"] = VERIFICATION
 MAX_HOURS = 400
 

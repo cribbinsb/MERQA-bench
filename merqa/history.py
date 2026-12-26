@@ -199,7 +199,9 @@ class History:
         for r in self.reviews.get(qid, []):
             if r["version"] != now or (r.get("run"), r.get("packet")) in self.voided:
                 continue
-            me = r["by"] if r["kind"] == "person" else (r["verifier"], r.get("run"))
+            me = r["by"] if r["kind"] == "person" else (r["verifier"], r.get("sitting") or r.get("run"))
+            if r.get("sitting") and said.get(me) and said[me][0].get("run") != r.get("run"):
+                said[me] = []  # the same replies, marked again
             if r["kind"] == "person" and r["verdict"] == "right" and not r.get("part"):
                 said = {k: v for k, v in said.items() if v[0]["kind"] == "person"}
             said[me] = said.get(me, []) + [r] if r.get("part") else [r]
@@ -219,7 +221,19 @@ class History:
         runs = Counter((v["method"], v.get("prompt"), v.get("agree", 1)) for r in right for v in [self.verifiers[r["verifier"]]])
         if any(n >= need for (_, _, need), n in runs.items()):
             return "passed_model"
-        return "outdated" if not rows and any(r["version"] < now for r in self.reviews.get(qid, [])) else "unreviewed"
+        # A one-sided check can only say that the moments claimed are real, not that none are missing.
+        if self.confirmed(qid):
+            return "evidence_model"
+        return "outdated" if not any(r["saw"] != "text only" for r in rows) and any(r["version"] < now for r in self.reviews.get(qid, [])) else "unreviewed"
+
+    def confirmed(self, qid):
+        """How many of its claimed moments enough separate runs have found right, in one-sided checks."""
+        same = defaultdict(set)
+        for r in self.standing(qid):
+            v = self.verifiers[r["verifier"]]
+            for m in r.get("moments") or ():
+                same[v["method"], v.get("prompt"), v.get("agree", 1), m].add(r.get("sitting") or r.get("run"))
+        return len({k[3] for k, runs in same.items() if len(runs) >= k[2]})
 
     def issues(self, qid):
         """Its issues, each with how it was settled, if it has been."""
@@ -255,7 +269,7 @@ class History:
         """What the verification rests on: the version now, how many issues are open, and each verifier's newest verdict with the version it saw."""
         newest = {(r["verifier"], r.get("run"), bool(r.get("part"))): r for r in self.reviews.get(qid, [])}
         now = self.version(qid)
-        return {"status": self.status(qid), "version": now, "issues": sum(not x.get("outcome") for x in self.issues(qid)),
+        return {"status": self.status(qid), "version": now, **({"confirmed": n} if (n := self.confirmed(qid)) else {}), "issues": sum(not x.get("outcome") for x in self.issues(qid)),
                 "checks": [{k: r[k] for k in ("version", "verifier", "kind", "by", "date", "saw", "verdict")} | {"run": r.get("run"), "part": bool(r.get("part")), "current": r["version"] == now} for r in newest.values()]}
 
     def mark(self, ds):
