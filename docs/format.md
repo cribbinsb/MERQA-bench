@@ -13,6 +13,10 @@ data/
   fixes/<source>.jsonl                 corrections, applied on every rebuild
   history/<source>.jsonl               every change to every question
   reviews/<source>.jsonl               who has checked which question, and what they found
+  verifiers.jsonl                      who and what checks questions: people, AI models with their prompts, and programs
+  prompts/<fingerprint>.md             the exact prompts
+  runs/<run>.json                      everything a model was shown and said in one sitting
+  issues/<source>.jsonl                possible problems for a later checker to look into
   origins.json                         where each group of questions came from
 ```
 
@@ -111,23 +115,57 @@ Every question has a version number, starting at 1. The version goes up whenever
 A review is a check made after a question was written, by somebody looking for mistakes. Each is a line in `reviews/<source>.jsonl`:
 
 ```json
-{"question": "...", "version": 1, "date": "2026-12-26", "by": "...", "kind": "person", "saw": "footage", "verdict": "bad", "note": "..."}
+{"question": "...", "version": 1, "date": "2026-12-26", "verifier": "gemini-4-neon-high-1a2b3c4d", "run": "2026-12-26-9c0d1e2f", "verdict": "bad", "note": "..."}
 ```
 
-- **`verdict`** is `right`, `wrong`, `unclear`, or `bad` for a poor question, whatever its answer. All but `right` need a note.
-- **`kind`** is `person`, `model` or `program`. A program can raise a doubt, but it can't pass a question.
+- **`verdict`** is one of:
+  - `right`, `wrong` or `unclear`
+  - `bad`: a poor question, whatever its answer
+  - `differs`: a blind check disagreed, which raises an issue for somebody to settle
+  - `undecided`: a blind check couldn't say, which counts neither way
+- **`verifier`** says who or what did the check, by its id in the list below.
+- **`run`** is the sitting it was part of, for a model. `runs/<run>.json` has everything the model was shown and said, and how it did on the traps.
 - **`part`** marks a review of only some of the answer, such as one moment of several. It can raise a doubt, but it can't pass a question.
 - **`version`** is what the reviewer saw. 0 is an unpublished draft.
 
-A question's status is worked out from the reviews of its present version:
+A checker's newer verdict on a whole question replaces their older ones, and a person who finds a question right overrules the models before them.
+
+A question's status is worked out from its open issues and the reviews of its present version:
 
 | Status | Means |
 |---|---|
 | `passed` | A person found it right, and nobody found a problem |
-| `passed_model` | The same, but only AI models have checked it |
+| `passed_model` | The same, but only AI models have checked it. Where a verifier has `agree`, that many separate runs must find it right |
 | `doubted` | A reviewer found a problem or couldn't confirm it |
+| `flagged` | It has an open issue |
 | `outdated` | Only earlier versions were reviewed |
 | `unreviewed` | Nobody has checked it |
+
+## Verifiers
+
+`verifiers.jsonl` lists everything that checks questions. Reviews and issues name one by its id, and hold only what that check found.
+
+```json
+{"id": "gemini-4-neon-high-1a2b3c4d", "kind": "model", "name": "gemini-4-neon-high", "agent": "...", "saw": "footage", "method": "...", "limits": "...", "prompt": "2c83d9a22db9", "agree": 2, "date": "2026-12-26"}
+```
+
+- **`kind`** is `person`, `model` or `program`, and **`name`** is a model's exact name and version.
+- **`prompt`** names the exact prompt, in `prompts/<prompt>.md`. If none was kept, `no_prompt` says why.
+- **`method`** says how it checks, **`saw`** what it had to go on, and **`limits`** what it doesn't check.
+- **Entries never change.** An id is made from the entry's contents, so a new model, prompt or method is a new verifier. `merqa check` fails if an entry, a prompt or a run has been edited.
+
+## Issues
+
+An issue is a possible problem, logged for a later checker to look into. Anybody can raise one without having to decide whether it's right, and automatic checks raise them too. Each is a line in `issues/<source>.jsonl`, and settling it adds another:
+
+```json
+{"issue": "1f0c22ab", "question": "...", "version": 1, "date": "2026-12-26", "verifier": "...", "note": "Two people fit this"}
+{"issue": "1f0c22ab", "question": "...", "version": 1, "date": "2026-12-28", "verifier": "...", "outcome": "dismissed", "note": "The second is in a different coat"}
+```
+
+- A person, a model or an automatic check can raise one. Only a person or a model can settle one.
+- **`outcome`** is `confirmed` if it was a real problem, or `dismissed`. A confirmed issue puts that version in doubt until the question is changed.
+- An open issue stays open when the question changes, and the question can't pass until it's settled.
 
 ## Times in questions
 

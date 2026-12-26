@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, report, review, suspects
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, repair, report, review, suspects, verify
 from .data import Dataset, read_json, write_json
 from .score import compare, score_all
 from .taxonomy import AXES, PROFILES, place, supported
@@ -20,7 +20,7 @@ def load(a, answers=True, every=None):
     history.History(Path(a.sources).parent).mark(ds)
     if getattr(a, "verified", None):
         ok = ("passed",) if a.verified == "person" else ("passed", "passed_model")
-        ds.questions = {i: q for i, q in ds.questions.items() if ds.verification[i] in ok}
+        ds.questions = {i: q for i, q in ds.questions.items() if ds.verification[i]["status"] in ok}
         ds.answers = {i: x for i, x in ds.answers.items() if i in ds.questions}
         if not ds.questions:
             raise SystemExit("No questions have been verified yet")
@@ -71,12 +71,14 @@ def cmd_history(a):
     if i not in h.log:
         raise SystemExit(f"No question called {a.id}")
     if i in ds.questions:
-        print(f"{i}, version {h.version(i)}, {h.status(i)}\n{ds.questions[i]['question']}\n")
+        print(f"{i}, version {h.version(i)}, {h.status(i)}" + "".join(f"\n  {c['verdict']}: version {c['version']}, by {c['by']} ({c['kind']}){' for part of it' if c['part'] else ''}" for c in h.verified(i)["checks"]) + f"\n{ds.questions[i]['question']}\n")
         for k, v in h.origin(ds.answers[i]).items():
             print(f"{k}: {v}")
     print("\nChanges")
     for x in h.log[i]:
         print(f"  version {x['version']}, {x['date']}, {x['change']} by {x['by']}: {x['why']}" + "".join(f"\n    {k} was {json.dumps(v, ensure_ascii=False)}" for k, v in x.get("was", {}).items()))
+    for x in h.issues(i):
+        print(f"\nIssue {x['issue']}, {x.get('outcome') or 'open'}\n  version {x['version']}, {x['date']}, by {x['by']} ({x['kind']}): {x['note']}" + (f"\n  settled by {x['settled']['by']} ({x['settled']['kind']}): {x['settled']['note']}" if x.get("settled") else ""))
     print("\nReviews" if h.reviews.get(i) else "\nNobody has reviewed it")
     for r in h.reviews.get(i, []):
         print(f"  version {r['version']}, {r['date']}, {r['verdict']}{' (part of it)' if r.get('part') else ''}, by {r['by']} ({r['kind']}, saw {r['saw']}): {r.get('note') or ''}")
@@ -103,24 +105,108 @@ def cmd_audit(a):
     new = audit.run(ds, h)
     for name, i, note in new:
         if not a.dry_run:
-            h.add_review({"question": i, "version": h.version(i), "by": name, "kind": "program", "saw": "labels", "verdict": "unclear", "part": True, "note": note})
-    print(f"{len(new)} new doubts" + "".join(f"\n  {n:4} {k}" for k, n in Counter(x[0] for x in new).items()))
+            h.add_issue(i, note, audit.verifier(h, name))
+    print(f"{len(new)} new issues" + "".join(f"\n  {n:4} {k}" for k, n in Counter(x[0] for x in new).items()))
+
+
+def checker(a, h):
+    """The verifier's id, from --verifier, or from --who for a person."""
+    if bool(a.verifier) == bool(a.who):
+        raise SystemExit("Give --who for a person, or --verifier for anything else, not both")
+    if a.verifier and a.verifier not in h.verifiers:
+        raise SystemExit(f"No verifier called {a.verifier}. List it first with merqa verifier")
+    return a.verifier or h.person(a.who)
+
+
+def cmd_verifier(a):
+    """List the verifiers, or add one."""
+    h = history.History(Path(a.sources).parent)
+    if a.name:
+        try:
+            print(h.add_verifier(a.kind, a.name, a.saw, a.method, Path(a.prompt).read_text() if a.prompt else None, limits=a.limits, agree=a.agree, settings=a.settings, no_prompt=a.no_prompt))
+        except ValueError as e:
+            raise SystemExit(str(e))
+        return
+    n = Counter(r["verifier"] for v in h.reviews.values() for r in v)
+    m = Counter(r["verifier"] for v in h.raised.values() for r in v)
+    for v in h.listed:
+        print(f"{v['id']}  ({v['kind']}, saw {v['saw']})  {n[v['id']]} reviews, {m[v['id']]} on issues\n  {v['method']}" + (f"\n  Limits: {v['limits']}" if v.get("limits") else "") + (f"\n  Prompt: data/prompts/{v['prompt']}.md" if v.get("prompt") else ""))
+
+
+def cmd_issue(a):
+    """Log a possible problem with a question, or settle one."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    i = hide.Codes(ds).back.get(a.id, a.id)
+    try:
+        by = checker(a, h)
+        x = h.settle(a.id, a.outcome, a.note, by) if a.outcome else h.add_issue(i, a.note, by)
+    except ValueError as e:
+        raise SystemExit(str(e))
+    print(f"Issue {x['issue']} on {x['question']}, version {x['version']}: {x.get('outcome') or 'open'}")
+
+
+def cmd_issues(a):
+    """List open issues, or write them for a checker to work through."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    rows = [{"id": i, "version": h.version(i), "question": ds.questions[i]["question"], "issues": v} for i in ds.questions if (v := [x for x in h.issues(i) if not x.get("outcome")])]
+    if a.out:
+        write_json(a.out, rows)
+    else:
+        for r in rows[:200]:
+            print(f"{r['id']}, version {r['version']}: {r['question']}" + "".join(f"\n  {x['issue']}  {x['by']}, about version {x['version']}: {x['note']}" for x in r["issues"]))
+    print(f"{sum(len(r['issues']) for r in rows)} open issues on {len(rows)} questions" + (f", written to {a.out}" if a.out else ""))
+
+
+def cmd_verify(a):
+    """Prepare blind checks for an outside checker, or mark its replies."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    if a.replies:
+        verify.grade(ds, h, a.key, a.replies, a.models or [], a.agent, a.dry_run)
+    else:
+        if not a.out:
+            raise SystemExit("give --out to prepare packets, or --replies to mark them")
+        if a.media:
+            join.place(ds, a.media)
+        verify.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.seed, a.again, a.jobs)
+
+
+def cmd_repair(a):
+    """Prepare questions with open issues for a model to repair, or look at and apply its repairs."""
+    ds, h = load(a, every=True), history.History(Path(a.sources).parent)
+    if a.replies:
+        repair.finish(ds, h, a.key, a.replies, a.model or sys.exit("--model must give the exact model"), a.agent, a.apply)
+    else:
+        if not a.out:
+            raise SystemExit("give --out to prepare packets, or --replies to look at repairs")
+        if a.media:
+            join.place(ds, a.media)
+        repair.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.jobs)
 
 
 def cmd_reviewed(a):
     """Add a reviewer's verdicts. All of them are checked before any is saved."""
     ds, h = load(a, every=True), history.History(Path(a.sources).parent)
-    back, rows = hide.Codes(ds).back, []
+    back, rows, settle, by = hide.Codes(ds).back, [], [], checker(a, h)
     for n, r in enumerate(read_json(a.verdicts), 1):
         i = back.get(r.get("id"), r.get("id"))
         day = r.get("date") or a.date or date.today().isoformat()
-        rows.append({"question": i, "version": r.get("version") or h.version(i, day), "date": day, "by": a.who, "kind": a.kind, "saw": r.get("saw") or a.saw, "verdict": r.get("verdict"),
+        rows.append({"question": i, "version": r.get("version") or h.version(i, day), "date": day, "verifier": by, "verdict": r.get("verdict"),
                      **({"part": True} if r.get("part") else {}), "note": r.get("note") or ""})
-        bad = "unknown question" if i not in ds.questions else "that version didn't exist" if not 1 <= rows[-1]["version"] <= h.version(i) else history.review_problem(rows[-1])
+        bad = "unknown question" if i not in ds.questions else "that version didn't exist" if not 1 <= rows[-1]["version"] <= h.version(i) else history.review_problem(rows[-1], h.verifiers[by])
         if bad:
             raise SystemExit(f"{a.verdicts}, number {n} ({r.get('id')}): {bad}. Nothing was saved")
+        known = {x["issue"] for x in h.issues(i) if not x.get("outcome")}
+        for k, x in (r.get("issues") or {}).items():
+            if k not in known or x.get("outcome") not in history.OUTCOMES or not x.get("note"):
+                raise SystemExit(f"{a.verdicts}, number {n} ({r.get('id')}): issue {k} must be open, and needs an outcome and a note. Nothing was saved")
+            settle.append((k, x["outcome"], x["note"], by, day))
     for r in rows:
         h.add_review(r)
+    for x in settle:
+        h.settle(*x)
+    left = [r["question"] for r in rows if r["verdict"] == "right" and h.status(r["question"]) == "flagged"]
+    if left:
+        print(f"{len(left)} were found right but still have an open issue, so they don't pass yet, such as {left[0]}")
     print(f"{len(rows)} reviews added: " + ", ".join(f"{n} {k}" for k, n in Counter(r["verdict"] for r in rows).most_common()))
 
 
@@ -319,7 +405,7 @@ def cmd_explore(a):
     if a.pictures:
         explore.pictures(stills, clips, a.out, a.jobs)
     if a.serve:
-        explore.serve(a.out, allowed, a.media, a.originals, a.port)
+        explore.serve(a.out, allowed, a.media, a.originals, a.port, Path(a.sources).parent, a.who)
 
 
 def main(argv=None):
@@ -341,11 +427,26 @@ def main(argv=None):
     s = add("record", cmd_record, "Add new and changed questions to their histories. Run it after every rebuild, before committing")
     s.add_argument("--who", required=True, help="who made the change"); s.add_argument("--why", required=True, help="what changed, and why"); s.add_argument("--dry-run", action="store_true", help="only count them")
     s.add_argument("--before", help="a data folder from before the change; normally the last git commit is used")
-    s = add("audit", cmd_audit, "Run the automatic checks, and put any doubts on the questions' records")
+    s = add("audit", cmd_audit, "Run the automatic checks, and log what they find as issues")
     s.add_argument("--dry-run", action="store_true")
+    s = add("verifier", cmd_verifier, "List what checks questions, or add to the list: a person, or an AI model with its prompt")
+    s.add_argument("--name", help="a person's name, or a model's exact name and version"); s.add_argument("--kind", choices=("person", "model"), default="model"); s.add_argument("--saw", choices=history.SAW, default="footage")
+    s.add_argument("--method", help="how it checks, in a sentence or two"); s.add_argument("--prompt", help="file with the exact prompt"); s.add_argument("--no-prompt", help="why there is no prompt to keep"); s.add_argument("--limits", help="what it doesn't check")
+    s.add_argument("--settings", help="such as the reasoning level"); s.add_argument("--agree", type=int, help="how many separate runs must find a question right")
+    s = add("issue", cmd_issue, "Log a possible problem with a question for a later checker, or settle one")
+    s.add_argument("id", help="the question's id, or with --outcome the issue's"); s.add_argument("note", help="what might be wrong, or how it was settled"); s.add_argument("--who", help="a person's name"); s.add_argument("--verifier", help="or the id of a listed verifier")
+    s.add_argument("--outcome", choices=history.OUTCOMES, help="settle this issue: it was a real problem, or it wasn't")
+    s = add("issues", cmd_issues, "List the open issues")
+    s.add_argument("--out", help="write them to this JSON file, for a checker to work through")
+    s = add("verify", cmd_verify, "Prepare blind checks of the answers for an AI model to do, or mark its replies")
+    s.add_argument("--key", required=True, help="where the answers to the checks are kept, out of the checker's sight"); s.add_argument("--out", help="a new folder for the checker"); s.add_argument("--media"); s.add_argument("--originals")
+    s.add_argument("--limit", type=int, help="this many questions, spread over the sources"); s.add_argument("--per-batch", type=int, default=20); s.add_argument("--only", nargs="*", help="only these sources"); s.add_argument("--seed", default="1"); s.add_argument("--again", action="store_true", help="include questions already checked"); s.add_argument("--jobs", type=int, default=4)
+    s.add_argument("--replies", nargs="*", help="the folders of replies to mark, one for each run"); s.add_argument("--models", nargs="*", help="the exact model that did each run, in the same order"); s.add_argument("--agent", help="the program the model ran in, and its version"); s.add_argument("--dry-run", action="store_true", help="show the results without saving them")
+    s = add("repair", cmd_repair, "Have an AI model repair questions with open issues, then apply its repairs")
+    s.add_argument("--key", required=True, help="where the record of what each packet stands for is kept"); s.add_argument("--out", help="a new folder for the model"); s.add_argument("--media"); s.add_argument("--originals"); s.add_argument("--limit", type=int); s.add_argument("--per-batch", type=int, default=10); s.add_argument("--only", nargs="*", help="only these sources"); s.add_argument("--jobs", type=int, default=4)
+    s.add_argument("--replies", help="the folder of replies to look at"); s.add_argument("--model", help="the exact model that made them"); s.add_argument("--agent", help="the program it ran in, and its version"); s.add_argument("--apply", action="store_true", help="save the repairs as fixes and settle the issues")
     s = add("reviewed", cmd_reviewed, "Add a reviewer's verdicts to the questions' records")
-    s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note'); s.add_argument("--who", required=True, help="the person or model")
-    s.add_argument("--kind", choices=history.KINDS, required=True); s.add_argument("--saw", choices=history.SAW, required=True, help="what they had to go on"); s.add_argument("--date", help="when; the version of that day is the one reviewed")
+    s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note. "issues" can settle open ones: {"<issue>": {"outcome", "note"}}'); s.add_argument("--who", help="a person's name"); s.add_argument("--verifier", help="or the id of a listed verifier"); s.add_argument("--date", help="when they checked, if not today")
     add("stats", cmd_stats, "Count questions on every axis")
     s = add("export", cmd_export, "Write the files a system is given")
     s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="if the footage is packed, its folder, so clips point into the packed files")
@@ -375,7 +476,7 @@ def main(argv=None):
     s.add_argument("--media", help="footage made by merqa convert, pack or join"); s.add_argument("--originals", help="original footage, played on this machine only, where there's no converted copy yet")
     s.add_argument("--media-url", help="make the public version: footage is played from this address, and sources we can't share have none"); s.add_argument("--out", required=True)
     s.add_argument("--pictures", action="store_true", help="also make the small stills; slow the first time"); s.add_argument("--jobs", type=int, default=4)
-    s.add_argument("--serve", action="store_true", help="then open it on this machine"); s.add_argument("--port", type=int, default=8770)
+    s.add_argument("--serve", action="store_true", help="then open it on this machine"); s.add_argument("--port", type=int, default=8770); s.add_argument("--who", default="Local reviewer", help="the name put on issues logged from the page")
     s = sub.add_parser("compare", help="Compare two scores.json files"); s.add_argument("first"); s.add_argument("second"); s.set_defaults(fn=cmd_compare)
     a = p.parse_args(argv)
     return int(bool(a.fn(a)))

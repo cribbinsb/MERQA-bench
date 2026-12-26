@@ -87,11 +87,14 @@ Whether the question and its answer have been checked since they were written, w
 
 | Value | Rule, first match wins |
 |---|---|
-| `doubted` | A person, model or automatic check found a problem or couldn't confirm it |
+| `doubted` | A person or model found a problem or couldn't confirm it, or confirmed an issue |
+| `flagged` | It has an open issue: a possible problem that nobody has settled yet |
 | `passed` | A person found it right |
 | `passed_model` | An AI model found it right, and no person has checked it |
 | `outdated` | Only an earlier version was checked |
 | `unreviewed` | Nothing has checked it |
+
+Each status comes with what it rests on: every checker's newest verdict, the version of the question they checked, and whether they were a person or an AI model (by exact name). Score files keep this for each question, in `version`, `checks` and `open_issues`.
 
 `merqa score --verified person` and `--verified any` use only questions that have passed. [docs/format.md](docs/format.md) explains the reviews behind this.
 

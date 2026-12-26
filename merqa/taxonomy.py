@@ -13,7 +13,7 @@ AXES = {
     "reasoning": ("search", "detail", "combine_facts", "multi_step"),
     "haystack": ("tiny", "small", "medium", "large", "huge"),
 }
-VERIFICATION = ("passed", "passed_model", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
+VERIFICATION = ("passed", "passed_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
 AXES["verification"] = VERIFICATION
 MAX_HOURS = 400
 
@@ -56,6 +56,7 @@ def place(ds, question):
     hours = sum(e - s for _, s, e in scope) / 3600
     similar = sum(e - s for c, s, e in scope if ds.clips[c]["category"] == question["category"]) / 3600
     n = len({device(ds.clips[c]) for c, _, _ in scope})
+    v = ds.verification.get(question["id"], {"status": "unreviewed", "version": None, "issues": 0, "checks": []})
     return {
         "category": question["category"],
         "type": question["type"],
@@ -63,7 +64,10 @@ def place(ds, question):
         "understanding": understanding(t["needs"]),
         "reasoning": reasoning(t["steps"]),
         "haystack": haystack(hours),
-        "verification": ds.verification.get(question["id"], "unreviewed"),
+        "verification": v["status"],
+        "version": v["version"],
+        "open_issues": v["issues"],
+        "checks": v["checks"],
         "hours": hours,
         "similar_hours": similar,
         "n_devices": n,

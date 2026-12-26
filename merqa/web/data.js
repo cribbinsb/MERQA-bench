@@ -1,8 +1,9 @@
 // The questions, what each axis means, and small helpers everything else uses.
 export const AXES = {
   verification: { name: 'Verification', about: 'Whether anything has checked it since it was written. Being built from labels, or checked by its writer, doesn’t count', values: {
-    passed: ['Passed by a person', 'A person checked the present version and found it right'], passed_model: ['Passed by a model', 'An AI model checked the present version and found it right. No person has'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
+    passed: ['Verified by a person', 'A person checked the present version and found it right'], passed_model: ['Verified by AI', 'An AI model checked the present version and found it right. No person has'], flagged: ['Issue logged', 'Somebody, or an automatic check, noted a possible problem. It has to be settled before the question can pass'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
     outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not verified', 'Nothing has checked it since it was written'] } },
+  checked: { name: 'Checked by', about: 'What has checked the present version, whatever it found', many: true, values: { person: ['A person', ''], model: ['AI', 'An AI model'], nothing: ['Nothing yet', ''] } },
   understanding: { name: 'Understanding', about: 'What has to be understood to answer', values: {
     still_image: ['Still image', 'One good frame is enough'], action: ['Action', 'Needs moving pictures: actions, direction, picking up or putting down'], reading: ['Reading', 'Something has to be read, such as a sign or a plate'],
     speech: ['Speech', 'What is said, or who says it'], sound: ['Other sound', 'Any sound that isn’t speech'], sound_and_picture: ['Sound and picture', 'Needs something heard and something seen'] } },
@@ -46,14 +47,16 @@ export async function start() {
 }
 
 export async function detail(q) {
-  const [d, clips, cols, origins] = await Promise.all([load(`data/${q.s}.json`), load('data/clips.json'), load('data/collections.json'), load('data/origins.json')]);
+  const [d, clips, cols, origins, verifiers] = await Promise.all([load(`data/${q.s}.json`), load('data/clips.json'), load('data/collections.json'), load('data/origins.json'), load('data/verifiers.json')]);
   const x = d[q.id], scope = [];
   for (const c of Object.values(clips)) c.at ??= 0;
   for (const e of x.scope) for (let c of e.collection ? cols[e.collection] : [e]) {
     if (typeof c === 'string') c = { clip: c };
     scope.push({ clip: c.clip, start: c.start ?? 0, end: c.end ?? clips[c.clip].len });
   }
-  return { ...x, scope, clips, from: { ...origins[x.from?.key], ...x.from } };
+  // On your own machine, issues logged since the site was made are asked for afresh.
+  if (!db.index.public) try { const now = await (await fetch('issues?' + encodeURIComponent(q.id), { cache: 'no-store' })).json(); x.issues = now.issues; q.verification = now.status; } catch { /* another server, with no log */ }
+  return { ...x, verifiers, scope, clips, from: { ...origins[x.from?.key], ...x.from } };
 }
 
 export const has = (q, axis, v) => AXES[axis].many ? q[axis].includes(v) : q[axis] === v;

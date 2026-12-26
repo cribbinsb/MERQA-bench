@@ -29,18 +29,51 @@ Q="--questions data/candidates"
 # After a rebuild, and before committing: add what changed to each question's history.
 merqa record $Q --who yourname --why "Bends in a road no longer count as turns"
 # Add a reviewer's verdicts, from a JSON or JSONL list of {"id", "verdict", "note"}.
-merqa reviewed verdicts.jsonl $Q --who "model or person" --kind model --saw footage
+# A person gives --who. A model has to be listed first, with its exact prompt; merqa verifier lists them all.
+merqa reviewed verdicts.jsonl $Q --who yourname
+merqa verifier --name exact-model-name --method "How it checks" --prompt prompt.md --limits "What it doesn't check"
+merqa reviewed verdicts.jsonl $Q --verifier exact-model-name-1a2b3c4d
+# Log a possible problem for a later checker, list the open ones, and settle one.
+merqa issue $Q reva-qa-train_008979 "Two beaches fit this" --who yourname
+merqa issues $Q --out issues.json
+merqa issue $Q 1f0c22ab "Only one is sandy" --who yourname --outcome dismissed
 # See one question's origin, changes and reviews, or count them all.
 merqa history $Q reva-qa-train_008979
 merqa history $Q
 ```
 
-- `merqa audit` runs automatic checks on the labels, such as one event counted twice, and records any doubts. Run it after every rebuild.
+- `merqa audit` runs automatic checks on the labels, such as one event counted twice, and logs what it finds as issues. Run it after every rebuild.
+- A verdict can settle issues as well: add `"issues": {"1f0c22ab": {"outcome": "confirmed", "note": "..."}}` to its line.
+- You can also log issues from a question's page in the explorer.
 - Commit after each `merqa record`, because it gets the old values from the last commit.
 - A fixed question's history takes its reason from the fix.
 - `merqa review` records its verdicts itself.
 - If a question changes after it was reviewed, the review counts as out of date.
 - [format.md](format.md) explains versions and what each review status means.
+
+## Verifying and repairing with AI models
+
+Three steps, so a wrong question is repaired where it can be, and never passed by whoever repaired it.
+
+```bash
+Q="--questions data/candidates"
+# 1. Blind check. The model gets clips and questions, never the answers. Some packets are traps.
+merqa verify $Q --media media --out check1 --key check1-key.json --limit 100
+#    A model follows check1/PLAN.md, twice. Then mark both runs. Try --dry-run first.
+merqa verify $Q --key check1-key.json --replies check1/replies/run1 check1/replies/run2 --models exact-name exact-name --agent "Program 1.0"
+# 2. Repair what has an open issue. This time the model sees the answer.
+merqa repair $Q --media media --out repair1 --key repair1-key.json
+#    A model follows repair1/PLAN.md. Look at what it proposes, then add --apply to save it as fixes.
+merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model exact-name --agent "Program 1.0"
+# 3. Rebuild, run merqa record, and blind check the new versions, with another --seed.
+```
+
+- **Keep the key files away from the model.** They hold the answers.
+- A run counts only if it gets 90% of the traps right, out of at least 10, for each kind of question. It must also pass a self-test of seeing movement, and of hearing for questions about sound.
+- A question passes when two runs find it right and nobody has an open issue with it. A disagreement raises an issue.
+- Everything a model was shown and said is kept in `data/runs`, whether or not the run counted.
+- The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, and it doesn't yet cover counts, orders, lists, "no" or "can't tell".
+- The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md).
 
 ## Measuring how good a source is
 

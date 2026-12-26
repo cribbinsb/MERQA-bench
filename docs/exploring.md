@@ -6,6 +6,8 @@ The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays the
 
 Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt.
 
+**Log a possible issue**, on each question's page, notes something for a later checker. On your own machine it's saved to `data/issues`; `--who` sets the name on it. On the public site it opens a GitHub issue.
+
 ## On your own machine
 
 ```bash

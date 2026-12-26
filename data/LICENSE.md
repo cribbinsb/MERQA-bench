@@ -17,6 +17,8 @@ The code in this repository is under the Apache License 2.0, in [../LICENSE](../
 | `reva`, where `provenance.route` is `imported` | [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA): questions, options and answers | Apache 2.0. Unchanged, apart from which are used and the 24 seconds each one searches |
 | Everything generated | The source's labels, and for HoloAssist and NOTSOFAR-1 also its transcripts | The source's terms, in [../docs/footage.md](../docs/footage.md) |
 
+A question that we've since corrected has a line in `history` saying what changed, whatever its row says above.
+
 Each question's entry in [origins.json](origins.json), named by `provenance.origin`, says who wrote it and what we changed.
 
 `cuts` and `haystack` copy questions from other sources, and each copy keeps its original's terms. `provenance.from` and `nest` name the original.

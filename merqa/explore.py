@@ -7,6 +7,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+import threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -121,12 +122,15 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
-                         "cant": a.get("value") == "cant_tell", "v": past.version(i)})
+                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
                   "log": [{k: x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}
+            if past.issues(i):
+                d["issues"] = past.issues(i)
             if past.reviews.get(i):
+                d["checks"] = at["checks"]
                 d["reviews"] = [{k: v for k, v in r.items() if k != "question" and v} | {"version": r["version"]} for r in past.reviews[i]]
             if len(kin := family[root(ds, i)]) > 1:
                 d["kin"] = [k for k in kin if k != i]
@@ -151,6 +155,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
         save(f"{s}.json", d)
     save("clips.json", clips)
     save("origins.json", past.origins)
+    save("verifiers.json", past.verifiers)
     save("collections.json", {c: ds.collections[c] for c in sorted(cols)})
     save("index.json", {"labels": labels, "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)
@@ -185,9 +190,9 @@ def pictures(stills, clips, out, jobs=4):
     print(f"{len(todo) - len(bad)} pictures made, {len(bad)} failed" + (f", such as {bad[0]}" if bad else ""), flush=True)
 
 
-def serve(out, allowed, media, originals, port=8770):
+def serve(out, allowed, media, originals, port=8770, data=None, who="Local reviewer"):
     """A small local server. Python's own can't send part of a file, which players need for jumping about."""
-    out, roots = Path(out).resolve(), {"s": media, "o": originals}
+    out, roots, lock = Path(out).resolve(), {"s": media, "o": originals}, threading.Lock()
 
     class H(BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"
@@ -208,12 +213,44 @@ def serve(out, allowed, media, originals, port=8770):
             p = (out / path).resolve()
             return p if p.is_relative_to(out) and p.is_file() else None
 
+        def ours(self):
+            """Refuse other websites, whether they point a name at us or send a request from their own page."""
+            here = {f"{h}:{port}" for h in ("127.0.0.1", "localhost")}
+            return self.headers.get("Host") in here and (self.headers.get("Origin") or "http://" + self.headers["Host"]).removeprefix("http://") in here
+
+        def say(self, value, code=200):
+            body = json.dumps(value, ensure_ascii=False).encode()
+            self.send_response(code)
+            for k, v in (("Content-Type", "application/json"), ("Content-Length", str(len(body))), ("Cache-Control", "no-store")):
+                self.send_header(k, v)
+            self.end_headers()
+            self.wfile.write(body)
+
+        def do_POST(self):
+            """Log an issue from the page. The history is read afresh each time, because other tools add to it."""
+            size = int(self.headers.get("Content-Length") or 0)
+            if not self.ours() or not self.headers.get("Origin") or urlparse(self.path).path != "/issue" or not data or size > 20000:
+                self.close_connection = True
+                return self.fail(403)
+            try:
+                r = json.loads(self.rfile.read(size))
+                with lock:
+                    past = History(data)
+                    past.add_issue(r["question"], r["note"], past.person(who))
+                self.say({"issues": past.issues(r["question"]), "status": past.status(r["question"])})
+            except (ValueError, KeyError, TypeError) as e:
+                self.say({"error": str(e)}, 400)
+
         def do_HEAD(self):
             self.do_GET(False)
 
         def do_GET(self, body=True):
-            if self.headers.get("Host") not in {f"{h}:{port}" for h in ("127.0.0.1", "localhost")}:  # other websites can't point a name at us
+            if not self.ours():
                 return self.fail(403)
+            u = urlparse(self.path)
+            if u.path == "/issues" and data:
+                past, i = History(data), unquote(u.query)
+                return self.say({"issues": past.issues(i), "status": past.status(i)})
             p = self.find()
             if not p or not p.is_file():
                 return self.fail(404)

@@ -260,7 +260,7 @@ def serve(ds, items, media, out, who, data, port=8765, sampled=True):
                     if fix:
                         fixes.append(fixes.path(data, i["source"]), fix)
                     if row and i["id"] in past.source:
-                        past.add_review({"question": i["id"], "version": past.version(i["id"]), "by": who, "kind": "person", "saw": "footage", **row})
+                        past.add_review({"question": i["id"], "version": past.version(i["id"]), "verifier": past.person(who), **row})
                 except ValueError as x:
                     return self.send(json.dumps({"error": str(x)}).encode())
                 rec = {**{k: i.get(k) for k in ("k", "part", "id", "source", "label", "question", "views", "why", "score")}, **{k: r.get(k) for k in ("verdict", "note", "from", "to")},

@@ -8,6 +8,7 @@ import zipfile
 import pytest
 
 from merqa import cli, convert, explore, fetch, report, review
+from merqa.history import append
 from merqa.baselines import run
 from merqa.data import write_json
 from merqa.score import score_all
@@ -286,7 +287,7 @@ def test_explorer_site(tmp_path):
     allowed, _, _ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
     index = json.loads((out / "data/index.json").read_text())
     assert len(index["questions"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
-    threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779), daemon=True).start()
+    threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779, tmp_path, "ann"), daemon=True).start()
 
     def get(path, **headers):
         for _ in range(50):
@@ -298,6 +299,18 @@ def test_explorer_site(tmp_path):
                 threading.Event().wait(0.1)
     r = get("media/s/" + first["video"]["file"], Range="bytes=10-19")
     assert r.status == 206 and r.read() == bytes(range(10, 20)) and r.headers["Content-Range"] == "bytes 10-19/200"
+    # Issues can be logged from the page, but not from another website's.
+    i = next(iter(ds.questions))
+    append(tmp_path / "history/t.jsonl", [{"question": i, "version": 1, "date": "2026-01-01", "change": "added", "by": "x", "why": "x", "content": "x"}])
+
+    def post(origin):
+        try:
+            return urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:8779/issue", data=json.dumps({"question": i, "note": "vague"}).encode(), headers=origin), timeout=5)
+        except urllib.error.HTTPError as e:
+            return e
+    assert post({"Origin": "http://elsewhere.example"}).status == post({}).status == 403
+    assert json.loads(post({"Origin": "http://127.0.0.1:8779"}).read())["status"] == "flagged"
+    assert json.loads(get("issues?" + i).read())["issues"][0]["by"] == "ann"
     assert get("media/s/other.mp4").status == 404 and get("../s/clips.json").status == 404 and get("", Host="elsewhere.example").status == 403
 
 

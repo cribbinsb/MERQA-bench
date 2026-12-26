@@ -133,20 +133,41 @@ export class Detail {
 
   // At the top of every question: its version, whether it's been verified, and by what.
   standing() {
-    const { q, d } = this, now = (d.reviews || []).filter(r => r.version === q.v), who = [...new Set(now.map(r => r.by))];
-    return h('p', { class: `standing ${q.verification}` }, h('b', {}, label('verification', q.verification)), ` Version ${q.v}, ${d.log.at(-1)?.date || ''}. ${who.length ? `Checked by ${who.join(', ')}. ` : 'Checked by nothing yet. '}`,
-      h('button', { type: 'button', onclick: () => { const x = this.box.querySelector('.past'); x.open = true; this.box.querySelector('#past').scrollIntoView({ behavior: 'smooth' }); } }, `History (${plural(d.log.length, 'change')}, ${plural(d.reviews?.length || 0, 'check')})`));
+    const { q, d } = this, who = { person: 'Human', model: 'AI' }, said = { right: 'right', wrong: 'wrong', unclear: 'couldn’t confirm', bad: 'poor question', differs: 'disagreed', undecided: 'couldn’t say' };
+    return h('section', { class: `standing ${q.verification}` }, h('p', {}, h('b', {}, label('verification', q.verification)), ` Version ${q.v}, ${d.log.at(-1)?.date || ''}. `,
+      h('button', { type: 'button', onclick: () => { const x = this.box.querySelector('.past'); x.open = true; this.box.querySelector('#past').scrollIntoView({ behavior: 'smooth' }); } }, `History (${plural(d.log.length, 'change')}, ${plural(d.reviews?.length || 0, 'check')})`)),
+      d.checks ? h('table', {}, h('tr', {}, ['Checked by', '', 'Version', 'Verdict'].map(x => h('th', {}, x))), d.checks.map(c => h('tr', { class: c.current ? '' : 'old' }, h('td', {}, who[c.kind]), h('td', {}, h('a', { href: '#past', onclick: e => { e.preventDefault(); const x = this.box.querySelector('.who'); x.open = true; x.scrollIntoView({ behavior: 'smooth' }); } }, c.by)), h('td', {}, c.version ? `v${c.version}${c.current ? '' : ', out of date'}` : 'draft, out of date'), h('td', {}, said[c.verdict] + (c.part ? ' (part)' : ''))))) : h('p', {}, 'No person or AI has checked it.'), this.issues());
+  }
+
+  // Possible problems, for a later checker to settle. On your own machine they're saved straight away; on the web they go to GitHub.
+  issues() {
+    const { q, d } = this, who = k => ({ person: 'human', model: 'AI', program: 'automatic check' })[k], all = d.issues || [], open = all.filter(x => !x.outcome);
+    const text = h('textarea', { rows: 3, placeholder: 'What might be wrong?', 'aria-label': 'What might be wrong?' }), said = h('p', { role: 'status' });
+    const send = async () => {
+      if (!text.value.trim()) return text.focus();
+      if (db.index.public) return window.open(`https://github.com/cribbinsb/MERQA-bench/issues/new?title=${encodeURIComponent(`${q.id}, version ${q.v}`)}&body=${encodeURIComponent(text.value.trim() + '\n\n' + location.href)}`, '_blank', 'noopener');
+      try {
+        const r = await (await fetch('issue', { method: 'POST', body: JSON.stringify({ question: q.id, note: text.value }) })).json();
+        if (r.error) throw new Error(r.error);
+        d.issues = r.issues; q.verification = r.status; const old = this.box.querySelector('.standing'); old.replaceWith(this.standing());
+      } catch (e) { said.textContent = `It wasn’t saved: ${e.message}`; }
+    };
+    return h('div', { class: 'issues' },
+      open.length ? h('details', {}, h('summary', {}, `${plural(open.length, 'possible issue')} to check`), h('p', { class: 'hint' }, 'These can give away the answer.'), h('ul', {}, open.map(x => h('li', {}, x.note, h('small', {}, `${x.by} (${who(x.kind)}), ${x.date}, about version ${x.version}`))))) : '',
+      h('details', {}, h('summary', {}, 'Log a possible issue'), text, h('button', { type: 'button', class: 'save', onclick: send }, db.index.public ? 'Continue on GitHub' : 'Save'), said));
   }
 
   // Where the question came from, every change to it, and who has checked it.
   past() {
-    const { q, d } = this, f = d.from, verdict = { right: 'Right', wrong: 'Wrong', unclear: 'Couldn’t confirm it', bad: 'A poor question' }, saw = { footage: 'saw the footage', frames: 'saw still frames', transcript: 'read the transcript', 'text only': 'saw only the text', labels: 'looked at the labels, not the footage' };
+    const { q, d } = this, f = d.from, verdict = { right: 'Right', wrong: 'Wrong', unclear: 'Couldn’t confirm it', bad: 'A poor question', differs: 'A blind check disagreed', undecided: 'Couldn’t say' }, saw = { footage: 'saw the footage', frames: 'saw still frames', transcript: 'read the transcript', 'text only': 'saw only the text', labels: 'looked at the labels, not the footage' };
+    const used = [...new Set([...(d.reviews || []), ...(d.issues || []).flatMap(x => [x, x.settled || {}])].map(x => x.verifier))].map(i => d.verifiers[i]).filter(Boolean);
     const old = (k, v) => v == null ? 'none' : typeof v === 'string' || typeof v === 'number' ? String(v) : k === 'options' ? Object.entries(v).map(([l, t]) => `${l}: ${t}`).join('; ') : null;
     const rows = [['From', f.url ? h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.name) : f.name], ['ID there', f.id], ['Question by', f.wrote], ['Answer by', f.answers], ['What we changed', f.changed], ['Writer’s check', f.checked], ['Terms', f.terms]].filter(r => r[1]);
     return [h('h2', {}, 'Where it came from'), h('dl', {}, rows.flatMap(([a, b]) => [h('dt', {}, a), h('dd', {}, b)])),
       h('h2', { id: 'past' }, 'Verification and history'), h('p', {}, h('b', {}, label('verification', q.verification)), h('small', {}, AXES.verification.values[q.verification][1])),
+      used.length ? h('details', { class: 'who' }, h('summary', {}, `How ${plural(used.length, 'verifier')} checked it`), h('ul', { class: 'log' }, used.map(v => h('li', {}, v.name, h('small', {}, `${{ person: 'A person', model: 'An AI model', program: 'An automatic check' }[v.kind]}, ${saw[v.saw]}${v.agent ? `, run in ${v.agent}` : ''}${v.settings ? `, ${v.settings}` : ''}. ID ${v.id}`), h('p', {}, v.method), v.limits && h('p', {}, `Limits: ${v.limits}`), v.agree > 1 && h('p', {}, `${v.agree} separate runs must find a question right before it passes.`), v.no_prompt && h('p', {}, `No prompt on record: ${v.no_prompt}`), v.prompt && h('p', {}, h('a', { href: `https://github.com/cribbinsb/MERQA-bench/blob/main/data/prompts/${v.prompt}.md`, target: '_blank', rel: 'noopener' }, 'Its exact prompt')))))) : '',
       h('details', { class: 'past' }, h('summary', {}, `${d.reviews ? plural(d.reviews.length, 'review') + ' and ' : ''}${plural(d.log.length, 'change')}`), h('p', { class: 'hint' }, 'These can give away the answer.'),
-      d.reviews ? h('h3', {}, 'Reviews') : '', d.reviews ? h('ul', { class: 'log' }, [...d.reviews].reverse().map(r => h('li', {}, `${verdict[r.verdict]}${r.part ? ', for part of it' : ''}`, h('small', {}, `${r.date}, ${r.version ? `version ${r.version}` : 'an unpublished draft'}. ${r.by} (${{ person: 'a person', model: 'an AI model', program: 'an automatic check' }[r.kind]}) ${saw[r.saw]}.`), r.note && h('p', {}, r.note)))) : '',
-      h('h3', {}, 'Changes'), h('ul', { class: 'log' }, [...d.log].reverse().map(x => h('li', {}, `Version ${x.version}: ${x.why}`, h('small', {}, `${x.date}, ${x.change} by ${x.by}`), Object.entries(x.was || {}).map(([k, v]) => h('p', {}, old(k, v) === null ? `The ${k} changed` : `The ${k} was: ${old(k, v)}`))))))];
+      d.reviews ? h('h3', {}, 'Reviews') : '', d.reviews ? h('ul', { class: 'log' }, [...d.reviews].reverse().map(r => h('li', {}, `${verdict[r.verdict]}${r.part ? ', for part of it' : ''}`, h('small', {}, `${r.date}, ${r.version ? `version ${r.version}` : 'an unpublished draft'}. ${r.by} (${{ person: 'a person', model: 'an AI model' }[r.kind]}) ${saw[r.saw]}.`), r.note && h('p', {}, r.note)))) : '',
+      d.issues?.some(x => x.outcome) ? [h('h3', {}, 'Settled issues'), h('ul', { class: 'log' }, d.issues.filter(x => x.outcome).map(x => h('li', {}, `${x.outcome === 'confirmed' ? 'A real problem' : 'Not a problem'}: ${x.note}`, h('small', {}, `Raised by ${x.by}, ${x.date}, version ${x.version}. Settled by ${x.settled.by} (${x.settled.kind === 'person' ? 'a person' : 'an AI model'}), ${x.settled.date}, version ${x.settled.version}`), h('p', {}, x.settled.note))))] : '', h('h3', {}, 'Changes'), h('ul', { class: 'log' }, [...d.log].reverse().map(x => h('li', {}, `Version ${x.version}: ${x.why}`, h('small', {}, `${x.date}, ${x.change} by ${x.by}`), Object.entries(x.was || {}).map(([k, v]) => h('p', {}, old(k, v) === null ? `The ${k} changed` : `The ${k} was: ${old(k, v)}`))))))];
   }
 }

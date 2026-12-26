@@ -89,7 +89,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 | [docs/scoring.md](docs/scoring.md) | How replies are scored, and what the numbers mean |
 | [docs/format.md](docs/format.md) | The data files: clips, collections, questions and answers |
 | [docs/footage.md](docs/footage.md) | Sources, licences, downloading and converting |
-| [docs/labels.md](docs/labels.md) | Checking and fixing labels, and rebuilding questions |
+| [docs/labels.md](docs/labels.md) | Checking, verifying and fixing labels, and rebuilding questions |
 | [CITATIONS.md](CITATIONS.md) | The datasets this is built on, and how to credit them |
 | [taxonomy.md](taxonomy.md) | How questions are grouped, and declaring what a system can do |
 | [plan.md](plan.md) | The full plan, rules and stages |

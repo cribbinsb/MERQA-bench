@@ -24,6 +24,10 @@ def h(tmp_path):
     return x
 
 
+def who(h, name="m", kind="model", **more):
+    return h.add_verifier(kind, name, "labels" if kind == "program" else "footage", "watched it", "the prompt" if kind == "model" else None, **more)
+
+
 def test_versions_follow_changes(h):
     one, two = build(), build(t_0={"value": "no"})
     assert h.problems(one) == [] and h.pending(two)[0][:2] == ("t-0", "changed")
@@ -63,7 +67,7 @@ def test_fixes_give_their_own_reason(h):
 
 
 def test_review_status(h):
-    say = lambda verdict, by="m", kind="model", version=1, **k: h.add_review({"question": "t-0", "version": version, "by": by, "kind": kind, "saw": "footage", "verdict": verdict, "note": "n", **k})
+    say = lambda verdict, by="m", kind="model", version=1, **k: h.add_review({"question": "t-0", "version": version, "verifier": who(h, by, kind), "verdict": verdict, "note": "n", **k})
     assert h.status("t-0") == "unreviewed"
     say("right", part=True)
     assert h.status("t-0") == "unreviewed"
@@ -78,9 +82,9 @@ def test_review_status(h):
     assert h.status("t-0") == "doubted"
     h.record(build(t_0={"value": "no"}), build(), "me", "x")
     assert h.status("t-0") == "outdated"
-    for bad in ({"version": 3}, {"verdict": "ok"}, {"note": "", "verdict": "wrong"}, {"question": "t-9"}):
+    for bad in ({"version": 3}, {"verdict": "ok"}, {"note": "", "verdict": "wrong"}, {"question": "t-9"}, {"verifier": "nobody"}, {"verifier": who(h, "p", "program")}):
         with pytest.raises(ValueError):
-            h.add_review({"question": "t-0", "version": 1, "by": "m", "kind": "model", "saw": "footage", "verdict": "right", **bad})
+            h.add_review({"question": "t-0", "version": 1, "verifier": who(h), "verdict": "right", **bad})
 
 
 def test_verdicts_file_is_all_or_nothing(tmp_path, h, capsys):
@@ -90,13 +94,16 @@ def test_verdicts_file_is_all_or_nothing(tmp_path, h, capsys):
     write_json(tmp_path / "sources/t/clips.json", list(ds.clips.values()))
     write_json(tmp_path / "sources/t/collections.json", ds.collections)
     args = ["--questions", str(tmp_path / "candidates"), "--sources", str(tmp_path / "sources")]
-    f, go = tmp_path / "v.jsonl", lambda: cli.main(["reviewed", str(tmp_path / "v.jsonl"), *args, "--who", "m", "--kind", "model", "--saw", "footage"])
+    f, go = tmp_path / "v.jsonl", lambda: cli.main(["reviewed", str(tmp_path / "v.jsonl"), *args, "--verifier", who(h)])
     f.write_text("\n".join(json.dumps(x) for x in ({"id": "t-0", "verdict": "right"}, {"id": "t-1", "verdict": "wrong"})))
     with pytest.raises(SystemExit):
         go()
     assert not (tmp_path / "reviews").exists()
     f.write_text("\n".join(json.dumps(x) for x in ({"id": "t-0", "verdict": "right"}, {"id": "t-1", "verdict": "wrong", "note": "n"})))
     assert go() == 0 and len(read_json(tmp_path / "reviews/t.jsonl")) == 2
+    assert cli.main(["issue", *args, "t-2", "vague", "--who", "bob"]) == 0
+    f.write_text(json.dumps({"id": "t-2", "verdict": "right", "issues": {History(tmp_path).issues("t-2")[0]["issue"]: {"outcome": "dismissed", "note": "clear enough"}}}))
+    assert go() == 0 and History(tmp_path).status("t-2") == "passed_model" and cli.main(["issues", *args]) == 0
     assert cli.main(["history", *args]) == cli.main(["history", *args, "t-1"]) == 0
     assert "1 doubted" in capsys.readouterr().out
 
@@ -117,11 +124,14 @@ def test_verification_is_part_of_the_taxonomy(h):
     for q in ds.questions.values():
         q["taxonomy"] = {"needs": ["image"], "combine": False, "steps": ["find"]}
     ds.clips["c"].update(category="cctv", dataset="d")
-    h.add_review({"question": "t-0", "version": 1, "by": "p", "kind": "program", "saw": "labels", "verdict": "right"})
-    h.add_review({"question": "t-1", "version": 1, "by": "p", "kind": "program", "saw": "labels", "verdict": "unclear", "note": "n"})
-    h.add_review({"question": "t-2", "version": 1, "by": "p", "kind": "person", "saw": "footage", "verdict": "right"})
+    h.add_review({"question": "t-1", "version": 1, "verifier": who(h, "p"), "verdict": "unclear", "note": "n"})
+    h.add_review({"question": "t-2", "version": 1, "verifier": who(h, "p", "person"), "verdict": "right"})
     h.mark(ds)
     assert [place(ds, ds.questions[f"t-{i}"])["verification"] for i in range(3)] == ["unreviewed", "doubted", "passed"]
+    got = place(ds, ds.questions["t-2"])
+    assert got["version"] == 1 and [(c["kind"], c["by"], c["version"], c["current"]) for c in got["checks"]] == [("person", "p", 1, True)]
+    h.record(build(t_2={"value": "no"}), build(), "me", "x")
+    assert h.verified("t-2")["status"] == "outdated" and h.verified("t-2")["version"] == 2 and [(c["version"], c["current"]) for c in h.verified("t-2")["checks"]] == [(1, False)]
 
 
 def test_audit_finds_one_event_counted_twice(h):
@@ -132,6 +142,62 @@ def test_audit_finds_one_event_counted_twice(h):
         q["type"] = "count"
     for a in ds.answers.values():
         a["provenance"]["label"] = "person_interacts_with_laptop"
-    assert [x[1] for x in audit.run(ds, h)] == ["t-0"]
+    found = audit.run(ds, h)
+    assert [x[1] for x in found] == ["t-0"]
+    h.add_issue("t-0", found[0][2], audit.verifier(h, found[0][0]))
+    assert audit.run(ds, h) == []
+    h.raised.clear()
     ds.questions["t-0"]["rule"] = "Spells less than 5 seconds apart are one."
     assert audit.run(ds, h) == []
+
+
+def test_issues_block_passing_until_settled(h):
+    right = lambda: h.add_review({"question": "t-0", "version": h.version("t-0"), "verifier": h.person("ann"), "verdict": "right"})
+    one, two = h.add_issue("t-0", "two people fit", who(h, "check", "program")), h.add_issue("t-0", "vague", h.person("bob"))
+    assert h.status("t-0") == "flagged" and h.verified("t-0")["issues"] == 2
+    right()
+    assert h.status("t-0") == "flagged"
+    with pytest.raises(ValueError):
+        h.settle(one["issue"], "dismissed", "n", who(h, "check", "program"))
+    h.settle(one["issue"], "dismissed", "only one does", h.person("ann"))
+    with pytest.raises(ValueError):
+        h.settle(one["issue"], "confirmed", "n", h.person("ann"))
+    h.settle(two["issue"], "confirmed", "it is", h.person("ann"))
+    assert h.status("t-0") == "doubted" and h.problems(build()) == []
+    h.record(build(t_0={"value": "no"}), build(), "me", "reworded")
+    fresh = History(h.data)
+    assert fresh.status("t-0") == "outdated" and [x["outcome"] for x in fresh.issues("t-0")] == ["dismissed", "confirmed"]
+    with pytest.raises(ValueError):
+        h.add_issue("t-0", " ", h.person("bob"))
+
+
+def test_verifiers_cannot_be_changed_unnoticed(h):
+    a, b = who(h), h.add_verifier("model", "m", "footage", "watched it", "another prompt")
+    assert a != b and who(h) == a and len(read_json(h.data / "verifiers.jsonl")) == 2 and h.problems(build()) == []
+    with pytest.raises(ValueError):
+        h.add_verifier("model", "m", "footage", "watched it")  # no prompt, and no reason why
+    f = h.data / "verifiers.jsonl"
+    f.write_text(f.read_text().replace("watched it", "searched it all", 1))
+    (h.data / f"prompts/{h.verifiers[b]['prompt']}.md").write_text("nicer prompt")
+    assert [x[0] for x in History(h.data).problems(build())] == [a, b]
+
+
+def test_runs_must_agree_and_a_person_overrules_a_model(h):
+    v = who(h, agree=2)
+    runs = [h.add_run({"verifier": v, "n": n}) for n in (1, 2)]
+    say = lambda n, verdict, i="t-0": h.add_review({"question": i, "version": 1, "verifier": v, "run": runs[n], "verdict": verdict, "note": "n"})
+    say(0, "right")
+    assert h.status("t-0") == "unreviewed"
+    say(0, "right")
+    assert h.status("t-0") == "unreviewed"
+    say(1, "right")
+    assert h.status("t-0") == "passed_model"
+    say(0, "right", "t-1"), say(1, "undecided", "t-1")
+    assert h.status("t-1") == "unreviewed"
+    say(1, "wrong", "t-1")
+    assert h.status("t-1") == "doubted"
+    h.add_review({"question": "t-1", "version": 1, "verifier": h.person("ann"), "verdict": "right"})
+    assert h.status("t-1") == "passed" and h.problems(build()) == []
+    f = h.data / f"runs/{runs[0]}.json"
+    f.write_text(f.read_text().replace("1", "3", 1))
+    assert "bad run" in str(History(h.data).problems(build()))

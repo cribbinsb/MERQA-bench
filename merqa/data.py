@@ -53,7 +53,7 @@ class Dataset:
     answers: dict = field(default_factory=dict)
     layouts: dict = field(default_factory=dict)  # dataset -> where its cameras are, for the few that have it
 
-    verification: dict = field(default_factory=dict)  # question id -> its status, from the reviews; see history.py
+    verification: dict = field(default_factory=dict)  # question id -> its status, version and who checked which version; see History.verified
 
     @classmethod
     def load(cls, questions_dir, sources_dir, answers=True):
