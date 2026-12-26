@@ -182,7 +182,10 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     for kind, group in sorted({(x["kind"], sense(x)) for x in todo}):  # each is judged by its own traps, so each needs enough
         real = [x for x in todo if (x["kind"], sense(x)) == (kind, group) and not x["trap"]]
         want = max(ENOUGH + 2, -int(-TRAPS * len(real)))
-        for n, x in enumerate((rng.sample(real, len(real)) * want)[:want]):
+        made = lambda: sum(x["trap"] and (x["kind"], sense(x)) == (kind, group) for x in todo)
+        for n, x in enumerate(rng.sample(real, len(real)) * want):
+            if made() >= want:
+                break
             q, a = ds.questions[x["question"]], ds.answers[x["question"]]
             if kind == "spot":
                 t = x["cuts"][x["target"]]
