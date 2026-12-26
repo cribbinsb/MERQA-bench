@@ -307,20 +307,24 @@ def cut_batches(ds, out, key, media, originals, jobs=4):
 def self_test(folder):
     """Something with known answers, to find out whether a checker can really see movement and hear sound. The answers aren't in it."""
     folder.mkdir()
-    beeps, colours = (1, 2.5, 6, 7, 8.5), ("red", "green", "yellow")
+    beeps, colours = BEEPS, ("red", "green", "yellow")
     snd = "+".join(f"between(t,{b},{b + 0.3})" for b in beeps)
     x = "if(lt(t,4),100+t*200,900-(t-4)*200)"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=1280x720:r=25:d=10", "-f", "lavfi", "-i", "color=c=blue:s=120x120:r=25:d=10", "-f", "lavfi", "-i", f"aevalsrc='0.4*sin(2*PI*880*t)*({snd})':d=10",
                     "-filter_complex", f"[0][1]overlay=x='{x}':y=300,drawtext=text='K7':enable='between(t,5,6)':x=600:y=80:fontsize=90:fontcolor={colours[2]}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(folder / "test.mp4")], check=True)
 
 
-SELF = {"beeps": 5, "square_turns_round_at": 4, "text": "K7"}
+BEEPS = (1, 2.5, 6, 7, 8.5)  # seconds into the self-test
+SELF = {"beeps": len(BEEPS), "square_turns_round_at": 4, "text": "K7"}
 
 
 def self_passed(r):
     """What a checker showed it can do."""
     see = str(r.get("text", "")).strip().upper() == SELF["text"] and isinstance(r.get("square_turns_round_at"), (int, float)) and abs(r["square_turns_round_at"] - SELF["square_turns_round_at"]) <= 0.7
-    return {"see": see, "hear": r.get("beeps") == SELF["beeps"]}
+    # Some models hear in steps of a second and count a beep at 2.5 s twice. Saying when each one was is better proof than the count.
+    at = r.get("beep_times") or []
+    times = bool(at) and len(at) <= len(BEEPS) + 1 and all(min(abs(a - b) for a in at) <= 0.6 for b in BEEPS) and all(min(abs(a - b) for b in BEEPS) <= 0.6 for a in at)
+    return {"see": see, "hear": r.get("beeps") == SELF["beeps"] or times}
 
 
 def judge(k, r, q):
