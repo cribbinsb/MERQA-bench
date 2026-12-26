@@ -77,8 +77,11 @@ def one(src, dst, h264=False, keys=()):
     """Returns a line for the manifest. A file that's small enough already, and wouldn't get smaller, is copied."""
     note = Path(f"{dst}.json")
     if dst.exists() and note.exists():
-        old = json.loads(note.read_text())
-        if old["from_bytes"] == src.stat().st_size and old.get("h264", False) == h264 and old.get("keys", list(keys)) == list(keys):
+        try:
+            old = json.loads(note.read_text())
+        except ValueError:  # a crash can leave it empty
+            old = {}
+        if old.get("bytes") == dst.stat().st_size and old["from_bytes"] == src.stat().st_size and old.get("h264", False) == h264 and old.get("keys", list(keys)) == list(keys):
             return old
     dst.parent.mkdir(parents=True, exist_ok=True)
     tmp, info = dst.with_name(dst.name + ".part"), look(src)
