@@ -151,7 +151,7 @@ class Out:
 
     def save(self):
         save(self.ds, self.source, self.out, self.fixes)
-        used = {c for q in self.ds.questions.values() for c, _, _ in self.ds.scope(q)}
+        used = {c for q in self.ds.questions.values() for c, _, _ in self.ds.scope(q)} | {self.ds.picture(q)["clip"] for q in self.ds.questions.values() if q.get("picture")}
         cols = {e["collection"] for q in self.ds.questions.values() for e in q["scope"] if "collection" in e}
         if cols:
             write_json(self.out / f"sources/{self.source}/collections.json", {k: v for k, v in sorted(self.ds.collections.items()) if k in cols})

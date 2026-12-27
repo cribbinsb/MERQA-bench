@@ -66,7 +66,7 @@ export class Detail {
 
   asked() {
     const d = this.d, n = this.ids().length, end = d.now && new Date(d.now), nominal = this.d.clips[d.scope[0].clip].nominal;
-    const p = d.picture, shot = p && (p.file ? h('img', { class: 'shot', src: p.file, alt: 'The picture that is part of this question, with one thing outlined in yellow' }) : h('p', { class: 'hint' }, `This question comes with a picture, which isn’t shown here. It’s from ${p.clip} at ${clock(p.time)}.`));
+    const p = d.picture, shot = p && (p.file ? h('img', { class: 'shot', src: p.file, alt: 'The picture that is part of this question, with one thing outlined in yellow' }) : h('p', { class: 'hint' }, `This question comes with a picture, which isn’t shown here.${p.clip ? ` It’s from ${p.clip} at ${clock(p.time)}.` : ''}`));
     return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
   }
 

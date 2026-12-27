@@ -218,7 +218,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         cuts = None if why else ds.scope(q) if kind == "whole" else cut_for(ds, q, a, r, *((WIDE, 10) if wide else ()))
         if not why and not cuts:
             why = "moments too long"
-        if not why and any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({q["picture"]["clip"]} if q.get("picture") else set())):
+        if not why and any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({ds.picture(q)["clip"]} if ds.picture(q) else set())):
             why = "footage not here"
         return why, kind, cuts
 
@@ -313,6 +313,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         rng.shuffle(words)
         todo += [{"kind": "read", "trap": False, "question": i, "cuts": []} for i in words]
     keys, batches, fill, part = {}, defaultdict(list), [0, 0, 0, 0], None
+    source = lambda q: ds.picture(q) | ({"close": True} if "hidden" in q["picture"] else {})  # where to cut the picture from; only the key has it
     for n, x in enumerate(todo):
         size = (1, len(x["cuts"]), sum(e - s for _, s, e in x["cuts"]))
         stage = 1 + ("whole", "each", "read").index(x["kind"]) if x["kind"] in ("whole", "each", "read") else 0
@@ -325,7 +326,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             batches[b].append({"packet": p, "kind": "each", **evidence.told_each(x, ds), "clips": [f"{p}-{l}" for l in "abcdef"[:len(x["cuts"])]]})
             keys[p] = {**x, "batch": b}
             if ds.questions[x["asked"]].get("picture"):
-                keys[p]["picture"], batches[b][-1]["picture"] = ds.questions[x["asked"]]["picture"], f"{p}-picture.jpg"
+                keys[p]["picture"], batches[b][-1]["picture"] = source(ds.questions[x["asked"]]), f"{p}-picture.jpg"
             continue
         q, a = ds.questions[x["question"]], ds.answers[x["question"]]
         p = digest([seed, out.name, x["question"], x["trap"], x.get("n"), x["kind"], "packet"])[:10]
@@ -347,7 +348,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         if q.get("picture"):
             packet["picture"] = f"{p}-picture.jpg"
         batches[b].append(packet)
-        keys[p] = {**x, "batch": b, "version": history.version(x["question"]), "value": a.get("value"), **({"picture": q["picture"]} if q.get("picture") else {})}
+        keys[p] = {**x, "batch": b, "version": history.version(x["question"]), "value": a.get("value"), **({"picture": source(q)} if q.get("picture") else {})}
     (out / "replies").mkdir(parents=True)
     self_test(out / "self-test")
     shutil.copy(WHERE.parent / "docs/verifying.md", out / "PROMPT.md")
@@ -382,7 +383,7 @@ def cut_batches(ds, out, key, media, originals, jobs=4):
             for p in ps:
                 if x := k["packets"][p["packet"]].get("picture"):
                     pic, _, start, *_ = find(ds.clips[x["clip"]], media, originals)
-                    picture.cut(pic, start + x["time"], x, out / b / p["picture"])
+                    picture.cut(pic, start + x["time"], x, out / b / p["picture"], x.get("close", False))
             write_json(out / b / "packets.json", ps)
 
 

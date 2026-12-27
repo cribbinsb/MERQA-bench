@@ -80,6 +80,11 @@ class Dataset:
                 out.append((x["clip"], float(x.get("start", 0)), float(x.get("end", self.duration(x["clip"])))))
         return out
 
+    def picture(self, question):
+        """Where the question's picture is cut from: {"clip", "time", "box"}, and any "blur". None if it has none, or it's kept with an answer that isn't loaded."""
+        p = question.get("picture")
+        return self.answers.get(question["id"], {}).get("picture_from") if p and "hidden" in p else p
+
     def duration(self, clip):
         part = self.clips[clip]["part"]
         return part["end"] - part["start"]

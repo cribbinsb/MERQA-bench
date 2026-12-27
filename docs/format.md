@@ -85,7 +85,8 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`time`** is in clip time. **`box`** is the left, top, right and bottom of what's outlined, as shares of the frame's width and height.
 - **What's shown** is that part of the frame with some room around it and a yellow outline. `merqa export` makes it from the footage.
 - **It must come from outside the footage in `scope`**, or it could give the answer away. It can be another time in the same clip, or another camera or recording. The question's rule says how it relates to the footage to search.
-- **`blur`** is optional: a list of boxes like `box`, to hide such things as faces. They're blurred before anything is shown.
+- **If its clip isn't in `scope` at all, or anything in it is blurred, where it's from is kept with the answer.** Otherwise someone could look up the original. The question then has only a fingerprint, `"picture": {"hidden": "03b9..."}`, and the answer has the rest as `picture_from`. Such pictures are cut close, and systems and visitors see only the finished image. `picture.hide()` makes the fingerprint, and `merqa check` compares them.
+- **`blur`** is optional, and only in `picture_from`: a list of boxes like `box`, to hide such things as faces and number plates. They're blurred before anything is shown.
 - **Nothing is stored about it in `taxonomy`.** The question's *Asked with* value, `text_and_picture`, is worked out from this field. Every other question is `text`.
 
 ## Answer

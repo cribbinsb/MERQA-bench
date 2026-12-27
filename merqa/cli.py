@@ -220,7 +220,8 @@ def cmd_stats(a):
 
 def cmd_export(a):
     """What a system is given: no taxonomy, answers or nesting."""
-    ds, p = load(a, False), profile(a.profile)
+    ds, p = load(a), profile(a.profile)
+    pictures, ds.answers = {i: ds.picture(q) for i, q in ds.questions.items()}, {}  # some pictures' sources are kept with the answers
     if a.media:
         join.place(ds, a.media)
     only = set(read_json(a.only)) if a.only else None
@@ -236,13 +237,14 @@ def cmd_export(a):
         if q.get("options"):
             out[-1]["options"] = {k: codes.text(v) for k, v in q["options"].items()}
         if q.get("picture"):
-            x = q["picture"]
-            used.add(x["clip"])
-            out[-1]["picture"] = {**x, "clip": codes.clips[x["clip"]]}
-            f = a.media and Path(a.media, ds.clips[x["clip"]]["video"]["file"])
+            x, secret = pictures[q["id"]], "hidden" in q["picture"]
+            out[-1]["picture"] = {} if secret else {**x, "clip": codes.clips[x["clip"]]}
+            if not secret:
+                used.add(x["clip"])
+            f = a.media and x and Path(a.media, ds.clips[x["clip"]]["video"]["file"])
             if f and f.exists():
                 out[-1]["picture"]["file"] = f"pictures/{codes.questions[q['id']]}.jpg"
-                picture.cut(f, ds.clips[x["clip"]]["part"]["start"] + x["time"], x, Path(a.out, out[-1]["picture"]["file"]))
+                picture.cut(f, ds.clips[x["clip"]]["part"]["start"] + x["time"], x, Path(a.out, out[-1]["picture"]["file"]), secret)
     cols = {e["collection"] for q in qs for e in q["scope"] if "collection" in e}
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
     write_json(Path(a.out, "questions.json"), out)
