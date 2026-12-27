@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,270 different candidate questions (6,955 with the ones asked again over other footage). They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,335 different candidate questions (7,020 with the ones asked again over other footage). They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -76,7 +76,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 
 - **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Most haven't passed a check.** Leaving out copies, 1,678 of 5,937 questions have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. For another 630, two such checks agreed that marked moments are real, but not that none are missing. 992 have an open problem, mostly imported questions whose published answers the checker disputes, and 394 were corrected and need checking again. The rest have no result yet. `merqa history --questions data/candidates` gives the current numbers.
+- **Most haven't passed a check.** Leaving out copies, 1,678 of 6,335 questions have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. For another 630, two such checks agreed that marked moments are real, but not that none are missing. 992 have an open problem, mostly imported questions whose published answers the checker disputes, and 394 were corrected and need checking again. The rest have no result yet. `merqa history --questions data/candidates` gives the current numbers.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
 - **All the answers here are public.** Use this version for development, not for ranking systems.
