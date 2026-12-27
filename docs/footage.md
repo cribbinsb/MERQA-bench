@@ -50,6 +50,14 @@ All footage together is about 0.9 TB, so start with one source. Files already th
 
 About a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources.
 
+## Watching part of a recording
+
+```
+python3 -m merqa.cli clip starss-room23-mix001 0:07 0:15 --questions data/candidates --media footage
+```
+
+This copies the piece into a small file, without encoding the picture again, so it takes a few seconds at most. Times are from the start of the clip, in seconds or as `2:14.9`. A piece can only start where the video has a complete picture, so there may be a few seconds extra in front. It prints which seconds of the new file you asked for.
+
 ## The standard edition
 
 Scores should be made with the **standard edition** of the footage, so that systems are compared on the same pictures. A run on the original files should say so.

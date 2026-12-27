@@ -389,6 +389,25 @@ def cmd_fetch(a):
     return bool(left)
 
 
+def cmd_clip(a):
+    from .clip import piece, seconds
+    from .verify import find
+    ds = load(a)
+    c = ds.clips.get(a.clip)
+    if not c:
+        raise SystemExit(f"no clip called {a.clip}")
+    lo, hi = seconds(a.start), min(seconds(a.end), ds.duration(a.clip))
+    if not 0 <= lo < hi:
+        raise SystemExit(f"{a.clip} lasts {ds.duration(a.clip):.1f} s, and the end must come after the start")
+    src = find(c, a.media, a.originals)
+    if not src:
+        raise SystemExit("its footage isn't here; see merqa fetch")
+    out = Path(a.out or f"{a.clip}_{lo:g}-{hi:g}.{'mp4' if src[0] else 'm4a'}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    s, e = piece(src, lo, hi, out)
+    print(f"{out}: what you asked for is {s} s to {e} s in this file")
+
+
 def cmd_convert(a):
     return bool(convert.convert(load(a, False, every=True), a.media, a.out, a.only, a.h264, a.jobs))
 
@@ -471,6 +490,8 @@ def main(argv=None):
     s.add_argument("--out")
     s = add("fetch", cmd_fetch, "Download and check the footage")
     s.add_argument("--media", required=True); s.add_argument("--deep", action="store_true", help="also check hashes"); s.add_argument("--dry-run", action="store_true")
+    s = add("clip", cmd_clip, "Get part of a recording as a small file to watch, without encoding it again")
+    s.add_argument("clip"); s.add_argument("start", help="seconds, or 2:14.9"); s.add_argument("end"); s.add_argument("--media", required=True, help="the folder with the footage"); s.add_argument("--originals", help="another folder to look in"); s.add_argument("--out", help="the file to write")
     s = add("convert", cmd_convert, "Make the standard edition of the footage: 1280 pixels, up to 30 frames a second, AV1")
     s.add_argument("--media", required=True); s.add_argument("--out", required=True); s.add_argument("--only", nargs="*", help="only files whose path starts with one of these")
     s.add_argument("--h264", action="store_true", help="for software that can't read AV1; larger files"); s.add_argument("--jobs", type=int, default=5)
