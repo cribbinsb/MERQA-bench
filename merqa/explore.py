@@ -126,14 +126,15 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
-                  "log": [{k: x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}
-            if x := q.get("picture"):
-                f = files[x["clip"]]
-                used.add(x["clip"])
-                d["picture"] = {"clip": x["clip"], "time": x["time"]}
+                  "log": [{k: {j: v for j, v in x[k].items() if j != "picture_from"} if k == "was" else x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}
+            if x := ds.picture(q):
+                f, secret = files[x["clip"]], "hidden" in q["picture"]
+                d["picture"] = {} if secret else {"clip": x["clip"], "time": x["time"]}
+                if not secret:
+                    used.add(x["clip"])
                 if f["local"]:
                     d["picture"]["file"] = f"pictures/{short(i)}.jpg"
-                    shots[short(i)] = (f["local"], f["at"] + x["time"], x)
+                    shots[short(i)] = (f["local"], f["at"] + x["time"], x, secret)
             if past.issues(i):
                 d["issues"] = past.issues(i)
             if past.reviews.get(i):
@@ -197,7 +198,7 @@ def pictures(stills, clips, shots, out, jobs=4):
         for n, _ in enumerate(pool.map(run, todo), 1):
             if n % 200 == 0:
                 print(f"{n} of {len(todo)} pictures", flush=True)
-        list(pool.map(lambda x: picture.cut(*x[1], Path(out, "pictures", f"{x[0]}.jpg")), sorted(shots.items())))
+        list(pool.map(lambda x: picture.cut(*x[1][:3], Path(out, "pictures", f"{x[0]}.jpg"), x[1][3]), sorted(shots.items())))
     print(f"{len(shots)} questions' own pictures made")
     print(f"{len(todo) - len(bad)} pictures made, {len(bad)} failed" + (f", such as {bad[0]}" if bad else ""), flush=True)
 

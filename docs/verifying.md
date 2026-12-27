@@ -61,7 +61,7 @@ The rest of this step is for whoever does the batch. Each packet stands alone, a
 
 First read the question and its `rule`. Then open **every** clip in the packet, looking at the video and not just the stills if you can. Write down what you see before you decide, with times in the clip. If something nearly fits, say what differs; that's often what we need to repair the question.
 
-If a packet has a `picture`, it's part of the question. Look at it before the clips. "The thing outlined in the picture" is what the yellow line is drawn around, and it must be that very thing, not just one of the same kind. The rule says where the picture is from. It's never from the footage in question.
+If a packet has a `picture`, it's part of the question. Look at it before the clips. "The thing outlined in the picture" is what the yellow line is drawn around, and it must be that very thing, not just one of the same kind. The rule says what kind of place the picture is from. It's never from the footage in question.
 
 ### `spot` packets
 

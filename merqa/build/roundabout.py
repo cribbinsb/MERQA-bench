@@ -5,6 +5,7 @@ RoundaboutHD labels every vehicle on every camera, says which ones are the same,
     python -m merqa.build.roundabout --root bath_1574/RoundaboutHD --out data
 """
 import argparse
+import hashlib
 import re
 import xml.etree.ElementTree as ET
 import zipfile
@@ -12,6 +13,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from ..data import read_json
+from ..picture import hide
 from . import written
 from .common import LETTERS, Out, existing, like, probe, rng_for
 
@@ -29,7 +31,31 @@ NEAR = {"car": {"SUV", "minivan"}, "SUV": {"car", "minivan"}, "minivan": {"car",
 PLURAL = {"pickup truck": "pickup trucks", "van": "vans", "lorry": "lorries"}
 RULE = "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles."
 LORRY = " A lorry is a heavy truck; pickup trucks and vans are separate kinds."
+PICTURE_RULE = ("The picture is from another camera on the same road, during the same ten minutes. A number plate in it may be blurred. Only this very vehicle counts, not another that's like it, and it may never appear. "
+                "Each time runs from when it can first be made out to when it leaves the picture.")
 WANT = {"kind": 40, "later": 40, "next": 25, "first": 20, "count": 16, "colour": 25}
+
+# Vehicles shown in a picture from one camera and looked for on others: camera, vehicle, frame, question type, cameras to search, and the number plate (or driver) to blur.
+# Each was picked by eye, after looking at every vehicle of the same kind and a similar colour on all four cameras, because nothing else there looks the same.
+# Everything a detector finds that has no label was looked at too, so the ones with no other sighting really don't have one.
+PICTURED = [
+    (4, 283, 7023, "choice", "123", (0.33, 0.905, 0.35, 0.943)), (3, 195, 3332, "choice", "124"), (2, 124, 2578, "choice", "134", (0.253, 0.886, 0.277, 0.925)),
+    (1, 291, 4908, "find_all", "234", (0.337, 0.386, 0.348, 0.4)), (1, 384, 6604, "find_first", "234", (0.118, 0.908, 0.152, 0.954)),
+    (4, 285, 7107, "find_all", "123", (0.409, 0.535, 0.422, 0.554)), (4, 145, 3383, "find_all", "123", (0.42, 0.517, 0.428, 0.541)), (3, 377, 6788, "count", "124"),
+    (4, 272, 6845, "find_first", "123", (0.439, 0.532, 0.453, 0.553)), (2, 338, 7602, "find_first", "134", (0.2, 0.922, 0.225, 0.961)), (2, 91, 2074, "find_first", "134"),
+    (2, 357, 7902, "count", "134"), (4, 359, 8748, "find_all", "123"), (4, 185, 5178, "yes_no", "23"), (1, 236, 4177, "choice", "234"), (2, 163, 3646, "count", "134"),
+    (2, 136, 3063, "find_first", "134", (0.489, 0.532, 0.509, 0.566)), (4, 57, 1243, "yes_no", "123", (0.607, 0.575, 0.621, 0.604)), (4, 330, 8340, "count", "12"),
+    (1, 123, 1914, "find_all", "234", (0.425, 0.326, 0.436, 0.345)), (1, 194, 3199, "yes_no", "234", (0.429, 0.324, 0.441, 0.342)),
+    (4, 166, 4283, "count", "123", (0.389, 0.903, 0.417, 0.952)), (1, 444, 7537, "find_first", "234", (0.423, 0.486, 0.438, 0.512)),
+    (2, 375, 8274, "find_all", "134", (0.532, 0.582, 0.55, 0.611)), (4, 89, 2522, "choice", "123"), (4, 313, 7980, "find_all", "123", (0.079, 0.904, 0.1, 0.937)),
+    (4, 84, 2214, "find_all", "12", (0.345, 0.943, 0.368, 0.978)), (4, 191, 5286, "yes_no", "123"), (2, 231, 4765, "choice", "134", (0.187, 0.934, 0.217, 0.991)),
+    (1, 223, 4178, "find_first", "234"), (2, 254, 5462, "count", "134"), (2, 141, 3102, "find_first", "134", (0.211, 0.875, 0.237, 0.919)),
+    (3, 128, 2048, "find_all", "124", (0.294, 0.89, 0.322, 0.94)), (2, 204, 4288, "find_all", "134"), (1, 15, 344, "yes_no", "234"),
+    (3, 29, 569, "find_all", "124", (0.036, 0.379, 0.049, 0.411)), (1, 152, 2520, "count", "234"), (4, 119, 2920, "choice", "123"), (2, 360, 8121, "yes_no", "134"),
+    (4, 65, 1565, "find_all", "123"), (4, 56, 1422, "count", "123"), (3, 328, 5922, "choice", "124", (0.285, 0.895, 0.307, 0.931)),
+    (3, 494, 8760, "yes_no", "124", (0.576, 0.558, 0.599, 0.591)), (4, 25, 416, "find_all", "123"), (3, 515, 8937, "count", "124", (0.584, 0.584, 0.6, 0.613)),
+    (1, 55, 624, "yes_no", "2"),
+]
 
 
 def clock(t):
@@ -66,7 +92,7 @@ def load(root):
     for (cam, i), b in boxes.items():
         colour, make, model, kind, note = info[cam].get(i, ("", "", "", None, ""))
         size = sorted((y2 - y1) for _, y1, _, y2 in b.values())
-        cars[cam, i] = {"cam": cam, "s": (min(b) - 1) / FPS, "e": max(b) / FPS, "colour": COLOURS.get(colour), "dark": colour.startswith("dark"), "make": make, "model": model, "kind": kind, "note": note, "size": size[-1],
+        cars[cam, i] = {"cam": cam, "s": (min(b) - 1) / FPS, "e": max(b) / FPS, "colour": COLOURS.get(colour), "dark": colour.startswith("dark"), "make": make, "model": model, "kind": kind, "note": note, "size": size[-1], "boxes": b,
                         "split": "two id" in note or "Same to" in note}
     links = defaultdict(lambda: defaultdict(Counter))
     index = defaultdict(list)
@@ -222,6 +248,26 @@ def main():
             made["colour"] += out.add({"id": key, "type": "choice", "category": "cctv", "question": f"What colour is the {x['kind']} that drives past camera {x['cam']} at about {clock(t)}?",
                                        "options": {l: o.capitalize() for l, o in zip(LETTERS, opts)}, "scope": [{"clip": cid(x["cam"])}], "use": ["video"], "taxonomy": tax(["find", "describe"])},
                                       {"value": LETTERS[opts.index(x["colour"])], "events": [[view(x["cam"], x["s"], x["e"])]], "provenance": dict(prov)})
+    size = 3840, 2160
+    for c, i, f, kind, cams, *blur in PICTURED:
+        rest = [int(z) for z in cams]
+        seen = sorted((cars[k] for v in same.values() if (c, i) in v.values() for z, k in v.items() if z in rest), key=lambda x: x["s"])
+        views = [[view(x["cam"], x["s"], x["e"])] for x in seen]
+        box = [round(min(1, max(0, v) / size[n % 2]), 4) for n, v in enumerate(cars[c, i]["boxes"][f])]
+        source = {"clip": cid(c), "time": round((f - 1.5) / FPS, 3), "box": box, **({"blur": [list(b) for b in blur]} if blur else {})}
+        where, it = "camera " + re.sub(r", (?=\d$)", " or ", ", ".join(cams)), "the vehicle in the picture"
+        text, steps, ans = {"find_all": (f"Find every time {it} drives past {where}.", [], {}),
+                            "find_first": (f"Find the first time {it} drives past {where}.", ["order"], {}),
+                            "count": (f"How many times does {it} drive past {where} in this footage?", ["count"], {"value": len(views)}),
+                            "yes_no": (f"Does {it} drive past {where} in this footage?", [], {"value": "yes" if views else "no"}),
+                            "choice": (f"Which of these cameras does {it} drive past?", [], {"value": "ABCD"[rest.index(seen[0]["cam"])] if seen else "D"})}[kind]
+        q = {"id": f"picture-{hashlib.sha1(f'{c} {i} {kind}'.encode()).hexdigest()[:10]}", "type": kind, "category": "cctv", "question": text, "rule": PICTURE_RULE + " The cameras all started at the same moment." * (kind == "find_first"), "scope": [{"clip": cid(z)} for z in rest],
+             "use": ["video"], "taxonomy": tax(["find", "follow", *steps]), "picture": hide(source)}
+        if kind == "choice":
+            assert len(rest) == 3 and len(seen) <= 1
+            q["options"] = dict(zip("ABCD", [f"Camera {z}" for z in rest] + ["None of them"]))
+        made["picture"] += out.add(q, {**ans, "events": views, "picture_from": source, "provenance": dict(prov)})
+        made["picture, never appears"] += not views
     print(dict(made))
     hand = Path(a.out, "written/roundabout.json")
     if hand.exists():

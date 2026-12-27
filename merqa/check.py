@@ -12,7 +12,7 @@ CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "
              "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
 QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
                  "taxonomy", "time_limit", "nest"}
-ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance"}
+ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from"}
 NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
@@ -84,7 +84,7 @@ def check_question(ds, q):
         e.append("scope lists the same footage twice")
     if e:
         return e
-    if "picture" in q and (bad := picture.problem(ds, q["picture"], scope)):
+    if "picture" in q and (bad := picture.problem(ds, q, scope)):
         e.append(bad)
     if "picture" in q and "video" not in use:
         e.append("has a picture, but video is not in use")
@@ -107,6 +107,8 @@ def check_question(ds, q):
 def check_answer(ds, q, a, tiling=True):
     e = [f"unknown field {k}" for k in set(a) - ANSWER_KEYS]
     kind, scope = q["type"], ds.scope(q)
+    if "picture_from" in a and "hidden" not in q.get("picture", {}):
+        e.append("picture_from is only for a question whose picture hides where it's from")
     if not a.get("group"):
         e.append("missing group")
     if not a.get("checking"):
@@ -161,8 +163,9 @@ def check_answer(ds, q, a, tiling=True):
 
 def check_order(ds, kind, events, ignore):
     clips = {v[0] for ev in events for v in ev} | {i[0] for i in ignore}
-    if len(clips) > 1 and any(ds.clock(c) is None for c in clips):
-        return ["first or last across clips needs wall-clock times"]
+    together = {(ds.clips[c].get("sync"), ds.clips[c]["part"]["start"]) for c in clips}  # cameras that started together need no clock
+    if len(clips) > 1 and any(ds.clock(c) is None for c in clips) and (len(together) > 1 or None in {s for s, _ in together}):
+        return ["first or last across clips needs wall-clock times, or cameras that started together"]
     zero = {c: ds.clock(c) or 0 if len(clips) > 1 else 0 for c in clips}
     err = max(ds.clips[c].get("sync_error") or 0 for c in clips) if len(clips) > 1 else 0
     at = sorted(min(zero[v[0]] + v[1] for v in ev) for ev in events)

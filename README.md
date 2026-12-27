@@ -28,7 +28,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 922 of the drone questions are ReVA's own, with its published answers. They're simple, and each covers 24 seconds of a flight.
 
-57 HD-EPIC questions come with a picture of the thing to look for. If your system can't take pictures, put `"pictures": false` in its profile.
+146 questions come with a picture of what to look for: a thing (57, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
 Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
 
