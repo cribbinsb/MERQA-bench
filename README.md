@@ -11,22 +11,22 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,335 different candidate questions (7,020 with the ones asked again over other footage). They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,296 different candidate questions (6,978 with the ones asked again over other footage). They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
-| Body-worn and head-worn | 1,385 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,162 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
-| Indoor cameras | 747 | STARSS23, MultiSensor-Home, CHIRLA |
-| General video | 383 | MINERVA, Out the Window, AgentVidBench |
+| Body-worn and head-worn | 1,491 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
+| Fixed CCTV and street | 1,423 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Indoor cameras | 746 | STARSS23, MultiSensor-Home, CHIRLA |
+| General video | 400 | MINERVA, Out the Window, AgentVidBench |
 | Vehicle | 458 | L2D, PIE, BDD-X |
-| Film | 253 | MF2, MINERVA |
-| Drone | 1,292 | KABR, MEVA drones, Okutama-Action, ReVA |
+| Film | 252 | MF2, MINERVA |
+| Drone | 1,269 | KABR, MEVA drones, Okutama-Action, ReVA |
 | Sound only (scored apart) | 257 | NOTSOFAR-1 meetings |
 
-922 of the drone questions are ReVA's own, with its published answers. They're simple, and each covers 24 seconds of a flight.
+About 900 of the drone questions are ReVA's own. We corrected about half of them after checks found faults, mostly a second option that was also right. They're simple, and each covers 24 seconds of a flight.
 
 146 questions come with a picture of what to look for: a thing (57, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
@@ -76,7 +76,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 
 - **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Most haven't passed a check.** Leaving out copies, 1,678 of 6,335 questions have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. For another 630, two such checks agreed that marked moments are real, but not that none are missing. 992 have an open problem, mostly imported questions whose published answers the checker disputes, and 394 were corrected and need checking again. The rest have no result yet. `merqa history --questions data/candidates` gives the current numbers.
+- **Most haven't passed a check.** Leaving out copies, 1,708 of 6,296 questions have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. For another 630, two such checks agreed that marked moments are real, but not that none are missing. 363 have an open problem, and 926 were corrected and need checking again. Some of those corrections change answers that were published with the footage; the original is kept in each question's history. The rest have no result yet. `merqa history --questions data/candidates` gives the current numbers.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
 - **All the answers here are public.** Use this version for development, not for ranking systems.

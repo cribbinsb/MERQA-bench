@@ -7,3 +7,4 @@
 {"question": "okutama-any-shake-1.1.6", "do": "drop", "was": "5396334f9559", "who": "claude-opus-5-6", "why": "Blind checks, then a look at stills and labels: Hands are too small to see from this height.", "date": "2026-12-27"}
 {"question": "okutama-lag-1.1.2", "do": "drop", "was": "cce385c95ae3", "who": "claude-opus-5-6", "why": "Blind checks by Gemini: Both blind checks disagree with the answer.", "date": "2026-12-27"}
 {"question": "okutama-lag-1.2.7", "do": "drop", "was": "be29fa15f309", "who": "claude-opus-5-6", "why": "Blind checks by Gemini: Both blind checks disagree with the answer.", "date": "2026-12-27"}
+{"question": "okutama-lag-1.2.5", "do": "change", "was": "bbf8cdc74e01", "answer": {"value": "C"}, "who": "gemini-helium-medium", "why": "Matching multiple simultaneous events shows that okutama-1-2-5 started about 7 seconds before okutama-2-2-5, not 3 seconds.", "date": "2026-12-27"}

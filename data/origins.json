@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/datasets/agentvidbench/agentvidbench",
   "wrote": "AgentVidBench's authors",
   "answers": "AgentVidBench's authors",
-  "changed": "Question unchanged. We kept 8 of its 26 options, in a new order. If the right answer said that nothing fits, it became \"can't tell\".",
+  "changed": "Question unchanged. We kept 8 of its 26 options, in a new order. If the right answer said that nothing fits, it became \"can't tell\". Where a check found a fault, we corrected it, and the history shows what changed.",
   "terms": "Stated only as \"cc\""
  },
  "bddx": {
@@ -44,7 +44,7 @@
   "url": "https://github.com/google-deepmind/neptune",
   "wrote": "MINERVA's authors",
   "answers": "MINERVA's authors. The times come from their written reasoning",
-  "changed": "Question, options and answer unchanged. We put the options in a new order. What it takes to answer is our guess, from MINERVA's question types.",
+  "changed": "Question, options and answer unchanged. We put the options in a new order. What it takes to answer is our guess, from MINERVA's question types. Where a check found a fault, we corrected it, and the history shows what changed.",
   "terms": "CC BY 4.0"
  },
  "mf2": {
@@ -60,7 +60,7 @@
   "url": "https://huggingface.co/datasets/ReVA-Benchmark/ReVA",
   "wrote": "ReVA's authors",
   "answers": "ReVA's authors",
-  "changed": "Question, options and answer unchanged. We added the rule, and which 24 seconds of the flight to search.",
+  "changed": "Question, options and answer unchanged. We added the rule, and which 24 seconds of the flight to search. Where a check found a fault, we corrected it, and the history shows what changed.",
   "terms": "Apache 2.0"
  },
  "reva-written": {

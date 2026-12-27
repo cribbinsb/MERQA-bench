@@ -1,6 +1,6 @@
 """Questions about places seen from a drone over towns, farms and golf courses in the US (ReVA's own footage).
 
-ReVA's own questions are taken with their published answers, unchanged. Its question clips are 24 seconds of a flight at four
+ReVA's own questions are taken with their published answers, apart from those that a check found a fault in, which data/fixes corrects. Its question clips are 24 seconds of a flight at four
 times the speed, so ours search the same 24 seconds. Only questions about what is there and where it is are used. If there is
 a text_only.json, holding the answers of models that weren't given the footage, "guessable" marks the questions all of them got right.
 
