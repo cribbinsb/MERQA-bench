@@ -1,0 +1,4088 @@
+{
+ "verifier": "gemini-helium-medium-184d25e0",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.2,
+    2.2,
+    6.2,
+    7.2,
+    8.2
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 4,
+   "traps_right": 4,
+   "counted": false
+  },
+  "seen": {
+   "traps": 2,
+   "traps_right": 2,
+   "counted": false
+  },
+  "seen, reva": {
+   "traps": 24,
+   "traps_right": 24,
+   "counted": true
+  }
+ },
+ "seed": "1",
+ "code": "231dc981d3f8",
+ "checks": [
+  {
+   "packet": "00377738b3",
+   "question": "reva-qa-train_008288",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0045",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "00377738b3",
+    "answer": "D",
+    "seen": "A highway overpass runs diagonally from bottom-left to top-right across railway tracks (0:00–0:23). From 0:10 to 0:22 a long white industrial building appears on the left side of the highway.",
+    "question_problem": "The clip is a top-down drone view, so depth wording like 'slightly in front of it' / 'slightly behind it' in options C and D is ambiguous (though the building is clearly to the left of the highway)."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "00c0d61dc0",
+   "question": "reva-qa-train_009037",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room12-mix005",
+     0.0,
+     94.82999999999993
+    ]
+   ],
+   "reply": {
+    "packet": "00c0d61dc0",
+    "answer": "not_shown",
+    "seen": "This clip (0:00–1:35) is an indoor 360-degree room recording showing two people talking about ski jumping (one vacuuming in a striped sweater, one sitting in a yellow hat). It is not drone footage of a road, parking lot, and grassy area.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "012e34ef81",
+   "question": "kabr-any-feed-110123-0488-9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-110123-0488-9",
+     0.0,
+     113.07999999999993
+    ]
+   ],
+   "reply": {
+    "packet": "012e34ef81",
+    "answer": "no",
+    "seen": "0:00-1:53: The zebra in the middle of the frame stands still with its head up for nearly the whole clip, shifting slightly around 0:50-1:00 and 1:28-1:40, and walks rightward with its head up from 1:45-1:53. It never lowers its head to feed on grass or leaves.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "03d0590999",
+   "question": "reva-qa-val_000502",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0185",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "03d0590999",
+    "answer": "D",
+    "seen": "Overhead drone footage (0:00-0:24) over a river curving diagonally toward a highway. Dense green trees and vegetation line both riverbanks, including the upper-left riverbank visible from 0:06-0:24.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0440757927",
+   "question": "reva-qa-train_008380",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0049",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "0440757927",
+    "answer": "D",
+    "seen": "Silent top-down drone shot (0–24 s). A water park with pools and slides sits on the left/lower-left (00:00–00:16). A wide belt of trees and a stream separate it from a large white-roofed building that enters on the right side of the frame (00:15–00:23).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0637a11e90",
+   "question": "reva-qa-train_008735",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0068",
+     48.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "0637a11e90",
+    "answer": "C",
+    "seen": "Aerial drone clip (15 s, silent/ambient) gliding over a wooded suburban neighborhood toward a highway interchange. From 0:00 to 0:15, a rectangular blue private swimming pool with a paved deck sits directly behind the large white house with a dark grey roof in the center (option C). From 0:00 to 0:14 on the left side, directly adjacent to a blue-and-green tennis court and a sandy playground area, there is a green full basketball court with two blue rectangular keys, free-throw semicircles, white three-point arcs, and a center circle (option D). In the upper-middle/right near a small curved parking lot among trees, there are a few small brown-roofed park picnic shelters/pavilions (not clearly garden gazebos). No solar panels are visible.",
+    "question_problem": "Two options are clearly present in this clip: both C (a private swimming pool behind the dark-grey-roofed white house in the center) and D (a green-and-blue basketball court beside the tennis court on the left, 0:00-0:14). Only one of each is clearly visible despite the plural wording, and the small brown-roofed park shelters near the parking lot could also be confused with garden gazebos (A). To fix, replace one of the present options (C or D) with an object not in the footage, or narrow the question to ask which single feature is present."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "06bec04869",
+   "question": "starss23-any-instrument-room10-mix008",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room10-mix008",
+     0.0,
+     146.94999999999982
+    ]
+   ],
+   "reply": {
+    "packet": "06bec04869",
+    "answer": "no",
+    "seen": "147.0 s indoor 360-degree room clip showing two men sitting in teal chairs (one leaves near 2:10). Background music plays on audio and a guitar case rests against the wall, but nobody touches or plays any musical instrument.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "0887696fcd",
+   "question": "agentvid-056",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "agentvid-30",
+     0.0,
+     174.78
+    ]
+   ],
+   "reply": {
+    "packet": "0887696fcd",
+    "answer": "not_shown",
+    "seen": "The entire 2:55 clip shows only one bald man in a black t-shirt and grey shorts exercising alone on a beach with a kettlebell (flips, snatches, and juggling). Only ocean waves and breathing are heard—there is no second person, no speech, and no bicep curls anywhere in the video.",
+    "question_problem": "The question describes two people exercising, someone saying 'one more', and asks for bicep curl repetitions, none of which occur in this clip (one man doing solo kettlebell exercises with no speech)."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0934172bc6",
+   "question": "reva-qa-train_009671",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0211",
+     24.0,
+     45.0
+    ]
+   ],
+   "reply": {
+    "packet": "0934172bc6",
+    "answer": "D",
+    "seen": "00:00 (silent drone footage): only a small cleared edge of the site is visible at the top of the frame beyond the road and parking lot. As the drone flies forward (00:01-00:21), the visible area expands to a large excavated dirt area with piles and heavy machinery.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0a0926a9bd",
+   "question": "reva-qa-train_007588",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0124",
+     72.0,
+     91.0
+    ]
+   ],
+   "reply": {
+    "packet": "0a0926a9bd",
+    "answer": "A",
+    "seen": "From 0:00 to 0:16, a cluster of white parked utility trucks sits in the center of the yard. There is a long, narrow white building to the upper-right of the cluster (appearing farther away at 0:02–0:10) and another large white building to the upper-left.",
+    "question_problem": "There are two large white buildings bordering the cluster of parked vehicles (one to the upper-left and one long narrow one to the upper-right), and the question doesn't specify which one."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0bd48c5a49",
+   "question": "reva-qa-train_009444",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room26-mix004",
+     0.0,
+     58.0
+    ]
+   ],
+   "reply": {
+    "packet": "0bd48c5a49",
+    "answer": "not_shown",
+    "seen": "The clip is a 360-degree indoor living room video of three men talking in Japanese, not an aerial view of a park.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0befbc489e",
+   "question": "reva-qa-train_009257",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0157",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "0befbc489e",
+    "answer": "D",
+    "seen": "Aerial drone footage over a rural road, houses, and green fields/marshes (0:00–0:24). Lines of bushes, shrubs, and hedgerows border the creek, yards, and field edges (especially 0:00–0:23). No railway tracks, traffic signals, or high-rise apartments are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0cc9a4d1a1",
+   "question": "agentvid-067",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-67",
+     0.0,
+     53.68
+    ]
+   ],
+   "reply": {
+    "packet": "0cc9a4d1a1",
+    "answer": "F",
+    "seen": "FPV freestyle drone flight (0:00-0:53.7) with controller overlay at the bottom. Clear high climbs above tree level occur around 0:03, 0:10, 0:16.5, 0:22, 0:27.5, 0:33.5, and 0:48 (7), plus lower pull-ups/flips or level-off climbs around 0:01 and 0:42.5 (and a smaller rise at 0:13), giving about 9 distinct upward rises.",
+    "question_problem": "In this continuous FPV freestyle flight, there is no clear rule for whether quick low-altitude rolls/flips (e.g. 0:01, 0:42.5) or minor climbs after dives (e.g. 0:13) count as separate ascents, so reasonable counts range from 7 to 10."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "0d1ee24447",
+   "question": "okutama-any-run-1.1.11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-11",
+     0.0,
+     20.150000000000006
+    ]
+   ],
+   "reply": {
+    "packet": "0d1ee24447",
+    "answer": "no",
+    "seen": "Drone footage (0:00–0:20.3) over a sports/baseball field. People walk slowly near the left side and near the upper-right/sideline area; nobody appears to be running.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "0dd944a3c4",
+   "question": "agentvid-081",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-81",
+     0.0,
+     128.06
+    ]
+   ],
+   "reply": {
+    "packet": "0dd944a3c4",
+    "answer": "unclear",
+    "seen": "The clip shows a Dodgem bumper car rink (a silver car with plate B 25 is visible at 0:32, and a blue bumper car driven by a woman in a blue top appears near the end at 2:02.7 in the stills). The license plate number of the car involved in the final collision could not be reliably read because the 70.7 MB video stream returned unavailable and the contact-sheet stills do not show a readable plate at the final collision.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "0e580271fa",
+   "question": "reva-qa-train_009494",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0197",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "0e580271fa",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:24.0). Tiered metal bleachers are clearly visible along the bottom side of the football field from 0:00 to 0:05. From 0:09 to 0:17, two blue basketball courts are also visible with hoop poles/backboard shadows at their ends.",
+    "question_problem": "Two options are arguably present: bleachers are clearly visible below the football field (0:00–0:05, option D), and basketball courts with hoop poles/backboard shadows are also visible (0:09–0:17, option B), though the hoops themselves are tiny from directly overhead."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "0e7d65b3e3",
+   "question": "reva-qa-train_010209",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0251",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "0e7d65b3e3",
+    "answer": "B",
+    "seen": "00:00–00:24: Top-down aerial drone footage over a dense urban rowhouse neighborhood with railroad tracks, streets, and intersections. White crosswalks are clearly visible at multiple intersections throughout the clip, and streetlights/poles line the roads. Small dark rectangular solar panels are also visible on several flat residential roofs (especially on the right around 00:19–00:23). No electronic billboards or backyard swimming pools are seen.",
+    "question_problem": "Both B ('Streetlights and crosswalks') and C ('Solar panel arrays') appear to be present in the video: crosswalks are very prominent throughout, and several residential flat roofs have solar panel installations (though not large commercial arrays). Clarifying or replacing option C would avoid ambiguity."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0f890d3a5c",
+   "question": "reva-qa-train_008437",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0060",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "0f890d3a5c",
+    "answer": "B",
+    "seen": "At 0:00 there are two white golf carts on the cart path on the right side of the golf course. As the drone flies straight forward/upward along the course (it does not pan left), the lower cart exits the bottom edge around 0:02–0:03 and the upper cart exits by 0:04–0:05. Separate carts appear on the left path around 0:06–0:11 and another on the right path at 0:10–0:17.",
+    "question_problem": "None of the options accurately describe what happens: the camera flies forward/upward along the course rather than panning left, and there are two golf carts on the right path at the start that simply exit the bottom of the frame by 0:05. Also 'how does its appearance change' is poor phrasing for a question about position/visibility."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "12424aa243",
+   "question": "reva-qa-train_008351",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0048",
+     48.0,
+     70.0
+    ]
+   ],
+   "reply": {
+    "packet": "12424aa243",
+    "answer": "D",
+    "seen": "00:00–00:22: Drone flies over a water park (green roofs) and an oval dirt racetrack. Along the upper/far side of the oval track is a clearly visible covered grandstand seating structure. No speedboat, blue roof, or starting lights are visible.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "129eb3fe2b",
+   "question": "reva-qa-val_001669",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0110",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "129eb3fe2b",
+    "answer": "A",
+    "seen": "From 0:00 to 0:23 the drone flies straight toward the central swimming pool and tennis courts next to the pond, so they steadily appear larger and more detailed in the frame.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1404415e7e",
+   "question": "reva-qa-train_009345",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0185",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "1404415e7e",
+    "answer": "A",
+    "seen": "Drone flies over a river (0:00–0:10) toward a tree-lined bank with a multi-lane highway, overpass ramp, buildings, and parking lots (0:10–0:24). White painted lane markings/arrows and roadway infrastructure are visible; no wind turbines, moored sailboats, or lighthouse towers appear.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "15c5249651",
+   "question": "reva-qa-train_009336",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0185",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "15c5249651",
+    "answer": "C",
+    "seen": "Silent drone flight (0–24 s) moving forward from a small algae-covered pond (00:00–00:03) past a road and parking lot (00:04–00:15) to a larger rectangular green pond/lake and a wide river located directly above the small pond (00:12–00:23).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "1acf2415c7",
+   "question": "reva-qa-train_008677",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0067",
+     48.0,
+     62.0
+    ]
+   ],
+   "reply": {
+    "packet": "1acf2415c7",
+    "answer": "B",
+    "seen": "Silent top-down drone flight (0–14 s) tracking horizontally from left to right across a residential neighborhood at roughly constant altitude: the stream on the left exits the frame while more houses and roads enter on the right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1b64245211",
+   "question": "holoassist-says-z137-08-3",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0197",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "1b64245211",
+    "answer": "not_shown",
+    "seen": "The clip (0:00-0:24) is a silent overhead drone flight over a football field, construction site, blue basketball courts, and tennis courts. There is no headset camera, printer, ink/toner cartridge, or instructor speaking.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "20f4c45a04",
+   "question": "kabr-next-17012023-0006-57",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-17012023-0006-57",
+     0.0,
+     69.24000000000001
+    ]
+   ],
+   "reply": {
+    "packet": "20f4c45a04",
+    "answer": "not_shown",
+    "seen": "Throughout 0:00-1:09.3 the zebra in the middle of the frame walks across red dirt, pauses standing still with its head up from 0:06-0:11, and then keeps walking (speeding up slightly near 1:05-1:08). It never grooms itself anywhere in the clip.",
+    "question_problem": "The question falsely presupposes that the animal in the middle grooms itself, which never occurs in the footage."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "228cdc40dc",
+   "question": "reva-qa-train_010088",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0237",
+     24.0,
+     38.0
+    ]
+   ],
+   "reply": {
+    "packet": "228cdc40dc",
+    "answer": "A",
+    "seen": "At 0:00–0:04 trees are scattered among the houses and yards. From 0:06 to 0:13, the drone moves forward past a cross street revealing a dense, unbroken wooded area across the top/upper-left edge of the frame.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2323b8d9a3",
+   "question": "kabr-longest-110123-0488-50",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-110123-0488-50",
+     0.0,
+     150.64999999999964
+    ]
+   ],
+   "reply": {
+    "packet": "2323b8d9a3",
+    "answer": "B",
+    "seen": "0:00-0:18: The zebra in the middle of the frame walks left. 0:19-1:54: It stands completely still with its head up (~95 seconds). 1:55-2:30: It walks away to the right (~35 seconds). It spends the most time standing still with its head up.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "23d15f58a9",
+   "question": "starss23-same-instrument-room3-mix002-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room3-mix002",
+     0.0,
+     147.2800000000002
+    ]
+   ],
+   "reply": {
+    "packet": "23d15f58a9",
+    "answer": "yes",
+    "seen": "Room3 360° camera (0:00–2:27.4). The person in the dark purple/black short-sleeve shirt on the left gets up at 1:20 and plays the piano from 1:34 to 2:01. That same person chuckles/laughs softly at 1:16–1:17 before saying 'Well yeah, why not, I could give it a try' and again at 2:02–2:03 after finishing.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2403c1ed78",
+   "question": "reva-qa-train_009538",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0198",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "2403c1ed78",
+    "answer": "B",
+    "seen": "Overhead drone view (0:00-0:24). A residential street runs along the left, houses sit in the middle, and train tracks run along the right, so the houses are between the street and the train tracks.",
+    "question_problem": "Options B ('The residential street is farther from the train tracks than the houses are.') and C ('The houses are closer to the train tracks than the residential street is.') mean the exact same thing, and both are correct."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "284d577a56",
+   "question": "reva-qa-train_007401",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room25-mix010",
+     0.0,
+     110.0
+    ]
+   ],
+   "reply": {
+    "packet": "284d577a56",
+    "answer": "not_shown",
+    "seen": "The clip (0:00-1:00) is a 360-degree equirectangular indoor video of people inside a Japanese living room/kitchen speaking Japanese and playing a tabletop game. There is no aerial view, tennis court, or swimming pool.",
+    "question_problem": "Options B ('oriented perpendicular to the swimming pool') and C ('rotated approximately 90 degrees relative to the swimming pool') mean the exact same thing."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2951e68217",
+   "question": "reva-qa-train_007373",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0110",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "2951e68217",
+    "answer": "C",
+    "seen": "00:00-00:24 (silent drone footage, same clip as db2a25bde2): the residential housing is clustered along the upper edge of the agricultural cornfield beyond a tree line, rather than surrounding it, scattered across it, or in a single straight line.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "29cd5f6c64",
+   "question": "starss23-count-knock-room18-mix010",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room18-mix010",
+     0.0,
+     145.95000000000005
+    ]
+   ],
+   "reply": {
+    "packet": "29cd5f6c64",
+    "answer": 1,
+    "seen": "Indoor 360-degree room view (0:00–2:26). At 0:46–0:47 there is a burst of knocking sounds less than two seconds apart (counts as 1 time), after which a man opens the door and lets another person in. No other knocking occurs in the rest of the recording (1:00–2:26).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2b7e97a31f",
+   "question": "agentvid-056",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-55",
+     0.0,
+     173.23
+    ]
+   ],
+   "reply": {
+    "packet": "2b7e97a31f",
+    "answer": "B",
+    "seen": "The first man (grey Colossus Fitness tank top) demonstrates EZ bar curls and never says 'one more'. The second man (light blue Gymshark tank top) picks up the straight bar at 1:28–1:30 and completes 3 bicep curl repetitions (rep 1: ~1:36–1:40, rep 2: ~1:41–1:44, rep 3: ~1:45–1:48). Right after completing rep 3 he says 'I'll just do one more' at 1:49–1:50 and begins rep 4.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2ce5e59ecc",
+   "question": "reva-qa-train_008622",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0066",
+     48.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "2ce5e59ecc",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:15.0) flying forward over a parking lot (left), winding road, stream, building, and wooded green space (right). As the drone flies forward, the parking lot shifts toward the bottom-left and leaves the frame while the green/wooded area on the right fills more of the frame.",
+    "question_problem": "None of the options accurately describe the camera motion: the drone flies forward (not zooming out, not panning left, and not strictly moving upward). Both B ('parking lots decrease in visibility', though without zooming out) and D ('green spaces expand... revealing more vegetation', though by flying forward rather than moving upward) are loosely/partially true."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2d70b30155",
+   "question": "reva-qa-train_009190",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0151",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "2d70b30155",
+    "answer": "D",
+    "seen": "At 0:00–0:12 the lake and sandy beach are on the left. As the drone flies forward/right (0:14–0:23), a parking lot appears on the right side of the lake, separated from the sandy beach by a line of trees, farther along from the camera's initial position.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2ddcaf85cf",
+   "question": "okutama-any-shake-2.2.10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-10",
+     0.0,
+     60.00999999999999
+    ]
+   ],
+   "reply": {
+    "packet": "2ddcaf85cf",
+    "answer": "unclear",
+    "seen": "00:00-01:00 (silent top-down drone footage): several people move around a grassy field with blue carts, a bench, and a table, gathering briefly near the table and carts (e.g., 00:10-00:16). From this high straight-down altitude, hands are too small to tell whether any two people shake or hold hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2dff2dda74",
+   "question": "reva-qa-train_009786",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix014",
+     0.0,
+     125.60000000000014
+    ]
+   ],
+   "reply": {
+    "packet": "2dff2dda74",
+    "answer": "not_shown",
+    "seen": "The entire 125.6 s clip is an indoor 360-degree room showing people playing a game around a coffee table with a blue sofa, dining table, and garage door. There is no drone footage, no pond, and no large building with a brown roof anywhere in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2f65654463",
+   "question": "okutama-order-2.2.2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room16-mix013",
+     0.0,
+     120.80999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "2f65654463",
+    "answer": "not_shown",
+    "seen": "00:00-02:01: the clip is a 360-degree indoor classroom video where people clap trying to turn off the lights, then a man in a red hoodie gets water and leaves. It is not drone footage, and nobody lies down, hugs, or runs.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2f88fcd57b",
+   "question": "reva-qa-train_009600",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0199",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "2f88fcd57b",
+    "answer": "C",
+    "seen": "Overhead drone view (0:00-0:24) flying over brown-roofed apartment buildings toward a pond. A band of dense green trees/forest runs diagonally across the central area separating the residential buildings from the pond (with a narrow grassy lawn directly behind the lower apartment buildings).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "303083a6b6",
+   "question": "reva-qa-train_008519",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0062",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "303083a6b6",
+    "answer": "A",
+    "seen": "Throughout the 24.1 s drone clip over a golf course, white sand traps are visible scattered across the entire course beside the fairways and greens, not limited to the edges, center, or upper-left corner.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "308f6e67d6",
+   "question": "reva-qa-train_009855",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0226",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "308f6e67d6",
+    "answer": "B",
+    "seen": "Aerial drone footage (0:00–0:24). As the drone flies north, the swimming pool complex (0:06–0:15) is below the baseball field, which appears directly above the swimming pool complex in the upper portion of the frame (0:15–0:23).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "31c63097bb",
+   "question": "reva-qa-train_009055",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0142",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "31c63097bb",
+    "answer": "A",
+    "seen": "From 0:00 to 0:10, a winding paved path runs along the left side of the frame and the large cracked parking lot sits immediately to its right. As the drone moves forward (0:18–0:23), the path curves across the upper left while the parking lot remains to the right of it.",
+    "question_problem": "Option A says 'slightly behind it', which is awkward wording for a top-down aerial view where the parking lot is immediately adjacent to the right of the path. A clearer option would say 'to the right of the path and adjacent to it'."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "3338dfed49",
+   "question": "reva-qa-train_008814",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0070",
+     48.0,
+     65.0
+    ]
+   ],
+   "reply": {
+    "packet": "3338dfed49",
+    "answer": "B",
+    "seen": "Drone footage (0:00–0:17.0). The modern building with the triangular roof is on the right side of the frame, and the large parking lot is immediately to the left of the building.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3659474f4c",
+   "question": "reva-qa-train_009063",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0142",
+     48.0,
+     71.0
+    ]
+   ],
+   "reply": {
+    "packet": "3659474f4c",
+    "answer": "not_shown",
+    "seen": "Top-down aerial view flying over a parking lot with two cars, a road, and a grassy park area with trees. A small rectangular concrete/gravel pad appears at the left edge (0:11–0:16) and paved paths/benches appear under trees (0:20–0:22), but none of a stone statue, open pavilion, water fountain, or children's playground is clearly visible.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "38cd8ae927",
+   "question": "reva-qa-train_010244",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0269",
+     0.0,
+     23.0
+    ]
+   ],
+   "reply": {
+    "packet": "38cd8ae927",
+    "answer": "C",
+    "seen": "Aerial drone footage over a residential neighborhood (0:00–0:23). Multiple backyard swimming pools are clearly visible (two on the right side at 0:03–0:10, and another fenced pool at 0:11–0:19). No traffic lights, billboards, or skyscrapers are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3968fb3a8d",
+   "question": "holoassist-says-z136-09-1",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z136-09",
+     0.0,
+     112.47
+    ]
+   ],
+   "reply": {
+    "packet": "3968fb3a8d",
+    "answer": "A",
+    "seen": "00:26-00:32: the instructor tells the person to turn the printer off to sleeping mode, and the person presses the sleep button so the screen goes dark. Straight afterwards, at 00:34-00:36, the instructor says 'Now please load some paper to the drawer number one.' (Option A paraphrases 'drawer' as 'tray'.)",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3a76ccc0b6",
+   "question": "reva-qa-train_008395",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0049",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "3a76ccc0b6",
+    "answer": "A",
+    "seen": "From 0:00-0:04 a long rectangular white/grey-roofed building sits along the left side of a dirt racetrack. From 0:04-0:15 a small parking lot appears directly above (north of) the top end of the building, and from 0:15-0:24 a larger packed parking lot is visible above and slightly to the left of the building.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "3b2b8ed4c4",
+   "question": "reva-qa-train_009211",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0151",
+     24.0,
+     47.0
+    ]
+   ],
+   "reply": {
+    "packet": "3b2b8ed4c4",
+    "answer": "C",
+    "seen": "Drone flies over a large parking lot (0:00–0:23) separated from a winding two-lane road on the right by a dense band of trees, so the trees sit between the parking lot and the road (meaning the parking lot is farther from the road than the trees are).",
+    "question_problem": "The question wording is incomplete ('How does the distance between the parking lot and the winding road compare?' does not mention the trees that options A, C, and D compare against). Also options A ('much farther') and C ('farther') overlap and mean nearly the same thing."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "3c5a404ea2",
+   "question": "reva-qa-train_007301",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0099",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "3c5a404ea2",
+    "answer": "A",
+    "seen": "Aerial view of a golf course. In the upper-right section there is a green with two white sand bunkers; the pond and its connecting water feature lie clearly to the left of those sand bunkers.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3e01fdcbdd",
+   "question": "reva-qa-train_009229",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0152",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "3e01fdcbdd",
+    "answer": "C",
+    "seen": "0:00-0:07: Overhead drone pans over a road, trees, and a cracked asphalt parking lot with three parked cars on the left. 0:08-0:13: Moves over a grassy tree-lined park area toward a sandy beach and body of water on the right. 0:14-0:24: Reveals grey-roofed buildings right next to the sandy beach, separated from the water by only the narrow beach and walkway, much closer than the parking lot across the grassy park.",
+    "question_problem": "Options A ('The buildings are farther from the water than the parking lot is') and B ('The parking lot is closer to the water than the buildings are from the water') mean the exact same thing."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3f12a12746",
+   "question": "starss23-same-clap-room14-mix003-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room14-mix003",
+     0.0,
+     40.840000000000146
+    ]
+   ],
+   "reply": {
+    "packet": "3f12a12746",
+    "answer": "unclear",
+    "seen": "360° indoor room video (0–40.9 s) with Finnish speech and three people whose faces are blurred. The person kneeling on the left (black sweatshirt, light grey pants) claps at 00:30–00:31. Laughter/giggling is heard at several moments (around 00:12, 00:20–00:21, 00:26, and 00:33), but because faces are blurred and the camera is wide-angle 360°, it is not possible to be certain whether the person who claps is also the one who laughs.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "4014871b24",
+   "question": "reva-qa-train_009219",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z041-07",
+     0.0,
+     100.13
+    ]
+   ],
+   "reply": {
+    "packet": "4014871b24",
+    "answer": "not_shown",
+    "seen": "The entire 1:40 clip is a first-person headset video of someone operating an office printer and changing a black toner cartridge (01:00–01:40). Although a window is visible behind the desk at 01:30, there are no benches, playground slides, fountains, statues, speedboats, or docks, and the footage is not from drone flight 0152.",
+    "question_problem": "The clip does not match the question/camera metadata (it is a first-person indoor printer task, not drone footage)."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "408dd6727b",
+   "question": "reva-qa-train_009788",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0225",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "408dd6727b",
+    "answer": "C",
+    "seen": "Overhead drone view (0:00-0:24). A straight main road runs along the edge of a cornfield (0:00-0:08), with driveway access roads branching off it into the parking lot, curving into a semicircular drop-off loop in front of the central building, and continuing behind it toward a pond and adjacent building (0:10-0:24).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "417614456a",
+   "question": "kabr-longest-120123-0007-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0007-4",
+     0.0,
+     85.95000000000005
+    ]
+   ],
+   "reply": {
+    "packet": "417614456a",
+    "answer": "D",
+    "seen": "Over the 86 s clip, the middle giraffe spends roughly 0:00–0:42 at a green bush mostly feeding on leaves (with short pauses looking up around 0:12–0:13 and 0:30–0:35, ~34 s feeding), walks right from 0:43–0:48 (~6 s), and stands still with its head up from 0:49–0:52 and 0:57–1:25 (~33 s, plus ~6 s earlier = ~39 s total).",
+    "question_problem": "Feeding on leaves and standing still with its head up each occupy roughly half the clip (~34–39 s each), making it very close and hard to judge which takes more time."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "41ff8670d8",
+   "question": "starss23-where-laugh-room8-mix005",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room8-mix005",
+     0.0,
+     175.21000000000004
+    ]
+   ],
+   "reply": {
+    "packet": "41ff8670d8",
+    "answer": "D",
+    "seen": "In the 360-degree room, four people sit across the frame. The woman in a white/cream sweater in the far right quarter (roughly 75–100% of frame width) gives the first short laugh/giggle around 0:06–0:08 (and again around 0:40).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "46f69aa70f",
+   "question": "reva-qa-train_009389",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0186",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "46f69aa70f",
+    "answer": "B",
+    "seen": "24.1 s drone clip over a park with baseball fields, a parking lot, a road, and athletic fields. Clear tiered white/silver aluminum bleachers are visible behind the backstop/third-base area of the foreground baseball field at 0:00–0:06, beside the upper-center baseball infield, and at the bottom of the frame at 0:22. No scoreboards are visible.",
+    "question_problem": "Along the third-base line of the foreground baseball field (0:05) there is an open-air fenced bench area that could arguably count as a dugout (C), and the distant road intersection (0:20–0:23) has poles/crosswalks where traffic lights (A) are too small to confirm or rule out."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "47dd467a45",
+   "question": "reva-qa-train_009257",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room4-mix008",
+     0.0,
+     166.37
+    ]
+   ],
+   "reply": {
+    "packet": "47dd467a45",
+    "answer": "not_shown",
+    "seen": "The clip shows an indoor 360-degree room where a man in a red shirt washes his hands and makes a phone call. None of the listed outdoor objects (railway tracks, traffic signals, high-rise apartments, hedgerows) appear.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4893c5fb6e",
+   "question": "reva-qa-train_009434",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0190",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "4893c5fb6e",
+    "answer": "B",
+    "seen": "The railway tracks run vertically on the right side of the frame (0:00–0:24). There is a diagonal main road on the left (0:00–0:14) and a residential street running roughly parallel to the left of the tracks (0:12–0:24), separated by a band of trees; there is also a small crossing road on the right edge (0:00–0:04).",
+    "question_problem": "The question says 'the road' without specifying which one — there is both a diagonal main road (0:00–0:14) and a roughly parallel residential street (0:12–0:24) on the left of the tracks, plus a small road at the right edge (0:00–0:04)."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "490fdb806a",
+   "question": "reva-qa-val_001319",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0014",
+     72.0,
+     92.06
+    ]
+   ],
+   "reply": {
+    "packet": "490fdb806a",
+    "answer": "C",
+    "seen": "Silent top-down drone shot (0–20.2 s) panning rightward from a multi-lane highway running vertically on the left (00:00–00:09) over a green golf course with fairways, trees, cart paths, and sand bunkers located to the right of the highway (00:00–00:19).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "499c43cbb6",
+   "question": "reva-qa-train_008535",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0065",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "499c43cbb6",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:24.0) flying straight forward over a golf course at roughly constant altitude. An irregular three-lobed pond enters from the top (0:00–0:05), is fully visible (0:06–0:10), and then moves off the bottom of the frame (0:11–0:16). It does not change shape, expand, or contract.",
+    "question_problem": "The question falsely implies the pond changes shape, and none of the options accurately describe what happens: the drone flies forward so the pond enters from the top, becomes fully visible, and exits off the bottom. Option D is the least wrong, but it inaccurately says 'as the camera pans' and omits that the pond leaves the frame."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "49c2465610",
+   "question": "reva-qa-train_008389",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room11-mix003",
+     0.0,
+     152.1199999999999
+    ]
+   ],
+   "reply": {
+    "packet": "49c2465610",
+    "answer": "not_shown",
+    "seen": "The clip is a 360-degree indoor video of two men talking in a classroom/seminar room about movies. There is no parking lot, long rectangular building, or drone footage.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4a7faa1ce1",
+   "question": "okutama-any-run-1.1.8",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-8",
+     0.0,
+     50.68999999999994
+    ]
+   ],
+   "reply": {
+    "packet": "4a7faa1ce1",
+    "answer": "no",
+    "seen": "Drone footage (0:00–0:50.8) over a baseball field. A few people stand/walk slowly on the grass and dirt near the outfield, baseline, and dugout; one person walks slowly across the infield (0:16–0:32). Nobody runs.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "4bea4706cb",
+   "question": "starss23-count-bell-room26-mix009",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room26-mix009",
+     0.0,
+     82.09999999999991
+    ]
+   ],
+   "reply": {
+    "packet": "4bea4706cb",
+    "answer": 3,
+    "seen": "In the 82 s all-round room recording, the bell/chime is heard three separate times: around 0:28–0:30, around 0:52–0:54, and at 1:16–1:20 (each well over two seconds apart).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4cef007a51",
+   "question": "reva-qa-train_008190",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0038",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "4cef007a51",
+    "answer": "D",
+    "seen": "Dark solar panel arrays are clearly visible on several house roofs throughout the clip: at 0:00 bottom-left and bottom-right houses, at 0:02–0:08 two houses in the center-left, at 0:10–0:16 a light-blue-roofed house in the center-right, and at 0:18–0:22 a house along the right-hand road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4dcd94f8b4",
+   "question": "reva-qa-train_008628",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0066",
+     48.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "4dcd94f8b4",
+    "answer": "D",
+    "seen": "Silent drone flight (0–15 s) looking down and forward at a hospital/office campus. Large parking lots lie on the left side of the frame (00:00–00:14) next to the buildings. Across a curved road and narrow stream, a dense green forest fills the right side of the frame and extends farther into the distance.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4fc47dddda",
+   "question": "starss23-count-door-room21-mix018",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room21-mix018",
+     0.0,
+     130.0
+    ]
+   ],
+   "reply": {
+    "packet": "4fc47dddda",
+    "answer": 2,
+    "seen": "Room21 360° camera (0:00–2:10.0). At 0:01–0:02 someone knocks three times on the door (not opening/closing). At 0:04 the door is heard opening (clear latch/click) as a person in a dark hoodie enters. At 0:08–0:09 the door is heard closing (clear thud/latch), about 4 seconds later. No other door or cupboard opens or closes during the rest of the recording (0:10–2:10).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5063b9a050",
+   "question": "reva-qa-train_008031",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0028",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "5063b9a050",
+    "answer": "D",
+    "seen": "From 0:00 to 0:12, a large asphalt parking lot sits in the foreground. Both a green grassy field directly across the road and a larger tan plowed field to the right are immediately adjacent across the road, while the apartment buildings with a blue pool sit noticeably farther away behind the trees and green field.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "50cd0f306f",
+   "question": "reva-qa-train_008096",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0033",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "50cd0f306f",
+    "answer": "D",
+    "seen": "Aerial drone footage (0:00–0:24). At 0:00–0:03 a small parking lot/turnaround area with parked white vans is on the left side of the frame, separated by a grassy strip from the highway running vertically on the right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "568b51b39c",
+   "question": "okutama-any-shake-2.2.9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-9",
+     0.0,
+     50.090000000000146
+    ]
+   ],
+   "reply": {
+    "packet": "568b51b39c",
+    "answer": "unclear",
+    "seen": "Silent high-altitude drone video (0–50.1 s) of a baseball field with about 8–9 tiny people scattered around and clustered near a white table/equipment while another drone flies past (00:24–00:30). People are too far away and small to tell whether any two shake or hold hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "5714e89fc1",
+   "question": "reva-qa-train_009733",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0217",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "5714e89fc1",
+    "answer": "C",
+    "seen": "Drone footage (0:00–0:24.0) over a school athletic complex. The red/gray sports court ('LIONS FUTBOL CLUB') sits immediately next to a baseball field on its left and a parking lot above it, both separated by similarly small grass/walkway gaps (0:00–0:10).",
+    "question_problem": "Options A and B are logically equivalent ('the baseball field is farther from the sports court than the parking lot' means the same as 'the parking lot is closer to the sports court than the baseball field'). Also, visually both gaps are similarly small and there is a second baseball field further north."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "595996cec5",
+   "question": "reva-qa-train_008601",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0066",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "595996cec5",
+    "answer": "A",
+    "seen": "0:00-0:24: Aerial drone flies over an office park with flat-roofed commercial buildings and parking lots. Rooftop HVAC units are clearly visible on the beige rectangular building at bottom-right (0:00-0:08) and the white-roofed building at center-left (0:00-0:14). No traffic lights, billboards, or benches are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5995957735",
+   "question": "reva-qa-val_000528",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0237",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "5995957735",
+    "answer": "D",
+    "seen": "00:00–00:05: Top-down aerial view shows a green golf course (fairways, greens, sand bunkers) on the left side of the road and a cluster of houses with swimming pools on the right side of the road. From 00:06–00:24 the drone flies further right over the neighborhood.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5ac6f81a9e",
+   "question": "reva-qa-train_009056",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0142",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "5ac6f81a9e",
+    "answer": "B",
+    "seen": "From 0:00–0:10, a winding paved path runs along the left side with a large parking lot adjacent on its right, running parallel to it for a short distance before trees take over the right side of the frame (0:12–0:23).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "5b229d2e77",
+   "question": "reva-qa-train_010182",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0243",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "5b229d2e77",
+    "answer": "B",
+    "seen": "Aerial view over a wooded residential neighborhood. A small greenish pond surrounded by trees is clearly visible near the center from 0:00 to 0:10, and another dark pond appears on the right around 0:11–0:23. No warehouses, skyscrapers, or traffic signals appear.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5bdd5bfe1d",
+   "question": "reva-qa-train_008825",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0070",
+     48.0,
+     65.0
+    ]
+   ],
+   "reply": {
+    "packet": "5bdd5bfe1d",
+    "answer": "D",
+    "seen": "A highway runs diagonally across the 17 s drone clip. Both the large parking lot (bottom/left side, separated by a narrow strip of grass/construction) and the residential neighborhood houses (separated by a thin row of trees/sound barrier) sit very close to the highway edge.",
+    "question_problem": "There are residential neighborhoods on both sides of the highway, and both the parking lot and the houses are separated from the highway by only a narrow strip of grass/trees, making the distance comparison ambiguous without specifying which side or point to measure from."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "5bf86b46f5",
+   "question": "starss23-any-phone-room18-mix008",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room18-mix008",
+     0.0,
+     166.80000000000018
+    ]
+   ],
+   "reply": {
+    "packet": "5bf86b46f5",
+    "answer": "no",
+    "seen": "0:00-2:46: Four people in a blue-carpeted studio room talk about climate change, Egypt, drought, winter temperatures, and snow. No telephone rings anywhere in the recording.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "5ca1489cf4",
+   "question": "reva-qa-train_009572",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0198",
+     48.0,
+     55.0
+    ]
+   ],
+   "reply": {
+    "packet": "5ca1489cf4",
+    "answer": "B",
+    "seen": "Silent top-down drone shot (0–7 s). The large white/grey office building sits on the left (with its parking lot below/right), separated by trees from train tracks and a small train station/platform on the right side of the frame (00:00–00:02; tracks run vertically on the right from 00:03–00:06).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5d6d9babb1",
+   "question": "reva-qa-train_009667",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0211",
+     24.0,
+     45.0
+    ]
+   ],
+   "reply": {
+    "packet": "5d6d9babb1",
+    "answer": "A",
+    "seen": "Aerial drone footage (0:00–0:21). From 0:00 to 0:06 a paved parking lot with clearly visible white parking lines is in the lower-right, before the drone flies over a road and a dirt/construction yard with trucks and equipment. No solar panels, wind turbines, or playground equipment are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5ddb774b05",
+   "question": "reva-qa-train_008697",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0068",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "5ddb774b05",
+    "answer": "B",
+    "seen": "Aerial drone footage over a suburban neighborhood along a river (0:00–0:24). Dense green tree canopy/forest foliage covers the majority of the visible area around the houses and river.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "60c62af46d",
+   "question": "reva-qa-train_007241",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0095",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "60c62af46d",
+    "answer": "B",
+    "seen": "Aerial drone footage of a sports complex (0:00–0:24). From 0:04 to 0:18 the baseball field appears in the upper-left corner of the frame, while the football field is in the lower-right area.",
+    "question_problem": "The baseball field is positioned diagonally upper-left of the football field, so both B ('To the left of the football field') and C ('Above the football field') are partly true."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "61d0e3db59",
+   "question": "reva-qa-train_008088",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0032",
+     48.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "61d0e3db59",
+    "answer": "B",
+    "seen": "00:00-00:13 (silent drone footage): the highway runs vertically along the left side of the frame and the rail yard tracks run horizontally across the top, passing under the highway overpass perpendicularly and intersecting. (00:14 briefly cuts to a warehouse parking lot.)",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "64663494d3",
+   "question": "reva-qa-train_009874",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0226",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "64663494d3",
+    "answer": "D",
+    "seen": "Overhead drone clip flying north. A baseball field with a tan dirt infield is visible at 0:04–0:10, and the parking lots with blue accessible spaces lie immediately to its right (east) across a narrow road. Farther north past two rectangular dirt areas (0:10–0:17) is a building with a brown yard/roof area at 0:18–0:23, which is clearly much farther from the baseball field than the parking lots are.",
+    "question_problem": "Multiple buildings appear in the clip (a small dark-roofed structure just below the baseball field at 0:04–0:07, a larger dark-roofed building beside the parking lot at 0:08–0:11, and the building near the top at 0:18–0:23), so specifying which building is 'the house' would make the question clearer."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "661f8dbe84",
+   "question": "reva-qa-train_008358",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0048",
+     48.0,
+     70.0
+    ]
+   ],
+   "reply": {
+    "packet": "661f8dbe84",
+    "answer": "D",
+    "seen": "At 0:00-0:09 a swimming pool is in the lower-left and a dirt racetrack is in the upper-middle/right. There are two parking lots: one right above/behind the racetrack grandstand (roughly as close to the track as the pool is), and another at the bottom below the swimming pool (much farther from the track than the pool is).",
+    "question_problem": "Options A ('swimming pool is farther from the racetrack than the parking lot is') and B ('parking lot is closer to the racetrack than the swimming pool is') mean the exact same thing. Also, two parking lots are visible (one just north of the racetrack grandstand, one south of the pool), so the question needs to specify which parking lot it means."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "662ba56c8f",
+   "question": "starss23-before-bell-room24-mix013-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room24-mix013",
+     0.0,
+     57.19999999999982
+    ]
+   ],
+   "reply": {
+    "packet": "662ba56c8f",
+    "answer": 0,
+    "seen": "Room24 360° camera (0:00–0:57.3). Background music plays throughout and people talk. People begin clapping at 0:35. No bell is rung before 0:35 (only soft chime/synth notes in the background music).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "68c7e82bd1",
+   "question": "reva-qa-train_009979",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0229",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "68c7e82bd1",
+    "answer": "B",
+    "seen": "From 0:00 to 0:24 the drone shows a couple of partial residential streets bordering a large open field, baseball diamonds, and event tents — not a complete road network. Roughly parallel/curving roads border the field with one short side street/T-intersection on the right edge.",
+    "question_problem": "The clip only shows two or three partial streets around a large open field/park, which is not enough of a road network to clearly match any of the four structural categories (radial, parallel linear, scattered, or grid-like)."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "6996b13f8f",
+   "question": "reva-qa-train_009518",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0197",
+     24.0,
+     46.0
+    ]
+   ],
+   "reply": {
+    "packet": "6996b13f8f",
+    "answer": "B",
+    "seen": "Aerial view from 0:00 to 0:05 shows blue-and-green tennis courts at the lower right and a playground (yellow/blue/red structures on a dark mat) directly above them.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "6cf90f0dba",
+   "question": "okutama-any-shake-1.1.1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-1",
+     0.0,
+     75.07
+    ]
+   ],
+   "reply": {
+    "packet": "6cf90f0dba",
+    "answer": "no",
+    "seen": "High aerial drone view of a baseball field (0:00–1:15). Several people stand and walk around the infield, foul line, and dugout area (including two walking near first base/right line at 0:00–0:20 and 1:02–1:14). No two people are seen shaking or holding hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "6e432b10cb",
+   "question": "reva-qa-train_008252",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0039",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "6e432b10cb",
+    "answer": "C",
+    "seen": "Drone flies toward an industrial complex beside a railway line (0:00–0:24). One large central white building with solar panels on part of its roof dominates the cluster, with smaller outbuildings and warehouses close around it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "70f5a07e4f",
+   "question": "reva-qa-train_008115",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0033",
+     48.0,
+     65.0
+    ]
+   ],
+   "reply": {
+    "packet": "70f5a07e4f",
+    "answer": "D",
+    "seen": "00:00–00:17: Top-down aerial view of a divided highway. A concrete median/barrier runs straight down the center between the lanes of traffic moving in opposite directions (left lanes downward, right lanes upward).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7184f6ec6e",
+   "question": "reva-qa-train_007958",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0023",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "7184f6ec6e",
+    "answer": "D",
+    "seen": "24.0 s drone video showing a highway running diagonally across the middle, a residential neighborhood with houses and trees in the foreground, a red/brown-roofed building and open field across the highway, and a commercial/industrial lot on the right. Small storage structures/sheds are visible in residential backyards (0:00–0:12) and in the commercial lot across the highway (0:00–0:23). No outdoor statues, public playground equipment, or tennis courts are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "722917b13f",
+   "question": "reva-qa-train_008802",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z041-07",
+     0.0,
+     100.13
+    ]
+   ],
+   "reply": {
+    "packet": "722917b13f",
+    "answer": "not_shown",
+    "seen": "The clip is a first-person indoor video about operating a printer (loading paper and replacing a black toner cartridge), not aerial footage of a parking lot, highway, or houses.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "73de5e65e5",
+   "question": "reva-qa-train_008468",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0061",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "73de5e65e5",
+    "answer": "B",
+    "seen": "00:00–00:24: Top-down aerial view of a suburban neighborhood. Throughout the entire clip, lush green lawns and dense green trees cover by far the largest portion of the frame, much more than houses, paved roads/driveways, or swimming pools.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "795585c7db",
+   "question": "reva-qa-train_009920",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0227",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "795585c7db",
+    "answer": "C",
+    "seen": "Silent drone flight (0–24 s) over baseball fields on the left/center and a parking lot with parked cars located directly to the right of the fields (00:00–00:23).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7a4578ed2b",
+   "question": "starss23-count-door-room18-mix015",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room18-mix015",
+     0.0,
+     163.5
+    ]
+   ],
+   "reply": {
+    "packet": "7a4578ed2b",
+    "answer": 2,
+    "seen": "00:00–02:44: 360-degree view of a lecture/recording room with continuous background music. Around 00:56–00:57 the person in a beige top walks out through the yellow back door (soft latch/thud audible over the music). Around 01:02 the person returns and closes the door with a loud, clear wooden slam/thud. That is 2 separate door events more than 2 seconds apart.",
+    "question_problem": "Continuous background music throughout the recording makes quiet door opening/latch sounds hard to hear reliably, which can cause ambiguity about whether the initial opening counts as a separate audible event."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7dcdf36f72",
+   "question": "okutama-any-hug-1.1.3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-1-3",
+     0.0,
+     65.58999999999997
+    ]
+   ],
+   "reply": {
+    "packet": "7dcdf36f72",
+    "answer": "no",
+    "seen": "Drone footage (0:00–1:05.7) over a wet baseball field. People push a blue cart, walk and stand near the dugout and third-base line, and one person in red jogs near the baseline. Two people never hug.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "8119deba10",
+   "question": "holoassist-says-z041-07-1",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0068",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "8119deba10",
+    "answer": "not_shown",
+    "seen": "00:00–00:24: The clip is silent aerial drone footage flying over leafy residential houses along a river/canal. There is no headset camera, no printer, no person turning anything off, and no instructor speaking.",
+    "question_problem": "Minor typo in option A: 'buttom' should be 'button'."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8292c3c381",
+   "question": "reva-qa-val_001856",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0242",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "8292c3c381",
+    "answer": "C",
+    "seen": "At 0:00–0:05 the tennis courts are partially visible and small in the top-left corner. After briefly moving to the far left edge (0:06–0:11), the drone flies closer over them from 0:12–0:23 and they appear much larger.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "834923061c",
+   "question": "reva-qa-train_009200",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0151",
+     24.0,
+     47.0
+    ]
+   ],
+   "reply": {
+    "packet": "834923061c",
+    "answer": "B",
+    "seen": "Throughout the 23 s aerial clip, a large paved parking lot with marked white spaces dominates the left and upper-left portion of the frame, next to a wooded area and curved road on the right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "83d6ea2ebd",
+   "question": "reva-qa-train_010078",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0237",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "83d6ea2ebd",
+    "answer": "unclear",
+    "seen": "00:00–00:24: Top-down aerial view of a residential neighborhood beside a golf course. At 00:00–00:06 there are at least two houses with blue pools (center-right and lower-right) and a gray-roofed house above them with two white cars in the driveway. More houses with gray roofs and blue pools appear at 00:20–00:23. Because the camera points straight down, a 'white garage door' cannot be seen or identified.",
+    "question_problem": "From a top-down aerial perspective, a 'white garage door' is not visible, and there are multiple houses with gray roofs and multiple houses with blue pools in the clip, making it ambiguous which two houses the question refers to."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "842a847ed2",
+   "question": "reva-qa-train_009732",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0217",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "842a847ed2",
+    "answer": "A",
+    "seen": "00:00–00:09: Aerial view shows a baseball field (grass field with dirt diamond) on the left and a large red/grey sports court ('Lions Futbol Club') directly to its right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8542273874",
+   "question": "reva-qa-train_008666",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0067",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "8542273874",
+    "answer": "C",
+    "seen": "0:00-0:24: Overhead drone pans right across woods and a winding dark creek, revealing 5-6 suburban houses lined up side-by-side along a curved road between the creek and the street, with small cul-de-sac bends on the left and right edges.",
+    "question_problem": "Only a short row of 5-6 houses along a slightly curved road with cul-de-sac bends is shown; 'Linear' fits best, though the curved end makes the shape slightly ambiguous between linear and radial/clustered."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "85f041403d",
+   "question": "reva-qa-train_009601",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-r030-01",
+     0.0,
+     156.35
+    ]
+   ],
+   "reply": {
+    "packet": "85f041403d",
+    "answer": "not_shown",
+    "seen": "0:00-2:36: Instead of aerial drone footage, this clip is an egocentric POV video of a person making coffee with a Breville Nespresso machine and emptying the used capsule bin into a trash can. No railway track or pond appears.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8847b3d71b",
+   "question": "agentvid-081",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "agentvid-82",
+     0.0,
+     122.76
+    ]
+   ],
+   "reply": {
+    "packet": "8847b3d71b",
+    "answer": "not_shown",
+    "seen": "The clip shows the Florida Derby horse race (same 2:02.76 footage as a1fe939f2c), not bumper cars.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8ac758ff56",
+   "question": "starss23-any-instrument-room21-mix027",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room21-mix027",
+     0.0,
+     111.30000000000007
+    ]
+   ],
+   "reply": {
+    "packet": "8ac758ff56",
+    "answer": "no",
+    "seen": "Indoor 360-degree room view (0:00–1:51). A man sits at a table on the left using a laptop; at 0:13–0:18 there is a knock, he says 'hai' and another person enters, walks around the sofa, sits on it, and talks briefly. Another person works quietly at a desk on the far right. Only knocking, footsteps, brief Japanese speech, and quiet typing/clicking are heard; no musical instrument is played.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "8b61d98acd",
+   "question": "reva-qa-train_009037",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0142",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "8b61d98acd",
+    "answer": "A",
+    "seen": "From 0:00-0:24 a paved road runs vertically down the left-center. The open grassy area on the left touches the road shoulder directly, while the parking lot on the right (0:12-0:24) is set slightly back from the road behind a narrow grassy strip and trees.",
+    "question_problem": "Options A ('The parking lot is farther from the road than the grassy area is.') and B ('The grassy area is closer to the road than the parking lot is.') mean the exact same thing, and both are correct."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "8bce73f49f",
+   "question": "reva-qa-train_008673",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0067",
+     48.0,
+     62.0
+    ]
+   ],
+   "reply": {
+    "packet": "8bce73f49f",
+    "answer": "C",
+    "seen": "Top-down aerial view of a residential neighborhood cul-de-sac. From 0:00 to 0:07, a wide dark reflective river lined with trees runs clearly along the left side of the frame behind the houses.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8c7809b43c",
+   "question": "agentvid-065",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-65",
+     0.0,
+     151.3
+    ]
+   ],
+   "reply": {
+    "packet": "8c7809b43c",
+    "answer": "A",
+    "seen": "At 0:44.5, just before the roller coaster reaches the top of the initial lift hill, the white warning sign on the left railing (with yellow/black diagonal hazard border) clearly reads 'CAUTION' at the top beneath a '!' triangle (with smaller unreadable text underneath).",
+    "question_problem": "The wording asks 'what exactly is written' on the sign, but there is smaller text below 'CAUTION' that is too blurred/small to read in the clip; asking for the heading/main word on the sign would be more accurate."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8caccb57af",
+   "question": "okutama-lag-1.2.5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-5",
+     0.0,
+     34.16000000000008
+    ],
+    [
+     "okutama-2-2-5",
+     0.0,
+     34.070000000000164
+    ]
+   ],
+   "reply": {
+    "packet": "8caccb57af",
+    "answer": "B",
+    "seen": "Compared both drone views side-by-side at 2 fps for 00:10–00:20. The person in a blue/green jacket walking across the dirt field to join two people at the bench crosses the white chalk line at ~00:15.0 in okutama-1-2-5 (clip a) vs ~00:12.0 in okutama-2-2-5 (clip b); stands right behind the bench at ~00:17.0 in a vs ~00:14.0 in b; and is flush against the bench at ~00:17.5 in a vs ~00:14.5 in b. Every matched action occurs ~3 seconds later in okutama-1-2-5, meaning okutama-1-2-5 started about 3 seconds before okutama-2-2-5.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8dc87b05a0",
+   "question": "okutama-any-shake-1.2.6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-6",
+     0.0,
+     33.82999999999993
+    ]
+   ],
+   "reply": {
+    "packet": "8dc87b05a0",
+    "answer": "no",
+    "seen": "In the 34 s drone shot pulling back over a baseball field, people carry equipment off the infield and spread out across the grass outfield. No two people shake or hold hands.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "8ea57efe53",
+   "question": "reva-qa-train_007445",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix011",
+     0.0,
+     63.30000000000018
+    ]
+   ],
+   "reply": {
+    "packet": "8ea57efe53",
+    "answer": "not_shown",
+    "seen": "The entire 1:03 clip is a 360° indoor recording of a lounge/office room with people speaking Japanese. There is no drone footage or residential area shown.",
+    "question_problem": "The clip does not match the question at all (indoor 360° room video rather than drone footage of a residential area)."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8ee6b3329a",
+   "question": "reva-qa-train_009181",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix002",
+     0.0,
+     105.39999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "8ee6b3329a",
+    "answer": "not_shown",
+    "seen": "Watched the entire 1:45 clip with sound. It is a static indoor 360-degree equirectangular video of a white-walled studio/office lounge with a wooden table on the left, a dark garage-style door with windows in the center, a blue sofa and wooden coffee table on the right, and people inside talking in Japanese about working from home, commuting, and eating snacks. Near 1:38-1:44 the person standing on the right lifts something up. There is no drone footage, no parking lot, no lake, and no sandy beach anywhere in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "90c66da63f",
+   "question": "reva-qa-train_007655",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0130",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "90c66da63f",
+    "answer": "D",
+    "seen": "00:02-00:15 (silent drone footage): two bright blue backyard swimming pools (one round, one rectangular) are visible behind houses situated between the sports fields/stadiums.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "910ecc34ed",
+   "question": "kabr-any-feed-120123-0994-10",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0994-10",
+     0.0,
+     2.8399999999996908
+    ]
+   ],
+   "reply": {
+    "packet": "910ecc34ed",
+    "answer": "no",
+    "seen": "2.9 s aerial clip showing a single zebra/equid from behind, walking/standing on bare reddish-brown dirt away from the camera with its head up and ears upright. It does not feed on grass or leaves.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "92701009bb",
+   "question": "reva-qa-train_007772",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0014",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "92701009bb",
+    "answer": "A",
+    "seen": "Drone footage (0:00–0:24.0). From 0:11 to 0:20 a building with a surrounding paved parking lot, handicap spaces, and a roadside commercial sign appears in the upper-right corner. It looks like a commercial building rather than a residential house.",
+    "question_problem": "A building appears in the upper-right corner (0:11–0:20) that looks commercial (surrounded by parking lot and roadside sign) rather than clearly a house. Option A is right if distinguishing commercial buildings from houses, while C might be chosen if treating any small building as a house."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "9287f4605b",
+   "question": "starss23-before-knock-room24-mix003-door",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room24-mix003",
+     0.0,
+     97.29999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "9287f4605b",
+    "answer": 1,
+    "seen": "In the audio at ~0:03, there is one knocking event (taps less than two seconds apart) just before the woman responds at ~0:04. A door then closes loudly at ~0:10 followed by a chime at ~0:11. Counting sounds less than two seconds apart as once gives 1 knock event before the first door opening/closing.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "944dda913d",
+   "question": "reva-qa-train_008178",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0037",
+     48.0,
+     65.0
+    ]
+   ],
+   "reply": {
+    "packet": "944dda913d",
+    "answer": "D",
+    "seen": "Aerial drone footage over a residential neighborhood (0:00–0:17). At 0:00–0:02 there is no blue car on the street. Around 0:02.8–0:03.5 a dark blue/black car and a brighter blue car enter from the bottom-left and drive north along the street on the left, followed by a red car (~0:10). As the camera moves and pans, the brighter blue car travels from the left side of the frame (0:03.5) toward the upper-right (0:14.9–0:15.6) and exits by 0:16.3.",
+    "question_problem": "No blue car is visible at the beginning (0:00–0:02); two blue cars enter around 0:03. Also, the question asks 'how does its appearance change' even though options A, C, and D describe motion/visibility rather than appearance, and both A (disappears as the camera moves upward) and D (moves from left to right and exits) partially describe what happens."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "96a8874c4b",
+   "question": "reva-qa-train_008359",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0048",
+     48.0,
+     70.0
+    ]
+   ],
+   "reply": {
+    "packet": "96a8874c4b",
+    "answer": "B",
+    "seen": "00:00-00:08 (silent drone footage): the blue swimming pool / water park with slides is clearly below and to the left of the oval racetrack, exiting the bottom-left corner around 00:09-00:10 as the drone moves forward.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "976ec5935f",
+   "question": "reva-qa-train_009135",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0147",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "976ec5935f",
+    "answer": "C",
+    "seen": "00:00–00:17: Drone flies over a green pond/lake with a winding grey paved path running right alongside it. 00:18–00:24: A red-roofed/brick building appears directly adjacent to the winding path, with the path lying between the building and the lake. Thus the building is clearly closer to the winding path than to the lake.",
+    "question_problem": "Options B ('The building is farther from the lake than from the path') and C ('The building is closer to the path than to the lake') mean the exact same thing, so both are correct."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "97e9722da3",
+   "question": "reva-qa-train_009339",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room21-mix022",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "97e9722da3",
+    "answer": "not_shown",
+    "seen": "The clip is a 360-degree indoor video of two people playing a tabletop soccer game in an apartment/living room while speaking Japanese. There is no park area, road network, or drone footage.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "987b821056",
+   "question": "multisensor_home-next-home1-01-16-part2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-01-16-part2-cam1",
+     0.0,
+     35.27
+    ],
+    [
+     "home1-01-16-part2-cam2",
+     0.0,
+     35.27
+    ],
+    [
+     "home1-01-16-part2-cam3",
+     0.0,
+     35.27
+    ],
+    [
+     "home1-01-16-part2-cam4",
+     0.0,
+     35.27
+    ],
+    [
+     "home1-01-16-part2-cam5",
+     0.0,
+     35.27
+    ]
+   ],
+   "reply": {
+    "packet": "987b821056",
+    "answer": "E",
+    "seen": "Seen across all five home cameras: at 0:06 a man in a white t-shirt and black shorts stands up from the brown couch. From 0:08 to 0:14 he walks to the window and pulls the curtain closed. He then turns off the light and exits the room (0:16–0:22).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9b90caee83",
+   "question": "reva-qa-train_008583",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room1-mix005",
+     0.0,
+     141.61
+    ]
+   ],
+   "reply": {
+    "packet": "9b90caee83",
+    "answer": "not_shown",
+    "seen": "0:00-2:21: Instead of aerial drone footage, this clip is an indoor lounge/meeting room with orange couches, yellow tables, a whiteboard, and a TV where people talk about a horror movie and a new teaching job. None of water fountains, statues, buses, or billboards appear.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9bc074a63b",
+   "question": "okutama-any-lie-2.2.11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-11",
+     0.0,
+     42.11999999999989
+    ]
+   ],
+   "reply": {
+    "packet": "9bc074a63b",
+    "answer": "no",
+    "seen": "42.2 s drone video over a baseball field. People walk, stand, and handle items (blue bin, white sheet/mat, orange cart) on the field throughout the clip; around 0:15–0:37 some bend or crouch near the items on the ground, but nobody lies down.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "9cbfc180f1",
+   "question": "reva-qa-train_009977",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0229",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "9cbfc180f1",
+    "answer": "B",
+    "seen": "Overhead drone view (0:00-0:24). The open grassy field sits directly between the residential houses and the white tents on the far left (0:13-0:24), so the tents are farther from the houses than the open field is.",
+    "question_problem": "The question wording is incomplete ('How does the distance between the residential houses and the white tents compare?' omits what it is being compared to; only the options mention the open field)."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9e21eb79c9",
+   "question": "reva-qa-train_008665",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0067",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "9e21eb79c9",
+    "answer": "D",
+    "seen": "Overhead drone view (0:00-0:24). Residential houses sit along the right bank of a narrow river, and the dense forest is on the opposite (left) side of the river, so the river lies between the houses and the forest.",
+    "question_problem": "Options B ('closer to the forest than to the river') and C ('farther from the river than from the forest') mean the exact same thing."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9eb8f51412",
+   "question": "reva-qa-train_007967",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0023",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "9eb8f51412",
+    "answer": "D",
+    "seen": "00:00–00:24: Aerial view looking across a leafy residential neighborhood in the lower half of the frame, separated by a multi-lane highway running horizontally across the middle. On the far side of the highway (upper half of the frame, directly behind the neighborhood) is a large dark flat-roofed building with a parking lot (upper-left-center) as well as lighter flat-roofed warehouse buildings further right.",
+    "question_problem": "The wording is somewhat ambiguous: there are multiple flat-roofed buildings across the highway behind the neighborhood, and the highway separates them (which option C inaccurately pairs with 'to the right'). Clarifying which specific building and mentioning the camera orientation would make the question cleaner."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "a06da26659",
+   "question": "reva-qa-train_008280",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0045",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "a06da26659",
+    "answer": "B",
+    "seen": "Drone footage (0:00–0:24.0) over a highway overpass crossing railroad tracks. From 0:10 to 0:23, the white-roofed industrial building and yard are clearly on the left side of the screen, directly adjacent to the railroad tracks.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a0b901339f",
+   "question": "reva-qa-train_007923",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0022",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "a0b901339f",
+    "answer": "D",
+    "seen": "Top-down aerial view of a golf/country club. From 0:08 to 0:20, three blue tennis courts are clearly visible directly above/adjacent to the swimming pool. No playground slides, fire pits, or bus stops appear.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a1fe939f2c",
+   "question": "agentvid-082",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-82",
+     0.0,
+     122.76
+    ]
+   ],
+   "reply": {
+    "packet": "a1fe939f2c",
+    "answer": "A",
+    "seen": "Horse race finishing around 1:59–2:01. Crossing the finish line in order: 1st #9 (teal saddlecloth), 2nd #10 (purple saddlecloth), 3rd #1 (red saddlecloth), 4th #8 (pink/magenta saddlecloth), 5th #4 (yellow saddlecloth, crossing around 2:00.6), followed by #6 (black) and #5 (green).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a2be760af7",
+   "question": "reva-qa-train_009820",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room25-mix001",
+     0.0,
+     66.09999999999991
+    ]
+   ],
+   "reply": {
+    "packet": "a2be760af7",
+    "answer": "not_shown",
+    "seen": "The entire 1:06 clip is a 360° indoor recording of a living room and kitchen with people speaking Japanese and drinking coffee. There is no drone footage, pond, cluster of buildings, or road.",
+    "question_problem": "The clip does not match the question at all (indoor 360° room video rather than drone footage of a pond, buildings, and road)."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "a3493bed14",
+   "question": "kabr-any-run-130123-0019-31",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0019-31",
+     0.0,
+     1.3999999999999773
+    ]
+   ],
+   "reply": {
+    "packet": "a3493bed14",
+    "answer": "no",
+    "seen": "1.5 s aerial clip showing two zebras standing in reddish-brown dirt. The zebra in the middle stands completely still throughout (0:00–0:01.5).",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "a540a16f06",
+   "question": "starss23-where-bell-room26-mix013",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "reva-0012",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "a540a16f06",
+    "answer": "not_shown",
+    "seen": "The 24 s clip shows a drone flight over an industrial/construction dirt lot, not an indoor room with a bell.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "a565c96148",
+   "question": "reva-qa-train_008709",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0068",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "a565c96148",
+    "answer": "C",
+    "seen": "Silent drone flight (0–24 s) over a wooded residential neighborhood. A few prominent foreground houses sit along the curving river (00:00–00:12), while dozens of other houses are scattered unevenly through the trees with no grid or radial pattern (00:10–00:23).",
+    "question_problem": "Both A ('Clustered around the river') and C ('Scattered with no clear pattern') are somewhat plausible: the opening foreground houses sit along the river, while the broader neighborhood is scattered through the woods."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "a5737a74be",
+   "question": "kabr-any-groom-130123-0042-47",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0042-47",
+     0.0,
+     141.77999999999997
+    ]
+   ],
+   "reply": {
+    "packet": "a5737a74be",
+    "answer": "no",
+    "seen": "00:00–02:21: Aerial/elevated footage of zebras on dry savannah grass. The zebra in the middle of the picture grazes with its head down, pauses and looks up briefly around 01:32–01:34, swishes its tail occasionally, and walks steadily to the right alongside another zebra to join a small herd. It never grooms itself.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "a644974864",
+   "question": "reva-qa-train_009048",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0142",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "a644974864",
+    "answer": "B",
+    "seen": "At 0:00–0:04 a parked white/light-colored vehicle sits in the same spot on the left side of the parking lot next to the row of trees; it exits the bottom of the frame around 0:05 solely because the drone flies forward over the lot.",
+    "question_problem": "There are multiple parked vehicles so 'the white vehicle' is slightly vague, and the vehicle leaves the frame at ~0:05 so it isn't visible 'throughout the video' (though it is clearly parked/stationary while visible)."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a6f4b4c4a4",
+   "question": "reva-qa-train_010191",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0245",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "a6f4b4c4a4",
+    "answer": "D",
+    "seen": "Silent drone flight (0–24 s) over sports fields, a school/building, and a neighborhood. Three yellow school buses are parked in a row in the parking lot on the right side of the frame near the start (00:00–00:06). No Ferris wheel or red fire trucks are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a70c385be4",
+   "question": "reva-qa-train_007744",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0012",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "a70c385be4",
+    "answer": "D",
+    "seen": "00:00-00:24 (silent drone footage): flying over a grassy area, parking lot, and industrial buildings. A bright yellow truck/vehicle is parked along the fence on the left side of the industrial yard. No billboard, tennis court, or playground set is visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a7cc294cfc",
+   "question": "reva-qa-train_008586",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room12-mix005",
+     0.0,
+     94.82999999999993
+    ]
+   ],
+   "reply": {
+    "packet": "a7cc294cfc",
+    "answer": "not_shown",
+    "seen": "The entire 95 s clip shows an indoor 360-degree room where a person in a striped shirt vacuums and a man in a blue shirt and yellow hat sits talking. There is no highway or outdoor buildings.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "a7d032b992",
+   "question": "reva-qa-train_007249",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room16-mix011",
+     0.0,
+     175.3800000000001
+    ]
+   ],
+   "reply": {
+    "packet": "a7d032b992",
+    "answer": "not_shown",
+    "seen": "The clip shows an indoor 360-degree room where a man in a yellow cap plays guitar and others sit at round tables talking. There are no tennis courts or football field.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "a91d732372",
+   "question": "holoassist-says-z137-08-3",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z137-08",
+     0.0,
+     108.63
+    ]
+   ],
+   "reply": {
+    "packet": "a91d732372",
+    "answer": "B",
+    "seen": "First-person headset video (0–1:48.6) at an office printer. After turning the printer on/off sleep mode (00:10–00:45) and loading paper into drawer 1 (00:46–01:05), the wearer replaces the leftmost black toner cartridge (01:06–01:41). Straight afterwards the instructor tells them to close everything (01:42) and then says 'Okay, you can stop the recording' (01:45).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ad736466ad",
+   "question": "reva-qa-train_007689",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0131",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "ad736466ad",
+    "answer": "D",
+    "seen": "From 0:00 to 0:24 the road runs vertically on the right side of the frame, and the large building with the distinctive dark multi-gabled roof is on the left side of the road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "add73928ba",
+   "question": "starss23-count-phone-room7-mix001",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room7-mix001",
+     0.0,
+     154.49000000000024
+    ]
+   ],
+   "reply": {
+    "packet": "add73928ba",
+    "answer": 2,
+    "seen": "Room7 360° camera (0:00–2:34.6). One incoming phone call occurs at 1:33–1:40, with two ringtone bursts: the first at ~1:33–1:34.5 and the second at ~1:37.5–1:38.5 (roughly 3 seconds of silence between them), before the person answers. No other telephone rings occur.",
+    "question_problem": "The phone receives a single incoming call (1:33–1:40) with two ringtone bursts separated by roughly 3 seconds of silence; under the 'less than two seconds apart count once' rule this counts as 2 separate sounds, though semantically it is one call."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "af045d0472",
+   "question": "reva-qa-train_010221",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0258",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "af045d0472",
+    "answer": "A",
+    "seen": "Aerial view over a highway and a parallel freight railway track. From 0:00 to 0:08, a train carrying many green cargo containers is clearly visible moving along the tracks behind the trees. No airplane hangar, Ferris wheel, or lighthouse appears.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b100e9ae9b",
+   "question": "reva-qa-train_009548",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0198",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "b100e9ae9b",
+    "answer": "A",
+    "seen": "At 0:00–0:06 the modern white building with blue accent trim (white/grey roof, blue window bands/accents) is to the right of the train tracks. Around 0:15 the drone spins roughly 180 degrees, so from 0:16 to 0:23 the exact same building appears to the left of the train tracks.",
+    "question_problem": "Both A ('To the right of the train tracks', at 0:00–0:06) and D ('To the left of the train tracks', at 0:16–0:23) are true because the drone rotates ~180 degrees around 0:15. Also the building has a white/grey roof with blue side accents rather than a blue roof. Specify a timestamp (e.g., 'at the start of the video') and fix 'blue roof'."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b13dbe38f6",
+   "question": "okutama-any-hug-2.2.7",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-7",
+     0.0,
+     50.17000000000007
+    ]
+   ],
+   "reply": {
+    "packet": "b13dbe38f6",
+    "answer": "no",
+    "seen": "Top-down drone view of a paved yard and gate with a parked white van (0:00–0:50). Several people stand or walk slowly around the van, the bare tree on the left, and up through the gate to the field (0:30–0:43). No two people hug at any point.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "b15f10cba5",
+   "question": "reva-qa-train_008487",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0061",
+     48.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "b15f10cba5",
+    "answer": "B",
+    "seen": "At 0:00-0:04 a white car is parked on a black asphalt driveway next to a house with a gray roof in the lower-left-center. The car remains stationary and slides out of view past the bottom of the frame around 0:04-0:05 as the drone flies forward and away across the field.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b2db0c1f0a",
+   "question": "reva-qa-train_008168",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix003",
+     0.0,
+     97.29999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "b2db0c1f0a",
+    "answer": "not_shown",
+    "seen": "0:00-1:37: Instead of aerial drone footage, this clip is an indoor 360-degree view of an office/studio room with a woman in a blue hoodie on a blue sofa and a man entering the door around 0:15 to talk in Japanese. No construction site or residential area appears.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b526066057",
+   "question": "reva-qa-train_009723",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0217",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "b526066057",
+    "answer": "C",
+    "seen": "From 0:00-0:12 a red-and-grey sports court ('LIONS FUTBOL CLUB') is on the right side of the frame and a green baseball field with a dirt diamond is on the left side. Further baseball/softball fields appear above-left later (0:13-0:23).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b5e9563cef",
+   "question": "starss23-before-door-room18-mix003-knock",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room18-mix003",
+     0.0,
+     121.14999999999986
+    ]
+   ],
+   "reply": {
+    "packet": "b5e9563cef",
+    "answer": 1,
+    "seen": "In the 121 s room recording, people talk and cough from 0:00 to 0:36 with no door/cupboard sound. Around 0:38–0:40 the man in a blue shirt walks out the center back door and the door is heard closing once. Someone first knocks on the door around 1:03.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "b6f9d09f32",
+   "question": "reva-qa-train_008593",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix002",
+     0.0,
+     105.39999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "b6f9d09f32",
+    "answer": "not_shown",
+    "seen": "00:00–01:45: The clip is an indoor 360-degree camera showing two people sitting at a wooden table talking in Japanese and another person near a desk on the right. There is no aerial drone footage, buildings, or parking lots.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b8149fc4f0",
+   "question": "starss23-people-laugh-room16-mix006",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room16-mix006",
+     0.0,
+     175.94000000000005
+    ]
+   ],
+   "reply": {
+    "packet": "b8149fc4f0",
+    "answer": 2,
+    "seen": "00:00–02:56: 360-degree room camera with three people talking in English (left in grey hoodie/yellow beanie, front-center in black top/blue jeans, back-right in red top). The person in the black top laughs/chuckles around 00:48 and again around 01:12–01:15. The person in the yellow beanie laughs/chuckles around 01:13–01:15, 02:35, and 02:49. The person in the red top does not clearly laugh. Total distinct people who laugh: 2.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b8dd7cae16",
+   "question": "reva-qa-train_008211",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0038",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "b8dd7cae16",
+    "answer": "C",
+    "seen": "At 0:00–0:11 the drone views the large blue-roofed apartment complex next to the main road on the upper/right side of the road; as the camera turns/flies along the road around 0:12–0:15, the complex appears on the left side of the screen, still directly adjacent to the main road.",
+    "question_problem": "Multiple options are true depending on camera orientation: the apartment complex is adjacent to the main road (C), and because the drone rotates during the clip it appears on the right/upper side of the road early (0:00–0:11) and on the left side later (0:12–0:15), making A, B, and C ambiguous. Specify a reference timestamp/direction or remove the overlapping 'adjacent' option."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bb5c9c874f",
+   "question": "reva-qa-train_007775",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0014",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "bb5c9c874f",
+    "answer": "A",
+    "seen": "In the 24 s top-down drone shot flying along a road on the left side, a large grassy field and drainage ditch lie in the middle, and around 0:08–0:23 a building with a parking lot appears on the right side of the road next to the grassy field.",
+    "question_problem": "The question refers to 'the house', though the building shown looks more like a small commercial building, office, or motel with a large parking lot and sign."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bc200d76f9",
+   "question": "holoassist-next-r073-01-0",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r073-01",
+     0.0,
+     62.48
+    ]
+   ],
+   "reply": {
+    "packet": "bc200d76f9",
+    "answer": "D",
+    "seen": "Headset footage (0:00–1:02.5). The person wakes/turns on the printer at 0:11–0:14. Next, at 0:22–0:30, they pick up paper from the top of the printer, pull open drawer 3, load the paper into it, and close the drawer. Afterward (0:38–0:56) they put the printer to sleep.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bce725ba0d",
+   "question": "reva-qa-train_009284",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0168",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "bce725ba0d",
+    "answer": "A",
+    "seen": "Overhead drone view (0:00-0:24) showing houses between two large open fields: one in the foreground bottom-left (separated by a strip of trees and train tracks, 0:00-0:09) and one in the upper-left (separated by a paved road and a band of trees, 0:09-0:24).",
+    "question_problem": "The question wording is incomplete ('How does the distance between the houses and the large open field compare?' omits what it is compared to). Also, there are two large open fields visible on opposite sides of the houses."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bd7ed4f67c",
+   "question": "reva-qa-train_009812",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0225",
+     48.0,
+     61.0
+    ]
+   ],
+   "reply": {
+    "packet": "bd7ed4f67c",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:13.0). From 0:00 to 0:11 there is a pond in an open green area with two main roads showing double yellow lines: a vertical road along the left edge (pond is to its right) and a diagonal road from upper-left to right (pond is below/southwest of it). At 0:12 it cuts to an unrelated overhead shot of buildings and a parking lot.",
+    "question_problem": "There are two main roads with double yellow lines in the clip: a vertical road on the left (pond is to its right, D) and a diagonal road from upper-left to right (pond is below/to the left depending on direction of travel, A). The question doesn't specify which road or orientation."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "beda1b50cb",
+   "question": "reva-qa-train_008269",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room25-mix015",
+     0.0,
+     97.0
+    ]
+   ],
+   "reply": {
+    "packet": "beda1b50cb",
+    "answer": "not_shown",
+    "seen": "The entire 97.1 s clip is an indoor 360-degree living room showing a man in a cap sitting on a chair and a woman moving around and talking. There is no drone footage, highway overpass, or railway tracks anywhere in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c051c3bc29",
+   "question": "reva-qa-train_007699",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0131",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "c051c3bc29",
+    "answer": "B",
+    "seen": "At the beginning of the clip (0:00–0:04), the large building on the left is separated from the road by a narrow tree/sidewalk strip, and the houses on the right are separated from the road by a sidewalk and narrow front yard/tree strip — both look approximately the same distance from the road.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "c10b4d86c1",
+   "question": "kabr-any-run-130123-0011-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0011-16",
+     0.0,
+     1.3999999999999773
+    ]
+   ],
+   "reply": {
+    "packet": "c10b4d86c1",
+    "answer": "no",
+    "seen": "1.5 s aerial clip showing two zebras in dry scrubland. The zebra in the middle stands still facing left throughout (0:00–0:01.5), while the zebra on the left walks slowly to the right.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c1f1e22afc",
+   "question": "reva-qa-train_007322",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0100",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "c1f1e22afc",
+    "answer": "C",
+    "seen": "Silent drone flight (0–24 s) over a golf course crossed horizontally by a river/stream (00:00–00:12). Three sand bunkers sit below the river in the foreground (00:00–00:06), while many more sand bunkers (around 8 or more) lie above the river across the fairways (00:00–00:23).",
+    "question_problem": "Both B ('On both sides of the river') and C ('Above the river') are defensible: sand bunkers appear on both sides of the river, though most of the ones shown are above the river."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "c3c7aa30de",
+   "question": "reva-qa-train_007571",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0124",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "c3c7aa30de",
+    "answer": "A",
+    "seen": "Aerial drone footage (0:00–0:24). At 0:00–0:07 a paved parking lot with white lines is at the bottom, below a line of trees and train tracks with white rail cars. Above the train tracks (0:08–0:15) is a gravel/dirt construction/quarry site. At 0:16–0:24 another large staging/storage lot sits above-left of the construction site. Relative to the upper-left lot, the construction site is adjacent to the tracks and between the tracks and that lot; relative to the bottom paved parking lot, the tracks are between the two.",
+    "question_problem": "It is ambiguous which area 'the parking lot' refers to: there is a white-lined paved parking lot south of the train tracks and an industrial staging/storage lot north-west of the construction site. Relative to the paved parking lot, the construction site is across the train tracks (not between the tracks and the parking lot), so none of the options clearly describe it."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c41b534464",
+   "question": "reva-qa-train_008289",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0045",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "c41b534464",
+    "answer": "unclear",
+    "seen": "00:00-00:24 (silent drone footage): the highway overpass runs diagonally across the frame (bottom-left to top-right), and the railroad tracks run diagonally from top-left to bottom-right, crossing underneath the highway nearly perpendicularly. None of the four options match this.",
+    "question_problem": "None of the four options are correct. Both the highway and the railroad tracks run diagonally and intersect nearly perpendicularly; they are not parallel (A) and neither runs horizontally (B, C, D). Suggested fix: include an option such as 'Both run diagonally and intersect perpendicularly.'"
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "c4e5c3458a",
+   "question": "reva-qa-train_007278",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0099",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "c4e5c3458a",
+    "answer": "D",
+    "seen": "Aerial view of a golf course with multiple white sand traps/bunkers visible across the greens throughout 0:00–0:24. No escalators, billboards, or fire hydrants appear.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c660c476d3",
+   "question": "reva-qa-train_009531",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0198",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "c660c476d3",
+    "answer": "D",
+    "seen": "Throughout 0:00-0:24 the drone flies overhead with residential houses on the left/center-left and train tracks running along the right side of the frame, separated by a strip of trees.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c66628ce24",
+   "question": "reva-qa-train_007359",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room25-mix005",
+     0.0,
+     92.69999999999982
+    ]
+   ],
+   "reply": {
+    "packet": "c66628ce24",
+    "answer": "not_shown",
+    "seen": "00:00-01:00: the clip is a 360-degree indoor video of people chatting in Japanese inside an apartment/room. There is no farmland or drone footage.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c68b061540",
+   "question": "reva-qa-train_008414",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0049",
+     72.0,
+     96.0
+    ]
+   ],
+   "reply": {
+    "packet": "c68b061540",
+    "answer": "B",
+    "seen": "Aerial footage (0:00–0:24) flying over a residential neighborhood where houses are arranged in neat, straight rows along parallel streets forming a grid-like layout (0:07–0:24).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c6b2af8381",
+   "question": "reva-qa-train_007758",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room10-mix008",
+     0.0,
+     146.94999999999982
+    ]
+   ],
+   "reply": {
+    "packet": "c6b2af8381",
+    "answer": "not_shown",
+    "seen": "The entire 147.0 s clip is an indoor 360-degree studio/room with acoustic panels and two men sitting in teal chairs (one holding a yellow pad and speaking on a phone call; background music playing). There is no drone footage and no industrial complex anywhere in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c6f8f9dae8",
+   "question": "reva-qa-train_007386",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0110",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "c6f8f9dae8",
+    "answer": "A",
+    "seen": "Aerial view of a club facility where blue rectangular tennis courts sit directly adjacent to the swimming pool on its upper-right side.",
+    "question_problem": "From the camera's diagonal angle the tennis courts are both adjacent/to the right of the pool (option A) and above it (option D), so two options are arguably true."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c7dc1f3e33",
+   "question": "okutama-any-lie-2.2.9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-2-2-9",
+     0.0,
+     50.090000000000146
+    ]
+   ],
+   "reply": {
+    "packet": "c7dc1f3e33",
+    "answer": "no",
+    "seen": "Over the 50 s drone shot of a baseball field, people stand and walk near a white rectangular table/mat on the grass and later lift and carry it (around 0:38–0:44). Nobody is seen lying down.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ca9154475a",
+   "question": "reva-qa-train_009651",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0211",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "ca9154475a",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:24.0) over a building and parking lot. From 0:11 to 0:23, a paved basketball court with white markings is visible next to the building and playground. No greenhouse, swimming pool, or wind turbine is present.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cb16a74cb2",
+   "question": "reva-qa-train_007423",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0112",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "cb16a74cb2",
+    "answer": "D",
+    "seen": "Silent drone flight (0–24 s) over a pond, trees, roads, and houses. Patches of floating lily pads/aquatic plants appear across the surface and around the edges of the pond throughout (most clearly 00:08–00:23). No solar panels, Statue of Liberty, or traffic lights are visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ccc147f841",
+   "question": "starss23-people-laugh-room1-mix005",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room1-mix005",
+     0.0,
+     141.61
+    ]
+   ],
+   "reply": {
+    "packet": "ccc147f841",
+    "answer": 2,
+    "seen": "In a room with three people on orange sofas, no one laughs from 0:00 to 1:00. After the woman announces her new job as a primary school teacher and they clap (around 1:07–1:09), one of the men gives a short chuckle. Around 2:03, after 'Since your birth' and 'Yes', the woman laughs/chuckles and a man gives a brief chuckle.",
+    "question_problem": "The rule does not clarify whether very brief soft chuckles/giggles count as laughs, making the count somewhat ambiguous between 1, 2, or 3."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cdd7fb94de",
+   "question": "reva-qa-train_007260",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0095",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "cdd7fb94de",
+    "answer": "B",
+    "seen": "Throughout 0:00–0:24, the solar panel array is positioned on the left side of the frame and the residential neighborhood is on the right side.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ce851c2195",
+   "question": "reva-qa-train_007807",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0014",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "ce851c2195",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:24.0). The highway runs vertically along the right side of the frame, and the industrial facility (warehouses, semi trucks, yellow buses, tanks) is clearly to the left of the highway.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d63cf315cb",
+   "question": "reva-qa-train_010197",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0249",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "d63cf315cb",
+    "answer": "C",
+    "seen": "At 0:04–0:10, black rectangular solar panel arrays are visible on the flat roof of the main building in the center. No helicopter pad, swimming pool, or covered walkways are seen.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "d6497fa32b",
+   "question": "reva-qa-train_008406",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0049",
+     72.0,
+     96.0
+    ]
+   ],
+   "reply": {
+    "packet": "d6497fa32b",
+    "answer": "D",
+    "seen": "Drone footage (0:00–0:24.0). At 0:00–0:04 a parking lot fills much of the upper portion, then from 0:08 to 0:23 (most of the video) residential buildings/houses and yards dominate the upper portion of the frame.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "d724e5b9b0",
+   "question": "reva-qa-train_008921",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0137",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "d724e5b9b0",
+    "answer": "B",
+    "seen": "Silent drone flight (0–24 s) over a muddy basin with a narrow stream, dense forest, and a paved two-lane road in the top-right corner. The road has clear solid white edge lines (00:00–00:23, especially clear 00:11–00:23). No red barn, wooden bridge, or flowing waterfall is present.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d8c3d96f9b",
+   "question": "reva-qa-train_009600",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room9-mix004",
+     0.0,
+     146.40999999999985
+    ]
+   ],
+   "reply": {
+    "packet": "d8c3d96f9b",
+    "answer": "not_shown",
+    "seen": "The clip is a 360-degree equirectangular indoor video (0:00-2:26) of two people sitting at desks in a modern classroom/meeting room speaking Finnish and playing a clapping/counting game. There is no drone footage, residential buildings, or pond.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "da8a4e8676",
+   "question": "reva-qa-train_007183",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0092",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "da8a4e8676",
+    "answer": "unclear",
+    "seen": "Aerial footage of a red athletic track and grass field (0:00–0:24). Inside the inner grass field are two small rectangular sheds/structures with bright white/light grey roofs (one on the lower-left side of the field, one along the upper curve). Outside the track to the upper-left (0:14–0:19) is a concrete area with fencing next to a road. No building with a green roof is visible.",
+    "question_problem": "The question refers to a 'small building with a green roof', which does not appear in the clip; the two small structures inside the track both have white/light grey roofs, and there is no green-roofed building outside the track either."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "db2a25bde2",
+   "question": "reva-qa-train_007372",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0110",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "db2a25bde2",
+    "answer": "D",
+    "seen": "00:00-00:24 (silent drone footage): the large cornfield is in the lower part of the frame, and the residential neighborhood sits directly above it across a line of trees.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "db6d46f72e",
+   "question": "reva-qa-train_008843",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0071",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "db6d46f72e",
+    "answer": "C",
+    "seen": "00:00–00:24: Aerial view over a large flat-roofed commercial complex (lower-left). Immediately adjacent to the complex is a construction area (toll plaza lanes with cones, trucks, and materials), while the open highway with moving traffic lies farther out to the upper-right (00:19–00:23). The construction area is clearly closer to the complex than the highway.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "dd7bb9b679",
+   "question": "reva-qa-train_007783",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0014",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "dd7bb9b679",
+    "answer": "A",
+    "seen": "00:00–00:24: Aerial view over a long light-blue/grey-roofed building (looks like a motel/commercial building rather than a house) surrounded immediately on its sides and rear by a large open grassy field, while the main road lies farther away across a wide lawn and parking area.",
+    "question_problem": "Options A ('The house is closer to the grassy field than to the road') and D ('The house is farther from the road than from the grassy field') mean the exact same thing, so both are correct. Also, the main building appears to be a long commercial/motel building rather than a house."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ddb9584d53",
+   "question": "reva-qa-train_009248",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0157",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "ddb9584d53",
+    "answer": "A",
+    "seen": "From 0:00 to 0:10, the central barn with two silver silos lies horizontally. On the right side sits a very long rectangular building with a light-gray metal roof oriented vertically (perpendicular to the barn). Below/in front of the barn is a smaller rectangular building with a dark weathered gray roof tilted at an angle.",
+    "question_problem": "Ambiguous which gray-roofed building is meant, and for the largest/longest rectangular gray-roofed building on the right, none of the options is accurate: it is to the right of the barn and perpendicular to it, whereas B says 'to the right... parallel' and D says 'to the left... perpendicular'."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "de888017cf",
+   "question": "reva-qa-train_007497",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0120",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "de888017cf",
+    "answer": "D",
+    "seen": "Throughout the 24.0 s drone clip, a winding road runs vertically along the left-middle of the frame, and the golf course (fairways, green, and sand traps) lies clearly to the right of the winding road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e19475c63d",
+   "question": "reva-qa-train_008695",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room1-mix005",
+     0.0,
+     141.61
+    ]
+   ],
+   "reply": {
+    "packet": "e19475c63d",
+    "answer": "not_shown",
+    "seen": "This clip is completely unrelated to aerial/drone footage: it is a 141.7 s 360-degree equirectangular indoor room video where people sit on orange couches talking about a horror movie about sharks (0:08–0:48), a woman arrives saying she got a new job (0:50–0:59), and more people sit at tables talking about becoming a primary school teacher (1:00–2:21). No busy highways, solar panels, high-rise apartments, or construction cranes appear.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e352d4f813",
+   "question": "reva-qa-train_009823",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "starss-room24-mix002",
+     0.0,
+     105.39999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "e352d4f813",
+    "answer": "not_shown",
+    "seen": "0:00-1:45: Instead of aerial drone footage, this clip is an indoor 360-degree view of an office/studio room with a blue sofa, wooden table, and garage door where people are talking in Japanese. There is no road, outdoor buildings, or parked cars.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e4795a2728",
+   "question": "reva-qa-train_009143",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0147",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "e4795a2728",
+    "answer": "C",
+    "seen": "Drone footage (0:00–0:24.1) over a school/large building complex. From 0:15 to 0:23, a large parking lot is clearly visible on the right side of the frame.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e538b06e79",
+   "question": "reva-qa-train_007931",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0022",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "e538b06e79",
+    "answer": "C",
+    "seen": "00:00–00:10: Drone flies over a clubhouse building and pool beside a golf course. 00:10–00:24: Three blue tennis courts come into view, positioned side-by-side and linearly aligned in parallel in a single neat row.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e5b8eb4e3c",
+   "question": "kabr-longest-120123-0997-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0997-12",
+     0.0,
+     37.9699999999998
+    ]
+   ],
+   "reply": {
+    "packet": "e5b8eb4e3c",
+    "answer": "A",
+    "seen": "0:00-0:38: A zebra stays in the middle of the frame across bare sandy ground. It walks steadily for almost the entire clip (pausing briefly around 0:12-0:15 with its head lowered, then walking continuously from 0:16-0:38).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e7475b176b",
+   "question": "reva-qa-train_007266",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0095",
+     72.0,
+     96.0
+    ]
+   ],
+   "reply": {
+    "packet": "e7475b176b",
+    "answer": "B",
+    "seen": "00:00-00:24 (silent drone footage): a solar farm on the left and residential houses/townhouses on the right with attached individual garages and driveways (plus detached garages/sheds along the upper road). No water towers, wind turbines, or traffic signals appear.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e8a1eff98f",
+   "question": "reva-qa-train_008548",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0065",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "e8a1eff98f",
+    "answer": "C",
+    "seen": "At 0:02–0:08, the building on the left clearly has a pitched/sloped grey roof wrapping around its front corner. No fire hydrant or basketball court is visible.",
+    "question_problem": "Along the roof perimeter of the building on the right (0:02–0:08) there is a narrow band of dark rectangular panels that could resemble solar panels, though it may be dark glazing/skylights or solar panels, potentially making C and D ambiguous."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e99ab2ce59",
+   "question": "reva-qa-train_008242",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0039",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "e99ab2ce59",
+    "answer": "A",
+    "seen": "Drone flies over a green field toward an industrial building next to a railway line with train cars on the left (0:00–0:24). A large dark solar panel array is clearly visible covering part of the white building's roof. No swimming pool, water tower, or helicopter pad appears.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "eb62651d5b",
+   "question": "okutama-any-hug-1.2.5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-5",
+     0.0,
+     34.16000000000008
+    ]
+   ],
+   "reply": {
+    "packet": "eb62651d5b",
+    "answer": "no",
+    "seen": "Drone view (0:00-0:34.3) above a silver minivan parked next to a fenced baseball/sports field. Several people get out of the minivan and walk around near it, and inside the fence three people carry a long bench across the dirt field toward the dugout. No two people hug at any point.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ee00bc62eb",
+   "question": "starss23-count-tap-room16-mix013",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room16-mix013",
+     0.0,
+     120.80999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "ee00bc62eb",
+    "answer": 1,
+    "seen": "0:00-1:23: A woman in black and a man in a red hoodie clap repeatedly trying to turn off the lights; no tap runs. 1:24-1:29: The man says he needs water and drags a blue chair to the sink counter. 1:30-1:32: He turns the tap on and water briefly runs at the sink (1 separate time). 1:33-2:00: He reaches into the cabinet, closes it, and walks out the door at 1:43.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "f538089518",
+   "question": "reva-qa-train_008148",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0037",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "f538089518",
+    "answer": "B",
+    "seen": "00:00–00:24: Drone flies over a dirt construction site with a line of square concrete foundations near the center-right. Around 00:16–00:23, a circular concrete cul-de-sac / turnaround with a dirt/grass center island is visible to the left of the concrete foundations. There is no water in it.",
+    "question_problem": "The question misidentifies a paved circular cul-de-sac / road turnaround (with a dirt/grass center island) as a 'circular water feature'."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f563b104dc",
+   "question": "reva-qa-train_009787",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0225",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "f563b104dc",
+    "answer": "B",
+    "seen": "Silent drone flight (0–24 s) moving forward from a green cornfield (bottom) across a narrow road directly to a large parking lot (00:00–00:12). Beyond a church/building above the parking lot, a small green pond with a fountain appears much farther away (00:14–00:23). The cornfield is much closer to the parking lot than the pond is.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f83f6359f2",
+   "question": "reva-qa-train_009608",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0199",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "f83f6359f2",
+    "answer": "D",
+    "seen": "In the 24 s drone shot, the pond is in the upper/center portion of the frame and the railway track is to the right of the pond, running parallel along its upper-right edge.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fa4bc50a13",
+   "question": "reva-qa-train_008477",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0061",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "fa4bc50a13",
+    "answer": "B",
+    "seen": "Top-down aerial view moving along a white residential road ending in a cul-de-sac, with a wider straight road and golf course on the right. Houses on both the left and right sides of the white residential road are separated by green yards and trees of roughly comparable spacing.",
+    "question_problem": "Slightly ambiguous which road is meant because two roads appear (a white residential cul-de-sac road and a wider straight road on the right), though only the residential road has houses on both sides."
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "fbf7377a6c",
+   "question": "reva-qa-train_008330",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0045",
+     72.0,
+     96.0
+    ]
+   ],
+   "reply": {
+    "packet": "fbf7377a6c",
+    "answer": "B",
+    "seen": "Aerial drone footage of an industrial site (0:00–0:24). Small parking areas with parked cars are immediately adjacent to the large black-roofed buildings (0:00–0:06 and 0:12–0:17), while the industrial equipment storage area (rows of pipes, pallets, and equipment on gravel) is much farther away to the north of the main building (0:14–0:24).",
+    "question_problem": "Options A ('The buildings are farther from the parking lots than the equipment storage area is from the parking lots') and C ('The parking lots are closer to the equipment storage area than to the buildings') mean the exact same thing."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fe8a14b800",
+   "question": "starss23-count-laugh-room23-mix007",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room23-mix007",
+     0.0,
+     126.0
+    ]
+   ],
+   "reply": {
+    "packet": "fe8a14b800",
+    "answer": 4,
+    "seen": "00:00–02:06: Indoor 360-degree camera of men playing a card game and talking in Japanese. Four separate laugh events heard more than 2 seconds apart: (1) ~00:14–00:15 short chuckle, (2) ~00:51–00:56 loud laughter by both men, (3) ~01:12–01:15 laughing reaction after flipping cards, (4) ~01:58–01:59 short chuckle asking to play again.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ff00e64774",
+   "question": "reva-qa-train_009620",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0200",
+     0.0,
+     16.0
+    ]
+   ],
+   "reply": {
+    "packet": "ff00e64774",
+    "answer": "A",
+    "seen": "From 0:00-0:13 two blue basketball courts sit in the lower-middle of the aerial view, tennis courts are to their right, and a white building on a red-dirt construction site is directly to the left of the basketball courts.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ff336f1ad5",
+   "question": "holoassist-says-r030-01-0",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r030-01",
+     0.0,
+     156.35
+    ]
+   ],
+   "reply": {
+    "packet": "ff336f1ad5",
+    "answer": "A",
+    "seen": "00:09-00:16: the person wearing the camera pours water from a glass into the coffee machine's water container and closes the lid. Straight afterwards, around 00:21-00:23, the instructor quietly says 'Pick up some of those coffee capsule,' and the person reaches for the capsule box. The tank is not filled again later (02:00-02:36 shows emptying the used capsule/drip tray).",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-27"
+}
