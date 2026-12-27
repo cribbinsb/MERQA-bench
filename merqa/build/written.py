@@ -10,7 +10,11 @@ Its "url" can have {} where the path goes, without the first folder.
 same moment, "views" does the same with [[clip, start, end], ...] for each moment.
 "in" names the set to search. "wide": true searches all of the source's clips, and otherwise it's just the one clip.
 "origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
+Or "scope" lists the footage to search, as [clip] or [clip, start, end].
+"label" is the question's id in the set it was made from, and "split" the part of that set it was in.
 For choice, "options" has the right answer first; it's shuffled here.
+
+data/written/<source>-asked.json has more questions, made from our own earlier test sets, for a source that already has some.
 
     python -m merqa.build.written police --media media --out data
 """
@@ -42,6 +46,14 @@ def clips(d, source, media):
     return out
 
 
+def read(out, source):
+    """A source's hand-written file, with the questions from its second file at the end."""
+    d, more = read_json(Path(out, f"written/{source}.json")), Path(out, f"written/{source}-asked.json")
+    if more.exists():
+        d["questions"] = d["questions"] + read_json(more)["questions"]
+    return d
+
+
 def add(out, d):
     """Add a file's questions to a source whose clips are already known."""
     cat = {c: v["category"] for c, v in out.ds.clips.items()}
@@ -51,19 +63,21 @@ def add(out, d):
         out.ds.collections[f"{out.source}-{name}"] = ids
     for x in d["questions"]:
         views = x.get("views") or [[[x["clip"], s, e]] for s, e in x.get("at", [])]
-        first = x.get("clip") or (views[0][0][0] if views else out.ds.collections[f"{out.source}-{x['in']}"][0])
+        first = x.get("clip") or (views[0][0][0] if views else x["scope"][0][0] if "scope" in x else next(iter(cat)) if x.get("wide") else out.ds.collections[f"{out.source}-{x['in']}"][0])
         end = out.ds.duration
         events = [[{"clip": c, "start": s, "end": round(min(e, end(c)), 2)} for c, s, e in v] for v in views]
         if x.get("wide"):
             scope = [{"collection": f"{out.source}-all"}] if len(cat) > 50 else [{"clip": c} for c in cat]
         elif "in" in x:
             scope = [{"collection": f"{out.source}-{x['in']}"}]
+        elif "scope" in x:
+            scope = [{"clip": c, **({"start": t[0], "end": round(min(t[1], end(c)), 2)} if t else {})} for c, *t in x["scope"]]
         else:
             scope = [{"clip": x["clip"]}]
         q = {"id": x["id"], "type": x["type"], "category": cat[first], "question": x["q"], "rule": x.get("rule") or RULES.get(x["type"], ""),
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
-        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **({"checked": x["checked"]} if x.get("checked") else {})}}
+        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
         if x["type"] == "choice":
             opts = list(x["options"])
             rng_for(f"options {x['id']}").shuffle(opts)
@@ -82,7 +96,7 @@ def main():
     p.add_argument("--media", required=True)
     p.add_argument("--out", default="data")
     a = p.parse_args()
-    d = read_json(Path(a.out, f"written/{a.source}.json"))
+    d = read(a.out, a.source)
     out = Out(a.source, clips(d, a.source, a.media), a.out)
     add(out, d)
     out.save()

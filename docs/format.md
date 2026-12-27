@@ -10,6 +10,7 @@ data/
   candidates/<source>/answers.json     answers, never shown to a system
   candidates/<source>/attention.json   fixes that no longer fit and need another look
   written/<source>.json                questions written by hand, before import
+  written/<source>-asked.json          more of them, reworked from an earlier test set of our own
   fixes/<source>.jsonl                 corrections, applied on every rebuild
   records/<source>.jsonl               every version of every question and answer, in full
   history/<source>.jsonl               every change to every question
@@ -104,7 +105,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`evidence`**: `all` if every event is needed to support the answer. The default is any one.
 - **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last or a count need it, and so do the answers "no" and "can't tell".
 - **`provenance.route`** says how the question was made: `generated` from labels, `imported`, `converted` from an earlier question, or `written`.
-- **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset.
+- **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset. `provenance.split` is the part of that dataset it was in, where that's known.
 - **`provenance.checked`** is how the writer checked the answer. It isn't a review.
 
 ## History

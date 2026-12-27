@@ -1,0 +1,3 @@
+{"questions": [
+{"id": "asked-b09", "type": "find_one", "q": "Find a red and white cement mixer going round the roundabout.", "views": [[["roundabout-cam1", 66.0, 76.0]]], "scope": [["roundabout-cam1", 0.0, 120.0]], "needs": ["image", "motion"], "steps": ["find"], "use": ["video"], "origin": "roundabout-asked", "label": "B09", "checked": "Claude looked at still frames from the recording, and they agree with the answer. The exact times come from the earlier label."}
+]}

@@ -294,5 +294,61 @@
   "answers": "CHIRLA's labels of who is where in every frame",
   "changed": "The dataset has no such question. We made it from the labels, and Claude described people's clothes from stills.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "chad-asked": {
+  "name": "Another earlier test set of our own, about CHAD",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "chicago-asked": {
+  "name": "Another earlier test set of our own, about the Chicago body-worn recordings",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "meva-asked": {
+  "name": "Another earlier test set of our own, about MEVA",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "wildtrack-asked": {
+  "name": "Another earlier test set of our own, about WILDTRACK",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "otw-asked": {
+  "name": "Another earlier test set of our own, about Out the Window",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "police-asked": {
+  "name": "Another earlier test set of our own, about the police videos",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "agh-asked": {
+  "name": "Another earlier test set of our own, about the AGH parking footage",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were checked against the video. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "roundabout-asked": {
+  "name": "Another earlier test set of our own, about RoundaboutHD",
+  "wrote": "Claude (an AI model) reworked it from the earlier question",
+  "answers": "The earlier set, whose answers were checked against the video. Each answer says whether Claude also looked at still frames.",
+  "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
  }
 }

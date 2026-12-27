@@ -318,9 +318,9 @@ def main():
     print(dict(b.build()))
     hand = Path(a.out, "written/meva.json")
     if hand.exists():  # these can use clips without labels, so they join only after the labelled questions are built
-        d, by_id = read_json(hand), {"meva-" + n.replace(".", "-"): n for n in keys}
+        d, by_id = written.read(a.out, "meva"), {"meva-" + n.replace(".", "-"): n for n in keys}
         named = {x["clip"] for x in d["questions"] if "clip" in x} | {i for ids in d.get("sets", {}).values() for i in ids}
-        named |= {i for x in d["questions"] for v in x.get("views", []) for i, _, _ in v}
+        named |= {i for x in d["questions"] for v in x.get("views", []) for i, _, _ in v} | {c for x in d["questions"] for c, *_ in x.get("scope", [])}
         for i in sorted(named - set(b.ds.clips)):
             clips[by_id[i]] = b.ds.clips[i] = make_clip(by_id[i], *keys[by_id[i]])
         extra = Out("meva", [], a.out, fixes)
