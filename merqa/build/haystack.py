@@ -48,7 +48,7 @@ def main():
     for s, pattern in PICK.items():
         for q in qs[s]:
             key = q["id"].removeprefix(f"{s}-")
-            if q["type"] not in ("find_one", "choice", "read_text") or key.startswith("asked-") or not re.fullmatch(pattern, key):
+            if q["type"] not in ("find_one", "choice", "read_text") or key.startswith("asked-") or q.get("sequence") or not re.fullmatch(pattern, key):
                 continue
             if s == "chicago" and re.fullmatch(r"s\d+", key) and q["type"] != "find_one":
                 continue  # the others don't describe their moment closely enough for this much footage

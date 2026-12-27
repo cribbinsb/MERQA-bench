@@ -26,7 +26,7 @@ def main():
     for s in (s for s in SOURCES if (data / f"candidates/{s}").exists()):
         clips += read_json(data / f"sources/{s}/clips.json")
         ans = {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
-        jobs += [(s, q, ans[q["id"]]) for q in read_json(data / f"candidates/{s}/questions.json") if ans[q["id"]]["provenance"].get("cue_end") is not None]
+        jobs += [(s, q, ans[q["id"]]) for q in read_json(data / f"candidates/{s}/questions.json") if ans[q["id"]]["provenance"].get("cue_end") is not None and not q.get("sequence")]
     out = Out("cuts", clips, a.out)
     for s, q, ans in jobs:
         rng, cue = rng_for(q["id"]), ans["provenance"]["cue_end"]

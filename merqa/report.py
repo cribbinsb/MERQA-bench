@@ -2,7 +2,7 @@
 from collections import defaultdict
 from html import escape
 
-from .score import mean
+from .score import alone, mean
 from .taxonomy import AXES, CATEGORIES
 
 MIN_N = 50
@@ -103,7 +103,7 @@ def tile(label, value, rng=None, unit=""):
 
 
 def render(res, title="MERQA-bench run", min_n=MIN_N):
-    ct = res["cant_tell"]
+    ct, rows, sq = res["cant_tell"], alone(res["rows"]), res.get("sequences") or {"n": 0}
     more = [("Answer and evidence both right", res["both"]), ("Find questions, with exact boundaries", res["bounded"]),
             ("Right moment in the first 5 ranges", res["top5"]), ("Right moment in the first 12 ranges", res["top12"]),
             ("Above guessing (0 is guessing, 100 is perfect)", res["above_guessing"]),
@@ -117,6 +117,8 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
             "haystack": "Haystack size", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "type": "Question type"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
+    multi = (f"<section><h2>Multi-part questions</h2><p>{sq['n']} sequences of two or more parts, asked one at a time. {sq['n_in_range']} are within the system's limits. They're scored apart, and aren't in any other number here.</p><div class=tiles>"
+             f"{tile('Every part right', sq['score'], sq['range'])}{tile('First parts', sq['first_parts'])}{tile('Later parts', sq['later_parts'])}</div></section>" if sq["n"] else "")
     limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on", "camera_layout")}
     seen = (f"<p><b>Declared training footage:</b> {tr['n']} of these questions use footage the system was trained on. In-range score on those: {pct(tr['score'])}. On the rest: {pct(tr['score_without'])}.</p>"
             if res["profile"].get("trained_on") else "")
@@ -124,8 +126,8 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
     wrong = f"<p>Wrong ranges per hour of footage before half the events were found, on the lists that got that far: {rk['wrong_per_hour']:.2g}</p>" if rk["wrong_per_hour"] is not None else ""
     return f"""<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width"><title>{escape(title)}</title><style>{CSS}</style><main>
 <h1>{escape(title)}</h1><section><div class=tiles>{tile('MERQA score', res['merqa'], res['merqa_range'])}{tile('In-range score', res['in_range'], res['in_range_range'])}{tile('Surveillance (CCTV and indoor), in range', sv['score'], sv['range']) if sv['n'] else ''}{tile('Questions covered', res['coverage'], None, '%')}</div>
-<p>{res['n']} questions. The MERQA score averages the camera categories present, and counts unsupported questions as 0.</p>{said}{seen}{warn}</section>
+<p>{res['n']} questions. The MERQA score averages the camera categories present, and counts unsupported questions as 0.</p>{said}{seen}{warn}</section>{multi}
 <section><h2>Profile</h2><p>Bar: score out of 100 on supported questions. Thin line: 95% range. Upright mark: score from guessing. Groups under {min_n} questions aren't scored.</p>{prof}</section>
-<section><h2>Understanding by reasoning</h2><p>Score out of 100. Small cells show only the number of questions.</p>{heat(res['rows'], 'understanding', 'reasoning', min_n)}</section>
-<section><h2>Devices by understanding</h2>{heat(res['rows'], 'devices', 'understanding', min_n)}</section>{curve(res['rows'])}
+<section><h2>Understanding by reasoning</h2><p>Score out of 100. Small cells show only the number of questions.</p>{heat(rows, 'understanding', 'reasoning', min_n)}</section>
+<section><h2>Devices by understanding</h2>{heat(rows, 'devices', 'understanding', min_n)}</section>{curve(rows)}
 <section><h2>Other measures</h2><table>{''.join(f"<tr><th style='text-align:left'>{k}</th><td>{pct(v)}</td></tr>" for k, v in more)}</table>{wrong}</section></main></html>"""

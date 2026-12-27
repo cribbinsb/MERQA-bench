@@ -6,7 +6,7 @@
 merqa export --questions data/candidates/meva --out runs/mine
 ```
 
-This writes three files, and they're all a system may see. Give it nothing else from this repository: `answers.json` and the `taxonomy` fields would help it.
+This writes the files below, and they're all a system may see. Give it nothing else from this repository: `answers.json` and the `taxonomy` fields would help it.
 
 **`questions.json`**
 
@@ -22,6 +22,23 @@ This writes three files, and they're all a system may see. Give it nothing else 
 | `now` | When the question is asked, if the wording depends on it (UTC) |
 | `time_limit` | Seconds allowed, if there's a limit |
 | `merge_gap` | Occurrences closer than this many seconds count as one, if given |
+
+**`sequences.json`** holds the multi-part questions, apart from the others. Each has an `id` and `parts`, in order. A part has a `part` number and the same fields as a question.
+
+**Ask the parts one at a time, in the same conversation:**
+
+```python
+for sequence in json.load(open("sequences.json")):
+    conversation = []                                   # start afresh for each sequence
+    for part in sequence["parts"]:                      # don't show the system the parts still to come
+        reply = my_system(part, conversation)
+        conversation += [part, reply]                   # its own reply, right or wrong
+        replies.append({"id": part["id"], **reply})     # an ordinary reply, one for each part
+```
+
+- Keep the whole conversation, including the system's own replies. "Where does he go then?" means nothing without it.
+- Never say if a reply was right, and ask the next part even if it was wrong.
+- Never show a later part early. It can give away an earlier answer.
 
 **`collections.json`** lists the footage in each named collection. An entry is a clip id, meaning the whole clip, or a clip with `start` and `end`.
 
@@ -44,7 +61,7 @@ This writes three files, and they're all a system may see. Give it nothing else 
 
 **Names are replaced with codes**, because our own ids say which dataset a clip came from. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
 
-**Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. Indexing the footage once and reusing that is fine.
+**Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 
 **Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
 
@@ -62,7 +79,7 @@ If your footage has been through `merqa convert` or `merqa join`, export with `-
 
 ## 3. Write replies
 
-One JSON object per line (`.jsonl`), or a JSON list (`.json`).
+One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a multi-part question has its own reply, like any other question.
 
 | Type | Reply |
 |---|---|

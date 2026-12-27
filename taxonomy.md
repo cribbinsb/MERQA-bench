@@ -90,6 +90,15 @@ What the question itself is made of. This isn't about the footage: what has to b
 
 A sound or a video clip as part of a question would become new values here.
 
+**Asked as**
+
+| Value | Rule |
+|---|---|
+| `single` | On its own |
+| `multi` | One part of a [multi-part question](docs/format.md#multi-part-questions), which can mean something from an earlier part |
+
+This is a filter in the explorer. In a score, multi-part questions are reported apart instead of as one more breakdown.
+
 **Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
 
 **Verification**

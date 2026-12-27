@@ -30,6 +30,8 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 146 questions come with a picture of what to look for: a thing (57, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
+87 multi-part questions come on top of these, with 197 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
+
 Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
 
 Example questions:

@@ -350,5 +350,47 @@
   "answers": "The earlier set, whose answers were checked against the video. Each answer says whether Claude also looked at still frames.",
   "changed": "Reworded so that it stands alone, and given options, a rule and footage to search. Times were moved to fit our clips. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
   "terms": "CC BY-NC 4.0"
+ },
+ "chad-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about CHAD",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "chicago-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about the Chicago body-worn recordings",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "meva-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about MEVA",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "otw-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about Out the Window",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "wildtrack-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about WILDTRACK",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "police-sequences": {
+  "name": "Multi-part questions from another earlier test set of our own, about the police videos",
+  "wrote": "Claude (an AI model) put it together from the earlier set's questions",
+  "answers": "The earlier set, whose answers were written by an AI model and corrected over several rounds. Each answer says whether Claude also looked at still frames.",
+  "changed": "The follow-up questions keep their conversational wording, lightly edited, and most answers and options are those of our reworked questions that stand alone. Some sequences join parts of two earlier ones about the same thing. source_label is the earlier question's id, and split is the part of the earlier set it was in.",
+  "terms": "CC BY-NC 4.0"
  }
 }

@@ -89,9 +89,15 @@ class Dataset:
         part = self.clips[clip]["part"]
         return part["end"] - part["start"]
 
+    def before(self, question):
+        """The earlier parts, in order, of the sequence that a question is a part of. Empty for any other question."""
+        s = question.get("sequence")
+        return sorted((q for q in self.questions.values() if (q.get("sequence") or {}).get("id") == s["id"] and q["sequence"]["part"] < s["part"]), key=lambda q: q["sequence"]["part"]) if s else []
+
     def asked(self, question):
-        """Fingerprint of everything a system is told. If it changes, old replies no longer apply."""
-        return digest([{k: question[k] for k in ASKED if question.get(k) is not None}, self.scope(question)])
+        """Fingerprint of everything a system is told, with a sequence's earlier parts. If it changes, old replies no longer apply."""
+        own = [{k: question[k] for k in ASKED if question.get(k) is not None}, self.scope(question)]
+        return digest([*own, question["sequence"]["part"], [self.asked(q) for q in self.before(question)]] if question.get("sequence") else own)
 
     def labels(self):
         """Fingerprint of the questions and answers together. Scores compare only when it matches."""

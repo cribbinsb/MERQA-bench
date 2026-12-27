@@ -6,9 +6,9 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, suspects, verify
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, suspects, verify
 from .data import Dataset, read_json, write_json
-from .score import compare, score_all
+from .score import alone, compare, score_all
 from .taxonomy import AXES, PROFILES, place, supported
 
 
@@ -22,6 +22,7 @@ def load(a, answers=True, every=None):
         ok = ("passed",) if a.verified == "person" else ("passed", "passed_model")
         ds.questions = {i: q for i, q in ds.questions.items() if ds.verification[i]["status"] in ok}
         ds.answers = {i: x for i, x in ds.answers.items() if i in ds.questions}
+        sequence.drop_broken(ds)
         if not ds.questions:
             raise SystemExit("No questions have been verified yet")
     if not answers:
@@ -54,7 +55,8 @@ def cmd_check(a):
     lost = (h.problems(ds) if h.log else []) + [(f, "has lost or changed something since the last commit, but it should only grow") for f in history.shrunk(h.data)]
     for i, m in lost[:50]:
         print(f"{i}: {m}")
-    print(f"{len(ds.questions)} questions, {len(bad)} problems, {len(todo)} fixes that need another look, {len(lost)} problems with histories. Labels version {ds.labels()}")
+    n = len(sequence.groups(ds))
+    print(f"{len(ds.questions)} questions{f', counting each part of {n} sequences' if n else ''}, {len(bad)} problems, {len(todo)} fixes that need another look, {len(lost)} problems with histories. Labels version {ds.labels()}")
     return bool(bad or todo or lost)
 
 
@@ -166,7 +168,7 @@ def cmd_verify(a):
             raise SystemExit("give --out to prepare packets, or --replies to mark them")
         if a.media:
             join.place(ds, a.media)
-        verify.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.seed, a.again, a.jobs, a.ids and read_json(a.ids))
+        verify.prepare(sequence.drop(ds), h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.seed, a.again, a.jobs, a.ids and read_json(a.ids))
 
 
 def cmd_repair(a):
@@ -179,7 +181,7 @@ def cmd_repair(a):
             raise SystemExit("give --out to prepare packets, or --replies to look at repairs")
         if a.media:
             join.place(ds, a.media)
-        repair.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.jobs)
+        repair.prepare(sequence.drop(ds), h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.jobs)
 
 
 def cmd_reviewed(a):
@@ -211,11 +213,12 @@ def cmd_reviewed(a):
 
 def cmd_stats(a):
     ds = load(a, False)
-    rows = [place(ds, q) for q in ds.questions.values()]
-    print(len(rows), "questions")
+    many = sequence.groups(ds)
+    rows = [place(ds, q) for q in ds.questions.values() if not q.get("sequence")]
+    print(len(rows), "questions" + (f", and {len(many)} sequences with {sum(map(len, many.values()))} parts, which aren't counted below" if many else ""))
     for ax in ("category", *AXES, "type"):
         c = Counter(r[ax] for r in rows)
-        print(f"{ax}: " + ", ".join(f"{k} {n} ({100 * n / len(rows):.0f}%)" for k, n in c.most_common()))
+        print(f"{ax}: " + ", ".join(f"{k} {n} ({100 * n / max(1, len(rows)):.0f}%)" for k, n in c.most_common()))
 
 
 def cmd_export(a):
@@ -224,8 +227,9 @@ def cmd_export(a):
     pictures, ds.answers = {i: ds.picture(q) for i, q in ds.questions.items()}, {}  # some pictures' sources are kept with the answers
     if a.media:
         join.place(ds, a.media)
-    only = set(read_json(a.only)) if a.only else None
-    qs = [q for q in ds.questions.values() if supported(p, q, place(ds, q)) and (only is None or q["id"] in only)]
+    only = sequence.with_all_parts(ds, read_json(a.only)) if a.only else None
+    qs = {i: q for i, q in ds.questions.items() if supported(p, q, place(ds, q)) and (only is None or i in only)}
+    qs = list(sequence.drop_broken(Dataset(questions=qs)).questions.values())  # a system that can't be asked one part isn't asked the others
     out, used, codes = [], set(), hide.Codes(ds)
     for q in qs:
         scope = [{"clip": c, "start": s, "end": e} for c, s, e in ds.scope(q)]
@@ -246,8 +250,12 @@ def cmd_export(a):
                 out[-1]["picture"]["file"] = f"pictures/{codes.questions[q['id']]}.jpg"
                 picture.cut(f, ds.clips[x["clip"]]["part"]["start"] + x["time"], x, Path(a.out, out[-1]["picture"]["file"]), secret)
     cols = {e["collection"] for q in qs for e in q["scope"] if "collection" in e}
+    made = {codes.back[x["id"]]: x for x in out}
+    many = [{"id": hide.code("m", s), "parts": [{"part": n, **made[i]} for n, i in enumerate(v, 1)]} for s, v in sequence.groups(ds).items() if v[0] in made]
+    single = [made[q["id"]] for q in qs if not q.get("sequence")]
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
-    write_json(Path(a.out, "questions.json"), out)
+    write_json(Path(a.out, "questions.json"), single)
+    write_json(Path(a.out, "sequences.json"), many)  # apart, so that nobody asks a part by itself by mistake
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope(ds.collections[c]) for c in sorted(cols)})
     write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
                                          | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
@@ -257,7 +265,7 @@ def cmd_export(a):
         cams[ds.clips[i]["dataset"]].add(ds.clips[i].get("camera"))
     sites = [{**v, "site": hide.code("p", d), "cameras": [c for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
     write_json(Path(a.out, "cameras.json"), sites)
-    print(f"{len(out)} of {len(ds.questions)} questions, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
+    print(f"{len(single)} of {sum(not q.get('sequence') for q in ds.questions.values())} questions, {len(many)} of {len(sequence.groups(ds))} sequences, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
     if bare := sum("picture" in q and "file" not in q["picture"] for q in out):
         print(f"{bare} questions have a picture that wasn't made. Give --media, the folder with the footage, to make them")
 
@@ -307,7 +315,7 @@ def save_score(out, res, title):
 def show_score(res, title):
     f = lambda x: "–" if x is None else f"{100 * x:.1f}"
     r = res["merqa_range"]
-    n = len({x["category"] for x in res["rows"]} - {"audio_only"})
+    n = len({x["category"] for x in alone(res["rows"])} - {"audio_only"})
     part = "" if n >= 7 else f" on {n} of 7 categories, so not a full MERQA score"
     print(f"{title}: MERQA {f(res['merqa'])}{part}" + (f" ({f(r[0])} to {f(r[1])})" if r else "")
           + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}.")
@@ -316,6 +324,8 @@ def show_score(res, title):
         print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
     if k["n"]:
         print(f"  Find-all lists: average precision {f(k['ap'])}; events found in the first 5, 12, 50: {f(k['found5'])}, {f(k['found12'])}, {f(k['found50'])}")
+    if (m := res["sequences"])["n"]:
+        print(f"  Multi-part, scored apart: every part right in {f(m['score'])}% of the {m['n_in_range']} sequences in range (of {m['n']}). First parts {f(m['first_parts'])}, later parts {f(m['later_parts'])}")
     if res["profile"].get("camera_layout"):
         print("  The system used the camera layouts.")
     if res["profile"].get("trained_on"):
@@ -328,7 +338,8 @@ def cmd_rescore(a):
         ds, old = load(a), read_json(Path(run, "scores.json"))
         asked = {r["id"]: r["asked"] for r in old["rows"]}
         # A question a system never saw, or saw with other words or footage, can't be scored from its old reply.
-        again = [i for i, q in ds.questions.items() if asked.get(i) != ds.asked(q)]
+        stale = sequence.with_all_parts(ds, [i for i, q in ds.questions.items() if asked.get(i) != ds.asked(q)])
+        again = [i for i in ds.questions if i in stale]
         for i in again:
             del ds.questions[i], ds.answers[i]
         if not ds.questions:
@@ -340,14 +351,14 @@ def cmd_rescore(a):
         write_json(Path(run, "rerun.json"), again)
         left = {r["id"]: r["score"] for r in old["rows"]}
         moved = sum(abs(r["score"] - left[r["id"]]) > 1e-9 for r in res["rows"])
-        print(f"was {100 * old['merqa']:.1f} on labels {old['labels']}; {moved} question scores changed")
+        print(f"was {100 * (old['merqa'] or 0):.1f} on labels {old['labels']}; {moved} question scores changed")
         show_score(res, old["title"])
         if again:
             print(f"  Partial: {len(again)} questions are new or reworded. Run them (merqa export --only {run}/rerun.json), then merqa score {run}/replies.jsonl <new replies> --out {run}")
 
 
 def cmd_suspects(a):
-    ds, runs = load(a), {}
+    ds, runs = sequence.drop(load(a)), {}  # the review page shows one question at a time
     for r in a.runs:
         s = read_json(Path(r, "scores.json"))
         now = {x["id"] for x in s["rows"] if x["in_range"] and x["id"] in ds.questions and x["asked"] == ds.asked(ds.questions[x["id"]])}
@@ -366,7 +377,7 @@ def cmd_baselines(a):
     ds = load(a)
     for b in baselines.BASELINES:
         res = score_all(ds, baselines.run(b, ds), samples=0)
-        print(f"{b:12} {100 * res['merqa']:5.1f}   " + "  ".join(f"{t} {100 * c['score']:.0f}" for t, c in res["axes"]["type"].items()), flush=True)
+        print(f"{b:12} {100 * (res['merqa'] or 0):5.1f}   " + "  ".join(f"{t} {100 * c['score']:.0f}" for t, c in res["axes"]["type"].items()), flush=True)
         if a.out:
             write_json(Path(a.out, f"{b}.jsonl"), baselines.run(b, ds))
 
@@ -421,7 +432,7 @@ def cmd_join(a):
 
 
 def cmd_review(a):
-    ds = join.place(load(a, every=True), a.media)
+    ds = join.place(sequence.drop(load(a, every=True)), a.media)  # its page shows one question at a time
     if bool(a.source) == bool(a.suspects):
         raise SystemExit("give either --source or --suspects")
     items = review.prepare(ds, read_json(a.suspects)) if a.suspects else review.sample(ds, a.source, a.events, a.scopes)

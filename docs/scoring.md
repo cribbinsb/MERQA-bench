@@ -59,6 +59,22 @@ Scores are also split by category, question type, source and the axes in [taxono
 
 Only the MERQA and in-range scores are averages of the category scores. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise.
 
+## Multi-part questions
+
+**They're scored apart, and change no other number.** The MERQA score, its categories and every breakdown use only questions that stand alone. So adding a sequence never moves an existing score, and following a conversation is measured by itself.
+
+Each part is scored by the same rules as any other question. Then three numbers are reported:
+
+| Number | Meaning |
+|---|---|
+| Every part right | The share of sequences in which every part scored 1, with its 95% range and how many there were |
+| First parts | The average score of the opening parts, which need no context |
+| Later parts | The average score of all the others |
+
+- A part has to be fully right to count towards its sequence, so a `find_all` part needs every event and nothing wrong.
+- These cover only the sequences that the system's profile covers. If it can't do one part, the whole sequence is left out and isn't exported. The number left out is shown.
+- Later parts scoring well below first parts can mean that a system loses the thread. It isn't proof, because the parts ask different things.
+
 ## Guessing without the footage
 
 Some answers could be guessed from the wording, for example if one kind of answer is nearly always right. We look for this by training a simple classifier on each kind of `choice` and `yes_no` question and testing it on other recordings. Where it beat chance clearly, we changed how the wrong options are chosen. A language model may still guess better than that classifier, so when you report a score, also run your model on the questions with no footage.

@@ -77,6 +77,8 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, and it doesn't yet cover counts, orders, lists, "no" or "can't tell".
 - The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md).
 
+**Multi-part questions aren't blind checked, repaired or shown by `merqa review` yet.** A later part means nothing without the earlier ones, so those tools leave all the parts out. `sequence.told()` in [merqa/sequence.py](../merqa/sequence.py) gives what a checker needs: each earlier part with its right answer in words.
+
 ## Measuring how good a source is
 
 ```bash
@@ -95,6 +97,7 @@ python -m merqa.build.kabr --root KABR_raw --out data
 
 - Rebuilding without changes gives the same questions, and ids stay the same where possible.
 - Run `cuts` after the other importers, then `haystack`, because they copy other sources' questions.
+- `cuts` and `haystack` leave out multi-part questions.
 - Finish with `merqa record`, then `merqa check --questions data/candidates`.
 
 **Adding a source:** read its licence first, then copy the nearest importer. Use `Out` from [merqa/build/common.py](../merqa/build/common.py), which rejects questions that break the rules. Look at the footage before trusting labels: past problems include clocks out by 9 seconds, events too small to see, and labels lasting far longer than the action.

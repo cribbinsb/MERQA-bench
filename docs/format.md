@@ -11,6 +11,7 @@ data/
   candidates/<source>/attention.json   fixes that no longer fit and need another look
   written/<source>.json                questions written by hand, before import
   written/<source>-asked.json          more of them, reworked from an earlier test set of our own
+  written/<source>-sequences.json      multi-part questions
   fixes/<source>.jsonl                 corrections, applied on every rebuild
   records/<source>.jsonl               every version of every question and answer, in full
   history/<source>.jsonl               every change to every question
@@ -75,6 +76,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`taxonomy`** is explained in [taxonomy.md](../taxonomy.md). It's never given to a system.
 - **`picture`** is a picture that's part of the question, such as "the thing outlined in the picture". See below.
 - **`nest`** links copies of a question asked over different amounts of footage.
+- **`sequence`** marks one part of a multi-part question. See below.
 - **`options`, `now`, `time_limit`, `merge_gap`** are used only where they apply; see [running.md](running.md).
 
 ### Picture
@@ -90,6 +92,38 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`blur`** is optional, and only in `picture_from`: a list of boxes like `box`, to hide such things as faces and number plates. They're blurred before anything is shown.
 - **Nothing is stored about it in `taxonomy`.** The question's *Asked with* value, `text_and_picture`, is worked out from this field. Every other question is `text`.
 
+### Multi-part questions
+
+A sequence is two or more parts, asked one at a time in the same conversation. A later part can say "he", "it" or "just after that", and mean something from an earlier one.
+
+> 1. *Find a man in a checked shirt bending down to a man who's lying on the kerb.*
+> 2. *What happens to the grey SUV that's parked beside them?*
+> 3. *Does the man on the kerb get back to his feet before the recordings end?*
+> 4. *Which way does he go then?*
+
+Each part is an ordinary question, with its own type, answer, evidence and id, and one more field:
+
+```json
+"sequence": {"id": "chad-seq-s091", "part": 4, "of": 4, "builds_on": [1, 3]}
+```
+
+- **`builds_on`** lists the earlier parts that have to be understood for this one to make sense. At least one part must have it. If every part made sense alone, they'd be separate questions. It isn't exported.
+- **`in_words`** goes in the answer of a `find` part that a later one builds on. It says what the right moment shows, for a checker who's given only the later part.
+
+`merqa check` makes sure that:
+
+- parts are numbered 1, 2, 3 and so on, and all of them are there, in the same tier
+- they have the same `group`, so a split can't separate them
+- they all search the same footage. Narrowing it for a later part would show where an earlier answer is
+
+Three more rules need a person's judgement:
+
+- Once the earlier parts are understood correctly, each part has exactly one meaning.
+- A part doesn't give away the answer to an earlier one if that can be avoided.
+- Parts can share a scenario with questions that stand alone, but a system is never told so.
+
+If an earlier part changes, every later part gets a new version too, because what it means may have changed. A question that isn't part of a sequence has no `sequence` field.
+
 ## Answer
 
 ```json
@@ -103,6 +137,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`ignore`**: unclear moments. Finding one is neither right nor wrong.
 - **`value`**: the answer, for types other than `find`.
 - **`evidence`**: `all` if every event is needed to support the answer. The default is any one.
+- **`in_words`**: what the right moment shows, for a part of a [multi-part question](#multi-part-questions).
 - **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last or a count need it, and so do the answers "no" and "can't tell".
 - **`provenance.route`** says how the question was made: `generated` from labels, `imported`, `converted` from an earlier question, or `written`.
 - **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset. `provenance.split` is the part of that dataset it was in, where that's known.

@@ -121,7 +121,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
                 stills[pick] = files[pick]
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
-                         "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
+                         "main": i in main, "asked_as": "multi" if q.get("sequence") else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
                          "cant": a.get("value") == "cant_tell", "v": past.version(i), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}

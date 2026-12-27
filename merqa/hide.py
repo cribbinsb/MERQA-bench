@@ -54,9 +54,11 @@ class Codes:
 
 
 def one_each(ds):
-    """Drop all but one of the questions made from the same original, because one would give away the other."""
+    """Drop all but one of the questions made from the same original, because one would give away the other. Sequences are left alone."""
     families = defaultdict(list)
     for i, q in ds.questions.items():
+        if q.get("sequence"):  # it needs all its parts, and it's scored apart
+            continue
         root = i
         while True:  # a haystack copy or a cut question can come from one that's nested itself
             up = (ds.answers.get(root) or {}).get("provenance", {}).get("from") or (ds.questions.get(root) or {}).get("nest")

@@ -1,11 +1,11 @@
 // The browsing page: filters, charts and cards. The address holds everything chosen, so any view can be shared.
-import { AXES, db, h, has, hours, label, num, plural, start } from './data.js';
+import { AXES, db, h, has, hours, label, num, plural, start, together } from './data.js';
 import { Field, legend, table } from './field.js';
 import { Detail } from './detail.js';
 
-const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'asked_with', 'type', 'category', 's', 'made', 'verification'];
+const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'asked_with', 'asked_as', 'type', 'category', 's', 'made', 'verification'];
 const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, sort: 'mix', picked: {}, q: null });
-let S = CLEAR(), pool = [], list = [], field, shown = 0, detail, scrolled = 0;
+let S = CLEAR(), pool = [], list = [], cards = [], field, shown = 0, detail, scrolled = 0;
 const store = (k, v) => { try { if (v === undefined) return localStorage[k]; localStorage[k] = v; } catch { return undefined; } };
 
 function read() {
@@ -35,7 +35,9 @@ const passes = (q, w, skip) => w.every(x => q.low.includes(x) || q.id === x) && 
 function filter() {
   const w = words(); pool = db.questions.filter(q => S.repeats || q.main); list = pool.filter(q => passes(q, w));
   const by = { mix: (a, b) => a.mix - b.mix, small: (a, b) => a.h - b.h || a.mix - b.mix, big: (a, b) => b.h - a.h || a.mix - b.mix, source: (a, b) => label('s', a.s).localeCompare(label('s', b.s)) || a.mix - b.mix };
-  list.sort(by[S.sort] || by.mix);
+  const order = by[S.sort] || by.mix;
+  list.sort((a, b) => order(a, b) || (a.seq && b.seq ? a.seq.part - b.seq.part : 0));
+  const seen = new Set(); cards = list.filter(q => !q.seq || !seen.has(q.seq.id) && seen.add(q.seq.id)); // one card for a whole sequence
 }
 
 function facets() {
@@ -46,7 +48,7 @@ function facets() {
     for (const q of pool) for (const v of a.many ? q[axis] : [q[axis]]) all[v] = (all[v] || 0) + 1;
     const values = Object.keys(a.values).filter(v => all[v]), max = Math.max(...values.map(v => all[v])), set = S.picked[axis];
     if (axis === 'play' && values.length < 2) return '';
-    return h('details', { 'data-axis': axis, open: open[axis] ?? (i < 9 || !!set?.size) }, h('summary', { title: a.about || null }, a.name, set?.size ? h('em', {}, set.size) : ''),
+    return h('details', { 'data-axis': axis, open: open[axis] ?? (i < 10 || !!set?.size) }, h('summary', { title: a.about || null }, a.name, set?.size ? h('em', {}, set.size) : ''),
       h('div', { class: 'vals' }, values.map(v => h('button', { type: 'button', 'aria-pressed': String(!!set?.has(v)), title: a.values[v][1] || null, onclick: () => toggle(axis, v), 'data-v': v },
         h('span', { class: 'name' }, a.values[v][0]), h('span', { class: 'n' }, num(n[v] || 0)), h('span', { class: 'track' }, h('i', { style: { width: 100 * all[v] / max + '%' } }), h('b', { style: { width: 100 * (n[v] || 0) / max + '%' } }))))));
   }).filter(Boolean));
@@ -70,14 +72,19 @@ function chart() {
 
 const gauge = q => { const i = Object.keys(AXES.haystack.values).indexOf(q.haystack); return h('span', { class: 'gauge', title: `${label('haystack', q.haystack)} haystack` }, [0, 1, 2, 3, 4].map(k => h('i', { class: k <= i ? 'on' : '' }))); };
 function card(q) {
+  const parts = q.seq && together(q), hit = new Set(parts && list.filter(x => x.seq?.id === q.seq.id));
   const img = q.still && h('img', { src: `stills/${q.still}.jpg`, alt: '', loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() });
+  if (parts) return h('div', { class: `card many ${q.sense}` },
+    h('a', { class: 'pic', href: address({ q: parts[0].id }), tabindex: '-1', 'aria-hidden': 'true' }, img, h('span', { class: 'type' }, `${parts.length} parts`), q.play === 'none' && h('span', { class: 'none' }, 'No footage here yet')),
+    h('div', { class: 'text' }, h('ol', {}, parts.map(x => h('li', { class: hit.has(x) ? '' : 'miss' }, h('a', { href: address({ q: x.id }) }, x.q), h('small', {}, `${label('type', x.type)} · ${label('verification', x.verification)}`)))),
+      h('div', { class: 'meta' }, h('span', { class: 'sense' }, 'Multi-part'), h('span', { class: 'src' }, label('s', q.s)), h('span', { class: 'len' }, gauge(q), hours(q.h)))));
   return h('a', { class: `card ${q.sense}`, href: address({ q: q.id }) },
     h('div', { class: 'pic' + (q.category === 'audio_only' ? ' wave' : '') }, img, h('span', { class: 'type' }, label('type', q.type)), h('span', { class: `seal ${q.verification}` }, `${label('verification', q.verification)} · v${q.v}`), q.play === 'none' && h('span', { class: 'none' }, 'No footage here yet')),
     h('div', { class: 'text' }, h('p', {}, q.q), h('div', { class: 'meta' }, h('span', { class: 'sense' }, label('understanding', q.understanding)), h('span', {}, label('reasoning', q.reasoning)), q.asked_with !== 'text' && h('span', {}, label('asked_with', q.asked_with)), h('span', { class: 'src' }, label('s', q.s)), h('span', { class: 'len' }, gauge(q), hours(q.h)))));
 }
 function more() {
-  const next = list.slice(shown, shown + 48); shown += next.length;
-  $('cards').append(...next.map(card)); $('more').hidden = shown >= list.length;
+  const next = cards.slice(shown, shown + 48); shown += next.length;
+  $('cards').append(...next.map(card)); $('more').hidden = shown >= cards.length;
 }
 
 function render() {

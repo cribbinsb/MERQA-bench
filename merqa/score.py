@@ -266,6 +266,11 @@ def mean(xs):
     return sum(xs) / len(xs) if xs else None
 
 
+def alone(rows):
+    """The questions that aren't part of a sequence. Only these count in the headline and everything broken down from it."""
+    return [r for r in rows if not r.get("sequence")]
+
+
 def headline(rows, key="score"):
     """Plain average of the category scores. Audio-only questions are left out, unless there's nothing else."""
     g = defaultdict(list)
@@ -290,19 +295,37 @@ def resample(rows, stat, n=1000, seed=0):
     return [out[int(0.025 * len(out))], out[min(len(out) - 1, int(0.975 * len(out)))]] if out else None
 
 
+def score_sequences(rows, samples=1000):
+    """The share of sequences with every part right, among those the system's profile covers."""
+    g = defaultdict(list)
+    for r in rows:
+        if r.get("sequence"):
+            g[r["sequence"]["id"]].append(r)
+    whole = [{"group": v[0]["group"], "in_range": v[0]["in_range"], "score": float(all(r["score"] >= 1 - EPS for r in v))} for v in g.values()]
+    inside, parts = [w for w in whole if w["in_range"]], [r for v in g.values() for r in v if r["in_range"]]
+    all_right = lambda x: mean([w["score"] for w in x])
+    return {"n": len(whole), "n_in_range": len(inside), "score": all_right(inside), "range": resample(inside, all_right, samples), "parts": len(parts),
+            "first_parts": mean([r["score"] for r in parts if r["sequence"]["part"] == 1]), "later_parts": mean([r["score"] for r in parts if r["sequence"]["part"] > 1])}
+
+
 def score_all(ds, replies, profile=None, samples=1000):
-    """Score a run. Questions outside the declared profile count 0 in the MERQA score."""
+    """Score a run. Questions outside the declared profile count 0 in the MERQA score. Sequences are scored apart, and change nothing else."""
     profile = profile or {}
     replies = {r["id"]: r for r in replies if isinstance(r, dict) and isinstance(r.get("id"), str)}
     nested = {q.get("nest") for q in ds.questions.values()}  # originals that have copies over more footage
-    rows = []
+    every, placed = [], {i: place(ds, q) for i, q in ds.questions.items()}
+    able = {i: supported(profile, q, placed[i]) for i, q in ds.questions.items()}
+    cut = {q["sequence"]["id"] for i, q in ds.questions.items() if q.get("sequence") and not able[i]}  # a system can't skip one part and be asked the next
     for qid, q in ds.questions.items():
-        a, p = ds.answers[qid], place(ds, q)
-        ok = supported(profile, q, p)
+        a, p, s = ds.answers[qid], placed[qid], q.get("sequence")
+        ok = able[qid] and not (s and s["id"] in cut)
         r = score_question(ds, q, a, replies.get(qid) if ok else None)
         r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), trained=trained_on(profile, ds, q, a), guess=guess_rate(q),
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
-        rows.append(r)
+        if s:
+            r["sequence"] = {"id": s["id"], "part": s["part"]}
+        every.append(r)
+    rows = alone(every)
     inside = [r for r in rows if r["in_range"]]
     fixed = [r for r in inside if r["category"] in SURVEILLANCE]
     seen = [r for r in inside if r["trained"]]
@@ -333,7 +356,7 @@ def score_all(ds, replies, profile=None, samples=1000):
                       "said_wrongly": mean([float(r["answer"] == CANT_TELL) for r in answered if r["truth"] != CANT_TELL]),
                       "times_said": len(said)},
         "axes": {ax: {v: block([r for r in rows if (r[ax] or "?") == v]) for v in vals} for ax, vals in axes.items()},
-        "profile": profile, "rows": rows,
+        "sequences": score_sequences(every, samples), "profile": profile, "rows": every,
     }
 
 
@@ -348,6 +371,7 @@ def compare(a, b, samples=1000):
     rows = [{**r, "a": left[r["id"]]["score"], "b": r["score"]} for r in b["rows"] if r["id"] in left]
     if len(rows) != len(a["rows"]) or len(rows) != len(b["rows"]):
         raise ValueError("the two results cover different questions")
+    rows = alone(rows)
     diff = lambda x: headline(x, "b") - headline(x, "a")
     return {"difference": diff(rows), "range": resample(rows, diff, samples), "n": len(rows)}
 

@@ -16,6 +16,14 @@ For choice, "options" has the right answer first; it's shuffled here.
 
 data/written/<source>-asked.json has more questions, made from our own earlier test sets, for a source that already has some.
 
+data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
+
+    {"sequences": [{"id", "scope", ..., "parts": [{"type", "q", "at", "in_words", ...}, {"type", "q", "builds_on": [1], ...}]}]}
+
+A part is written like any other question. Whatever the sequence itself gives, such as "scope" and "origin", is the same for all its parts.
+"builds_on" lists the earlier parts that it relies on. "in_words" says what the moment to find shows, for a checker who's given a later part.
+"label" is the id of the scenario it was made from, and "turn" the part's number there, if it's different here.
+
     python -m merqa.build.written police --media media --out data
 """
 import argparse
@@ -46,17 +54,26 @@ def clips(d, source, media):
     return out
 
 
+def parts(source, s):
+    """The parts of one sequence, as questions."""
+    same = {k: v for k, v in s.items() if k not in ("id", "parts", "label")}
+    return [{**same, **{k: v for k, v in p.items() if k not in ("turn", "builds_on")}, "id": f"seq-{s['id']}-{n}", **({"label": f"{s['label']}-T{p.get('turn', n)}"} if s.get("label") and "label" not in p else {}),
+             "sequence": {"id": f"{source}-seq-{s['id']}", "part": n, "of": len(s["parts"]), **({"builds_on": p["builds_on"]} if p.get("builds_on") else {})}} for n, p in enumerate(s["parts"], 1)]
+
+
 def read(out, source):
-    """A source's hand-written file, with the questions from its second file at the end."""
+    """A source's hand-written file, with the questions from its second file at the end, and then its sequences."""
     d, more = read_json(Path(out, f"written/{source}.json")), Path(out, f"written/{source}-asked.json")
     if more.exists():
         d["questions"] = d["questions"] + read_json(more)["questions"]
+    if (more := more.with_name(f"{source}-sequences.json")).exists():
+        d["questions"] = d["questions"] + [p for s in read_json(more)["sequences"] for p in parts(source, s)]
     return d
 
 
 def add(out, d):
     """Add a file's questions to a source whose clips are already known."""
-    cat = {c: v["category"] for c, v in out.ds.clips.items()}
+    cat, groups = {c: v["category"] for c, v in out.ds.clips.items()}, {}
     if any(x.get("wide") for x in d["questions"]) and len(cat) > 50:
         out.ds.collections[f"{out.source}-all"] = list(cat)
     for name, ids in d.get("sets", {}).items():
@@ -78,6 +95,10 @@ def add(out, d):
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
         ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
+        if s := x.get("sequence"):
+            q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
+            if x.get("in_words"):
+                ans["in_words"] = x["in_words"]
         if x["type"] == "choice":
             opts = list(x["options"])
             rng_for(f"options {x['id']}").shuffle(opts)

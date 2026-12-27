@@ -2,7 +2,7 @@
 import re
 from collections import defaultdict
 
-from . import picture
+from . import picture, sequence
 from .score import CANT_TELL, clean_reply, length, overlap, tiling_score, views
 from .taxonomy import CATEGORIES, FIND_TYPES, MAX_HOURS, NEEDS, STEPS, TYPES, place
 
@@ -11,8 +11,8 @@ MAX_TILING = 0.3
 CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
              "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
 QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
-                 "taxonomy", "time_limit", "nest"}
-ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from"}
+                 "taxonomy", "time_limit", "nest", "sequence"}
+ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words"}
 NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
@@ -85,6 +85,8 @@ def check_question(ds, q):
     if e:
         return e
     if "picture" in q and (bad := picture.problem(ds, q, scope)):
+        e.append(bad)
+    if "sequence" in q and (bad := sequence.problem(q["sequence"])):
         e.append(bad)
     if "picture" in q and "video" not in use:
         e.append("has a picture, but video is not in use")
@@ -209,11 +211,12 @@ def check_dataset(ds, tier="development", tiling=True):
                 pairs[a["pair_id"]].append(qid)
         if PRIVATE.search(q.get("question", "")):
             found.append("may ask for or contain private details")
-        key = (q["question"], str(q["scope"]), str(q.get("options")), str(q.get("picture")))
+        key = (q["question"], str(q["scope"]), str(q.get("options")), str(q.get("picture")), str(q.get("sequence")))
         if key in words:
             found.append(f"same as {words[key]}")
         words.setdefault(key, qid)
         out += [(qid, m) for m in found]
+    out += sequence.problems(ds)  # under the sequence's id, so that an importer can check its parts one by one
     out += [(a, "answer has no question") for a in ds.answers if a not in ds.questions]
     if tier == "heldout":
         out += [(q, "both halves of a pair are in held-out") for v in pairs.values() if len(v) > 1 for q in v]

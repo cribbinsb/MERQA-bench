@@ -13,6 +13,8 @@ export const AXES = {
     tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 400 hours'] } },
   asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
     text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'] } },
+  asked_as: { name: 'Asked as', about: 'Whether it stands alone or is one part of a conversation', values: {
+    single: ['On its own', ''], multi: ['Multi-part', 'One of two or more parts, asked one at a time. A later part can only be understood from the earlier ones. Scored apart from the rest'] } },
   devices: { name: 'Cameras', about: 'How many cameras or recorders, and whether they must be used together', values: {
     single: ['One', 'One camera or recorder'], search_many: ['Search several', 'Several to look through, but any one is enough to answer'], combine: ['Combine several', 'Two or more must be used together'] } },
   type: { name: 'Question type', about: 'The kind of answer asked for', values: {
@@ -31,7 +33,7 @@ export const AXES = {
 export const SENSE = { still_image: 'eyes', action: 'eyes', reading: 'eyes', speech: 'ears', sound: 'ears', sound_and_picture: 'both' };
 export const SENSES = { eyes: 'Seen', ears: 'Heard', both: 'Seen and heard' };
 
-export const db = { questions: [], byId: new Map(), index: null };
+export const db = { questions: [], byId: new Map(), sequences: new Map(), index: null };
 const get = async path => { const r = await fetch(path); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
 const once = {};
 const load = path => once[path] ??= get(path).catch(e => { delete once[path]; throw e; });
@@ -44,7 +46,12 @@ export async function start() {
     q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase() + (q.asked_with === 'text' ? '' : ` asked with ${label('asked_with', q.asked_with).toLowerCase()}`);
     q.mix = (Math.imul(i + 1, 2654435761) >>> 0);
     db.byId.set(q.id, q);
+    if (q.seq) db.sequences.set(q.seq.id, [...(db.sequences.get(q.seq.id) || []), q]);
   });
+  for (const parts of db.sequences.values()) {
+    parts.sort((a, b) => a.seq.part - b.seq.part);
+    for (const q of parts) q.mix = parts[0].mix; // so that they stay together when sorted
+  }
   db.questions = d.questions;
 }
 
@@ -61,6 +68,8 @@ export async function detail(q) {
   return { ...x, verifiers, scope, clips, from: { ...origins[x.from?.key], ...x.from } };
 }
 
+// The other parts asked in the same conversation, in order, or just this question.
+export const together = q => q.seq ? db.sequences.get(q.seq.id) : [q];
 export const has = (q, axis, v) => AXES[axis].many ? q[axis].includes(v) : q[axis] === v;
 export const label = (axis, v) => AXES[axis].values[v]?.[0] ?? v;
 export const num = n => n.toLocaleString('en-GB');

@@ -1,5 +1,5 @@
 // One question: its footage, a chance to answer it, and the answer.
-import { AXES, clock, db, detail, h, hours, label, num, plural, utc, utcDay, utcTime } from './data.js';
+import { AXES, clock, db, detail, h, hours, label, num, plural, together, utc, utcDay, utcTime } from './data.js';
 import { FootageMap } from './map.js';
 import { Player, ahead } from './player.js';
 
@@ -30,7 +30,7 @@ export class Detail {
     const link = (to, text) => to ? h('a', { href: this.address({ q: to.id }) }, text) : h('span', { 'aria-disabled': 'true' }, text);
     const stage = h('div', { class: 'stage' }), side = h('div', { class: 'side' });
     this.box.replaceChildren(h('nav', { class: 'crumbs' }, h('a', { href: this.address({ q: null }) }, '← All questions'), h('span', { class: 'grow' }), i >= 0 && h('span', { class: 'pos' }, `${num(i + 1)} of ${num(list.length)}`), link(this.p, 'Previous'), link(this.n, 'Next')), h('div', { class: 'split' }, stage, side));
-    side.append(h('h1', {}, q.q));
+    side.append(this.parts(), h('h1', {}, q.q));
     let d; try { d = await detail(q); } catch (e) { console.error(e); stage.append(h('p', { class: 'empty' }, 'This question’s details didn’t load. Reload the page to try again.')); return; }
     if (this.id !== id) return;
     this.d = d; this.shown = false; this.guess = null;
@@ -62,6 +62,14 @@ export class Detail {
     const near = this.ids().filter(i => i !== me && c[i].k && c[i].d === c[me].d && c[i].g === c[me].g && ahead(c[me], c[i]) != null && t + ahead(c[me], c[i]) >= 0 && t + ahead(c[me], c[i]) < c[i].len).slice(0, 40);
     this.angles.hidden = !near.length; if (!near.length) return;
     this.angles.replaceChildren(h('span', {}, 'Play alongside'), ...near.map(i => h('button', { type: 'button', 'aria-pressed': String(ids.includes(i)), onclick: () => { const now = this.player.views.map(v => v.id), next = now.includes(i) ? now.filter(x => x !== i) : [...now.slice(0, 5), i], on = this.player.on; this.play(next, this.player.t, on); } }, String(c[i].cam || i))));
+  }
+
+  // Every part of a multi-part question, in order.
+  parts() {
+    const q = this.q, all = together(q), on = q.seq?.builds_on;
+    if (!q.seq) return '';
+    return h('nav', { class: 'parts', 'aria-label': 'Parts of this question' }, h('p', {}, h('b', {}, `Part ${q.seq.part} of ${q.seq.of}. `), 'Asked one at a time, in the same conversation.', on ? ` This one builds on part${on.length > 1 ? 's' : ''} ${on.join(' and ')}.` : ''),
+      h('ol', {}, all.map(x => h('li', {}, x === q ? h('span', { 'aria-current': 'true' }, x.q) : h('a', { href: this.address({ q: x.id }) }, x.q)))));
   }
 
   asked() {
@@ -121,7 +129,7 @@ export class Detail {
 
   takes() {
     const q = this.q, row = a => { const vs = AXES[a].many ? q[a] : [q[a]]; return [h('dt', { title: AXES[a].about }, AXES[a].name), h('dd', {}, vs.map(v => h('a', { href: this.address({ q: null, text: '', picked: { [a]: new Set([v]) } }), title: 'See all of these' }, label(a, v))), vs.length === 1 && AXES[a].values[vs[0]]?.[1] ? h('small', {}, AXES[a].values[vs[0]][1]) : '')]; };
-    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['verification', 'understanding', 'reasoning', 'haystack', 'devices', 'asked_with', 'type', 'category', 'needs', 'steps'].map(row)));
+    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['verification', 'understanding', 'reasoning', 'haystack', 'devices', 'asked_with', 'asked_as', 'type', 'category', 'needs', 'steps'].map(row)));
   }
 
   about() {

@@ -38,8 +38,8 @@ from pathlib import Path
 from .data import Dataset, digest, read_json, write_json
 from .fixes import Fixes
 
-ASKED = ("type", "category", "question", "picture", "rule", "options", "scope", "use", "now", "time_limit", "merge_gap", "taxonomy")
-ANSWER = ("value", "events", "ignore", "evidence", "picture_from")
+ASKED = ("type", "category", "question", "picture", "rule", "options", "scope", "use", "now", "time_limit", "merge_gap", "taxonomy", "sequence")
+ANSWER = ("value", "events", "ignore", "evidence", "picture_from", "in_words")
 CHANGES, VERDICTS, KINDS = ("added", "changed", "retired", "restored"), ("right", "wrong", "unclear", "bad", "differs", "undecided"), ("person", "model", "program")
 DOUBT = ("wrong", "unclear", "bad")
 OUTCOMES = ("confirmed", "dismissed")
@@ -48,10 +48,12 @@ ORIGIN = ("name", "wrote", "answers", "changed", "terms")
 
 
 def content(ds, q, a):
-    """Everything about a question that a version covers. "footage" changes if a named collection does."""
+    """Everything about a question that a version covers. "footage" changes if a named collection does, and "earlier" if an earlier part of its sequence does."""
     out = {k: q[k] for k in ASKED if q.get(k) is not None} | {k: a[k] for k in ANSWER if a.get(k) not in (None, [])}
     if any("collection" in e for e in q["scope"]):
         out["footage"] = digest(ds.scope(q))
+    if before := ds.before(q):
+        out["earlier"] = digest([content(ds, x, ds.answers[x["id"]]) for x in before])
     return out
 
 
