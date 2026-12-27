@@ -4,6 +4,7 @@ Unlike merqa verify, it's shown the answer and the problem. So a repair never co
 pass a blind check of its own. docs/repairing.md is the plan the model follows.
 """
 import copy
+import os
 import random
 import shutil
 from collections import Counter, defaultdict
@@ -11,30 +12,61 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from . import fixes
+from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
 from .verify import NOT_YET, WHERE, clock, cut, cut_for, find, self_passed, self_test, whole
 
-AROUND, TOTAL = 20, 300
+AROUND, TOTAL = 20, 900
+IN_CLIP = "from the start of the recording"  # what the model is told, as its own clips start later
 METHOD = "Shown a question, its answer, the reported problem and the footage around it, it repairs the question with the smallest change it can."
 LIMITS = "It sees the answer, so its repairs are never counted as verified until a blind check has passed them. It doesn't search the rest of the footage."
 
 
-def to_look_at(ds, history, i, issues):
-    """The stretches to show: those a blind check was shown and disagreed about, or else every moment the answer rests on."""
+def made_before(earlier):
+    """{clip: [(start, end, its files without their endings)]} for the clips in earlier check folders, given as (folder, key)."""
+    out = defaultdict(list)
+    for folder, key in earlier:
+        for p, k in read_json(key)["packets"].items():
+            if k.get("views") or not k.get("batch"):  # several cameras in one picture isn't a plain clip
+                continue
+            for l, (c, s, e) in zip("abcdefghij", k["cuts"]):
+                out[c].append((s, e, Path(folder, k["batch"], f"{p}-{l}")))
+    return out
+
+
+def files(f):
+    return [x for e in (".mp4", ".jpg", ".m4a") if (x := Path(f"{f}{e}")).exists()]
+
+
+def match(have, c, s, e):
+    """The earlier clip of the same stretch, as (start, end, files), or None."""
+    return next((x for x in have.get(c, ()) if abs(x[0] - s) <= 0.05 and abs(x[1] - e) <= 0.05 and files(x[2])), None)
+
+
+def to_look_at(ds, history, i, issues, have=None):
+    """The stretches to show: those a blind check was shown and disagreed about, or else every moment the answer rests on.
+
+    have is what made_before found. If the very clips that were checked are there, and show every marked moment, they're used as they are.
+    Not for "find one" questions: those clips are a few seconds long, and the right moment may be just outside."""
     q, a, cuts = ds.questions[i], ds.answers[i], []
     for x in issues:
         f = history.data / f"runs/{x.get('run')}.json"
         if x.get("run") and f.exists() and x["version"] == history.version(i):
             for c in read_json(f)["checks"]:
-                if c["question"] == i and not c["trap"]:
+                if c.get("question") == i and not c.get("trap") and c.get("cuts"):
                     said = c["reply"].get("clips") or {}
                     cuts += [tuple(t) for n, t in enumerate(c["cuts"]) if n == c.get("target", n) or said.get(f"{c['packet']}-{'abcdef'[n]}") == "yes"]
     if not cuts:
-        cuts = cut_for(ds, q, {**a, "evidence": "all"} if q["type"] != "find_one" else a, random.Random(i))
+        cuts = cut_for(ds, q, {**a, "evidence": "all"} if q["type"] != "find_one" else a, random.Random(i), TOTAL)
     if not cuts:
         return None
+    same = sorted({(c, *m[:2]) for c, s, e in cuts if (m := match(have or {}, c, s, e))})
+    if q["type"] != "find_one" and same and all(match(have, *x) for x in cuts) and len(same) <= 6 and sum(e - s for _, s, e in same) <= TOTAL:
+        apart = all(c != d or e <= s2 for (c, _, e), (d, s2, _) in zip(same, same[1:]))
+        if apart and all(any(v["clip"] == c and s - 0.1 <= v["start"] and v["end"] <= e + 0.1 for c, s, e in same) for ev in a["events"] for v in ev[:1]):
+            return same
     limits, wide = defaultdict(list), defaultdict(list)
     for c, s, e in ds.scope(q):
         limits[c].append((s, e))
@@ -59,17 +91,30 @@ def shown(v, cuts):
     return next((n for n, (c, s, e) in enumerate(cuts) if v["clip"] == c and v["start"] < e and v["end"] > s), None)
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, only=(), jobs=4):
+def packet(ds, i, p, issues, names, cuts, marked):
+    """What the model is told about one question."""
+    q, a, notes = ds.questions[i], ds.answers[i], [x["note"] for x in issues]
+    said, about = " ".join([q["question"], *(q.get("options") or {}).values(), *notes]), []
+    for n, (c, s, e) in zip(names, cuts):
+        x = ds.clips[c]
+        about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {})})
+    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes,
+            "clips": names, "about": about, **({"all_footage": True} if sorted(cuts) == sorted(map(tuple, ds.scope(q))) else {}), "marked": marked}
+
+
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, only=(), jobs=4, ids=None, earlier=()):
+    """ids: only these questions. earlier: (folder, key) of blind checks whose clips can be linked rather than cut again."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
         raise SystemExit("--key must be outside the model's folder")
     if out.exists() and any(out.iterdir()) or key.exists():
         raise SystemExit("--out and --key must be new")
     one_each(ds)
+    have = made_before(earlier)
     skipped, keys, work, batches = Counter(), {}, [], defaultdict(list)
     for i, q in ds.questions.items():
         a, issues = ds.answers[i], [x for x in history.issues(i) if not x.get("outcome")]
-        if not issues or only and a["provenance"]["source"] not in only:
+        if not issues or ids is not None and i not in ids or only and a["provenance"]["source"] not in only:
             continue
         if {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)} & NOT_YET:
             skipped["footage we don't send out"] += 1
@@ -80,7 +125,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         if q.get("picture"):
             skipped["comes with a picture, which this doesn't show"] += 1
             continue
-        cuts = to_look_at(ds, history, i, issues)
+        cuts = to_look_at(ds, history, i, issues, have)
         if not cuts or any(not find(ds.clips[c], media, originals) for c, _, _ in cuts):
             skipped["too long, or footage not here"] += 1
             continue
@@ -89,30 +134,44 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
             continue
         p, b = digest([i, history.version(i), [x["issue"] for x in issues], "repair"])[:10], f"batch-{len(keys) // per_batch + 1:03}"
         names = [f"{p}-{l}" for l in "abcdef"[:len(cuts)]]
-        work += [(find(ds.clips[c], media, originals), s, e - s, out / b / n) for n, (c, s, e) in zip(names, cuts)]
+        old = [match(have, *x) for x in cuts]
+        cuts = [(c, m[0], m[1]) if m else (c, s, e) for m, (c, s, e) in zip(old, cuts)]  # what the file really covers
         marked = [{"event": n, "clip": names[k], "start": round(max(0, v["start"] - cuts[k][1]), 1), "end": round(min(v["end"], cuts[k][2]) - cuts[k][1], 1)} for n, ev in enumerate(a["events"], 1) for v in ev if (k := shown(v, cuts)) is not None]
-        batches[b].append({"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": q.get("rule"), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": [x["note"] for x in issues],
-                           "clips": names, "about": [{"clip": n, "camera": ds.clips[c].get("camera"), "starts_at": clock(s) + " in its recording"} for n, (c, s, _) in zip(names, cuts)], "marked": marked})
+        work += [(find(ds.clips[c], media, originals), s, e - s, out / b / n, m and m[2]) for n, m, (c, s, e) in zip(names, old, cuts)]
+        batches[b].append(packet(ds, i, p, issues, names, cuts, marked))
         keys[p] = {"question": i, "version": history.version(i), "issues": [x["issue"] for x in issues], "cuts": cuts}
     for b, ps in batches.items():
         (out / b).mkdir(parents=True)
         write_json(out / b / "packets.json", ps)
     with ThreadPoolExecutor(jobs) as pool:
-        list(pool.map(lambda w: cut(*w), work))
+        def fetch(w):
+            for f in files(w[4]) if w[4] else ():
+                os.link(f, f"{w[3]}{f.suffix}")
+            if not w[4]:
+                cut(*w[:4])
+        list(pool.map(fetch, work))
         bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0], w[2]), work)) if why]
     if bad:
         raise SystemExit(f"bad clips: {'; '.join(bad[:5])}")
     (out / "replies").mkdir(parents=True, exist_ok=True)
     self_test(out / "self-test")
-    shutil.copy(WHERE.parent / "docs/repairing.md", out / "PLAN.md")
+    shutil.copy(WHERE.parent / "docs/repairing.md", out / "PROMPT.md")
+    (out / "todo.txt").write_text("".join(f"{b} run1\n" for b in batches))
     shutil.copy(WHERE / "verify_replies.py", out / "check_replies.py")
     write_json(key, {"plan": (WHERE.parent / "docs/repairing.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys})
+    print(f"{len(work)} clips, {sum(bool(w[4]) for w in work)} of them from earlier checks")
     print(f"{len(keys)} questions in {len(batches)} batches. Left out: " + (", ".join(f"{n} {k}" for k, n in skipped.most_common()) or "none"))
 
 
 def changed(q, a, k, change):
     """(new question fields, new answer fields) for a repair. Moments that weren't shown stay as they are."""
     fields, answer = {x: change[x] for x in ("question", "rule", "options") if x in change}, {}
+    if "rule" in fields:
+        old = q.get("rule") or ""
+        if "from the start of the clip" in old:
+            fields["rule"] = fields["rule"].replace(IN_CLIP, "from the start of the clip")
+        if SETTLE in old and SETTLE not in fields["rule"]:  # it's on every question with an answer, so losing it would be a clue
+            fields["rule"] = f"{fields['rule']} {SETTLE}".strip()
     if "answer" in change and q["type"] not in ("count", "find_one", "find_all"):
         answer["value"] = change["answer"]
     if "moments" in change:
@@ -122,7 +181,12 @@ def changed(q, a, k, change):
             c, s, e = k["cuts"][letters[m["clip"]]]
             if not 0 <= m["start"] < m["end"] <= e - s + 1:
                 raise ValueError("a moment is outside its clip")
-            new[m["event"]].append({"clip": c, "start": round(s + m["start"], 2), "end": round(min(e, s + m["end"]), 2)})
+            start, end = s + m["start"], min(e, s + m["end"])
+            for v in a["events"][m["event"] - 1] if 0 < m["event"] <= len(a["events"]) else ():  # it goes on where the clip stops
+                if v["clip"] == c and v["start"] < e and v["end"] > s:
+                    start = v["start"] if v["start"] < s and start - s <= 0.5 else start
+                    end = v["end"] if v["end"] > e and e - end <= 0.5 else end
+            new[m["event"]].append({"clip": c, "start": round(start, 2), "end": round(end, 2)})
         events = []
         for n, ev in enumerate(copy.deepcopy(a["events"]), 1):
             hidden = [v for v in ev if shown(v, k["cuts"]) is None]
@@ -135,6 +199,10 @@ def changed(q, a, k, change):
         answer["events"] = events + list(new.values())
         if q["type"] == "count":
             answer["value"] = len(answer["events"])
+    if q["type"] == "yes_no" and answer.get("value") == "no" and a["events"]:
+        if any(shown(v, k["cuts"]) is None for ev in a["events"] for v in ev):
+            raise ValueError("it can't become no, because some of its moments weren't shown")
+        answer["events"] = []
     return fields, answer
 
 
@@ -143,12 +211,17 @@ def finish(ds, history, key, folder, model, agent=None, apply=False):
     k0, folder = read_json(key), Path(folder)
     said = read_json(folder / "self-test.json")
     rows = {r["packet"]: r for f in sorted(folder.glob("batch-*.json")) for r in read_json(f) if r.get("packet") in k0["packets"]}
-    tally, ready = Counter(), []
+    test = self_passed(said)
+    print(f"Self-test: {'can' if test['see'] else 'CANNOT'} see movement, {'can' if test['hear'] else 'CANNOT'} hear sound")
+    tally, ready, before = Counter(), [], {}
     for p, r in rows.items():
         k = {**k0["packets"][p], "packet": p}
         i = k["question"]
         if i not in ds.questions or history.version(i) != k["version"]:
             tally["changed since, so ignored"] += 1
+            continue
+        if not {x["issue"] for x in history.issues(i) if not x.get("outcome")} & set(k["issues"]):
+            tally["settled before, so ignored"] += 1
             continue
         q, a, fix = ds.questions[i], ds.answers[i], None
         what = r.get("outcome")
@@ -159,7 +232,13 @@ def finish(ds, history, key, folder, model, agent=None, apply=False):
                 bad = [m for x, m in check_dataset(Dataset(ds.clips, ds.collections, {i: q2}, {i: a2})) if x == i]
                 if bad or not answer and not fields or (q2, a2) == (q, a):
                     raise ValueError(bad[0] if bad else "it changes nothing")
-                fix = {"question": i, "do": "change", "was": a["provenance"].get("made") or fixes.made(q, a), **({"answer": answer} if answer else {}), **({"fields": fields} if fields else {}), "who": model, "why": r["why"]}
+                source, was = history.source[i], a["provenance"].get("made") or fixes.made(q, a)
+                if source not in before:
+                    before[source] = {x["question"]: x for x in fixes.Fixes(history.data, source).all if "question" in x}
+                last = before[source].get(i, {})
+                last = last if last.get("do") == "change" and last["was"] == was else {}  # only the newest fix counts, so it has to hold the earlier one too
+                both = {x: {**last.get(x, {}), **new} for x, new in (("answer", answer), ("fields", fields))}
+                fix = {"question": i, "do": "change", "was": was, **{x: v for x, v in both.items() if v}, "who": model, "why": r["why"]}
             except (ValueError, KeyError, TypeError) as e:
                 what = "fix that doesn't work"
                 print(f"\n{i}: can't be applied: {e}")
@@ -175,7 +254,7 @@ def finish(ds, history, key, folder, model, agent=None, apply=False):
     if not agent:
         raise SystemExit("--agent must say what program the model ran in, and its version")
     v = history.add_verifier("model", model, "footage", METHOD, k0["plan"], limits=LIMITS, agent=agent)
-    run = history.add_run({"verifier": v, "model_said_it_was": said.get("model"), "self_test": {"replied": said, **self_passed(said)}, "code": k0["code"], "checks": [{"packet": k["packet"], "question": i, "version": k["version"], "trap": False, "cuts": k["cuts"], "reply": r, "result": what} for i, k, r, what, _ in ready]})
+    run = history.add_run({"verifier": v, "model_said_it_was": said.get("model"), "self_test": {"replied": said, **test}, "code": k0["code"], "checks": [{"packet": k["packet"], "question": i, "version": k["version"], "trap": False, "cuts": k["cuts"], "reply": r, "result": what} for i, k, r, what, _ in ready]})
     for i, k, r, what, fix in ready:
         if what not in ("fix", "drop", "fine"):
             continue

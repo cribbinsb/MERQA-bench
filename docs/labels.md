@@ -63,7 +63,7 @@ merqa verify $Q --media media --out check1 --key check1-key.json --limit 100
 merqa verify $Q --key check1-key.json --replies check1/replies/run1 check1/replies/run2 --models exact-name exact-name --agent "Program 1.0"
 # 2. Repair what has an open issue. This time the model sees the answer.
 merqa repair $Q --media media --out repair1 --key repair1-key.json
-#    A model follows repair1/PLAN.md. Look at what it proposes, then add --apply to save it as fixes.
+#    A model follows repair1/PROMPT.md. Look at what it proposes, then add --apply to save it as fixes.
 merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model exact-name --agent "Program 1.0"
 # 3. Rebuild, run merqa record, and blind check the new versions, with another --seed.
 ```

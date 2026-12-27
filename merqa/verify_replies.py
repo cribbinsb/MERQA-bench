@@ -6,6 +6,42 @@ import json
 import sys
 from pathlib import Path
 
+
+
+def bad_change(p, c):
+    """What's wrong with a repair, or None."""
+    kind, long = p["type"], {x["clip"]: x["seconds"] for x in p.get("about", ()) if "seconds" in x}
+    if any(x in c and not (isinstance(c[x], str) and c[x].strip()) for x in ("question", "rule")):
+        return "question and rule must be the whole new text"
+    if "options" in c:
+        o = c["options"]
+        if kind != "choice":
+            return "only a choice question has options"
+        if not isinstance(o, dict) or list(o) != list(p["options"]) or not all(isinstance(v, str) and v.strip() for v in o.values()):
+            return "options must have all of them, with the same letters in the same order"
+        if len({v.strip().casefold() for v in o.values()}) < len(o):
+            return "two options are the same"
+    if "answer" in c:
+        if kind == "count":
+            return "leave out answer, because a count is worked out from moments"
+        if kind.startswith("find"):
+            return "leave out answer, because the answer is the moments"
+        if kind == "choice" and c["answer"] not in p["options"] or kind == "yes_no" and c["answer"] not in ("yes", "no") or not str(c["answer"] or "").strip():
+            return "answer must be the letter of an option, yes or no, or the exact text"
+    if "moments" in c:
+        m = c["moments"]
+        number = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+        if not isinstance(m, list) or not m or any(not isinstance(x, dict) or type(x.get("event")) is not int or x["event"] < 1 or x.get("clip") not in p["clips"] or not number(x.get("start")) or not number(x.get("end")) or not 0 <= x["start"] < x["end"] for x in m):
+            return "each moment needs an event number, one of this packet's clips, and start and end in seconds"
+        if any(x["end"] - x["start"] < 0.499 or x["end"] > long.get(x["clip"], x["end"]) + 1 for x in m):
+            return "a moment is shorter than half a second, or ends after its clip does"
+        new = {x["event"] for x in m if x["event"] < 1001} - {x["event"] for x in p.get("marked", ())}
+        if new:
+            return f"event {min(new)} isn't in marked, so number it from 1001"
+    if all(c[x] == p.get(x) for x in c):
+        return "it changes nothing"
+
+
 here, run = Path(__file__).parent, Path(sys.argv[1])
 bad, done, waiting, unready = [], 0, [], []
 f = run / "self-test.json"
@@ -34,13 +70,12 @@ for b in sorted(here.glob("batch-*")):
             bad.append(f"{f.name}, {i}: seen must describe what's in the clips, or for a read packet, what the answer would need")
         elif p["kind"] == "repair":
             c = r.get("change") or {}
-            m = c.get("moments") or []
             if r.get("outcome") not in ("fine", "fix", "drop", "unclear") or not r.get("why"):
                 bad.append(f"{f.name}, {i}: needs why, and an outcome of fine, fix, drop or unclear")
-            elif (r["outcome"] == "fix") != bool(c) or set(c) - {"question", "rule", "options", "answer", "moments"}:
+            elif not isinstance(c, dict) or (r["outcome"] == "fix") != bool(c) or set(c) - {"question", "rule", "options", "answer", "moments"}:
                 bad.append(f"{f.name}, {i}: a fix, and only a fix, needs change, with question, rule, options, answer or moments")
-            elif "moments" in c and (not m or any(not isinstance(x.get("event"), int) or x.get("clip") not in p["clips"] or not isinstance(x.get("start"), (int, float)) or not isinstance(x.get("end"), (int, float)) or not 0 <= x["start"] < x["end"] for x in m)):
-                bad.append(f"{f.name}, {i}: each moment needs an event number, one of this packet's clips, and start and end in seconds")
+            elif c and (why := bad_change(p, c)):
+                bad.append(f"{f.name}, {i}: {why}")
             else:
                 done += 1
         elif p["kind"] in ("spot", "each") and (not isinstance(r.get("clips"), dict) or set(r["clips"]) != set(p["clips"]) or set(r["clips"].values()) - {"yes", "no", "unclear"}):
