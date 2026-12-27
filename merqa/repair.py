@@ -16,7 +16,7 @@ from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
-from .verify import NOT_YET, WHERE, clock, cut, cut_for, find, self_passed, self_test, whole
+from .verify import WHERE, clock, cut, cut_for, find, held_back, self_passed, self_test, whole
 
 AROUND, TOTAL = 20, 900
 IN_CLIP = "from the start of the recording"  # what the model is told, as its own clips start later
@@ -116,7 +116,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         a, issues = ds.answers[i], [x for x in history.issues(i) if not x.get("outcome")]
         if not issues or ids is not None and i not in ids or only and a["provenance"]["source"] not in only:
             continue
-        if {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)} & NOT_YET:
+        if held_back(ds, q):
             skipped["footage we don't send out"] += 1
             continue
         if a["provenance"].get("nest") or a["provenance"].get("from"):

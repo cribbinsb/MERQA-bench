@@ -11,7 +11,6 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from ..data import read_json
 from . import written
 from .common import LETTERS, Out, existing, rng_for
 
@@ -33,7 +32,7 @@ def main():
     p.add_argument("--media", required=True)
     p.add_argument("--out", default="data")
     a = p.parse_args()
-    d = read_json(Path(a.out, "written/otw.json"))
+    d = written.read(a.out, "otw")
     clips = written.clips(d, "otw", a.media)
     out, old = Out("otw", clips, a.out), existing(a.out, "otw")
     with ThreadPoolExecutor(12) as pool:

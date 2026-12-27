@@ -22,7 +22,7 @@ from .score import text_score
 
 EVENT, SHORT, TOTAL, VIEWS, DECOYS, TRAPS = 60, 8, 180, 3, 3, 0.2
 WHOLE, WIDE, BATCH_CLIPS, BATCH_SECONDS, BLOCK = 180, 600, 50, 1200, 20  # seconds of footage to watch in full; the most to show for one answer when "wide"; what fits in one batch; batches of run1 before the same ones of run2
-NOT_YET = {"agh", "chad", "chicago", "police", "wildtrack"}  # distressing, or their terms are unclear, so not sent to an outside model
+NOT_YET = {"high_school_drama_arrest", "boyfriend_beater_2", "baby_left_in_car", "drunk_nurse_school_pickup"}  # videos of people in distress, by file name, that no outside model is shown
 LAYOUT = ("-layout",)  # these need the map of the cameras
 UNFAIR = {"egolife": "needs people's names, but faces are blurred", "cuts": "a copy of another question", "haystack": "a copy of another question"}
 PLACES = [{"kabr", "okutama", "reva"}, {"l2d", "pie"}, {"hdepic", "holoassist", "multisensor_home", "egolife", "starss23", "notsofar", "chirla"}, {"meva", "meva_uav", "roundabout", "toulouse"}, {"l2d", "pie", "roundabout", "toulouse"}]  # sources whose footage could suit each other's questions
@@ -48,6 +48,17 @@ def elsewhere(a, b):
 
 def heard(q):
     return "heard" if set(q["taxonomy"]["needs"]) & {"speech", "sound"} else "seen"
+
+
+def held(name):
+    """Whether a clip id, file name or address is one of the videos in NOT_YET, however its words are joined."""
+    return any(x in re.sub(r"[^a-z0-9]+", "_", str(name or "").lower()) for x in NOT_YET)
+
+
+def held_back(ds, q):
+    """Whether any clip that a question searches, or its picture comes from, mustn't be sent out. It goes by the clip, whichever source it's in."""
+    clips = [ds.clips[c] for c in {c for c, _, _ in ds.scope(q)} | ({ds.picture(q)["clip"]} if ds.picture(q) else set())]
+    return any(held(x) for c in clips for x in (c["id"], c.get("group"), *(v for f in ("video", "audio") for k, v in (c.get(f) or {}).items() if k in ("file", "member", "url", "page"))))
 
 
 def spot_ok(q, a):
@@ -149,6 +160,8 @@ def find(c, media, originals):
 def cut(src, start, length, out):
     """A small H.264 clip, and a sheet of stills with their times for a checker that can't play video."""
     pic, snd, base, sbase, sound = src
+    if any(held(Path(f).name) for f in (pic, snd) if f):  # a last guard, whoever asks
+        raise SystemExit(f"{Path(pic or snd).name} mustn't be sent out")
     at, sat = (["-ss", f"{b + start:.3f}", "-t", f"{length:.3f}"] for b in (base, sbase))
     run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
     if pic:
@@ -210,9 +223,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     def look(i, again):
         """(why it can't be checked or None, kind, clips to show)"""
         q, a = ds.questions[i], ds.answers[i]
-        source = {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}
         kind = "whole" if wide and whole_ok(ds, q, a) else "spot" if spot_ok(q, a) else "answer" if answer_ok(q, a) or wide and q["type"] == "yes_no" and a.get("evidence") == "all" and a["events"] else None
-        why = (UNFAIR.get(a["provenance"]["source"]) or "not checkable this way" if not kind or a["provenance"]["source"] in UNFAIR or a["provenance"].get("origin", "").endswith(LAYOUT) else "footage we don't send out" if source & NOT_YET else "already checked" if not again and history.status(i) in ("passed", "passed_model", "doubted")
+        why = (UNFAIR.get(a["provenance"]["source"]) or "not checkable this way" if not kind or a["provenance"]["source"] in UNFAIR or a["provenance"].get("origin", "").endswith(LAYOUT) else "footage we don't send out" if held_back(ds, q) else "already checked" if not again and history.status(i) in ("passed", "passed_model", "doubted")
                else "source not asked for" if only and a["provenance"]["source"] not in only else None)
         r = random.Random(f"{seed} {i}")
         cuts = None if why else ds.scope(q) if kind == "whole" else cut_for(ds, q, a, r, *((WIDE, 10) if wide else ()))
@@ -303,7 +315,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     if wide:
         todo = [x for x in todo if x["kind"] != "whole"] + [x for x in todo if x["kind"] == "whole"]
         done = {x["question"] for x in todo}
-        fresh = [i for i, q in ds.questions.items() if i not in done and history.status(i) in ("unreviewed", "outdated") and not {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)} & NOT_YET]
+        fresh = [i for i, q in ds.questions.items() if i not in done and history.status(i) in ("unreviewed", "outdated") and not held_back(ds, q)]
         fair = [i for i in fresh if ds.answers[i]["provenance"]["source"] not in UNFAIR and evidence.ok_each(ds.questions[i], ds.answers[i])]
         for tier in evidence.each_packets(ds, history, fair, heard, lambda c: bool(find(ds.clips[c], media, originals)), rng):
             rng.shuffle(tier)

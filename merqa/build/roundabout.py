@@ -12,7 +12,6 @@ import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from ..data import read_json
 from ..picture import hide
 from . import written
 from .common import LETTERS, Out, existing, like, probe, rng_for
@@ -271,7 +270,7 @@ def main():
     print(dict(made))
     hand = Path(a.out, "written/roundabout.json")
     if hand.exists():
-        written.add(out, read_json(hand))
+        written.add(out, written.read(a.out, "roundabout"))
     out.save()
 
 

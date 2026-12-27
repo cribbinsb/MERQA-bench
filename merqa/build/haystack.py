@@ -18,6 +18,8 @@ from .common import Out, rng_for
 # Sources in each shared collection. PIE is left out because eight hours of it is 74 GB.
 MIXES = {"mix": ("agh", "chad", "chicago", "kabr", "minerva", "otw", "police", "roundabout", "toulouse")}
 MIXES["everything"] = MIXES["mix"] + ("meva", "multisensor_home", "starss23")
+# Added to MEVA later. The collections stay as they were, so that the questions already asked of them don't change.
+LATER = {"meva-2018-03-09-10-40-00-10-45-00-school-G639", "meva-2018-03-09-10-15-00-10-20-00-school-G423"}
 PICK = {
     "police": r"(air|hou|cha)-\d+",
     "chicago": r"(?!same-radio|searched-for|in-hand|taser-colour|helicopter-2).*",
@@ -40,13 +42,13 @@ def main():
         clips[s] = read_json(data / f"sources/{s}/clips.json")
         qs[s] = read_json(data / f"candidates/{s}/questions.json")
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
-    out = Out("haystack", [c for v in clips.values() for c in v], a.out)
+    out = Out("haystack", [c for v in clips.values() for c in v if c["id"] not in LATER], a.out)
     for name, sources in MIXES.items():
-        out.ds.collections[f"haystack-{name}"] = sorted(c["id"] for s in sources for c in clips[s])
+        out.ds.collections[f"haystack-{name}"] = sorted(c["id"] for s in sources for c in clips[s] if c["id"] not in LATER)
     for s, pattern in PICK.items():
         for q in qs[s]:
             key = q["id"].removeprefix(f"{s}-")
-            if q["type"] not in ("find_one", "choice", "read_text") or not re.fullmatch(pattern, key):
+            if q["type"] not in ("find_one", "choice", "read_text") or key.startswith("asked-") or not re.fullmatch(pattern, key):
                 continue
             if s == "chicago" and re.fullmatch(r"s\d+", key) and q["type"] != "find_one":
                 continue  # the others don't describe their moment closely enough for this much footage

@@ -254,3 +254,41 @@ def test_one_sided_check(tmp_path, monkeypatch):
     n = len(h2.issues("t-all"))
     verify.grade(ds, h2, tmp_path / "key.json", [tmp_path / "out/replies/run3", tmp_path / "out/replies/run4"], ["a", "b"], "agent 1")
     assert len(h2.issues("t-all")) == n
+
+
+def test_the_four_held_back_videos_are_never_sent_out(tmp_path, monkeypatch):
+    held = {"by-file": {"video": {"file": "police/baby_left_in_car.mp4"}}, "by-name-with-dashes": {"video": {"file": "films/High-School-Drama-Arrest.webm"}},
+            "police-boyfriend-beater-2": {"video": {"file": "a/7.mp4"}}, "by-page": {"video": {"file": "8.mp4", "page": "https://example.org/drunk_nurse_school_pickup"}}}
+    assert len(verify.NOT_YET) == 4
+    monkeypatch.setattr(verify, "cut", lambda src, start, length, out: None)
+    monkeypatch.setattr(verify, "whole", lambda out, src, length: None)
+    media = tmp_path / "media"
+    for n, (name, c) in enumerate(held.items()):
+        ds = dataset()
+        for i, d in enumerate(("agh", "chad", "chicago", "police", "wildtrack")):  # the rest of these may be sent now
+            ds.clips[f"c{i + 5}"]["dataset"] = d
+        ds.clips[name] = {**ds.clips["c0"], "id": name, "dataset": "somewhere else", **c}  # whichever source it's in
+        for i in ("t-0", "t-1"):  # one clip in the scope is enough, even if the answer isn't in it
+            ds.questions[i]["scope"].append({"clip": name})
+        ds.questions["t-2"]["picture"] = {"clip": name, "time": 1, "box": [0, 0, 1, 1]}
+        for c in ds.clips.values():
+            (media / c["video"]["file"]).parent.mkdir(parents=True, exist_ok=True)
+            (media / c["video"]["file"]).touch()
+        assert {i for i, q in ds.questions.items() if verify.held_back(ds, q)} == {"t-0", "t-1", "t-2"}
+        write_json(tmp_path / f"{n}/data/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
+        h = History(tmp_path / f"{n}/data")
+        h.record(ds, "me", "first")
+        for wide in (False, True):
+            key = tmp_path / f"{n}/key-{wide}.json"
+            verify.prepare(ds, h, tmp_path / f"{n}/out-{wide}", key, media, None, wide=wide)
+            packets = read_json(key)["packets"].values()
+            assert not any(c == name for k in packets for c, _, _ in k["cuts"])
+            shown = {i for k in packets for i in (k.get("question"), *k.get("versions", ())) if i}
+            assert not shown & {"t-0", "t-1", "t-2"} and {"t-5", "t-6", "t-7", "t-8", "t-9"} <= shown
+
+
+def test_a_held_back_video_cannot_be_cut(tmp_path):
+    for f in verify.NOT_YET:
+        with pytest.raises(SystemExit):
+            verify.cut((tmp_path / f"{f}.mp4", None, 0, 0, True), 0, 1, tmp_path / "x")
+        assert not list(tmp_path.iterdir())

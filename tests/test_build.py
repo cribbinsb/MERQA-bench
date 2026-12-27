@@ -1,8 +1,8 @@
 import random
 
-from merqa.build import meva
-from merqa.build.common import existing, last_options
-from merqa.data import write_json
+from merqa.build import haystack, meva, written
+from merqa.build.common import Out, existing, last_options
+from merqa.data import read_json, write_json
 
 
 class NoFixes:
@@ -38,3 +38,32 @@ def test_instructions_that_ask_for_the_same_thing():
     assert asks("Next, please load paper into the printer.") == asks("The next step is to add some paper in the printer, you should put them in the tray one.") == "load paper"
     assert asks("Next, please detach the lens cover from the camera.") == "lens cover" and asks("Next, please attach the lens to the camera.") == "lens"
     assert asks("And now, please attach it back.") is None and asks("It goes the other way.") == "it goes the other way"
+
+
+def test_a_second_file_adds_questions_that_search_parts_of_clips(tmp_path, monkeypatch):
+    clip = {"dataset": "agh", "category": "cctv", "part": {"start": 0, "end": 60}, "start_utc": None, "has_audio": False}
+    clips = [{**clip, "id": f"agh-{n}", "group": "agh", "video": {"file": f"{n}.mp4", "url": None, "page": None, "bytes": 1, "licence": "x"}} for n in (1, 2)]
+    ask = {"type": "find_one", "needs": ["image"], "steps": ["find"], "use": ["video"]}
+    write_json(tmp_path / "written/agh.json", {"questions": [{**ask, "id": "plate-1", "clip": "agh-1", "q": "Find the van.", "at": [[1, 5]]}]})
+
+    def build():
+        out = Out("agh", [dict(c) for c in clips], tmp_path)
+        written.add(out, written.read(tmp_path, "agh"))
+        assert not out.rejected
+        out.save()
+        write_json(tmp_path / "sources/agh/clips.json", clips)
+        return out.ds
+    before = build().questions
+    write_json(tmp_path / "written/agh-asked.json", {"questions": [
+        {**ask, "id": "asked-a", "q": "Find the car.", "views": [[["agh-2", 12, 14]]], "scope": [["agh-1"], ["agh-2", 10, 90]], "label": "A-1", "split": "test"},
+        {**ask, "id": "asked-b", "type": "yes_no", "q": "Is there a dog?", "value": "no", "complete": "source", "scope": [["agh-2", 0, 20]]}]})
+    ds = build()
+    assert {i: ds.questions[i] for i in before} == before and len(ds.questions) == 3
+    assert ds.questions["agh-asked-a"]["scope"] == [{"clip": "agh-1"}, {"clip": "agh-2", "start": 10, "end": 60}]
+    assert ds.answers["agh-asked-a"]["provenance"].items() >= {"source_label": "A-1", "split": "test"}.items()
+    # The haystack's copies were chosen before these were added, so it mustn't pick them up.
+    monkeypatch.setattr(haystack, "MIXES", {"mix": ("agh",), "everything": ("agh",)})
+    monkeypatch.setattr(haystack, "PICK", {"agh": ".*"})
+    monkeypatch.setattr("sys.argv", ["haystack", "--out", str(tmp_path)])
+    haystack.main()
+    assert {q["nest"] for q in read_json(tmp_path / "candidates/haystack/questions.json")} == {"agh-plate-1"}
