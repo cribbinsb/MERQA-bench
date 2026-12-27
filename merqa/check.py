@@ -163,8 +163,9 @@ def check_answer(ds, q, a, tiling=True):
 
 def check_order(ds, kind, events, ignore):
     clips = {v[0] for ev in events for v in ev} | {i[0] for i in ignore}
-    if len(clips) > 1 and any(ds.clock(c) is None for c in clips):
-        return ["first or last across clips needs wall-clock times"]
+    together = {(ds.clips[c].get("sync"), ds.clips[c]["part"]["start"]) for c in clips}  # cameras that started together need no clock
+    if len(clips) > 1 and any(ds.clock(c) is None for c in clips) and (len(together) > 1 or None in {s for s, _ in together}):
+        return ["first or last across clips needs wall-clock times, or cameras that started together"]
     zero = {c: ds.clock(c) or 0 if len(clips) > 1 else 0 for c in clips}
     err = max(ds.clips[c].get("sync_error") or 0 for c in clips) if len(clips) > 1 else 0
     at = sorted(min(zero[v[0]] + v[1] for v in ev) for ev in events)

@@ -261,12 +261,12 @@ def main():
                             "count": (f"How many times does {it} drive past {where} in this footage?", ["count"], {"value": len(views)}),
                             "yes_no": (f"Does {it} drive past {where} in this footage?", [], {"value": "yes" if views else "no"}),
                             "choice": (f"Which of these cameras does {it} drive past?", [], {"value": "ABCD"[rest.index(seen[0]["cam"])] if seen else "D"})}[kind]
-        q = {"id": f"picture-{hashlib.sha1(f'{c} {i} {kind}'.encode()).hexdigest()[:10]}", "type": kind, "category": "cctv", "question": text, "rule": PICTURE_RULE, "scope": [{"clip": cid(z)} for z in rest],
+        q = {"id": f"picture-{hashlib.sha1(f'{c} {i} {kind}'.encode()).hexdigest()[:10]}", "type": kind, "category": "cctv", "question": text, "rule": PICTURE_RULE + " The cameras all started at the same moment." * (kind == "find_first"), "scope": [{"clip": cid(z)} for z in rest],
              "use": ["video"], "taxonomy": tax(["find", "follow", *steps]), "picture": hide(source)}
         if kind == "choice":
             assert len(rest) == 3 and len(seen) <= 1
             q["options"] = dict(zip("ABCD", [f"Camera {z}" for z in rest] + ["None of them"]))
-        made["picture"] += out.add(q, {**ans, "events": views[:1] if kind == "find_first" else views, "picture_from": source, "provenance": dict(prov)})
+        made["picture"] += out.add(q, {**ans, "events": views, "picture_from": source, "provenance": dict(prov)})
         made["picture, never appears"] += not views
     print(dict(made))
     hand = Path(a.out, "written/roundabout.json")

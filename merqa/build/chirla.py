@@ -9,12 +9,15 @@ The cameras' clocks agree to about a second, so nothing here turns on less than 
     python -m merqa.build.chirla --root chirla --out data
 """
 import argparse
+import hashlib
+import re
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from itertools import combinations, permutations
 from pathlib import Path
 
 from ..data import read_json
+from ..picture import hide
 from .common import LETTERS, Out, existing, probe, rng_for
 
 FPS, CAMS = 30, range(1, 8)
@@ -28,6 +31,28 @@ PEOPLE = {
     "025": {12: "a white hooded top with writing on the front and blue jeans"},
     "026": {2: "cream trousers and black boots", 3: "a plain grey-blue T-shirt and black trousers", 11: "a pale grey hooded top and matching pale grey trousers"},
 }
+# People shown in a picture from one camera and looked for on others: recording, number, camera, frame, where the head is in their box (left, right, bottom), question type,
+# cameras to search, and from when to when. The heads were measured by eye and every finished picture was looked at, so that no face can be seen.
+PICTURED = [
+    ("000", 3, 5, 1276, (0.25, 0.72, 0.19), "find_first", "467", 165, 290), ("000", 5, 2, 462, (0.02, 0.5, 0.21), "find_all", "56", 30, 290),
+    ("000", 5, 3, 962, (0.55, 1.02, 0.22), "yes_no", "4567", 110, 290), ("000", 6, 2, 2037, (0.2, 0.7, 0.2), "count", "6"), ("000", 6, 2, 2037, (0.2, 0.7, 0.2), "yes_no", "7", 100, 180),
+    ("000", 6, 5, 4083, (0.25, 0.75, 0.2), "choice", "237", 208, 240), ("000", 6, 5, 4083, (0.25, 0.75, 0.2), "count", "13", 80, 240),
+    ("004", 2, 5, 2901, (0.3, 0.75, 0.21), "find_all", "7", 0, 230), ("004", 2, 2, 6507, (0.0, 0.5, 0.2), "find_all", "67", 145, 230),
+    ("004", 3, 4, 5031, (0.2, 0.7, 0.19), "find_first", "67"), ("004", 3, 5, 4387, (0.35, 0.85, 0.2), "count", "67", 0, 120), ("004", 4, 7, 3601, (0.25, 0.8, 0.2), "find_all", "6"),
+    ("004", 4, 1, 6940, (0.15, 0.7, 0.23), "choice", "347", 110, 146), ("004", 7, 1, 2792, (0.2, 0.65, 0.2), "find_all", "6"), ("004", 1, 3, 1619, (0.4, 0.95, 0.24), "count", "5"),
+    ("004", 1, 5, 8392, (0.3, 0.8, 0.22), "find_all", "123", 155, 286), ("004", 1, 3, 1619, (0.4, 0.95, 0.24), "yes_no", "67", 90, 130),
+    ("004", 8, 6, 7893, (0.25, 0.75, 0.19), "choice", "137", 0, 255), ("004", 8, 4, 1920, (0.4, 0.9, 0.19), "yes_no", "13"), ("004", 8, 4, 1920, (0.4, 0.9, 0.19), "count", "6"),
+    ("020", 2, 3, 8951, (0.5, 1.03, 0.2), "find_all", "5", 0, 280), ("020", 2, 6, 10245, (0.15, 0.65, 0.19), "yes_no", "47", 120, 240),
+    ("020", 2, 6, 10245, (0.15, 0.65, 0.19), "count", "12", 345, 450), ("020", 6, 5, 7299, (0.4, 0.85, 0.2), "find_all", "7"), ("020", 7, 4, 10138, (0.25, 0.8, 0.2), "count", "7", 0, 345),
+    ("020", 7, 3, 10339, (0.25, 0.8, 0.2), "choice", "246", 203, 238), ("020", 11, 1, 9130, (0.15, 0.7, 0.2), "find_first", "6"),
+    ("020", 11, 5, 7555, (0.25, 0.8, 0.2), "find_all", "67", 255, 450), ("024", 5, 5, 9759, (0.3, 0.75, 0.17), "choice", "267", 0, 315),
+    ("024", 5, 1, 8881, (0.25, 0.8, 0.17), "count", "67", 200, 500), ("024", 7, 1, 11033, (0.2, 0.75, 0.19), "find_all", "6"),
+    ("024", 7, 6, 10285, (0.15, 0.7, 0.2), "yes_no", "7", 440, 520), ("024", 7, 1, 11033, (0.2, 0.75, 0.19), "count", "567", 0, 330), ("024", 10, 4, 12935, (0.3, 0.8, 0.2), "count", "7"),
+    ("024", 10, 5, 15761, (0.25, 0.75, 0.19), "find_all", "67", 50, 360), ("024", 11, 5, 568, (0.05, 0.65, 0.21), "choice", "467", 60, 560),
+    ("025", 12, 5, 7311, (0.3, 0.72, 0.2), "find_all", "6", 0, 235), ("025", 12, 3, 3787, (0.4, 0.85, 0.2), "yes_no", "7", 120, 230),
+    ("026", 3, 5, 2320, (0.2, 0.7, 0.2), "find_all", "6", 90, 250), ("026", 3, 6, 4325, (0.2, 0.7, 0.19), "yes_no", "13", 162, 250), ("026", 11, 2, 6011, (0.0, 0.35, 0.2), "find_all", "6"),
+    ("026", 11, 7, 4243, (0.25, 0.8, 0.21), "choice", "146", 45, 87), ("026", 11, 2, 6011, (0.0, 0.35, 0.2), "find_all", "67", 40, 125),
+]
 WANT = {"next": 32, "route": 20, "all": 24, "first": 7, "last": 7, "endcam": 8, "count": 14, "meet": 14, "who": 14, "people": 12, "many": 10, "yes": 9, "no": 9}
 # Stretches where a label is on the wrong person, or somebody (0: whoever it is) can't be made out properly, found by looking at stills of everybody asked about: (recording, number, camera or None for all, from, to).
 WRONG = [("004", 8, 4, 249, 255), ("004", 2, None, 235, 999), ("020", 7, 3, 0, 80), ("001", 0, 4, 0, 9999)]
@@ -36,6 +61,7 @@ ROOMS = (1, 2, 3, 4, 7)  # people far down a corridor are too small to count
 CLEAR = 130  # pixels tall, out of 720
 INTO = "Times such as 5:38 are minutes and seconds from the start of the recording."
 SEEN = "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds."
+PICTURE_RULE = "The picture is from another camera, at another moment of the same recording, and the face is blurred. Go by the clothes. The person may never appear."
 SAME = "All seven cameras started at the same moment."
 
 
@@ -85,7 +111,7 @@ def main():
     files = {(d.name[4:], c): next(d.glob(f"camera_{c}_*")) for d in sorted((root / "videos").glob("seq_*")) for c in CAMS}
     with ThreadPoolExecutor(4) as pool:
         info = dict(zip(files, pool.map(probe, files.values())))
-    boxes, length = {}, {}
+    boxes, length, spots, wanted = {}, {}, {}, {(s, c, i, f) for s, i, c, f, *_ in PICTURED}
     for (s, c), f in files.items():
         length[s, c] = round(info[s, c][0], 2)
         clips.append({"id": f"chirla-{s}-cam{c}", "dataset": "chirla", "category": "indoor", "group": f"chirla-{s}", "camera": f"office camera {c}",
@@ -95,6 +121,8 @@ def main():
         for n, rows in read_json(root / "annotations" / f"seq_{s}" / f"{f.stem}.json").items():
             for b in rows:
                 x, y, u, w = b["BboxP"]
+                if (s, c, b["id"], int(n)) in wanted:
+                    spots[s, c, b["id"], int(n)] = x, y, u, w
                 who[b["id"]][int(n)] = (w - y) * (y > 3 and not (w > 710 and (x < 5 or u > 1070)))  # 0 with the head cut off, or only a shoulder in a bottom corner
         boxes[s, c] = who
     seen = {(s, c, i): visits(b) for (s, c), who in boxes.items() for i, b in who.items()}
@@ -281,6 +309,36 @@ def main():
                 ask(want, f"any-{s}-cam{c}-{t}-{tag(s, i)}", (want, c), 2, {
                     "type": "yes_no", "question": f"Is {person(s, i)} in view on camera {c} at any time between {clock(t)} and {clock(t + 60)}?", "rule": "Reflections in glass don't count.", "scope": [{"clip": cid(s, c), "start": t, "end": t + 60}], "taxonomy": tax(["find"])},
                     {"value": want, "events": [[view(s, c, v)] for v in inside if v[1] - v[0] >= 1] if want == "yes" else []})
+
+    # Pictures of somebody on another camera. They go by clothes alone, within one recording, and the face can't be seen.
+    for s, i, c, f, (x0, x1, y1), kind, cams, *window in PICTURED:
+        x, y, u, w = spots[s, c, i, f]
+        share_of = lambda *b: [round(min(1, max(0, v / (1080, 720)[n % 2])), 4) for n, v in enumerate(b)]
+        source = {"clip": cid(s, c), "time": round((f - 1.5) / FPS, 3), "box": share_of(x, y, u, w), "blur": [share_of(x + x0 * (u - x), y - 0.04 * (w - y), x + x1 * (u - x), y + y1 * (w - y))]}
+        cams = [int(z) for z in cams]
+        lo, hi = window or (0, max(length[s, z] for z in cams))
+        near = sorted(((v, z) for z in cams for v in seen.get((s, z, i), []) if v[1] > lo - 3 and v[0] < hi + 3), key=lambda v: v[0])
+        good, doubt = [v for v in near if clear(v[0])], [v for v in near if not clear(v[0])]
+        inside = kind == "yes_no" or all(lo <= v[0] and v[1] <= hi + 0.1 for v, _ in near)
+        steady = kind in ("yes_no", "choice") or all(sum(b > lo and a < hi for a, b, _ in visits(boxes[s, z].get(i, {}), 2.5)) == sum(b > lo and a < hi for a, b, _ in visits(boxes[s, z].get(i, {}), 6)) for z in cams)
+        sure = {"find_all": len(doubt) <= len(good), "find_first": not good or near[0] == good[0], "yes_no": not near or any(min(v[1], hi) - max(v[0], lo) >= 3 for v, _ in good), "choice": len({z for _, z in near}) == bool(good)}.get(kind, not doubt)
+        if not (inside and steady and sure) or any(wrong(s, i, z, lo - 5, hi + 5) for z in cams) or c in cams:
+            print("  picture not clear enough:", s, tag(s, i), kind, cams, lo, hi, near)
+            continue
+        where, who = "camera " + re.sub(r", (?=\d$)", " or ", ", ".join(map(str, cams))), "the person in the picture"
+        views = [[view(s, z, (max(v[0], lo), min(v[1], hi)))] for v, z in good if min(v[1], hi) - max(v[0], lo) >= 1]
+        text, steps, ans = {"find_all": (f"Find every time {who} is in view on {where}.", [], {"ignore": [view(s, z, v) for v, z in doubt]}),
+                            "find_first": (f"Find the first time {who} is in view on {where} in this footage.", ["order"], {"ignore": [view(s, z, v) for v, z in doubt]}),
+                            "count": (f"How many separate times is {who} in view on {where} in this footage?", ["count"], {"value": len(good)}),
+                            "yes_no": (f"Is {who} in view on {where} at any time in this footage?", [], {"value": "yes" if good else "no"}),
+                            "choice": ("On which of these cameras is the person in the picture in view in this footage?", [], {"value": "ABCD"[cams.index(good[0][1])] if good else "D"})}[kind]
+        q = {"type": kind, "question": text, "rule": f"{PICTURE_RULE} {SEEN} {SAME}" + " Each camera counts separately." * (len(cams) > 1 and kind in ("find_all", "count")),
+             "scope": [{"clip": cid(s, z), **({"start": lo, "end": hi} if window else {})} for z in cams], "taxonomy": tax(["find", "follow", *steps]), "picture": hide(source)}
+        if kind == "choice":
+            assert len({z for _, z in good}) <= 1 and len(cams) == 3
+            q["options"] = dict(zip("ABCD", [f"Camera {z}" for z in cams] + ["None of them"]))
+        ask("picture", "picture-" + hashlib.sha1(f"{s} {i} {c} {kind} {cams} {lo}".encode()).hexdigest()[:10], "picture", 99, q, {"events": views, "picture_from": source, **ans})
+        made["picture, never appears"] += not good
     print(dict(made))
     out.save()
 

@@ -6,7 +6,7 @@ import subprocess
 import pytest
 
 from merqa import cli, evidence, explore, fetch, picture, verify
-from merqa.check import check_dataset
+from merqa.check import check_dataset, check_order
 from merqa.data import Dataset, read_json, write_json
 from merqa.fixes import made
 from merqa.history import ORIGIN, History, content
@@ -177,3 +177,14 @@ def test_blind_checks_come_with_the_picture(tmp_path):
     assert packets and all((b / p["picture"]).exists() for b, p in packets)
     red = {p["shows"]: colour(b / p["picture"])[0] > 200 for b, p in packets if p["kind"] == "each"}
     assert red == {evidence.thing(ds.questions[i]): i == "t-1" for i in ("t-1", "t-2")}
+
+
+def test_first_across_cameras_that_started_together(tmp_path):
+    ds = dataset(tmp_path)
+    ds.clips |= {c: {**ds.clips["secret-clip"], "id": c, "camera": c, "sync": "s"} for c in "ab"}
+    events = [[["a", 3, 4]], [["b", 9, 10]]]
+    assert check_order(ds, "find_first", events, []) == []
+    assert check_order(ds, "find_first", [[["a", 3, 4]], [["b", 3.5, 10]]], [])  # too close to be sure
+    for change in ({"sync": None}, {"sync": "other"}, {"part": {"start": 6, "end": 26}}):
+        ds.clips["b"] = {**ds.clips["a"], "id": "b", **change}
+        assert "started together" in check_order(ds, "find_first", events, [])[0]
