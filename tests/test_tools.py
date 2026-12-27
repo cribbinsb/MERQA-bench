@@ -314,6 +314,14 @@ def test_explorer_site(tmp_path):
     assert get("media/s/other.mp4").status == 404 and get("../s/clips.json").status == 404 and get("", Host="elsewhere.example").status == 403
 
 
+def test_explorer_knows_when_questions_were_added(tmp_path):
+    line = lambda i, v, change, d: json.dumps({"question": i, "version": v, "date": d, "change": change}) + "\n"
+    f = tmp_path / "a.jsonl"
+    f.write_text(line("old", 1, "added", "2026-12-25") + line("old", 2, "changed", "2026-12-27") + line("new", 1, "added", "2026-12-26"))
+    when = explore.added(tmp_path)
+    assert set(when) == {"old", "new"} and when["new"] - when["old"] == 86400
+
+
 def test_explorer_warns_before_distressing_footage(tmp_path):
     ds, _ = saved(tmp_path)
     (tmp_path / "q").rename(tmp_path / "candidates")

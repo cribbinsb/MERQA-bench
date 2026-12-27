@@ -34,7 +34,7 @@ const passes = (q, w, skip) => w.every(x => q.low.includes(x) || q.id === x) && 
 
 function filter() {
   const w = words(); pool = db.questions.filter(q => S.repeats || q.main); list = pool.filter(q => passes(q, w));
-  const by = { mix: (a, b) => a.mix - b.mix, small: (a, b) => a.h - b.h || a.mix - b.mix, big: (a, b) => b.h - a.h || a.mix - b.mix, source: (a, b) => label('s', a.s).localeCompare(label('s', b.s)) || a.mix - b.mix };
+  const by = { mix: (a, b) => a.mix - b.mix, small: (a, b) => a.h - b.h || a.mix - b.mix, big: (a, b) => b.h - a.h || a.mix - b.mix, new: (a, b) => b.added - a.added || a.mix - b.mix, source: (a, b) => label('s', a.s).localeCompare(label('s', b.s)) || a.mix - b.mix };
   const order = by[S.sort] || by.mix;
   list.sort((a, b) => order(a, b) || (a.seq && b.seq ? a.seq.part - b.seq.part : 0));
   const seen = new Set(); cards = list.filter(q => !q.seq || !seen.has(q.seq.id) && seen.add(q.seq.id)); // one card for a whole sequence

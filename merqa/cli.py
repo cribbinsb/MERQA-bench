@@ -169,7 +169,7 @@ def cmd_verify(a):
         verify.GPU = a.gpu
         if a.media:
             join.place(ds, a.media)
-        verify.prepare(sequence.drop(ds), h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.seed, a.again, a.jobs, a.ids and read_json(a.ids), earlier=a.earlier)
+        verify.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.seed, a.again, a.jobs, a.ids and read_json(a.ids), earlier=a.earlier)
 
 
 def cmd_repair(a):
@@ -182,7 +182,7 @@ def cmd_repair(a):
             raise SystemExit("give --out to prepare packets, or --replies to look at repairs")
         if a.media:
             join.place(ds, a.media)
-        repair.prepare(sequence.drop(ds), h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.jobs)
+        repair.prepare(ds, h, a.out, a.key, a.media, a.originals, a.limit, a.per_batch, a.only or (), a.jobs)
 
 
 def cmd_reviewed(a):

@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from merqa import cli, explore, sequence, verify
+from merqa import cli, explore, repair, sequence, verify
 from merqa.baselines import run
 from merqa.build import written
 from merqa.build.common import Out
@@ -125,7 +125,7 @@ def test_a_checker_gets_the_earlier_parts_with_right_answers():
     assert sequence.told(ds, ds.questions["s1-3"])[1]["right_answer"] == "The footage can't settle it"
 
 
-def test_parts_are_not_sent_to_a_blind_check(tmp_path, monkeypatch):
+def test_a_later_part_goes_to_a_blind_check_with_the_earlier_answers(tmp_path, monkeypatch):
     monkeypatch.setattr(verify, "cut", lambda *a: None)
     monkeypatch.setattr(verify, "whole", lambda *a: None)
     ds = pictures()
@@ -141,8 +141,19 @@ def test_parts_are_not_sent_to_a_blind_check(tmp_path, monkeypatch):
     write_json(tmp_path / "data/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
     History(tmp_path / "data").record(ds, "me", "first")
     cli.main(["verify", "--questions", str(tmp_path / "data/candidates"), "--sources", str(tmp_path / "s"), "--media", str(tmp_path / "media"), "--out", str(tmp_path / "out"), "--key", str(tmp_path / "key.json")])
-    sent = {p["question"] for p in read_json(tmp_path / "key.json")["packets"].values()}
-    assert len(sent) > 10 and not sent & {"t-1", "t-2"}
+    keys = read_json(tmp_path / "key.json")["packets"]
+    shown = [(keys[p["packet"]]["question"], b.name, p) for b in (tmp_path / "out").glob("batch-*") for p in read_json(b / "packets.json")]
+    assert {"t-1", "t-2"} <= {i for i, _, _ in shown}
+    for i, _, p in shown:
+        assert ("earlier" in p) == (i == "t-2")
+        assert i != "t-2" or [e["right_answer"] for e in p["earlier"]] == ["It waves."]
+    assert not {b for i, b, _ in shown if i == "t-1"} & {b for i, b, _ in shown if i == "t-2"}
+
+
+def test_a_repair_shows_the_earlier_answers():
+    ds = data(*parts("s1"))
+    told = [repair.packet(ds, i, "p", [], [], [], []).get("earlier") for i in ("s1-1", "s1-2")]
+    assert told[0] is None and told[1][0]["right_answer"] == "A man in a red hat stands by the gate."
 
 
 def test_only_whole_sequences_are_kept():

@@ -59,6 +59,7 @@ A packet in `batch-001/packets.json` has:
 - `clips`: footage around the marked moments, and around any others that were reported.
 - `about`: for each clip, its camera, where it `starts_at` in its recording, and how many `seconds` it lasts.
 - `marked`: the moments now recorded as right, in seconds from the start of each clip. Moments with the same `event` number are one event, seen more than once or by several cameras. It's empty if none were recorded, which isn't a fault.
+- `earlier`: only there if the question is one part of a conversation. It lists the parts asked before it, with their right answers, so you know what words like "he" or "that moment" mean. Repair only this question.
 - `all_footage`: if it's `true`, the clips are everything that the question covers. If it isn't there, the question covers more than you're shown.
 
 **Times.** There are three kinds, so check which one you're reading:

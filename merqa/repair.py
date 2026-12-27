@@ -10,7 +10,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import fixes
+from . import fixes, sequence
 from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
@@ -76,7 +76,7 @@ def packet(ds, i, p, issues, names, cuts, marked):
     for n, (c, s, e) in zip(names, cuts):
         x = ds.clips[c]
         about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {})})
-    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes,
+    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes, **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
             "clips": names, "about": about, **({"all_footage": True} if sorted(cuts) == sorted(map(tuple, ds.scope(q))) else {}), "marked": marked}
 
 
@@ -203,6 +203,8 @@ def finish(ds, history, key, folder, model, agent=None, apply=False):
         if what == "fix":
             try:
                 fields, answer = changed(q, a, k, r["change"])
+                if answer and a.get("in_words"):
+                    raise ValueError("later parts are told what its moment shows, so in_words has to be changed with it, by hand")
                 q2, a2 = {**q, **fields}, {**a, **answer}
                 bad = [m for x, m in check_dataset(Dataset(ds.clips, ds.collections, {i: q2}, {i: a2})) if x == i]
                 if bad or not answer and not fields or (q2, a2) == (q, a):

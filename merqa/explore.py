@@ -10,6 +10,7 @@ import subprocess
 import threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
@@ -96,6 +97,19 @@ def where(ds, media, originals, public):
     return out
 
 
+def added(folder):
+    """When each question was added, in seconds: its commit if there's one, because the history itself has only the day."""
+    out = {}
+    for f in sorted(Path(folder).glob("*.jsonl")):
+        lines = f.read_text().splitlines()
+        r = subprocess.run(["git", "blame", "--line-porcelain", f.name], cwd=f.parent, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+        at = [int(x.split()[1]) for x in r.stdout.split("\n") if x.startswith("committer-time ")] if not r.returncode else []
+        for n, x in enumerate(map(json.loads, lines)):
+            if x["version"] == 1 and x["change"] == "added":
+                out[x["question"]] = at[n] if len(at) == len(lines) else int(datetime.fromisoformat(x["date"]).replace(tzinfo=timezone.utc).timestamp())
+    return out
+
+
 def build(questions, sources, out, media=None, originals=None, url=None):
     parts = set(Path(questions).resolve().parts)
     if not parts & OPEN:
@@ -107,6 +121,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for i in ds.questions:
         family[root(ds, i)].append(i)
     past.mark(ds)
+    when = added(Path(sources).parent / "history")
     rows, details, stills, shots, used, cols = [], defaultdict(dict), {}, {}, set(), set()
     for p in sorted(Path(questions).rglob("questions.json")):
         source = p.parent.name
@@ -122,7 +137,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "asked_as": "multi" if q.get("sequence") else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
-                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
+                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},

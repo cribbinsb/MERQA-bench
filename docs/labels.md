@@ -78,7 +78,7 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, and it doesn't yet cover counts, orders, lists, "no" or "can't tell".
 - The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md).
 
-**Multi-part questions aren't blind checked, repaired or shown by `merqa review` yet.** A later part means nothing without the earlier ones, so those tools leave all the parts out. `sequence.told()` in [merqa/sequence.py](../merqa/sequence.py) gives what a checker needs: each earlier part with its right answer in words.
+**In a blind check or a repair, a later part of a multi-part question comes with the earlier parts and their right answers**, since it means nothing without them. No two parts of one sequence are in the same batch of a blind check, because a later part gives away the earlier answers. A repair can't change the answer of a part with `in_words`, as both have to change together. One-sided checks and `merqa review` leave multi-part questions out.
 
 ## Measuring how good a source is
 

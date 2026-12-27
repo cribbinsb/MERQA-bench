@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import evidence, picture
+from . import evidence, picture, sequence
 from .data import digest, read_json, write_json
 from .hide import one_each
 from .score import text_score
@@ -465,11 +465,11 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         when, traps = sorted(x["turn"] for x in mine if not x["trap"]), [x for x in mine if x["trap"]]
         for n, x in enumerate(traps):
             x["turn"] = when[0] if n < ENOUGH + 2 else when[(n - ENOUGH - 2) * len(when) // max(1, len(traps) - ENOUGH - 2)]
-    todo = [x for t in range(len(first) + 1) for late in (False, True) for x in apart([x for x in todo if x["turn"] == t and (wide and x["kind"] == "whole") == late], per_batch)]
+    todo = [x for t in range(len(first) + 1) for late in (False, True) for x in apart([x for x in todo if x["turn"] == t and (wide and x["kind"] == "whole") == late], per_batch, lambda i: (ds.questions[i].get("sequence") or {}).get("id") or i)]
     if wide:
         done = {x["question"] for x in todo}
         fresh = [i for i, q in ds.questions.items() if i not in done and history.status(i) in ("unreviewed", "outdated") and not held_back(ds, q)]
-        fair = [i for i in fresh if ds.answers[i]["provenance"]["source"] not in UNFAIR and evidence.ok_each(ds.questions[i], ds.answers[i])]
+        fair = [i for i in fresh if ds.answers[i]["provenance"]["source"] not in UNFAIR and not ds.questions[i].get("sequence") and evidence.ok_each(ds.questions[i], ds.answers[i])]
         for tier in evidence.each_packets(ds, history, fair, heard, lambda c: bool(find(ds.clips[c], media, originals)), rng):
             rng.shuffle(tier)
             todo += [{**x, "turn": len(first)} for x in tier]
@@ -501,6 +501,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         p = digest([seed, out.name, x["question"], x["trap"], x.get("n"), x["kind"], "packet"])[:10]
         labels = LETTERS[:len(x["cuts"])]
         packet = {"packet": p, "kind": x["kind"], "question": q["question"], "rule": (q.get("rule") or "").replace("If the footage can't settle it, the answer is \"can't tell\".", "").replace("from the start of the clip", "from the start of the recording").strip(), "clips": [f"{p}-{l}" for l in labels]}
+        if told_before := sequence.told(ds, q):
+            packet["earlier"] = told_before
         if x["kind"] == "read":
             packet |= {"type": q["type"], **({"options": q["options"]} if q.get("options") else {})}
             packet.pop("clips")
@@ -535,18 +537,20 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         cut_batches(ds, out, key, media, originals, jobs, earlier)
 
 
-def apart(xs, gap):
-    """The same packets, moved so that no two about one question can be in the same batch. Side by side, they'd show that one is a trap."""
+def apart(xs, gap, same=lambda i: i):
+    """The same packets, moved so that no two about one question can be in the same batch. Side by side, they'd show that one is a trap.
+
+    same gives what must be kept apart. The parts of a sequence count as one, because a later part comes with the earlier answers."""
     out, held = [], []
     for x in xs + [None] * gap:
         held += [x] if x else []
-        near = {y["question"] for y in out[-gap:]}
-        x = next((y for y in held if y["question"] not in near), None)
+        near = {same(y["question"]) for y in out[-gap:]}
+        x = next((y for y in held if same(y["question"]) not in near), None)
         if x:
             held = [y for y in held if y is not x]
             out.append(x)
     for x in held:  # the last few go in wherever there's room
-        n = next((n for n in range(len(out) + 1) if x["question"] not in {y["question"] for y in out[max(0, n - gap):n + gap]}), len(out))
+        n = next((n for n in range(len(out) + 1) if same(x["question"]) not in {same(y["question"]) for y in out[max(0, n - gap):n + gap]}), len(out))
         out.insert(n, x)
     return out
 
