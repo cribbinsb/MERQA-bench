@@ -286,5 +286,13 @@
   "answers": "WILDTRACK's marked positions of people and its camera calibration",
   "changed": "The dataset has no such question. We made it from the labels and the camera layout.",
   "terms": "CC BY-NC 4.0 for our wording. WILDTRACK states no licence"
+ },
+ "chirla": {
+  "name": "CHIRLA",
+  "url": "https://huggingface.co/datasets/bdager/CHIRLA",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "CHIRLA's labels of who is where in every frame",
+  "changed": "The dataset has no such question. We made it from the labels, and Claude described people's clothes from stills.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  }
 }
