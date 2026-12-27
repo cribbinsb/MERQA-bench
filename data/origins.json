@@ -7,6 +7,14 @@
   "changed": "Question unchanged. We kept 8 of its 26 options, in a new order. If the right answer said that nothing fits, it became \"can't tell\".",
   "terms": "Stated only as \"cc\""
  },
+ "bddx": {
+  "name": "BDD-X",
+  "url": "https://github.com/JinkyuKimUCB/BDD-X-dataset",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The reasons BDD-X's annotators gave for each stop. Claude checked each against stills, and corrected the times",
+  "changed": "The dataset has descriptions, not questions. We sorted its free-text reasons into six causes, and left out stops whose reason the stills didn't bear out.",
+  "terms": "CC BY-NC 4.0 for our wording. BDD-X and BDD100K: UC Berkeley's licence, for education, research and not-for-profit use, with its notices"
+ },
  "egolifeqa": {
   "name": "EgoLifeQA, part of EgoLife",
   "url": "https://huggingface.co/datasets/lmms-lab/EgoLife",

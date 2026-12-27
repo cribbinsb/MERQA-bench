@@ -22,7 +22,7 @@ from .taxonomy import place
 WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
-    "agentvid": "AgentVidBench", "agh": "AGH parking", "chad": "CHAD", "chicago": "Chicago body-worn", "cuts": "Cut short", "egolife": "EgoLife", "haystack": "Mixed haystacks",
+    "agentvid": "AgentVidBench", "agh": "AGH parking", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "cuts": "Cut short", "egolife": "EgoLife", "haystack": "Mixed haystacks",
     "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",
