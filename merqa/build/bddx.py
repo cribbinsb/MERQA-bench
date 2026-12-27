@@ -19,7 +19,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from ..data import read_json
+from ..data import digest, read_json
 from .common import LETTERS, Out, last_options, probe, rng_for
 from .pie import clock
 
@@ -116,6 +116,7 @@ def main():
                 share[k] += (k == right) - 0.25
 
     # Which of four stops, each in its own video, is for this reason? Each stop is the answer once at most.
+    # The id names none of the four, because naming the right one would give the answer away.
     offered = Counter()
     for x in sorted(good, key=lambda x: rng_for(f"which {x['id']}").random()):
         right, rng = x["why"], rng_for(f"which {x['id']}")
@@ -130,7 +131,7 @@ def main():
         if len(four) < 4:
             continue
         four.sort(key=lambda y: rng_for(f"{x['id']} {y['id']}").random())
-        if out.add({"id": f"which-{right}-{x['id']}", "type": "choice", "category": "vehicle", "question": f"The car that is filming stops in each of these clips. Which stop {WHY[right][1]}?",
+        if out.add({"id": f"which-{digest([right, sorted(y['id'] for y in four)])[:8]}", "type": "choice", "category": "vehicle", "question": f"The car that is filming stops in each of these clips. Which stop {WHY[right][1]}?",
                     "options": {l: f"The one at about {clock(y['at'][0])} in {y['clip']}" for l, y in zip(LETTERS, four)}, "rule": "Go by what can be seen on the road.",
                     "scope": [{"clip": y["clip"]} for y in four], "use": ["video"], "taxonomy": {"needs": ["image", "motion"], "combine": False, "steps": ["find"] * 4 + ["compare"]}},
                    {"value": LETTERS[four.index(x)], "events": [view(y) for y in four], "evidence": "all", "provenance": dict(prov)}):
