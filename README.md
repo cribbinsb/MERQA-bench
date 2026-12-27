@@ -11,15 +11,15 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,823 candidate questions. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,912 candidate questions. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,768 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,401 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
-| Indoor cameras | 839 | STARSS23, MultiSensor-Home, CHIRLA |
+| Fixed CCTV and street | 1,447 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Indoor cameras | 882 | STARSS23, MultiSensor-Home, CHIRLA |
 | General video | 416 | MINERVA, Out the Window, AgentVidBench |
 | Vehicle | 506 | L2D, PIE, BDD-X |
 | Film | 271 | MF2, MINERVA |
