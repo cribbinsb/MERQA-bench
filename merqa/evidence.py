@@ -22,6 +22,8 @@ PLACE = re.compile(r",? (?:on (?:any camera|the cameras|camera \w+|this camera|a
 def thing(q):
     """What the moments of a question show, without where to look or how many to find."""
     t = q["question"].rstrip(".?")
+    if q.get("picture"):  # many have the same words, and only the picture tells them apart
+        return thing({"question": q["question"]}) + f" (picture {digest(q['picture'])[:8]})"
     t = re.sub(r"^How many different people (\w+)", r"Find every time someone \1s", t)
     t = re.sub(r"^How many times does the car that is filming turn ", "Find every time the car that is filming turns ", t)
     t = re.sub(r"^Looking at the footage .*, which camera most often shows ", "Find every time ", t)

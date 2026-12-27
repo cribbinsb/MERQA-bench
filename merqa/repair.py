@@ -77,6 +77,9 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         if a["provenance"].get("nest") or a["provenance"].get("from"):
             skipped["copied from another question, so fix that one"] += 1
             continue
+        if q.get("picture"):
+            skipped["comes with a picture, which this doesn't show"] += 1
+            continue
         cuts = to_look_at(ds, history, i, issues)
         if not cuts or any(not find(ds.clips[c], media, originals) for c, _, _ in cuts):
             skipped["too long, or footage not here"] += 1

@@ -72,8 +72,21 @@ A clip is one continuous recording from one device. The file it sits in is only 
 
 - **`scope`** lists clips with `start` and `end` in clip time, or collections, or both. At most 400 hours.
 - **`taxonomy`** is explained in [taxonomy.md](../taxonomy.md). It's never given to a system.
+- **`picture`** is a picture that's part of the question, such as "the thing outlined in the picture". See below.
 - **`nest`** links copies of a question asked over different amounts of footage.
 - **`options`, `now`, `time_limit`, `merge_gap`** are used only where they apply; see [running.md](running.md).
+
+### Picture
+
+```json
+"picture": {"clip": "hdepic-p02-01", "time": 1240.733, "box": [0.3692, 0.6205, 0.5453, 0.7795]}
+```
+
+- **`time`** is in clip time. **`box`** is the left, top, right and bottom of what's outlined, as shares of the frame's width and height.
+- **What's shown** is that part of the frame with some room around it and a yellow outline. `merqa export` makes it from the footage.
+- **It must come from outside the footage in `scope`**, or it could give the answer away. It can be another time in the same clip, or another camera or recording. The question's rule says how it relates to the footage to search.
+- **`blur`** is optional: a list of boxes like `box`, to hide such things as faces. They're blurred before anything is shown.
+- **Nothing is stored about it in `taxonomy`.** The question's *Asked with* value, `text_and_picture`, is worked out from this field. Every other question is `text`.
 
 ## Answer
 

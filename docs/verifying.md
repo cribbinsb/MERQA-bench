@@ -24,6 +24,7 @@ batch-001/packets.json        some packets, each about one question
 batch-001/<packet>-a.mp4      a clip, with sound if it has any
 batch-001/<packet>-a.jpg      stills from that clip, with times, to help you look
 batch-001/<packet>-a.m4a      in place of both, when there's only sound
+batch-001/<packet>-picture.jpg  the picture that some questions come with
 replies/                      yours to fill
 check_replies.py              checks the form of your replies
 ```
@@ -59,6 +60,8 @@ When one finishes, start the next, until none are left. Don't stop to ask whethe
 The rest of this step is for whoever does the batch. Each packet stands alone, and its `kind` says what to do.
 
 First read the question and its `rule`. Then open **every** clip in the packet, looking at the video and not just the stills if you can. Write down what you see before you decide, with times in the clip. If something nearly fits, say what differs; that's often what we need to repair the question.
+
+If a packet has a `picture`, it's part of the question. Look at it before the clips. "The thing outlined in the picture" is what the yellow line is drawn around, and it must be that very thing, not just one of the same kind. The rule says where the picture is from. It's never from the footage in question.
 
 ### `spot` packets
 
@@ -104,7 +107,7 @@ These are like `answer` packets, but the clips are **all** the footage that the 
 
 ### `read` packets
 
-There are no clips, only the words. Read the question, its rule and its options as someone who has the footage would. In `seen`, say in your own words what they'd have to find out. Then fill in `question_problem`, or use `null`. Don't answer the question, and don't look anything up.
+There are no clips, only the words, and the picture if the question has one. Read the question, its rule and its options as someone who has the footage would. In `seen`, say in your own words what they'd have to find out. Then fill in `question_problem`, or use `null`. Don't answer the question, and don't look anything up.
 
 ```json
 {"packet": "77c0d1e9ab", "seen": "Count how often anybody in the meeting says one particular word.", "question_problem": null}

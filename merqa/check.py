@@ -2,6 +2,7 @@
 import re
 from collections import defaultdict
 
+from . import picture
 from .score import CANT_TELL, clean_reply, length, overlap, tiling_score, views
 from .taxonomy import CATEGORIES, FIND_TYPES, MAX_HOURS, NEEDS, STEPS, TYPES, place
 
@@ -9,7 +10,7 @@ LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
 CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
              "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
-QUESTION_KEYS = {"id", "type", "category", "question", "rule", "merge_gap", "scope", "use", "now", "options",
+QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
                  "taxonomy", "time_limit", "nest"}
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance"}
 NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
@@ -83,6 +84,10 @@ def check_question(ds, q):
         e.append("scope lists the same footage twice")
     if e:
         return e
+    if "picture" in q and (bad := picture.problem(ds, q["picture"], scope)):
+        e.append(bad)
+    if "picture" in q and "video" not in use:
+        e.append("has a picture, but video is not in use")
     if sum(map(length, scope)) > MAX_HOURS * 3600:
         e.append(f"scope is over {MAX_HOURS} hours")
     if set(t["needs"]) & {"speech", "sound"}:
@@ -201,7 +206,7 @@ def check_dataset(ds, tier="development", tiling=True):
                 pairs[a["pair_id"]].append(qid)
         if PRIVATE.search(q.get("question", "")):
             found.append("may ask for or contain private details")
-        key = (q["question"], str(q["scope"]), str(q.get("options")))
+        key = (q["question"], str(q["scope"]), str(q.get("options")), str(q.get("picture")))
         if key in words:
             found.append(f"same as {words[key]}")
         words.setdefault(key, qid)

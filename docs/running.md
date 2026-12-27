@@ -15,6 +15,7 @@ This writes three files, and they're all a system may see. Give it nothing else 
 | `id` | A code. Send it back with the reply |
 | `type` | What kind of reply is wanted, see below |
 | `question`, `rule` | The question, and how to settle borderline cases |
+| `picture` | For some questions, a picture that's part of it. `file` is the JPEG to show your system, with the thing meant outlined in yellow. `clip`, `time` and `box` say where it's from, and `blur` lists any parts that were blurred. It's never from the footage in `scope` |
 | `options` | For `choice`: four to eight, lettered from A |
 | `scope` | The footage the question covers: clips with `start` and `end`, or a named collection |
 | `use` | What may be used: `video`, `audio` or both |
@@ -36,6 +37,8 @@ This writes three files, and they're all a system may see. Give it nothing else 
 | `clock` | `real`, or `nominal` if times are right between clips of this source but the true date isn't known |
 | `sync_error` | Seconds this clock may be out against other clips |
 | `sync` | Clips with the same name here started at the same moment |
+
+**`pictures/`** holds the pictures that questions come with. They're cut from the footage, so export with `--media <your footage folder>` to get them. If your system can't take a picture, put `"pictures": false` in its profile.
 
 **`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. 93 questions about MEVA, RoundaboutHD and WILDTRACK depend on it, such as which other camera shows the same thing, or how far apart two places are. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
 

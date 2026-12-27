@@ -43,7 +43,7 @@ def files(ds):
     """The distinct files the questions need."""
     out = {}
     for q in ds.questions.values():
-        for c, _, _ in ds.scope(q):
+        for c in [c for c, _, _ in ds.scope(q)] + ([q["picture"]["clip"]] if q.get("picture") else []):
             for v in (ds.clips[c].get("video"), ds.clips[c].get("audio")):
                 if v and v.get("file"):
                     out[v["file"]] = v

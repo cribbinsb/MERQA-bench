@@ -11,6 +11,8 @@ export const AXES = {
     search: ['Search', 'Find one thing'], detail: ['Detail', 'Find it, then describe something about it'], combine_facts: ['Combine facts', 'Count, order or compare several findings'], multi_step: ['Multi-step', 'Follow something across a gap or between cameras, or three or more finds'] } },
   haystack: { name: 'Haystack', about: 'How much footage has to be searched, added up over every camera', values: {
     tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 400 hours'] } },
+  asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
+    text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'] } },
   devices: { name: 'Cameras', about: 'How many cameras or recorders, and whether they must be used together', values: {
     single: ['One', 'One camera or recorder'], search_many: ['Search several', 'Several to look through, but any one is enough to answer'], combine: ['Combine several', 'Two or more must be used together'] } },
   type: { name: 'Question type', about: 'The kind of answer asked for', values: {
@@ -39,7 +41,7 @@ export async function start() {
   AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : '']]));
   d.questions.forEach((q, i) => {
     q.playable = q.play; q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
-    q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase();
+    q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase() + (q.asked_with === 'text' ? '' : ` asked with ${label('asked_with', q.asked_with).toLowerCase()}`);
     q.mix = (Math.imul(i + 1, 2654435761) >>> 0);
     db.byId.set(q.id, q);
   });

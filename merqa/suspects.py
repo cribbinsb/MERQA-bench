@@ -41,6 +41,8 @@ def find(ds, runs, limit=100, controls=0.25, done=(), seed=0):
     """Items to review. runs is {system: ({id: reply}, ids it can answer or None)}; done is earlier review records."""
     rng, moments, answers, fine = random.Random(seed), [], [], []
     for qid, q in ds.questions.items():
+        if q.get("picture"):  # the review page doesn't show it
+            continue
         a, given = ds.answers[qid], {}
         for name, (replies, able) in runs.items():
             c = clean_reply(q, replies.get(qid)) if able is None or qid in able else None

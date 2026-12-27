@@ -26,7 +26,7 @@ Measure how well a system finds things in video and audio, and answers questions
 
 ### Kinds of question
 
-Every question is placed on four axes, separate from camera category. The full rules are in [taxonomy.md](taxonomy.md).
+Every question is placed on these axes, separate from camera category. The full rules are in [taxonomy.md](taxonomy.md).
 
 | Axis | Values |
 |---|---|
@@ -34,6 +34,7 @@ Every question is placed on four axes, separate from camera category. The full r
 | Understanding | still image; action; reading; speech; sound; sound and picture together |
 | Reasoning | search; detail; combine facts; multi-step |
 | Haystack | tiny (under 5 minutes); small (to 1 hour); medium (1–10 hours); large (10–100 hours); huge (100–400 hours) |
+| Asked with | text only; text and a picture |
 
 A person records only what the question needs, whether devices must be combined, and the steps to the answer. A program works out the axis values from those.
 

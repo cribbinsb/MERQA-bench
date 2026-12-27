@@ -66,7 +66,7 @@ def sample(ds, source, events, scopes, seed=0):
     for q in qs:
         a = ds.answers[q["id"]]
         ev = a.get("events")
-        if not ev or not q["type"].startswith("find") or len(items) == events:
+        if not ev or not q["type"].startswith("find") or q.get("picture") or len(items) == events:
             continue
         v = rng.choice(rng.choice(ev))
         if (v["clip"], v["start"]) in used:
@@ -74,7 +74,7 @@ def sample(ds, source, events, scopes, seed=0):
         used.add((v["clip"], v["start"]))
         items.append({"part": "event", "id": q["id"], "source": source, "label": a["provenance"].get("label"), "labelled": True,
                       "question": q["question"], "rule": q["rule"], "views": [dict(v)]})
-    whole = [q for q in qs if q["type"] == "find_all" and len(ds.scope(q)) == 1]
+    whole = [q for q in qs if q["type"] == "find_all" and not q.get("picture") and len(ds.scope(q)) == 1]  # the page doesn't show questions' own pictures
     for q in whole[:scopes]:
         (c, s, e), a = ds.scope(q)[0], ds.answers[q["id"]]
         show = lambda xs: "; ".join(f"{v['start'] - s:.0f}–{v['end'] - s:.0f} s" for v in xs) or "none"

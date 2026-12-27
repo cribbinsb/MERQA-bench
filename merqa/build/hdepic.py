@@ -17,7 +17,7 @@ from ..data import read_json
 from .common import LETTERS, Out, existing, ladder, probe, rng_for
 
 URL = "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/"
-WANT = {"weigh": 70, "add": 60, "addall": 40, "next": 90, "order": 40, "beep": 25}
+WANT = {"weigh": 70, "add": 60, "addall": 40, "next": 90, "order": 40, "beep": 25, "picture": 200}
 VAGUE = {"Coffee", "Nespresso", "Cereal", "Squash", "Cappuccino", "Drip Coffee"}  # made on several days, or too little to go on
 # Unusual moments, picked by hand from the narrations and then searched for in all 59,454 of them, so every repeat found is listed. Any of the listed times is right.
 MOMENTS = [
@@ -88,7 +88,56 @@ MOMENTS = [
     ('strains the flowers out of a hibiscus drink with a slotted spoon', "P09-20240621-153208-301", "P09-20240621-153208-305"),
     ('mashes a clump of peri-peri seasoning with a tablespoon', "P09-20240624-160737-450"),
 ]
+WIDTH = 1408  # pixels; the glasses film square pictures
 KEY = lambda t: hashlib.sha1(t.encode()).hexdigest()[:10]  # so that an id doesn't say which recording has the answer
+
+
+# Every picture was looked at. These are too dark or hidden, or it isn't clear which of several things is meant.
+UNCLEAR = set("""0941070c44 0ece656ff3 1d7231ed73 1ee200412b 22bd627e0c 2a06595fde 39b03847a3 406341336e 4688e58135 50774134ff 53ebcbe771 547a423ec9 7426a3ea00 769d2a2736 78bb1ee5a3 7e0074c045 84f416348b
+    8d53fb6602 940eb0c63b a9f40d3c82 ab36d71867 af62975624 b52683d202 b8d6d34828 bb45d2bb80 cba89a3f35 cbde21ed60 d6691d3f23 e1c0548a7f e701e5fea1 2a22ac48c7 47b829a081 64432a0cf0 c31a6204c1 d280178cb2 fff072438a
+    045883bdaa 1fa16a4f5f 27db16dae8 36add42603 443d0b2fed 47a0dcc1c6 4a7daa1c32 5604985f2f 5ea3da8b0a 7c3f10d71e a06927331c a4f8f1abf6 eb64b8110a f30f5fd00a 10592a7b45 63daae3795 e00d468a2d
+    53bb25aa11 81aaa12622 9114458e0f a363264bbf e5cfb46511 f263d78ccf""".split())
+# Something else is in the outline too, so the question says which thing it means.
+NAMED = {"041fae4f79": "bowl", "13050273ab": "chopping board", "1e40ae1b92": "frying pan", "8551ad86e1": "kitchen scale",
+         "9fbff1732e": "ladle", "c05fac612a": "spatula", "c90eb7b72c": "brush", "e53271cbd8": "chopping board", "13e158cef5": "black spoon", "27aebafc9f": "egg carton", "4440a5ea9c": "pan", "43a53dd9ee": "cutlery basket", "59bc7c305d": "metal spoon", "b9e63d8b2a": "plastic box",
+         "eac2516bf7": "mushroom punnet", "ec35f5f52a": "container"}
+# Their names are close to another thing's in the same recording, but the two were compared and look nothing alike.
+DISTINCT = {"1517456083", "13e158cef5", "27aebafc9f", "27cfa128b5", "4440a5ea9c", "43a53dd9ee", "59bc7c305d", "b9e63d8b2a", "bce983da00", "eac2516bf7", "ec35f5f52a"}
+MOVE_RULE = "Moving means that somebody picks the thing up, carries it or pushes it. One time lasts from when they take hold of it until they put it down, and times less than 10 seconds apart count as one. Being carried in or on something else doesn't count."
+VERBS = re.compile(r"pick|put|place|move|take|grab|lift|slide|push|pull|carry|drop|shift|lay|set|return|remove|bring|turn|rotate|flip|hold|pass|transfer|hang")
+
+
+def moved(objects, boxes, said):
+    """Things in one recording whose every move seems to be labelled, and that nothing else there could be mistaken for.
+
+    Yields (name, moves, whether another name is close to it), where a move is [start, end, box as it starts, box as it ends]. The labels put a thing's position at each end of
+    a move, so if it isn't where it was last left, a move is missing.
+    """
+    words = lambda n: frozenset(w.rstrip("s") for w in re.findall(r"[a-z]+", re.sub(r"\(.*?\)", "", n.lower())))
+    apart = lambda a, b: sum((i - j) ** 2 for i, j in zip(a["3d_location"], b["3d_location"])) ** 0.5 if a["3d_location"] and b["3d_location"] else 9
+    names = [words(x["name"]) for x in objects.values()]
+    for x in objects.values():
+        w = words(x["name"])
+        if not w or "track" in w or x["name"].strip()[-1].isdigit() or names.count(w) > 1:  # "track 76 (skipped)" has no real name, and "bowl2" means there are more
+            continue
+        tracks = sorted(x["tracks"], key=lambda t: t["time_segment"])
+        ends = [sorted((boxes[m] for m in t["masks"] if m in boxes), key=lambda m: m["frame_number"]) for t in tracks]
+        if any(len(m) < 2 for m in ends) or any(apart(p[-1], q[0]) > 0.25 for p, q in zip(ends, ends[1:])):
+            continue
+        out = []
+        for t, m in zip(tracks, ends):
+            s, e = t["time_segment"]
+            if out and s - out[-1][1] < 10:
+                out[-1][1], out[-1][3] = max(e, out[-1][1]), m[-1]
+            else:
+                out.append([s, e, m[0], m[-1]])
+        slight = any(apart(m[0], m[-1]) < 0.1 and t["time_segment"][1] - t["time_segment"][0] < 5 for t, m in zip(tracks, ends))  # too small to be sure of
+        if slight or any(b[0] - a[1] < 30 for a, b in zip(out, out[1:])) or any(e - s > 90 for s, e, *_ in out):
+            continue
+        same = lambda noun: bool(z := words(noun)) and (z <= w or w <= z) and (z == w or z not in names)
+        if any(VERBS.match(v) and same(noun) for n in said for v, noun in n["pairs"] if all(n["end_timestamp"] < s - 3 or n["start_timestamp"] > e + 3 for s, e, *_ in out)):
+            continue  # the cook's own words have it moving at some other time
+        yield x["name"], out, any(z and z != w and (z <= w or w <= z) for z in names)
 
 
 def secs(t):
@@ -250,7 +299,37 @@ def main():
         if 2 <= len(ev) <= 8:
             ask("beep", c, "find_all", "Find every time a kitchen machine beeps.", ["sound"], ["find"], {"events": [[view(c, s, e)] for s, e in ev]}, [{"clip": c}],
                 "Beeps less than 3 seconds apart are one time.", use=("video", "audio"))
-    print(dict(made))
+    # Things shown in a picture instead of named. The picture is of a move just before or after the footage to search, so it can't show an answer.
+    where = labels / "scene-and-object-movements"
+    boxes, items = read_json(where / "mask_info.json"), []
+    for v, objects in read_json(where / "assoc_info.json").items():
+        if v in name:
+            items += [(v, what, moves) for what, moves, like in moved(objects, boxes.get(v, {}), by[v]) if len(moves) > 1 and KEY(f"{v} {what}") not in UNCLEAR and (not like or KEY(f"{v} {what}") in DISTINCT)]
+    kinds, values = Counter(), Counter()
+    for (v, what, moves), rng in jobs("picture", items, lambda x: f"{x[0]} {x[1]}", lambda x: x[0], 4):
+        c, views, last = name[v], [], len(moves) - 1
+        after, before = (lambda k: {"clip": c, "start": round(moves[k][1] + 15, 2), "end": size(c)}), {"clip": c, "start": 0, "end": round(moves[-1][0] - 15, 2)}
+        luck = rng.random()
+        never = last == 1 and luck < 0.15  # a few are never moved again, so that 0 can be right
+        for k, scope in ((last, after(last)),) if never else ((0, after(0)), (last, before)):
+            for m in moves[k][2:]:
+                x0, y0, x1, y1 = m["bbox"]
+                at = m["frame_number"] / 30
+                if min(x1 - x0, y1 - y0) >= 110 and max(x1 - x0, y1 - y0) >= 170 and max(x1 - x0, y1 - y0) <= 900 and x0 > 20 and y0 > 20 and x1 < WIDTH - 20 and y1 < WIDTH - 20 and scope["end"] - scope["start"] >= 90 and not scope["start"] <= at <= scope["end"]:
+                    views.append((k, scope, at, [round(z / WIDTH, 4) for z in (x0, y0, x1, y1)]))
+        if not views:
+            continue
+        k, scope, at, box = max(views, key=lambda x: (x[3][2] - x[3][0]) * (x[3][3] - x[3][1]))
+        ev = [[view(c, s, e)] for s, e, *_ in moves if s >= scope["start"] and e <= scope["end"]]
+        kind = "count" if never else ("count", "find_all", "find_last")[int(luck * 3)] if len(ev) > 1 else "count" if luck > 0.87 else "find_all"  # by luck alone, so dropping one question never changes another
+        it = NAMED.get(KEY(f"{v} {what}"), "thing")
+        text = {"find_all": f"Find every time the {it} outlined in the picture is moved in this footage.", "count": f"How many separate times is the {it} outlined in the picture moved in this footage?",
+                "find_last": f"Find the last time the {it} outlined in the picture is moved in this footage."}[kind]
+        if ask("picture", f"{v} {what}", kind, text, ["image", "motion"], ["find"] + {"count": ["count"], "find_last": ["order"]}.get(kind, []), {"events": ev, **({"value": len(ev)} if kind == "count" else {}), "provenance": {"label": what}}, [scope],
+               f"The picture is from the same recording, just {'before' if scope['start'] else 'after'} the footage to search. {MOVE_RULE}", picture={"clip": c, "time": round(at, 3), "box": box}):
+            kinds[kind] += 1
+            values[len(ev)] += kind == "count"
+    print(dict(made), dict(kinds), dict(values))
     out.save()
 
 

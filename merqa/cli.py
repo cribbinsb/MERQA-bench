@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, repair, report, review, suspects, verify
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, suspects, verify
 from .data import Dataset, read_json, write_json
 from .score import compare, score_all
 from .taxonomy import AXES, PROFILES, place, supported
@@ -235,6 +235,14 @@ def cmd_export(a):
         out[-1].update(id=codes.questions[q["id"]], **{k: codes.text(q[k]) for k in ("question", "rule") if q.get(k)})
         if q.get("options"):
             out[-1]["options"] = {k: codes.text(v) for k, v in q["options"].items()}
+        if q.get("picture"):
+            x = q["picture"]
+            used.add(x["clip"])
+            out[-1]["picture"] = {**x, "clip": codes.clips[x["clip"]]}
+            f = a.media and Path(a.media, ds.clips[x["clip"]]["video"]["file"])
+            if f and f.exists():
+                out[-1]["picture"]["file"] = f"pictures/{codes.questions[q['id']]}.jpg"
+                picture.cut(f, ds.clips[x["clip"]]["part"]["start"] + x["time"], x, Path(a.out, out[-1]["picture"]["file"]))
     cols = {e["collection"] for q in qs for e in q["scope"] if "collection" in e}
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
     write_json(Path(a.out, "questions.json"), out)
@@ -248,6 +256,8 @@ def cmd_export(a):
     sites = [{**v, "site": hide.code("p", d), "cameras": [c for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
     write_json(Path(a.out, "cameras.json"), sites)
     print(f"{len(out)} of {len(ds.questions)} questions, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
+    if bare := sum("picture" in q and "file" not in q["picture"] for q in out):
+        print(f"{bare} questions have a picture that wasn't made. Give --media, the folder with the footage, to make them")
 
 
 def read_replies(files, ds):
@@ -400,9 +410,9 @@ def cmd_review(a):
 def cmd_explore(a):
     if not (a.media or a.originals):
         raise SystemExit("Say where the footage is, with --media, --originals or both")
-    allowed, stills, clips = explore.build(a.questions, a.sources, a.out, a.media, a.originals, a.media_url)
+    allowed, stills, clips, shots = explore.build(a.questions, a.sources, a.out, a.media, a.originals, a.media_url)
     if a.pictures:
-        explore.pictures(stills, clips, a.out, a.jobs)
+        explore.pictures(stills, clips, shots, a.out, a.jobs)
     if a.serve:
         explore.serve(a.out, allowed, a.media, a.originals, a.port, Path(a.sources).parent, a.who)
 
@@ -447,7 +457,7 @@ def main(argv=None):
     s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note. "issues" can settle open ones: {"<issue>": {"outcome", "note"}}'); s.add_argument("--who", help="a person's name"); s.add_argument("--verifier", help="or the id of a listed verifier"); s.add_argument("--date", help="when they checked, if not today")
     add("stats", cmd_stats, "Count questions on every axis")
     s = add("export", cmd_export, "Write the files a system is given")
-    s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="if the footage is packed, its folder, so clips point into the packed files")
+    s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="the folder with the footage, so clips point into packed files, and questions' pictures can be made")
     s = add("score", cmd_score, "Score a system's replies")
     s.add_argument("replies", nargs="+", help="if a question is answered twice, the last file wins"); s.add_argument("--profile", help="a ready-made profile or a JSON file"); s.add_argument("--out"); s.add_argument("--title")
     s = add("rescore", cmd_rescore, "Score saved runs again after the labels change")

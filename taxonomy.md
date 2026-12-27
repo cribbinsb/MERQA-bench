@@ -79,6 +79,17 @@ How much footage has to be searched: the scope's length added up over all its de
 
 This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are recorded beside it as `similar_hours`, because unrelated footage is easier to rule out.
 
+**Asked with**
+
+What the question itself is made of. This isn't about the footage: what has to be seen or heard there is in `needs` and Understanding.
+
+| Value | Rule |
+|---|---|
+| `text` | Only words |
+| `text_and_picture` | The question has a `picture`, such as "the thing outlined in the picture" |
+
+A sound or a video clip as part of a question would become new values here.
+
 **Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
 
 **Verification**
@@ -123,6 +134,8 @@ A system declares what it supports, once, before the run:
  "max_devices": 6, "max_haystack_hours": 10, "question_types": ["find_all", "find_first", "find_last", "choice", "yes_no"]}
 ```
 
+`"pictures": false` is for a system that can't be given a picture as part of a question.
+
 A question is in range only if the system supports everything it requires. The program decides this for whole kinds of question. Nobody can leave out individual questions.
 
 Two scores are always shown together:
@@ -141,7 +154,7 @@ For example: "MERQA 41. In-range 63, covering 65% of questions." In-range scores
 One report page per run:
 
 1. **Headline:** MERQA score, in-range score and coverage.
-2. **Profile:** one bar for each value on the five axes and each camera category, with its uncertainty and the score from guessing.
+2. **Profile:** one bar for each value on every axis and each camera category, with its uncertainty and the score from guessing.
 3. **Heatmap: understanding by reasoning.** Shows, for example, good search on still images but poor multi-step on actions.
 4. **Heatmap: devices by understanding.**
 5. **Haystack curve:** score against hours of footage. On development, the same questions are asked at several sizes, so the curve shows the effect of size alone. Cost and time are drawn beside it.

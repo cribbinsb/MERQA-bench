@@ -14,7 +14,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
-from . import hide, join
+from . import hide, join, picture
 from .data import Dataset
 from .history import History
 from .taxonomy import place
@@ -107,7 +107,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     for i in ds.questions:
         family[root(ds, i)].append(i)
     past.mark(ds)
-    rows, details, stills, used, cols = [], defaultdict(dict), {}, set(), set()
+    rows, details, stills, shots, used, cols = [], defaultdict(dict), {}, {}, set(), set()
     for p in sorted(Path(questions).rglob("questions.json")):
         source = p.parent.name
         for q in json.loads(p.read_text()):
@@ -119,7 +119,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             pick = min(clips, key=lambda c: (files[c]["local"] is None, short(i + c)))
             if files[pick]["local"]:
                 stills[pick] = files[pick]
-            rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "verification")},
+            rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
                          "cant": a.get("value") == "cant_tell", "v": past.version(i), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
@@ -127,6 +127,13 @@ def build(questions, sources, out, media=None, originals=None, url=None):
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
                   "log": [{k: x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}
+            if x := q.get("picture"):
+                f = files[x["clip"]]
+                used.add(x["clip"])
+                d["picture"] = {"clip": x["clip"], "time": x["time"]}
+                if f["local"]:
+                    d["picture"]["file"] = f"pictures/{short(i)}.jpg"
+                    shots[short(i)] = (f["local"], f["at"] + x["time"], x)
             if past.issues(i):
                 d["issues"] = past.issues(i)
             if past.reviews.get(i):
@@ -147,6 +154,9 @@ def build(questions, sources, out, media=None, originals=None, url=None):
         for f in (out / "stills").glob("*.jpg"):
             if f.name not in {short(c) + ".jpg" for c in stills}:
                 f.unlink()
+        for f in (out / "pictures").glob("*.jpg"):
+            if f.stem not in shots:
+                f.unlink()
     shutil.copytree(WEB, out, dirs_exist_ok=True)
 
     def save(name, value):
@@ -160,11 +170,11 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     save("index.json", {"labels": labels, "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)
     print(f"{len(rows)} questions, {len(used)} clips, {ready} of them ready to play, written to {out}")
-    return {(k, f) for x in files.values() for k, f in [(x["kind"], x["file"]), tuple((x["sound"] or ":").split(":", 1))] if k in ("s", "o")}, stills, clips
+    return {(k, f) for x in files.values() for k, f in [(x["kind"], x["file"]), tuple((x["sound"] or ":").split(":", 1))] if k in ("s", "o")}, stills, clips, shots
 
 
-def pictures(stills, clips, out, jobs=4):
-    """A small still for each question's card, and a waveform for sound with no picture. Ones already made are kept."""
+def pictures(stills, clips, shots, out, jobs=4):
+    """A small still for each question's card, a waveform for sound with no picture, and the pictures that are part of questions. Ones already made are kept, except the last, which can change with their question."""
     box = Path(out, "stills")
     box.mkdir(parents=True, exist_ok=True)
     todo = [(c, f) for c, f in sorted(stills.items()) if not (box / f"{short(c)}.jpg").exists()]
@@ -187,6 +197,8 @@ def pictures(stills, clips, out, jobs=4):
         for n, _ in enumerate(pool.map(run, todo), 1):
             if n % 200 == 0:
                 print(f"{n} of {len(todo)} pictures", flush=True)
+        list(pool.map(lambda x: picture.cut(*x[1], Path(out, "pictures", f"{x[0]}.jpg")), sorted(shots.items())))
+    print(f"{len(shots)} questions' own pictures made")
     print(f"{len(todo) - len(bad)} pictures made, {len(bad)} failed" + (f", such as {bad[0]}" if bad else ""), flush=True)
 
 

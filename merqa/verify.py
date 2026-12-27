@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import evidence
+from . import evidence, picture
 from .data import digest, read_json, write_json
 from .hide import one_each
 from .score import text_score
@@ -218,7 +218,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         cuts = None if why else ds.scope(q) if kind == "whole" else cut_for(ds, q, a, r, *((WIDE, 10) if wide else ()))
         if not why and not cuts:
             why = "moments too long"
-        if not why and any(not find(ds.clips[c], media, originals) for c, _, _ in cuts):
+        if not why and any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({q["picture"]["clip"]} if q.get("picture") else set())):
             why = "footage not here"
         return why, kind, cuts
 
@@ -324,6 +324,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             p = digest([seed, out.name, x["cuts"], x["shows"], "packet"])[:10]
             batches[b].append({"packet": p, "kind": "each", **evidence.told_each(x, ds), "clips": [f"{p}-{l}" for l in "abcdef"[:len(x["cuts"])]]})
             keys[p] = {**x, "batch": b}
+            if ds.questions[x["asked"]].get("picture"):
+                keys[p]["picture"], batches[b][-1]["picture"] = ds.questions[x["asked"]]["picture"], f"{p}-picture.jpg"
             continue
         q, a = ds.questions[x["question"]], ds.answers[x["question"]]
         p = digest([seed, out.name, x["question"], x["trap"], x.get("n"), x["kind"], "packet"])[:10]
@@ -342,8 +344,10 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             for y in packet["about"]:
                 if y.pop("recording_starts", None):
                     y["recording_started_utc"] = y.pop("utc")
+        if q.get("picture"):
+            packet["picture"] = f"{p}-picture.jpg"
         batches[b].append(packet)
-        keys[p] = {**x, "batch": b, "version": history.version(x["question"]), "value": a.get("value")}
+        keys[p] = {**x, "batch": b, "version": history.version(x["question"]), "value": a.get("value"), **({"picture": q["picture"]} if q.get("picture") else {})}
     (out / "replies").mkdir(parents=True)
     self_test(out / "self-test")
     shutil.copy(WHERE.parent / "docs/verifying.md", out / "PROMPT.md")
@@ -375,6 +379,10 @@ def cut_batches(ds, out, key, media, originals, jobs=4):
             bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0][0] if isinstance(w[0], list) else w[0], w[2]), work)) if why]
             if bad:
                 raise ValueError(f"{b} has bad clips: {'; '.join(bad[:5])}")
+            for p in ps:
+                if x := k["packets"][p["packet"]].get("picture"):
+                    pic, _, start, *_ = find(ds.clips[x["clip"]], media, originals)
+                    picture.cut(pic, start + x["time"], x, out / b / p["picture"])
             write_json(out / b / "packets.json", ps)
 
 

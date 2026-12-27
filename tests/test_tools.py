@@ -205,7 +205,7 @@ def test_sound_in_its_own_file_keeps_its_place_when_the_video_is_joined(tmp_path
     (tmp_path / "media/packed").mkdir()
     (tmp_path / "media/packed/d.mp4").write_bytes(b"x")
     (tmp_path / "q").rename(tmp_path / "candidates")
-    _, _, clips = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media")
+    _, _, clips, _ = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media")
     assert clips and all(c["at"] == start[i] + 500 and c.get("aa", 0) == start[i] and c["a"].endswith(".wav") for i, c in clips.items())
     cli.main(["export", "--questions", str(tmp_path / "candidates"), "--sources", str(tmp_path / "s"), "--media", str(tmp_path / "media"), "--out", str(tmp_path / "x")])
     out = json.loads((tmp_path / "x/clips.json").read_text())
@@ -284,7 +284,7 @@ def test_explorer_site(tmp_path):
     f.parent.mkdir(parents=True)
     f.write_bytes(bytes(range(200)))
     out = tmp_path / "site"
-    allowed, _, _ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
+    allowed, *_ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
     index = json.loads((out / "data/index.json").read_text())
     assert len(index["questions"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
     threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779, tmp_path, "ann"), daemon=True).start()
@@ -322,7 +322,7 @@ def test_explorer_warns_before_distressing_footage(tmp_path):
         (tmp_path / "media/set").mkdir(parents=True, exist_ok=True)
         (tmp_path / "media/set" / f"{n}.mp4").write_bytes(b"x")
     write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
-    _, stills, clips = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media", url="https://x.example")
+    _, stills, clips, _ = explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site", media=tmp_path / "media", url="https://x.example")
     police = {i for i, c in clips.items() if c["d"] == "police"}
     assert police and all(clips[i]["k"] == "s" and clips[i]["warn"] for i in police) and not police & set(stills)
     assert len(police) < len(clips) and not any("warn" in c for i, c in clips.items() if i not in police)

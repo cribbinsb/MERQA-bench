@@ -66,7 +66,8 @@ export class Detail {
 
   asked() {
     const d = this.d, n = this.ids().length, end = d.now && new Date(d.now), nominal = this.d.clips[d.scope[0].clip].nominal;
-    return h('div', { class: 'asked' }, d.rule && h('p', { class: 'rule' }, d.rule), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
+    const p = d.picture, shot = p && (p.file ? h('img', { class: 'shot', src: p.file, alt: 'The picture that is part of this question, with one thing outlined in yellow' }) : h('p', { class: 'hint' }, `This question comes with a picture, which isn’t shown here. It’s from ${p.clip} at ${clock(p.time)}.`));
+    return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
   }
 
   right(g) {
@@ -120,7 +121,7 @@ export class Detail {
 
   takes() {
     const q = this.q, row = a => { const vs = AXES[a].many ? q[a] : [q[a]]; return [h('dt', { title: AXES[a].about }, AXES[a].name), h('dd', {}, vs.map(v => h('a', { href: this.address({ q: null, text: '', picked: { [a]: new Set([v]) } }), title: 'See all of these' }, label(a, v))), vs.length === 1 && AXES[a].values[vs[0]]?.[1] ? h('small', {}, AXES[a].values[vs[0]][1]) : '')]; };
-    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['verification', 'understanding', 'reasoning', 'haystack', 'devices', 'type', 'category', 'needs', 'steps'].map(row)));
+    return h('section', { class: `takes ${q.sense}` }, h('h2', {}, 'What it takes'), h('dl', {}, ['verification', 'understanding', 'reasoning', 'haystack', 'devices', 'asked_with', 'type', 'category', 'needs', 'steps'].map(row)));
   }
 
   about() {

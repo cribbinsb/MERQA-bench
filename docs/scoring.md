@@ -55,7 +55,7 @@ The **MERQA score** is the plain average of seven category scores: CCTV, indoor,
 | Above guessing | 0 is guessing and 1 is perfect |
 | Can't tell | How often it's said when right, and when wrong |
 
-Scores are also split by category, question type, source and the four axes in [taxonomy.md](../taxonomy.md): devices, understanding, reasoning and haystack size. Treat any group with fewer than 50 questions as too small to read.
+Scores are also split by category, question type, source and the axes in [taxonomy.md](../taxonomy.md): devices, understanding, reasoning, haystack size, what the question is asked with, and verification. Treat any group with fewer than 50 questions as too small to read.
 
 Only the MERQA and in-range scores are averages of the category scores. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise.
 
