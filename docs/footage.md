@@ -30,6 +30,8 @@ The repository holds no video. Smaller copies of some sources are on [Hugging Fa
 | [RoundaboutHD](https://researchdata.bath.ac.uk/1574/) | 0.7 | MIT, given on its page for the archive that holds the videos, though labelled "Software" | By hand |
 | Three US police videos, from [PoliceActivity](https://www.youtube.com/@PoliceActivity) ([house](https://www.youtube.com/watch?v=_iZYP7FtG8Y), [chase](https://www.youtube.com/watch?v=A6xOSg604Aw)) and [Body Cam Edition](https://www.youtube.com/@BodycamEdition) ([airport](https://www.youtube.com/watch?v=2OJ0czveMMY)) | 0.5 | They belong to their uploaders on YouTube | By hand. Save them as `police/bc1.mp4`, `police/bc2.mp4` and `police/airport_arrest.mp4` |
 | [CHAD](https://github.com/TeCSAR-UNCC/CHAD) | 0.4 | Apache 2.0 on the repository. Not stated separately for the video | By hand |
+| [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
+| [BDD-X](https://github.com/JinkyuKimUCB/BDD-X-dataset), over [BDD100K](http://bdd-data.berkeley.edu/) videos | 0.8 | UC Berkeley's: free to use, change and share for education, research and not-for-profit purposes, if its notices go with every copy | By hand |
 | [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/) | 0.1 | **Unclear:** none stated; free to download, please cite. We use two-minute pieces from four of its cameras | By hand |
 | [AGH parking](https://qoe.agh.edu.pl/parking-database) | 0.1 | Free to the research community, please cite. Re-hosting not mentioned | By hand |
 
