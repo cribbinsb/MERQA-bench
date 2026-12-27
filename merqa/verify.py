@@ -7,6 +7,8 @@ Some packets are traps. A spot trap doesn't have the marked moment. An answer tr
 A batch of replies counts only if it gets the traps right. docs/verifying.md is the plan the checker follows.
 """
 import json
+import math
+import os
 import random
 import re
 import shutil
@@ -28,6 +30,9 @@ UNFAIR = {"egolife": "needs people's names, but faces are blurred", "cuts": "a c
 PLACES = [{"kabr", "okutama", "reva"}, {"l2d", "pie"}, {"hdepic", "holoassist", "multisensor_home", "egolife", "starss23", "notsofar", "chirla"}, {"meva", "meva_uav", "roundabout", "toulouse"}, {"l2d", "pie", "roundabout", "toulouse"}]  # sources whose footage could suit each other's questions
 FEW = 30  # make at least this many traps for each group, so that one or two unlucky misses don't sink it
 GATE, ENOUGH, AGREE = 0.9, 10, 2  # share of traps to get right, out of at least this many; runs that must agree
+BIG, AIM, LONGEST = 25_000_000, 23_000_000, 180  # bytes in a clip at most, as some viewers fail on more; what to aim for; seconds in a clip before it's split
+GPU = False  # cut clips on an NVIDIA card, which is many times faster
+LETTERS = "abcdefghij"  # a packet's clips
 WHERE = Path(__file__).parent
 
 
@@ -77,11 +82,53 @@ def whole_ok(ds, q, a):
     return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") not in ("cant_tell", None) and len(s) <= 6 and sum(e - b for _, b, e in s) <= WHOLE
 
 
+def asks_where(ds, q):
+    """The clips to choose from, if the options are cameras or recordings. Showing only the right one would give the answer away. None for any other question."""
+    clips = list(dict.fromkeys(c for c, _, _ in ds.scope(q)))
+    said = [o for o in (q.get("options") or {}).values() if re.search(r"\bcameras?\b", o, re.I) or any(c.lower() in o.lower() for c in clips)]
+    if q["type"] != "choice" or len(clips) < 2 or 2 * len(said) < len(q["options"]):
+        return None
+    words = set(re.findall(r"[\w-]+", " ".join([*said, *re.findall(r"camera \w+", q["question"])]).lower()))
+    return [c for c in clips if c.lower() in words or str(ds.clips[c].get("camera") or "").lower().split(" ")[-1] in words] or clips
+
+
+def times_in(ds, q):
+    """[(clip, seconds)] for the times that a question gives, such as "on camera C6 at 1:21"."""
+    out, clips = [], list(dict.fromkeys(c for c, _, _ in ds.scope(q)))
+    if "from the start of the" not in (q.get("rule") or ""):  # it could be a clock time
+        return out
+    for cam, m, s in re.findall(r"(?:camera (\w+) at (?:about )?)?(?<![\d:])(\d+):(\d\d)(?![\d:])", q["question"]):
+        c = clips[0] if len(clips) == 1 else next((c for c in clips if cam and str(ds.clips[c].get("camera") or "").lower().split(" ")[-1] == cam.lower()), None)
+        if c:
+            out.append((c, int(m) * 60 + int(s)))
+    return out
+
+
+def side_by_side(ds, q, a, clips, total, most):
+    """The same stretch from every camera that could be the answer, from the time the question gives to the end of the answer. All of each if nothing says how their times line up."""
+    zero = {c: 0 if len({ds.clips[c].get("sync") for c in clips}) == 1 and ds.clips[clips[0]].get("sync") else ds.clock(c) for c in clips}
+    seen, cue = [v for ev in a["events"] for v in ev], times_in(ds, q)
+    limits = {c: (min(s for d, s, _ in ds.scope(q) if d == c), max(e for d, _, e in ds.scope(q) if d == c)) for c in clips}
+    if None in zero.values() or any(c not in zero for c in [v["clip"] for v in seen] + [c for c, _ in cue]):
+        out = [(c, *limits[c]) for c in clips]
+    else:
+        lo = min([zero[c] + t for c, t in cue] or [zero[v["clip"]] + v["start"] for v in seen]) - 10
+        if not cue and re.search(r"\bfirst\b", q["question"]):
+            lo = min(zero[c] + limits[c][0] for c in clips)
+        hi = max(zero[v["clip"]] + min(v["end"], v["start"] + EVENT) for v in seen) + 4
+        out = [(c, max(limits[c][0], lo - zero[c]), min(limits[c][1], hi - zero[c])) for c in clips]
+        if any(e - s < 1 for _, s, e in out):  # a camera that wasn't filming then would stand out
+            return None
+    return sorted(out, key=lambda x: (zero[x[0]] or 0, x[0])) if len(out) <= most and sum(e - s for _, s, e in out) <= total else None
+
+
 def cut_for(ds, q, a, rng, total=TOTAL, most=6):
     """The stretches that the answer rests on, as (clip, start, end), in order of time. None if they're too long to check quickly."""
     steps, places = q["taxonomy"]["steps"], ds.scope(q)
     if q["type"] == "choice" and "compare" in steps and len(places) == 1:  # such as what an animal does most: only the whole recording can tell
         return places if places[0][2] - places[0][1] <= total else None
+    if where := asks_where(ds, q):
+        return side_by_side(ds, q, a, where, total, most)
     one = q["type"] == "yes_no" and "compare" not in steps  # one example is enough to answer yes
     evs = a["events"][:1] if one and a.get("evidence") != "all" else a["events"]
     if q["type"] == "find_one":
@@ -112,6 +159,13 @@ def cut_for(ds, q, a, rng, total=TOTAL, most=6):
                 join[-1][1] = max(e, join[-1][1])
             else:
                 join.append([s, e])
+        for d, t in times_in(ds, q):  # "the car stops at 3:57. Which way does it turn next?" can't be judged without the stop
+            if d == c and not any(s <= t <= e for s, e in join):
+                n = next((n for n, (s, _) in enumerate(join) if s > t), None)
+                if n is None:
+                    join[-1][1] = min(ds.duration(c), t + 5)
+                else:
+                    join[n][0] = max(0, t - 5)
         cuts += [(c, s, e) for s, e in join]
     return sorted(cuts, key=lambda x: (ds.clock(x[0]) or 0, x[0], x[1])) if sum(e - s for c, s, e in cuts if c in first) <= total and len(cuts) <= most else None
 
@@ -143,6 +197,70 @@ def decoys(ds, q, a, target, n, rng):
     return out if len(out) == n else None
 
 
+def made_before(earlier):
+    """{clip: [(start, end, its files without their endings)]} for the clips in earlier check folders, given as (folder, key)."""
+    out = defaultdict(list)
+    for folder, key in earlier:
+        folder, packets = Path(folder), read_json(key)["packets"]
+        where = {} if all(k.get("batch") for k in packets.values()) else {p["packet"]: f.parent.name for f in folder.glob("batch-*/packets.json") for p in read_json(f)}  # a repair's key doesn't say which batch
+        for p, k in packets.items():
+            b = k.get("batch") or where.get(p)
+            if k.get("views") or not b:  # several cameras in one picture isn't a plain clip
+                continue
+            for l, (c, s, e) in zip(LETTERS, k["cuts"]):
+                out[c].append((s, e, folder / b / f"{p}-{l}"))
+    return out
+
+
+def files(f):
+    return [x for e in (".mp4", ".jpg", ".m4a") if (x := Path(f"{f}{e}")).exists()]
+
+
+def match(have, c, s, e):
+    """The earlier clip of the same stretch, as (start, end, files), or None. One that's too big for a checker to open is passed over."""
+    return next((x for x in have.get(c, ()) if abs(x[0] - s) <= 0.05 and abs(x[1] - e) <= 0.05 and (fs := files(x[2])) and all(f.stat().st_size <= BIG for f in fs)), None)
+
+
+def link(old, out):
+    """Use an earlier clip again without copying it. What's there already is taken away first, never written to, as it may be a link itself."""
+    clear(out)
+    for f in files(old):
+        os.link(f, f"{out}{f.suffix}")
+
+
+def clear(out):
+    for f in files(out):
+        f.unlink()
+
+
+def level(clips, store, links=4):
+    """Give every clip the same number of links, with spare ones kept in store. Otherwise a listing would show which clips were used before, and so which may be traps."""
+    store.mkdir(parents=True, exist_ok=True)
+    every = [f for c in clips for f in files(c)]
+    for f in every:
+        if f.stat().st_nlink > links:  # used many times, so this one becomes a copy
+            new = store / f"copy-{f.name}"
+            shutil.copy2(f, new)
+            new.replace(f)
+    for f in every:
+        spare = (store / f"{n}-{f.name}" for n in range(99))
+        while f.stat().st_nlink < links:
+            to = next(spare)
+            if not to.exists():
+                os.link(f, to)
+
+
+def pieces(cuts, events, have=None):
+    """The same stretches, with long ones split into clips that follow on from each other, so that each stays small and sharp. It doesn't split inside a marked moment if it can help it."""
+    out = []
+    for c, s, e in cuts:
+        n = 1 if match(have or {}, c, s, e) else math.ceil((e - s) / LONGEST)
+        inside = lambda t: any(v["clip"] == c and v["start"] - 1 < t < v["end"] + 1 for ev in events for v in ev)
+        at = [s] + [min((t for d in range(-20, 21) if s < (t := s + (e - s) * k / n + d) < e), key=lambda t: (inside(t), abs(t - s - (e - s) * k / n))) for k in range(1, n)] + [e]
+        out += [(c, x, y) for x, y in zip(at, at[1:])]
+    return out if len(out) <= len(LETTERS) else cuts
+
+
 def find(c, media, originals):
     """(picture or None, sound or None, where the clip starts in the picture, and in the sound, whether it has sound) from the footage on this machine."""
     def there(f):
@@ -157,6 +275,13 @@ def find(c, media, originals):
     return None if (v and not pic) or (a and not snd) else (pic, snd, c["part"]["start"], c.get("audio_start", c["part"]["start"]), bool(c.get("has_audio")))
 
 
+def small(length, gpu=False):
+    """Settings for an encoder that keep a clip of this length under BIG, whatever is in it. The sound takes 128 kbit/s."""
+    rate = int(min(20_000_000, AIM * 8 / (length + 2) - 140_000))
+    how = ["h264_nvenc", "-preset", "p5", "-tune", "hq", "-rc", "vbr", "-cq", "26", "-b:v", "0", "-spatial-aq", "1", "-bf", "3"] if gpu else ["libx264", "-threads", "2", "-preset", "veryfast" if rate > 3_000_000 else "fast", "-crf", "23", "-pix_fmt", "yuv420p"]
+    return ["-c:v", *how, "-maxrate", str(rate), "-bufsize", str(2 * rate)]
+
+
 def cut(src, start, length, out):
     """A small H.264 clip, and a sheet of stills with their times for a checker that can't play video."""
     pic, snd, base, sbase, sound = src
@@ -164,10 +289,21 @@ def cut(src, start, length, out):
         raise SystemExit(f"{Path(pic or snd).name} mustn't be sent out")
     at, sat = (["-ss", f"{b + start:.3f}", "-t", f"{length:.3f}"] for b in (base, sbase))
     run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
+    clear(out)
     if pic:
-        # Footage without sound gets a silent track, because some models refuse a clip that has none.
-        run(*at, "-i", str(pic), *([*sat, "-i", str(snd)] if snd else [] if sound else ["-f", "lavfi", "-t", f"{length:.3f}", "-i", "anullsrc=r=24000:cl=stereo"]), "-map", "0:v:0", "-map", "0:a:0" if sound and not snd else "1:a:0", "-vf", "scale=w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2,fps=min(source_fps\\,30)",
-            "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
+        def make(gpu):
+            fit = "w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2"
+            # Footage without sound gets a silent track, because some models refuse a clip that has none.
+            run(*(["-hwaccel", "cuda", "-hwaccel_output_format", "cuda"] if gpu else []), *at, "-i", str(pic), *([*sat, "-i", str(snd)] if snd else [] if sound else ["-f", "lavfi", "-t", f"{length:.3f}", "-i", "anullsrc=r=24000:cl=stereo"]), "-map", "0:v:0", "-map", "0:a:0" if sound and not snd else "1:a:0",
+                "-vf", f"fps=min(source_fps\\,30),scale_cuda={fit}:format=yuv420p" if gpu else f"scale={fit},fps=min(source_fps\\,30)", *small(length, gpu), "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
+        try:
+            make(GPU)
+            if GPU and whole(out, src, length):
+                make(False)
+        except subprocess.CalledProcessError:
+            if not GPU:
+                raise
+            make(False)  # it can't read every format, or turn a picture that was filmed sideways
         n = min(24, max(4, int(length * 2)))
         run("-i", f"{out}.mp4", "-vf", f"fps={n / length:.5f},scale=640:-2,drawtext=text='%{{pts\\:hms}}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.7,tile=4x{-(-n // 4)}", "-frames:v", "1", "-q:v", "4", f"{out}.jpg")
     else:
@@ -177,6 +313,7 @@ def cut(src, start, length, out):
 def cut_side_by_side(srcs, start, length, out):
     """One clip with several cameras' views of the same moment, for labels that don't say which camera shows it."""
     run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
+    clear(out)
     ins = [y for pic, _, base, _, _ in srcs for y in ("-ss", f"{base + start:.3f}", "-t", f"{length:.3f}", "-i", str(pic))]
     snd = next((n for n, x in enumerate(srcs) if x[4] and not x[1]), None)
     if snd is None:
@@ -184,7 +321,7 @@ def cut_side_by_side(srcs, start, length, out):
     across = 2 if len(srcs) <= 4 else 3
     fit = "".join(f"[{n}:v:0]fps=15,scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:-1:-1,setsar=1[v{n}];" for n in range(len(srcs)))
     grid = "".join(f"[v{n}]" for n in range(len(srcs))) + f"xstack=inputs={len(srcs)}:fill=black:layout=" + "|".join(f"{640 * (n % across)}_{360 * (n // across)}" for n in range(len(srcs))) + "[v]"
-    run(*ins, "-filter_complex", fit + grid, "-map", "[v]", "-map", f"{len(srcs) if snd is None else snd}:a:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
+    run(*ins, "-filter_complex", fit + grid, "-map", "[v]", "-map", f"{len(srcs) if snd is None else snd}:a:0", *small(length), "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
     n = min(12, max(4, int(length)))
     run("-i", f"{out}.mp4", "-vf", f"fps={n / length:.5f},scale=960:-2,drawtext=text='%{{pts\\:hms}}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.7,tile=2x{-(-n // 2)}", "-frames:v", "1", "-q:v", "4", f"{out}.jpg")
 
@@ -194,6 +331,8 @@ def whole(out, src, length):
     f = next((x for e in (".mp4", ".m4a") if (x := Path(f"{out}{e}")).exists()), None)
     if not f:
         return "it wasn't made"
+    if f.stat().st_size > BIG:
+        return f"it's {f.stat().st_size / 1e6:.0f} MB"
     got = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration,nb_frames", "-of", "json", str(f)], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout or "{}").get("streams", [])
     long = {x["codec_type"]: float(x.get("duration") or 0) for x in got if int(x.get("nb_frames") or 0) > 1}
     for kind, need in (("video", src[0]), ("audio", True)):
@@ -206,17 +345,22 @@ def clock(t):
     return f"{int(t) // 60}:{t % 60:04.1f}"
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False):
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False, earlier=(), first=(), words=True, share=TRAPS, few=FEW):
     """Write batches of packets to out, and what they stand for to key, which the checker mustn't see.
 
-    wide adds everything else that hasn't been checked: short recordings in full, then one-sided checks of the claimed moments, then the words alone. ids are then checked again as well."""
+    wide adds everything else that hasn't been checked: short recordings in full, then one-sided checks of the claimed moments, then the words alone. ids are then checked again as well.
+    earlier is (folder, key) of checks whose clips can be linked rather than cut again. first is lists of ids, each to be finished before the next, and before everything else.
+    words=False leaves out packets with only the words. share and few say how many traps to make: that share of each group, but at least that many."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
         raise SystemExit("--key must be outside the checker's folder")
     if out.exists() and any(out.iterdir()) or key.exists():
         raise SystemExit("--out and --key must be new")
+    for i in [i for i, a in ds.answers.items() if a["provenance"]["source"] in UNFAIR and "copy" in UNFAIR[a["provenance"]["source"]]]:  # never checked, so they mustn't take the place of what they were copied from
+        del ds.questions[i], ds.answers[i]
     one_each(ds)
-    rng, picked, skipped = random.Random(f"verify {seed}"), [], Counter()
+    rng, picked, left, have = random.Random(f"verify {seed}"), [], {}, made_before(earlier)
+    turn = {i: n for n, x in reversed(list(enumerate(first))) for i in x}
     ids, again = ids and set(ids), again or bool(ids) and not wide
     if ids and ids - set(ds.questions):
         raise SystemExit(f"no such questions: {sorted(ids - set(ds.questions))[:5]}")
@@ -230,6 +374,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         cuts = None if why else ds.scope(q) if kind == "whole" else cut_for(ds, q, a, r, *((WIDE, 10) if wide else ()))
         if not why and not cuts:
             why = "moments too long"
+        if cuts and kind == "answer":
+            cuts = pieces(cuts, a["events"], have)
         if not why and any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({ds.picture(q)["clip"]} if ds.picture(q) else set())):
             why = "footage not here"
         return why, kind, cuts
@@ -240,10 +386,10 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         if wide and i not in (ids or ()) and history.status(i) != "unreviewed":
             continue
         why, kind, cuts = look(i, again)
-        if wide and not why and kind != "whole" and i not in (ids or ()) and history.standing(i):
+        if wide and not why and kind != "whole" and i not in (ids or ()) and any(r["saw"] != "text only" for r in history.standing(i)):
             why = "tried before"  # the same clips would only give the same reply
         if why:
-            skipped[why] += 1
+            left[i] = why
             continue
         picked.append((i, kind, cuts, ds.answers[i]["provenance"]["source"]))
     rng.shuffle(picked)
@@ -263,7 +409,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         ds_a, target = ds.answers[i], cuts[0]
         more = decoys(ds, ds.questions[i], ds_a, target, DECOYS, r)
         if not more or any(not find(ds.clips[c], media, originals) for c, _, _ in more):
-            skipped["no room for other clips"] += 1
+            left[i] = "no room for other clips"
             continue
         four = [target, *more]
         r.shuffle(four)
@@ -282,7 +428,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
                 spare.append({"question": i, "kind": kind, "trap": False, "cuts": cuts, "target": 0})
     for kind, among in sorted({(x["kind"], sense(x)) for x in todo}):  # each is judged by its own traps, so each needs enough
         real = [x for x in todo if (x["kind"], sense(x)) == (kind, among) and not x["trap"] and (kind != "whole" or ds.questions[x["question"]]["type"] in ("choice", "read_text"))]  # other footage can honestly give a count, or a "no"
-        want = max(FEW, -int(-TRAPS * len(real)))
+        want = max(few, math.ceil(share * len(real)))
         real += [x for x in spare if (x["kind"], sense(x)) == (kind, among)][:max(0, want - len(real))]
         made = lambda: sum(x["trap"] and (x["kind"], sense(x)) == (kind, among) for x in todo)
         for n, x in enumerate(rng.sample(real, len(real)) * want):
@@ -300,7 +446,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
                 # The right clips for one question can also fit another, so a trap mustn't show anything with the same label, or come from the same footage.
                 wrong = {(v["clip"], v["start"], v["end"]) for b in ds.answers.values() if b["provenance"].get("label") == ds.answers[x["question"]]["provenance"].get("label") is not None for ev in b["events"] for v in ev}
                 clean = lambda y: len(y["cuts"]) <= len(x["cuts"]) and not any(c == d and s < f and e > g for c, s, e in y["cuts"] for d, g, f in wrong)
-                every = [y for y in every if clean(y)] or every
+                every = [y for y in every if clean(y) and natural(ds, x["cuts"], y["cuts"])] or [y for y in every if clean(y)] or every
                 if same[plain(q)] > 1 or source(x) == "reva":  # "What does the animal do most?" can be answered from any clip with an animal
                     other = [y for y in every if elsewhere(source(x), source(y))]
                     if other:
@@ -312,37 +458,48 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         if made() < want:
             print(f"Only {made()} of {want} traps could be made for {kind} questions about what's {among}" + (", so their results won't count" if made() < ENOUGH else ""))
     rng.shuffle(todo)
+    for x in todo:
+        x["turn"] = turn.get(x["question"], len(first))
+    for g in {(x["kind"], sense(x)) for x in todo}:  # a group's first traps go where it starts, so that its results soon count, and the rest are spread out
+        mine = [x for x in todo if (x["kind"], sense(x)) == g]
+        when, traps = sorted(x["turn"] for x in mine if not x["trap"]), [x for x in mine if x["trap"]]
+        for n, x in enumerate(traps):
+            x["turn"] = when[0] if n < ENOUGH + 2 else when[(n - ENOUGH - 2) * len(when) // max(1, len(traps) - ENOUGH - 2)]
+    todo = [x for t in range(len(first) + 1) for late in (False, True) for x in apart([x for x in todo if x["turn"] == t and (wide and x["kind"] == "whole") == late], per_batch)]
     if wide:
-        todo = [x for x in todo if x["kind"] != "whole"] + [x for x in todo if x["kind"] == "whole"]
         done = {x["question"] for x in todo}
         fresh = [i for i, q in ds.questions.items() if i not in done and history.status(i) in ("unreviewed", "outdated") and not held_back(ds, q)]
         fair = [i for i in fresh if ds.answers[i]["provenance"]["source"] not in UNFAIR and evidence.ok_each(ds.questions[i], ds.answers[i])]
         for tier in evidence.each_packets(ds, history, fair, heard, lambda c: bool(find(ds.clips[c], media, originals)), rng):
             rng.shuffle(tier)
-            todo += tier
+            todo += [{**x, "turn": len(first)} for x in tier]
         shown = {i for x in todo for i in x.get("versions", ())} | done
-        words = [i for i in fresh if i not in shown and ds.answers[i]["provenance"]["source"] not in ("cuts", "haystack") and not history.standing(i)]
-        rng.shuffle(words)
-        todo += [{"kind": "read", "trap": False, "question": i, "cuts": []} for i in words]
+        unread = [i for i in fresh if words and i not in shown and ds.answers[i]["provenance"]["source"] not in ("cuts", "haystack") and not history.standing(i)]
+        rng.shuffle(unread)
+        todo += [{"kind": "read", "trap": False, "question": i, "cuts": [], "turn": len(first)} for i in unread]
     keys, batches, fill, part = {}, defaultdict(list), [0, 0, 0, 0], None
     source = lambda q: ds.picture(q) | ({"close": True} if "hidden" in q["picture"] else {})  # where to cut the picture from; only the key has it
+    stages = {}
     for n, x in enumerate(todo):
+        x["cuts"] = [(c, *m[:2]) if not x.get("views") and (m := match(have, c, s, e)) else (c, s, e) for c, s, e in x["cuts"]]  # what the file really covers
         size = (1, len(x["cuts"]), sum(e - s for _, s, e in x["cuts"]))
-        stage = 1 + ("whole", "each", "read").index(x["kind"]) if x["kind"] in ("whole", "each", "read") else 0
-        if not fill[0] or stage != part or fill[1] + 1 > (2 * per_batch if stage == 3 else per_batch) or wide and (fill[2] + size[1] > BATCH_CLIPS or fill[3] + size[2] > BATCH_SECONDS):
+        kind = 1 + ("whole", "each", "read").index(x["kind"]) if x["kind"] in ("whole", "each", "read") else 0
+        stage = (kind > 1, x.pop("turn"), kind)
+        if not fill[0] or stage != part or fill[1] + 1 > (2 * per_batch if kind == 3 else per_batch) or wide and (fill[2] + size[1] > BATCH_CLIPS or fill[3] + size[2] > BATCH_SECONDS):
             fill, part = [fill[0] + 1, 0, 0, 0], stage
         fill = [fill[0], *(a + b for a, b in zip(fill[1:], size))]
         b = f"batch-{fill[0]:03}"
+        stages[b] = stage
         if x["kind"] == "each":
             p = digest([seed, out.name, x["cuts"], x["shows"], "packet"])[:10]
-            batches[b].append({"packet": p, "kind": "each", **evidence.told_each(x, ds), "clips": [f"{p}-{l}" for l in "abcdef"[:len(x["cuts"])]]})
+            batches[b].append({"packet": p, "kind": "each", **evidence.told_each(x, ds), "clips": [f"{p}-{l}" for l in LETTERS[:len(x["cuts"])]]})
             keys[p] = {**x, "batch": b}
             if ds.questions[x["asked"]].get("picture"):
                 keys[p]["picture"], batches[b][-1]["picture"] = source(ds.questions[x["asked"]]), f"{p}-picture.jpg"
             continue
         q, a = ds.questions[x["question"]], ds.answers[x["question"]]
         p = digest([seed, out.name, x["question"], x["trap"], x.get("n"), x["kind"], "packet"])[:10]
-        labels = "abcdefghij"[:len(x["cuts"])]
+        labels = LETTERS[:len(x["cuts"])]
         packet = {"packet": p, "kind": x["kind"], "question": q["question"], "rule": (q.get("rule") or "").replace("If the footage can't settle it, the answer is \"can't tell\".", "").replace("from the start of the clip", "from the start of the recording").strip(), "clips": [f"{p}-{l}" for l in labels]}
         if x["kind"] == "read":
             packet |= {"type": q["type"], **({"options": q["options"]} if q.get("options") else {})}
@@ -353,7 +510,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             packet |= {"type": q["type"], **({"options": q["options"]} if q.get("options") else {})}
             # A trap keeps the real clips' cameras and times, or they'd give it away.
             told = [(x["times"] * len(x["cuts"]))[k] for k in range(len(x["cuts"]))] if x["trap"] else x["cuts"]
-            packet["about"] = [{"clip": f"{p}-{l}", "camera": ds.clips[c].get("camera"), **({"recording": c} if any(c in v for v in (q.get("options") or {}).values()) else {}), "starts_at": clock(s) + " in its recording", **({"utc": ds.clips[c]["start_utc"], "recording_starts": True} if ds.clips[c].get("start_utc") else {})} for l, (c, s, e) in zip(labels, told)]
+            packet["about"] = [{"clip": f"{p}-{l}", "camera": None if c.startswith(ds.clips[c].get("camera") or c) else ds.clips[c]["camera"], **({"recording": c} if any(c in v for v in (q.get("options") or {}).values()) else {}), "starts_at": clock(s) + " in its recording", **({"utc": ds.clips[c]["start_utc"], "recording_starts": True} if ds.clips[c].get("start_utc") else {})} for l, (c, s, e) in zip(labels, told)]
             for y in packet["about"]:
                 if y.pop("recording_starts", None):
                     y["recording_started_utc"] = y.pop("utc")
@@ -365,38 +522,89 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     self_test(out / "self-test")
     shutil.copy(WHERE.parent / "docs/verifying.md", out / "PROMPT.md")
     parts = defaultdict(list)
-    for x in keys.values():
-        parts[{"whole": 2, "each": 3, "read": 4}.get(x["kind"], 1)].append(x["batch"])
+    for b, stage in stages.items():
+        parts[stage].append(b)
     # The runs take turns, so stopping early still leaves results that count.
-    (out / "todo.txt").write_text("".join(f"{b} {run}\n" for _, bs in sorted(parts.items()) for bs in [sorted(set(bs))] for n in range(0, len(bs), BLOCK) for run in ("run1", "run2") for b in bs[n:n + BLOCK]))
+    (out / "todo.txt").write_text("".join(f"{b} {run}\n" for _, bs in sorted(parts.items()) for n in range(0, len(bs), BLOCK) for run in ("run1", "run2") for b in bs[n:n + BLOCK]))
     shutil.copy(WHERE / "verify_replies.py", out / "check_replies.py")
-    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys, "show": batches})
+    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys, "show": batches, "left_out": left})
     c = Counter((x["kind"], x["trap"]) for x in todo)
     print(f"{len(todo)} packets in {len(batches)} batches: " + ", ".join(f"{n} {k}{' traps' if t else ''}" for (k, t), n in sorted(c.items())))
-    print("Left out: " + ", ".join(f"{n} {k}" for k, n in skipped.most_common()), flush=True)
+    print("Left out: " + ", ".join(f"{n} {k}" for k, n in Counter(left.values()).most_common()), flush=True)
     if clips:
-        cut_batches(ds, out, key, media, originals, jobs)
+        cut_batches(ds, out, key, media, originals, jobs, earlier)
 
 
-def cut_batches(ds, out, key, media, originals, jobs=4):
+def apart(xs, gap):
+    """The same packets, moved so that no two about one question can be in the same batch. Side by side, they'd show that one is a trap."""
+    out, held = [], []
+    for x in xs + [None] * gap:
+        held += [x] if x else []
+        near = {y["question"] for y in out[-gap:]}
+        x = next((y for y in held if y["question"] not in near), None)
+        if x:
+            held = [y for y in held if y is not x]
+            out.append(x)
+    for x in held:  # the last few go in wherever there's room
+        n = next((n for n in range(len(out) + 1) if x["question"] not in {y["question"] for y in out[max(0, n - gap):n + gap]}), len(out))
+        out.insert(n, x)
+    return out
+
+
+def natural(ds, told, cuts):
+    """Whether a trap's clips could be what its packet says, going by their number, lengths and starting times."""
+    return len(cuts) <= len(told) and all(s + f - g <= ds.duration(c) + 1 and all(c != d or s2 < s or s2 >= s + f - g - 1 for d, s2, _ in told[n + 1:]) for n, ((c, s, _), (_, g, f)) in enumerate(zip(told, cuts)))
+
+
+def cut_batches(ds, out, key, media, originals, jobs=4, earlier=()):
     """Cut the clips of every batch that isn't there yet, so it can be stopped and run again. A batch's packets.json comes last, once it's whole."""
-    k, out = read_json(key), Path(out)
+    k, out, have, linked = read_json(key), Path(out), made_before(earlier), []
+    olds = [f for x in have.values() for *_, name in x for f in files(name)[:1]]
+
+    def views(p, c):
+        x = k["packets"][p].get("views")
+        return [find(ds.clips[d], media, originals) for d in x[c]] if x else find(ds.clips[c], media, originals)
+
+    def make(p, c, s, e, to):
+        """Link or cut one clip. Returns what's wrong with it, or None."""
+        src, side = views(p, c), bool(k["packets"][p].get("views"))
+        old = None if side else match(have, c, s, e)
+        if old and not whole(old[2], src, e - s):
+            if held(c) or any(held(Path(f).name) for f in src[:2] if f):
+                raise SystemExit(f"{c} mustn't be sent out")
+            link(old[2], to)
+            linked.append(to)
+        else:
+            (cut_side_by_side if side else cut)(src, s, e - s, to)
+            if olds:
+                when = random.Random(to.name).choice(olds).stat().st_mtime  # a new date would stand out beside the clips from earlier
+                for f in files(to):
+                    os.utime(f, (when, when))
+        why = whole(to, src[0] if side else src, e - s)
+        return why and f"{to.name}: {why}"
+
     with ThreadPoolExecutor(jobs) as pool:
+        doing = {}
         for b, ps in k["show"].items():
-            if (out / b / "packets.json").exists():
-                continue
-            (out / b).mkdir(exist_ok=True)
-            views = lambda p, c: [find(ds.clips[d], media, originals) for d in k["packets"][p]["views"][c]] if k["packets"][p].get("views") else find(ds.clips[c], media, originals)
-            work = [(views(p["packet"], c), s, e - s, out / b / n) for p in ps for n, (c, s, e) in zip(p.get("clips", ()), k["packets"][p["packet"]]["cuts"])]
-            list(pool.map(lambda w: (cut_side_by_side if isinstance(w[0], list) else cut)(*w), work))
-            bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0][0] if isinstance(w[0], list) else w[0], w[2]), work)) if why]
-            if bad:
-                raise ValueError(f"{b} has bad clips: {'; '.join(bad[:5])}")
-            for p in ps:
-                if x := k["packets"][p["packet"]].get("picture"):
-                    pic, _, start, *_ = find(ds.clips[x["clip"]], media, originals)
-                    picture.cut(pic, start + x["time"], x, out / b / p["picture"], x.get("close", False))
-            write_json(out / b / "packets.json", ps)
+            if not (out / b / "packets.json").exists():
+                (out / b).mkdir(exist_ok=True)
+                doing[b] = [pool.submit(make, p["packet"], *x, out / b / n) for p in ps for n, x in zip(p.get("clips", ()), k["packets"][p["packet"]]["cuts"])]
+        try:
+            for b, work in doing.items():
+                bad = [why for w in work if (why := w.result())]
+                if bad:
+                    raise ValueError(f"{b} has bad clips: {'; '.join(bad[:5])}")
+                for p in k["show"][b]:
+                    if x := k["packets"][p["packet"]].get("picture"):
+                        pic, _, start, *_ = find(ds.clips[x["clip"]], media, originals)
+                        picture.cut(pic, start + x["time"], x, out / b / p["picture"], x.get("close", False))
+                write_json(out / b / "packets.json", k["show"][b])
+        except BaseException:
+            pool.shutdown(cancel_futures=True)
+            raise
+    if olds:
+        level([out / b / n for b, ps in k["show"].items() for p in ps for n in p.get("clips", ())], Path(f"{key}-links"))
+    print(f"{sum(map(len, doing.values()))} clips, {len(linked)} of them from earlier checks", flush=True)
 
 
 def self_test(folder):

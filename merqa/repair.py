@@ -4,7 +4,6 @@ Unlike merqa verify, it's shown the answer and the problem. So a repair never co
 pass a blind check of its own. docs/repairing.md is the plan the model follows.
 """
 import copy
-import os
 import random
 import shutil
 from collections import Counter, defaultdict
@@ -16,33 +15,12 @@ from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
-from .verify import WHERE, clock, cut, cut_for, find, held_back, self_passed, self_test, whole
+from .verify import WHERE, clock, cut, cut_for, find, held_back, link, made_before, match, self_passed, self_test, whole
 
 AROUND, TOTAL = 20, 900
 IN_CLIP = "from the start of the recording"  # what the model is told, as its own clips start later
 METHOD = "Shown a question, its answer, the reported problem and the footage around it, it repairs the question with the smallest change it can."
 LIMITS = "It sees the answer, so its repairs are never counted as verified until a blind check has passed them. It doesn't search the rest of the footage."
-
-
-def made_before(earlier):
-    """{clip: [(start, end, its files without their endings)]} for the clips in earlier check folders, given as (folder, key)."""
-    out = defaultdict(list)
-    for folder, key in earlier:
-        for p, k in read_json(key)["packets"].items():
-            if k.get("views") or not k.get("batch"):  # several cameras in one picture isn't a plain clip
-                continue
-            for l, (c, s, e) in zip("abcdefghij", k["cuts"]):
-                out[c].append((s, e, Path(folder, k["batch"], f"{p}-{l}")))
-    return out
-
-
-def files(f):
-    return [x for e in (".mp4", ".jpg", ".m4a") if (x := Path(f"{f}{e}")).exists()]
-
-
-def match(have, c, s, e):
-    """The earlier clip of the same stretch, as (start, end, files), or None."""
-    return next((x for x in have.get(c, ()) if abs(x[0] - s) <= 0.05 and abs(x[1] - e) <= 0.05 and files(x[2])), None)
 
 
 def to_look_at(ds, history, i, issues, have=None):
@@ -145,10 +123,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         write_json(out / b / "packets.json", ps)
     with ThreadPoolExecutor(jobs) as pool:
         def fetch(w):
-            for f in files(w[4]) if w[4] else ():
-                os.link(f, f"{w[3]}{f.suffix}")
-            if not w[4]:
-                cut(*w[:4])
+            link(w[4], w[3]) if w[4] else cut(*w[:4])
         list(pool.map(fetch, work))
         bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0], w[2]), work)) if why]
     if bad:
