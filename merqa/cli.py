@@ -14,10 +14,9 @@ from .taxonomy import AXES, PROFILES, place, supported
 
 def load(a, answers=True, every=None):
     """One question from each family, unless every copy is asked for."""
-    ds = Dataset.load(a.questions, a.sources)
+    ds = history.History(Path(a.sources).parent).mark(Dataset.load(a.questions, a.sources))
     if not (a.every_copy if every is None else every):
-        hide.one_each(ds)
-    history.History(Path(a.sources).parent).mark(ds)
+        hide.one_each(ds, checked=bool(getattr(a, "verified", None)))
     if getattr(a, "verified", None):
         ok = ("passed",) if a.verified == "person" else ("passed", "passed_model")
         ds.questions = {i: q for i, q in ds.questions.items() if ds.verification[i]["status"] in ok}
@@ -68,6 +67,8 @@ def cmd_history(a):
                          ("Wrote the question", Counter(h.origin(x).get("wrote", "not recorded") for x in ds.answers.values()))):
             print(f"{title}:\n" + "\n".join(f"  {n:5} {k}" for k, n in c.most_common()))
         print(f"{sum(map(h.retired, h.log))} questions retired")
+        hide.one_each(ds, checked=True)
+        print(f"Leaving out copies, {len(ds.questions)} questions:\n" + "\n".join(f"  {n:5} {k}" for k, n in Counter(h.status(i) for i in ds.questions).most_common()))
         return
     i = hide.Codes(ds).back.get(a.id, a.id)
     if i not in h.log:

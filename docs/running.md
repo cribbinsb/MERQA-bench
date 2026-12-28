@@ -63,7 +63,7 @@ for sequence in json.load(open("sequences.json")):
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 
-**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
+**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. The choice is fixed, so new checks don't change what a run asks. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
 
 ## 2. Get the times right
 

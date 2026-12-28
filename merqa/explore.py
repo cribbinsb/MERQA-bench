@@ -115,7 +115,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
     if not parts & OPEN:
         raise SystemExit(f"This site shows the answers, so it only takes questions from a folder called {' or '.join(sorted(OPEN))}")
     ds, one = Dataset.load(questions, sources), Dataset.load(questions, sources)
-    main = set(hide.one_each(one).questions)
+    main = set(hide.one_each(History(Path(sources).parent).mark(one), checked=True).questions)
     labels, files, public = ds.labels(), where(ds, media, originals, bool(url)), bool(url)
     past, family = History(Path(sources).parent), defaultdict(list)
     for i in ds.questions:

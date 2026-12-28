@@ -53,8 +53,15 @@ class Codes:
         return out
 
 
-def one_each(ds):
-    """Drop all but one of the questions made from the same original, because one would give away the other. Sequences are left alone."""
+BEST = ("passed", "passed_model", "evidence_model", "doubted", "flagged", "outdated", "unreviewed")  # checked first, and a known problem isn't hidden behind an unchecked copy
+
+
+def one_each(ds, checked=False):
+    """Drop all but one of the questions made from the same original, because one would give away the other. Sequences are left alone.
+
+    The pick is fixed, so later checks don't change which questions a run asks. With checked, the copy whose check went best comes first.
+    """
+    rank = (lambda i: BEST.index(ds.verification[i]["status"])) if checked else lambda i: 0
     families = defaultdict(list)
     for i, q in ds.questions.items():
         if q.get("sequence"):  # it needs all its parts, and it's scored apart
@@ -67,7 +74,7 @@ def one_each(ds):
             root = up
         families[root].append(i)
     for ids in families.values():
-        for i in sorted(ids, key=lambda i: code("pick", i))[1:]:
+        for i in sorted(ids, key=lambda i: (rank(i), code("pick", i)))[1:]:
             del ds.questions[i]
             ds.answers.pop(i, None)
     return ds

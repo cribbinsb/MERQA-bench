@@ -273,6 +273,21 @@ def test_only_one_of_a_family_is_asked():
     assert len(one_each(ds).questions) == 2 and "d" in ds.questions
 
 
+def test_the_copy_that_passed_is_the_one_used_for_verified():
+    from merqa.data import Dataset
+    from merqa.hide import one_each
+    def family(**status):
+        ds = Dataset({}, {}, {"a": {}, **{i: {"nest": "a"} for i in "bcde"}}, {i: {} for i in "abcde"})
+        ds.verification = {i: {"status": status.get(i, "unreviewed")} for i in "abcde"}
+        return ds
+    usual, = one_each(family()).questions
+    for i in "abcde":
+        assert list(one_each(family(**{i: "passed_model"}), checked=True).questions) == [i]
+        assert list(one_each(family(**{i: "passed_model"})).questions) == [usual], "a check mustn't change what's normally asked"
+    assert list(one_each(family(**dict.fromkeys("abcde", "passed_model")), checked=True).questions) == [usual]
+    assert list(one_each(family(b="flagged", c="outdated"), checked=True).questions) == ["b"], "a known problem mustn't be hidden"
+
+
 def test_explorer_site(tmp_path):
     ds, _ = saved(tmp_path)
     (tmp_path / "q").rename(tmp_path / "candidates")
