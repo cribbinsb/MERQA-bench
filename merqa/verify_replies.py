@@ -44,6 +44,8 @@ def bad_change(p, c):
 
 here, run = Path(__file__).parent, Path(sys.argv[1])
 bad, done, waiting, unready = [], 0, [], []
+jobs = [x.split() for x in (here / "todo.txt").read_text().splitlines()] if (here / "todo.txt").exists() else []
+mine = {x[0] for x in jobs if x[1:] == [run.name]}  # not every batch needs every run
 f = run / "self-test.json"
 try:
     if {"model", "beeps", "square_turns_round_at", "text"} - set(json.loads(f.read_text())):
@@ -51,6 +53,8 @@ try:
 except (OSError, ValueError) as e:
     bad.append(f"self-test.json: {e}")
 for b in sorted(here.glob("batch-*")):
+    if mine and b.name not in mine:
+        continue
     f = run / f"{b.name}.json"
     if not f.exists():
         (waiting if (b / "packets.json").exists() else unready).append(b.name)

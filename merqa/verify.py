@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import evidence, picture, sequence
+from . import clip, evidence, picture, sequence
 from .data import digest, read_json, write_json
 from .hide import one_each
 from .score import text_score
@@ -79,7 +79,8 @@ def answer_ok(q, a):
 def whole_ok(ds, q, a):
     """Short enough to watch everything the question covers, so its answer can be checked in full."""
     s = ds.scope(q)
-    return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") not in ("cant_tell", None) and len(s) <= 6 and sum(e - b for _, b, e in s) <= WHOLE
+    most = WHOLE if spot_ok(q, a) or answer_ok(q, a) else WIDE  # nothing but the whole footage can show a "no", a count, or that something can't be told
+    return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") is not None and len(s) <= 6 and sum(e - b for _, b, e in s) <= most and all(e - b <= LONGEST for _, b, e in s)
 
 
 def asks_where(ds, q):
@@ -197,6 +198,13 @@ def decoys(ds, q, a, target, n, rng):
     return out if len(out) == n else None
 
 
+def from_others(ds, q, target, n, rng):
+    """Stretches as long as the target from other recordings of the same collection, for a question whose own footage is too short to have any."""
+    c0, size, mine = ds.clips[target[0]], target[2] - target[1], {c for c, _, _ in ds.scope(q)}
+    near = [c for c, x in sorted(ds.clips.items()) if x["dataset"] == c0["dataset"] and c not in mine and not held(c) and ds.duration(c) >= size and not (c0.get("group") and x.get("group") == c0.get("group"))]
+    return [(c, s, s + size) for c in rng.sample(near, n) for s in [rng.uniform(0, ds.duration(c) - size)]] if len(near) >= n else None
+
+
 def made_before(earlier):
     """{clip: [(start, end, its files without their endings)]} for the clips in earlier check folders, given as (folder, key)."""
     out = defaultdict(list)
@@ -276,38 +284,27 @@ def find(c, media, originals):
 
 
 def small(length, gpu=False):
-    """Settings for an encoder that keep a clip of this length under BIG, whatever is in it. The sound takes 128 kbit/s."""
-    rate = int(min(20_000_000, AIM * 8 / (length + 2) - 140_000))
-    how = ["h264_nvenc", "-preset", "p5", "-tune", "hq", "-rc", "vbr", "-cq", "26", "-b:v", "0", "-spatial-aq", "1", "-bf", "3"] if gpu else ["libx264", "-threads", "2", "-preset", "veryfast" if rate > 3_000_000 else "fast", "-crf", "23", "-pix_fmt", "yuv420p"]
-    return ["-c:v", *how, "-maxrate", str(rate), "-bufsize", str(2 * rate)]
+    return clip.small(length, gpu, AIM)
 
 
 def cut(src, start, length, out):
     """A small H.264 clip, and a sheet of stills with their times for a checker that can't play video."""
-    pic, snd, base, sbase, sound = src
+    pic, snd, _, sbase, _ = src
     if any(held(Path(f).name) for f in (pic, snd) if f):  # a last guard, whoever asks
         raise SystemExit(f"{Path(pic or snd).name} mustn't be sent out")
-    at, sat = (["-ss", f"{b + start:.3f}", "-t", f"{length:.3f}"] for b in (base, sbase))
-    run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *x], check=True, timeout=1200)
     clear(out)
-    if pic:
-        def make(gpu):
-            fit = "w='min(1280,iw)':h='min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2"
-            # Footage without sound gets a silent track, because some models refuse a clip that has none.
-            run(*(["-hwaccel", "cuda", "-hwaccel_output_format", "cuda"] if gpu else []), *at, "-i", str(pic), *([*sat, "-i", str(snd)] if snd else [] if sound else ["-f", "lavfi", "-t", f"{length:.3f}", "-i", "anullsrc=r=24000:cl=stereo"]), "-map", "0:v:0", "-map", "0:a:0" if sound and not snd else "1:a:0",
-                "-vf", f"fps=min(source_fps\\,30),scale_cuda={fit}:format=yuv420p" if gpu else f"scale={fit},fps=min(source_fps\\,30)", *small(length, gpu), "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", "-movflags", "+faststart", f"{out}.mp4")
-        try:
-            make(GPU)
-            if GPU and whole(out, src, length):
-                make(False)
-        except subprocess.CalledProcessError:
-            if not GPU:
-                raise
-            make(False)  # it can't read every format, or turn a picture that was filmed sideways
-        n = min(24, max(4, int(length * 2)))
-        run("-i", f"{out}.mp4", "-vf", f"fps={n / length:.5f},scale=640:-2,drawtext=text='%{{pts\\:hms}}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.7,tile=4x{-(-n // 4)}", "-frames:v", "1", "-q:v", "4", f"{out}.jpg")
-    else:
-        run(*sat, "-i", str(snd), "-map", "0:a:0", "-c:a", "aac", "-ac", "2", "-map_metadata", "-1", f"{out}.m4a")
+    if not pic:
+        clip.piece(src, start, start + length, f"{out}.m4a")
+        return
+    try:
+        clip.encode(src, start, length, f"{out}.mp4", GPU, AIM)
+        if GPU and whole(out, src, length):
+            clip.encode(src, start, length, f"{out}.mp4", False, AIM)
+    except subprocess.CalledProcessError:
+        if not GPU:
+            raise
+        clip.encode(src, start, length, f"{out}.mp4", False, AIM)  # it can't read every format, or turn a picture that was filmed sideways
+    clip.stills(f"{out}.mp4", 0, length, f"{out}.jpg")
 
 
 def cut_side_by_side(srcs, start, length, out):
@@ -327,30 +324,20 @@ def cut_side_by_side(srcs, start, length, out):
 
 
 def whole(out, src, length):
-    """What's wrong with a clip that was cut, or None. A clip that lost its picture or sound would make the check worthless."""
-    f = next((x for e in (".mp4", ".m4a") if (x := Path(f"{out}{e}")).exists()), None)
-    if not f:
-        return "it wasn't made"
-    if f.stat().st_size > BIG:
-        return f"it's {f.stat().st_size / 1e6:.0f} MB"
-    got = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration,nb_frames", "-of", "json", str(f)], capture_output=True, text=True, stdin=subprocess.DEVNULL).stdout or "{}").get("streams", [])
-    long = {x["codec_type"]: float(x.get("duration") or 0) for x in got if int(x.get("nb_frames") or 0) > 1}
-    for kind, need in (("video", src[0]), ("audio", True)):
-        if need and long.get(kind, 0) < 0.7 * length - 0.5:
-            return f"{kind} lasts {long.get(kind, 0):.1f} s of {length:.1f}"
-    return None
+    """What's wrong with a clip that was cut, or None."""
+    return clip.fault(next((x for e in (".mp4", ".m4a") if (x := Path(f"{out}{e}")).exists()), Path(f"{out}.mp4")), length, src[0], BIG)
 
 
 def clock(t):
     return f"{int(t) // 60}:{t % 60:04.1f}"
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False, earlier=(), first=(), words=True, share=TRAPS, few=FEW):
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False, earlier=(), first=(), words=True, share=TRAPS, few=FEW, others=True, traps=None):
     """Write batches of packets to out, and what they stand for to key, which the checker mustn't see.
 
     wide adds everything else that hasn't been checked: short recordings in full, then one-sided checks of the claimed moments, then the words alone. ids are then checked again as well.
     earlier is (folder, key) of checks whose clips can be linked rather than cut again. first is lists of ids, each to be finished before the next, and before everything else.
-    words=False leaves out packets with only the words. share and few say how many traps to make: that share of each group, but at least that many."""
+    others=False checks only ids, but in as many ways as wide allows. words=False leaves out packets with only the words. traps are ones from an earlier key to use again, with none made: they're then judged as one group, whatever their kind. share and few say how many traps to make: that share of each group, but at least that many."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
         raise SystemExit("--key must be outside the checker's folder")
@@ -361,7 +348,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     one_each(ds)
     rng, picked, left, have = random.Random(f"verify {seed}"), [], {}, made_before(earlier)
     turn = {i: n for n, x in reversed(list(enumerate(first))) for i in x}
-    ids, again = ids and set(ids), again or bool(ids) and not wide
+    ids, again = ids and set(ids), again or bool(ids) and not (wide and others)
     if ids and ids - set(ds.questions):
         raise SystemExit(f"no such questions: {sorted(ids - set(ds.questions))[:5]}")
     def look(i, again):
@@ -381,7 +368,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         return why, kind, cuts
 
     for i in ds.questions:
-        if ids and i not in ids and not wide:
+        if ids and i not in ids and not (wide and others):
             continue
         if wide and i not in (ids or ()) and history.status(i) != "unreviewed":
             continue
@@ -407,7 +394,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             todo.append({"question": i, "kind": kind, "trap": False, "cuts": cuts})
             continue
         ds_a, target = ds.answers[i], cuts[0]
-        more = decoys(ds, ds.questions[i], ds_a, target, DECOYS, r)
+        more = decoys(ds, ds.questions[i], ds_a, target, DECOYS, r) or others is False and from_others(ds, ds.questions[i], target, DECOYS, r)
         if not more or any(not find(ds.clips[c], media, originals) for c, _, _ in more):
             left[i] = "no room for other clips"
             continue
@@ -417,7 +404,9 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     same = Counter(map(plain, ds.questions.values()))
     sense = lambda x: group(ds.questions[x["question"]], ds.answers[x["question"]])
     spare = []  # when only a few questions are checked, traps are made from others as well
-    if len(todo) < 300 or wide:
+    if traps is not None:
+        todo += [{x: k[x] for x in ("question", "kind", "trap", "n", "cuts", "times", "general") if x in k} for k in traps if k["trap"] and k["question"] in ds.questions and history.version(k["question"]) == k["version"]]
+    elif len(todo) < 300 or wide:
         known = {x["question"] for x in todo}
         for i in rng.sample(sorted(ds.questions), len(ds.questions)):
             c = Counter((x["kind"], sense(x)) for x in spare)
@@ -426,8 +415,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             why, kind, cuts = look(i, True)
             if not why:
                 spare.append({"question": i, "kind": kind, "trap": False, "cuts": cuts, "target": 0})
-    for kind, among in sorted({(x["kind"], sense(x)) for x in todo}):  # each is judged by its own traps, so each needs enough
-        real = [x for x in todo if (x["kind"], sense(x)) == (kind, among) and not x["trap"] and (kind != "whole" or ds.questions[x["question"]]["type"] in ("choice", "read_text"))]  # other footage can honestly give a count, or a "no"
+    for kind, among in sorted({(x["kind"], sense(x)) for x in todo}) if traps is None else ():  # each is judged by its own traps, so each needs enough
+        real = [x for x in todo if (x["kind"], sense(x)) == (kind, among) and not x["trap"] and (kind != "whole" or ds.questions[x["question"]]["type"] in ("choice", "read_text") and ds.answers[x["question"]].get("value") != "cant_tell")]  # other footage can honestly give a count, or a "no"
         want = max(few, math.ceil(share * len(real)))
         real += [x for x in spare if (x["kind"], sense(x)) == (kind, among)][:max(0, want - len(real))]
         made = lambda: sum(x["trap"] and (x["kind"], sense(x)) == (kind, among) for x in todo)
@@ -466,7 +455,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         for n, x in enumerate(traps):
             x["turn"] = when[0] if n < ENOUGH + 2 else when[(n - ENOUGH - 2) * len(when) // max(1, len(traps) - ENOUGH - 2)]
     todo = [x for t in range(len(first) + 1) for late in (False, True) for x in apart([x for x in todo if x["turn"] == t and (wide and x["kind"] == "whole") == late], per_batch, lambda i: (ds.questions[i].get("sequence") or {}).get("id") or i)]
-    if wide:
+    if wide and others:
         done = {x["question"] for x in todo}
         fresh = [i for i, q in ds.questions.items() if i not in done and history.status(i) in ("unreviewed", "outdated") and not held_back(ds, q)]
         fair = [i for i in fresh if ds.answers[i]["provenance"]["source"] not in UNFAIR and not ds.questions[i].get("sequence") and evidence.ok_each(ds.questions[i], ds.answers[i])]
@@ -479,14 +468,15 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         todo += [{"kind": "read", "trap": False, "question": i, "cuts": [], "turn": len(first)} for i in unread]
     keys, batches, fill, part = {}, defaultdict(list), [0, 0, 0, 0], None
     source = lambda q: ds.picture(q) | ({"close": True} if "hidden" in q["picture"] else {})  # where to cut the picture from; only the key has it
-    stages = {}
+    stages, inside, about = {}, set(), lambda x: {(ds.questions[x["question"]].get("sequence") or {}).get("id") or x["question"]} if "question" in x else set()  # what mustn't be in one batch twice
     for n, x in enumerate(todo):
         x["cuts"] = [(c, *m[:2]) if not x.get("views") and (m := match(have, c, s, e)) else (c, s, e) for c, s, e in x["cuts"]]  # what the file really covers
         size = (1, len(x["cuts"]), sum(e - s for _, s, e in x["cuts"]))
         kind = 1 + ("whole", "each", "read").index(x["kind"]) if x["kind"] in ("whole", "each", "read") else 0
         stage = (kind > 1, x.pop("turn"), kind)
-        if not fill[0] or stage != part or fill[1] + 1 > (2 * per_batch if kind == 3 else per_batch) or wide and (fill[2] + size[1] > BATCH_CLIPS or fill[3] + size[2] > BATCH_SECONDS):
-            fill, part = [fill[0] + 1, 0, 0, 0], stage
+        if not fill[0] or stage != part or fill[1] + 1 > (2 * per_batch if kind == 3 else per_batch) or wide and (fill[2] + size[1] > BATCH_CLIPS or fill[3] + size[2] > BATCH_SECONDS) or about(x) & inside:
+            fill, part, inside = [fill[0] + 1, 0, 0, 0], stage, set()
+        inside |= about(x)
         fill = [fill[0], *(a + b for a, b in zip(fill[1:], size))]
         b = f"batch-{fill[0]:03}"
         stages[b] = stage
@@ -529,7 +519,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
     # The runs take turns, so stopping early still leaves results that count.
     (out / "todo.txt").write_text("".join(f"{b} {run}\n" for _, bs in sorted(parts.items()) for n in range(0, len(bs), BLOCK) for run in ("run1", "run2") for b in bs[n:n + BLOCK]))
     shutil.copy(WHERE / "verify_replies.py", out / "check_replies.py")
-    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys, "show": batches, "left_out": left})
+    write_json(key, {"seed": seed, "plan": (WHERE.parent / "docs/verifying.md").read_text(), "code": digest(Path(__file__).read_text()), "packets": keys, "show": batches, "left_out": left, **({"traps_reused": REUSED} if traps is not None else {})})
     c = Counter((x["kind"], x["trap"]) for x in todo)
     print(f"{len(todo)} packets in {len(batches)} batches: " + ", ".join(f"{n} {k}{' traps' if t else ''}" for (k, t), n in sorted(c.items())))
     print("Left out: " + ", ".join(f"{n} {k}" for k, n in Counter(left.values()).most_common()), flush=True)
@@ -649,6 +639,8 @@ def judge(k, r, q):
             return "issue", f"A blind check found that another moment also fits: {'; '.join(map(at, others))}. {r.get('seen') or ''}".strip()
         return ("right", "") if got[k["target"]] == "yes" else (None, "")
     said = str(r.get("answer") if r.get("answer") is not None else "unclear").strip()
+    if k["value"] == "cant_tell" and not k["trap"] and said.lower() == "not_shown":  # shown everything, it found that nothing settles it
+        return "right", ""
     blank = said.lower() in ("not_shown", "unclear")
     if k["trap"]:
         return "trap ok" if blank or q["type"] == "yes_no" and said.lower() == "no" else "trap missed", ""
@@ -658,6 +650,7 @@ def judge(k, r, q):
     return ("right", "") if ok else ("issue", f"A blind check, shown only the footage this answer rests on, answered {said} instead of {k['value']}. {r.get('seen') or ''}".strip())
 
 
+REUSED = "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill."
 METHOD = {
     "spot": ("Blind check. Shown four short clips from the same footage, one of them the marked moment, it says which fit the question. It isn't told which is marked.",
              "It doesn't search the rest of the footage, so it can't rule out another match elsewhere."),
@@ -701,11 +694,21 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_ou
             if q and history.version(k["question"]) == k["version"]:
                 got[p] = (k["kind"], group(q, ds.answers[k["question"]]), *(judge(k, r, q) if (folder.name, p) not in out else ("trap left out" if k["trap"] else None, "")))
         # Somebody who always says "no" gets every "no" right, so those count only if they can also say "yes" when it is.
+        # Showing it for one kind of packet is enough, unless that kind has plenty of its own.
+        both = [(p, x) for p, x in got.items() if x[0] in ("answer", "whole") and not packets[p]["trap"] and ds.questions[packets[p]["question"]]["type"] == "yes_no"]
         for kind in ("answer", "whole"):
-            mine = [(p, x) for p, x in got.items() if x[0] == kind and not packets[p]["trap"] and ds.questions[packets[p]["question"]]["type"] == "yes_no"]
-            yes = [x[2] == "right" for p, x in mine if str(packets[p]["value"]).lower() == "yes"]
+            mine = [(p, x) for p, x in both if x[0] == kind]
+            said_yes = lambda rows: [x[2] == "right" for p, x in rows if str(packets[p]["value"]).lower() == "yes"]
+            yes = said_yes(mine) if len(said_yes(mine)) >= 5 else said_yes(both)
             if len(yes) < 5 or sum(yes) < 0.6 * len(yes):
                 for p, x in mine:
+                    got[p] = (*x[:2], None, "")
+        # Nor does "not shown" say much from somebody who can't find what is there.
+        mine = [(p, x) for p, x in got.items() if x[0] == "whole" and not packets[p]["trap"]]
+        there = [x[2] == "right" for p, x in mine if packets[p]["value"] != "cant_tell"]
+        if len(there) < 5 or sum(there) < 0.6 * len(there):
+            for p, x in mine:
+                if packets[p]["value"] == "cant_tell":
                     got[p] = (*x[:2], None, "")
         # Nor should a count of 0 for everything, or "no" to every clip, raise doubts about each question.
         for kind, form in (("whole", "count"), ("answer", "count"), ("spot", None)):
@@ -720,6 +723,8 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_ou
                 c = Counter(x[2] for x in got.values() if x[:2] == (kind, sense))
                 if not c:
                     continue
+                if k0.get("traps_reused"):
+                    c |= Counter({x: sum(y[2] == x for y in got.values()) for x in ("trap ok", "trap missed", "trap left out")})
                 traps = c["trap ok"] + c["trap missed"]
                 ok = traps >= ENOUGH and c["trap ok"] >= GATE * traps and test["hear" if sense.startswith("heard") else "see"]
                 groups[sense] = {"traps": traps, "traps_right": c["trap ok"], **({"traps_left_out": c["trap left out"]} if c["trap left out"] else {}), "counted": ok}
@@ -730,7 +735,7 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_ou
             verifier = run = None
             if not dry_run:
                 verifier = history.add_verifier("model", model, "footage", METHOD[kind][0], k0["plan"], limits=METHOD[kind][1], agent=agent, agree=AGREE)
-                run = history.add_run({"verifier": verifier, "model_said_it_was": said.get("model"), "self_test": {"replied": said, **test}, "results": groups, "seed": k0["seed"], "code": k0["code"],
+                run = history.add_run({"verifier": verifier, "model_said_it_was": said.get("model"), "self_test": {"replied": said, **test}, "results": groups, **({"traps_reused": k0["traps_reused"]} if k0.get("traps_reused") else {}), "seed": k0["seed"], "code": k0["code"],
                                        "checks": [{"packet": p, **{x: packets[p][x] for x in ("question", "version", "trap", "cuts", "target") if x in packets[p]}, "reply": rows[p], "result": got[p][2] or "undecided", **({"left_out": out[folder.name, p]} if (folder.name, p) in out else {})} for p in sorted(mine)]})
             for p, (_, sense, res, note) in sorted(mine.items()):
                 i, r = packets[p]["question"], rows[p]

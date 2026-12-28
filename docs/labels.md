@@ -77,7 +77,8 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - A question passes when two runs find it right and nobody has an open issue with it. A disagreement raises an issue.
 - Everything a model was shown and said is kept in `data/runs`, whether or not the run counted.
 - The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, and it doesn't yet cover counts, orders, lists, "no" or "can't tell".
-- The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md).
+- The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md). [checking.md](checking.md) has both in one, for a folder whose clips are made only when the checker asks for them (`merqa/ondemand.py`).
+- Such a folder can use traps from an earlier check again: ones that both of its runs got right. They're judged as one group. They show up a run that guesses or doesn't look, but don't measure skill, and the run's record says so.
 
 **In a blind check or a repair, a later part of a multi-part question comes with the earlier parts and their right answers**, since it means nothing without them. No two parts of one sequence are in the same batch of a blind check, because a later part gives away the earlier answers. A repair can't change the answer of a part with `in_words`, as both have to change together. One-sided checks and `merqa review` leave multi-part questions out.
 

@@ -10,12 +10,12 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import fixes, sequence
+from . import fixes, ondemand, picture, sequence
 from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
-from .verify import WHERE, clock, cut, cut_for, find, held_back, link, made_before, match, self_passed, self_test, whole
+from .verify import LETTERS, WHERE, clock, cut, cut_for, find, held_back, link, made_before, match, self_passed, self_test, whole
 
 AROUND, TOTAL = 20, 900
 IN_CLIP = "from the start of the recording"  # what the model is told, as its own clips start later
@@ -35,13 +35,13 @@ def to_look_at(ds, history, i, issues, have=None):
             for c in read_json(f)["checks"]:
                 if c.get("question") == i and not c.get("trap") and c.get("cuts"):
                     said = c["reply"].get("clips") or {}
-                    cuts += [tuple(t) for n, t in enumerate(c["cuts"]) if n == c.get("target", n) or said.get(f"{c['packet']}-{'abcdef'[n]}") == "yes"]
+                    cuts += [tuple(t) for n, t in enumerate(c["cuts"]) if n == c.get("target", n) or said.get(f"{c['packet']}-{LETTERS[n]}") == "yes"]
     if not cuts:
         cuts = cut_for(ds, q, {**a, "evidence": "all"} if q["type"] != "find_one" else a, random.Random(i), TOTAL)
     if not cuts:
         return None
     same = sorted({(c, *m[:2]) for c, s, e in cuts if (m := match(have or {}, c, s, e))})
-    if q["type"] != "find_one" and same and all(match(have, *x) for x in cuts) and len(same) <= 6 and sum(e - s for _, s, e in same) <= TOTAL:
+    if q["type"] != "find_one" and same and all(match(have, *x) for x in cuts) and len(same) <= len(LETTERS) and sum(e - s for _, s, e in same) <= TOTAL:
         apart = all(c != d or e <= s2 for (c, _, e), (d, s2, _) in zip(same, same[1:]))
         if apart and all(any(v["clip"] == c and s - 0.1 <= v["start"] and v["end"] <= e + 0.1 for c, s, e in same) for ev in a["events"] for v in ev[:1]):
             return same
@@ -61,7 +61,7 @@ def to_look_at(ds, history, i, issues, have=None):
             else:
                 join.append([s, e])
         out += [(c, s, e) for s, e in join]
-    return out if len(out) <= 6 and sum(e - s for _, s, e in out) <= TOTAL else None
+    return out if len(out) <= len(LETTERS) and sum(e - s for _, s, e in out) <= TOTAL else None
 
 
 def shown(v, cuts):
@@ -69,27 +69,36 @@ def shown(v, cuts):
     return next((n for n, (c, s, e) in enumerate(cuts) if v["clip"] == c and v["start"] < e and v["end"] > s), None)
 
 
-def packet(ds, i, p, issues, names, cuts, marked):
+def checks(history, i):
+    """How the blind checks of this version went, so that one complaint can be weighed against a check that found nothing wrong."""
+    rows = [r for r in history.standing(i) if r.get("run") and r["saw"] == "footage" and not r.get("part")]
+    count = lambda *v: sum(r["verdict"] in v for r in rows)
+    return rows and {"gave_this_answer": count("right"), "gave_another": count("differs"), "couldnt_say": count("undecided")}
+
+
+def packet(ds, i, p, issues, names, cuts, marked, checked=None):
     """What the model is told about one question."""
     q, a, notes = ds.questions[i], ds.answers[i], [x["note"] for x in issues]
     said, about = " ".join([q["question"], *(q.get("options") or {}).values(), *notes]), []
     for n, (c, s, e) in zip(names, cuts):
         x = ds.clips[c]
         about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {})})
-    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes, **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
+    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes, **({"checks": checked} if checked else {}), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
             "clips": names, "about": about, **({"all_footage": True} if sorted(cuts) == sorted(map(tuple, ds.scope(q))) else {}), "marked": marked}
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, only=(), jobs=4, ids=None, earlier=()):
-    """ids: only these questions. earlier: (folder, key) of blind checks whose clips can be linked rather than cut again."""
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, only=(), jobs=4, ids=None, earlier=(), clips=True):
+    """ids: only these questions, whichever copies they are. earlier: (folder, key) of blind checks whose clips can be linked rather than cut again.
+    clips=False makes none, for ondemand.py. Each stretch then starts where a copied clip would."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
         raise SystemExit("--key must be outside the model's folder")
     if out.exists() and any(out.iterdir()) or key.exists():
         raise SystemExit("--out and --key must be new")
-    one_each(ds)
+    if ids is None:
+        one_each(ds)
     have = made_before(earlier)
-    skipped, keys, work, batches = Counter(), {}, [], defaultdict(list)
+    skipped, keys, work, pictures, batches = Counter(), {}, [], [], defaultdict(list)
     for i, q in ds.questions.items():
         a, issues = ds.answers[i], [x for x in history.issues(i) if not x.get("outcome")]
         if not issues or ids is not None and i not in ids or only and a["provenance"]["source"] not in only:
@@ -100,32 +109,38 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=10, o
         if a["provenance"].get("nest") or a["provenance"].get("from"):
             skipped["copied from another question, so fix that one"] += 1
             continue
-        if q.get("picture"):
-            skipped["comes with a picture, which this doesn't show"] += 1
-            continue
         cuts = to_look_at(ds, history, i, issues, have)
-        if not cuts or any(not find(ds.clips[c], media, originals) for c, _, _ in cuts):
+        if not cuts or any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({ds.picture(q)["clip"]} if ds.picture(q) else set())):
             skipped["too long, or footage not here"] += 1
             continue
         if limit and len(keys) >= limit:
             skipped["over the limit"] += 1
             continue
         p, b = digest([i, history.version(i), [x["issue"] for x in issues], "repair"])[:10], f"batch-{len(keys) // per_batch + 1:03}"
-        names = [f"{p}-{l}" for l in "abcdef"[:len(cuts)]]
+        names = [f"{p}-{l}" for l in LETTERS[:len(cuts)]]
         old = [match(have, *x) for x in cuts]
         cuts = [(c, m[0], m[1]) if m else (c, s, e) for m, (c, s, e) in zip(old, cuts)]  # what the file really covers
+        if not clips:
+            cuts = [ondemand.align(ds, find(ds.clips[c], media, originals), c, s, e, ds.scope(q)) for c, s, e in cuts]
         marked = [{"event": n, "clip": names[k], "start": round(max(0, v["start"] - cuts[k][1]), 1), "end": round(min(v["end"], cuts[k][2]) - cuts[k][1], 1)} for n, ev in enumerate(a["events"], 1) for v in ev if (k := shown(v, cuts)) is not None]
         work += [(find(ds.clips[c], media, originals), s, e - s, out / b / n, m and m[2]) for n, m, (c, s, e) in zip(names, old, cuts)]
-        batches[b].append(packet(ds, i, p, issues, names, cuts, marked))
+        if q.get("picture"):
+            pictures.append((ds.picture(q), "hidden" in q["picture"], out / b / f"{p}-picture.jpg"))
+        batches[b].append(packet(ds, i, p, issues, names, cuts, marked, checks(history, i)))
         keys[p] = {"question": i, "version": history.version(i), "issues": [x["issue"] for x in issues], "cuts": cuts}
     for b, ps in batches.items():
         (out / b).mkdir(parents=True)
         write_json(out / b / "packets.json", ps)
+    if not clips:
+        work = []
     with ThreadPoolExecutor(jobs) as pool:
         def fetch(w):
             link(w[4], w[3]) if w[4] else cut(*w[:4])
         list(pool.map(fetch, work))
         bad = [f"{w[3].name}: {why}" for w, why in zip(work, pool.map(lambda w: whole(w[3], w[0], w[2]), work)) if why]
+    for x, close, to in pictures:
+        pic, _, start, *_ = find(ds.clips[x["clip"]], media, originals)
+        picture.cut(pic, start + x["time"], x, to, close)
     if bad:
         raise SystemExit(f"bad clips: {'; '.join(bad[:5])}")
     (out / "replies").mkdir(parents=True, exist_ok=True)
@@ -150,7 +165,7 @@ def changed(q, a, k, change):
     if "answer" in change and q["type"] not in ("count", "find_one", "find_all"):
         answer["value"] = change["answer"]
     if "moments" in change:
-        letters = {f"{k['packet']}-{l}": n for n, l in enumerate("abcdef")}
+        letters = {f"{k['packet']}-{l}": n for n, l in enumerate(LETTERS)}
         new = defaultdict(list)
         for n, m in enumerate(change["moments"]):
             c, s, e = k["cuts"][letters[m["clip"]]]

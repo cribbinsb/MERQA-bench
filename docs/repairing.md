@@ -56,6 +56,8 @@ A packet in `batch-001/packets.json` has:
 
 - `question`, `rule`, `type`, `options` and `answer`, as they are now. `type` is `choice`, `yes_no`, `count`, `read_text`, or one that starts with `find`, where the answer is the moments themselves, so `answer` is `null`.
 - `problems`: what was reported.
+- `checks`: how many checkers who weren't shown the answer watched the footage and `gave_this_answer`, how many `gave_another`, and how many `couldnt_say`. A checker can give this answer and still report a problem with the wording. It isn't there if nobody has checked.
+- `picture`: only there if the question comes with one, and part of the question. Look at it first. It can't be changed.
 - `clips`: footage around the marked moments, and around any others that were reported.
 - `about`: for each clip, its camera, where it `starts_at` in its recording, and how many `seconds` it lasts.
 - `marked`: the moments now recorded as right, in seconds from the start of each clip. Moments with the same `event` number are one event, seen more than once or by several cameras. It's empty if none were recorded, which isn't a fault.
@@ -74,7 +76,7 @@ Whoever answers the question gets all the footage it covers, and is told which c
 
 Choose one `outcome`:
 
-- `fine`: the question and answer are right as they are. Use it if the report is wrong, or if it's a quibble: a sensible person who watched the footage would still know what's asked and choose this answer over every other option.
+- `fine`: the question and answer are right as they are. Use it if the report is wrong, or if it's a quibble: a sensible person who watched the footage would still know what's asked and choose this answer over every other option. **This is as useful as a repair, and many questions here deserve it.** Every change makes a new question that has to be checked all over again, so don't reword one just because it could be tidier.
 - `fix`: a change puts it right. Put only what changes in `change`.
 - `drop`: it can't be saved, because what it asks about isn't there, or it's a matter of opinion.
 - `unclear`: the clips don't show enough to decide, such as when the question covers more of the recording than you have. **Use this rather than guess.**
@@ -93,6 +95,7 @@ Work in this order. Watch the clips and answer the question yourself. Compare th
 | `rule` | Settle a case it leaves open. Give the whole new rule, and keep the sentence about "can't tell". |
 | `options` | Replace a second right option with a wrong one, or fix the wording. Give all of them, with the same letters. |
 
+- **Change as little as you can.** Leave alone every word that isn't at fault.
 - **Correct the answer or the moments first.** Reword only if the question itself is at fault. A plain spelling mistake is worth correcting.
 - Leave out `moments` unless they're wrong. If `marked` is empty, always leave them out.
 - One activity with a short pause is one event, unless the rule says otherwise. Merge its moments.

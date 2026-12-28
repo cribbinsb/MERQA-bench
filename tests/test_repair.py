@@ -94,3 +94,23 @@ def test_the_form_checker_refuses_what_could_not_be_applied(tmp_path, kind, chan
     (tmp_path / "check_replies.py").write_text((verify.WHERE / "verify_replies.py").read_text())
     got = subprocess.run([sys.executable, str(tmp_path / "check_replies.py"), str(tmp_path / "replies/run1")], capture_output=True, text=True)
     assert (got.returncode == 0) == ok and "Traceback" not in got.stderr, got.stdout + got.stderr
+
+
+def test_a_repair_says_how_the_blind_checks_went(made):
+    tmp, ds, h = made
+    verify.grade(ds, h, tmp / "key.json", [reply(tmp, "run1", spoil="t-4"), reply(tmp, "run2")], ["one", "two"], "agent 1")
+    repair.prepare(ds, h, tmp / "fix", tmp / "fix.json", tmp / "media", None, ids={"t-4"})
+    p = read_json(tmp / "fix/batch-001/packets.json")[0]
+    assert p["checks"] == {"gave_this_answer": 2, "gave_another": 0, "couldnt_say": 0} and len(p["problems"]) == 1
+
+
+def test_a_run_needs_only_its_own_batches(tmp_path):
+    for n in (1, 2):
+        write_json(tmp_path / f"batch-00{n}/packets.json", [{"packet": f"p{n}", "kind": "spot", "clips": [f"p{n}-a"]}])
+    (tmp_path / "todo.txt").write_text("batch-001 run1\nbatch-001 run2\nbatch-002 run1\n")
+    (tmp_path / "check_replies.py").write_text((verify.WHERE / "verify_replies.py").read_text())
+    for run in ("run1", "run2"):
+        write_json(tmp_path / f"replies/{run}/self-test.json", SAID)
+        write_json(tmp_path / f"replies/{run}/batch-001.json", [{"packet": "p1", "clips": {"p1-a": "yes"}, "seen": "a man walks past the gate"}])
+    said = {run: subprocess.run([sys.executable, tmp_path / "check_replies.py", tmp_path / "replies" / run], capture_output=True, text=True).stdout for run in ("run1", "run2")}
+    assert "This run is finished" in said["run2"] and "Next: batch-002" in said["run1"]
