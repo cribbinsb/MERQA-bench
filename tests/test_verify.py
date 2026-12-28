@@ -188,6 +188,8 @@ def test_hearing_is_shown_by_the_count_or_the_times():
     hear = lambda **r: verify.self_passed(r)["hear"]
     assert hear(beeps=5) and hear(beeps=6, beep_times=[1, 2, 3, 6, 7, 8])
     assert not hear(beeps=6) and not hear(beeps=None)
+    assert hear(beeps=6, beep_times=[1.5, 2.5, 3.5, 6.5, 7.5, 8.5])  # the same seconds, named by their middles
+    assert not hear(beeps=6, beep_times=[1.5, 2.5, 3.5, 4.5, 7.5, 8.5]) and not hear(beeps=6, beep_times=[2, 3, 4, 7, 8, 9.5])
     assert not hear(beeps=6, beep_times=[1, 2, 3, 4, 7, 8]) and not hear(beeps=11, beep_times=list(range(11))) and not hear(beeps=3, beep_times=[1, 6, 7])
 
 

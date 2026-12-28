@@ -1,0 +1,1761 @@
+{
+ "verifier": "gemini-helium-medium-ef005a27",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 6,
+   "beep_times": [
+    1.5,
+    2.5,
+    3.5,
+    6.5,
+    7.5,
+    8.5
+   ],
+   "square_turns_round_at": 3.9,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  },
+  "seen": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check3",
+ "code": "c2efffe58911",
+ "checks": [
+  {
+   "packet": "0aa75a848f",
+   "question": "roundabout-next-731-cam3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     463,
+     563.13
+    ],
+    [
+     "roundabout-cam2",
+     463,
+     563.13
+    ],
+    [
+     "roundabout-cam3",
+     463,
+     563.13
+    ],
+    [
+     "roundabout-cam4",
+     463,
+     563.13
+    ]
+   ],
+   "reply": {
+    "packet": "0aa75a848f",
+    "answer": "A",
+    "seen": "In camera 3 (c) the red dump truck (lorry) drives past the roundabout from left to right between 8 and 18 s, shortly after a blue dump truck and followed by a white box van with a green logo. In camera 1 (a) the same sequence passes from bottom left to top right: blue dump truck at 64-70 s, red dump truck at 80-90 s, white box van with green logo at 88-94 s. Cameras 2 (b) and 4 (d) do not show the red lorry.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "11625f72ac",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "11625f72ac",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 0:12 an officer takes a witness's details and receives a phone in a red case. At 0:13-0:20 the footage cuts to an officer asking travellers which direction someone went, and at 0:21-0:23 enters an airport shop asking about items knocked over. No handcuffed man is shown or heard in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "1374885440",
+   "question": "meva-order-person_opens_facility_door-vehicle_reverses-site-hospital-2018-03-05",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-25-00-17-30-00-school-G638",
+     69.3,
+     111.9
+    ]
+   ],
+   "reply": {
+    "packet": "1374885440",
+    "answer": "not_shown",
+    "seen": "From 24 to 27 s a person in a blue top and white trousers opens a building door and walks out across the courtyard. No vehicle reverses during the judged portion (4.3 to 46.9 s), so the order of the two events cannot be determined from this clip alone.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "141a39eb51",
+   "question": "police-seq-air-l10-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "141a39eb51",
+    "answer": "A",
+    "seen": "From 13-20 s in clip a, the blonde woman in a grey 'California Football' hoodie points down the concourse to the camera's right and says 'this way'. At 20 s the camera pans to the overhead sign reading 'C2' and 'C3 to C27' (and behind her at 13 s a gate sign reads 'Gate C-2').",
+    "question_problem": "She does not say the concourse letter aloud; she points down the hallway and says 'this way', where the sign reads C2 and C3 to C27. Better wording: 'Which concourse does she point out that the suspect went down?'"
+   },
+   "result": "right"
+  },
+  {
+   "packet": "14680c422f",
+   "question": "chicago-seq-s12-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     20.3,
+     38.8
+    ]
+   ],
+   "reply": {
+    "packet": "14680c422f",
+    "answer": "A",
+    "seen": "At 12-13 s the officer leans in at the open rear door of the white police SUV and asks the man if he has any medical conditions. At 14-15 s the man clearly replies, 'No, I don't.'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "17ccdafe58",
+   "question": "chad-seq-s091-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     59.0,
+     108.0
+    ],
+    [
+     "chad-s5-2",
+     62.0,
+     83.0
+    ]
+   ],
+   "reply": {
+    "packet": "17ccdafe58",
+    "answer": "D",
+    "seen": "a: 0-8 s a long-haired person in a grey top gets into the grey SUV parked beside the man lying on the grass kerb. At 8-16 s a man in a checked shirt walks up. From 16 to 24 s the grey SUV backs out of the parking space and drives away to the left. b: shows the same person getting in (0-6 s) and the grey SUV backing out (16-20 s).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1a7f71b541",
+   "question": "l2d-after-0-500-1076",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-500",
+     1071,
+     1138.2
+    ]
+   ],
+   "reply": {
+    "packet": "1a7f71b541",
+    "answer": "yes",
+    "seen": "a (1-68.2 s): the car stops at a red light in the left-turn lane around 4-6 s, pulls into the junction around 46-58 s, and turns left around 58-62 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1bb7256329",
+   "question": "roundabout-next-618-cam3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     323,
+     416.4
+    ],
+    [
+     "roundabout-cam2",
+     323,
+     416.4
+    ],
+    [
+     "roundabout-cam3",
+     323,
+     416.4
+    ],
+    [
+     "roundabout-cam4",
+     323,
+     416.4
+    ]
+   ],
+   "reply": {
+    "packet": "1bb7256329",
+    "answer": "B",
+    "seen": "All four clips start at 5:20.0. On camera 3 (c) from 12-18 s (5:32-5:38), a grey-cab dump truck with a black bed marked 'S&T' and four axles drives left to right. On camera 2 (b) from 76-82 s (6:36-6:42), the same grey-cab dump truck with black bed marked 'S&T' passes through. Camera 1 (a) shows a white-cab truck at 14-18 s (not the same lorry) and camera 4 (d) shows only red cement mixers and a white box truck.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1eb126537c",
+   "question": "l2d-after-0-340-573",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-340",
+     568,
+     603.8
+    ]
+   ],
+   "reply": {
+    "packet": "1eb126537c",
+    "answer": "yes",
+    "seen": "The filming car stops behind a black car at a red traffic light around 8 s. At 24 s the light turns green, and from 27 to 34 s the car makes a left turn (roughly a quarter circle) at the junction.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2022d9a00e",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "2022d9a00e",
+    "answer": "not_shown",
+    "seen": "In clip a (judge 4.6-25.6 s), the person turns a Nintendo Switch on and waits for it to boot, while the instructor says 'Now please turn on the Nintendo Switch' and later asks them to turn it off by holding the power button. No computer, memory stick, or graphics card is shown, and the quoted instruction is never spoken.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "25d56c9efd",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "25d56c9efd",
+    "answer": "not_shown",
+    "seen": "From 3.1 to 27.1 s the footage stays inside a house where an injured officer lies on the floor holding a tourniquet and another officer walks over to assist; no car park or police SUV pulling in is shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "269affcd9c",
+   "question": "wildtrack-seq-s04-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     8.5
+    ]
+   ],
+   "reply": {
+    "packet": "269affcd9c",
+    "answer": "A",
+    "seen": "From 0 to 3 s a woman in a dark jacket pushes a kick scooter across the bottom right corner wearing a red scarf.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2bfe8672b6",
+   "question": "chad-seq-s062-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-3",
+     0.0,
+     20.05
+    ]
+   ],
+   "reply": {
+    "packet": "2bfe8672b6",
+    "answer": "C",
+    "seen": "Throughout the 20 s clip, a dark SUV is parked right beside the gold/tan minivan in front of the patio.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2fd942e7c4",
+   "question": "chad-seq-s120-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-1",
+     12.0,
+     32.0
+    ],
+    [
+     "chad-s3-4",
+     5.0,
+     28.0
+    ]
+   ],
+   "reply": {
+    "packet": "2fd942e7c4",
+    "answer": "C",
+    "seen": "a: at 0:10-0:18 the man in a white shirt lying in the car park is lifted to his feet by a long-haired man in a grey T-shirt. b: same event from camera 4 showing the man in the white shirt lifted to his feet by two men (one in a grey T-shirt and one in a black T-shirt and shorts). Neither clip shows the other two men.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "31f93adbf2",
+   "question": "wildtrack-seq-s18-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     50.0,
+     74.0
+    ]
+   ],
+   "reply": {
+    "packet": "31f93adbf2",
+    "answer": "A",
+    "seen": "From 8 to 22 s, the man in the brown jacket stands near the steps on the left with his black holdall on the ground, adjusts his collar/hood, and picks the bag up at 19 s. The man beside him carrying a white shoulder bag wears a blue jacket.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "354ac6776c",
+   "question": "chad-seq-s091-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     92.0,
+     110.08
+    ]
+   ],
+   "reply": {
+    "packet": "354ac6776c",
+    "answer": "B",
+    "seen": "From 8 to 10 s the man in a dark shirt and shorts gets back to his feet from the grass kerb, and from 11 to 17 s he walks forward into the empty parking space toward the camera beside the red SUV.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "38f6db6f5c",
+   "question": "chad-seq-s062-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-3",
+     0.0,
+     14.5
+    ]
+   ],
+   "reply": {
+    "packet": "38f6db6f5c",
+    "answer": "A",
+    "seen": "From 5 s to 11 s, as a cyclist rides past the gold minivan and dark SUV, a man with long dark hair, a grey T-shirt and blue jeans walks left to right across the front of the picture holding a phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "39e8cde5d2",
+   "question": "police-seq-air-s06-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     244.6,
+     286.8
+    ]
+   ],
+   "reply": {
+    "packet": "39e8cde5d2",
+    "answer": "D",
+    "seen": "At 18 s the shop worker in a light blue shirt says they have a picture. At 31 s the officer asks to see a picture of what she looks like, and at 32-33 s the worker zooms in on a photo of the suspect on her phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3a870ef0bf",
+   "question": "chad-seq-s063-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-2",
+     0.0,
+     15.0
+    ]
+   ],
+   "reply": {
+    "packet": "3a870ef0bf",
+    "answer": "A",
+    "seen": "a: from 0:00 to 0:15 the car parked immediately next to the dark red saloon on the left edge of the frame is silver.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3c113ece62",
+   "question": "l2d-after-0-780-987",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-780",
+     982,
+     1040.7
+    ]
+   ],
+   "reply": {
+    "packet": "3c113ece62",
+    "answer": "yes",
+    "seen": "The car stops at about 6 s to 7 s (16:26 to 16:27) behind a white car in a right-turn lane at a red light. When the light turns green around 44 s, it turns right roughly a quarter circle at the junction.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3d64cae169",
+   "question": "chad-seq-l33-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-1",
+     21.0,
+     37.5
+    ]
+   ],
+   "reply": {
+    "packet": "3d64cae169",
+    "answer": "D",
+    "seen": "a (0-16.5 s): the long-haired man helps the fallen man up (0-9 s), then immediately bends down at 9-11 s on the same spot and picks a small object up off the ground before walking off to the right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3e3aec4c61",
+   "question": "police-seq-air-l10-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     236.8,
+     258
+    ]
+   ],
+   "reply": {
+    "packet": "3e3aec4c61",
+    "answer": "California FOOTBALL",
+    "seen": "At 16-18 s a blonde woman in a grey hoodie points right and says she went that way; printed on the front of her hoodie is California in script above FOOTBALL in capital letters.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "46a7c2c206",
+   "question": "chad-seq-s053-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     0.0,
+     14.5
+    ]
+   ],
+   "reply": {
+    "packet": "46a7c2c206",
+    "answer": "C",
+    "seen": "From 4 to 13 s, while the woman in a light blue top chases the person in white past the parked dark blue SUV, another person walks out along the left pavement wearing a black T-shirt and blue denim shorts (bending down near the bottom left at 10 s).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "48eb373182",
+   "question": "l2d-after-0-200-894",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-200",
+     889,
+     931.1
+    ]
+   ],
+   "reply": {
+    "packet": "48eb373182",
+    "answer": "yes",
+    "seen": "a (4-46.1 s): the car stops at a red traffic light along tram tracks around 8-10 s, moves forward around 32 s, and turns right at the junction around 36-41 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4c254461af",
+   "question": "chad-seq-s093-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-1",
+     0.0,
+     30.0
+    ]
+   ],
+   "reply": {
+    "packet": "4c254461af",
+    "answer": "A",
+    "seen": "From 8 to 26 s the man in a white shirt lies on the car park ground directly beside a parked dark blue SUV.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4c46b20e45",
+   "question": "police-seq-bc1-s23-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-house",
+     467,
+     510
+    ]
+   ],
+   "reply": {
+    "packet": "4c46b20e45",
+    "answer": "C",
+    "seen": "Officers inspect the suspect's ankles while he lies face down on the driveway beside the grey SUV; at 18 to 20 s they find an electronic ankle monitor and confirm it aloud, and at 31 to 33 s they say he has two.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4d951cb82c",
+   "question": "toulouse-during-2-bike-brake-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c13",
+     48.88000011444092,
+     68.15000009536743
+    ],
+    [
+     "toulouse-2-c24",
+     48.88000011444092,
+     68.15000009536743
+    ],
+    [
+     "toulouse-2-c4",
+     48.88000011444092,
+     68.15000009536743
+    ],
+    [
+     "toulouse-2-c8",
+     48.88000011444092,
+     68.15000009536743
+    ]
+   ],
+   "reply": {
+    "packet": "4d951cb82c",
+    "answer": "B",
+    "seen": "a (C13): pedestrians walk left and a silver car drives past; no bicycle. b (C24): a white car pulls into a blue disabled space (4-12 s); from 13 to 17 s a cyclist rides a bicycle along the wet road from the bottom left towards the bottom corner. c (C4): a silver car pulls into a disabled space and backs out; no bicycle. d (C8): a silver MPV drives right across the frame; no bicycle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "50aa641b43",
+   "question": "chad-seq-s060-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-4",
+     0.0,
+     52.0
+    ]
+   ],
+   "reply": {
+    "packet": "50aa641b43",
+    "answer": "yes",
+    "seen": "While the man in the dark shirt lies on the pavement beside the patio in front of the parked blue SUV (around 6 to 48 s), several other people stand nearby on the patio under the pink umbrellas watching and talking, including a small group right next to him from 24 to 52 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "51d9c14bae",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "51d9c14bae",
+    "answer": "not_shown",
+    "seen": "From 0 to 44 s the person cuts open a brown paper bag of flour, pours it into a white bowl on a kitchen scale, pinches a small amount back into the bag, and folds the bag up. Neither cumin nor any of the listed options are added in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "58eb25cf64",
+   "question": "meva-seq-pp2-s23-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G639",
+     3.0,
+     43.0
+    ]
+   ],
+   "reply": {
+    "packet": "58eb25cf64",
+    "answer": "B",
+    "seen": "In clip a (starts at 0:00.1, judge 2.9-42.9 s), a person in a light grey tracksuit comes out of the building and walks down the steps from 13-28 s, walks across to the path beside the parked silver car on the right from 28-33 s, and stands beside the car from about 34 s to the end.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "628205fd11",
+   "question": "meva-seq-mts-u02-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     0.0,
+     69.0
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G506",
+     0.0,
+     69.0
+    ],
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     64.0
+    ]
+   ],
+   "reply": {
+    "packet": "628205fd11",
+    "answer": "B",
+    "seen": "a (G331, 0-69 s): camera inside the waiting room, no parked cars visible. b (G506, 0-69 s): outside camera facing station doors; silver SUV parked beside a black one is visible at upper right. c (G341, 0-64 s): outside camera showing whole station; the same silver SUV beside a black one is visible on the right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "66f9b374c5",
+   "question": "chad-seq-s155-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-3",
+     0.0,
+     14.5
+    ]
+   ],
+   "reply": {
+    "packet": "66f9b374c5",
+    "answer": "D",
+    "seen": "From 0:02 to 0:10 the cyclist enters from the top right and rides along the asphalt driving lane of the car park beside the patio bushes, staying off the raised pavement and exiting to the left at 0:10.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6902caf92a",
+   "question": "chad-seq-l51-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     34.0,
+     63.0
+    ]
+   ],
+   "reply": {
+    "packet": "6902caf92a",
+    "answer": "D",
+    "seen": "At 0:09 the person with long hair, a grey T-shirt and jeans walks in from the pavement by the shops at the bottom left, crosses the car park from 0:15 to 0:24, and opens the driver-side door of the grey SUV at 0:25-0:28.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6e2e49ca21",
+   "question": "meva-any-vehicle_picks_up_person-site-hospital-2018-03-15",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     239.97,
+     267.9
+    ]
+   ],
+   "reply": {
+    "packet": "6e2e49ca21",
+    "answer": "yes",
+    "seen": "a (5-32.9 s): a maroon sedan is already stopped with the driver opening the trunk at 5-6 s; a pedestrian with a rolling suitcase walks over (10-22 s), they load it into the trunk (22-28 s), and both get into the car (30-32 s). The clip does not show the car arriving or departing.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "6e95c60e57",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "6e95c60e57",
+    "answer": "not_shown",
+    "seen": "Checked all seven clips (each 0-17.8 s, starting at 0:04.0 so 0:14 is 10 s in each clip). No person in a pale T-shirt and grey shorts appears on any camera. Camera 5 (e) is empty at 10 s and only two men in dark/grey long-sleeve tops and jeans enter at 17 s, coming from camera 7 (g) through camera 6 (f). Cameras 1-3 (a-c) show people in long trousers/jeans and camera 4 (d) is empty.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "72678061d8",
+   "question": "chad-seq-s120-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     67.0,
+     106.0
+    ]
+   ],
+   "reply": {
+    "packet": "72678061d8",
+    "answer": "D",
+    "seen": "a (0-39 s): after the grey SUV drives away around 10-14 s, the man lying on the grass kerb at upper left is clearly wearing a black T-shirt and light blue shorts; he sits up around 34 s and stands at 36-38 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "73d5095c30",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "73d5095c30",
+    "answer": "not_shown",
+    "seen": "From 1.4 to 34.4 s dispatch radio discusses shell casings at 3656 Grand and a weapon recovered at 1156 Lawndale, but nobody asks Unit 1024 if it is going to a traffic accident and Unit 1024 does not answer.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "76db99b438",
+   "question": "meva-seq-mts-s24-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G506",
+     112.0,
+     132.0
+    ],
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     107.0,
+     127.0
+    ]
+   ],
+   "reply": {
+    "packet": "76db99b438",
+    "answer": "yes",
+    "seen": "Both clips align to the exact same wall-clock time (22:31:50Z at clip 0 s). In a (G506), two people exit the double doors at 5-8 s and join a third person at the corner by 12-14 s. In b (G341), the same two people walk towards the corner (6-14 s) and join the third person. From 14 to 21 s both cameras simultaneously show all three standing together at the corner.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "799c9cc753",
+   "question": "l2d-after-0-460-259",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-460",
+     254,
+     359.9
+    ]
+   ],
+   "reply": {
+    "packet": "799c9cc753",
+    "answer": "yes",
+    "seen": "The car stops at a red light from about 8 to 32 s (4:18 to 4:42 in the recording), then proceeds straight onto the dual carriageway, and its next turn at 94 to 102 s is a right exit ramp off the road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7b94254ff0",
+   "question": "chad-seq-s150-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     33,
+     73
+    ]
+   ],
+   "reply": {
+    "packet": "7b94254ff0",
+    "answer": "B",
+    "seen": "a: from 0:00 to 0:12 men help the man in the white shirt walk onto the sidewalk outside the shops, and at 0:10-0:14 he sits down on a chair outside the shops where he stays through 0:39.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7d645c84d1",
+   "question": "l2d-after-1-010-424",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-010",
+     419,
+     516.6
+    ]
+   ],
+   "reply": {
+    "packet": "7d645c84d1",
+    "answer": "yes",
+    "seen": "The clip starts at 6:59.0, so 7:04 is 0:05. From 0:04 to 0:24 the car stops behind a parked black van to let oncoming traffic pass, then pulls out and goes straight. It stops at a red light from 0:49 to 1:16, drives straight across the junction, and then makes a roughly quarter-circle turn to the right onto a side street at 1:29-1:32.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7e15b60c57",
+   "question": "police-seq-air-s15-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     817.5,
+     892
+    ]
+   ],
+   "reply": {
+    "packet": "7e15b60c57",
+    "answer": "C",
+    "seen": "Around 10-12 s an officer mentions getting the hobble from the front door. They pull the woman out onto the ground (15-35 s), put her back into the rear seat of the SUV, and at 62-67 s a black strap (hobble) is clearly secured around her legs/ankles before the rear door is closed.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "879d4218d4",
+   "question": "chad-seq-l20-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "879d4218d4",
+    "answer": "B",
+    "seen": "Both camera 1 (0 to 150 s) and camera 2 (0 to 180 s) show a silver Jeep parked with one empty space between it and a red SUV in the same row; no other vehicle is parked closer to the Jeep.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8b7daf5e0d",
+   "question": "wildtrack-seq-s05-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam2",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ],
+    [
+     "wildtrack-cam4",
+     0.0,
+     120.13
+    ]
+   ],
+   "reply": {
+    "packet": "8b7daf5e0d",
+    "answer": "D",
+    "seen": "Camera 1 (8b7daf5e0d-a) shows the man in a bright blue jumper carrying white papers walking across from right to left from 0 to 4 s. Camera 4 (8b7daf5e0d-d) shows him entering from the right at 3 s and exiting bottom-left at 6 to 7 s. He does not appear in cameras 2 or 3 during the first 15 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "92d72ab624",
+   "question": "chad-seq-s017-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "92d72ab624",
+    "answer": "C",
+    "seen": "Throughout the 3-minute clip, the parked silver Jeep on the left in the foreground clearly has its doors taken off.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "974a9ef750",
+   "question": "roundabout-next-697-cam2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     467,
+     545.07
+    ],
+    [
+     "roundabout-cam2",
+     467,
+     545.07
+    ],
+    [
+     "roundabout-cam3",
+     467,
+     545.07
+    ],
+    [
+     "roundabout-cam4",
+     467,
+     545.07
+    ]
+   ],
+   "reply": {
+    "packet": "974a9ef750",
+    "answer": "B",
+    "seen": "In camera 2 (b) at 10 to 18 s (around 7:57 in the recording), a bright red sedan drives around the roundabout and exits left. In camera 1 (a), only a dark red SUV passes at 0 to 2 s and a dark red pickup/minivan around 18 s. In camera 4 (d), an orange-red car passes at 2 to 6 s (before 12 s), a dark red SUV exits left at 39 to 43 s, and another dark red SUV passes at 72 to 75 s. In camera 3 (c), a bright red sedan enters from the right at 65 s, drives around the roundabout, and exits left around 72 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "978476a574",
+   "question": "chad-seq-s040-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-3",
+     0.0,
+     70.04
+    ]
+   ],
+   "reply": {
+    "packet": "978476a574",
+    "answer": "C",
+    "seen": "a: throughout 0:00 to 1:09 the white mail truck stays parked by the road at the back of the picture without moving.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "99d53d1ba2",
+   "question": "chicago-seq-s12-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     29.5,
+     49.0
+    ]
+   ],
+   "reply": {
+    "packet": "99d53d1ba2",
+    "answer": "B",
+    "seen": "At 4 to 6 s the officer asks the man in the back of the police SUV if he has any medical conditions and the man says no. At 13 to 15 s the officer shuts the rear car door and it slams closed.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9c5e38124c",
+   "question": "chicago-seq-s05-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     19.0
+    ]
+   ],
+   "reply": {
+    "packet": "9c5e38124c",
+    "answer": "D",
+    "seen": "From 0 to 12 s, the red sign on the left reads \"HAPPY LIQUOR FOOD\".",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a06f15c560",
+   "question": "l2d-after-0-050-811",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-050",
+     806,
+     891.8
+    ]
+   ],
+   "reply": {
+    "packet": "a06f15c560",
+    "answer": "yes",
+    "seen": "a (1-86.8 s): the car stops behind a silver car at a red light around 4-6 s, waits until about 66 s, then drives into the junction and turns left around 76-80 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a09194c3cd",
+   "question": "wildtrack-seq-s07-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam2",
+     4.4,
+     28.4
+    ]
+   ],
+   "reply": {
+    "packet": "a09194c3cd",
+    "answer": "C",
+    "seen": "From 12 to 18 s the man in bright purple trousers walks towards camera 2 holding a round black bag in his left hand (on the viewer's right side), while his right hand is raised towards his face/glasses.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a0a8560042",
+   "question": "police-seq-air-s16-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     938,
+     964.5
+    ]
+   ],
+   "reply": {
+    "packet": "a0a8560042",
+    "answer": "B",
+    "seen": "a (5.4-31.9 s): at about 15-22 s the narrator and on-screen text state she was charged with elder abuse, assaulting a first responder, resisting arrest, disorderly conduct, and vandalism.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a3167415d1",
+   "question": "chicago-seq-s20-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     24.299999999999997,
+     41.6
+    ]
+   ],
+   "reply": {
+    "packet": "a3167415d1",
+    "answer": "B",
+    "seen": "At 10 s the female officer points ahead down the alley, and at 13 to 14 s the officer wearing the camera says he went through so many open things.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a5ea0babf2",
+   "question": "meva-seq-mts-s14-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     133.0,
+     156.0
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G506",
+     141.0,
+     159.0
+    ]
+   ],
+   "reply": {
+    "packet": "a5ea0babf2",
+    "answer": "B",
+    "seen": "In a (G331), the man in a black top and khaki trousers leaves the ticket window at 13 s and walks toward the front-left of the room. In b (G506), at 10 to 12 s he walks outside through the double doors.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a669dd1213",
+   "question": "l2d-after-1-300-1016",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-300",
+     1011,
+     1055.3
+    ]
+   ],
+   "reply": {
+    "packet": "a669dd1213",
+    "answer": "yes",
+    "seen": "a (1-45.3 s): the car is stopped at red traffic lights until about 32 s, then drives into the junction and turns left around 36-40 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a86c72147e",
+   "question": "chad-seq-s150-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     0.0,
+     28.0
+    ]
+   ],
+   "reply": {
+    "packet": "a86c72147e",
+    "answer": "D",
+    "seen": "On camera 4 the man in the white shirt falls flat onto the tarmac in front of the dark blue SUV at about 4 s. He remains on the ground while others crouch beside him and gets back onto his feet at about 24 s (about 20 seconds on the ground).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b2bb6e7fab",
+   "question": "l2d-after-0-400-0",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-400",
+     0,
+     62.7
+    ]
+   ],
+   "reply": {
+    "packet": "b2bb6e7fab",
+    "answer": "yes",
+    "seen": "At 0:00 the car is stopped behind a black van at a red light. At 0:22 it drives straight when the light turns green, then enters the right-turn lane and makes a roughly quarter-circle turn to the right onto the A96 München Autobahn slip road at 0:52-0:56.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c2a5bcec09",
+   "question": "chad-seq-l51-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     47,
+     72
+    ],
+    [
+     "chad-s5-2",
+     49,
+     75
+    ]
+   ],
+   "reply": {
+    "packet": "c2a5bcec09",
+    "answer": "B",
+    "seen": "a: from 0:08 to 0:18 the long-haired person in a grey T-shirt and jeans walks up to the parked grey SUV, opens the driver's door and gets in. b: same action clearly seen from camera 2.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c2bbd9c2a3",
+   "question": "chad-seq-u30-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     48.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "c2bbd9c2a3",
+    "answer": "D",
+    "seen": "From 0 to 11 s two people hit a ball back and forth with yellow paddles in the car park. As the dark SUV drives past from left to right between them and the camera (13-16 s), both players lower their paddles, stop playing, and stand clear of the car.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c80cf94926",
+   "question": "police-seq-air-s06-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     244.6,
+     286.8
+    ]
+   ],
+   "reply": {
+    "packet": "c80cf94926",
+    "answer": "air essentials",
+    "seen": "At 13 s and clearly again at 36 s, the sign above the green and white airport shop reads \"air essentials\" in lowercase (with \"air\" outlined and \"essentials\" solid white). At 38 s the officer also says Air Essentials over the radio.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cbeb36f277",
+   "question": "chicago-seq-s01-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     19.0
+    ],
+    [
+     "chicago-211",
+     36.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "cbeb36f277",
+    "answer": "A",
+    "seen": "Both clips clearly show the number 24 painted on the red and white ambulance with flashing lights.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cd70bf6907",
+   "question": "chicago-seq-s11-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     12.0
+    ]
+   ],
+   "reply": {
+    "packet": "cd70bf6907",
+    "answer": "A",
+    "seen": "a: from 0:04 to 0:07 the officer says he had to go through that last year when someone bit him in the arm.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ceeff46989",
+   "question": "wildtrack-seq-s19-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam2",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ],
+    [
+     "wildtrack-cam4",
+     0.0,
+     120.13
+    ]
+   ],
+   "reply": {
+    "packet": "ceeff46989",
+    "answer": "D",
+    "seen": "All four clips start at 0:00.0. On camera 4 (d), the grey-haired man in a dark jacket, white shirt, and dark rucksack walks left to right close along the bottom of the picture at 78-79 s (1:18-1:19). He next appears on camera 1 (a), walking left to right along the bottom of the frame at 79-81 s (1:19-1:21). He passes camera 4, then camera 1.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d1a8974477",
+   "question": "chad-seq-l33-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     24.0,
+     49.0
+    ]
+   ],
+   "reply": {
+    "packet": "d1a8974477",
+    "answer": "C",
+    "seen": "At 0:00 the long-haired man bends to pick something up off the ground beside the man in the white shirt. From 0:01 to 0:08 both walk across the car park toward the left side and step onto the pavement by the shops near the patio tables, staying there talking with bystanders until 0:24.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d2ce23004b",
+   "question": "wildtrack-seq-s18-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     52.5,
+     70.0
+    ]
+   ],
+   "reply": {
+    "packet": "d2ce23004b",
+    "answer": "D",
+    "seen": "Standing beside the steps with his black holdall on the ground, the man in the brown jacket raises both hands to straighten his collar and hood from 10 to 13 s, then bends down to pick up the bag at 16 to 17 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d985b4c6ab",
+   "question": "chicago-seq-s10-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     40.9,
+     58.6
+    ]
+   ],
+   "reply": {
+    "packet": "d985b4c6ab",
+    "answer": "D",
+    "seen": "At 13 to 15 s, the officer asks over the radio if they can get the helicopter up and mentions \"I know it's raining.\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "dbf341ff0c",
+   "question": "chad-seq-s017-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ],
+    [
+     "chad-s1-3",
+     0.0,
+     145.08
+    ],
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "dbf341ff0c",
+    "answer": "B",
+    "seen": "b (Camera 2, video+audio 0-30 s): the silver Jeep Rubicon with its doors removed is parked directly in the left foreground just across the narrow grass strip from the camera, with 'RUBICON' legible on the hood and the open doorways clearly visible, right next to the red car. c (Camera 3, video+audio 0-30 s): looks diagonally along the lot toward the pink-umbrella patio, with the red car on the right and only the rear corner of the dark-hardtop Jeep visible past the red car at the far right edge, several spaces away. a (Camera 1, stills only; video omitted): high view from the curved planter/lamppost side with the dark blue Volvo SUV in the bottom-right, looking across the driveway with the Jeep far away in the top-left corner beside the red car. d (Camera 4, stills only; video omitted): looks down the sidewalk past the dark blue sedan and Volvo SUV toward the patio, with the Jeep far across the lot at the top-right edge.",
+    "question_problem": null
+   },
+   "result": "undecided",
+   "left_out": "The video wouldn't open, so the reply went by stills."
+  },
+  {
+   "packet": "e24338a55e",
+   "question": "notsofar-said-balance-mtg-32069",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "notsofar-mtg-32102",
+     260.09,
+     275.34
+    ]
+   ],
+   "reply": {
+    "packet": "e24338a55e",
+    "answer": "not_shown",
+    "seen": "In the 15.2 s audio clip (from 3:26.8 in meeting 32069), speakers joke about graphic design, dragon breath, and dragon burgers; nobody says the word 'balance' in this clip, and since this is only a short excerpt of the meeting, it cannot settle whether anyone says it elsewhere.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e7c4a5abdf",
+   "question": "chad-seq-s091-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     92.0,
+     110.08
+    ]
+   ],
+   "reply": {
+    "packet": "e7c4a5abdf",
+    "answer": "yes",
+    "seen": "From 0:00 to 0:06 the man in a dark shirt and light shorts is lying on the grass kerb behind the parking spaces as the man in the checked shirt walks away. At 0:07-0:10 he sits up and pushes himself up, and from 0:11 to 0:17 he stands on his feet and walks into the car park.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e920ded097",
+   "question": "chicago-s067",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-252",
+     0.0,
+     28
+    ]
+   ],
+   "reply": {
+    "packet": "e920ded097",
+    "answer": "not_shown",
+    "seen": "From 0 to 28 s the audio is radio traffic about clearing a person with a backpack walking southbound from Austin; there is no question or answer about a police helicopter anywhere in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "ea64bcf2a2",
+   "question": "meva-seq-mcc-s08-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G638",
+     56.0,
+     83.0
+    ]
+   ],
+   "reply": {
+    "packet": "ea64bcf2a2",
+    "answer": "B",
+    "seen": "At 0:11-0:12 the man in dark clothes and a dark cap comes out through the doors behind the pillars on the left, walks diagonally across the courtyard to the right past a person bouncing a ball around 0:17, and exits off to the right behind the pillars at 0:21.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ee8a99e8b1",
+   "question": "police-seq-air-s02-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     21,
+     62.5
+    ]
+   ],
+   "reply": {
+    "packet": "ee8a99e8b1",
+    "answer": "A",
+    "seen": "a (3-44.5 s): at about 18-21 s the man in the dark grey polo shirt walking with the officer says the younger woman hit the elderly woman in the face with a phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f3a4c38526",
+   "question": "chicago-seq-s07-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     27.5,
+     46.0
+    ]
+   ],
+   "reply": {
+    "packet": "f3a4c38526",
+    "answer": "C",
+    "seen": "At 13 s in the sunny alley, the officer wearing the camera says to the female officer ahead of him, \"Damn Chris, I'm sorry, I tried to get this...\"",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f41ca1799a",
+   "question": "roundabout-next-603-cam3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     138,
+     234.2
+    ],
+    [
+     "roundabout-cam2",
+     138,
+     234.2
+    ],
+    [
+     "roundabout-cam3",
+     138,
+     234.2
+    ],
+    [
+     "roundabout-cam4",
+     138,
+     234.2
+    ]
+   ],
+   "reply": {
+    "packet": "f41ca1799a",
+    "answer": "B",
+    "seen": "On camera 3 (c), a blacked-out crew-cab pickup with black wheels and a flat black tonneau cover enters around 12 s and exits right around 23 s, about 10 s after a white minivan with a side logo (10 to 13 s). On camera 2 (b), that same white minivan passes at 72 to 73 s, immediately followed by the same black pickup with black wheels and flat black tonneau cover at 74 to 85 s. Camera 1 (a) shows a different black RAM pickup with silver wheels and an open bed at 72 to 79 s (previously on camera 2 at 27 to 31 s). Camera 4 (d) does not show the pickup.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f4c45d8ca9",
+   "question": "chad-seq-l20-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "f4c45d8ca9",
+    "answer": "RUBICON",
+    "seen": "Throughout the clip (checked at 0 to 5 s in high detail), the silver Jeep parked on the left with its doors removed has the word RUBICON printed in capital letters along the side of its bonnet.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ff73bc9ce7",
+   "question": "chad-seq-s053-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     0.0,
+     11.5
+    ],
+    [
+     "chad-s5-2",
+     0.0,
+     14.5
+    ]
+   ],
+   "reply": {
+    "packet": "ff73bc9ce7",
+    "answer": "A",
+    "seen": "In camera 1 at 3 to 6 s, a man in a white shirt runs past the parked dark blue SUV from left to right, closely chased by a woman in a light blue top and dark shorts (also visible in camera 2 at 7 to 8 s).",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-28"
+}

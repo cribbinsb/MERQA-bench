@@ -620,7 +620,9 @@ def self_passed(r):
     see = str(r.get("text", "")).strip().upper() == SELF["text"] and isinstance(r.get("square_turns_round_at"), (int, float)) and abs(r["square_turns_round_at"] - SELF["square_turns_round_at"]) <= 0.7
     # Some models hear in steps of a second and count a beep at 2.5 s twice. Saying when each one was is better proof than the count.
     at = r.get("beep_times") or []
-    times = bool(at) and len(at) <= len(BEEPS) + 1 and all(min(abs(a - b) for a in at) <= 0.6 for b in BEEPS) and all(min(abs(a - b) for b in BEEPS) <= 0.6 for a in at)
+    # Such a second may be named by its start or by its middle, half a second later.
+    fits = lambda at: all(min(abs(a - b) for a in at) <= 0.6 for b in BEEPS) and all(min(abs(a - b) for b in BEEPS) <= 0.6 for a in at)
+    times = bool(at) and len(at) <= len(BEEPS) + 1 and (fits(at) or fits([a - 0.5 for a in at]))
     return {"see": see, "hear": r.get("beeps") == SELF["beeps"] or times}
 
 

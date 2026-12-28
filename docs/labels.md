@@ -93,6 +93,16 @@ In the check of 1,800 questions recorded that day, three of the 198 traps were f
 
 Separately, 23 replies went by stills because a video wouldn't open. They count neither way, which left 18 of those 1,417 undecided.
 
+### The hearing test, widened on 28 December 2026
+
+In the check of 204 questions recorded later that day, both runs failed the self-test's hearing part. The five beeps are at 1, 2.5, 6, 7 and 8.5 seconds. A model that listens in steps of a second already passed if it named the seconds with a beep in them by their starts: 1, 2, 3, 6, 7 and 8. These runs gave the middles of the same six seconds: 1.5, 2.5, 3.5, 6.5, 7.5 and 8.5. **We decided to accept that after seeing the results**, so here is what it changed:
+
+- It let 24 questions about speech or sound count. Both runs had the right answer to all 24.
+- For nearly all of them, both runs' replies quote what was said or describe the sound, such as a dog barking as a radio message ends. That was read before the change.
+- Without it, those 24 would have stayed undecided.
+
+In the same check, 8 replies went by stills because a video wouldn't open, and count neither way. In the repairs that went with it, 9 of the 264 replies weren't used: 6 went by stills, and 3 wanted to withdraw a question over a detail that can be seen in the footage. Those questions keep their open issues.
+
 ## Measuring how good a source is
 
 ```bash

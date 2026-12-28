@@ -1,0 +1,1910 @@
+{
+ "verifier": "gemini-helium-medium-970f8539",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 6,
+   "beep_times": [
+    1.5,
+    2.5,
+    3.5,
+    6.5,
+    7.5,
+    8.5
+   ],
+   "square_turns_round_at": 3.9,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  },
+  "seen": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check3",
+ "code": "c2efffe58911",
+ "checks": [
+  {
+   "packet": "013b145afb",
+   "question": "chad-asked-s063-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s4-4",
+     0.0,
+     11.97
+    ]
+   ],
+   "reply": {
+    "packet": "013b145afb",
+    "answer": "not_shown",
+    "seen": "Throughout the 12 s clip there is no dark red saloon car. The two cars parked in the foreground are a dark blue saloon and a dark blue SUV, and a dark grey Jeep is parked far away at the top right.",
+    "question_problem": "The clip shows no dark red saloon car; the parked saloon car in the foreground is dark blue, parked next to a dark blue SUV."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "0f38d6c034",
+   "question": "chicago-asked-u21-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "0f38d6c034",
+    "answer": "not_shown",
+    "seen": "Watched and listened to 0 to 60.1 s. Officers and an EMT discuss getting a blood draw and retrovirals after an exposure, and around 26 to 44 s dispatch sends unit 632 to 625 East 84th Street for a 6-year-old female in a grey Honda. There is no radio mention of a man in a purple jacket or any of the listed locations.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "107f901cbb",
+   "question": "chicago-asked-s11-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "107f901cbb",
+    "answer": "not_shown",
+    "seen": "Throughout 0:00 to 1:00.1 in 107f901cbb-a, body-camera footage shows an officer running through a wet alley between houses and garages while radio traffic discusses a suspect in a purple Lakers jacket and setting up a perimeter near 14th and Lawndale. No ambulance appears and no officer talks about anything that happened to him last year.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "15d27bef38",
+   "question": "chicago-seq-l20-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "15d27bef38",
+    "answer": "A",
+    "seen": "At 0:30.0 when the officer raises both hands holding his handgun, a red/pink flower tattoo with dark leaves is clearly visible near his left wrist.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1650b90f6c",
+   "question": "chad-seq-u03-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "1650b90f6c",
+    "answer": "not_shown",
+    "seen": "From 0:00 to 1:05 the dark blue Volvo SUV remains parked at the bottom right with its rear bumper and number plate area cut off below the bottom edge of the frame, so the plate is never visible.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "182b6d4b20",
+   "question": "chad-seq-l27-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ]
+   ],
+   "reply": {
+    "packet": "182b6d4b20",
+    "answer": "B",
+    "seen": "Throughout the clip, right beside the two white flower pots at the bottom left near the brick lamppost base, stands a white gas cylinder (propane tank).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1ebec0de9c",
+   "question": "meva-asked-mcc-s02-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "1ebec0de9c",
+    "answer": "unclear",
+    "seen": "This distant overhead outdoor camera shows small figures walking around a bus station and car park for the full 175 seconds. The camera is far too high and distant to see who wears big furry boots or how anyone wears their hair.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2524e4139e",
+   "question": "meva-seq-mts-s29-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "2524e4139e",
+    "answer": "A",
+    "seen": "A dark people carrier drives right to left along the road behind the bus station from about 79 to 84 s (1:19 to 1:24). A silver SUV appears on the same road going right to left at about 119 to 120 s (1:59 to 2:00), roughly 35 to 40 seconds later.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2a661aab77",
+   "question": "chad-seq-u36-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     0.0,
+     74.97
+    ]
+   ],
+   "reply": {
+    "packet": "2a661aab77",
+    "answer": "not_shown",
+    "seen": "Watched 2a661aab77-a (0:58-1:15). From 1:00 to 1:08 the bald man in a black T-shirt and denim shorts walks towards the camera along the pavement drinking from a bottle. At 1:07-1:09 he passes the small round table on the left and walks straight off the bottom-left edge of the frame. From 1:10 to the end of the clip at 1:14.97 he does not reappear, so the footage never shows where he goes after passing the table.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2ba341abfc",
+   "question": "chicago-seq-l18-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "2ba341abfc",
+    "answer": "REPUBLIC SERVICES",
+    "seen": "At 25 to 29 s the officer walks past large blue bins next to a black iron fence. Their white lettering clearly reads REPUBLIC SERVICES beneath a star logo.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2f971b4378",
+   "question": "chad-seq-l37-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-2",
+     0.0,
+     95.0
+    ]
+   ],
+   "reply": {
+    "packet": "2f971b4378",
+    "answer": "yes",
+    "seen": "The white SUV enters from the right at 81 s, stops in the driving lane while a grey SUV backs out (81-87 s), and then drives forward to the left (88-90 s). It clearly has a silver/grey roof rack (side rails and crossbars) visible on top of the roof throughout 81-91 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "39b0224781",
+   "question": "meva-seq-mts-u10-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "39b0224781",
+    "answer": "unclear",
+    "seen": "Throughout the whole clip (0 to 175 s), the white and blue coach stays parked under the Brush Creek Public Transit canopy, viewed from a high, distant camera. Its rear number plate is only a few blurry pixels and is too small to read any characters.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "3c5310cd1a",
+   "question": "chad-seq-u01-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ],
+    [
+     "chad-s1-3",
+     0.0,
+     145.08
+    ],
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "3c5310cd1a",
+    "answer": "no",
+    "seen": "a: black SUV drives straight through past the people playing ball without stopping (about 8-14 s). b: black SUV drives straight across the car park without stopping (about 40-46 s). c: from 0 s to 10 s the black SUV drives straight out past the red SUV and onto the road. d: from 0 s to 4 s the black SUV drives past the back lane toward the exit without stopping in any parking space. No other movement by it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3c9d5d7277",
+   "question": "chad-seq-s074-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ]
+   ],
+   "reply": {
+    "packet": "3c9d5d7277",
+    "answer": "A",
+    "seen": "Throughout the 150 s clip, a dark blue SUV is parked in the bottom right corner of the picture. The other two uncovered parked vehicles are a silver Jeep (top left) and a red SUV (next to it), and a covered vehicle is at the top right.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3d79598a74",
+   "question": "chicago-seq-l15-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "3d79598a74",
+    "answer": "D",
+    "seen": "At 12-21 s the radio dispatcher repeats the description of the man unit 63 Boy was looking for: a male, five foot six, heavy build, holding his right side, in all black.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3f13248816",
+   "question": "chad-seq-u41-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     0.0,
+     16.97
+    ]
+   ],
+   "reply": {
+    "packet": "3f13248816",
+    "answer": "unclear",
+    "seen": "Throughout the 17 s clip, the glass door on the far left under the number 711 has white lettering at a steep angle, too small and pixelated to read clearly even at high resolution.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "40809bd906",
+   "question": "meva-seq-mcc-s16-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "40809bd906",
+    "answer": "C",
+    "seen": "At 1:27–1:44 the first man in a checked shirt enters through the left door and holds it open with a blue jacket draped over his left arm.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "423da7b2af",
+   "question": "chicago-seq-l24-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "423da7b2af",
+    "answer": 1,
+    "seen": "Watched 0 to 60.1 s, with high resolution on 44 to 58 s. Looking across the road toward the Subway and Checks Cashed / MoneyGram building (48 to 56 s), there is 1 white Chicago Police SUV parked next to the ambulance, with a lower-profile white/silver police sedan parked further right in front of Checks Cashed. The white police SUV closest to the camera on the right edge (unit 9167) is excluded by the rule.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "4c5186a518",
+   "question": "chad-seq-s075-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "4c5186a518",
+    "answer": "A",
+    "seen": "Throughout 0:00 to 1:57.0 in 4c5186a518-a, two vehicles are parked side by side along the kerb in front of the shops: a dark blue saloon car closest to the camera next to the hatched lines, and a dark blue SUV immediately beyond it. A silver Jeep is far away at the top right, and no red SUV is parked along the kerb.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4c92367d66",
+   "question": "meva-seq-mcc-s28-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "4c92367d66",
+    "answer": "C",
+    "seen": "After the empty period from 0:25 to 1:25, the first person to enter is a man in tan trousers at 1:26.5 with a blue jacket over his arm/shoulders; he holds the left door open until 1:40.5 and then goes up the stairs. A man in a red checked shirt follows him in at 1:41, and a man in a dark short-sleeved shirt enters at 2:42.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "505bc8a110",
+   "question": "meva-seq-mcc-s02-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "505bc8a110",
+    "answer": "D",
+    "seen": "Watched 0 to 180 s, with medium resolution on 0 to 40 s. The woman in big furry boots, a dark jacket, and a patterned dress stands at the counter on the left from about 13 to 32 s, and throughout the clip her hair is clearly worn up in a high bun on top of her head.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5242ce6c4b",
+   "question": "chad-seq-u01-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ],
+    [
+     "chad-s1-3",
+     0.0,
+     145.08
+    ],
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "5242ce6c4b",
+    "answer": "not_shown",
+    "seen": "All four clips show the car park and its immediate edge from four cameras, not further down the road. a (0-150 s): at about 8-14 s a black SUV drives right-to-left across the car park and exits off the left side. b (0-180 s): at about 40-46 s a dark grey/black SUV drives left-to-right behind the silver Jeep and exits off the right side; it does not re-enter the car park by another entrance. c (0-145 s) and d (0-117 s): three people play with a yellow ball near the edge of the car park; no footage shows where the black SUV turns in further down the road.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "534c7f55aa",
+   "question": "chad-seq-x04-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-3",
+     0.0,
+     70.04
+    ]
+   ],
+   "reply": {
+    "packet": "534c7f55aa",
+    "answer": "unclear",
+    "seen": "A crushed plastic bottle with a small white/bluish wrapper lies on the asphalt near the bottom left throughout the 70-second clip, while someone lies on the ground by the dark SUV at 0:04-0:22. Even in a high-resolution frame at 0:30, the bottle is far too small and blurry to read any brand name on its label.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "54faf06c17",
+   "question": "otw-seq-u02-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     0.0,
+     72.6
+    ]
+   ],
+   "reply": {
+    "packet": "54faf06c17",
+    "answer": "not_shown",
+    "seen": "Throughout 0:00 to 1:12.6 in 54faf06c17-a, the pickup truck is filmed from a high angle above and to the right. The rear bumper and rear number plate face away from the camera and never come into view, including when the man opens and closes the tailgate around 0:20-0:23 and 1:00-1:03.",
+    "question_problem": "The rear number plate of the pickup never comes into view in this high-angle footage, so the question cannot be answered from the video."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "562e368f76",
+   "question": "chicago-seq-l25-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "562e368f76",
+    "answer": "A",
+    "seen": "From 0 to 15 s, during the conversation where the bodycam officer says a colleague may have to take retrovirals and someone replies 'Yeah, six months' at 15 s, the officer standing in front of the camera wears a black neck warmer over the lower half of his face. From 17 to 36 s, the camera pans to another officer by the SUV door who wears nothing over his face.",
+    "question_problem": "The clip shows two officers besides the bodycam wearer: one in front of the camera from 0 to 15 s wearing a black neck warmer, and another by the SUV door from 17 to 36 s wearing nothing over his face. 'The second officer' is ambiguous without specifying which one."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "59874e22d1",
+   "question": "otw-seq-u03-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00310",
+     0.0,
+     138.2
+    ]
+   ],
+   "reply": {
+    "packet": "59874e22d1",
+    "answer": "A",
+    "seen": "Watched 0:00 to 2:18.2 of 59874e22d1-a. At 0:08-0:25 the man in a black hooded top carries a golf bag to the back of the blue Subaru. From 0:33 to 1:00 he makes his first phone call standing beside the car. Immediately after ending that call, at 1:02-1:06 he opens the driver's door and gets into the driver's seat. He later makes a second call around 1:23-1:40 and opens the boot at 1:48.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5c3b228f74",
+   "question": "wildtrack-asked-s18-t3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "wildtrack-cam2",
+     0.0,
+     120.4
+    ]
+   ],
+   "reply": {
+    "packet": "5c3b228f74",
+    "answer": "not_shown",
+    "seen": "I watched the entire 120.4-second plaza clip with sound and checked high-resolution frames across 0:00-2:00 as well as the stills sheet. People walk down the steps and across the square, and at 1:44 two men in dark jackets stand briefly by the stone wall on the far left (one with a dark shoulder bag) near a black bag on the ground, but no man in a brown jacket is seen putting a black bag down beside a man carrying a white shoulder bag.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "5d0ae219cf",
+   "question": "meva-seq-mcc-s11-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G638",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "5d0ae219cf",
+    "answer": "no",
+    "seen": "Watched 5d0ae219cf-a across the recording (0:05-0:25, 0:25-2:35, 2:35-2:55). At 0:07-0:16 the first cyclist in a light grey top and dark cap rides in from the right and stops by the man in a blue jacket sitting on the wall. At 1:56 a different person in a maroon/brown jacket and light cap walks up to the wall and talks with them. At 2:20 the person in the light grey top walks away on foot, while the person in the maroon/brown jacket gets on the bicycle and rides it across the courtyard from 2:24 through about 2:43-2:55. So it is not the same person riding the bicycle at 2:43.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "604b8c8177",
+   "question": "chad-seq-l37-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-2",
+     0.0,
+     95.0
+    ]
+   ],
+   "reply": {
+    "packet": "604b8c8177",
+    "answer": "C",
+    "seen": "At 1:22 the white SUV enters from the right and stops in the driving lane while the grey SUV backs out of a parking space on the left (1:18-1:26) and drives past it to the right. The white SUV then drives off to the left and leaves the frame at 1:31 without parking.",
+    "question_problem": "The question says 'before it parks', but the white SUV never parks in this recording—it continues driving off the left edge of the frame. Better wording: 'It stops in the driving lane before driving away. What's it waiting for?'"
+   },
+   "result": "right"
+  },
+  {
+   "packet": "62dbdacb33",
+   "question": "chad-seq-l37-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-2",
+     0.0,
+     95.0
+    ]
+   ],
+   "reply": {
+    "packet": "62dbdacb33",
+    "answer": "C",
+    "seen": "At about 1:18 to 1:20 in 62dbdacb33-a, a white SUV enters the picture from the right side, drives across the car park while a dark SUV backs out, and leaves off the left edge around 1:28.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "656a589b17",
+   "question": "chad-seq-s075-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "656a589b17",
+    "answer": 2,
+    "seen": "Throughout the entire clip (0-117 s), two vehicles are parked side by side along the kerb in front of the shops: a dark blue sedan in the foreground and a dark blue SUV next to it. Other vehicles at the top right are on the far side of the car park or driving through.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "66614f3786",
+   "question": "chicago-seq-l15-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "66614f3786",
+    "answer": "D",
+    "seen": "From 0:12 to 0:20 in 66614f3786-a, while the officer walks down the alley, the radio dispatcher says: 'And again, the one that 63 Boy was looking for is a male Hispanic, five-six, heavy build, holding his right side, wearing all black.'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6754a8fa2a",
+   "question": "chad-seq-s074-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ]
+   ],
+   "reply": {
+    "packet": "6754a8fa2a",
+    "answer": 3,
+    "seen": "Watched 0 to 150.1 s. There are 3 parked vehicles in view without a cover: the grey/silver Jeep Wrangler at top left, the red SUV next to it at top left-center, and the dark blue Volvo SUV at bottom right. The vehicle at top right is under a dark cover, and the two passing cars (around 10-12 s and 30-32 s) are moving.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6d9685dcea",
+   "question": "chad-seq-x04-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-3",
+     0.0,
+     70.04
+    ]
+   ],
+   "reply": {
+    "packet": "6d9685dcea",
+    "answer": "no",
+    "seen": "Watched 0 to 70 s. The crushed plastic bottle lies near the bottom-left corner by the left edge of the parking line and remains in the exact same spot throughout the entire clip. Nobody picks it up or moves it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6f17a1368e",
+   "question": "chicago-seq-l24-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "6f17a1368e",
+    "answer": "D",
+    "seen": "From 50 to 56 s, above and behind the white police SUVs parked on the right, a yellow and green Subway sign is clearly visible on the long multi-storey building facade, to the left of the Checks Cashed / MoneyGram sign.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6f3bcc56f0",
+   "question": "otw-seq-u02-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     0.0,
+     72.6
+    ]
+   ],
+   "reply": {
+    "packet": "6f3bcc56f0",
+    "answer": 2,
+    "seen": "The man in the camouflage T-shirt lowers the pickup's tailgate twice: first at 0:21 to load the suitcase (closing it at 0:25), and again at 1:00 to take the suitcase out (closing it at 1:06).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "711c9c3e57",
+   "question": "chicago-asked-l15-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "711c9c3e57",
+    "answer": "not_shown",
+    "seen": "Throughout the entire clip (0-60.1 s), the radio only describes a male in a purple Lakers jacket near 1400 South Lawndale and asks for unit identification (1063 David), a perimeter, and a helicopter. Neither unit 63 Boy nor any height is ever mentioned.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "74446190bb",
+   "question": "chicago-seq-l22-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "74446190bb",
+    "answer": "A",
+    "seen": "Watched and listened to 0 to 60.1 s. Around 29 to 34 s dispatch tells units to stay off the air and tells 1063 David to go ahead. Right as that message ends (about 34 to 38 s), a dog can clearly be heard barking in the background.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "744c481ed1",
+   "question": "chad-seq-s103-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     0.0,
+     16.97
+    ]
+   ],
+   "reply": {
+    "packet": "744c481ed1",
+    "answer": "C",
+    "seen": "From 5 to 11 s, the man in a checked shirt walks along the pavement on the left and kneels down at 11 s. At the same time (6 to 11 s), a woman wearing a blue top, dark shorts and carrying a shoulder bag runs across the back of the car park from right to left.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "777611d4ec",
+   "question": "wildtrack-plaza-next-after",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ]
+   ],
+   "reply": {
+    "packet": "777611d4ec",
+    "answer": "not_shown",
+    "seen": "Watched 0:00 to 2:00.2 of 777611d4ec-a (sunny plaza, video frames). No woman wearing a green scarf and carrying a brown leather bag appears anywhere in the clip. At 0 s a man with longish hair carries a brown leather messenger bag on the right, and a bald man in a brownish-grey jacket stands talking in the bottom right foreground before putting on sunglasses at 10 s and exiting right at 12 s. At 26-30 s a woman in a dark coat with a brown/burgundy shoulder bag walks left to right without a green scarf.",
+    "question_problem": "No woman wearing a green scarf and carrying a brown leather bag appears in this footage, so the question's premise does not occur."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "77bbc68d94",
+   "question": "chad-seq-u03-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "77bbc68d94",
+    "answer": "XC40",
+    "seen": "A static elevated camera shows the dark blue Volvo SUV parked in the lower right throughout the 65-second clip. High-resolution frames clearly show the model badge XC40 on the left side of its tailgate, to the left of the VOLVO lettering.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7869b0082f",
+   "question": "chicago-seq-l18-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "7869b0082f",
+    "answer": 2,
+    "seen": "Walking down the alley at 0:20-0:27 and looking back at 0:56-0:58, there are 2 wide blue REPUBLIC SERVICES dumpsters lined up along the black iron fence, alongside smaller household wheelie bins that the rule excludes.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "78bba654d3",
+   "question": "chad-seq-l25-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "78bba654d3",
+    "answer": "not_shown",
+    "seen": "Throughout the 117 s clip there is no readable white sign on the pavement. Only a thin black metal sign frame or post is visible almost edge-on near the kerb, and no lettering on any pavement sign can be read.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "7ca603d345",
+   "question": "wildtrack-seq-s04-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam2",
+     0.0,
+     120.4
+    ],
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ],
+    [
+     "wildtrack-cam4",
+     0.0,
+     120.13
+    ]
+   ],
+   "reply": {
+    "packet": "7ca603d345",
+    "answer": "not_shown",
+    "seen": "a: the woman in a dark coat with a red scarf pushing a kick scooter crosses the bottom right in the first 2 s and leaves the frame. b, c and d: watched the full 2 minutes on each; she never appears again, and none of the four cameras shows where she goes after leaving camera 1.",
+    "question_problem": "It asks where she goes once she is out of the picture, which is off-camera and not shown by any of the four cameras."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "862a6820ba",
+   "question": "otw-seq-u03-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00310",
+     0.0,
+     138.2
+    ]
+   ],
+   "reply": {
+    "packet": "862a6820ba",
+    "answer": "not_shown",
+    "seen": "A man in a black hooded top loads a green golf bag into a blue hatchback (0:11-0:31), stands beside the car holding a phone to his ear for a first call (0:32-0:56), sits in the car (0:59-1:19), then gets out for a second phone call (1:20-1:46) before taking the golf bag back out (1:47-2:06). The audio track is silent throughout, so what he says in the first phone call cannot be heard.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8636184481",
+   "question": "chad-seq-s017-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ],
+    [
+     "chad-s1-3",
+     0.0,
+     145.08
+    ],
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "8636184481",
+    "answer": "no",
+    "seen": "Watched all four cameras to the end. In camera 2 (8636184481-b, 0:00-3:00), where the silver Jeep with its doors off is parked on the left, it stays parked in the same spot throughout and nobody gets into it or moves it. At 1:45-1:55 a person on a skateboard pauses near its rear corner before riding off at 2:00. At 2:31-2:39 a man in a black T-shirt and dark shorts stands near the rear of the dark grey SUV across the lot (checked at high resolution), not near the Jeep. Camera 1 (8636184481-a, 0:00-2:30) shows the Jeep untouched in the upper left while people throw a yellow ball around. Cameras 3 (0:00-2:25) and 4 (0:00-1:57) show the patio, dark blue SUV, and red car without the Jeep.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "87a99b10e3",
+   "question": "chicago-seq-s02-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-183",
+     0.0,
+     60.07
+    ],
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "87a99b10e3",
+    "answer": "A",
+    "seen": "a: Body-camera footage of officers stopping a man in a white T-shirt beside a dark car. At 0:11-0:15 the radio mentions a 'purple Lakers jacket.' An officer points out a purple jacket on the back of the man's seat and says it looks like a Lakers jacket (0:20-0:26). At 0:31-0:33 the man replies, 'I got a Nuggets jacket,' and the officer repeats 'Nuggets jacket?' b: Body-camera footage in an alley; the radio mentions a 'purple Lakers jacket' near the start (0:00-0:03) and near the end (0:46-0:49), with no car stop or jacket discussion.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8984f4e01e",
+   "question": "meva-seq-mcc-s28-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "8984f4e01e",
+    "answer": "no",
+    "seen": "From 0:25 to 1:25 the lobby, stairs and doors are completely empty. Earlier, a man exits through the left door before 0:20. The next person only appears outside the narrow glass pane of the left door at about 1:25.5 and starts opening the door at 1:26.5.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8a1e20dd03",
+   "question": "chicago-seq-l20-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "8a1e20dd03",
+    "answer": "B",
+    "seen": "Body-camera footage of an officer walking down an alley (0:00-1:00). After noticing an open door and hearing a dog bark, both of the officer's hands come up directly in front of the lens at 0:28-0:31 holding a black pistol (with a floral tattoo visible near the left wrist).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8df81ec3ff",
+   "question": "meva-seq-mts-s29-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "8df81ec3ff",
+    "answer": "B",
+    "seen": "From 78 s to 93 s a dark people carrier drives from right to left along the road behind the bus station. Later, from 115 s to 129 s, a silver SUV drives along the same road from right to left. No vehicle uses that road before 78 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "93145e8b5f",
+   "question": "chicago-asked-s32-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "93145e8b5f",
+    "answer": "not_shown",
+    "seen": "The entire 60-second clip shows an officer searching a wet alley with other officers, mentioning a perimeter at 14th and Lawndale, an open door, and requesting a helicopter. None of the four topics (whether a man is drunk, a hospital blood test, medical conditions, or riding with an ambulance) are talked about.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9873f56831",
+   "question": "meva-seq-mts-s29-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "9873f56831",
+    "answer": "C",
+    "seen": "Watched 0 to 175 s. From about 82 to 92 s, a dark people carrier (minivan) drives along the road behind the bus station from right to left. A white SUV also drives right to left later around 118 to 124 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9a90165780",
+   "question": "otw-seq-s05-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00522",
+     0.0,
+     112.30999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "9a90165780",
+    "answer": "D",
+    "seen": "At about 44 to 50 s a cyclist rides from left to right along the far path beyond the silver car. At that exact moment the woman in the black jersey by the silver car opens the driver's door and gets into it. She opened the boot earlier around 34 to 40 s and walks away over the grass later around 1:24 to 1:48.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9faef168c8",
+   "question": "chad-seq-l25-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "9faef168c8",
+    "answer": "no",
+    "seen": "Throughout 0:00 to 1:57 the small round table and wire chairs on the left sidewalk remain completely empty. Two men walk past on the sidewalk (around 0:16–0:25 and 0:31–0:49), and nobody sits down at the table.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a22965f7d6",
+   "question": "chad-seq-s029-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ],
+    [
+     "chad-s2-2",
+     0.0,
+     65.0
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.05
+    ],
+    [
+     "chad-s2-4",
+     0.0,
+     64.97
+    ]
+   ],
+   "reply": {
+    "packet": "a22965f7d6",
+    "answer": "not_shown",
+    "seen": "The woman in the yellow top and white sun hat stands on the pavement near the bushes behind the dark blue Volvo SUV for almost the whole recording in all four clips. At the end (c: 68-80 s, d: 55-65 s), she steps off the pavement, waits briefly for a dark grey SUV to pass (c: 73-76 s), and walks straight past the front of the dark blue Volvo SUV out into the open car park. All clips end before she reaches any vehicle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a57fe7085d",
+   "question": "chad-seq-s029-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ],
+    [
+     "chad-s2-2",
+     0.0,
+     65.0
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.05
+    ],
+    [
+     "chad-s2-4",
+     0.0,
+     64.97
+    ]
+   ],
+   "reply": {
+    "packet": "a57fe7085d",
+    "answer": "no",
+    "seen": "At 0:00 across cameras 1-4 (a57fe7085d-a through d), the woman in the yellow top and white sun hat stands at the edge of the pavement by the bushes next to the dark blue SUV with four other people right beside her (a person in a white shirt and light trousers, a man in a grey T-shirt with long hair, a man in a black T-shirt and shorts, and a man in a black top with a backpack). She is not on her own when the recordings start.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ae2447f07a",
+   "question": "chad-seq-u30-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ],
+    [
+     "chad-s2-2",
+     0.0,
+     65.0
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.05
+    ],
+    [
+     "chad-s2-4",
+     0.0,
+     64.97
+    ]
+   ],
+   "reply": {
+    "packet": "ae2447f07a",
+    "answer": "unclear",
+    "seen": "a (camera 1): a dark grey SUV drives left to right from 62 to 64 s past two people with yellow paddles; only its side is shown and parked cars' plates are blurred. b (camera 2): the same dark SUV drives right to left behind a silver Jeep from 60 to 64 s; at 63 s its rear plate is tiny and blurred/unreadable. c (camera 3): it drives right to left from 72 to 76 s with no front plate. d (camera 4): it drives toward the camera from 59 to 64 s with no front plate.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ae40de4077",
+   "question": "wildtrack-seq-s28-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     120.4
+    ]
+   ],
+   "reply": {
+    "packet": "ae40de4077",
+    "answer": "D",
+    "seen": "At 0:02 a man in a bright blue jumper walks across the front with empty hands (no white papers). At 0:26-0:29 a person in a black jacket and red shoes (D) walks across the front from right to left. At 0:40-0:44 a woman in a black padded jacket looking at her phone (B) walks across from right to left. At 0:56-1:00 a man looking into a light blue bag (A) walks across from right to left. Nothing matching C appears in the second half (1:00-2:00).",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "b48b0a0bb5",
+   "question": "otw-seq-s22-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00522",
+     0.0,
+     112.30999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "b48b0a0bb5",
+    "answer": "not_shown",
+    "seen": "At 1:31-1:34 the person in the black shirt numbered 26 takes a black suitcase out of the boot of the silver car, closes the boot, and at 1:44-1:51 pulls it across the lawn toward the bottom-left edge of the frame. The clip ends at 1:52 before showing where they leave it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b62b13f5c4",
+   "question": "chad-seq-s047-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s4-1",
+     0.0,
+     13.98
+    ],
+    [
+     "chad-s4-2",
+     0.0,
+     15.0
+    ],
+    [
+     "chad-s4-3",
+     0.0,
+     24.99
+    ],
+    [
+     "chad-s4-4",
+     0.0,
+     11.97
+    ]
+   ],
+   "reply": {
+    "packet": "b62b13f5c4",
+    "answer": "B",
+    "seen": "The same woman in a light blue top and black shorts with a dark bag runs across the car park in all four cameras: a (2 to 7 s, toward the grey Jeep at top left), b (2 to 9 s, right to left past the red umbrellas), c (8 to 20 s, right to left past the red umbrellas toward the dark blue Volvo), and d (4 to 9 s, toward the grey Jeep at top right).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b8284bbdf5",
+   "question": "wildtrack-seq-s28-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     0.0,
+     120.4
+    ]
+   ],
+   "reply": {
+    "packet": "b8284bbdf5",
+    "answer": "B",
+    "seen": "From 0 to 5 s, a man in a bright blue jumper holding white papers walks across the front from right to left (center around 2 to 3 s). From 21 to 25 s, a woman in a dark coat walks across carrying a coffee cup. From 40 to 45 s, a woman with long brown hair, a black jacket, ripped black jeans and a beige backpack walks across from right to left looking down at her phone (center around 42 to 43 s), about 40 seconds after the man.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b89587131b",
+   "question": "meva-seq-mts-u10-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "b89587131b",
+    "answer": "no",
+    "seen": "Throughout the entire clip (0:00-2:55), the white and blue coach bus remains parked in the same spot under the Brush Creek Public Transit canopy and never moves or drives away. Pedestrians walk around and into the building, and a couple of cars drive on the road behind the station. Audio is silent.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bd6ec37373",
+   "question": "meva-seq-mcc-s16-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G420",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "bd6ec37373",
+    "answer": "C",
+    "seen": "First man enters at about 1:28 wearing a dark checked shirt with a blue jacket over his arm and holds the door open until 1:40 before going up the stairs. Second man enters at about 1:40-1:41 wearing a red and black checked shirt and carrying a white box/item, then goes up the stairs behind him.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c327152d89",
+   "question": "chicago-asked-s21-t3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-191",
+     0.0,
+     60.09
+    ]
+   ],
+   "reply": {
+    "packet": "c327152d89",
+    "answer": "not_shown",
+    "seen": "Audio is silent from 0 to 30 s. From 30 to 60 s the radio only mentions addresses such as 1423 South Lawndale and never describes what the man is wearing. At 42 to 54 s a man is visible lying against a brick wall wearing a purple jacket and a red and yellow cap, but no team logo is visible on the jacket.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c5e43c93ae",
+   "question": "chad-seq-l42-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     0.0,
+     110.08
+    ]
+   ],
+   "reply": {
+    "packet": "c5e43c93ae",
+    "answer": "not_shown",
+    "seen": "The dark blue Volvo is parked in the bottom right throughout the 110 s clip. Its rear window is clearly visible and shows only dark glass, reflections and the rear wiper; no red sticker is visible in any corner (only the red taillights outside the window).",
+    "question_problem": "There is no visible red sticker in any corner of the dark blue Volvo's rear window."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "cb57f8e60a",
+   "question": "chad-seq-l27-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ]
+   ],
+   "reply": {
+    "packet": "cb57f8e60a",
+    "answer": "no",
+    "seen": "Throughout 0:00 to 2:30.1 in cb57f8e60a-a, the white gas cylinder stays in the same place beside the two white flower pots at the bottom left. People walk past it along the pavement at the start and again around 2:19 to 2:28, and nobody picks it up or moves it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cecbefbe0f",
+   "question": "otw-seq-s22-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00522",
+     0.0,
+     112.30999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "cecbefbe0f",
+    "answer": "B",
+    "seen": "A woman in a black sports jersey with number 26 loads a black rolling suitcase into the back of a silver hatchback (0:00-0:41), gets into the driver's seat (0:42-0:48), then gets back out holding a phone (1:06-1:11). She stands by the driver's door looking at her phone (1:11-1:22), puts the phone away (1:22-1:26), walks straight to the back of the car, and opens the boot/hatchback (1:26-1:28) to take the suitcase back out. Audio has no speech.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d379cd84bd",
+   "question": "otw-seq-s20-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     0.0,
+     72.63
+    ]
+   ],
+   "reply": {
+    "packet": "d379cd84bd",
+    "answer": "B",
+    "seen": "At 0:42 the man in the camouflage T-shirt gets out of the pickup and walks to the rear. From 0:50 to 0:58 he stands behind the truck looking at his phone before lowering the tailgate at 1:00 and taking out the suitcase.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d46f3897ec",
+   "question": "chad-seq-s047-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s4-1",
+     0.0,
+     13.98
+    ],
+    [
+     "chad-s4-2",
+     0.0,
+     15.0
+    ],
+    [
+     "chad-s4-3",
+     0.0,
+     24.99
+    ],
+    [
+     "chad-s4-4",
+     0.0,
+     11.97
+    ]
+   ],
+   "reply": {
+    "packet": "d46f3897ec",
+    "answer": "no",
+    "seen": "a (0-14 s): the woman in a light blue top with a dark backpack jogs from the bottom left across the car park toward the grey Jeep and exits top left around 7 s; nobody follows her. b (0-15 s): from about 2 to 9 s she runs right to left past the patio umbrellas with nobody behind her. c (0-25 s): from about 6 to 20 s she runs from the far right past the patio umbrellas to the left; a person in a white top walks out near the patio around 21 s, unrelated. d (0-12 s): she moves along the sidewalk and across the car park toward the grey Jeep; at about 11 s a man in a black shirt, blue shorts, and a cap walks calmly along the sidewalk and is not chasing her.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d6bed39d26",
+   "question": "wildtrack-seq-x10-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ]
+   ],
+   "reply": {
+    "packet": "d6bed39d26",
+    "answer": "A",
+    "seen": "At about 1:42 to 1:46 two young men with dark shoulder bags cross the lower right front of the picture walking from left to right. The bag partly hidden behind the other shows CONVERSE lettering.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d7cc438378",
+   "question": "meva-seq-mts-s08-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "d7cc438378",
+    "answer": "D",
+    "seen": "After sitting in the waiting room (0-120 s), a group of four stands up from the middle bench at about 2:11-2:12 and hugs one another from about 2:13 to 2:23. From 2:24 to 2:30 they separate and walk out on the right side of the frame (the woman in the red beanie sits back down briefly at 2:28-2:42, then gets up at 2:44 and also walks out on the right around 2:48).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d9cbce9502",
+   "question": "otw-seq-s23-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     0.0,
+     72.6
+    ]
+   ],
+   "reply": {
+    "packet": "d9cbce9502",
+    "answer": 2,
+    "seen": "Watched 0 to 72.6 s. The man in the camouflage T-shirt stands behind the tailgate looking down at his phone twice: first from about 8 to 17 s before putting it away and loading a suitcase, and a second time from about 50 to 59 s after getting out of the cab and returning to the tailgate.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "db97ecdf36",
+   "question": "chicago-seq-l25-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "db97ecdf36",
+    "answer": "B",
+    "seen": "At 0:12–0:14 an officer says the colleague may have to do retrovirals and that he has done that before; at 0:15 another officer replies 'Yeah, six months.'",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "dc8269b2bc",
+   "question": "chad-seq-l42-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s5-1",
+     0.0,
+     110.08
+    ]
+   ],
+   "reply": {
+    "packet": "dc8269b2bc",
+    "answer": "unclear",
+    "seen": "Throughout the clip (0 to 110 s), the dark blue Volvo stays parked on the right. Viewed from this steep overhead angle, its rear window is dark and shadowed, and the rear wiper resting side cannot be made out clearly enough to choose between left, right, or straight up.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "ddea76044d",
+   "question": "chad-seq-u41-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     0.0,
+     16.97
+    ]
+   ],
+   "reply": {
+    "packet": "ddea76044d",
+    "answer": 1,
+    "seen": "In the 17 s clip, right outside the glass door numbered 111 under the first black awning at the left, there is 1 small round light-topped table with two wire chairs. Further back along the pavement under the second awning beyond the planter pot, wire chairs are lined up but no other round table is clearly visible.",
+    "question_problem": "It is slightly ambiguous whether 'right outside it' covers only the first awning or further along the pavement where the furniture is small, angled and partly obscured."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e3db9a4dc3",
+   "question": "chicago-seq-u22-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "e3db9a4dc3",
+    "answer": "D",
+    "seen": "At about 34 to 44 s the officer walks past a silver SUV parked near a pile of old tyres. Far beyond it at the end of the alley is a white parked car.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e7690826eb",
+   "question": "chicago-seq-u15-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "e7690826eb",
+    "answer": "not_shown",
+    "seen": "From 28 to 34 s, the camera passes a black boxy car parked by a garage in the alley. Its front bumper and number plate are completely missing, and the rear of the car is never shown in the clip.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e8451b1cc3",
+   "question": "chicago-seq-l12-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-183",
+     0.0,
+     60.07
+    ]
+   ],
+   "reply": {
+    "packet": "e8451b1cc3",
+    "answer": "CHICAGO POLICE",
+    "seen": "At 23 to 27 s the officer wearing a gold watch searches a man in a white T-shirt. The round patch on the officer's shoulder clearly reads CHICAGO POLICE.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "edb6a6fa21",
+   "question": "chicago-seq-u22-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "edb6a6fa21",
+    "answer": "unclear",
+    "seen": "From 0:39 to 0:47 in edb6a6fa21-a, the officer walks past a silver SUV parked near a pile of old tyres in the alley. The rear number plate is visible at 0:42 and 0:46-0:47, but it is far away, pixelated, and blurred in every frame, so none of the characters can be read.",
+    "question_problem": "The number plate on the silver SUV is too blurry and distant in this body-camera footage to read any characters."
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "f19c834fad",
+   "question": "meva-seq-mts-u02-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     0.0,
+     180.0
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G506",
+     0.0,
+     180.0
+    ],
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "f19c834fad",
+    "answer": "unclear",
+    "seen": "f19c834fad-a (G331): indoor waiting room with people sitting on benches and using an ATM; no cars visible. f19c834fad-b (G506): overhead exterior view of the transit station entrance; a silver SUV is parked beside a black SUV in the upper right corner for the whole clip (0:00-3:00), and its rear number plate faces toward the camera but is far away and far too blurry to read any characters. f19c834fad-c (G341): wider elevated exterior view of the Brush Creek Public Transit station with a white and blue coach bus parked in front; the same silver SUV and black SUV are parked on the far right (0:00-2:55), and the plate is even smaller and unreadable. All three clips are silent.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "f30d5747ed",
+   "question": "wildtrack-seq-x10-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ]
+   ],
+   "reply": {
+    "packet": "f30d5747ed",
+    "answer": "CONVERSE",
+    "seen": "At 1:41 to 1:46 two young men walk from left to right across the foreground wearing dark jackets and shoulder bags. The man closer to the camera carries a grey bag with a logo, and the man partly hidden behind him carries a black bag whose side clearly reads CONVERSE at 1:45.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f579e3dad7",
+   "question": "otw-seq-s07-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00310",
+     0.0,
+     138.2
+    ]
+   ],
+   "reply": {
+    "packet": "f579e3dad7",
+    "answer": "Titleist",
+    "seen": "Between 11 and 15 s, the man in a black hooded top carries the green golf bag down the drive to the back of the blue car. In the high-resolution frames from 11 to 15 s, the white script logo 'Titleist' is clearly visible on the bag strap across his back and partially visible on the side of the bag.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f60f647b87",
+   "question": "chicago-seq-l12-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-183",
+     0.0,
+     60.07
+    ]
+   ],
+   "reply": {
+    "packet": "f60f647b87",
+    "answer": "B",
+    "seen": "From 0:05 to 0:11 in f60f647b87-a, the officer in the black jacket who searches the handcuffed man in the white T-shirt wears a black watch on his left wrist, visible at the edge of his sleeve at 0:06 and 0:11. The bright gold watch visible behind the man's waistband from 0:06 to 0:22 is worn by the handcuffed man in the white T-shirt on his own wrist, not by the officer.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "f922f45172",
+   "question": "chicago-seq-u15-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "f922f45172",
+    "answer": "B",
+    "seen": "At 28 to 30 s the camera passes a black boxy car parked by an open garage on the left of the alley. Its front bumper and grille are missing, exposing the metalwork underneath, while the bonnet, windscreen and front wheels are still on.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fa7a1517e9",
+   "question": "chad-asked-s053-t3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "fa7a1517e9",
+    "answer": "not_shown",
+    "seen": "There is no green pickup in the entire 65 s clip. The only moving vehicle is a dark grey SUV driving left to right from 60 to 65 s. A man in a black T-shirt and denim shorts walks out past the bushes earlier (16 to 24 s), and a man in a checked/dark shirt and dark trousers walks out near the bushes from 52 to 65 s.",
+    "question_problem": "The question says 'as a green pickup goes by', which is false: no green pickup appears in the clip; the only moving vehicle is a dark grey SUV from 60 to 65 s. Suggested wording: replace 'a green pickup' with 'a dark grey SUV'."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "fa92d3e3fc",
+   "question": "chicago-seq-l22-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "fa92d3e3fc",
+    "answer": "D",
+    "seen": "At 0:29–0:34 the radio dispatcher says to stay off the air until they get cars, and then tells 1063 David 'you have the air, go ahead.'",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-28"
+}
