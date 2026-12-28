@@ -1,0 +1,808 @@
+{
+ "verifier": "gemini-helium-medium-4f21282e",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 30,
+   "traps_right": 29,
+   "counted": true
+  },
+  "seen": {
+   "traps": 30,
+   "traps_right": 29,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check5",
+ "code": "771b97160180",
+ "checks": [
+  {
+   "packet": "19e92e215c",
+   "question": "chicago-asked-s06-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-183",
+     15.404232738881243,
+     22.97423273888124
+    ],
+    [
+     "chicago-183",
+     36.83869790297242,
+     44.40869790297242
+    ],
+    [
+     "chicago-183",
+     25.876713089787025,
+     33.446713089787025
+    ],
+    [
+     "chicago-183",
+     4.61021624010719,
+     12.18021624010719
+    ]
+   ],
+   "reply": {
+    "packet": "19e92e215c",
+    "clips": {
+     "19e92e215c-a": "no",
+     "19e92e215c-b": "no",
+     "19e92e215c-c": "no",
+     "19e92e215c-d": "no"
+    },
+    "seen": "a: officer behind the handcuffed man adjusts his handcuffs at 0-7 s. b: officer stands behind the man, touches his earpiece, and steps back. c: officer checks the man's handcuffs at 0-4 s. d: officer checks the man's handcuffs/waistband at 0-7 s; other officers stand further away. None stands behind the man looking down at a card or phone in his hands.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2103752533",
+   "question": "wildtrack-plaza-trio",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam4",
+     41.676028450291334,
+     56.676028450291334
+    ],
+    [
+     "wildtrack-cam4",
+     96.0,
+     111.0
+    ],
+    [
+     "wildtrack-cam4",
+     0.8962516064348643,
+     15.896251606434864
+    ],
+    [
+     "wildtrack-cam4",
+     17.524051280504196,
+     32.524051280504196
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "2103752533",
+    "clips": {
+     "2103752533-a": "no",
+     "2103752533-b": "yes",
+     "2103752533-c": "no",
+     "2103752533-d": "no"
+    },
+    "seen": "a: people walk across a mostly open plaza center with some standing near a wheeled speaker at the back edge; no three young men stand together in the center. b: three young men (olive jacket with backpack, grey hoodie, black fur-hooded jacket) stand together in the center of the plaza for the full 0 to 15 s. c: people walk across the plaza without stopping together for more than 10 s. d: open plaza center with individuals walking across; no group of three young men standing together.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "276f6bd322",
+   "question": "chicago-bleed",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-351",
+     10.463019615055991,
+     30.46301961505599
+    ],
+    [
+     "chicago-138",
+     20.42294478939222,
+     40.42294478939222
+    ],
+    [
+     "chicago-172",
+     19.118997833822302,
+     39.118997833822306
+    ],
+    [
+     "chicago-60",
+     22.15093814228933,
+     42.150938142289334
+    ]
+   ],
+   "reply": {
+    "packet": "276f6bd322",
+    "clips": {
+     "276f6bd322-a": "yes",
+     "276f6bd322-b": "no",
+     "276f6bd322-c": "no",
+     "276f6bd322-d": "no"
+    },
+    "seen": "a (1.3-21.3 s): officers attend to an injured, bleeding man in a blue hoodie on the ground; at 0:06-0:12 an officer says 'ambulance is on the way', 'sit still', and 'sit down, man, sit down' while applying a cloth/towel to help stop the bleeding (he does not verbally state 'stop the bleeding', though the aid is visible). b (2.4-22.4 s): officer in an alley shouts 'They fired at us' and broadcasts a vehicle description over radio; no injured man. c (0.7-20.7 s): daytime street, officers talking and walking past a white car and a silver Saab; no injured man. d (0.3-20.3 s): injured man in a bloodstained white shirt is already sitting down while officers call his name ('David. Hey.') and discuss EMS arrival; nobody tells him to sit down.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "4486d631d3",
+   "question": "police-hou-03",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-house",
+     20.75,
+     28.75
+    ],
+    [
+     "police-house",
+     442.1869099368673,
+     450.1869099368673
+    ],
+    [
+     "police-house",
+     359.80875109770096,
+     367.80875109770096
+    ],
+    [
+     "police-house",
+     139.94555367725368,
+     147.94555367725368
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "4486d631d3",
+    "clips": {
+     "4486d631d3-a": "yes",
+     "4486d631d3-b": "no",
+     "4486d631d3-c": "no",
+     "4486d631d3-d": "no"
+    },
+    "seen": "a: at 0:08-0:10 the officer yells commands toward a person standing in the lit hallway doorway, followed immediately by gunfire at 0:11-0:13. b: outdoors, police SUV pulls up to a person in a red shirt by a fence. c: aftermath, a person in a black hoodie lies on the floor (0:03-0:08), then driving view (0:09-0:10). d: aftermath, an officer on the radio while the person in black lies on the floor.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "77796a63f5",
+   "question": "hdepic-add-1c8a3c6d22",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p03-20",
+     612.04,
+     659.03
+    ],
+    [
+     "hdepic-p03-20",
+     2917.9708826726996,
+     2964.9608826727
+    ],
+    [
+     "hdepic-p03-20",
+     2046.4078024754342,
+     2093.397802475434
+    ],
+    [
+     "hdepic-p03-20",
+     2341.330383163738,
+     2388.3203831637384
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "77796a63f5",
+    "clips": {
+     "77796a63f5-a": "yes",
+     "77796a63f5-b": "no",
+     "77796a63f5-c": "no",
+     "77796a63f5-d": "no"
+    },
+    "seen": "a: between 2 and 49 s the person finishes chopping potatoes and puts the chopped potatoes into a stainless-steel saucepan several times (around 2, 5, 10, and 42-45 s), then lifts the pan at 47 s. b: rinses the chopping board, loads the dishwasher, and washes a bowl in the sink. c: potatoes are already boiling in the saucepan while the person adds mushrooms to the frying pan. d: potatoes are already boiling while the person adds cream to the frying pan and stirs.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7d2369c50c",
+   "question": "agh-asked-d17",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "agh-25",
+     0.008657637533912821,
+     20.50865763753391
+    ],
+    [
+     "agh-22",
+     0.010811836054961317,
+     20.510811836054962
+    ],
+    [
+     "agh-8",
+     0.0021539725347336264,
+     20.502153972534735
+    ],
+    [
+     "agh-12",
+     0.0172602737765969,
+     20.517260273776596
+    ]
+   ],
+   "reply": {
+    "packet": "7d2369c50c",
+    "clips": {
+     "7d2369c50c-a": "no",
+     "7d2369c50c-b": "no",
+     "7d2369c50c-c": "no",
+     "7d2369c50c-d": "no"
+    },
+    "seen": "a: dark grey wagon with plate KR 9764S. b: blue wagon with plate KR 9195N. c: dark grey hatchback with plate KR 642LU. d: black crossover with plate starting KR 960M (KR 960MF/MI). None shows KR 9253G.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9acfff5a75",
+   "question": "chad-more-game-ends",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s1-1",
+     83.04182211474193,
+     93.54182211474193
+    ],
+    [
+     "chad-s1-1",
+     40.47895955925598,
+     50.97895955925598
+    ],
+    [
+     "chad-s1-1",
+     13.677542887385863,
+     24.17754288738586
+    ],
+    [
+     "chad-s1-1",
+     103.6404025005165,
+     114.1404025005165
+    ]
+   ],
+   "reply": {
+    "packet": "9acfff5a75",
+    "clips": {
+     "9acfff5a75-a": "no",
+     "9acfff5a75-b": "no",
+     "9acfff5a75-c": "no",
+     "9acfff5a75-d": "no"
+    },
+    "seen": "a, b, c, d: in all four clips three or four players stay in the car park throwing and catching a yellow ball. None of the clips shows them running off the car park.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9e6fe5e8d6",
+   "question": "chirla-many-004-cam2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-004-cam2",
+     75.02508513762908,
+     83.02508513762908
+    ],
+    [
+     "chirla-004-cam2",
+     205.76638591143177,
+     213.76638591143177
+    ],
+    [
+     "chirla-004-cam2",
+     115.9451010963041,
+     123.9451010963041
+    ],
+    [
+     "chirla-004-cam2",
+     187.60231645107277,
+     195.60231645107277
+    ]
+   ],
+   "reply": {
+    "packet": "9e6fe5e8d6",
+    "clips": {
+     "9e6fe5e8d6-a": "no",
+     "9e6fe5e8d6-b": "no",
+     "9e6fe5e8d6-c": "no",
+     "9e6fe5e8d6-d": "no"
+    },
+    "seen": "a: at most 2 people (a man in a blue-grey shirt and a man in a cream t-shirt and denim shorts), plus a white robot. b: at most 3 people briefly at 00:06 (a seated curly-haired man, a woman in black exiting bottom left, and a person in a white shirt entering the doorway). c: at most 2 people (seated man and a balding man entering at 00:06). d: at most 2 people (seated man and the man in the cream t-shirt entering at 00:04).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b49247e51e",
+   "question": "chicago-s022",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-244",
+     52.85,
+     60.1
+    ],
+    [
+     "chicago-244",
+     21.486854075900126,
+     28.736854075900126
+    ],
+    [
+     "chicago-244",
+     29.891147851669313,
+     37.14114785166932
+    ],
+    [
+     "chicago-244",
+     7.72203645612812,
+     14.97203645612812
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "b49247e51e",
+    "clips": {
+     "b49247e51e-a": "yes",
+     "b49247e51e-b": "no",
+     "b49247e51e-c": "no",
+     "b49247e51e-d": "no"
+    },
+    "seen": "a (1.1-8.3 s): officers exit from between two houses (0:00-0:02) and at 0:04-0:07 an officer tells a man walking on the sidewalk to get his hands out of his pockets so he doesn't get hurt. b (0.1-7.3 s): officer runs along the sidewalk toward a porch while radio describes a suspect; no hands-out-of-pockets command. c (2.4-9.6 s): officer enters the gap between two houses while the camera officer turns back to look at the street; radio chatter only. d (1.5-8.7 s): officer runs down the sidewalk beside a black iron fence and opens a gate; radio chatter only.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bd58e1b59f",
+   "question": "meva-seq-mcc-s08-1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     102.66793189538416,
+     110.66793189538416
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     60.25,
+     68.25
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     15.179443990491041,
+     23.17944399049104
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     76.90669678627329,
+     84.90669678627329
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "bd58e1b59f",
+    "clips": {
+     "bd58e1b59f-a": "no",
+     "bd58e1b59f-b": "yes",
+     "bd58e1b59f-c": "no",
+     "bd58e1b59f-d": "no"
+    },
+    "seen": "a (2.7 to 10.7 s): a woman in a light blue sweater walks from the counter; no man leaves via the glass exit doors. b (0.2 to 8.2 s): a man in a dark jacket and cap walks away from the sofas at the back left (0 to 1 s), crosses the floor, and exits through the middle glass doors (5 to 7 s). c (0.2 to 8.2 s): a bareheaded man drinking from a cup walks across from the back left toward the right; he is not wearing a cap and walks past the glass doors without exiting by 8.2 s. d (1.9 to 9.9 s): the woman at the counter and a woman near the right door; no man leaves from the sofas.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bd5ace170b",
+   "question": "chicago-asked-s13-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     9.475548610199166,
+     17.475548610199166
+    ],
+    [
+     "chicago-211",
+     51.424378272975915,
+     59.424378272975915
+    ],
+    [
+     "chicago-211",
+     19.59485374432137,
+     27.59485374432137
+    ],
+    [
+     "chicago-211",
+     0.5782323411943202,
+     8.57823234119432
+    ]
+   ],
+   "reply": {
+    "packet": "bd5ace170b",
+    "clips": {
+     "bd5ace170b-a": "no",
+     "bd5ace170b-b": "no",
+     "bd5ace170b-c": "no",
+     "bd5ace170b-d": "no"
+    },
+    "seen": "a (0.2 to 8.2 s): officers talk near an ambulance about exposure and retrovirals. b (2.7 to 10.7 s): officers and paramedics talk about driving and getting a ride. c (1.2 to 9.2 s): officers joke about being police with a faint radio beep at the end. d (0.4 to 8.4 s): officers and a paramedic talk about a blood draw and a bite. None of the clips have a radio call about a child in a grey Honda.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c136af6ff9",
+   "question": "wildtrack-plaza-phone-walk",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam1",
+     16.429899810460732,
+     24.429899810460732
+    ],
+    [
+     "wildtrack-cam1",
+     39.35,
+     47.35
+    ],
+    [
+     "wildtrack-cam1",
+     101.81978330963723,
+     109.81978330963723
+    ],
+    [
+     "wildtrack-cam1",
+     0.8667044482613291,
+     8.866704448261329
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "c136af6ff9",
+    "clips": {
+     "c136af6ff9-a": "no",
+     "c136af6ff9-b": "yes",
+     "c136af6ff9-c": "no",
+     "c136af6ff9-d": "no"
+    },
+    "seen": "b: from 1-7 s a woman in a black quilted jacket with a beige backpack walks right-to-left across the foreground looking down at her phone. a: woman in a long black coat with no beige backpack. c: crowd of pedestrians, none matching. d: woman in a long dark coat with a brown handbag, no beige backpack.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c245dd22a2",
+   "question": "toulouse-hear-2-horn-9",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c9",
+     251.05151593520708,
+     259.0515159352071
+    ],
+    [
+     "toulouse-2-c9",
+     137.06733293383562,
+     145.06733293383562
+    ],
+    [
+     "toulouse-2-c9",
+     114.84304829207623,
+     122.84304829207623
+    ],
+    [
+     "toulouse-2-c9",
+     162.1845973019582,
+     170.1845973019582
+    ]
+   ],
+   "reply": {
+    "packet": "c245dd22a2",
+    "clips": {
+     "c245dd22a2-a": "no",
+     "c245dd22a2-b": "no",
+     "c245dd22a2-c": "no",
+     "c245dd22a2-d": "no"
+    },
+    "seen": "a: engine/vehicle noise at 0-3 s and footsteps/clacking at 4-8 s, no car horn in 1.1-9.1 s. b: quiet ambient outdoor noise in 2.1-10.1 s, no car horn. c: white van passes at 0-3 s, then quiet outdoor ambience in 4.8-12.8 s, no car horn. d: accelerating engine whine from 0-7 s fading away in 2.2-10.2 s, no car horn.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c30f08b5af",
+   "question": "chicago-s069",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-174",
+     4.117164198302656,
+     12.117164198302657
+    ],
+    [
+     "chicago-174",
+     43.70609927873655,
+     51.70609927873655
+    ],
+    [
+     "chicago-174",
+     34.702673072697756,
+     42.702673072697756
+    ],
+    [
+     "chicago-174",
+     20.5,
+     28.5
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "c30f08b5af",
+    "clips": {
+     "c30f08b5af-a": "no",
+     "c30f08b5af-b": "no",
+     "c30f08b5af-c": "no",
+     "c30f08b5af-d": "yes"
+    },
+    "seen": "a: officer walks down an alley past parked cars; radio asks about 'vehicles that were at each corner' and staying in 'positions up until we get confirmation', partly talked over by the officer asking a bystander if anyone ran through. b: officer walks past parked cars toward a garage; radio only says 'pick one' / 'go ahead'. c: officer walks past wooden porch stairs; radio repeats address '12625' and checks no officers were injured. d: judge 1.9-9.9 s; dispatcher on radio clearly states '...location until otherwise advised. Again, if you are assigned a perimeter location, do not move until otherwise advised.' (Says 'perimeter location' rather than the exact word 'corners'.)",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c79673ef6c",
+   "question": "police-air-16",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     789.7153026354657,
+     803.0153026354658
+    ],
+    [
+     "police-airport",
+     440.0,
+     453.3
+    ],
+    [
+     "police-airport",
+     176.03311631175325,
+     189.33311631175326
+    ],
+    [
+     "police-airport",
+     624.6115584057046,
+     637.9115584057047
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "c79673ef6c",
+    "clips": {
+     "c79673ef6c-a": "no",
+     "c79673ef6c-b": "yes",
+     "c79673ef6c-c": "no",
+     "c79673ef6c-d": "no"
+    },
+    "seen": "a: outdoors on an airport tarmac next to white police SUVs; officers fist-bump and the corporal with glasses and a yellow Taser walks past with an empty wheelchair at 9-12 s, no seated woman. b: judge 4.4-17.7 s; inside the airport gate area, a woman in a denim jacket sits with her hands behind her back while the corporal (two chevrons over FTO on his left sleeve) wearing glasses stands beside her at 6-17 s with a yellow Taser holstered on his right hip. c: inside the terminal, a woman in a cap and beige hoodie shows a phone video to an officer with bystanders around. d: the same corporal pushes the seated woman in a wheelchair through a doorway held open by another officer, standing behind the chair rather than beside her.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c95d06754b",
+   "question": "police-hou-04",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-house",
+     235.0,
+     256.5
+    ],
+    [
+     "police-house",
+     515.9920668175762,
+     537.4920668175762
+    ],
+    [
+     "police-house",
+     172.67926185314434,
+     194.17926185314434
+    ],
+    [
+     "police-house",
+     350.1562649771499,
+     371.6562649771499
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "c95d06754b",
+    "clips": {
+     "c95d06754b-a": "yes",
+     "c95d06754b-b": "no",
+     "c95d06754b-c": "no",
+     "c95d06754b-d": "no"
+    },
+    "seen": "a (0.5 to 22.0 s): an officer handcuffs a person in a black hoodie with a white floral pattern on the back on a kitchen floor near a blue island (7 to 18 s). b (5.2 to 26.7 s): officers escort a handcuffed man in a red shirt into a police SUV outdoors. c (2.0 to 23.5 s): an officer enters the front door with a gun drawn and clears the house; no handcuffing yet. d (4.0 to 25.5 s): the person in the black floral hoodie is already handcuffed in the living/dining area near the front door, then at 20 s the video cuts to a police car.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ce8761bb37",
+   "question": "chirla-many-025-cam7",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-025-cam7",
+     37.54184302347071,
+     45.54184302347071
+    ],
+    [
+     "chirla-025-cam7",
+     28.568514818800647,
+     36.56851481880065
+    ],
+    [
+     "chirla-025-cam7",
+     120.2790445440555,
+     128.2790445440555
+    ],
+    [
+     "chirla-025-cam7",
+     152.7596402762432,
+     160.7596402762432
+    ]
+   ],
+   "reply": {
+    "packet": "ce8761bb37",
+    "clips": {
+     "ce8761bb37-a": "no",
+     "ce8761bb37-b": "no",
+     "ce8761bb37-c": "no",
+     "ce8761bb37-d": "no"
+    },
+    "seen": "a: at most three people (navy hoodie, bearded man in dark top, woman in green/pink striped top). b: room starts empty, then the same three people walk in from 0:09 to 0:11. c: only two people (bearded man in dark top and person in black hoodie). d: one person in a black hoodie walks out at 0:03-0:04, then lights turn off and room is empty.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "cfa1a5aec3",
+   "question": "chicago-s034",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-331",
+     17.93838215133583,
+     25.93838215133583
+    ],
+    [
+     "chicago-331",
+     45.29671981121138,
+     53.29671981121138
+    ],
+    [
+     "chicago-331",
+     8.86929393310542,
+     16.869293933105418
+    ],
+    [
+     "chicago-188",
+     5.383395089888334,
+     13.383395089888335
+    ]
+   ],
+   "reply": {
+    "packet": "cfa1a5aec3",
+    "clips": {
+     "cfa1a5aec3-a": "no",
+     "cfa1a5aec3-b": "no",
+     "cfa1a5aec3-c": "no",
+     "cfa1a5aec3-d": "no"
+    },
+    "seen": "a (2.7-10.7 s): officer checks on the occupants in the crashed silver car while radio reads numbers 04033; nothing about rules. b (0.0-8.0 s): another officer runs up and asks what street it is, and the filming officer replies he doesn't know the street, not the rules. c (2.6-10.6 s): officer tells the injured person inside not to move and that help is on its way. d (2.1-10.1 s): officer drives a patrol car in the rain with wipers running; no crash scene or discussion of rules.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e4fd2d5e07",
+   "question": "chicago-slammed-1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-201",
+     39.01806799467804,
+     60.01806799467804
+    ],
+    [
+     "chicago-313",
+     24.31131154672588,
+     45.311311546725875
+    ],
+    [
+     "chicago-214",
+     14.218492663171322,
+     35.21849266317132
+    ],
+    [
+     "chicago-20",
+     0.5382095851093591,
+     21.53820958510936
+    ]
+   ],
+   "reply": {
+    "packet": "e4fd2d5e07",
+    "clips": {
+     "e4fd2d5e07-a": "no",
+     "e4fd2d5e07-b": "no",
+     "e4fd2d5e07-c": "no",
+     "e4fd2d5e07-d": "no"
+    },
+    "seen": "a (3.0 to 24.0 s): at 4 to 7 s a bystander shouts 'The man knocked out, y'all put him in the back of the car' (they say knocked out, not that police slammed a man on the ground). b (2.3 to 23.3 s): an officer walks along a residential street with radio traffic about a 638; no bystanders shouting. c (2.1 to 23.1 s): a transporting officer in a squad car tells a detainee he does not know what happened. d (0.1 to 21.1 s): officers secure an intersection and discuss tape while bystanders watch quietly.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  }
+ ],
+ "date": "2026-12-28"
+}

@@ -1,0 +1,1468 @@
+{
+ "verifier": "gemini-helium-medium-02be3d38",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "code": "9338d9e9f877",
+ "checks": [
+  {
+   "packet": "7131c3ee3e",
+   "question": "agentvid-008",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-08",
+     0.0,
+     220.52
+    ]
+   ],
+   "reply": {
+    "packet": "7131c3ee3e",
+    "outcome": "fine",
+    "seen": "Around 3:24 to 3:35 an elephant walks up to seated guests under trees and raises its trunk while people wave. Four people raise or wave their hands: a grey-haired man at the bottom-left (3:26 to 3:31), a blonde woman in a patterned top at the bottom-center (3:26 to 3:29), a dark-haired woman at the bottom-right edge (hand visible 3:27 to 3:29, head and waving hand visible at 3:34), and the guide standing next to the elephant raising his left arm beside its head (3:26 to 3:28). Note that the grass scene at 1:34 to 1:37 has no seated guests waving.",
+    "why": "Four people visibly wave or raise their hands in the greeting scene, including the guide standing next to the elephant, and both blind checkers chose 4. No change is needed."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "01486800f4",
+   "question": "agentvid-035",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-34",
+     0.0,
+     849.01
+    ]
+   ],
+   "reply": {
+    "packet": "01486800f4",
+    "outcome": "fix",
+    "seen": "0:00 to 1:17 is a fast-cut preview montage with brief clips of stops from later in the video. After 1:17, the first full traffic stop is a silver/grey sedan (about 1:46 to 4:07), the second is a white sedan (about 4:42 to 7:39), and the third is a dark grey sedan (about 8:50 to 13:33). At 7:23 to 7:29 during the second stop after 1:17, the officer clearly says she is giving the driver a warning for the seatbelt. The answer 2 is right, but the question should clarify that numbering starts at 1 after 01:17.",
+    "why": "The opening montage contains flashes of stops before 01:17, so the question should state explicitly that stop numbering starts at 1 after 01:17.",
+    "change": {
+     "question": "In this traffic stop video, which numbered unique speeding stop involves a driver who is not wearing a seatbelt? Consider only the stops that occur after 01:17, counting from 1 starting after 01:17."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "1330084f27",
+   "question": "bddx-why-221e384a-01853288-23",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "bddx-221e384a-01853288",
+     0.0,
+     27.61999999999989
+    ]
+   ],
+   "reply": {
+    "packet": "1330084f27",
+    "outcome": "fine",
+    "seen": "Confirmed on 1330084f27-a.jpg. As the camera car comes to a stop at 0:23, a tan/gold minivan crosses directly in front of it from the right lane into its lane. The traffic light ahead is still green at 0:23, 0:24, and 0:25, and only turns yellow at 0:26 after the car has already stopped.",
+    "why": "At 0:23 the car stops as another moving vehicle crosses in front of it while the light is still green, so the existing answer A is accurate."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "b86e20d0bc",
+   "question": "chad-hat",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     0,
+     74.97
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.0
+    ]
+   ],
+   "reply": {
+    "packet": "b86e20d0bc",
+    "outcome": "fix",
+    "seen": "In b86e20d0bc-b (confirmed from b86e20d0bc-b.jpg, camera 3), the woman in a yellow top and white sun hat stands on the pavement beside the dark blue SUV from 0 to 79 s while two people play with yellow paddles. In b86e20d0bc-a (video frames viewed, camera 4, chad-s3-4), after two people help someone lying on the asphalt, the woman in a yellow top and white sun hat walks out onto the pavement beside the dark blue SUV around 23 to 25 s and stays along the pavement near the SUV through 74 s.",
+    "why": "Another moment on camera 4 also shows the woman in a yellow top and white sun hat standing on the pavement beside the dark blue SUV, so it should be added to the marked moments.",
+    "change": {
+     "moments": [
+      {
+       "event": 1,
+       "clip": "b86e20d0bc-b",
+       "start": 0,
+       "end": 79.0
+      },
+      {
+       "event": 1001,
+       "clip": "b86e20d0bc-a",
+       "start": 23,
+       "end": 74
+      }
+     ]
+    }
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "acd224aae3",
+   "question": "chad-asked-u31-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "acd224aae3",
+    "outcome": "fine",
+    "seen": "Video frames viewed on acd224aae3-a.mp4. From 0:00 to 0:56 the woman in the yellow top and white sun hat stands on the paved sidewalk talking. Around 1:00 she walks out into the open asphalt of the car park toward the area in front of the dark blue Volvo SUV, and the clip ends at 1:05 before she reaches any vehicle.",
+    "why": "The footage ends before the woman reaches any vehicle, so it cannot be determined which one she goes to. Because the answer is already cant_tell and the rule allows it, the question and answer are right as they are."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "14d56244d2",
+   "question": "chad-asked-u05-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     0.0,
+     74.97
+    ]
+   ],
+   "reply": {
+    "packet": "14d56244d2",
+    "outcome": "fine",
+    "seen": "a: From 0 to 6 s, a man sits on a wire chair outside shop 111 holding a small yellow item, then stands and walks over to another man who falls in the car park. The yellow item is far too small and distant to read any title.",
+    "why": "The title on the yellow item cannot be read in the footage, so can't tell is the correct answer as the rule specifies."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "0b0bd7221e",
+   "question": "chad-asked-u36-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-4",
+     0.0,
+     74.97
+    ]
+   ],
+   "reply": {
+    "packet": "0b0bd7221e",
+    "outcome": "fine",
+    "seen": "a: A bald man in a black T-shirt and blue shorts walks along the pavement from the patio area past the shops, passes the small round table around 1:06 to 1:08, and exits off the bottom-left edge of the frame. He never enters the shop on the left, returns to the patio, crosses the road, or goes to the dark blue SUV.",
+    "why": "After walking past the small round table, the man exits off the bottom-left edge of the frame without doing any of the listed options, so can't tell is the right answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "5cc7145a30",
+   "question": "chad-asked-u41-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     0.0,
+     16.97
+    ]
+   ],
+   "reply": {
+    "packet": "5cc7145a30",
+    "outcome": "fine",
+    "seen": "a: Throughout the 17 s clip, there is 1 small round table with wire chairs outside the nearest shop awning (111) on the left. Past the planter under the next awning, rows of wire chairs stand against the wall with no small round tables between them. A man in a checkered shirt walks down the pavement from 6 to 10 s and kneels from 11 to 16 s.",
+    "why": "Only 1 small round table is on the pavement outside the shop on the left; the chairs further along under the next awning have no tables visible with them."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "7cb094e849",
+   "question": "chad-asked-u30-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ],
+    [
+     "chad-s2-2",
+     0.0,
+     65.0
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.05
+    ],
+    [
+     "chad-s2-4",
+     0.0,
+     64.97
+    ]
+   ],
+   "reply": {
+    "packet": "7cb094e849",
+    "outcome": "fine",
+    "seen": "a (cam 1): dark SUV drives left-to-right at 1:00 to 1:04, no plate readable. b (cam 2): dark SUV drives right-to-left at 0:57 to 1:04, no front plate and rear plate unreadable. c (cam 3): dark SUV passes at 1:10 to 1:16, no front plate and rear plate blurred/unreadable. d (cam 4): dark SUV drives toward camera at 0:55 to 1:04 with no front number plate.",
+    "why": "The dark SUV has no front number plate and its rear plate is never readable from any camera angle, so can't tell is the right answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "23a211cabb",
+   "question": "chad-asked-x04-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s3-3",
+     0.0,
+     70.04
+    ]
+   ],
+   "reply": {
+    "packet": "23a211cabb",
+    "outcome": "fine",
+    "seen": "a: Throughout the 70 s clip, a tiny crushed plastic bottle lies on the asphalt near the bottom-left edge of the frame. It is far too small, crumpled, and distant to make out any brand name or label text.",
+    "why": "The crushed plastic bottle's label is too small and distant to read, so can't tell is the correct answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "c6c6e506e1",
+   "question": "chad-asked-x03-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-1",
+     0.0,
+     9.98
+    ]
+   ],
+   "reply": {
+    "packet": "c6c6e506e1",
+    "outcome": "fine",
+    "seen": "a: Throughout the 10 s clip, a black vehicle cover sits far away and partly cropped at the top-right edge of the frame. No red and white patch or brand text can be seen or read.",
+    "why": "The black cover is too far away and cropped for any patch or brand name to be read, so can't tell is the correct answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "7bd5109437",
+   "question": "chad-seq-u30-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ],
+    [
+     "chad-s2-2",
+     0.0,
+     65.0
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     80.05
+    ],
+    [
+     "chad-s2-4",
+     0.0,
+     64.97
+    ]
+   ],
+   "reply": {
+    "packet": "7bd5109437",
+    "outcome": "fine",
+    "seen": "a (cam 1): dark SUV drives left-to-right at 1:00 to 1:04 with no readable plate. b (cam 2): dark SUV drives past at 0:59 to 1:02, no front plate and rear plate blurred. c (cam 3): dark SUV drives past at 1:11 to 1:16, no front plate and rear plate blurred. d (cam 4): two people play with yellow paddles on the right; at 0:57 to 1:04 the dark SUV drives toward the camera clearly showing no front number plate.",
+    "why": "The dark SUV has no front plate and its rear plate is blurred and unreadable across all views, so can't tell is the right answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "e10d29a8b3",
+   "question": "chad-seq-u41-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     0.0,
+     16.97
+    ]
+   ],
+   "reply": {
+    "packet": "e10d29a8b3",
+    "outcome": "fine",
+    "seen": "a: Throughout the 17 s clip, there is 1 small round table with wire chairs right outside the glass door of shop 111 on the left. Further along past the planter under the next awning, rows of empty wire chairs stand along the wall with no visible round tables. A man in a checkered shirt walks down the pavement from 6 to 10 s and kneels from 11 to 16 s.",
+    "why": "There is unmistakably 1 small round table right outside the glass door on the left, and the chairs further down under the next awning have no tables visible with them."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "ca6eac07a5",
+   "question": "chicago-s042",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-347",
+     0.0,
+     56.76
+    ]
+   ],
+   "reply": {
+    "packet": "ca6eac07a5",
+    "outcome": "fine",
+    "seen": "In ca6eac07a5-a (0.0 to 56.8 s), dispatch calls 15 Henry starting around 6-15 s and at 24-27 s asks how things are going at Whitworth (or on that job) and whether they can take another call. What 15 Henry is dealing with there is never stated or shown. At 37-55 s dispatch reads out a separate mental health disturbance call involving a man inside a business. None of the four options is supported.",
+    "why": "The footage never states or shows what the unit is dealing with at Whitworth, so \"can't tell\" is correct."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "53436452b0",
+   "question": "chicago-asked-u16-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "53436452b0",
+    "outcome": "fine",
+    "seen": "In 53436452b0-a (0.0 to 60.2 s), the officer walks out of the car park into an alley around 7-11 s past black bins and a black fence. The small white sign on the fence post is visible around 9-10.5 s (partially crossed by the officer's hand at 10.0 s), and at high resolution it is far too small and blurry to read any text.",
+    "why": "The text on the small white sign is too small and blurry to read in the footage, so \"can't tell\" is correct."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "0239660cd0",
+   "question": "chicago-asked-l24-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "0239660cd0",
+    "outcome": "fix",
+    "seen": "In 0239660cd0-a (0.0 to 60.1 s), the officer pans across the road between 44 s and 59 s. Leaving out the white police SUV at the right edge closest to the camera (unit 9167), directly across the road in front of the Subway sign there is one clearly white Chicago Police SUV. Further right along the same brick building, behind a standing person and a pole around 48-57 s, there is a second marked Chicago Police vehicle with blue-and-white checkered markings and a roof lightbar, which has a lower sedan-like profile and looks greyer in shadow, parked in front of the adjacent shop bay of the same building.",
+    "why": "The second parked police vehicle along the same building looks lower like a sedan and sits slightly past the sandwich shop sign, so changing \"white police SUVs\" and \"the sandwich shop\" to \"marked police vehicles\" and \"the building with the sandwich shop\" makes the count of 2 unambiguous.",
+    "change": {
+     "question": "How many marked police vehicles are parked across the road, in front of the building with the sandwich shop?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "c6f530281d",
+   "question": "chicago-asked-u15-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-318",
+     0.0,
+     60.17
+    ]
+   ],
+   "reply": {
+    "packet": "c6f530281d",
+    "outcome": "fine",
+    "seen": "In c6f530281d-a (0.0 to 60.2 s), the officer walks down an alley past a black boxy car parked by an open garage around 27-30 s. Viewed at high resolution, the car's front bumper and grille are missing with no front number plate attached, and the officer never goes behind the car to show the rear plate.",
+    "why": "The black boxy car has no front number plate and its rear plate is never shown, so \"can't tell\" is correct."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "04878c5f0c",
+   "question": "chirla-people-025-cam2-60",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-025-cam2",
+     60.0,
+     150.0
+    ]
+   ],
+   "reply": {
+    "packet": "04878c5f0c",
+    "outcome": "fine",
+    "seen": "In 04878c5f0c-a (0.0 to 90.0 s, ignoring the robot on the right), there are 7 distinct people: (1) woman in green/orange patterned sweater (0-1 s), later in tan puffer jacket (25-39 s, 61-63 s); (2) bearded man with glasses, light blue jeans, and tan/grey shoes in black puffer vest over grey sweater (5-7 s, 37-39 s), grey sweater carrying black jacket (44-50 s), and black hooded jacket (73-74 s); (3) young man in navy BASEBALL sweatshirt and black pants (6-15 s), later in black jacket (74-81 s); (4) bearded man with glasses and receding brown hair in black/white/grey striped sweater and dark jeans (10 s in doorway, 43-44 s), who is handed a black jacket with a white sherpa collar at 43.5-44 s and walks back in wearing that same jacket, jeans, and brown shoes at 61.5-63.5 s; (5) bearded man in dark navy/teal top, olive/grey pants, and white sneakers (11-20 s, 43-46 s, 79-87 s); (6) shorter person in black jacket with white sleeve stripes, red/white top, and light grey wide-leg pants (13 s in doorway, 45-58 s, 69-71 s); (7) man in white HIGH PEAKS hoodie and blue jeans (65-72 s, 80-84 s).",
+    "why": "There are 7 distinct people. The person in the black jacket with a white sherpa collar is the same man seen earlier in the striped sweater, who was handed that jacket before walking out and returning in it."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "114c040f0d",
+   "question": "chirla-people-000-cam6-180",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-000-cam6",
+     180.0,
+     270.0
+    ]
+   ],
+   "reply": {
+    "packet": "114c040f0d",
+    "outcome": "fine",
+    "seen": "In 114c040f0d-a (0.0 to 90.0 s), there are 5 distinct people: (1) balding man with glasses, light glasses strap, black smartwatch on left wrist, plain black t-shirt, grey shorts, and black/white sneakers who walks down the hall and turns right at 2-5.5 s and later returns at 24-58 s; (2) man with full dark hair, no glasses, no watch, black t-shirt with white front lettering, dark grey shorts, and black/white sneakers at 6.5-24 s; (3) man in light grey/white graphic t-shirt and grey shorts carrying a red fire extinguisher (20-25 s, 41-45 s); (4) man in plain white t-shirt and black long pants carrying a red fire extinguisher (24-28 s, 42-56 s); (5) man in dark polo shirt with white collar trim and dark shorts pushing a cleaning cart (68-90 s).",
+    "why": "There are 5 distinct people. The two men in black t-shirts are clearly different individuals: one is balding with glasses and a plain shirt, while the other has full hair, no glasses, and white lettering on the front of his shirt."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "fbad25c4b4",
+   "question": "holoassist-says-z176-02-4",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z176-02",
+     0.0,
+     148.1500000000001
+    ]
+   ],
+   "reply": {
+    "packet": "fbad25c4b4",
+    "outcome": "fix",
+    "seen": "In fbad25c4b4-a (0.0 to 148.2 s), the instructor tells the person to empty the drip tray at 91 s. The person pours the liquid into the sink at 113-115 s and starts reassembling the tray. At 122 s they place an inner piece in backwards and the instructor says \"It goes the other way.\" (option A). After reassembling and sliding the drip tray back into the coffee machine at 140-142 s, the instructor says at 143-147 s that it is over and they can press the stop button of the recording (option C).",
+    "why": "Adding \"and puts it back in the machine\" removes the ambiguity between what is said right after pouring the tray out (option A) and what is said after completing the task and reinserting it (option C).",
+    "change": {
+     "question": "The person wearing the camera empties the drip tray and puts it back in the machine in this recording. What does the instructor say straight afterwards?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "769b4d912d",
+   "question": "kabr-next-130123-0020-2",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0020-2",
+     0.0,
+     223.81999999999994
+    ]
+   ],
+   "reply": {
+    "packet": "769b4d912d",
+    "outcome": "fine",
+    "seen": "In 769b4d912d-a (0.0 to 223.8 s), the middle zebra (above the adult and foal) feeds at the small bush at the beginning, then stands still with its head up for over two minutes (through about 153 s, still beside the bush). Around 153-161 s it walks a few steps forward/left away from the bush while briefly dipping its head over bare red dirt around 156-158 s (not a bush or grass tuft), then lifts its head and stands still again from 161-162 s until the end.",
+    "why": "After feeding at the bush, the middle zebra stands still with its head up and then walks a few steps left, matching option H. The brief dip of its head while stepping over bare dirt around 156-158 s is not a clear feeding spell."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "a36d1a40d9",
+   "question": "kabr-next-130123-0037-5",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0037-5",
+     0.0,
+     40.97000000000003
+    ]
+   ],
+   "reply": {
+    "packet": "a36d1a40d9",
+    "outcome": "fine",
+    "seen": "a: The zebra in the middle walks right from 0 to 3 s, stands still with its head up from 4 to 8.6 s, takes a couple of steps forward between 8.7 and 10 s (shifting forward relative to the ground patches), lowers its head to the sparse ground to feed from about 10.3 to 15.2 s, then raises its head and walks steadily right from 15.5 to 41 s.",
+    "why": "Straight after standing still with its head up, the zebra in the middle takes a couple of steps forward and then lowers its head to feed on the sparse ground. Because the rule explicitly counts brief walking (even a couple of steps) as walking and lowering the head to sparse ground as feeding, option A is correct."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "4e7a52ec68",
+   "question": "kabr-next-130123-0032-30",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0032-30",
+     0.0,
+     165.32999999999993
+    ]
+   ],
+   "reply": {
+    "packet": "4e7a52ec68",
+    "outcome": "fix",
+    "seen": "a: The zebra in the middle walks right from 0 to 11 s, then stands still with its head up from about 12 to 95 s. At 96 s it turns right and walks calmly and steadily to the right until 125 s (with a brief camera zoom/cut around 121-124 s). From 125 s to the end at 165 s it stands still with its head up. It does not trot or run.",
+    "why": "After its first spell standing still with its head up, the zebra walks calmly and then stands still with its head up again; it never trots or runs. Both the answer and the marked moments needed updating to reflect walking then standing still with its head up.",
+    "change": {
+     "answer": "D",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "4e7a52ec68-a",
+       "start": 96,
+       "end": 125
+      },
+      {
+       "event": 2,
+       "clip": "4e7a52ec68-a",
+       "start": 125,
+       "end": 165
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "4875b405b1",
+   "question": "kabr-next-160123flight1-0002-17",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-160123flight1-0002-17",
+     0.0,
+     174.83999999999997
+    ]
+   ],
+   "reply": {
+    "packet": "4875b405b1",
+    "outcome": "fix",
+    "seen": "a: The zebra in the middle stands still with its head up from 0 to 17.5 s. From 17.5 to 27.5 s it dips its head slightly and takes several steps pivoting clockwise to face the green bush on the right. From 27.5 to 106 s (and continuing with minor pauses to 174.8 s) it feeds on the bush.",
+    "why": "The zebra clearly steps and pivots clockwise between 17.5 and 27.5 s before feeding on the bush, so adding a sentence to the rule clarifying that brief walking (even a couple of steps or pivoting in place) counts as walking resolves the reported ambiguity while keeping answer G.",
+    "change": {
+     "rule": "Only the animal that stays in the middle of the picture counts. Brief walking (even a couple of steps or pivoting in place) counts as walking. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "c98fc1dd83",
+   "question": "meva-order-person_closes_vehicle_door-person_enters_vehicle-clip-2018-03-15-14-55-00-15-00-00-school-G421",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-55-00-15-00-00-school-G421",
+     0.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "c98fc1dd83",
+    "outcome": "drop",
+    "seen": "a: The entire 300 s recording shows an indoor lobby/cafe with people seated at tables, standing near a snack/coffee counter, and walking across the room. Through the glass doors is a brick courtyard. Around 244 to 253 s a man walks from the back to sit at a table while others talk near the counter. No vehicles appear anywhere.",
+    "why": "The recording shows an indoor lobby and cafe with no vehicles visible at any time, so neither a vehicle's door being closed nor someone getting into a vehicle happens."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "72dfe39764",
+   "question": "meva-count-vehicle_turns_left-clip-2018-03-09-10-30-01-10-35-01-bus-G505",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-bus-G505",
+     0.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "72dfe39764",
+    "outcome": "fix",
+    "seen": "a: The driveway and lot are empty until 133 s, when one silver minivan enters from the right, follows the curved driveway counterclockwise around the grass island (passing behind the canopy edge/pillar around 137-141 s), and exits off the left edge at 150 s. Its path curves noticeably more steeply than the fisheye curvature of the canopy roof edge. No other vehicles appear in the 300 s recording.",
+    "why": "One silver minivan follows the curved driveway round a clear left bend (from the driver's point of view) from about 133 to 150 s, and no other vehicles appear, so the count should be 1 rather than 0.",
+    "change": {
+     "moments": [
+      {
+       "event": 1001,
+       "clip": "72dfe39764-a",
+       "start": 133,
+       "end": 150
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "ae11609e0b",
+   "question": "meva-order-vehicle_drops_off_person-person_opens_vehicle_door-clip-2018-03-15-14-55-00-15-00-00-school-G339",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-55-00-15-00-00-school-G339",
+     0.0,
+     299.99999999999994
+    ]
+   ],
+   "reply": {
+    "packet": "ae11609e0b",
+    "outcome": "drop",
+    "seen": "a: At 221 to 235 s the camera shows a man walking away from an already-parked black car that neither arrives nor leaves on camera, while a silver SUV drives past without stopping. At 283 to 296 s a white pickup truck stops, a passenger in a blue shirt opens the door at 283 s, goes to hand something to a person on a scooter, and walks back toward the truck before the camera pans away at 298 s. No completed vehicle drop-off is shown.",
+    "why": "The question presupposes that a vehicle dropping someone off occurs once in this recording, but the marked black car is already parked and never leaves, and the person exiting the white pickup truck returns to it before the camera pans away."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "1a01c32224",
+   "question": "meva-order-vehicle_reverses-vehicle_turns_right-clip-2018-03-07-17-25-00-17-30-00-school-G638",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-25-00-17-30-00-school-G638",
+     0.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "1a01c32224",
+    "outcome": "drop",
+    "seen": "a: Throughout the 300 s clip the camera looks out over a yard toward a tiny strip of road at the far upper-right edge behind building steelwork. Around 80 to 108 s multiple vehicles pass along that distant road, including a white SUV (80-86 s), a black sedan (102-104 s), and a red car (106-108 s). Additional vehicles pass elsewhere in the 300 s clip. No vehicle clearly reverses.",
+    "why": "Multiple vehicles pass along the small, partially obstructed strip of road at the far upper-right edge, and no vehicle can be clearly seen reversing, so the question's presupposition that each event happens once is false."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "3d3706297a",
+   "question": "meva-order-person_embraces_person-person_enters_vehicle-clip-2018-03-15-15-00-06-15-05-06-hospital-G341",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-00-06-15-05-06-hospital-G341",
+     0.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "3d3706297a",
+    "outcome": "drop",
+    "seen": "a: Across the 300 s clip of the transit building and parking lot, no clear hug occurs. Between 68 and 73 s two people (one in dark clothes, one in tan/camo clothes) walk close together across the circular concrete patio and overlap from the camera's perspective before meeting a third person near the building corner at 77 s; no arm around a neck, back, or waist is distinguishable. Two people also stand near the silver SUVs on the far right at 67-72 s without clearly hugging. Around 79-83 s the person in tan/camo walks toward the silver SUV.",
+    "why": "The question presupposes that people hugging occurs once in this recording, but no clear hug can be seen; the people walking across the circular concrete patio merely overlap from the camera's viewpoint."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "97713101b9",
+   "question": "meva-asked-mcc-s04-t2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "97713101b9",
+    "outcome": "fix",
+    "seen": "a: the woman with glasses and a dark cardigan sits at the round table facing toward the camera-right. From 134 to 145 s (2:14 to 2:25) she raises her left hand (the arm on the viewer's right, next to the silver laptop) to her left ear to hold the phone while her right arm stays down on her left side, then lowers her left hand back down at 146 s.",
+    "why": "The woman holds the phone to her left ear with her left hand, not her right hand.",
+    "change": {
+     "answer": "B"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "1462660087",
+   "question": "meva-asked-mts-u11-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "1462660087",
+    "outcome": "fine",
+    "seen": "a: silent fixed-camera waiting-room footage from 0 to 180 s. A man in a grey/black striped top stands at the ticket window from roughly 35 to 120 s. There is no audio and the camera is too far from the window to see or hear any destination.",
+    "why": "The rule explicitly says the answer is can't tell when the footage cannot settle it, and this silent wide shot makes the destination impossible to determine."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "5d30d18ae6",
+   "question": "meva-asked-pp2-s28-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G639",
+     0.0,
+     182.0
+    ]
+   ],
+   "reply": {
+    "packet": "5d30d18ae6",
+    "outcome": "fine",
+    "seen": "a: from 0 to 34 s, the concrete landing/ledge at the bottom of the steps is clearly visible. Near the bottom-right handrail at the lower edge of the frame, two clear plastic bottles are standing side by side on the ledge throughout the first 30 seconds.",
+    "why": "Two plastic bottles are clearly standing side by side on the ledge at the bottom of the steps throughout the first 30 seconds."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "6fdb800f29",
+   "question": "meva-asked-pp2-u03-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G423",
+     0.0,
+     182.0
+    ]
+   ],
+   "reply": {
+    "packet": "6fdb800f29",
+    "outcome": "fine",
+    "seen": "a: silent fixed-camera corridor footage from 0 to 182 s. Around 30 to 33 s two people walk side by side down the corridor and turn left around the corner out of sight. The camera never shows what is around that corner.",
+    "why": "The rule allows can't tell when the footage cannot settle the question, and what the two people do after turning out of sight cannot be seen or heard."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "c7fcc08221",
+   "question": "meva-asked-mcc-u11-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-school-G638",
+     0.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "c7fcc08221",
+    "outcome": "fine",
+    "seen": "a: silent high-angle outdoor surveillance footage from 0 to 180 s. Two cyclists stop briefly beside the man sitting on the wall (around 10 to 23 s and around 142 to 156 s), but there is no audio and the camera is too far away to tell what is said.",
+    "why": "The rule allows can't tell when the footage cannot settle the question, and this silent distant footage gives no way to hear or read what the cyclist says."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "3613b7074b",
+   "question": "meva-asked-mts-s28-t1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     75.0,
+     127.0
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     125.0,
+     178.41137364366568
+    ]
+   ],
+   "reply": {
+    "packet": "3613b7074b",
+    "outcome": "fine",
+    "seen": "a: the woman in a dark red jacket and black hat walks to the corner chair by the white double doors and sits down around 24 to 28 s (within marked 23 to 32 s). b: she stands in front of the same chair looking at her phone at 46 s and sits down around 48 to 50 s (within marked 46 to 53.4 s).",
+    "why": "Both times the woman sits down on the corner chair are already marked as valid events for this find_one question."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "76add25a64",
+   "question": "minerva--g1O2PNqDzw-5a05909f5ab9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--g1O2PNqDzw",
+     0.0,
+     269.4
+    ]
+   ],
+   "reply": {
+    "packet": "76add25a64",
+    "outcome": "fine",
+    "seen": "a: with audio, the traveler goes for 3 swims. First, at 23 s he says it is 8 in the morning and he is about to go for a swim, followed by swimming shots in the sea at 34 to 41 s. Second, at 120 to 135 s he dives over inflatables into a swimming pool and swims with friends. Third, from 153 to 187 s he swims in the sea at sunset with a friend.",
+    "why": "The footage with its audio clearly shows three swims: one in the sea in the morning, one in the pool in the afternoon, and one in the sea at sunset."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "26441deb30",
+   "question": "minerva--ODflyuHFr0-c9b8a25a01ff",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--ODflyuHFr0",
+     0.0,
+     224.56
+    ]
+   ],
+   "reply": {
+    "packet": "26441deb30",
+    "outcome": "fix",
+    "seen": "a: two slices of bread are prepared side by side. Between 1:31 and 1:41, each slice gets 9 cucumber slices in a 3x3 grid (18 total). Between 2:22 and 2:31, the left slice gets 4 tomato slices in a 2x2 grid, while the right slice gets 6 tomato slices (two extra overlapping slices placed at 2:27.5 and 2:29.5), for 10 tomato slices total. That gives 9 - 4 = 5 more on the left sandwich (E), 9 - 6 = 3 more on the right sandwich (A), and 18 - 10 = 8 more across both sandwiches (D).",
+    "why": "Two sandwiches are assembled side by side with different numbers of tomato slices (4 on the left, 6 on the right, 10 total) and 9 cucumber slices on each (18 total). Saying 'the sandwich' in the singular makes options A (3), E (5), and D (8) all defensible; specifying 'across both sandwiches' makes option D uniquely correct.",
+    "change": {
+     "question": "How many more cucumbers are there across both sandwiches compared to tomatoes?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "b7ade5e2e5",
+   "question": "minerva-IEP7f0uWURs-a54d9e62f109",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-IEP7f0uWURs",
+     0.0,
+     221.18
+    ]
+   ],
+   "reply": {
+    "packet": "b7ade5e2e5",
+    "outcome": "fix",
+    "seen": "a: at 3:26 to 3:31, the patch on the right chest of the comedian's vest clearly reads 'Suur Savo' on two lines, not 'Suui' Savo.'",
+    "why": "Option D contains a typo: the patch on the vest reads 'Suur Savo', not 'Suui' Savo.'",
+    "change": {
+     "options": {
+      "A": "Surf's Up.",
+      "B": "Radical.",
+      "C": "Billabong.",
+      "D": "Suur Savo.",
+      "E": "Heʻenalu."
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "07568fdfe1",
+   "question": "minerva-mfS9bBj6IcQ-30bc7b08cf4e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-mfS9bBj6IcQ",
+     0.0,
+     292.74
+    ]
+   ],
+   "reply": {
+    "packet": "07568fdfe1",
+    "outcome": "fix",
+    "seen": "a: at 3:40.5 to 3:41.0 (220.5-221.0 s), the soccer ball hits and bounces off the white crossbar of the goal. At 3:42.0 to 3:43.0 (222.0-223.0 s), the ball drops and bounces on the grass next to the right shoulder and right side of the head of the detective in the brown fur-collared jacket lying on his back, without hitting his head or stomach. The previously marked range (215.0-217.0 s) is before the kick hits the crossbar.",
+    "why": "After bouncing off the crossbar, the soccer ball drops onto the grass to the right of the detective lying on his back and does not hit his head. The marked moment was also a few seconds too early.",
+    "change": {
+     "answer": "E",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "07568fdfe1-a",
+       "start": 220.5,
+       "end": 223.5
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "0f1b75e76a",
+   "question": "minerva-vw8viezKTp8-95d57fdc33bf",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-vw8viezKTp8",
+     0.0,
+     282.1
+    ]
+   ],
+   "reply": {
+    "packet": "0f1b75e76a",
+    "outcome": "fix",
+    "seen": "a: at 3:23 to 3:25, the old man with glasses walks under a glass-roofed gazebo beside a body of water and sets down his briefcase. At 3:29 to 3:30 he sits down on the bench, and at 3:32 to 3:36 he pulls out his cellphone from his jacket pocket while seated.",
+    "why": "The old man is sitting down inside the gazebo when he pulls out his cellphone, not standing.",
+    "change": {
+     "question": "Where is the old man with glasses sitting when he pulls out his cellphone?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "1d5f33cd28",
+   "question": "minerva-S4uJa0eY3QQ-5dbfec4b3fd0",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-S4uJa0eY3QQ",
+     0.0,
+     228.82
+    ]
+   ],
+   "reply": {
+    "packet": "1d5f33cd28",
+    "outcome": "fix",
+    "seen": "a: at 0:38, a clear whistle is heard during the selfie shot of the blonde woman in a peach jacket on a forest trail (0:35-1:01). The next 4 shots are: 1) three people on a gravel forest road (1:02-1:09), 2) close-up of hawks landing on a glove by green bushes (1:10-1:16), 3) crowd watching a hawk land on a woman in a lavender jacket (1:17-1:34), and 4) selfie shot on a straight gravel road in an overgrown forest (1:34-1:41). Shot 5 (1:41-1:47) is the paved sidewalk between mowed grass.",
+    "why": "The fourth shot after the whistle is the straight gravel road in an overgrown forest (option E); the sidewalk between mowed grass (option D) is the fifth shot.",
+    "change": {
+     "answer": "E",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "1d5f33cd28-a",
+       "start": 62.0,
+       "end": 101.0
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "656bb6c16a",
+   "question": "minerva--ooQI03JqYM-75dc14e96dd9",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--ooQI03JqYM",
+     0.0,
+     268.5
+    ]
+   ],
+   "reply": {
+    "packet": "656bb6c16a",
+    "outcome": "fine",
+    "seen": "a: on-screen name cards appear for: 1) Patriko Mujuuka (0:04, host intro), 2) Artin Pro (0:20, producer), 3) Teacher Mpamire (0:24, sings), 4) Godi Godi (1:12, sings), 5) Alex Muhangi (1:44, sings), and 6) Richard (Amosii) (2:20-2:21, starts singing). The other options (00:56, 01:34, 03:12, 03:45) do not match the start of any named comedian's verse.",
+    "why": "Counting the people introduced with on-screen name cards puts Richard (Amosii) sixth at 02:21, and none of the other options match the start of another introduced comedian's singing."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "2233ba818a",
+   "question": "otw-find-opening-trunk-00208",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00513",
+     0,
+     13.669999999999845
+    ],
+    [
+     "otw-00172",
+     0,
+     30.34403818094471
+    ],
+    [
+     "otw-00208",
+     0.0,
+     34.144999999999996
+    ]
+   ],
+   "reply": {
+    "packet": "2233ba818a",
+    "outcome": "fix",
+    "seen": "a: a man in a green shirt and blue cap pulls a purple suitcase to a silver minivan and opens its rear boot from 5.0 to 6.5 s (loads suitcase, closes at 11-12 s). b: a person in a light hoodie carrying a red/orange box walks behind a parked dark green minivan and its rear boot opens from 8.0 to 9.5 s (closes around 12-13 s). c: a person in a black hoodie and tan pants carrying a cardboard box opens the rear boot of a tan SUV at 9.4 to 10.9 s (already marked as event 1).",
+    "why": "Both of the other recordings also clearly show someone opening a car boot, so they have been added as valid moments.",
+    "change": {
+     "moments": [
+      {
+       "event": 1,
+       "clip": "2233ba818a-c",
+       "start": 9.4,
+       "end": 10.9
+      },
+      {
+       "event": 1001,
+       "clip": "2233ba818a-a",
+       "start": 5.0,
+       "end": 6.5
+      },
+      {
+       "event": 1002,
+       "clip": "2233ba818a-b",
+       "start": 8.0,
+       "end": 9.5
+      }
+     ]
+    }
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "52e7e18710",
+   "question": "otw-find-dismounting-bike-00005",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00005",
+     0.0,
+     31.96
+    ]
+   ],
+   "reply": {
+    "packet": "52e7e18710",
+    "outcome": "drop",
+    "seen": "a: at 4 to 6 s a man in a grey shirt, jeans, and dark cap walks in from the left pushing a small pink child's bicycle beside him. From 7 to 9 s he opens the rear door of a dark blue SUV, from 10 to 16 s he lifts the bicycle into the back seat, and at 18 to 20 s he closes the door and walks off. He never rides or gets off the bicycle.",
+    "why": "The man walks in pushing a small child's bicycle and loads it into the back seat of a dark blue SUV, never riding or getting off it, and no other moment in the footage shows someone getting off a bicycle."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "e14aea3ec8",
+   "question": "otw-find-talking-on-phone-00320",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00320",
+     0.0,
+     36.515
+    ],
+    [
+     "otw-00321",
+     0,
+     42.41636556591871
+    ]
+   ],
+   "reply": {
+    "packet": "e14aea3ec8",
+    "outcome": "fix",
+    "seen": "a: from about 7 to 16 s a man in a grey t-shirt and black shorts holding a long red pole over his shoulder holds a phone near his face and ear next to a white car. b: a person in a brown hooded coat closes a blue sedan's door at 14 to 15 s, looks at and dials a phone at 16 to 19 s, and holds the phone to their left ear as if talking on a call from 19.5 to 26.0 s before lowering it.",
+    "why": "A second person in a brown hooded coat also holds a phone to their ear as if talking on a call, so that moment should be added.",
+    "change": {
+     "moments": [
+      {
+       "event": 1,
+       "clip": "e14aea3ec8-a",
+       "start": 8.8,
+       "end": 16.2
+      },
+      {
+       "event": 1001,
+       "clip": "e14aea3ec8-b",
+       "start": 19.5,
+       "end": 26.0
+      }
+     ]
+    }
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "f2001fcc7e",
+   "question": "otw-find-dismounting-bike-00000",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00000",
+     0.0,
+     35.065
+    ]
+   ],
+   "reply": {
+    "packet": "f2001fcc7e",
+    "outcome": "drop",
+    "seen": "a: from about 8 to 13 s a man in black clothes and a dark cap walks into frame from the left already walking beside and pushing a bicycle past a parked black Jeep, going behind it. He walks back out at 19 to 20 s empty-handed. He never rides or gets off the bicycle.",
+    "why": "The man walks past already pushing the bicycle and never rides or gets off it, and no other moment in the footage shows someone getting off a bicycle."
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "c487fea9ab",
+   "question": "otw-asked-u10-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00310",
+     0.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "c487fea9ab",
+    "outcome": "fine",
+    "seen": "a: throughout the 138 s clip the small yellow-and-green box behind the windscreen of the parked blue car is too distant, blurry, and obscured by reflections to read any brand name, and nobody moves it closer to the camera.",
+    "why": "The brand on the box behind the windscreen cannot be read in the footage, so can't tell is the right answer under the rule."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "073fd1aace",
+   "question": "reva-qa-train_007425",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0112",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "073fd1aace",
+    "outcome": "fix",
+    "seen": "a: at 0:09 a dark car crosses the white bridge near the bottom-left heading toward the left. At 0:12 to 0:13 it reappears moving leftward along the road near the pond toward the left edge of the frame and exits on the left by 0:14.",
+    "why": "The dark car crosses the bridge and continues moving from right to left along the road near the pond.",
+    "change": {
+     "answer": "C"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "8ae74b8821",
+   "question": "reva-qa-train_007699",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0131",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "8ae74b8821",
+    "outcome": "fine",
+    "seen": "a: at 0:00 to 0:02 the large L-shaped grey-roofed building on the left of the road and the closest houses on the right both sit a short, similar setback across a sidewalk and narrow lawn/trees from the road curb.",
+    "why": "At the start of the video the large building on the left and the closest houses on the right are set back from the road by roughly the same distance."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "20a3524cd5",
+   "question": "reva-qa-train_007753",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0012",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "20a3524cd5",
+    "outcome": "fine",
+    "seen": "a: from 0:00 to 0:24 the massive connected flat-roofed industrial complex in the background stretches in a straight diagonal line across the upper part of the frame, while smaller warehouses sit in front of it.",
+    "why": "The large connected industrial complex in the background clearly stretches in a straight line, so linear arrangement is the best option."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "6d8dffb913",
+   "question": "reva-qa-train_007763",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0012",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "6d8dffb913",
+    "outcome": "fix",
+    "seen": "0 to 24 s: oblique aerial drone shot moving over an industrial complex (no audible sound). The massive flat-roofed white and grey main industrial building spans the upper-right half of the frame. The large open storage yard with stacked materials and equipment sits on the left side of the frame (below-left of the massive building and beyond a smaller building at the bottom left). A dense green tree line borders the upper-right edge behind the massive building.",
+    "why": "In an oblique aerial view, 'in front of' and 'behind' are ambiguous relative to the camera. Rewording the options to use clear picture-relative positions removes the overlap with 'to the left of' while keeping A as the only correct option.",
+    "change": {
+     "options": {
+      "A": "The storage yard is nearer the left side of the picture than the main industrial buildings",
+      "B": "The storage yard is nearer the right side of the picture than the main industrial buildings",
+      "C": "The storage yard is across the tree line near the upper-right edge of the picture",
+      "D": "The storage yard is surrounded on all four sides by the main industrial buildings"
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "cfa50f9266",
+   "question": "reva-qa-train_008058",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0031",
+     48.0,
+     66.0
+    ]
+   ],
+   "reply": {
+    "packet": "cfa50f9266",
+    "outcome": "fine",
+    "seen": "0 to 18 s: top-down drone flight (silent). At 0 to 2 s a white-roofed building appears in the foreground away from the cemetery. At 13 to 17 s the large white-roofed building on the left sits directly next to the grassy field with white headstones along its top edge, while the gravel lane that runs alongside the trees toward the curved road lies farther to the right beyond a small dark-roofed outbuilding, a tree, and parked white vehicles.",
+    "why": "The building's edge directly borders the grassy field with headstones, whereas the gravel lane running alongside the trees is clearly farther away across the small outbuilding and parked vehicles. Mentioning the adjacent grassy field with headstones also clearly identifies which building is meant, so B is correct as written."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "7e0473f57a",
+   "question": "reva-qa-train_009917",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "reva-0227",
+     48.0,
+     72.0
+    ]
+   ],
+   "reply": {
+    "packet": "7e0473f57a",
+    "outcome": "fix",
+    "seen": "0 to 24 s: aerial drone flight moving upward over a paved road beside trees and a parking lot (silent). Checked 0 to 12 s at 2 fps against fixed road landmarks: two white cars are both traveling up the road toward the top right. The lower white car moves from near the power lines past successive trees toward the blue tarp and parking lot from 0 to 11.5 s; the upper white car moves past the upper trees and into the parking lot area from 0 to 7 s.",
+    "why": "There are two white cars moving along the paved road in the first half of the recording rather than one, and both travel from the bottom left to the top right relative to the ground. Changing 'the white car' to 'the white cars' fixes the premise with the smallest change.",
+    "change": {
+     "question": "Along the paved road (relative to the ground rather than the camera's movement), what is the direction of movement of the white cars visible in the first half of the video?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "2008be472e",
+   "question": "starss23-people-clap-room25-mix008",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room25-mix008",
+     0.0,
+     98.5
+    ]
+   ],
+   "reply": {
+    "packet": "2008be472e",
+    "outcome": "unclear",
+    "seen": "0 to 98.5 s: 360-degree view of a room with people seated at a dining table wrapping across the frame seam. The person in the white/cream top on the far right clearly raises both hands and claps at 11.8 to 13.7 s, 29.5 to 31.5 s, and 71.5 to 73.5 s. At 12 to 14 s the reverberant room audio has rapid claps that could be from one or two people, but the person in the striped shirt faces away from the camera with their hands hidden from view, and nobody else in view (kitchen or doorway) is seen clapping.",
+    "why": "Although the audio around 12 to 14 seconds could include a second person clapping, visual occlusion prevents confirming whether anyone other than the person in the white top claps."
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "c1f28d8641",
+   "question": "starss23-same-clap-room14-mix003-laugh",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room14-mix003",
+     0.0,
+     40.840000000000146
+    ]
+   ],
+   "reply": {
+    "packet": "c1f28d8641",
+    "outcome": "unclear",
+    "seen": "0 to 40.8 s: 360-degree view of three people with blurred faces in a room around a guitarist. The person kneeling on the left in a black top clearly claps at 29.9 to 32.3 s. Light chuckling/laughter is heard at 12.2 to 13.1 s, 20.7 to 21.8 s, and 32.7 to 34.6 s, but all three faces are blurred, body movements do not clearly identify who is laughing, and the reverberant mono audio does not localize the source.",
+    "why": "With blurred faces and reverberant mono audio, the footage does not clearly establish which of the three people is laughing, so it cannot be settled whether the person who clapped also laughed."
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "cd123690e2",
+   "question": "starss23-same-laugh-room6-mix002-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room6-mix002",
+     0.0,
+     257.76
+    ]
+   ],
+   "reply": {
+    "packet": "cd123690e2",
+    "outcome": "fix",
+    "seen": "0 to 257.8 s: 360-degree view of a room with a woman in a white hoodie playing a stringed instrument and a man in a grey jacket and striped shirt at a keyboard. At 125.5 to 126.5 s the woman laughs after the man says 'That's a good question'; at 191.5 to 193.5 s the man claps and says 'Great job!' while the woman laughs softly; at 247.5 to 248.5 s the woman chuckles. The woman never claps during the recording.",
+    "why": "The premise 'One person laughs in this recording' is ambiguous because both speakers chuckle during the conversation. Specifying the woman in the white hoodie removes the ambiguity while preserving the 'no' answer.",
+    "change": {
+     "question": "Does the woman in the white hoodie who laughs in this recording also clap?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "6294dc425f",
+   "question": "starss23-same-laugh-room2-mix003-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room2-mix003",
+     0.0,
+     253.35000000000014
+    ]
+   ],
+   "reply": {
+    "packet": "6294dc425f",
+    "outcome": "fix",
+    "seen": "0 to 253.4 s: 360-degree view of a room with a woman in a white top and a man in a grey jacket seated across a table. At 133 to 135 s the man in the grey jacket claps after the first card trick. At 217 to 221 s the woman laughs loudly after the second trick fails, and at 219 to 221 s the man briefly chuckles too. At 237 to 238.5 s the woman laughs again. The woman never claps.",
+    "why": "Both the woman in the white top and the man in the grey jacket laugh during the recording, so 'One person laughs in this recording' is inaccurate and ambiguous. Specifying the woman in the white top fixes the question while keeping the 'no' answer.",
+    "change": {
+     "question": "Does the woman in the white top who laughs in this recording also clap?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "7c8eea1b24",
+   "question": "starss23-where-laugh-room9-mix008",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room9-mix008",
+     0.0,
+     213.8499999999999
+    ]
+   ],
+   "reply": {
+    "packet": "7c8eea1b24",
+    "outcome": "fine",
+    "seen": "a: 360-degree room view with a woman in grey on the left (near the 25% boundary between A and B) and a man in a dark top on the right (quarter C). At 60 s the man on the right gives a brief quiet chuckle while saying oh okay; at 93.6-94.9 s the man on the right says oh yeah with a clear laugh/chuckle as the woman on the left also giggles. Both moments are right of the middle (C).",
+    "why": "Both the quiet chuckle around 60 s and the clearer laugh/chuckle around 94 s come from the man seated right of the middle (quarter C)."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "2c0fd4fb62",
+   "question": "starss23-where-laugh-room12-mix008",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room12-mix008",
+     0.0,
+     245.08000000000015
+    ]
+   ],
+   "reply": {
+    "packet": "2c0fd4fb62",
+    "outcome": "fix",
+    "seen": "a: 360-degree room view. At 4.7-5.4 s the woman in white on the far right (D) says yeah with a very faint breathy exhale/chuckle, and around 26-28 s she says oh carefully with a faint chuckle. She then walks over to stand left of the middle (B) beside the woman in blue. At 52-53 s she chuckles quietly and at 64.5-66.2 s she laughs clearly (hee hee hee) from quarter B.",
+    "why": "The earliest sound around 5 s is too faint and ambiguous for most viewers to hear as laughter; excluding brief quiet chuckles makes the first clear laugh at 64.5-66.2 s unambiguously left of the middle (B).",
+    "change": {
+     "rule": "The picture goes all the way round the room. Split its width into four equal parts. Only clear laughter counts; brief quiet chuckles or laughing under speech do not count. If the footage can't settle it, the answer is \"can't tell\".",
+     "answer": "B",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "2c0fd4fb62-a",
+       "start": 64.5,
+       "end": 66.2
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "b714e5d185",
+   "question": "starss23-before-laugh-room26-mix013-bell",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room26-mix013",
+     0.0,
+     71.29999999999995
+    ]
+   ],
+   "reply": {
+    "packet": "b714e5d185",
+    "outcome": "fix",
+    "seen": "a: two men play a card game with background music. No physical bell is visibly rung, but a soft electronic chime sounds at 10 s, 34 s, and 60 s. No one laughs before 10 s; the first laugh is around 40 s.",
+    "why": "The sound referred to as a bell is a soft electronic chime at 10 s, so calling it an electronic chime makes the question unambiguous while keeping the answer 0.",
+    "change": {
+     "question": "Count the separate times that someone laughs before the first time an electronic chime sounds."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "fbd72736a8",
+   "question": "wildtrack-asked-u02-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "wildtrack-cam4",
+     0.0,
+     120.13
+    ]
+   ],
+   "reply": {
+    "packet": "fbd72736a8",
+    "outcome": "fine",
+    "seen": "a: an outdoor plaza with continuous overlapping chatter from passersby. From 92 s to 112 s three young men stand close together near the front of the frame, but their voices cannot be separated from the louder nearby conversations.",
+    "why": "The question is a valid can't-tell item: the three young men's conversation is drowned out by overlapping crowd chatter, so the footage genuinely cannot settle what they are saying."
+   },
+   "result": "fine"
+  }
+ ],
+ "date": "2026-12-28"
+}

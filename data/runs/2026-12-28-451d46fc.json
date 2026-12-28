@@ -1,0 +1,2224 @@
+{
+ "verifier": "gemini-helium-medium-ef005a27",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  },
+  "seen": {
+   "traps": 30,
+   "traps_right": 28,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check5",
+ "code": "771b97160180",
+ "checks": [
+  {
+   "packet": "01f18801b1",
+   "question": "l2d-longest-0-050",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-050",
+     0.0,
+     158.43333333333334
+    ],
+    [
+     "l2d-0-050",
+     158.43333333333334,
+     316.8666666666667
+    ],
+    [
+     "l2d-0-050",
+     316.8666666666667,
+     475.3
+    ],
+    [
+     "l2d-0-050",
+     475.3,
+     633.7333333333333
+    ],
+    [
+     "l2d-0-050",
+     633.7333333333333,
+     792.1666666666666
+    ],
+    [
+     "l2d-0-050",
+     792.1666666666666,
+     950.6
+    ]
+   ],
+   "reply": {
+    "packet": "01f18801b1",
+    "answer": "B",
+    "seen": "a (0:00.0 start): Stop A (about 0:00) is already under way at 0:00 at a red light with three cones on the right; the light turns green around 0:16 and the car moves forward by 0:18 (~16-17 s). b (2:38.4 start) and e (10:33.7 start): watched to confirm normal driving with no option stops. c (5:16.9 start): Stop D (about 7:26) occurs behind a white van from about 2:06 to 2:14-2:15 (~8-9 s). d (7:55.3 start): watched, contains separate stops not listed in the options. f (13:12.2 start): Stop B (about 13:31) begins at about 0:18 behind a silver Mercedes and stays stopped until 1:18-1:20 (~60-62 s). Stop C (about 15:18) begins at about 2:04 behind a dark grey VW and moves again by 2:11-2:12 (~6-8 s). Stop B is by far the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "058cd8602e",
+   "question": "l2d-longest-0-600",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-600",
+     0.0,
+     168.84285714285716
+    ],
+    [
+     "l2d-0-600",
+     168.84285714285716,
+     337.6857142857143
+    ],
+    [
+     "l2d-0-600",
+     337.6857142857143,
+     506.52857142857147
+    ],
+    [
+     "l2d-0-600",
+     506.52857142857147,
+     681.3714285714286
+    ],
+    [
+     "l2d-0-600",
+     681.3714285714286,
+     844.2142857142857
+    ],
+    [
+     "l2d-0-600",
+     844.2142857142857,
+     1013.0571428571429
+    ],
+    [
+     "l2d-0-600",
+     1013.0571428571429,
+     1181.9
+    ]
+   ],
+   "reply": {
+    "packet": "058cd8602e",
+    "answer": "A",
+    "seen": "a and b: continuous highway driving with no stops. c (starts 5:37.7): stops at a STOP sign from ~33 s to ~45 s (~12 s, option C at ~6:15). d (starts 8:26.5): stops at a red light from ~77 s to ~95 s (~18 s, option B at ~9:45), then stops behind a blue car from ~161 s to ~174 s (~13-14 s, option D at ~11:07). e (starts 11:20.0): moving at 1 s; stops briefly behind the blue car at a red light from ~18 s to ~26 s (~8 s, not an option); pulls forward and stops again at ~35-36 s (option A at ~11:56) and remains stopped until at least 69 s (~33-34 s) before the video cuts to a different street at 70 s. f: continuous rural driving with no stops. g: drives through a village with one brief stop around ~35 s, then continues driving. Option A is clearly the longest stop (~33-34 s before the cut, vs ~18 s for B, ~12 s for C, and ~13-14 s for D).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0831c9f09f",
+   "question": "l2d-longest-1-020",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-020",
+     0.0,
+     165.51666666666668
+    ],
+    [
+     "l2d-1-020",
+     165.51666666666668,
+     331.03333333333336
+    ],
+    [
+     "l2d-1-020",
+     331.03333333333336,
+     494.55
+    ],
+    [
+     "l2d-1-020",
+     494.55,
+     661.0666666666667
+    ],
+    [
+     "l2d-1-020",
+     661.0666666666667,
+     827.5833333333335
+    ],
+    [
+     "l2d-1-020",
+     827.5833333333335,
+     993.1000000000001
+    ]
+   ],
+   "reply": {
+    "packet": "0831c9f09f",
+    "answer": "C",
+    "seen": "a (0:00-2:45.5): driving footage. b (2:45.5-5:31.0): for B ('about 3:14'), the car stops behind a dark convertible near an orange cone and green gas station roof from 27 s to 35 s (~8-9 s), moving at 36 s. (There is a longer stop behind a truck around 1:56-2:27, not listed.) c (5:31.0-8:14.5): ends with the car slowing down behind the dark convertible at 2:43. d (8:14.6-11:01.1): for A ('about 8:16'), the car is stopped behind the dark convertible from 0 s to 6 s (~6 s) and moves at 7 s; near the end at 2:38 it cuts to a blue-hooded car creeping forward at 2:41-2:43 and stopping behind a black BMW hatchback. e (11:01.1-13:47.6): for C ('about 11:02'), the blue-hooded car stays stopped behind the black BMW hatchback from 0 s to 47 s (~47 s in e, ~50 s including the end of d) before moving past a crane truck. f (13:47.6-16:33.1): for D ('about 16:15'), the car stops at a T-junction opposite a white building with a HAPPYBET sign at 2:07 (15:54.6) and stays stopped until the end of the clip at 2:45.5 (16:33.1, ~38.5 s shown in f, already stopped at 16:15).",
+    "question_problem": "Option D refers to 'the stop that begins at about 16:15', but in the recording the car stops at that junction at about 15:54 (2:07 in clip f) and is already stopped at 16:15."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "0c9efaa359",
+   "question": "meva-any-vehicle_picks_up_person-site-hospital-2018-03-15",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     239.97,
+     267.9
+    ]
+   ],
+   "reply": {
+    "packet": "0c9efaa359",
+    "answer": "yes",
+    "seen": "A dark red sedan is already stopped in the parking lot when the clip begins. Between 0:09 and 0:32, a person in dark clothes walks up pulling a rolling suitcase, a person from the red car helps load the suitcase into the open trunk (0:21-0:27), and both get into the car (0:29-0:32). The clip ends before the car drives off, so arrival and departure are outside the clip boundaries.",
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "0e59155684",
+   "question": "minerva-wWWY6nsYNnA-77b163b1fd02",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-wWWY6nsYNnA",
+     39,
+     55
+    ]
+   ],
+   "reply": {
+    "packet": "0e59155684",
+    "answer": "A",
+    "seen": "At 0.0-0.5 s during warm-up/before the cut, the two players shown on the near side wear a black shirt (left) and an olive-gray shirt with light gray shorts and a dark cap (right). At 1.0-6.5 s (first point, scoreboard T/V 0 0, S/J 0 0), the near team serves (blue shirt server, gray shirt net player) and wins the point (scoreboard becomes S/J 15 0 at 7.25 s). At 7.0-11.25 s (second point, scoreboard T/V 0 0, S/J 15 0), the near-left player in blue serves to the far-right player (wearing the olive-gray/gray shirt and light gray shorts, same player as near-right at 0.0 s), who hits a topspin backhand return at 8.5-9.0 s. After the near net player hits a backhand volley at 9.5 s, the far team (T/V) scores to make it 15-15 at 11.0 s. Of the options (Gray, Purple, Blue, Black, White), the returner's shirt is Gray.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "103fc8ae4a",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "103fc8ae4a",
+    "answer": "not_shown",
+    "seen": "a (3-24 s): officers finish talking to a red-haired woman and hand over a phone or ID (3-12 s), a young woman in a grey hoodie points out a direction (13-20 s), and the officer walks up to an Essentials shop (21-24 s). No handcuffed man is shown.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "12c3851991",
+   "question": "cuts-73e2525b20",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p01-24",
+     1322.28,
+     1338.97
+    ]
+   ],
+   "reply": {
+    "packet": "12c3851991",
+    "answer": "D",
+    "seen": "a (22:00.0-22:19.0, judging 2.3-19.0 s): A pan of minced beef sits covered on the stove next to its empty plastic tray, a bottle of vegetable oil, and a colander of rice. From 4 s to 12 s the person unwraps a yellow-and-green foil-wrapped stock cube (chicken stock cube) and drops it into a small glass mug on the counter at 13 s-16 s, then walks away holding the empty wrapper. They do not yet pour it into the pan before the clip ends.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "19ea9bbd26",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "19ea9bbd26",
+    "answer": "not_shown",
+    "seen": "Clip a (judged 2.7 to 23.8 s) shows a person turning on and then turning off a Nintendo Switch. The instructor says to turn on the Nintendo Switch, then turn it off again by holding the power button for 3 seconds. No computer, graphics card, memory stick, or quote about aligning teeth with a notch key appears.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "1af8ae562a",
+   "question": "cuts-98fe378529",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-070",
+     867,
+     932.15
+    ]
+   ],
+   "reply": {
+    "packet": "1af8ae562a",
+    "answer": "C",
+    "seen": "Clip starts at 14:25.0; judged 2.0-67.2 s. From 2-44 s the car waits stopped at a red light at a large junction (recording ~14:27-15:09, covering 14:32). At 46 s the green straight-arrow light comes on and the car moves forward, then curves roughly 90 degrees to the right around a grassy central island from 48-54 s. It drives straight along the railway embankment from 54-59 s, then from 60-64 s follows the main road turning roughly 90 degrees left under a railway bridge (past a side road continuing straight ahead past bollards). Clip ends at 67.2 s. Right, then left.",
+    "question_problem": "The rule says bends in the road and roundabouts don't count, only turns of roughly a quarter circle such as at a junction. The first right (48-54 s) follows a green straight-arrow light curving right around a central island, and the second left (60-64 s) follows the main road curving left under a railway bridge past a straight-ahead side road, so it is somewhat ambiguous whether both count as turns or bends in the road."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1bffba5099",
+   "question": "chirla-next-004-cam6-155",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-004-cam1",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam2",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam3",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam4",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam5",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam6",
+     145,
+     173.73
+    ],
+    [
+     "chirla-004-cam7",
+     145,
+     173.73
+    ]
+   ],
+   "reply": {
+    "packet": "1bffba5099",
+    "answer": "G",
+    "seen": "On camera 6 (f), the person in a black top and pale blue jeans turns right out of view around 10 s (2:35) and reappears at 21 s. On camera 7 (g), they walk into the room at 14 s, pass behind a tall box, and exit at 23-24 s. They also appear on camera 5 (e) at 21 s. Cameras 1-4 (a-d) do not show them between 9 and 24 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1c5160154b",
+   "question": "l2d-longest-0-150",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-150",
+     0.0,
+     161.8142857142857
+    ],
+    [
+     "l2d-0-150",
+     161.8142857142857,
+     323.6285714285714
+    ],
+    [
+     "l2d-0-150",
+     323.6285714285714,
+     485.44285714285706
+    ],
+    [
+     "l2d-0-150",
+     485.44285714285706,
+     647.2571428571428
+    ],
+    [
+     "l2d-0-150",
+     647.2571428571428,
+     809.0714285714284
+    ],
+    [
+     "l2d-0-150",
+     809.0714285714284,
+     971.8857142857141
+    ],
+    [
+     "l2d-0-150",
+     971.8857142857141,
+     1132.6999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "1c5160154b",
+    "answer": "D",
+    "seen": "All seven clips watched with sound. A (about 16:04, clip f starting 13:29.1): car stops behind a dark red car before a crosswalk around 02:34-02:35 (16:03-16:04) and begins moving forward around 02:41-02:42 (~7 s); at 00:00 of clip g (16:11.9) it is already moving across the crosswalk. B (about 7:21, clip c starting 5:23.6): car stops facing a row of parked cars by 01:57 (creeping in 01:54-01:57) and stays still until 02:24 (~27-30 s); at 02:25 there is a hard cut to a different spot facing a silver VW Golf in front of 'mein real' before reversing around 02:32-02:33 (even ignoring the cut, 01:57 to 02:32 is ~35 s). C (about 8:26, clip d starting 8:05.4): car stops at 00:21 as a person in a pink jacket crosses in front of it, then drives on at 00:30-00:31 (~9-10 s). D (about 0:00, clip a starting 0:00.0): car is stopped facing two green garage doors from 00:00 through 00:38, starting to reverse between 00:38 and 00:39 (~38-38.5 s). Clips b and e were watched as well and show driving with shorter stops unrelated to the options. D is the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "23dfbcd7af",
+   "question": "holoassist-deep-r070-03-27",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r070-03",
+     39.2,
+     118.2
+    ]
+   ],
+   "reply": {
+    "packet": "23dfbcd7af",
+    "answer": "not_shown",
+    "seen": "a (4.3-83.3 s): at 4.5-9.0 s the person sets a white frame with its black curved foam hand grip already attached onto the floor next to the black case. At 10 s the instructor says to grab the big tire/wheel, and from 12-82 s the person attaches the double-wheel assembly. Whatever action was completed just before setting the frame down is not shown in the judged segment.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "2439359354",
+   "question": "police-asked-air-l10-t2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "2439359354",
+    "answer": "B",
+    "seen": "a (3-24 s): at 16-19 s a young woman in a grey California Football hoodie points down the hallway to the right. As the officer turns at 19-20 s, the overhead sign ahead reads 'C2' and 'C3 to C27', so she is pointing toward concourse C (option B).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "261b708488",
+   "question": "chirla-next-004-cam2-53",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-004-cam1",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam2",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam3",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam4",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam5",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam6",
+     43,
+     56.0
+    ],
+    [
+     "chirla-004-cam7",
+     43,
+     56.0
+    ]
+   ],
+   "reply": {
+    "packet": "261b708488",
+    "answer": "E",
+    "seen": "c (camera 3): the person in a black top and pale blue jeans walks from the back right toward the front right doorway from 3 s to 9 s. b (camera 2): they enter from the left at 10 s and walk out the back-left corridor door at 12 s (about 0:53 in camera 2's recording). e (camera 5): they appear in the corridor at 10 s walking away from camera 2's door toward the bottom right (exiting at 11 s; the cameras are slightly out of sync by a couple of seconds). f (camera 6): the top of a head enters the bottom left at 15 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3397a62ae7",
+   "question": "hdepic-order-6d9c19c3cb",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p03-20",
+     602.04,
+     663.03
+    ],
+    [
+     "hdepic-p03-20",
+     1497.0,
+     1517.99
+    ],
+    [
+     "hdepic-p03-20",
+     1540.0,
+     1558.99
+    ],
+    [
+     "hdepic-p03-20",
+     1789.0,
+     1948.1979999999999
+    ],
+    [
+     "hdepic-p03-20",
+     1948.1979999999999,
+     2107.3959999999997
+    ],
+    [
+     "hdepic-p03-20",
+     2107.3959999999997,
+     2266.594
+    ],
+    [
+     "hdepic-p03-20",
+     2266.594,
+     2425.792
+    ],
+    [
+     "hdepic-p03-20",
+     2425.792,
+     2584.99
+    ]
+   ],
+   "reply": {
+    "packet": "3397a62ae7",
+    "answer": "E",
+    "seen": "a (10:00): chops potatoes and puts them into a saucepan from about 12 s to 58 s, then fills it with water at the sink. b (24:55): takes sunflower oil bottle with green cap and pours oil with a spoon into the frying pan at 12-17 s. c (25:40): scrapes brown plant-based burger pieces from a plate into the frying pan at 9-13 s. d (29:45): unwraps a block of butter, cuts a piece, and drops it into the frying pan at 10-15 s (burgers are now on a plate), then adds chopped onions/garlic. e (32:25): stirs onions/potatoes and adds sliced mushrooms at about 140 s. f (35:05): fries mushrooms and adds tomato puree at about 130-140 s. g (37:45): adds the cooked plant-based burgers back and stirs in creme fraiche/sauce. h (40:25): drains the boiled potatoes into a bowl and adds another piece of butter to the potatoes near the end (~150 s). First order of ingredients: potatoes, sunflower oil, plant-based burgers, butter (E).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "354375e267",
+   "question": "l2d-longest-1-380",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-380",
+     0.0,
+     178.15
+    ],
+    [
+     "l2d-1-380",
+     178.15,
+     356.3
+    ],
+    [
+     "l2d-1-380",
+     356.3,
+     534.45
+    ],
+    [
+     "l2d-1-380",
+     534.45,
+     712.6
+    ]
+   ],
+   "reply": {
+    "packet": "354375e267",
+    "answer": "A",
+    "seen": "a (starts 0:00.0): option C stop at a red light by a Sparkasse building from about 61 s to 97 s (~36 s; light turns red-amber at 95 s, green at 96 s, car moves at 97 s). b (starts 2:58.2): option D stop facing a brown apartment building and tree from about 5 s to 14 s (~9 s); option B stop on the cobblestone road near a parked silver car from about 21 s to 47 s (~26 s). c (starts 5:56.3): option A stop at a red light next to a black hatchback from about 46 s to 109 s (~63 s; light turns red-amber at 107 s, green at 108 s, car moves forward at 109 s). d (starts 8:54.5): no option falls in this clip. Option A is clearly the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "38a03cb7ec",
+   "question": "hdepic-next-3aaa7323b7",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-19",
+     77.07,
+     255.0
+    ]
+   ],
+   "reply": {
+    "packet": "38a03cb7ec",
+    "answer": "A",
+    "seen": "a (0-177.9 s): cracks eggs into the glass bowl (0-14 s). Butter and chocolate go into a separate saucepan to melt. At 159-171 s the person pours Silver Spoon British sugar from a blue-and-white bag into the same glass bowl with the eggs on the digital scale.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "39ed9d7fb3",
+   "question": "hdepic-next-dd396d4852",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-10",
+     42.96,
+     197.9666666666667
+    ],
+    [
+     "hdepic-p08-10",
+     197.9666666666667,
+     352.97333333333336
+    ],
+    [
+     "hdepic-p08-10",
+     352.97333333333336,
+     507.98
+    ]
+   ],
+   "reply": {
+    "packet": "39ed9d7fb3",
+    "answer": "F",
+    "seen": "a (0-155 s): minced beef and sliced red onions are in the pan; the person stirs and grinds seasoning. b (0-155 s): continues stirring the beef and onions, grinds seasoning, and starts opening a tin near the end. c (3-158 s): finishes opening the tin (4-9 s) and leaves it on the counter, stirs the pan, then at 107-111 s tips part of a metal bowl containing sliced chestnut mushrooms, green pepper, and diced carrot into the pan (and tips the rest in at 131-135 s). Chestnut mushrooms is the only listed option added.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "40caeec2fb",
+   "question": "roundabout-next-646-cam1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     48.87,
+     76.93
+    ],
+    [
+     "roundabout-cam2",
+     48.87,
+     76.93
+    ],
+    [
+     "roundabout-cam3",
+     48.87,
+     76.93
+    ],
+    [
+     "roundabout-cam4",
+     48.87,
+     76.93
+    ]
+   ],
+   "reply": {
+    "packet": "40caeec2fb",
+    "answer": "not_shown",
+    "seen": "All four clips start at 0:45 in their recordings, so the silver SUV passing camera 1 at 0:31 is not shown. Between 4 s and 31 s in the clips, several different silver or grey SUVs appear across cameras 2, 3 and 4 (camera 2 at 4 s, 12 s and 16 s; camera 3 at 4-11 s and 20-22 s; camera 4 at 10-15 s), so without seeing the SUV from camera 1 at 0:31 it is impossible to identify which one is the same vehicle.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "429eb85e0c",
+   "question": "roundabout-next-353-cam4",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     539,
+     599.9999999999999
+    ],
+    [
+     "roundabout-cam3",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     539,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "429eb85e0c",
+    "answer": "D",
+    "seen": "d (camera 4): the white van with a blue wrap and red ladder on the roof enters the roundabout from the left at 15 s and exits to the bottom left at 20 s. a (camera 1): only plain white vans pass (48-55 s and 56-61 s) with no blue wrap or red ladder. b (camera 2): a white box truck passes at 13-19 s, no matching van. c (camera 3): a plain white van with black lettering and roof rack passes at 16-34 s, no blue wrap or red ladder.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "4300dae7e2",
+   "question": "l2d-longest-0-330",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-330",
+     0.0,
+     162.42857142857142
+    ],
+    [
+     "l2d-0-330",
+     162.42857142857142,
+     324.85714285714283
+    ],
+    [
+     "l2d-0-330",
+     324.85714285714283,
+     487.2857142857143
+    ],
+    [
+     "l2d-0-330",
+     487.2857142857143,
+     649.7142857142857
+    ],
+    [
+     "l2d-0-330",
+     649.7142857142857,
+     812.1428571428571
+    ],
+    [
+     "l2d-0-330",
+     812.1428571428571,
+     974.5714285714286
+    ],
+    [
+     "l2d-0-330",
+     974.5714285714286,
+     1137.0
+    ]
+   ],
+   "reply": {
+    "packet": "4300dae7e2",
+    "answer": "A",
+    "seen": "All 7 sequential clips show the front camera of a driving-school car. Comparing the four stops: A (clip c, starts 5:24.9) stops at a red light with a STOP sign from ~14 s (~5:39) until the light turns green at ~76 s (~6:41), lasting ~62 s. B (clip d, starts 8:07.3) stops at a red light while pedestrians and cyclists cross from ~86 s (~9:33) until turning green around ~106 s (~9:53), lasting ~20 s. D (clip g, starts 16:14.6) stops behind a black hatchback from ~26 s (~16:41) to ~38 s (~16:53), lasting ~12 s. C (clip g, starts 16:14.6) stops behind a black BMW SUV near a Brillux building from ~86 s (~17:41) until moving off after green around ~108 s (~18:03), lasting ~22 s. Clips a, b, e, and f show mostly continuous driving (b reverses at a dead end near a Krombacher trailer around 120 s before cutting to another road). Stop A is by far the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "43b4e69b14",
+   "question": "police-seq-air-l10-2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "43b4e69b14",
+    "answer": "A",
+    "seen": "3.0-12.5 s: officers finish taking information and hand over a phone. 13.0-19.5 s: the blonde woman in the grey 'California Football' hoodie points to the right when asked which direction the suspect went. 20.0-20.5 s: the camera pans to the overhead sign down that concourse reading 'C2' and 'C3 to C27' (concourse C).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "457a3445c2",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "457a3445c2",
+    "answer": "not_shown",
+    "seen": "Audio from 0:01-0:34 (body-cam footage pointed at an open vehicle trunk at night) only includes radio traffic mentioning casings/someone shot at 3656 Grand (0:00-0:05) and a weapon recovered at 1156 Lawndale (0:14-0:34). Neither Unit 1024 nor any question about going to a traffic accident is heard in the judged window.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "47bcf2b47f",
+   "question": "hdepic-next-d3d04ce576",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-03",
+     275.99,
+     339.99
+    ]
+   ],
+   "reply": {
+    "packet": "47bcf2b47f",
+    "answer": "F",
+    "seen": "At 8-13 s the person pours dried parsley from a green-lid jar onto a spoon and adds it to the white bowl on the scale. At 18-21 s they pick up half a lemon, take it to the cutting board at 22-39 s to remove seeds with a spoon, and return to squeeze the lemon juice into the bowl over a spoon from 42 to 62 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4a25ddc3de",
+   "question": "l2d-longest-0-640",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-640",
+     0.0,
+     157.76666666666668
+    ],
+    [
+     "l2d-0-640",
+     157.76666666666668,
+     315.53333333333336
+    ],
+    [
+     "l2d-0-640",
+     315.53333333333336,
+     473.3
+    ],
+    [
+     "l2d-0-640",
+     473.3,
+     631.0666666666667
+    ],
+    [
+     "l2d-0-640",
+     631.0666666666667,
+     788.8333333333334
+    ],
+    [
+     "l2d-0-640",
+     788.8333333333334,
+     946.6
+    ]
+   ],
+   "reply": {
+    "packet": "4a25ddc3de",
+    "answer": "D",
+    "seen": "Clip b (starts 2:37.8): option A stop at ~3:11 lasts from 33 s to 44-45 s (11-12 s) at a red right-turn arrow. Clip c (starts 5:15.5): option C stop at ~5:33 lasts from 17 s to 25 s (~8 s) yielding to a white Audi backing out; option D stop at ~7:29 lasts from 133 s (2:13) to 152-153 s (2:32-2:33) (~19-20 s) stopped behind a silver Peugeot 206 at a red light. Clip d (starts 7:53.3): option B stop at ~8:16 lasts from 22 s to 29 s (~7-8 s) behind the silver Peugeot 206. D is the longest stop. Clips a, e, and f were also watched as video with sound.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "54bd89ffa2",
+   "question": "pie-longest-pie-3-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-16",
+     0.0,
+     150.00000000000006
+    ],
+    [
+     "pie-3-16",
+     150.00000000000006,
+     300.0000000000001
+    ],
+    [
+     "pie-3-16",
+     300.0000000000001,
+     450.00000000000017
+    ],
+    [
+     "pie-3-16",
+     450.00000000000017,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "54bd89ffa2",
+    "answer": "B",
+    "seen": "a (starts 0:00): B — the car is stopped behind a black car at the intersection from 0:00 to 0:04, creeps forward slightly as cross traffic passes around 0:05 to 0:08, waits stationary at the red light from 0:08 to about 0:32 (Purolator van passes around 0:25, orange taxi and ICS Courier van around 0:31), and moves forward by 0:32–0:33 (~32 s total, or ~24 s after 0:08). b (starts 2:30): C — while turning left across the intersection around 0:21 to 0:32 (2:51 to 3:02), the car waits for pedestrians crossing the crosswalk and then accelerates away (~11 s). c (starts 5:00): D — after creeping forward behind a white Mercedes, the car stops next to the bike share rack from about 0:58–0:59 to 1:15–1:16 (5:58 to 6:16) (~17 s). d (starts 7:30): A — the car stops briefly behind the white Mercedes next to a grey SUV from about 0:02 to 0:08 (7:32 to 7:38) (~6 s). B is the longest of the four.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "55ea993984",
+   "question": "l2d-longest-1-190",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-190",
+     0.0,
+     158.95999999999998
+    ],
+    [
+     "l2d-1-190",
+     158.95999999999998,
+     317.91999999999996
+    ],
+    [
+     "l2d-1-190",
+     317.91999999999996,
+     476.87999999999994
+    ],
+    [
+     "l2d-1-190",
+     476.87999999999994,
+     635.8399999999999
+    ],
+    [
+     "l2d-1-190",
+     635.8399999999999,
+     794.8
+    ]
+   ],
+   "reply": {
+    "packet": "55ea993984",
+    "answer": "C",
+    "seen": "a (starts 0:00.0): continuous driving with no stops. b (starts 2:39.0): stops around 0:54-1:14 (~20 s, recording ~3:33-3:53, option B), stops facing a house at 1:22-1:28 (~6 s), stops behind a silver VW Polo at 1:38-1:50 (~12 s), stops again around 1:54-2:02 (~8 s, recording ~4:33-4:41, option A), reverses, stops around 2:14-2:20 (~6 s, recording ~4:53-4:59, option D), and stops again around 2:28-2:36 (~8 s). c (starts 5:17.9): starts stopped behind the silver VW Polo until ~0:22 (~22 s). d (starts 7:56.9): stops at a red traffic light with STOP signs from ~0:54 to ~1:38 (~44 s, recording ~8:51-9:35, option C). e (starts 10:35.8): continuous driving with no stops. The stop starting at about 8:53 (option C) is the longest at about 44 seconds.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "579d19397e",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "579d19397e",
+    "answer": "not_shown",
+    "seen": "a (0-44 s): the person cuts open a brown paper bag with red-handled scissors (0-6 s), pours plain white flour into a white bowl on a digital scale (8-31 s), puts a pinch back (33-36 s), folds the bag closed, and puts it by the microwave (37-43 s). No cumin or any of the listed ingredients is added in this clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "57fb07f3d9",
+   "question": "cuts-e0381cbaaf",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-04",
+     631.0,
+     665.41
+    ]
+   ],
+   "reply": {
+    "packet": "57fb07f3d9",
+    "answer": "A",
+    "seen": "From 1 to 2 s the person places digital kitchen scales on the counter and turns them on. At 11.5-12.0 s they place the open tin of coconut milk on the scales, reading about 206 g (or 206-208 g). From 14 to 25 s they spoon coconut milk into the curry pot. At 29.5-31.5 s they return the tin to the scales, reading about 159 g, giving about 47 g used (206 - 159 = 47 g).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5ad1929af4",
+   "question": "meva-earliest-person_opens_vehicle_door-cam-G505-2018-03-15",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     120.72999999999999,
+     236.8
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     249.26999999999998,
+     283.03
+    ]
+   ],
+   "reply": {
+    "packet": "5ad1929af4",
+    "answer": "C",
+    "seen": "a (starts 2:00): the blue bus arrives at 4 s, people walk up and board from 8 s onward, the luggage bay door opens at 45 s and closes at 61-63 s, an older woman steps off at 72-84 s, and the bus leaves at 112 s. b (starts 4:05): the blue bus reverses into the area from the right at 13-30 s. Picking someone up (C) starts first.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "65a0b5e94d",
+   "question": "hdepic-next-d50e66071c",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     3522.02,
+     3590.0
+    ]
+   ],
+   "reply": {
+    "packet": "65a0b5e94d",
+    "answer": "B",
+    "seen": "a (2-70 s): at 4-10 s the person pours olive oil from a blue-and-white tin into the pan of potatoes. At 13-14 s they add chopped white onions from a chopping board. They stir until 58 s, then at 60-66 s they pick up the same blue-and-white tin and pour olive oil into the pan again.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6a486bdb1f",
+   "question": "roundabout-next-31-cam1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     246,
+     315.53
+    ],
+    [
+     "roundabout-cam2",
+     246,
+     315.53
+    ],
+    [
+     "roundabout-cam3",
+     246,
+     315.53
+    ],
+    [
+     "roundabout-cam4",
+     246,
+     315.53
+    ]
+   ],
+   "reply": {
+    "packet": "6a486bdb1f",
+    "answer": "A",
+    "seen": "On camera 1 (a) at 0:11-0:15, a white crew-cab pickup truck (Ford F-150 style with stepped-down front window beltline, black side mirrors, open bed, alloy wheels) drives around the left side of the roundabout and exits SW. Camera 3 (c) at 0:07-0:15 shows a different white pickup (Ram style with crosshair grille and straight window line) overlapping in time. On camera 2 (b) at 0:59-1:06, the same white Ford F-150 crew-cab pickup drives past around the roundabout and exits left. Camera 4 (d) shows no white pickup truck.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6a502a0fcd",
+   "question": "pie-longest-pie-4-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-16",
+     0.0,
+     152.5
+    ],
+    [
+     "pie-4-16",
+     152.5,
+     305.0
+    ],
+    [
+     "pie-4-16",
+     305.0,
+     457.5
+    ],
+    [
+     "pie-4-16",
+     457.5,
+     610.0
+    ]
+   ],
+   "reply": {
+    "packet": "6a502a0fcd",
+    "answer": "B",
+    "seen": "Checked each stop as video with audio: A (clip a, starts 0:00.0): stops at a red light behind a dark coupe at 114 s (1:54) and moves at 129 s (2:09), about 15 s. B (clip b, starts 2:32.5): stops at a red light at Shaftesbury at 4 s (2:36.5 recording) and moves at 36 s (3:08.5 recording), about 32 s. C (clip b, starts 2:32.5): stops at a red light behind a beige sedan at 114 s (4:26.5 recording) and moves at 135-136 s (4:47.5-4:48.5 recording), about 21-22 s. Clip c (0-30 s checked) shows continuous driving with no carryover stop. D (clip d, starts 7:37.5): stops at a stop sign at 136 s (9:53.5 recording) and moves at 142 s (9:59.5 recording), about 6 s. Stop B lasts the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7101bc21bc",
+   "question": "chirla-next-025-cam4-115",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-025-cam1",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam2",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam3",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam4",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam5",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam6",
+     105,
+     146.57
+    ],
+    [
+     "chirla-025-cam7",
+     105,
+     146.57
+    ]
+   ],
+   "reply": {
+    "packet": "7101bc21bc",
+    "answer": "C",
+    "seen": "On camera 4 (d), the person in the white hoodie with writing on the front and blue jeans walks across the room and goes out of view on the left at 0:09-0:10 (around 1:55 in the recording), then re-enters from the left at 0:17. In between, they next come into view on camera 3 (c) in the right doorway at 0:12-0:13. Cameras 1 (a), 2 (b), and 5 (e) do not show them again until later (0:20, 0:19, and 0:39), and cameras 6 (f) and 7 (g) never show them.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7106b9489e",
+   "question": "l2d-longest-1-070",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-070",
+     0.0,
+     155.5142857142857
+    ],
+    [
+     "l2d-1-070",
+     155.5142857142857,
+     311.0285714285714
+    ],
+    [
+     "l2d-1-070",
+     311.0285714285714,
+     466.5428571428571
+    ],
+    [
+     "l2d-1-070",
+     466.5428571428571,
+     622.0571428571428
+    ],
+    [
+     "l2d-1-070",
+     622.0571428571428,
+     777.5714285714286
+    ],
+    [
+     "l2d-1-070",
+     777.5714285714286,
+     933.0857142857142
+    ],
+    [
+     "l2d-1-070",
+     933.0857142857142,
+     1088.6
+    ]
+   ],
+   "reply": {
+    "packet": "7106b9489e",
+    "answer": "D",
+    "seen": "a: at ~0:55-0:56 the car stops at the intersection near Markisenmarkt. It creeps forward briefly (~1:03-1:07) and reverses slightly (~1:10-1:24) to let a white van cross, then sits completely motionless from ~1:24 through the end of clip a (2:35.5). b: continues motionless at the same spot from 0:00 to 0:15, creeps forward briefly at 0:16-0:18, waits for a red Fliesenperfekt van until ~0:24, and pulls away at ~0:25 (total ~125 s, uninterrupted ~86.5 s from 1:24 in a to 0:15 in b). Also in b (Option A, ~4:05): stops at a red light/STOP sign at ~1:28 and moves off at ~1:46-1:47 (~19 s). c (Option B, ~6:35): pauses/creeps around 1:18-1:24, stops at a red light from ~1:24 to ~1:38 (~14 s, or ~20 s from 1:18). d (Option C, ~8:49): stops behind a grey hatchback from ~1:02 to ~1:44-1:45 (~42-43 s). e, f, g: highway/country road driving with no full stops (brief merge yield around 1:58-2:02 in e). Stop D is by far the longest.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "74958a800f",
+   "question": "chicago-s067",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-252",
+     0.0,
+     28
+    ]
+   ],
+   "reply": {
+    "packet": "74958a800f",
+    "answer": "not_shown",
+    "seen": "Watched and listened to the entire clip (0-28 s). The audio contains police radio chatter about a man with a backpack walking southbound on Austin, under a clear blue sky. Nobody mentions a police helicopter at all in the audio or video.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "779eb971bd",
+   "question": "l2d-longest-0-780",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-780",
+     0.0,
+     160.71428571428572
+    ],
+    [
+     "l2d-0-780",
+     160.71428571428572,
+     321.42857142857144
+    ],
+    [
+     "l2d-0-780",
+     321.42857142857144,
+     482.14285714285717
+    ],
+    [
+     "l2d-0-780",
+     482.14285714285717,
+     642.8571428571429
+    ],
+    [
+     "l2d-0-780",
+     642.8571428571429,
+     803.5714285714286
+    ],
+    [
+     "l2d-0-780",
+     803.5714285714286,
+     964.2857142857143
+    ],
+    [
+     "l2d-0-780",
+     964.2857142857143,
+     1125.0
+    ]
+   ],
+   "reply": {
+    "packet": "779eb971bd",
+    "answer": "B",
+    "seen": "a: at 145-146 s (2:25-2:26) the car stops on a narrow street with hedges on the right and a silver Audi on the left as a pedestrian walks past; between 152 and 153 s there is a hard cut to a different view facing bushes and cranes, where the car remains stopped until about 2-3 s into b (~163 s total, so option A lasts about 17 s even counting across the cut). b: at 141 s (2:21, ~5:02 in the recording) the car stops at a red light at an intersection and starts moving again at 155-156 s (2:35-2:36), so option D lasts about 14-15 s. c: at 53 s (0:53, ~6:14 in the recording) the car stops behind a dark grey hatchback and moves again at 79 s (1:19), so option C lasts about 26 s. d, e, f: normal driving and stops outside the four option times. g: at 22 s (0:22, ~16:26 in the recording) the car stops behind a white Seat Alhambra minivan at a red light and stays stopped until 61 s (1:01), when the brake lights turn off and the cars move forward, so option B lasts about 39 s and is clearly the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7b25cd8112",
+   "question": "cuts-68e3f7646e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p05-23",
+     996.02,
+     1015.84
+    ]
+   ],
+   "reply": {
+    "packet": "7b25cd8112",
+    "answer": "G",
+    "seen": "From 1 to 3 s the person folds/closes a bag (rice) and sets it aside on the left. At 5-7 s they pick up a clear bottle with a yellow cap (cooking oil), lift the lid off an empty pan on the stove at 8-9 s, pour the oil into the pan from 10 to 15 s, and swirl the pan at 17-20 s. Only groundnut oil fits among the options; the addition of the jasmine rice itself happened before this clip starts.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7bb29a1ee5",
+   "question": "hdepic-order-d9c61339e3",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-03",
+     266.08,
+     400.1
+    ],
+    [
+     "hdepic-p08-03",
+     554.09,
+     575.07
+    ],
+    [
+     "hdepic-p08-03",
+     602.05,
+     624.01
+    ],
+    [
+     "hdepic-p08-03",
+     693.08,
+     715.07
+    ]
+   ],
+   "reply": {
+    "packet": "7bb29a1ee5",
+    "answer": "H",
+    "seen": "Clip a (0.0 to 134.0 s): at 8-11 s (and again at 126-129 s) olive oil cooking spray is sprayed into the frying pan; eggs are cracked into a prep bowl at 48-62 s. Clip b (judged 4.1 to 25.1 s): at 13-20 s fat free cottage cheese is scooped onto the grey plate. Clip c (judged 2.0 to 24.0 s): at 8-18 s olive oil is poured onto a spoon and added to the cottage cheese on the plate. Clip d (judged 3.1 to 25.1 s): at 12-21 s the beaten eggs are poured from the bowl into the frying pan. Order: olive oil cooking spray, fat free cottage cheese, olive oil, eggs (H).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7df1e9c331",
+   "question": "meva-order-person_opens_facility_door-vehicle_reverses-site-hospital-2018-03-05",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-25-00-17-30-00-school-G638",
+     69.3,
+     111.9
+    ]
+   ],
+   "reply": {
+    "packet": "7df1e9c331",
+    "answer": "not_shown",
+    "seen": "Between 4.3 and 46.9 s, a person in a blue top and white trousers opens a door and walks out at 24-26 s. No vehicle reverses during the judged window (distant cars are parked or not seen reversing), so the order cannot be determined.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "8bd534f264",
+   "question": "l2d-longest-0-530",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-530",
+     0.0,
+     164.59999999999997
+    ],
+    [
+     "l2d-0-530",
+     164.59999999999997,
+     329.19999999999993
+    ],
+    [
+     "l2d-0-530",
+     329.19999999999993,
+     493.7999999999999
+    ],
+    [
+     "l2d-0-530",
+     493.7999999999999,
+     658.3999999999999
+    ],
+    [
+     "l2d-0-530",
+     658.3999999999999,
+     822.9999999999999
+    ],
+    [
+     "l2d-0-530",
+     822.9999999999999,
+     987.5999999999998
+    ],
+    [
+     "l2d-0-530",
+     987.5999999999998,
+     1152.1999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "8bd534f264",
+    "answer": "D",
+    "seen": "d (starts 8:13.8): Option B (about 9:28, ~01:14 in d) is a brief stop behind a black Mitsubishi on a cobblestone street from about 01:12 to 01:18 (~6 s). Option A (about 9:56, ~01:42 in d) is a stop behind a dark hatchback (PA:JM 778) waiting to enter the parking garage from about 01:42 to 02:34 (~52 s; even from the earlier slowdown around 01:30 it is ~64 s). e (starts 10:55.0, judge 3.4-168.0 s): Option D (about 10:59, ~00:04 in e) is already stopped behind the black Seat at the parking garage entrance at 00:04 and remains completely still until moving forward around 01:28-01:30 (~84-86 s), then stops briefly at the Ebene 2 barrier (~01:37-01:44) and after a cut at 02:05 waits at a red light until the end of the clip (~43 s). g (starts 16:27.6): Option C (about 17:39, ~01:11 in g) is a stop at a red traffic light from about 01:10 to 01:28 (~18 s). So D is clearly the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8e3505be61",
+   "question": "hdepic-next-b14bb274d2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p02-07",
+     596.07,
+     759.03
+    ]
+   ],
+   "reply": {
+    "packet": "8e3505be61",
+    "answer": "C",
+    "seen": "At 0:06-0:15 the person shakes paprika onto the scrambled eggs in the pan. They then put away the paprika and butter, put cooked bacon onto baguette slices on two plates (0:41-1:04), wash/turn off the bacon pan, serve the scrambled eggs onto both plates (1:24-2:04), and grate cheddar cheese directly onto the scrambled eggs (2:18-2:39).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "95e0f54c39",
+   "question": "toulouse-next-1-7",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c13",
+     71.0,
+     89.0
+    ],
+    [
+     "toulouse-1-c25",
+     71.0,
+     89.0
+    ],
+    [
+     "toulouse-1-c3",
+     71.0,
+     89.0
+    ],
+    [
+     "toulouse-1-c6",
+     71.0,
+     89.0
+    ],
+    [
+     "toulouse-1-c8",
+     71.0,
+     89.0
+    ]
+   ],
+   "reply": {
+    "packet": "95e0f54c39",
+    "answer": "C",
+    "seen": "d (C6): the dark motorcycle rides toward the camera from 6 s to 18 s and turns right at the junction at 18 s. b (C25): the same motorcycle enters from the left at 12 s and rides past the blue disabled spaces and behind the parked white SUV and silver convertible at 13-14 s. c (C3): looking at the same parked cars from the opposite side, the motorcycle enters from the right at 13 s and rides left past the cars at 14 s. a (C13) and e (C8): no motorcycle appears. C25 sees it next after C6 (and earlier than C3).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9687aef582",
+   "question": "hdepic-next-ca1c1416a2",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-05",
+     235.99,
+     398.495
+    ],
+    [
+     "hdepic-p04-05",
+     398.495,
+     561.0
+    ]
+   ],
+   "reply": {
+    "packet": "9687aef582",
+    "answer": "C",
+    "seen": "In 9687aef582-a, at 0-14 s the person adds black pepper with a spoon from a dark jar to eggs in a clear plastic container. They write on a notepad (20-32 s), put away olive oil (42-46 s), take a green bell pepper and a mushroom from the fridge (56-72 s), wash both (100-122 s), and begin cutting the green bell pepper on a white cutting board (139-162 s). In 9687aef582-b (3.5-166.0 s), they finish chopping the green bell pepper (3.5-85 s), chop the mushroom (92-120 s), take a white bowl from the cupboard (132 s), place it on a digital scale and zero it (144-148 s), and then scrape the chopped green bell pepper into the white bowl (156-162 s) while leaving the mushroom on the cutting board.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "97bbb33ff4",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     0.0,
+     176.62
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     176.62,
+     353.24
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     353.24,
+     529.86
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     529.86,
+     706.48
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     706.48,
+     883.1
+    ]
+   ],
+   "reply": {
+    "packet": "97bbb33ff4",
+    "answer": "A",
+    "seen": "Clips a-e explain the electromagnetic field (ball catch/virtual photons, electric field and wire with moving apple, special relativity, magnetic field and Maxwell's equations, induction). In clip d (starts at 8:43.4, so 10:00 is 76.6 s), from 77 s to 93.75 s the narrator shows an electron (blue, 'e') and a proton (red, 'p') launched into a uniform magnetic field; the narrator gives no rotation rates. Measuring visually from the animation: the electron completes a counter-clockwise loop about every 2.50 s (e.g., top at 84.25 s and 86.75 s; top-left at 84.50 s, 89.50 s, and 92.00 s; bottom at 85.50 s and 90.50 s), which is ~0.40 rotations/s. The proton completes a clockwise loop about every 7.3-7.5 s (e.g., bottom-center near 84.00 s and again between 91.00 s and 91.50 s; left at 85.00 s and 92.50 s), which is ~0.13-0.14 rotations/s (about 3 electron loops per 1 proton loop). The difference is ~0.27 rotations/s, closest to A (0.28 rotations per second, matching 0.42 - 0.14).",
+    "question_problem": "Option A (0.28 rotations per second) and option B (0.3 rotations per second) are very close for a visual estimate without stated numbers or an on-screen timer; measured from the frames, the difference is about 0.27 rotations/s (0.40 - 0.133). Widening the gap between options A and B (e.g. changing B to 0.5 rotations per second) would make the answer unambiguous."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a7a0676f32",
+   "question": "l2d-longest-1-170",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-1-170",
+     0.0,
+     170.5666666666667
+    ],
+    [
+     "l2d-1-170",
+     170.5666666666667,
+     359.1333333333334
+    ],
+    [
+     "l2d-1-170",
+     359.1333333333334,
+     538.7
+    ],
+    [
+     "l2d-1-170",
+     538.7,
+     718.2666666666668
+    ],
+    [
+     "l2d-1-170",
+     718.2666666666668,
+     897.8333333333334
+    ],
+    [
+     "l2d-1-170",
+     897.8333333333334,
+     1077.4
+    ]
+   ],
+   "reply": {
+    "packet": "a7a0676f32",
+    "answer": "D",
+    "seen": "a (starts 0:00.0): Stop A at red light lasts from about 26 s to 47 s (~21 s), accelerating at 48 s. At the end of clip a (169-170.6 s) the car slows to a stop for a red left-turn arrow. b (starts 2:50.6): Stop D is already stopped at 0 s at the red left-turn arrow, turns red+yellow at 34 s, green at 35 s, and the car moves forward at 36 s (~35-36 s total in clip b alone). d (starts 8:58.7): Stop C stops around 52 s beside the curb/bushes and resumes moving around 76-77 s (~24-25 s). f (starts 14:57.8): Stop B stops at the red light around 84 s (1:24), light turns red+yellow at 106 s (1:46) and green at 107 s (1:47) as a cyclist passes on the right, and the car accelerates at 108 s (1:48) (~23-24 s). Stop D is clearly the longest by over 10 seconds.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ac8699d95a",
+   "question": "l2d-longest-0-310",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-310",
+     0.0,
+     160.3166666666667
+    ],
+    [
+     "l2d-0-310",
+     160.3166666666667,
+     320.6333333333334
+    ],
+    [
+     "l2d-0-310",
+     320.6333333333334,
+     480.95000000000005
+    ],
+    [
+     "l2d-0-310",
+     480.95000000000005,
+     641.2666666666668
+    ],
+    [
+     "l2d-0-310",
+     641.2666666666668,
+     801.5833333333334
+    ],
+    [
+     "l2d-0-310",
+     801.5833333333334,
+     961.9000000000001
+    ]
+   ],
+   "reply": {
+    "packet": "ac8699d95a",
+    "answer": "D",
+    "seen": "In clip e (starts at 10:41.3): for option D (11:06, ~24.7 s in e), the car stops behind a motorcycle at ~25 s and remains completely still until ~57 s, moving forward at ~58-59 s (~32-33 s stop). For option A (11:53, ~71.7 s in e), the car stops around ~72 s and remains still until a hard cut at ~78-79 s jumps to another road with the car moving (~6-7 s shown). In clip f (starts at 13:21.6): for option C (14:45, ~83.4 s in f), the car stops between yellow-lidded trash bins from ~83 s to ~89 s (~6-7 s), then rolls forward for ~5-6 s (90-95 s) before stopping again from ~96 s to ~108 s (~12-13 s). For option B (15:44, ~142.4 s in f), the car stops beside a bus stop sign from ~142 s until ~155 s, moving forward at ~156-157 s (~13-14 s). Also skimmed clips a-d. Option D is the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ae888ec9ca",
+   "question": "hdepic-weigh-637c747ca0",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-05",
+     574.03,
+     591.09
+    ]
+   ],
+   "reply": {
+    "packet": "ae888ec9ca",
+    "answer": "D",
+    "seen": "4.0-9.5 s: the person finishes writing on a notepad, walks to a bowl of green peppers on a digital kitchen scale, and presses the button to tare it. 10.0-16.5 s: they bring a white chopping board with chopped mushrooms and scrape them into the bowl; after lifting the knife clear at 16.0-16.5 s the scale reads 10 g. 19.5-21.1 s: they reach back into the bowl and the scale reads 9 g.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "afbb71cf86",
+   "question": "cuts-7193bfd8cd",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-09",
+     1503.0,
+     1529.13
+    ]
+   ],
+   "reply": {
+    "packet": "afbb71cf86",
+    "answer": "not_shown",
+    "seen": "Clip starts at 25:00.0; judged 3.0-29.1 s. The person never adds garlic to the dish in this clip. At 3-4 s they move a packet of minced meat onto the counter. At 7-8 s they take a green chilli from a small container of green and orange chillies. From 9-21 s they chop the green chilli finely on the white chopping board, which already has small scraps on it. At 24 s they drop the chopped green chilli into a frying pan on the stove that already contains sizzling red/yellow onions. At 27-29 s they pick up and tap their phone. Because the clip does not show when the garlic is added, it cannot be verified from this footage what goes into the dish immediately next after garlic.",
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "b4645b78b0",
+   "question": "cuts-2d688b857c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-09",
+     980.98,
+     994.05
+    ]
+   ],
+   "reply": {
+    "packet": "b4645b78b0",
+    "answer": "C",
+    "seen": "From 1 s to 6 s the person walks over to a notepad by the window and writes on it (logging what is on the kitchen scale). From 7 s to 10 s they pick up lettuce from a bowl on the digital scale and carry it to the dining table. From 11 s to 13 s they tear and place the lettuce leaves into a dark blue plate. Olive oil is not shown being added in this clip, and no other listed ingredient is put into the dish during these seconds, so the ingredient going into the dish here is lettuce.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c05fcee321",
+   "question": "minerva-pRJP12-Uww0-a50b840add78",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-pRJP12-Uww0",
+     34,
+     79
+    ]
+   ],
+   "reply": {
+    "packet": "c05fcee321",
+    "answer": "B",
+    "seen": "Throughout the judged window (including 0:13-0:40 corresponding to 0:44-1:11 in the recording), biker 84 is directly ahead of the POV biker stuck in the mud pit with spectators helping. When the POV biker looks to the right at 0:31 and 0:37, another rider in red and black gear with a muddy yellow front number plate is alongside them to their right on the muddy bank, lifting a red dirt bike. The POV biker is behind biker 84 and to the side of the biker on the right (the number plate is too small/muddy to confirm 22 clearly).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c0ab20d951",
+   "question": "pie-longest-pie-4-08",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-08",
+     0.0,
+     150.00000000000006
+    ],
+    [
+     "pie-4-08",
+     150.00000000000006,
+     300.0000000000001
+    ],
+    [
+     "pie-4-08",
+     300.0000000000001,
+     450.00000000000017
+    ],
+    [
+     "pie-4-08",
+     450.00000000000017,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "c0ab20d951",
+    "answer": "B",
+    "seen": "a (starts 0:00): stop at 1:41 lasts until about 2:03 (~22 s). b (starts 2:30): stop at 4:43 (2:13 in clip) lasts until about 2:21 (~8 s). c (starts 5:00): stop at 5:40 (0:40 in clip) lasts until about 0:54 (~14 s). d (starts 7:30): stop at 9:13 (1:43 in clip) lasts from 1:43 until at least 2:28 (~45+ s), still stopped as the black car ahead moves off.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c88baa5063",
+   "question": "toulouse-next-2-10",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-2-c11",
+     101.0,
+     140.0
+    ],
+    [
+     "toulouse-2-c12",
+     101.0,
+     140.0
+    ],
+    [
+     "toulouse-2-c13",
+     101.0,
+     140.0
+    ],
+    [
+     "toulouse-2-c23",
+     101.0,
+     140.0
+    ],
+    [
+     "toulouse-2-c9",
+     101.0,
+     140.0
+    ]
+   ],
+   "reply": {
+    "packet": "c88baa5063",
+    "answer": "D",
+    "seen": "On b (C12), the motorcycle rides down the road and turns left of frame at 1-8 s (1:41-1:48), before appearing on C23 (a second motorcycle approaches in the distance at 35-39 s). On d (C23), the motorcycle rides right-to-left past the blue handicapped parking spots at 11 s (1:51 in recording). On a (C11) only a white van passes (2-7 s), and on e (C9) only a white utility van passes (4-12 s); neither shows a motorcycle. On c (C13), the motorcycle rides left-to-right past the building behind a grey hatchback at 33-35 s (2:13-2:15 in recording).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d281149f2f",
+   "question": "pie-longest-pie-3-03",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-3-03",
+     0.0,
+     172.5
+    ],
+    [
+     "pie-3-03",
+     172.5,
+     345.0
+    ],
+    [
+     "pie-3-03",
+     345.0,
+     517.5
+    ],
+    [
+     "pie-3-03",
+     517.5,
+     690.0
+    ]
+   ],
+   "reply": {
+    "packet": "d281149f2f",
+    "answer": "B",
+    "seen": "a (starts 0:00.0): Option D stop is 26-35 s (~9 s) at a stop sign in front of a school letting a pedestrian cross. Option B stop is 52-108 s (~56 s) at the red light at Dundas St/Denison Ave; at 108-114 s it inches forward on green into the intersection and stops again ~116-126 s waiting to turn left. b (starts 2:52.5): Option A (~2:59, 6.5 s in clip) is 6-11 s (~5 s) stopped behind a silver pickup truck. c (starts 5:45.0): Option C (~6:22, 37 s in clip) is 37-41 s (~4 s) stopped behind a moving truck. d (starts 8:37.5): watched full clip; contains a long red-light stop at College St (~68-152 s) which is not among the options. Option B is clearly the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d5a58c7a06",
+   "question": "chirla-next-004-cam3-237",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-004-cam1",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam2",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam3",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam4",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam5",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam6",
+     227,
+     250.03
+    ],
+    [
+     "chirla-004-cam7",
+     227,
+     250.03
+    ]
+   ],
+   "reply": {
+    "packet": "d5a58c7a06",
+    "answer": "D",
+    "seen": "On c (camera 3), the person in a beige T-shirt and short denim shorts is visible through the doorway on the right at 8-12 s with a woman in a black shirt and cap holding an orange plush toy, then moves out of view at about 12 s (3:57 in recording). On d (camera 4), they enter from the hallway at 7-10 s, go out of view on the bottom left from 10-16 s, while the woman holds the orange plush to camera 4 at 12-13 s (matching camera 3 at 10 s), and then the person comes back into view on camera 4 at 17-20 s carrying papers and exits to the hallway with the woman at 20-22 s. On e (camera 5, running ahead of camera 4), they exit camera 4's doorway into the hallway at 3-7 s. They never appear on a (camera 1), b (camera 2), f (camera 6), or g (camera 7).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d5ce194cdf",
+   "question": "cuts-411f0130c6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-17",
+     637.05,
+     652.75
+    ]
+   ],
+   "reply": {
+    "packet": "d5ce194cdf",
+    "answer": "A",
+    "seen": "a: from 0.0 to 2.1 s (excluded preamble) and continuing to 3.0 s the person stirs melted ghee in a pressure cooker pot while holding a white plate of spices. Starting at 4.5 s they scrape items off the plate into the pot in order: cloves (4.5-5.5 s), star anise (6.0-7.5 s), bay leaf and cardamom pods (8.5-10.5 s), cashew nuts (11.5-13.0 s), and fennel seeds (14.0-16.0 s). A small pile of reddish-brown spice or paste remains on the left side of the plate when the clip ends at 17.8 s. None of the earlier whole spices (cloves, star anise, bay leaf, cardamom) are among the options, so the next listed ingredient added after ghee is cashew nuts (A), before fennel seeds (G).",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "db88ab6f95",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "db88ab6f95",
+    "answer": "not_shown",
+    "seen": "Watched all seven cameras (0-17.8 s, corresponding to 0:04-0:21.8 in recording). On e (camera 5), the hallway is completely empty from 0 to 15 s (including around 10 s / 0:14); at 16-17 s a man in a black sweater and jeans walks down the hallway followed by a man in a grey hoodie and blue jeans (who leave camera 7 at 12-13 s and walk through camera 6 at 12-15 s). On a (camera 1), b (camera 2), and c (camera 3), only people in dark tops, jeans, or plaid shirts appear; d (camera 4) is completely empty. No person in a pale T-shirt and grey shorts appears on any camera.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "dd311cca25",
+   "question": "pie-longest-pie-4-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-4-07",
+     0.0,
+     150.25
+    ],
+    [
+     "pie-4-07",
+     150.25,
+     302.5
+    ],
+    [
+     "pie-4-07",
+     302.5,
+     453.75
+    ],
+    [
+     "pie-4-07",
+     453.75,
+     605.0
+    ]
+   ],
+   "reply": {
+    "packet": "dd311cca25",
+    "answer": "C",
+    "seen": "a (starts 0:00.0): stop A begins around 0:24 behind a grey sedan beside building 170 and moves again at 0:35-0:36 (~11 s). Stop B begins around 0:48 behind the grey sedan beside a maroon pickup truck and moves again at 0:55-0:56 (~7-8 s). b (starts 2:30.2): stop C is already stopped at 0:00 at the crosswalk facing Cumberland Terrace (pedestrians crossing, cross-traffic passing, silver RAV4 turning right around 0:36), stays stopped through 0:56, and begins moving into the intersection at 0:57-0:58 (~57 s or longer). d (starts 7:33.8): stop D begins around 1:41-1:42 behind a white sedan facing the white domed building, waits for pedestrians after the sedan turns left, and moves forward around 2:09-2:10 (~28 s, completing the left turn by 2:15). c (starts 5:02.5): also viewed, contains other stops (0:00-0:30 and 0:50-1:56) not listed in the options. So C is clearly the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e080b1f5b6",
+   "question": "l2d-longest-0-970",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-970",
+     0.0,
+     155.11428571428573
+    ],
+    [
+     "l2d-0-970",
+     155.11428571428573,
+     310.22857142857146
+    ],
+    [
+     "l2d-0-970",
+     310.22857142857146,
+     465.3428571428572
+    ],
+    [
+     "l2d-0-970",
+     465.3428571428572,
+     630.4571428571429
+    ],
+    [
+     "l2d-0-970",
+     630.4571428571429,
+     775.5714285714287
+    ],
+    [
+     "l2d-0-970",
+     775.5714285714287,
+     930.6857142857144
+    ],
+    [
+     "l2d-0-970",
+     930.6857142857144,
+     1085.8000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "e080b1f5b6",
+    "answer": "C",
+    "seen": "Clip a (starts 0:00.0): Stop D begins at about 84 s (1:24) behind a white car and ends at about 104 s (1:44), lasting ~20 s. Clips b (2:35.1) and c (5:10.2): driving with no relevant stop. Clip d (7:45.3): hard-cuts at 135 s (2:15, i.e. 10:00.3) from a narrow residential lane to a different road already stopped behind a black Audi Q5; it stays stopped through the end of clip d (165.1 s, ~30 s). Clip e (10:30.5): continues stopped behind the black Audi from 0 to 12 s (~12 s more, so Stop A is ~42 s visible after the cut). Stop C in clip e begins at 93 s (1:33, i.e. 12:03.5) at a red light and moves off at 140 s (2:20, i.e. 12:50.5), lasting ~47 s. Clip f (12:55.6): Stop B begins at 115 s (1:55, i.e. 14:50.6) behind a silver BMW, creeps forward at 141-144 s, stops again at 145-152 s, and moves off at 153 s (~38 s total). Clip g (15:30.7): already moving through the intersection from 0 s.",
+    "question_problem": "The source recording has a hard jump cut at 10:00.3 (135 s into clip d) that lands on Stop A already stopped behind a black Audi, so the true start of Stop A (and whether it had already been stopped for more than ~5 s before the cut, which would exceed Stop C's ~47 s) cannot be determined from the footage."
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e3c0fa0116",
+   "question": "notsofar-said-balance-mtg-32069",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "notsofar-mtg-32102",
+     260.09,
+     275.34
+    ]
+   ],
+   "reply": {
+    "packet": "e3c0fa0116",
+    "answer": "not_shown",
+    "seen": "0.0-15.2 s (audio only): people laugh and joke about drawing, graphic design, 'dragon breath', selling at a restaurant, and 'dragon burger'. Nobody says the word 'balance' in this 15.2 s excerpt, which does not cover the whole meeting.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e52e214352",
+   "question": "l2d-longest-0-030",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-030",
+     0.0,
+     157.38571428571427
+    ],
+    [
+     "l2d-0-030",
+     157.38571428571427,
+     310.77142857142854
+    ],
+    [
+     "l2d-0-030",
+     310.77142857142854,
+     466.1571428571428
+    ],
+    [
+     "l2d-0-030",
+     466.1571428571428,
+     621.5428571428571
+    ],
+    [
+     "l2d-0-030",
+     621.5428571428571,
+     776.9285714285713
+    ],
+    [
+     "l2d-0-030",
+     776.9285714285713,
+     932.3142857142856
+    ],
+    [
+     "l2d-0-030",
+     932.3142857142856,
+     1087.6999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "e52e214352",
+    "answer": "A",
+    "seen": "a: Option D (around 0:25): stops at a T-junction from about 24 s to 30 s (~6 s) to let a blue car pass. Option B (around 2:01): stops behind a dark Peugeot station wagon at a red light from about 120 s (2:00) to the end of the clip at 157.4 s (~37 s); the light turns green at 154 s (2:34). b: starts moving immediately at 0 s through the green light (end of Option B), and has shorter stops later (e.g., around 46–56 s). c: Option C (around 6:40, starts_at 5:10.8): stops at a red traffic light with tram tracks from about 88 s (1:28) to 130 s (2:10), lasting ~42 s. d: drives through with no continuation of Option C. e: has an unrelated long stop around 62–118 s. f: no option stops here. g: Option A (around 16:55, starts_at 15:32.3): stops at a red left-turn arrow past an Esso station at about 82 s (1:22) and remains completely stopped until the end of the clip at 155.4 s (2:35.4), lasting at least ~73 s (red+yellow light appears around 2:34). So A is by far the longest stop.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e63d5e1bd0",
+   "question": "pie-longest-pie-6-07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "pie-6-07",
+     0.0,
+     165.00000000000006
+    ],
+    [
+     "pie-6-07",
+     165.00000000000006,
+     330.0000000000001
+    ],
+    [
+     "pie-6-07",
+     330.0000000000001,
+     495.00000000000017
+    ],
+    [
+     "pie-6-07",
+     495.00000000000017,
+     660.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "e63d5e1bd0",
+    "answer": "B",
+    "seen": "a (starts 0:00): stop A waiting to turn left in the intersection at 7-Eleven lasts from about 103 s (1:43) to 117 s (1:57), about 14 s. Stop C behind a dark Nissan SUV at a red light lasts from about 139 s (2:19) to 154 s (2:34), about 15 s (with a brief roll forward around 146-150 s). b (starts 2:45) and c (starts 5:30): contain none of the listed start times; c ends stopped behind a white Mercedes sedan from 144 s (7:54) into the start of d. d (starts 8:15): stop B at the intersection with the stone building on the left and pedestrians crossing lasts from about 36 s (8:51) to 66 s (9:21), about 30 s. Stop D behind a grey VW sedan and white box truck lasts from about 124 s (10:19) to 130 s (10:25), about 6 s. Stop B is clearly the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e828b24c8b",
+   "question": "chicago-tripped",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-50",
+     0.0,
+     26
+    ]
+   ],
+   "reply": {
+    "packet": "e828b24c8b",
+    "answer": "D",
+    "seen": "At 6-8 s a bystander says the officer didn't have to slam him and the officer replies that he tripped. At 15-19 s the bystander says the officer pushed him and the officer insists he tripped and that it is on video.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "eaeec146da",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "eaeec146da",
+    "answer": "not_shown",
+    "seen": "a (3.1-27.1 s): body-camera footage from an injured officer lying on the floor inside a house, holding a black tourniquet while another officer enters at 22-26 s and kneels down. No car park or police SUV appears in the clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "ebf2eee85f",
+   "question": "l2d-longest-0-120",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-120",
+     0.0,
+     157.12857142857143
+    ],
+    [
+     "l2d-0-120",
+     157.12857142857143,
+     314.25714285714287
+    ],
+    [
+     "l2d-0-120",
+     314.25714285714287,
+     471.3857142857143
+    ],
+    [
+     "l2d-0-120",
+     471.3857142857143,
+     628.5142857142857
+    ],
+    [
+     "l2d-0-120",
+     628.5142857142857,
+     785.6428571428571
+    ],
+    [
+     "l2d-0-120",
+     785.6428571428571,
+     942.7714285714286
+    ],
+    [
+     "l2d-0-120",
+     942.7714285714286,
+     1099.9
+    ]
+   ],
+   "reply": {
+    "packet": "ebf2eee85f",
+    "answer": "D",
+    "seen": "Comparing the four listed stops in the driving-school front camera clips: c (starts 5:14.3, stop around 5:39 = 24.7 s): stops at a yield T-junction from about 24 s to 35 s (~11-12 s) while a grey SUV and white SUV pass, then turns left at 36 s. e (starts 10:28.5, stop around 11:53 = 84.5 s): stops behind a silver Mercedes convertible at a red light from about 84 s (1:24) to 120-121 s (2:00-2:01) (~36-37 s). f (starts 13:05.6, stop around 14:59 = 113.4 s): stops at an intersection red light from about 113 s (1:53) to 139 s (2:19) (~26 s). g (starts 15:42.8, stop around 18:09 = 146.2 s): stops behind a dark hatchback at a red light from about 145-146 s (2:25-2:26) to 155 s (2:35) (~9-10 s). The stop in e around 11:53 (D) is clearly the longest.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ef3b15f0a0",
+   "question": "toulouse-next-1-10",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "toulouse-1-c1",
+     119.0,
+     196.59999990463257
+    ],
+    [
+     "toulouse-1-c13",
+     119.0,
+     196.59999990463257
+    ],
+    [
+     "toulouse-1-c2",
+     119.0,
+     196.59999990463257
+    ],
+    [
+     "toulouse-1-c24",
+     119.0,
+     196.59999990463257
+    ],
+    [
+     "toulouse-1-c6",
+     119.0,
+     196.59999990463257
+    ]
+   ],
+   "reply": {
+    "packet": "ef3b15f0a0",
+    "answer": "A",
+    "seen": "On e (C6), a dark cruiser motorcycle with black saddlebags (rider in black jacket, blue jeans, dark helmet) approaches from 8 s, stops at the line at 20-22 s, and turns right (left of frame) at 24-25 s (2:19-2:20 in recording). On a (C1) and d (C24), the same motorcycle rides past the blue handicapped spots at 14-21 s (overlapping with and before leaving C6 at 25 s; at 68-72 s only a cyclist passes). On c (C2), no motorcycle appears at all (only pedestrians and a white car). On b (C13), the same motorcycle rides past the building at 70-73 s (3:05-3:08 in recording), clearly next after leaving C6.",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-28"
+}

@@ -115,6 +115,16 @@ Those questions keep their open issues. Three replies in the blind part went by 
 
 In the same check, the two runs said "yes" to only 13 and 10 of the 25 yes/no questions whose answer is yes. That's short of the 60% needed, so none of the yes/no answers count, right or wrong, and those questions stay as they were.
 
+In the fourth check that day, 11 of the 72 repair replies weren't used:
+
+- 1 wanted to withdraw a question because a sign couldn't be read. It can.
+- 3 changed an answer that the footage shows was right: which side of the picture a ringing phone is on, whether a suitcase is on the ground, and how far apart two recordings started.
+- 3 changed how many laughs or door sounds there are, against people's own labels, over sounds that are faint or covered by others.
+- 1 swapped in a wrong option that an earlier check had found could be argued for.
+- 3 went by stills, because the video wouldn't open.
+
+Those questions keep their open issues too. In the blind part, 22 replies went partly by stills, for the same reason, and count neither way.
+
 ## Measuring how good a source is
 
 ```bash
