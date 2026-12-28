@@ -667,12 +667,24 @@ METHOD = {
 }
 
 
-def grade(ds, history, key, replies, models, agent=None, dry_run=False):
-    """Mark separate runs of the same packets. A run that does badly on the traps is kept on record, but doesn't count."""
+def spoiled(rows, packets, runs):
+    """{(run, packet): why} for checks that went wrong. A row without a run is for every run."""
+    for x in rows:
+        bad = set(x.get("packets") or ()) - packets.keys()
+        if bad or not x.get("packets") or not str(x.get("why") or "").strip() or x.get("run") not in (None, *runs):
+            raise SystemExit(f"each thing to leave out needs packets, why and perhaps a run, such as {runs[0]}" + (f". Unknown packets: {', '.join(sorted(bad))}" if bad else ""))
+    return {(n, p): x["why"] for x in rows for n in ([x["run"]] if x.get("run") else runs) for p in x["packets"]}
+
+
+def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_out=()):
+    """Mark separate runs of the same packets. A run that does badly on the traps is kept on record, but doesn't count.
+
+    leave_out lists checks that went wrong, such as a trap whose clips do show what it asks about: [{"packets": [...], "run": "run1", "why": "..."}]. Such a trap counts neither way, and nor does an answer or a clip. What a reply says about the wording still does. Everything stays on record in the run, with the reason."""
     if len(models) != len(replies) or not agent and not dry_run:
         raise SystemExit("--models must give the exact model for each folder of replies, and --agent the program it ran in")
     k0 = read_json(key)
     packets, tally, by, results = k0["packets"], Counter(), defaultdict(Counter), defaultdict(list)
+    out = spoiled(leave_out, packets, [Path(f).name for f in replies])
     sides = []
     for folder, model in zip(map(Path, replies), models):
         said = read_json(folder / "self-test.json")
@@ -687,7 +699,7 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
                 continue
             k, q = packets[p], ds.questions.get(packets[p]["question"])
             if q and history.version(k["question"]) == k["version"]:
-                got[p] = (k["kind"], group(q, ds.answers[k["question"]]), *judge(k, r, q))
+                got[p] = (k["kind"], group(q, ds.answers[k["question"]]), *(judge(k, r, q) if (folder.name, p) not in out else ("trap left out" if k["trap"] else None, "")))
         # Somebody who always says "no" gets every "no" right, so those count only if they can also say "yes" when it is.
         for kind in ("answer", "whole"):
             mine = [(p, x) for p, x in got.items() if x[0] == kind and not packets[p]["trap"] and ds.questions[packets[p]["question"]]["type"] == "yes_no"]
@@ -710,8 +722,8 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
                     continue
                 traps = c["trap ok"] + c["trap missed"]
                 ok = traps >= ENOUGH and c["trap ok"] >= GATE * traps and test["hear" if sense.startswith("heard") else "see"]
-                groups[sense] = {"traps": traps, "traps_right": c["trap ok"], "counted": ok}
-                print(f"  {kind}, {sense}: traps {c['trap ok']} of {traps}. {c['right']} right, {c['issue']} not, {c[None]} couldn't say. {'Counts' if ok else 'IGNORED: ' + ('too few traps' if traps < ENOUGH else 'the traps or the self-test failed')}")
+                groups[sense] = {"traps": traps, "traps_right": c["trap ok"], **({"traps_left_out": c["trap left out"]} if c["trap left out"] else {}), "counted": ok}
+                print(f"  {kind}, {sense}: traps {c['trap ok']} of {traps}{f", {c['trap left out']} left out" if c["trap left out"] else ""}. {c['right']} right, {c['issue']} not, {c[None]} couldn't say. {'Counts' if ok else 'IGNORED: ' + ('too few traps' if traps < ENOUGH else 'the traps or the self-test failed')}")
             mine = {p: x for p, x in got.items() if x[0] == kind}
             if not mine:
                 continue
@@ -719,7 +731,7 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
             if not dry_run:
                 verifier = history.add_verifier("model", model, "footage", METHOD[kind][0], k0["plan"], limits=METHOD[kind][1], agent=agent, agree=AGREE)
                 run = history.add_run({"verifier": verifier, "model_said_it_was": said.get("model"), "self_test": {"replied": said, **test}, "results": groups, "seed": k0["seed"], "code": k0["code"],
-                                       "checks": [{"packet": p, **{x: packets[p][x] for x in ("question", "version", "trap", "cuts", "target") if x in packets[p]}, "reply": rows[p], "result": got[p][2] or "undecided"} for p in sorted(mine)]})
+                                       "checks": [{"packet": p, **{x: packets[p][x] for x in ("question", "version", "trap", "cuts", "target") if x in packets[p]}, "reply": rows[p], "result": got[p][2] or "undecided", **({"left_out": out[folder.name, p]} if (folder.name, p) in out else {})} for p in sorted(mine)]})
             for p, (_, sense, res, note) in sorted(mine.items()):
                 i, r = packets[p]["question"], rows[p]
                 if packets[p]["trap"] or not groups[sense]["counted"]:
@@ -730,7 +742,7 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
                 results[i].append("differs" if notes else verdict)
                 if dry_run:
                     continue
-                history.add_review({"question": i, "version": packets[p]["version"], "verifier": verifier, "run": run, "sitting": evidence.sitting(k0, folder.name), "packet": p, "verdict": verdict, "note": " ".join(notes) or str(r.get("seen") or "")})
+                history.add_review({"question": i, "version": packets[p]["version"], "verifier": verifier, "run": run, "sitting": evidence.sitting(k0, folder.name), "packet": p, "verdict": verdict, "note": " ".join(notes) or " ".join(x for x in (out.get((folder.name, p)), str(r.get("seen") or "")) if x)})
                 for t in notes:
                     if not any(x["note"] == t and not x.get("outcome") for x in history.issues(i)):
                         history.add_issue(i, t, verifier, run=run)
@@ -742,5 +754,5 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False):
     for s, c in sorted(by.items()):
         print(f"  {s:18} {c['right']:5} right {c['issue']:5} issues {c['undecided']:5} undecided")
     if any(k["kind"] in evidence.METHOD for k in packets.values()):
-        evidence.grade(ds, history, k0, sides, Counter(), self_passed, GATE, ENOUGH, AGREE, agent, dry_run)
+        evidence.grade(ds, history, k0, sides, Counter(), self_passed, GATE, ENOUGH, AGREE, agent, dry_run, out)
     return tally

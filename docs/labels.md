@@ -71,6 +71,7 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - **Keep the key files away from the model.** They hold the answers.
 - A run counts only if it gets 90% of the traps right, out of at least 10, for each kind of question. It must also pass a self-test of seeing movement, and of hearing for questions about sound.
 - A trap shows a question with another question's clips, so the right reply is "not shown". General questions, such as "What does the animal do most?", get clips from another kind of place, since any similar clip could answer them. These catch guessing, but are easier to spot than the others.
+- `--leave-out FILE` stops single checks from counting if they went wrong, such as a trap whose clips do show what it asks about, or a reply that had to go by stills because a video wouldn't open. The file is a JSON list like `[{"packets": ["3f9a1c22b0"], "run": "run1", "why": "..."}]`, where `run` is optional. What a reply says about the wording still counts. The reason and the reply both stay in `data/runs`.
 - `--ids` takes a JSON list of questions, to check some again or send the disputed ones to a stronger model.
 - `--earlier check1 check1-key.json` uses the clips of an earlier check again wherever they show the same stretch, and `--gpu` cuts the rest on an NVIDIA card. No clip is over 25 MB, because some models can't open larger ones.
 - A question passes when two runs find it right and nobody has an open issue with it. A disagreement raises an issue.
@@ -79,6 +80,17 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md).
 
 **In a blind check or a repair, a later part of a multi-part question comes with the earlier parts and their right answers**, since it means nothing without them. No two parts of one sequence are in the same batch of a blind check, because a later part gives away the earlier answers. A repair can't change the answer of a part with `in_words`, as both have to change together. One-sided checks and `merqa review` leave multi-part questions out.
+
+### Traps left out on 28 December 2026
+
+In the check of 1,800 questions recorded that day, three of the 198 traps were faulty. Their clips did show what they asked about, such as blue lights where a police car had them on. **We decided to leave them out after seeing the results**, so here is what it changed:
+
+- With them, one run got 26 of 29 traps right in its largest group, just short of 90%, so none of that group counted. That gave 1,049 questions found right twice.
+- Without them, it got 25 of 26, and 1,417 were found right twice.
+- All 29 traps in that group were read, not only the ones missed. One of the three left out had been answered correctly by both runs. A fourth that was debatable was kept, and still counts as a miss.
+- The limit stayed at 90%.
+
+Separately, 23 replies went by stills because a video wouldn't open. They count neither way, which left 18 of those 1,417 undecided.
 
 ## Measuring how good a source is
 

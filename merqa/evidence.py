@@ -156,13 +156,13 @@ METHOD = {
 }
 
 
-def grade(ds, history, k0, runs, tally, self_passed, gate, enough, agree, agent, dry_run):
+def grade(ds, history, k0, runs, tally, self_passed, gate, enough, agree, agent, dry_run, out={}):
     """Mark "each" and "read" packets. runs is [(folder name, model, self-test reply, {packet: reply})]."""
     packets, both, extra = k0["packets"], defaultdict(list), defaultdict(list)
     live = lambda i, v: i in ds.questions and history.version(i) == v
     for name, model, said, rows in runs:
         test, mine = self_passed(said), {p: r for p, r in rows.items() if packets[p]["kind"] in METHOD}
-        got = {p: {l: (r.get("clips") or {}).get(f"{p}-{l}") for l in "abcdef"[:len(packets[p]["cuts"])]} for p, r in mine.items() if packets[p]["kind"] == "each"}
+        got = {p: {l: (r.get("clips") or {}).get(f"{p}-{l}") for l in "abcdef"[:len(packets[p]["cuts"])]} for p, r in mine.items() if packets[p]["kind"] == "each" and (name, p) not in out}
         groups = {}
         for p, clips in got.items():
             k = packets[p]
@@ -186,7 +186,7 @@ def grade(ds, history, k0, runs, tally, self_passed, gate, enough, agree, agent,
                     verifier[kind] = history.add_verifier("model", model, "footage" if kind == "each" else "text only", METHOD[kind][0], k0["plan"], limits=METHOD[kind][1], agent=agent, agree=agree)
                     results = {g: {**{str(a): b for a, b in c.items()}, "counted": g in good} for g, c in groups.items()} if kind == "each" else {}
                     run[kind] = history.add_run({"verifier": verifier[kind], "model_said_it_was": said.get("model"), "self_test": {"replied": said, **test}, "results": results, "seed": k0["seed"], "code": k0["code"],
-                                                 "checks": [{"packet": p, **{x: packets[p][x] for x in ("question", "version", "versions", "cuts", "claims") if x in packets[p]}, "reply": mine[p], "result": "see reply"} for p in ps]})
+                                                 "checks": [{"packet": p, **{x: packets[p][x] for x in ("question", "version", "versions", "cuts", "claims") if x in packets[p]}, "reply": mine[p], "result": "see reply", **({"left_out": out[name, p]} if (name, p) in out else {})} for p in ps]})
         verdicts, poor = defaultdict(dict), defaultdict(list)
         for p, clips in got.items():
             k = packets[p]

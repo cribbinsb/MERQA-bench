@@ -168,6 +168,22 @@ def test_voided_verdicts_do_not_count(made):
     assert type(h)(h.data).status(i) == "unreviewed"
 
 
+def test_a_check_that_went_wrong_is_left_out_and_the_reason_kept(made):
+    tmp, ds, h = made
+    runs, ks = [reply(tmp, "run1"), reply(tmp, "run2")], read_json(tmp / "key.json")["packets"]
+    trap, real = (next(p for p, k in ks.items() if k["trap"] == t) for t in (True, False))
+    out = [{"packets": [trap], "why": "It does show it"}, {"packets": [real], "run": "run1", "why": "It wouldn't open"}]
+    verify.grade(ds, h, tmp / "key.json", runs, ["m", "m"], "agent 1", leave_out=out)
+    i = ks[real]["question"]
+    assert h.status(i) == "unreviewed" and sorted(r["verdict"] for r in h.reviews[i]) == ["right", "undecided"]
+    kept = [(r["packet"], r["left_out"]) for f in (h.data / "runs").glob("*.json") for r in read_json(f)["checks"] if "left_out" in r]
+    assert sorted(kept) == sorted([(trap, "It does show it")] * 2 + [(real, "It wouldn't open")])
+    assert any(g.get("traps_left_out") == 1 for f in (h.data / "runs").glob("*.json") for g in read_json(f)["results"].values())
+    for bad in ({"packets": ["nope"], "why": "x"}, {"packets": [real]}, {"packets": [real], "run": "run9", "why": "x"}):
+        with pytest.raises(SystemExit):
+            verify.grade(ds, h, tmp / "key.json", runs, ["m", "m"], "agent 1", leave_out=[bad])
+
+
 def test_hearing_is_shown_by_the_count_or_the_times():
     hear = lambda **r: verify.self_passed(r)["hear"]
     assert hear(beeps=5) and hear(beeps=6, beep_times=[1, 2, 3, 6, 7, 8])

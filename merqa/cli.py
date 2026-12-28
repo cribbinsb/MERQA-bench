@@ -162,7 +162,7 @@ def cmd_verify(a):
     """Prepare blind checks for an outside checker, or mark its replies."""
     ds, h = load(a, every=True), history.History(Path(a.sources).parent)
     if a.replies:
-        verify.grade(ds, h, a.key, a.replies, a.models or [], a.agent, a.dry_run)
+        verify.grade(ds, h, a.key, a.replies, a.models or [], a.agent, a.dry_run, a.leave_out and read_json(a.leave_out) or ())
     else:
         if not a.out:
             raise SystemExit("give --out to prepare packets, or --replies to mark them")
@@ -482,7 +482,7 @@ def main(argv=None):
     s = add("verify", cmd_verify, "Prepare blind checks of the answers for an AI model to do, or mark its replies")
     s.add_argument("--key", required=True, help="where the answers to the checks are kept, out of the checker's sight"); s.add_argument("--out", help="a new folder for the checker"); s.add_argument("--media"); s.add_argument("--originals")
     s.add_argument("--limit", type=int, help="this many questions, spread over the sources"); s.add_argument("--per-batch", type=int, default=20); s.add_argument("--only", nargs="*", help="only these sources"); s.add_argument("--ids", help="only the questions in this JSON list, even if already checked"); s.add_argument("--seed", default="1"); s.add_argument("--again", action="store_true", help="include questions already checked"); s.add_argument("--jobs", type=int, default=4); s.add_argument("--gpu", action="store_true", help="cut the clips on an NVIDIA card, which is much faster"); s.add_argument("--earlier", nargs=2, action="append", default=[], metavar=("FOLDER", "KEY"), help="an earlier check whose clips can be used again; can be given more than once")
-    s.add_argument("--replies", nargs="*", help="the folders of replies to mark, one for each run"); s.add_argument("--models", nargs="*", help="the exact model that did each run, in the same order"); s.add_argument("--agent", help="the program the model ran in, and its version"); s.add_argument("--dry-run", action="store_true", help="show the results without saving them")
+    s.add_argument("--replies", nargs="*", help="the folders of replies to mark, one for each run"); s.add_argument("--models", nargs="*", help="the exact model that did each run, in the same order"); s.add_argument("--agent", help="the program the model ran in, and its version"); s.add_argument("--leave-out", metavar="FILE", help="a JSON list of checks that went wrong and shouldn't count, each with packets, why and perhaps run"); s.add_argument("--dry-run", action="store_true", help="show the results without saving them")
     s = add("repair", cmd_repair, "Have an AI model repair questions with open issues, then apply its repairs")
     s.add_argument("--key", required=True, help="where the record of what each packet stands for is kept"); s.add_argument("--out", help="a new folder for the model"); s.add_argument("--media"); s.add_argument("--originals"); s.add_argument("--limit", type=int); s.add_argument("--per-batch", type=int, default=10); s.add_argument("--only", nargs="*", help="only these sources"); s.add_argument("--jobs", type=int, default=4)
     s.add_argument("--replies", help="the folder of replies to look at"); s.add_argument("--model", help="the exact model that made them"); s.add_argument("--agent", help="the program it ran in, and its version"); s.add_argument("--apply", action="store_true", help="save the repairs as fixes and settle the issues")
