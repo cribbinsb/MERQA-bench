@@ -103,6 +103,18 @@ In the check of 204 questions recorded later that day, both runs failed the self
 
 In the same check, 8 replies went by stills because a video wouldn't open, and count neither way. In the repairs that went with it, 9 of the 264 replies weren't used: 6 went by stills, and 3 wanted to withdraw a question over a detail that can be seen in the footage. Those questions keep their open issues.
 
+### Repairs not used on 28 December 2026
+
+In the third check that day, 8 of the 189 repair replies weren't used, because we could show they were wrong:
+
+- 3 wanted to withdraw a question over a detail that can be seen in the footage: a small sticker on a car, and what a sign says.
+- 3 changed when a car reverses. Those times come from the car's own gear and speed, which are better evidence than the picture.
+- 2 said that two cameras showed the same moment, when the recordings are over 20 minutes apart.
+
+Those questions keep their open issues. Three replies in the blind part went by stills, and count neither way.
+
+In the same check, the two runs said "yes" to only 13 and 10 of the 25 yes/no questions whose answer is yes. That's short of the 60% needed, so none of the yes/no answers count, right or wrong, and those questions stay as they were.
+
 ## Measuring how good a source is
 
 ```bash

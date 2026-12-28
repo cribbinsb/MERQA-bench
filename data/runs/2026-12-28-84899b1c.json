@@ -1,0 +1,1751 @@
+{
+ "verifier": "gemini-helium-medium-4f21282e",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.5,
+    2.5,
+    6.5,
+    7.5,
+    8.5
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 20,
+   "traps_right": 19,
+   "counted": true
+  },
+  "seen": {
+   "traps": 20,
+   "traps_right": 19,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check4",
+ "code": "771b97160180",
+ "checks": [
+  {
+   "packet": "158f2f8f39",
+   "question": "otw-find-dismounting-bike-00000",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00343",
+     36.452658966478495,
+     44.452658966478495
+    ],
+    [
+     "otw-00240",
+     10.243911563871826,
+     18.243911563871826
+    ],
+    [
+     "otw-00212",
+     15.62719699281852,
+     23.62719699281852
+    ],
+    [
+     "otw-00000",
+     7.065,
+     15.065000000000001
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "158f2f8f39",
+    "clips": {
+     "158f2f8f39-a": "no",
+     "158f2f8f39-b": "no",
+     "158f2f8f39-c": "no",
+     "158f2f8f39-d": "no"
+    },
+    "seen": "a: person in grey hoodie exits the front door of a silver minivan and walks off, no bicycle. b: at dusk someone in a grey hoodie gets into a dark minivan, no bicycle. c: a scooter drives past at 0-1 s without stopping, and a man in black gets out of a white car carrying a red bag. d: person in black walks alongside a bicycle pushing it past a black Jeep from 3 to 9 s, never riding or getting off it.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "1598b74f88",
+   "question": "chicago-s034",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-331",
+     17.93838215133583,
+     25.93838215133583
+    ],
+    [
+     "chicago-331",
+     45.29671981121138,
+     53.29671981121138
+    ],
+    [
+     "chicago-331",
+     8.86929393310542,
+     16.869293933105418
+    ],
+    [
+     "chicago-188",
+     5.383395089888334,
+     13.383395089888335
+    ]
+   ],
+   "reply": {
+    "packet": "1598b74f88",
+    "clips": {
+     "1598b74f88-a": "no",
+     "1598b74f88-b": "no",
+     "1598b74f88-c": "no",
+     "1598b74f88-d": "no"
+    },
+    "seen": "a (2.7-10.7 s): bodycam at a highway car crash; officer stands by a wrecked silver car with deployed airbags, checks on occupants (\"two of them\", \"you guys alright?\"), hears radio chatter, then turns toward a woman and another officer by a blue SUV; nobody mentions not knowing rules. b (0.0-8.0 s): officer runs toward the wrecked silver car and blue SUV; at 5-8 s someone asks what street it is and the officer replies \"Dude, I don't fucking know\"—about the street name, not the rules. c (2.6-10.6 s): officer beside the wrecked silver car tells an occupant \"Hey, don't move, buddy, just wait, okay? Help is on its way. Just keep breathing, alright?\" with no mention of rules. d (2.1-10.1 s): different footage of an officer driving a police SUV in the rain past brick apartment buildings with no crash and no speech.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "17a9255b90",
+   "question": "chicago-asked-s13-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     9.475548610199166,
+     17.475548610199166
+    ],
+    [
+     "chicago-211",
+     51.424378272975915,
+     59.424378272975915
+    ],
+    [
+     "chicago-211",
+     19.59485374432137,
+     27.59485374432137
+    ],
+    [
+     "chicago-211",
+     0.5782323411943202,
+     8.57823234119432
+    ]
+   ],
+   "reply": {
+    "packet": "17a9255b90",
+    "clips": {
+     "17a9255b90-a": "no",
+     "17a9255b90-b": "no",
+     "17a9255b90-c": "no",
+     "17a9255b90-d": "no"
+    },
+    "seen": "All four clips are outside a storefront with an ambulance and police SUVs. a: officers and a paramedic talk about exposure/retrovirals with brief radio static around 2-3 s; no mention of a child or grey Honda. b: paramedic walks to the ambulance and officers chat about transport; no radio call about a child in a grey Honda. c: an officer jokes by an open SUV door with brief unrelated background radio chatter around 4-8 s; no mention of a child or grey Honda. d: officers and a paramedic discuss a blood draw and an arm injury, with a brief radio beep near the end; no mention of a child or grey Honda.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "185528e5a0",
+   "question": "otw-find-dismounting-bike-00050",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00050",
+     9.843898668246515,
+     17.843898668246517
+    ],
+    [
+     "otw-00050",
+     30.744999999999997,
+     38.745
+    ],
+    [
+     "otw-00050",
+     18.69422803757012,
+     26.69422803757012
+    ],
+    [
+     "otw-00050",
+     0.9701428501091117,
+     8.970142850109111
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "185528e5a0",
+    "clips": {
+     "185528e5a0-a": "no",
+     "185528e5a0-b": "yes",
+     "185528e5a0-c": "no",
+     "185528e5a0-d": "no"
+    },
+    "seen": "a: a person in a dark hoodie gets on a pink bicycle and rides away to the left from 4.8 to 10.5 s. b: the person rides the pink bicycle in from the left, stops, gets off at 3.5-6.5 s, and walks away right. c: empty yard and street. d: the person walks from the right to the parked pink bicycle and starts to get on it at 6.5-8.5 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "273ca652d0",
+   "question": "toulouse-hear-2-horn-9",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c9",
+     251.05151593520708,
+     259.0515159352071
+    ],
+    [
+     "toulouse-2-c9",
+     137.06733293383562,
+     145.06733293383562
+    ],
+    [
+     "toulouse-2-c9",
+     114.84304829207623,
+     122.84304829207623
+    ],
+    [
+     "toulouse-2-c9",
+     162.1845973019582,
+     170.1845973019582
+    ]
+   ],
+   "reply": {
+    "packet": "273ca652d0",
+    "clips": {
+     "273ca652d0-a": "no",
+     "273ca652d0-b": "no",
+     "273ca652d0-c": "no",
+     "273ca652d0-d": "no"
+    },
+    "seen": "a: exterior road/car park view; steady low vehicle engine hum at 1-3 s and footsteps, no car horn heard. b: same view; birds chirping and quiet ambience, no car horn. c: white van passes at 0-3 s before the judged window (4.8-12.8 s); judged window has only birds and faint distant noise, no car horn. d: cyclist rides past the barrier arm as a vehicle engine accelerates away at 2-6 s; no car horn heard.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "38f2f21b72",
+   "question": "chirla-many-004-cam2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-004-cam2",
+     75.02508513762908,
+     83.02508513762908
+    ],
+    [
+     "chirla-004-cam2",
+     205.76638591143177,
+     213.76638591143177
+    ],
+    [
+     "chirla-004-cam2",
+     115.9451010963041,
+     123.9451010963041
+    ],
+    [
+     "chirla-004-cam2",
+     187.60231645107277,
+     195.60231645107277
+    ]
+   ],
+   "reply": {
+    "packet": "38f2f21b72",
+    "clips": {
+     "38f2f21b72-a": "no",
+     "38f2f21b72-b": "no",
+     "38f2f21b72-c": "no",
+     "38f2f21b72-d": "no"
+    },
+    "seen": "a: max 2 people (man in blue shirt, man in beige shirt and denim shorts). b: max 3 people briefly around 5.7-6.3 s (seated man, woman with orange plush exiting left, person in light shirt entering doorway). c: max 2 people (seated man in dark grey shirt, man in grey graphic shirt entering). d: max 2 people (seated man, man in beige shirt entering). White robot on right excluded.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "3e0f0f3958",
+   "question": "meva-asked-mts-s28-t1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     98.0,
+     107.0
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     28.137665868553004,
+     37.137665868553
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     116.35964110459621,
+     125.35964110459621
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+     149.41137364366568,
+     158.41137364366568
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "3e0f0f3958",
+    "clips": {
+     "3e0f0f3958-a": "yes",
+     "3e0f0f3958-b": "no",
+     "3e0f0f3958-c": "no",
+     "3e0f0f3958-d": "no"
+    },
+    "seen": "a: woman in dark red jacket and black hat walks to the chair in the top-left corner by the white double doors and sits down around 6-8 s. b: corner chair is empty throughout. c: she is already seated in that corner chair for the whole clip. d: she is already seated in that corner chair for the whole clip.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "43de46cec7",
+   "question": "otw-asked-s03-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     56.305463974518325,
+     64.30546397451832
+    ],
+    [
+     "otw-00437",
+     64.44366792113006,
+     72.44366792113006
+    ],
+    [
+     "otw-00437",
+     33.15582701903964,
+     41.15582701903964
+    ],
+    [
+     "otw-00437",
+     19.0,
+     27.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "43de46cec7",
+    "clips": {
+     "43de46cec7-a": "no",
+     "43de46cec7-b": "no",
+     "43de46cec7-c": "no",
+     "43de46cec7-d": "yes"
+    },
+    "seen": "a: man opens the pickup tailgate at 5-6 s and reaches in to take the suitcase out (7-8 s, matching the opening of b). b: after taking the suitcase out before the judged window, he closes the tailgate (6 s) and carries the suitcase away along the path (8-12 s). c: he gets into the driver's seat with no suitcase. d: he picks up the suitcase at 4-5 s, opens the tailgate at 6-7 s, puts the suitcase into the back of the pickup at 8-9 s, and closes the tailgate at 10-11 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "46020ff402",
+   "question": "otw-find-loading-vehicle-00299",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00299",
+     49.46372052930909,
+     57.46372052930909
+    ],
+    [
+     "otw-00299",
+     25.876617289269024,
+     33.87661728926903
+    ],
+    [
+     "otw-00299",
+     64.27916801260355,
+     72.27916801260355
+    ],
+    [
+     "otw-00299",
+     9.85,
+     17.85
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "46020ff402",
+    "clips": {
+     "46020ff402-a": "no",
+     "46020ff402-b": "no",
+     "46020ff402-c": "no",
+     "46020ff402-d": "yes"
+    },
+    "seen": "a: woman in striped hoodie and cap gets into the driver's seat of the blue sedan and shuts the door, not putting an item in. b: she stands beside the closed blue car talking on a phone. c: she gets out of the driver's seat and closes the door. d: she walks to the car carrying a tennis racket, opens the rear door at 6-7 s, puts the racket inside at 8-9 s, and closes the door at 10-11 s.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "525239539c",
+   "question": "chirla-many-025-cam7",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-025-cam7",
+     37.54184302347071,
+     45.54184302347071
+    ],
+    [
+     "chirla-025-cam7",
+     28.568514818800647,
+     36.56851481880065
+    ],
+    [
+     "chirla-025-cam7",
+     120.2790445440555,
+     128.2790445440555
+    ],
+    [
+     "chirla-025-cam7",
+     152.7596402762432,
+     160.7596402762432
+    ]
+   ],
+   "reply": {
+    "packet": "525239539c",
+    "clips": {
+     "525239539c-a": "no",
+     "525239539c-b": "no",
+     "525239539c-c": "no",
+     "525239539c-d": "no"
+    },
+    "seen": "a: 3 people inside (man in dark sweater, woman in green/orange striped top, man in dark blue Arizona Baseball hoodie). b: room empty until 9 s, then the same 3 people enter. c: 2 people (man in dark sweater at workbench, man in black hooded jacket walking in and out). d: 1 person (man in black hooded jacket leaves around 4 s, then empty).",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "53d84bf48e",
+   "question": "otw-drive-in-cab",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00437",
+     32.5,
+     42.5
+    ],
+    [
+     "otw-00437",
+     58.505775534337594,
+     68.5057755343376
+    ],
+    [
+     "otw-00437",
+     12.075250990355212,
+     22.07525099035521
+    ],
+    [
+     "otw-00437",
+     1.8212959058286486,
+     11.821295905828649
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "53d84bf48e",
+    "clips": {
+     "53d84bf48e-a": "yes",
+     "53d84bf48e-b": "no",
+     "53d84bf48e-c": "no",
+     "53d84bf48e-d": "no"
+    },
+    "seen": "a: the man in a camouflage T-shirt gets into the pickup truck at 2-3.5 s, sits inside with the door closed, and opens the door to get out at 11.5-12.5 s. b: he stands behind the truck, opens the tailgate, takes out a grey bag, and closes it. c: he stands behind the truck looking at his phone, picks up the bag, and opens the tailgate. d: he walks past the back of the truck carrying the bag and checks his phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "552886555b",
+   "question": "chad-more-hat-off",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s2-1",
+     37.883262941356435,
+     45.883262941356435
+    ],
+    [
+     "chad-s2-1",
+     11.5,
+     19.5
+    ],
+    [
+     "chad-s2-1",
+     50.95969867880583,
+     58.95969867880583
+    ],
+    [
+     "chad-s2-1",
+     28.51499264342384,
+     36.51499264342384
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "552886555b",
+    "clips": {
+     "552886555b-a": "no",
+     "552886555b-b": "yes",
+     "552886555b-c": "no",
+     "552886555b-d": "no"
+    },
+    "seen": "a: woman in yellow top picks up her sun hat and puts it on her head around 2-3 s, opposite of taking it off. b: woman in yellow top takes off her sun hat around 3-4 s and sets it down at 5 s. c: woman in yellow top wears her sun hat the whole time from 0.9 to 8.9 s without taking it off. d: woman in yellow top is not wearing a hat at all from 0.5 to 8.5 s and fixes her hair.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5940e3bde7",
+   "question": "chicago-asked-s26-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-296",
+     30.946619306970444,
+     57.94661930697045
+    ],
+    [
+     "chicago-211",
+     16.0,
+     43.0
+    ],
+    [
+     "chicago-171",
+     4.904778500536542,
+     31.904778500536544
+    ],
+    [
+     "chicago-86",
+     1.7805752481087447,
+     28.780575248108743
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "5940e3bde7",
+    "clips": {
+     "5940e3bde7-a": "no",
+     "5940e3bde7-b": "yes",
+     "5940e3bde7-c": "no",
+     "5940e3bde7-d": "no"
+    },
+    "seen": "a: officers under a wooden stairwell by a brick wall talk about tape and going to the car; no officer in a black knitted hat by an open police car door. b: from about 2 s to 26 s an officer in a black knitted hat with a patterned band stands by the open rear door of a white police SUV. c: officers walk/jog through a yard/alley and down a wet sidewalk past parked SUVs. d: nighttime struggle next to a silver car wheel; no officer in a black knitted hat standing by an open police car door.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5d4589131b",
+   "question": "chicago-bleed",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-351",
+     10.463019615055991,
+     30.46301961505599
+    ],
+    [
+     "chicago-138",
+     20.42294478939222,
+     40.42294478939222
+    ],
+    [
+     "chicago-172",
+     19.118997833822302,
+     39.118997833822306
+    ],
+    [
+     "chicago-60",
+     22.15093814228933,
+     42.150938142289334
+    ]
+   ],
+   "reply": {
+    "packet": "5d4589131b",
+    "clips": {
+     "5d4589131b-a": "no",
+     "5d4589131b-b": "no",
+     "5d4589131b-c": "no",
+     "5d4589131b-d": "no"
+    },
+    "seen": "a: an injured man in a blue hoodie is bleeding from the head/face; at 6-12 s officers tell him to hold up, that an ambulance is on its way, and to sit still/lay down/sit down while putting on gloves and holding gauze, but they never say it is because someone is helping to stop his bleeding. b: night alley, officer on radio saying they were fired at and are chasing a silver Nissan. c: daytime rainy street, officers speak to a man in a grey hoodie near a white car and walk/jog down the street looking for someone. d: daytime driveway, an injured man in a bloody white T-shirt is already sitting on the ground while an officer calls him 'David' and checks on him; nobody tells him to sit down.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "5ef779ada3",
+   "question": "otw-find-opening-trunk-00208",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00513",
+     4.932061290507786,
+     12.932061290507786
+    ],
+    [
+     "otw-00540",
+     27.255658321947955,
+     35.255658321947955
+    ],
+    [
+     "otw-00172",
+     2.3440381809447115,
+     10.344038180944711
+    ],
+    [
+     "otw-00208",
+     6.1450000000000005,
+     14.145
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "5ef779ada3",
+    "clips": {
+     "5ef779ada3-a": "yes",
+     "5ef779ada3-b": "no",
+     "5ef779ada3-c": "yes",
+     "5ef779ada3-d": "yes"
+    },
+    "seen": "a: man in green shirt and cap reaches for the handle at 4-5 s and opens the rear boot of the silver minivan between 5 and 6 s, loads a purple suitcase, then closes it at 11-12 s. b: man in yellow shirt with a rolling suitcase opens the rear passenger side door of a silver wagon around 4-6 s, not the boot. c: person in light hoodie carrying an orange box walks behind a dark green minivan and the rear boot lifts open at 8-9 s. d: person in black hoodie carrying a box opens the rear boot of a tan SUV at 3-5 s and puts the box inside at 7-8 s.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "611275910c",
+   "question": "chicago-asked-s06-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-183",
+     15.404232738881243,
+     22.97423273888124
+    ],
+    [
+     "chicago-183",
+     36.83869790297242,
+     44.40869790297242
+    ],
+    [
+     "chicago-183",
+     25.876713089787025,
+     33.446713089787025
+    ],
+    [
+     "chicago-183",
+     4.61021624010719,
+     12.18021624010719
+    ]
+   ],
+   "reply": {
+    "packet": "611275910c",
+    "clips": {
+     "611275910c-a": "no",
+     "611275910c-b": "no",
+     "611275910c-c": "no",
+     "611275910c-d": "no"
+    },
+    "seen": "a: officer in black uniform works behind the handcuffed man in white shirt while grey-hoodie officer walks past; no one looks down at a card or phone. b: officer in grey cap stands to the right behind the man with hands in his pockets, not holding a card or phone. c: officer in black uniform talks to and bends behind the man; no card or phone. d: officer in black uniform works behind the man while grey-hoodie officer watches and grey-cap officer raises something near his mouth around 7 s.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "6f41ed7d7a",
+   "question": "chad-more-game-ends",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s1-1",
+     83.04182211474193,
+     93.54182211474193
+    ],
+    [
+     "chad-s1-1",
+     40.47895955925598,
+     50.97895955925598
+    ],
+    [
+     "chad-s1-1",
+     13.677542887385863,
+     24.17754288738586
+    ],
+    [
+     "chad-s1-1",
+     103.6404025005165,
+     114.1404025005165
+    ]
+   ],
+   "reply": {
+    "packet": "6f41ed7d7a",
+    "clips": {
+     "6f41ed7d7a-a": "no",
+     "6f41ed7d7a-b": "no",
+     "6f41ed7d7a-c": "no",
+     "6f41ed7d7a-d": "no"
+    },
+    "seen": "a: players gather and begin tossing a yellow ball around 10 s; nobody runs off. b: three men actively play catch the entire clip. c: four men stand and toss the yellow ball in the car park. d: three men actively play catch the entire clip.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "855b02c617",
+   "question": "otw-find-riding-bike-00097",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00150",
+     7.394898398857105,
+     15.394898398857105
+    ],
+    [
+     "otw-00097",
+     21.1,
+     29.1
+    ],
+    [
+     "otw-00436",
+     15.288975817661559,
+     23.28897581766156
+    ],
+    [
+     "otw-00433",
+     34.696919343797035,
+     42.696919343797035
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "855b02c617",
+    "clips": {
+     "855b02c617-a": "no",
+     "855b02c617-b": "yes",
+     "855b02c617-c": "no",
+     "855b02c617-d": "no"
+    },
+    "seen": "a: man in black hoodie and beige pants talks with a child in black from 2.4 to 10.4 s, no bicycle. b: from 3 to 6 s a child in pink rides a small pink bicycle with training wheels along the sidewalk past a man in a striped shirt, then gets off around 7-8 s. c: woman in pink top and purple headscarf walks past a parked black SUV, no bicycle. d: person in blue top and cap stands bent over a blue bicycle by the mailbox and then pushes it slightly at 10-12 s, never riding it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "879866fea9",
+   "question": "otw-find-riding-bike-00072",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00072",
+     16.765,
+     24.765
+    ],
+    [
+     "otw-00020",
+     48.2465665333016,
+     56.2465665333016
+    ],
+    [
+     "otw-00218",
+     4.412402589767144,
+     12.412402589767144
+    ],
+    [
+     "otw-00479",
+     98.69207542919666,
+     106.69207542919666
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "879866fea9",
+    "clips": {
+     "879866fea9-a": "yes",
+     "879866fea9-b": "no",
+     "879866fea9-c": "no",
+     "879866fea9-d": "no"
+    },
+    "seen": "a: a person in a pink shirt and white cap rides a bicycle from left to right from 2.5 to 7 s, then gets off. b: a person in a straw hat lifts a small red bicycle out of a white SUV and sets it on the ground without riding it. c: static view of a white SUV roof with no movement. d: someone gets out of a green Jeep Cherokee at 8.5-11.5 s; no bicycle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8e02f21952",
+   "question": "otw-find-talking-on-phone-00321",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00105",
+     17.94828796268332,
+     28.19828796268332
+    ],
+    [
+     "otw-00539",
+     57.82534209564033,
+     68.07534209564034
+    ],
+    [
+     "otw-00321",
+     19.58,
+     29.83
+    ],
+    [
+     "otw-00263",
+     12.042399236736719,
+     22.29239923673672
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "8e02f21952",
+    "clips": {
+     "8e02f21952-a": "no",
+     "8e02f21952-b": "no",
+     "8e02f21952-c": "yes",
+     "8e02f21952-d": "no"
+    },
+    "seen": "a: empty bike rack until a woman in a yellow top rides a bicycle in at 11 s; no phone. b: a person in a light hoodie stands beside a dark minivan looking down at and tapping a phone at 2.5-5.5 s, not talking on it, then opens the rear hatch. c: a person in a brown hooded coat stands beside a blue sedan holding a phone to their ear and talking from 4.5 to 10.5 s. d: a man in a grey shirt puts a bag into the back seat of a white car; no phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "90fbe95d42",
+   "question": "chicago-slammed-1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-201",
+     39.01806799467804,
+     60.01806799467804
+    ],
+    [
+     "chicago-313",
+     24.31131154672588,
+     45.311311546725875
+    ],
+    [
+     "chicago-214",
+     14.218492663171322,
+     35.21849266317132
+    ],
+    [
+     "chicago-20",
+     0.5382095851093591,
+     21.53820958510936
+    ]
+   ],
+   "reply": {
+    "packet": "90fbe95d42",
+    "clips": {
+     "90fbe95d42-a": "no",
+     "90fbe95d42-b": "no",
+     "90fbe95d42-c": "no",
+     "90fbe95d42-d": "no"
+    },
+    "seen": "a: outside a bus stop by Checks Cashed, bystanders shout at 3-7 s that the man needs a paramedic and that 'the man knocked out, y'all threw him in the back of the car'; nobody says police slammed him on the ground. Officers then tell them to step out of the bus stop. b: officer walks down a narrow alley between brick houses to a street while radio asks for a name/number. c: officer driving a police car tells a passenger they are just the transporting car. d: officers at a residential intersection with a fire truck ask for crime scene tape.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "919e7df05f",
+   "question": "chad-hat",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-2",
+     23.743572059894444,
+     83.74357205989445
+    ],
+    [
+     "chad-s3-4",
+     5.779743584864235,
+     65.77974358486424
+    ],
+    [
+     "chad-s1-1",
+     34.72784618717996,
+     94.72784618717996
+    ],
+    [
+     "chad-s2-3",
+     0.0,
+     60.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "919e7df05f",
+    "clips": {
+     "919e7df05f-a": "no",
+     "919e7df05f-b": "yes",
+     "919e7df05f-c": "no",
+     "919e7df05f-d": "yes"
+    },
+    "seen": "a: parking lot with a grey Jeep and a dark SUV backing out at 14-22 s; no woman in a yellow top and white sun hat. b: a person in white lies on the asphalt at 0 s; at 13-18 s a woman in a yellow top and white sun hat walks onto the pavement beside the dark blue SUV and stands there. c: three men toss a yellow ball in the parking lot; no woman in a yellow top and white sun hat. d: two people play with yellow paddles while a woman in a yellow top and white sun hat stands on the pavement beside the dark blue SUV from 0 s.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "9af01fb2ad",
+   "question": "meva-asked-pp2-s26-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-35-02-16-40-02-school-G424",
+     204.6631427039187,
+     264.6631427039187
+    ],
+    [
+     "meva-2018-03-11-11-55-00-12-00-00-school-G299",
+     91.52854301286861,
+     151.52854301286862
+    ],
+    [
+     "meva-2018-03-13-17-35-00-17-40-00-school-G330",
+     178.53093058003535,
+     238.53093058003535
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G639",
+     118.0,
+     178.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "9af01fb2ad",
+    "clips": {
+     "9af01fb2ad-a": "no",
+     "9af01fb2ad-b": "no",
+     "9af01fb2ad-c": "no",
+     "9af01fb2ad-d": "yes"
+    },
+    "seen": "a (4.7-64.7 s): silent outdoor parking lot view with no rail; people in dark clothes walk to parked cars and SUVs. b (1.5-61.5 s): gymnasium viewed from bleachers; small groups talk near a table and court center; from 37-46 s a person wearing a white sweater with dark horizontal bands/stripes (not a checked shirt) stands near the bottom-left railing eating something before walking down the stairs. c (3.5-63.5 s): gymnasium opposite view; one person walks across the court to the far side and later stops at a table near the screen; nobody stands at the bottom-right railing nearest the camera. d (2.9-62.9 s): outdoor concrete stairs viewed from above; throughout the entire clip a bald man in a light-and-dark checked shirt and dark trousers stands at the metal rail nearest the camera at the bottom of the frame.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9c12af9a2c",
+   "question": "otw-find-riding-bike-00103",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00103",
+     4.415,
+     12.415
+    ],
+    [
+     "otw-00167",
+     17.650661239591056,
+     25.650661239591056
+    ],
+    [
+     "otw-00165",
+     88.22422409056661,
+     96.22422409056661
+    ],
+    [
+     "otw-00038",
+     22.407688047213572,
+     30.407688047213572
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "9c12af9a2c",
+    "clips": {
+     "9c12af9a2c-a": "yes",
+     "9c12af9a2c-b": "no",
+     "9c12af9a2c-c": "no",
+     "9c12af9a2c-d": "no"
+    },
+    "seen": "a: man in black shirt, jeans and cap mounts a blue-and-white bicycle by the tree at 5-6 s and rides off to the right from 6 to 9 s. b: person in black hoodie and pink slides gets into the front seat of a white hatchback, no bike. c: man in black shirt and cap exits the front seat and climbs into the rear seat of a white car, no bike. d: person in black hoodie closes two doors of a white sedan and walks away, no bike.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a0d3501836",
+   "question": "otw-find-talking-on-phone-00489",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00254",
+     30.810882888535218,
+     48.860882888535215
+    ],
+    [
+     "otw-00507",
+     39.078008970321655,
+     57.12800897032165
+    ],
+    [
+     "otw-00489",
+     42.77,
+     60.82
+    ],
+    [
+     "otw-00238",
+     68.50004143946892,
+     86.55004143946891
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "a0d3501836",
+    "clips": {
+     "a0d3501836-a": "no",
+     "a0d3501836-b": "no",
+     "a0d3501836-c": "yes",
+     "a0d3501836-d": "no"
+    },
+    "seen": "a: person in hoodie closes the rear hatch of a silver minivan and gets into the driver's seat, no phone call. b: person in grey hoodie exits a beige minivan at 6-9 s and stands looking down and typing on a phone from 11 to 21 s, never talking on it. c: man in tan shirt, jeans and black cap walks across the driveway holding a phone to his left ear throughout 2.6 to 20.7 s, talking on it. d: person in red top exits a white sedan, takes a yellow bag from the back seat and walks off, no phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a8ab7b89fb",
+   "question": "chicago-asked-s18-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-167",
+     54.6,
+     60.08
+    ],
+    [
+     "chicago-167",
+     14.214337512149983,
+     19.69433751214998
+    ],
+    [
+     "chicago-167",
+     20.254437775320163,
+     25.73443777532016
+    ],
+    [
+     "chicago-167",
+     38.664509936069905,
+     44.1445099360699
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "a8ab7b89fb",
+    "clips": {
+     "a8ab7b89fb-a": "yes",
+     "a8ab7b89fb-b": "no",
+     "a8ab7b89fb-c": "no",
+     "a8ab7b89fb-d": "no"
+    },
+    "seen": "a: at 4-5.8 s an officer shouts 'Hey! Go back up in your house!'. b: officer walks down an alley and gives unit number 1063 David. c: officer walks past garages/dumpsters shouting about an open door back there. d: officer walks down an alley past tires while radio calls for a perimeter.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ae2b9c6227",
+   "question": "otw-find-loading-vehicle-00015",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00015",
+     2.355,
+     10.355
+    ],
+    [
+     "otw-00166",
+     18.335400269462248,
+     26.335400269462248
+    ],
+    [
+     "otw-00515",
+     50.69402706226919,
+     58.69402706226919
+    ],
+    [
+     "otw-00413",
+     42.786110325302566,
+     50.786110325302566
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "ae2b9c6227",
+    "clips": {
+     "ae2b9c6227-a": "yes",
+     "ae2b9c6227-b": "no",
+     "ae2b9c6227-c": "no",
+     "ae2b9c6227-d": "no"
+    },
+    "seen": "a: woman in purple headscarf and yellow pants opens the rear passenger door of a dark SUV at 1-2 s, puts a blue bag/bundle inside at 3-5 s, and shuts the door at 6-7 s. b: parked maroon SUV under trees with nobody putting anything in. c: man in pink shirt and green cap stands behind a closed black hatchback handling a small object from 2 to 7 s without opening the car. d: person in pink and green top stands under trees looking at a phone, no vehicle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b4229743ba",
+   "question": "otw-find-talking-on-phone-00315",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00069",
+     7.172705237048188,
+     21.112705237048186
+    ],
+    [
+     "otw-00315",
+     19.28,
+     33.22
+    ],
+    [
+     "otw-00229",
+     22.4682614831721,
+     36.4082614831721
+    ],
+    [
+     "otw-00098",
+     14.423321980333942,
+     28.36332198033394
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "b4229743ba",
+    "clips": {
+     "b4229743ba-a": "no",
+     "b4229743ba-b": "yes",
+     "b4229743ba-c": "no",
+     "b4229743ba-d": "no"
+    },
+    "seen": "a: at night a person rides a bicycle across the driveway from 11 to 15 s, no phone. b: man in striped polo shirt stands by the open door of a white sedan holding a phone to his left ear from about 5 to 17 s, talking on it. c: white pickup truck parked in a driveway; driver's door opens at 12-13 s with only feet visible, no phone. d: person in dark jacket and pink pants rides a bike into the driveway, gets off at 6-9 s and walks away, no phone.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c228662708",
+   "question": "otw-find-dismounting-bike-00005",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00005",
+     3.9600000000000004,
+     11.96
+    ],
+    [
+     "otw-00342",
+     20.87125108287075,
+     28.87125108287075
+    ],
+    [
+     "otw-00563",
+     33.91600972866631,
+     41.91600972866631
+    ],
+    [
+     "otw-00433",
+     19.544611960490823,
+     27.544611960490823
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "c228662708",
+    "clips": {
+     "c228662708-a": "no",
+     "c228662708-b": "no",
+     "c228662708-c": "no",
+     "c228662708-d": "no"
+    },
+    "seen": "a: a man walks/pushes a small pink child's bicycle along the sidewalk to a dark blue SUV and lifts it into the back seat. b: at night, someone gets out of a dark grey sedan and opens the trunk; no bicycle. c: a man in a red cap gets into a black VW Golf; no bicycle. d: someone rides a bicycle past on the sidewalk at 9.5-12.5 s without getting off.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "d01a26bd2f",
+   "question": "police-asked-bc2-s21-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-chase",
+     189.50961186764567,
+     197.50961186764567
+    ],
+    [
+     "police-chase",
+     2.15,
+     10.15
+    ],
+    [
+     "police-chase",
+     179.96585789455418,
+     187.96585789455418
+    ],
+    [
+     "police-chase",
+     62.00061011410657,
+     70.00061011410656
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "d01a26bd2f",
+    "clips": {
+     "d01a26bd2f-a": "no",
+     "d01a26bd2f-b": "yes",
+     "d01a26bd2f-c": "no",
+     "d01a26bd2f-d": "no"
+    },
+    "seen": "a: officers beside a police SUV in a residential street approaching a man on the ground; no petrol pump or dark green car. b: at the Exxon station near the start (2-7 s), an officer in a dark uniform and cap stands directly between the red petrol pump and the passenger side of a dark green hatchback car. c: officers taking cover behind a police SUV by a yellow hydrant; no petrol pump or dark green car. d: later in the same Exxon stop (10:31) with weapons drawn ordering the driver out; from 1.9-5 s the bodycam looks into the car from the passenger side without showing an officer standing calmly between pump and car at the start, and from 6-9 s it cuts to the driver side with a deputy in khaki near the rear passenger side and pump.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d46b1ecaf1",
+   "question": "otw-ride-away",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00084",
+     7.5,
+     21.5
+    ],
+    [
+     "otw-00310",
+     99.02055562929333,
+     113.02055562929333
+    ],
+    [
+     "otw-00176",
+     3.283911325816114,
+     17.283911325816113
+    ],
+    [
+     "otw-00229",
+     24.208887549978684,
+     38.208887549978684
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "d46b1ecaf1",
+    "clips": {
+     "d46b1ecaf1-a": "yes",
+     "d46b1ecaf1-b": "no",
+     "d46b1ecaf1-c": "no",
+     "d46b1ecaf1-d": "no"
+    },
+    "seen": "a: a man in a blue sleeveless shirt picks up a bicycle from a concrete driveway at 3.5-6 s, mounts it, and rides away down the driveway. b: a man in a black jacket talks on a phone beside a blue Subaru and opens the hatch; no bicycle. c: a person in a sun hat puts a large cardboard box into a silver minivan and gets in; no bicycle. d: someone gets out of a white pickup truck at 12.5-17.5 s; no bicycle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d46ecd18e3",
+   "question": "otw-find-dismounting-bike-00056",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00240",
+     14.303391868989022,
+     22.303391868989024
+    ],
+    [
+     "otw-00056",
+     19.255,
+     27.255
+    ],
+    [
+     "otw-00288",
+     14.458368442674377,
+     22.458368442674377
+    ],
+    [
+     "otw-00437",
+     26.091912056151866,
+     34.09191205615187
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "d46ecd18e3",
+    "clips": {
+     "d46ecd18e3-a": "no",
+     "d46ecd18e3-b": "yes",
+     "d46ecd18e3-c": "no",
+     "d46ecd18e3-d": "no"
+    },
+    "seen": "a: dark Honda minivan parked on grass at dusk, driver door closes at 3-5 s; no bicycle. b: a man in a white cap, grey shirt, and brown pants rides a blue bicycle in from the left at 5.5 s, gets off at 6.5-8 s, and walks it off to the right. c: a person in a red hooded jacket opens the rear and front doors of a white hatchback; no bicycle. d: a man in a camouflage T-shirt walks from the tailgate of a brown pickup truck to the driver's door and gets in; no bicycle.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "db87b462c4",
+   "question": "otw-find-loading-vehicle-00268",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00268",
+     22.96621392703252,
+     30.96621392703252
+    ],
+    [
+     "otw-00268",
+     32.43318396328404,
+     40.43318396328404
+    ],
+    [
+     "otw-00268",
+     4.915,
+     12.915
+    ],
+    [
+     "otw-00268",
+     14.89325617435689,
+     22.89325617435689
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "db87b462c4",
+    "clips": {
+     "db87b462c4-a": "no",
+     "db87b462c4-b": "no",
+     "db87b462c4-c": "yes",
+     "db87b462c4-d": "no"
+    },
+    "seen": "a: a woman in a maroon sleeveless top gets out of the driver's door of a silver Honda Accord at 8-10.5 s without putting anything in. b: she opens the front passenger door and takes a white shopping bag out at 8-10 s. c: she walks to the front passenger door with a white shopping bag, puts it inside at 7.5-9.5 s, and closes the door. d: she gets into the driver's seat at 6.5-8.5 s and closes the door.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "dee7970584",
+   "question": "chad-asked-s103-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-4",
+     4.25,
+     12.25
+    ],
+    [
+     "chad-s5-3",
+     3.769048142999861,
+     11.76904814299986
+    ],
+    [
+     "chad-s2-3",
+     7.303985719947394,
+     15.303985719947395
+    ],
+    [
+     "chad-s5-2",
+     19.68808166139784,
+     27.68808166139784
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "dee7970584",
+    "clips": {
+     "dee7970584-a": "yes",
+     "dee7970584-b": "no",
+     "dee7970584-c": "no",
+     "dee7970584-d": "no"
+    },
+    "seen": "a: at 2 s a man in a blue/white checked shirt and dark trousers comes into view from the bottom-left, walks along the pavement past the shops, and kneels down at 6-7 s. b: person in a grey T-shirt and jeans walks across a car park as a cyclist rides past in the background. c: two people walk into a car park carrying yellow items. d: a man in a black T-shirt and a man in a checked shirt walk across a car park toward a dark minivan, not along the pavement past shops and not kneeling down.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e336544f0a",
+   "question": "otw-find-opening-trunk-00189",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00189",
+     2.305,
+     10.305
+    ],
+    [
+     "otw-00300",
+     7.957730650794957,
+     15.957730650794957
+    ],
+    [
+     "otw-00298",
+     44.58686510395463,
+     52.58686510395463
+    ],
+    [
+     "otw-00319",
+     30.584122596845738,
+     38.58412259684574
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "e336544f0a",
+    "clips": {
+     "e336544f0a-a": "yes",
+     "e336544f0a-b": "no",
+     "e336544f0a-c": "no",
+     "e336544f0a-d": "no"
+    },
+    "seen": "a: man walks behind the black SUV at 2 s and opens the rear boot/hatch around 5-6 s, staying open through 10 s. b: at night a person in a grey hoodie opens a rear passenger door of a dark car at 7-8 s, not the boot. c: person in black exits the front door and opens the rear side door of a silver sedan at 6-7 s, not the boot. d: man in grey shirt and cap opens the front door of a white SUV and gets in, not the boot.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e657a6439d",
+   "question": "agh-asked-d17",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "agh-25",
+     0.008657637533912821,
+     20.50865763753391
+    ],
+    [
+     "agh-22",
+     0.010811836054961317,
+     20.510811836054962
+    ],
+    [
+     "agh-8",
+     0.0021539725347336264,
+     20.502153972534735
+    ],
+    [
+     "agh-12",
+     0.0172602737765969,
+     20.517260273776596
+    ]
+   ],
+   "reply": {
+    "packet": "e657a6439d",
+    "clips": {
+     "e657a6439d-a": "no",
+     "e657a6439d-b": "no",
+     "e657a6439d-c": "no",
+     "e657a6439d-d": "no"
+    },
+    "seen": "a: dark grey Peugeot wagon with plate KR 9764S. b: blue Opel wagon with plate KR 9195N. c: dark grey Toyota hatchback with plate KR 642LU. d: black Toyota Urban Cruiser with plate KR 960MF. None match KR 9253G.",
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "e80ea8cbd2",
+   "question": "meva-asked-pp2-s19-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-25-01-10-30-01-hospital-G436",
+     44.815528636478845,
+     104.81552863647885
+    ],
+    [
+     "meva-2018-03-11-17-20-01-17-25-01-school-G420",
+     124.75657717339448,
+     184.75657717339448
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G299",
+     139.0,
+     199.0
+    ],
+    [
+     "meva-2018-03-07-11-00-00-11-05-00-school-G420",
+     181.22321376413933,
+     241.22321376413933
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "e80ea8cbd2",
+    "clips": {
+     "e80ea8cbd2-a": "no",
+     "e80ea8cbd2-b": "no",
+     "e80ea8cbd2-c": "yes",
+     "e80ea8cbd2-d": "no"
+    },
+    "seen": "a: empty outdoor curved driveway and parking lot. b: indoor stairwell/hall, empty until a person in a red top and beanie walks down at 59 s. c: indoor gym/hall; a woman in black comes down the steps on the left at 2-4 s and stands at the foot of the steps looking at her phone from about 16 s to 64 s. d: indoor stairwell/hall, completely empty for the entire clip.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e9d11f0be3",
+   "question": "otw-find-talking-on-phone-00320",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00427",
+     13.917732134585998,
+     21.917732134585997
+    ],
+    [
+     "otw-00320",
+     8.515,
+     16.515
+    ],
+    [
+     "otw-00321",
+     14.416365565918712,
+     22.41636556591871
+    ],
+    [
+     "otw-00425",
+     64.28102430236648,
+     72.28102430236648
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "e9d11f0be3",
+    "clips": {
+     "e9d11f0be3-a": "no",
+     "e9d11f0be3-b": "yes",
+     "e9d11f0be3-c": "yes",
+     "e9d11f0be3-d": "no"
+    },
+    "seen": "a: man in green-and-black shirt and shorts walks in front of a silver SUV looking down and texting on his phone with both hands from 3.9 to 11.9 s, not talking on it. b: man in grey t-shirt next to white car holds a phone to his face and ear around 2-10 s (clearly at his ear 8-10 s) while holding a long red object on his shoulder. c: person in brown hooded coat closes a blue car door at 4 s, checks their phone at 6-8 s, then holds it to their face/ear at 10-11 s as if talking on a call. d: man in black shirt and grey beanie puts a bicycle wheel into the back seat of a tan sedan and shuts the door, no phone.",
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "edc39c6732",
+   "question": "meva-asked-pp2-s26-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G639",
+     70.0,
+     111.0
+    ],
+    [
+     "meva-2018-03-15-15-30-00-15-35-00-school-G424",
+     211.0225804862091,
+     252.0225804862091
+    ],
+    [
+     "meva-2018-03-11-17-20-01-17-25-01-school-G420",
+     248.57840804632494,
+     289.57840804632497
+    ],
+    [
+     "meva-2018-03-13-17-15-03-17-20-03-school-G424",
+     3.648455365289733,
+     44.648455365289735
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "edc39c6732",
+    "clips": {
+     "edc39c6732-a": "yes",
+     "edc39c6732-b": "no",
+     "edc39c6732-c": "no",
+     "edc39c6732-d": "no"
+    },
+    "seen": "a: high outdoor view of brick steps; from about 5 s to 45 s a man in a grey/white checked shirt and dark trousers stands at the top of the steps by the rail farthest from the camera. b: car park and road with a white bus driving past; no steps. c: indoor stairwell with people walking down and exiting double doors; nobody in a checked shirt stands at the top by the far rail. d: car park with a person in a red coat near cones; no steps.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "ee9b970063",
+   "question": "otw-find-unloading-vehicle-00187",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00187",
+     60.05870937341259,
+     68.0587093734126
+    ],
+    [
+     "otw-00187",
+     31.511848011905474,
+     39.51184801190547
+    ],
+    [
+     "otw-00187",
+     79.35,
+     87.35
+    ],
+    [
+     "otw-00187",
+     47.60689567793926,
+     55.60689567793926
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "ee9b970063",
+    "clips": {
+     "ee9b970063-a": "no",
+     "ee9b970063-b": "no",
+     "ee9b970063-c": "yes",
+     "ee9b970063-d": "no"
+    },
+    "seen": "a: parked white cars and passing street traffic, no one near the cars. b: a person in a blue shirt opens the driver's door of the middle white sedan and bends inside without taking anything out before the clip ends. c: the person in a blue shirt takes a light blue rectangular object out of the rear door of the middle white sedan at 9.3-11.3 s and shuts the door. d: the person gets into the middle white sedan and shuts the door at 2.5-4 s, then the camera pans behind a window bar.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f3ceba6b35",
+   "question": "otw-find-riding-bike-00093",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "otw-00213",
+     49.74639459667841,
+     57.74639459667841
+    ],
+    [
+     "otw-00479",
+     217.02353524599988,
+     225.02353524599988
+    ],
+    [
+     "otw-00093",
+     7.165,
+     15.165
+    ],
+    [
+     "otw-00032",
+     20.23882104145237,
+     28.23882104145237
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "f3ceba6b35",
+    "clips": {
+     "f3ceba6b35-a": "no",
+     "f3ceba6b35-b": "no",
+     "f3ceba6b35-c": "yes",
+     "f3ceba6b35-d": "no"
+    },
+    "seen": "a: man in tan jacket and pants gets out of a black sedan with a white bag and walks away, no bicycle. b: empty roof and lawn view with two parked SUVs, no one riding a bike. c: man in dark hoodie, jeans and cap mounts a bicycle and rides it across the driveway to the right from 2 to 7 s. d: same man closes the tailgate of a red pickup with the bicycle lying in the bed, never riding it.",
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fa02e1a1d3",
+   "question": "meva-asked-mcc-s31-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G639",
+     153.387040402313,
+     207.387040402313
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     43.0,
+     97.0
+    ],
+    [
+     "meva-2018-03-13-17-40-08-17-45-08-school-G300",
+     118.09025003175363,
+     172.0902500317536
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-bus-G506",
+     96.4214954776566,
+     150.4214954776566
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "fa02e1a1d3",
+    "clips": {
+     "fa02e1a1d3-a": "no",
+     "fa02e1a1d3-b": "yes",
+     "fa02e1a1d3-c": "no",
+     "fa02e1a1d3-d": "no"
+    },
+    "seen": "a: outdoor view looking down at steps/sidewalk and field; people in normal footwear walk around, no glass doors. b: indoor lobby/cafe; a woman in a dark coat and big furry dark boots walks in (0-5 s) and stands in front of the glass doors on the right from about 6 s to 57 s. c: outdoor road and parked cars; a red car drives past at 44-46 s, no people or glass doors. d: outdoor covered entrance with white benches and glass doors; empty the whole clip.",
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-28"
+}
