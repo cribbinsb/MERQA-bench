@@ -344,6 +344,15 @@ def test_a_long_stretch_is_split_away_from_the_moment():
     assert all(e - s <= verify.LONGEST and not 129 < e < 136 for _, s, e in parts)
 
 
+def test_a_whole_recording_over_three_minutes_is_split_too():
+    ds = dataset(1)
+    q, a = {**ds.questions["t-0"], "type": "count"}, {**ds.answers["t-0"], "value": 1}
+    for end, ok in ((400, True), (700, False)):
+        ds.clips["c0"]["part"] = {"start": 0, "end": end}
+        assert verify.whole_ok(ds, {**q, "scope": [{"clip": "c0"}]}, a) == ok
+    assert len(verify.pieces([("c0", 0, 400)], a["events"])) == 3
+
+
 def test_the_clips_shown_do_not_give_away_which_camera():
     ds = dataset(4)
     for n, c in enumerate(ds.clips.values()):

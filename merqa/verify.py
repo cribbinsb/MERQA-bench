@@ -80,7 +80,7 @@ def whole_ok(ds, q, a):
     """Short enough to watch everything the question covers, so its answer can be checked in full."""
     s = ds.scope(q)
     most = WHOLE if spot_ok(q, a) or answer_ok(q, a) else WIDE  # nothing but the whole footage can show a "no", a count, or that something can't be told
-    return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") is not None and len(s) <= 6 and sum(e - b for _, b, e in s) <= most and all(e - b <= LONGEST for _, b, e in s)
+    return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") is not None and len(s) <= 6 and sum(e - b for _, b, e in s) <= most
 
 
 def asks_where(ds, q):
@@ -361,7 +361,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         cuts = None if why else ds.scope(q) if kind == "whole" else cut_for(ds, q, a, r, *((WIDE, 10) if wide else ()))
         if not why and not cuts:
             why = "moments too long"
-        if cuts and kind == "answer":
+        if cuts and kind != "spot":
             cuts = pieces(cuts, a["events"], have)
         if not why and any(not find(ds.clips[c], media, originals) for c in {c for c, _, _ in cuts} | ({ds.picture(q)["clip"]} if ds.picture(q) else set())):
             why = "footage not here"
@@ -451,7 +451,7 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         x["turn"] = turn.get(x["question"], len(first))
     for g in {(x["kind"], sense(x)) for x in todo}:  # a group's first traps go where it starts, so that its results soon count, and the rest are spread out
         mine = [x for x in todo if (x["kind"], sense(x)) == g]
-        when, traps = sorted(x["turn"] for x in mine if not x["trap"]), [x for x in mine if x["trap"]]
+        when, traps = sorted(x["turn"] for x in mine if not x["trap"]) or [0], [x for x in mine if x["trap"]]
         for n, x in enumerate(traps):
             x["turn"] = when[0] if n < ENOUGH + 2 else when[(n - ENOUGH - 2) * len(when) // max(1, len(traps) - ENOUGH - 2)]
     todo = [x for t in range(len(first) + 1) for late in (False, True) for x in apart([x for x in todo if x["turn"] == t and (wide and x["kind"] == "whole") == late], per_batch, lambda i: (ds.questions[i].get("sequence") or {}).get("id") or i)]
