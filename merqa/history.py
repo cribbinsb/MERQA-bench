@@ -20,6 +20,7 @@ data/reviews/<source>.jsonl has a line for every check of a question after it wa
     {"question": "...", "version": 1, "date": "...", "verifier": "...", "run": "...", "verdict": "right", "note": "..."}
     verdict is right, wrong, unclear, bad (a poor question, whatever the answer), differs (a blind check disagreed, which raises an issue) or undecided (it couldn't say, which counts neither way).
     "part": true means that only some of it was checked, so "right" isn't enough to pass. Version 0 is a draft from before the first published version.
+    "told": true means that the checker knew the answer, and only said whether the footage it saw supports it. It always comes with "part".
 
 data/issues/<source>.jsonl holds possible problems for a later checker to look into, and is only ever added to. Raising one, then settling it:
     {"issue": "1f0c22ab", "question": "...", "version": 1, "date": "...", "verifier": "...", "note": "..."}
@@ -115,6 +116,8 @@ def review_problem(r, v):
         return "bad version"
     if r.get("verdict") not in VERDICTS:
         return f"verdict must be one of {', '.join(VERDICTS)}"
+    if r.get("told") and not r.get("part"):
+        return "a checker that was told the answer can't pass a question"
     if r["verdict"] not in ("right", "undecided") and not str(r.get("note") or "").strip():
         return "needs a note saying what's wrong"
 
@@ -224,7 +227,7 @@ class History:
         if any(n >= need for (_, _, need), n in runs.items()):
             return "passed_model"
         # A one-sided check can only say that the moments claimed are real, not that none are missing.
-        if self.confirmed(qid):
+        if self.confirmed(qid) or self.backed(qid):
             return "evidence_model"
         return "outdated" if not any(r["saw"] != "text only" for r in rows) and any(r["version"] < now for r in self.reviews.get(qid, [])) else "unreviewed"
 
@@ -236,6 +239,15 @@ class History:
             for m in r.get("moments") or ():
                 same[v["method"], v.get("prompt"), v.get("agree", 1), m].add(r.get("sitting") or r.get("run"))
         return len({k[3] for k, runs in same.items() if len(runs) >= k[2]})
+
+    def backed(self, qid):
+        """Whether enough separate runs that were told the answer found that the footage supports it. Somebody who knows the answer is easily led, so this is never a pass."""
+        same = defaultdict(set)
+        for r in self.standing(qid):
+            v = self.verifiers[r["verifier"]]
+            if r.get("told") and r["verdict"] == "right":
+                same[v["method"], v.get("prompt"), v.get("agree", 1)].add(r.get("sitting") or r.get("run"))
+        return any(len(runs) >= k[2] for k, runs in same.items())
 
     def issues(self, qid):
         """Its issues, each with how it was settled, if it has been."""
@@ -271,7 +283,7 @@ class History:
         """What the verification rests on: the version now, how many issues are open, and each verifier's newest verdict with the version it saw."""
         newest = {(r["verifier"], r.get("run"), bool(r.get("part"))): r for r in self.reviews.get(qid, [])}
         now = self.version(qid)
-        return {"status": self.status(qid), "version": now, **({"confirmed": n} if (n := self.confirmed(qid)) else {}), "issues": sum(not x.get("outcome") for x in self.issues(qid)),
+        return {"status": self.status(qid), "version": now, **({"confirmed": n} if (n := self.confirmed(qid)) else {}), **({"told": True} if self.backed(qid) else {}), "issues": sum(not x.get("outcome") for x in self.issues(qid)),
                 "checks": [{k: r[k] for k in ("version", "verifier", "kind", "by", "date", "saw", "verdict")} | {"run": r.get("run"), "part": bool(r.get("part")), "current": r["version"] == now} for r in newest.values()]}
 
     def mark(self, ds):

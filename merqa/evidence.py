@@ -103,7 +103,7 @@ def each_packets(ds, history, ids, heard, usable, rng):
         places, used = sorted(full - {x for i in unsure for x in ds.scope(ds.questions[i])} or full), []
         near = {c for i in qs for ev in ds.answers[i]["events"] for v in ev for c in [v["clip"]]}
         places = [x for x in places if x[0] in near] or places
-        def empty(length):
+        def empty(length, places=places, used=used, bad=bad, clocks=clocks):  # bound here, because it's called again after the loop has moved on to other questions
             if not places:
                 return None
             for _ in range(300):

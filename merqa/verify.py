@@ -332,12 +332,12 @@ def clock(t):
     return f"{int(t) // 60}:{t % 60:04.1f}"
 
 
-def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False, earlier=(), first=(), words=True, share=TRAPS, few=FEW, others=True, traps=None):
+def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, only=(), seed="1", again=False, jobs=4, ids=None, clips=True, wide=False, earlier=(), first=(), words=True, share=TRAPS, few=FEW, others=True, traps=None, each=()):
     """Write batches of packets to out, and what they stand for to key, which the checker mustn't see.
 
     wide adds everything else that hasn't been checked: short recordings in full, then one-sided checks of the claimed moments, then the words alone. ids are then checked again as well.
     earlier is (folder, key) of checks whose clips can be linked rather than cut again. first is lists of ids, each to be finished before the next, and before everything else.
-    others=False checks only ids, but in as many ways as wide allows. words=False leaves out packets with only the words. traps are ones from an earlier key to use again, with none made: they're then judged as one group, whatever their kind. share and few say how many traps to make: that share of each group, but at least that many."""
+    others=False checks only ids, but in as many ways as wide allows. words=False leaves out packets with only the words. traps are ones from an earlier key to use again, with none made: they're then judged as one group, whatever their kind. each is more ids, for one-sided checks of their claimed moments. share and few say how many traps to make: that share of each group, but at least that many."""
     out, key = Path(out), Path(key)
     if key.resolve().is_relative_to(out.resolve()):
         raise SystemExit("--key must be outside the checker's folder")
@@ -466,6 +466,10 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
         unread = [i for i in fresh if words and i not in shown and ds.answers[i]["provenance"]["source"] not in ("cuts", "haystack") and not history.standing(i)]
         rng.shuffle(unread)
         todo += [{"kind": "read", "trap": False, "question": i, "cuts": [], "turn": len(first)} for i in unread]
+    elif each:
+        for tier in evidence.each_packets(ds, history, [i for i in each if i in ds.questions and evidence.ok_each(ds.questions[i], ds.answers[i]) and not held_back(ds, ds.questions[i])], heard, lambda c: bool(find(ds.clips[c], media, originals)), rng):
+            rng.shuffle(tier)
+            todo += [{**x, "turn": len(first)} for x in tier]
     keys, batches, fill, part = {}, defaultdict(list), [0, 0, 0, 0], None
     source = lambda q: ds.picture(q) | ({"close": True} if "hidden" in q["picture"] else {})  # where to cut the picture from; only the key has it
     stages, inside, about = {}, set(), lambda x: {(ds.questions[x["question"]].get("sequence") or {}).get("id") or x["question"]} if "question" in x else set()  # what mustn't be in one batch twice
@@ -671,6 +675,11 @@ def spoiled(rows, packets, runs):
     return {(n, p): x["why"] for x in rows for n in ([x["run"]] if x.get("run") else runs) for p in x["packets"]}
 
 
+def unseen(run, rows, out):
+    """{(run, packet): why} for the replies that say themselves that some clips weren't seen as video."""
+    return {(run, p): "Its reply says that some of its clips weren't seen as video." for p, r in rows.items() if r.get("not_seen") and (run, p) not in out}
+
+
 def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_out=()):
     """Mark separate runs of the same packets. A run that does badly on the traps is kept on record, but doesn't count.
 
@@ -678,6 +687,9 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_ou
     if len(models) != len(replies) or not agent and not dry_run:
         raise SystemExit("--models must give the exact model for each folder of replies, and --agent the program it ran in")
     k0 = read_json(key)
+    if k0.get("kind") == "told":
+        from . import told
+        return told.grade(ds, history, k0, replies, models, agent, dry_run, leave_out)
     packets, tally, by, results = k0["packets"], Counter(), defaultdict(Counter), defaultdict(list)
     out = spoiled(leave_out, packets, [Path(f).name for f in replies])
     sides = []
@@ -686,6 +698,7 @@ def grade(ds, history, key, replies, models, agent=None, dry_run=False, leave_ou
         test, rows = self_passed(said), {}
         for f in sorted(folder.glob("batch-*.json")):
             rows |= {r["packet"]: r for r in read_json(f) if r.get("packet") in packets}
+        out |= unseen(folder.name, rows, out)
         print(f"\n{folder}: {len(rows)} of {len(packets)} replies. Self-test: {'can' if test['see'] else 'CANNOT'} see movement, {'can' if test['hear'] else 'CANNOT'} hear sound")
         got = {}
         sides.append((folder.name, model, said, rows))

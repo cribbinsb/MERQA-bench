@@ -178,6 +178,7 @@ A review is a check made after a question was written, by somebody looking for m
 - **`voided.jsonl`** lists verdicts that no longer count because the check itself was faulty, and why. They stay in `reviews`.
 - **`run`** is the sitting it was part of, for a model. `runs/<run>.json` has everything the model was shown and said, and how it did on the traps.
 - **`part`** marks a review of only some of the answer, such as one moment of several. It can raise a doubt, but it can't pass a question.
+- **`told`** marks a review by a checker that knew the answer, and said only whether the footage it was shown supports it. It's easily led, so it can never pass a question.
 - **`version`** is what the reviewer saw. 0 is an unpublished draft.
 
 A checker's newer verdict on a whole question replaces their older ones, and a person who finds a question right overrules the models before them.
@@ -188,7 +189,7 @@ A question's status is worked out from its open issues and the reviews of its pr
 |---|---|
 | `passed` | A person found it right, and nobody found a problem |
 | `passed_model` | The same, but only AI models have checked it. Where a verifier has `agree`, that many separate runs must find it right |
-| `evidence_model` | AI models confirmed that moments it claims are real, but nobody looked for ones that were missed. Read a count as "at least". Its review notes say how many were confirmed |
+| `evidence_model` | AI models confirmed that moments it claims are real, but nobody looked for ones that were missed. Read a count as "at least". Its review notes say how many were confirmed. Or, for some questions that no blind check can take, AI models that **were told the answer** found that the footage supports it, and `told` says so |
 | `doubted` | A reviewer found a problem or couldn't confirm it |
 | `flagged` | It has an open issue |
 | `outdated` | Only earlier versions were reviewed |

@@ -1,11 +1,12 @@
 import subprocess
 import json
+import random
 from collections import defaultdict
 from pathlib import Path
 
 import pytest
 
-from merqa import repair, verify
+from merqa import evidence, repair, verify
 from merqa.data import Dataset, read_json, write_json
 from merqa.history import ORIGIN, History
 
@@ -42,7 +43,7 @@ def reply(tmp, name, spoil=None, guess=False):
     for b in sorted((tmp / "out").glob("batch-*")):
         rows = []
         for p in read_json(b / "packets.json"):
-            k, r = keys[p["packet"]], {"packet": p["packet"], "seen": "a person walks across the yard", "question_problem": None}
+            k, r = keys[p["packet"]], {"packet": p["packet"], "seen": "a person walks across the yard", "not_seen": [], "question_problem": None}
             if p["kind"] == "spot":
                 r["clips"] = {c: "yes" if guess or n == k.get("target") else "no" for n, c in enumerate(p["clips"])}
             else:
@@ -273,6 +274,19 @@ def test_one_sided_check(tmp_path, monkeypatch):
     n = len(h2.issues("t-all"))
     verify.grade(ds, h2, tmp_path / "key.json", [tmp_path / "out/replies/run3", tmp_path / "out/replies/run4"], ["a", "b"], "agent 1")
     assert len(h2.issues("t-all")) == n
+
+
+def test_clips_meant_to_be_empty_come_from_the_same_questions_footage(tmp_path):
+    ds, qs = dataset(6), {}
+    for n, i in enumerate(("t-0", "t-1", "t-2")):
+        ds.questions[i] |= {"type": "find_all", "question": f"Find every time someone does thing {'abc'[n]}.", "scope": [{"clip": f"c{n}"}]}
+        ds.answers[i] |= {"value": None, "events": [[{"clip": f"c{n}", "start": 40, "end": 44}]], "provenance": {"source": f"s{n}", "origin": "t"}}
+        qs[f"s{n}"] = f"c{n}"
+    h = History(tmp_path / "data")
+    first, _ = evidence.each_packets(ds, h, ["t-0", "t-1", "t-2"], lambda q: "seen", lambda c: True, random.Random(1))
+    for s, c in qs.items():
+        empty = [cut for x in first if x["source"] == s for cut, who in zip(x["cuts"], x["claims"]) if who is None]
+        assert len(empty) >= 4 and all(x == c and (e < 40 or b > 44) for x, b, e in empty)
 
 
 def test_the_four_held_back_videos_are_never_sent_out(tmp_path, monkeypatch):

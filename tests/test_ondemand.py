@@ -39,7 +39,7 @@ def folder(tmp_path):
 
 def test_the_list_says_nothing_about_answers_and_the_tool_prints_no_names(folder):
     known, keys = read_json(folder / "list/clips.json"), read_json(folder / "key.json")["packets"]
-    assert all(set(x) == {"file", "sound", "start", "end", "sound_offset", "has_sound", "encode"} for x in known.values())
+    assert all(set(x) == {"file", "sound", "start", "end", "sound_offset", "has_sound", "encode", "most"} for x in known.values())
     assert len(known) == sum(len(k["cuts"]) for k in keys.values())
     code = next(iter(known))
     said = get(folder / "out", code, "nothing-a")

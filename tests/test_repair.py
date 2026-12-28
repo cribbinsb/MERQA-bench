@@ -111,6 +111,6 @@ def test_a_run_needs_only_its_own_batches(tmp_path):
     (tmp_path / "check_replies.py").write_text((verify.WHERE / "verify_replies.py").read_text())
     for run in ("run1", "run2"):
         write_json(tmp_path / f"replies/{run}/self-test.json", SAID)
-        write_json(tmp_path / f"replies/{run}/batch-001.json", [{"packet": "p1", "clips": {"p1-a": "yes"}, "seen": "a man walks past the gate"}])
+        write_json(tmp_path / f"replies/{run}/batch-001.json", [{"packet": "p1", "clips": {"p1-a": "yes"}, "not_seen": [], "seen": "a man walks past the gate"}])
     said = {run: subprocess.run([sys.executable, tmp_path / "check_replies.py", tmp_path / "replies" / run], capture_output=True, text=True).stdout for run in ("run1", "run2")}
     assert "This run is finished" in said["run2"] and "Next: batch-002" in said["run1"]

@@ -72,6 +72,10 @@ for b in sorted(here.glob("batch-*")):
             bad.append(f"{f.name}: no reply for {i}")
         elif len(str(r.get("seen") or "").split()) < 5:
             bad.append(f"{f.name}, {i}: seen must describe what's in the clips, or for a read packet, what the answer would need")
+        elif p["kind"] not in ("repair", "read") and (not isinstance(r.get("not_seen"), list) or set(r["not_seen"]) - set(p["clips"])):
+            bad.append(f"{f.name}, {i}: not_seen must list the clips that you didn't see as video, or be [] if you saw them all")
+        elif p["kind"] == "told" and r.get("verdict") not in ("supported", "contradicted", "cant_tell"):
+            bad.append(f"{f.name}, {i}: verdict must be supported, contradicted or cant_tell")
         elif p["kind"] == "repair":
             c = r.get("change") or {}
             if r.get("outcome") not in ("fine", "fix", "drop", "unclear") or not r.get("why"):
