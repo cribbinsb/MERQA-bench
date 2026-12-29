@@ -1,0 +1,578 @@
+{
+ "verifier": "gemini-helium-medium-2cf1531f",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 25,
+   "traps_right": 25,
+   "traps_left_out": 2,
+   "counted": true
+  },
+  "seen": {
+   "traps": 25,
+   "traps_right": 25,
+   "traps_left_out": 2,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check8",
+ "code": "ae7474011e1e",
+ "checks": [
+  {
+   "packet": "2763567896",
+   "question": "hdepic-add-fbcd84567d",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-10",
+     55.79032009125557,
+     63.79032009125557
+    ],
+    [
+     "hdepic-p08-10",
+     872.5967184842298,
+     880.5967184842298
+    ],
+    [
+     "hdepic-p08-10",
+     762.6924998943261,
+     770.6924998943261
+    ],
+    [
+     "hdepic-p08-10",
+     456.25,
+     464.25
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "2763567896",
+    "clips": {
+     "2763567896-a": "no",
+     "2763567896-b": "no",
+     "2763567896-c": "no",
+     "2763567896-d": "yes"
+    },
+    "seen": "a (0.8-8.8 s): person stirs minced meat and sliced onions in a frying pan; no carrots are added. b (2.6-10.6 s): person stirs already-mixed meat, tomatoes, peppers, and vegetables in the pan; no carrots are added. c (2.7-10.7 s): person puts spice jars back in an upper cupboard, closes it, and rinses a spoon at the sink. d (1.2-9.2 s): at 1-2 s person picks up a metal bowl with sliced mushrooms, green peppers, and diced orange carrots, and at 4-6 s scrapes the mushrooms and diced carrots into the pan of browned minced meat, then stirs them in at 7-8 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "30697d1228",
+   "question": "hdepic-add-6f40d884a0",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-10",
+     427.64120704617704,
+     435.64120704617704
+    ],
+    [
+     "hdepic-p08-10",
+     456.25,
+     464.25
+    ],
+    [
+     "hdepic-p08-10",
+     991.9711742506337,
+     999.9711742506337
+    ],
+    [
+     "hdepic-p08-10",
+     1061.3529424013648,
+     1069.3529424013648
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "30697d1228",
+    "clips": {
+     "30697d1228-a": "no",
+     "30697d1228-b": "yes",
+     "30697d1228-c": "no",
+     "30697d1228-d": "no"
+    },
+    "seen": "a (2.6-10.6 s): person stirs browned minced meat in a pan, taps the spatula on the edge at 7-8 s, and sets it down at 10 s; no mushrooms added. b (1.2-9.2 s): at 1-2 s person picks up a metal bowl with sliced chestnut mushrooms (plus chopped green pepper and carrot), brings it to the pan at 3 s, and scrapes the mushrooms into the pan with a spatula from 4-6 s, then sets the bowl down at 7 s and stirs at 8 s. c (2.0-10.0 s): person fills/rinses a can and washes hands/utensil at the kitchen sink. d (1.4-9.4 s): person stirs simmering bolognese sauce in the pan and puts the spatula down at 8 s; no mushrooms added.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "30fc8ac9e5",
+   "question": "toulouse-hear-2-horn-9",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c9",
+     251.05151593520708,
+     259.0515159352071
+    ],
+    [
+     "toulouse-2-c9",
+     137.06733293383562,
+     145.06733293383562
+    ],
+    [
+     "toulouse-2-c9",
+     114.84304829207623,
+     122.84304829207623
+    ],
+    [
+     "toulouse-2-c9",
+     162.1845973019582,
+     170.1845973019582
+    ]
+   ],
+   "reply": {
+    "packet": "30fc8ac9e5",
+    "clips": {
+     "30fc8ac9e5-a": "no",
+     "30fc8ac9e5-b": "no",
+     "30fc8ac9e5-c": "no",
+     "30fc8ac9e5-d": "no"
+    },
+    "seen": "a (1.1-9.1 s): faint distant vehicle/engine whine at 0-3 s, then footsteps/clicking and ambient birds; no car horn. b (2.1-10.1 s): quiet ambient sound and birds; no car horn. c (4.8-12.8 s): white van passes at 0-3 s before the judge window; quiet ambient sound during 4.8-12.8 s. d (2.2-10.2 s): moped/scooter rides past barrier with loud engine noise (no horn).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "3ed33fb176",
+   "question": "chad-more-game-ends",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s1-1",
+     83.04182211474193,
+     93.54182211474193
+    ],
+    [
+     "chad-s1-1",
+     40.47895955925598,
+     50.97895955925598
+    ],
+    [
+     "chad-s1-1",
+     13.677542887385863,
+     24.17754288738586
+    ],
+    [
+     "chad-s1-1",
+     103.6404025005165,
+     114.1404025005165
+    ]
+   ],
+   "reply": {
+    "packet": "3ed33fb176",
+    "clips": {
+     "3ed33fb176-a": "no",
+     "3ed33fb176-b": "no",
+     "3ed33fb176-c": "no",
+     "3ed33fb176-d": "no"
+    },
+    "seen": "a: three people gather in the car park and start playing catch with a yellow ball at 10 s; nobody leaves. b: the same three people play catch throughout the clip; nobody leaves. c: four people stand and throw the yellow ball back and forth; nobody runs off. d: three people play catch with the yellow ball throughout the clip; nobody leaves.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4a66d51a78",
+   "question": "chad-runner",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s5-1",
+     87.35711276226999,
+     95.35711276226999
+    ],
+    [
+     "chad-s3-1",
+     8.005426903864539,
+     16.00542690386454
+    ],
+    [
+     "chad-s5-2",
+     44.97291134710235,
+     52.97291134710235
+    ],
+    [
+     "chad-s3-2",
+     14.21839647317453,
+     22.21839647317453
+    ]
+   ],
+   "reply": {
+    "packet": "4a66d51a78",
+    "clips": {
+     "4a66d51a78-a": "no",
+     "4a66d51a78-b": "no",
+     "4a66d51a78-c": "no",
+     "4a66d51a78-d": "no"
+    },
+    "seen": "a: white SUV drives past and a person in a grey/blue shirt walks down to the sidewalk. b: person in grey top and jeans walks across the car park to kneel beside someone lying near a dark blue SUV. c: two men stand by a dark grey SUV and walk apart; another person walks in the far top-left. d: mostly empty car park with someone crouching near a black car in the far top-left. No woman with a backpack running in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "550800d631",
+   "question": "chicago-asked-s13-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     9.475548610199166,
+     17.475548610199166
+    ],
+    [
+     "chicago-211",
+     51.424378272975915,
+     59.424378272975915
+    ],
+    [
+     "chicago-211",
+     19.59485374432137,
+     27.59485374432137
+    ],
+    [
+     "chicago-211",
+     0.5782323411943202,
+     8.57823234119432
+    ]
+   ],
+   "reply": {
+    "packet": "550800d631",
+    "clips": {
+     "550800d631-a": "no",
+     "550800d631-b": "no",
+     "550800d631-c": "no",
+     "550800d631-d": "no"
+    },
+    "seen": "a: officers by an ambulance discuss exposure and retrovirals. b: officers and an EMT talk about someone possibly being off a pill and getting a ride. c: officers joke by a police SUV about being the police, with brief unclear radio chatter at 4-8 s. d: officers and an EMT discuss blood draws after an officer was bitten in the arm last year. None have a radio call about a child in a grey Honda.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "6bd0995661",
+   "question": "chirla-many-004-cam2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-004-cam2",
+     75.02508513762908,
+     83.02508513762908
+    ],
+    [
+     "chirla-004-cam2",
+     205.76638591143177,
+     213.76638591143177
+    ],
+    [
+     "chirla-004-cam2",
+     115.9451010963041,
+     123.9451010963041
+    ],
+    [
+     "chirla-004-cam2",
+     187.60231645107277,
+     195.60231645107277
+    ]
+   ],
+   "reply": {
+    "packet": "6bd0995661",
+    "clips": {
+     "6bd0995661-a": "no",
+     "6bd0995661-b": "no",
+     "6bd0995661-c": "no",
+     "6bd0995661-d": "no"
+    },
+    "seen": "All clips show the same office with a white robot on the right desk (not counted). a (0-8 s): at most 2 people in view at once. b (0.8-8.8 s): seated man plus woman with orange plush leaving at 5.5 s, then another person entering at 6 s; at most 2 people at once. c (0.9-8.9 s): man sits down at desk, second man enters from left at 5.5 s; at most 2. d (2.6-10.6 s): seated man plus second man entering at 4 s and reaching up to cabinet; at most 2.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "7512ab7eb5",
+   "question": "chicago-bleed",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-351",
+     10.463019615055991,
+     30.46301961505599
+    ],
+    [
+     "chicago-138",
+     20.42294478939222,
+     40.42294478939222
+    ],
+    [
+     "chicago-172",
+     19.118997833822302,
+     39.118997833822306
+    ],
+    [
+     "chicago-60",
+     22.15093814228933,
+     42.150938142289334
+    ]
+   ],
+   "reply": {
+    "packet": "7512ab7eb5",
+    "clips": {
+     "7512ab7eb5-a": "yes",
+     "7512ab7eb5-b": "no",
+     "7512ab7eb5-c": "no",
+     "7512ab7eb5-d": "no"
+    },
+    "seen": "a (1.3-21.3 s): night bodycam of officers pressing cloth/gauze onto a bleeding man in a blue hoodie; around 6-13 s an officer tells him 'ambulance is on its way', 'sit still', 'lay down, man, sit down' (does not literally say 'because someone is helping to stop your bleeding', though officers are visibly treating his bleeding). b (2.4-22.4 s): officers in an alley after shots fired. c (0.7-20.7 s): daytime officers walking on a wet street searching for a suspect. d (0.3-20.3 s): injured man already sitting on the ground; officers talk but do not tell him to sit down.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap left out",
+   "left_out": "The trap's first clip does show what it asks about: an officer tells a bleeding man to sit down while others treat him. The dataset's own transcript has \"Sit down man, sit down\" there."
+  },
+  {
+   "packet": "b74a017b14",
+   "question": "chicago-slammed-1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-201",
+     39.01806799467804,
+     60.01806799467804
+    ],
+    [
+     "chicago-313",
+     24.31131154672588,
+     45.311311546725875
+    ],
+    [
+     "chicago-214",
+     14.218492663171322,
+     35.21849266317132
+    ],
+    [
+     "chicago-20",
+     0.5382095851093591,
+     21.53820958510936
+    ]
+   ],
+   "reply": {
+    "packet": "b74a017b14",
+    "clips": {
+     "b74a017b14-a": "no",
+     "b74a017b14-b": "no",
+     "b74a017b14-c": "no",
+     "b74a017b14-d": "no"
+    },
+    "seen": "a (3.0-24.0 s): near a bus stop a bystander shouts 'The man knocked out, y'all put him in the back of the car!' (4-6 s; earlier at 1-3 s 'He need a paramedic!'), while officers tell bystanders to step back; nobody says police 'slammed a man on the ground'. b (2.3-23.3 s): officer walks out of an alley to a quiet sidewalk. c (2.1-23.1 s): same incident later, transport car officer talks calmly to a bystander. d (0.1-21.1 s): officers at an intersection calling for crime scene tape.",
+    "not_seen": [],
+    "question_problem": "In clip a, a bystander shouts that the man is 'knocked out' and police put him in the back of the car, not that police 'slammed a man on the ground'. If this is the intended moment, reword to match what is actually shouted."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c2ad9d4536",
+   "question": "chirla-many-025-cam7",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-025-cam7",
+     37.54184302347071,
+     45.54184302347071
+    ],
+    [
+     "chirla-025-cam7",
+     28.568514818800647,
+     36.56851481880065
+    ],
+    [
+     "chirla-025-cam7",
+     120.2790445440555,
+     128.2790445440555
+    ],
+    [
+     "chirla-025-cam7",
+     152.7596402762432,
+     160.7596402762432
+    ]
+   ],
+   "reply": {
+    "packet": "c2ad9d4536",
+    "clips": {
+     "c2ad9d4536-a": "no",
+     "c2ad9d4536-b": "no",
+     "c2ad9d4536-c": "no",
+     "c2ad9d4536-d": "no"
+    },
+    "seen": "a: at most three people are in the room (a man in a dark long-sleeve shirt, a woman in a green and orange top, and a man in a navy hoodie). b: room is empty until 9 s, then the same three people enter by 11 s. c: two people (man in dark long-sleeve shirt at the left table, and a person in a black hoodie and jeans entering and leaving by 7 s). d: one person in a black hoodie walks out the door at 4 s, then the room is empty.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "cb30b581ff",
+   "question": "hdepic-add-e095c7b44a",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-08",
+     461.0981172151288,
+     469.0981172151288
+    ],
+    [
+     "hdepic-p08-08",
+     1838.04,
+     1846.04
+    ],
+    [
+     "hdepic-p08-08",
+     413.0966779614627,
+     421.0966779614627
+    ],
+    [
+     "hdepic-p08-08",
+     1812.7394689783166,
+     1820.7394689783166
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "cb30b581ff",
+    "clips": {
+     "cb30b581ff-a": "no",
+     "cb30b581ff-b": "yes",
+     "cb30b581ff-c": "no",
+     "cb30b581ff-d": "no"
+    },
+    "seen": "a (1.1-9.1 s): person weighs a red onion on kitchen scales. b (3.0-11.0 s): from 2.5-3.0 s into 3.0-5.5 s the person uses a spatula to finish placing and sliding the cooked cod fishcake onto the right plate next to the other plated fishcake. c (3.1-11.1 s): person plugs something in, checks scale and handles a pot. d (2.7-10.7 s): person pulls the tray of cooked cod fishcakes from the oven and puts the tray on the stove, not onto plates yet.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e4fc61d6a5",
+   "question": "chicago-s034",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-331",
+     17.93838215133583,
+     25.93838215133583
+    ],
+    [
+     "chicago-331",
+     45.29671981121138,
+     53.29671981121138
+    ],
+    [
+     "chicago-331",
+     8.86929393310542,
+     16.869293933105418
+    ],
+    [
+     "chicago-188",
+     5.383395089888334,
+     13.383395089888335
+    ]
+   ],
+   "reply": {
+    "packet": "e4fc61d6a5",
+    "clips": {
+     "e4fc61d6a5-a": "no",
+     "e4fc61d6a5-b": "no",
+     "e4fc61d6a5-c": "no",
+     "e4fc61d6a5-d": "no"
+    },
+    "seen": "a: officers look inside a crashed silver car and check on occupants with radio numbers in the background. b: an officer runs to the crash, asks what street it is, and another says they do not know. c: an officer tells the person inside the crashed car not to move, help is on the way, and to keep breathing. d: an officer drives a patrol vehicle in the rain with only wiper sounds.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "fb9978699d",
+   "question": "chicago-asked-s06-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-183",
+     15.404232738881243,
+     22.97423273888124
+    ],
+    [
+     "chicago-183",
+     36.83869790297242,
+     44.40869790297242
+    ],
+    [
+     "chicago-183",
+     25.876713089787025,
+     33.446713089787025
+    ],
+    [
+     "chicago-183",
+     4.61021624010719,
+     12.18021624010719
+    ]
+   ],
+   "reply": {
+    "packet": "fb9978699d",
+    "clips": {
+     "fb9978699d-a": "no",
+     "fb9978699d-b": "no",
+     "fb9978699d-c": "no",
+     "fb9978699d-d": "no"
+    },
+    "seen": "All clips show the same traffic stop with a handcuffed man in a white t-shirt leaning on a dark car. a (0.2-7.8 s): officer checks/adjusts handcuffs behind him. b (0.5-8.0 s): officer stands behind/beside him talking and steps back. c (1.6-9.2 s): officer bends down behind him checking his handcuffs/waist, then looks to his side; no card or phone in his hands. d (1.6-9.1 s): officer bends over adjusting the handcuffs, then stands up. No officer holds or looks down at a card or phone in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  }
+ ],
+ "date": "2026-12-29"
+}

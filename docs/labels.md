@@ -127,6 +127,16 @@ In the fourth check that day, 11 of the 72 repair replies weren't used:
 
 Those questions keep their open issues too. In the blind part, 22 replies went partly by stills, for the same reason, and count neither way.
 
+### Traps left out on 29 December 2026
+
+In that day's third check, two of the 27 traps were faulty: their clips did show what they asked about. **We decided to leave them out after seeing the results**, so here is what it changed:
+
+- One asks for an officer telling a bleeding man to sit down. The footage's own transcript has "Sit down man, sit down" in that clip, while he's being treated. The other asks whether a vehicle picks somebody up. MEVA's own labels have luggage being loaded and two people getting into a car in that clip.
+- With them, one run got 23 of 27 right, short of 90%, so nothing in the main blind part counted. The other got 25 of 27.
+- Without them, the runs got 23 and 25 of 25, and 112 questions were found right twice. 15 of those had passed before.
+- All 27 traps were read, not only the ones missed. Both runs had missed both faulty ones. The other two misses still count. One was debatable, as its clip has bystanders shouting something close to what it asks about.
+- The limit stayed at 90%.
+
 ### Repairs not used on 29 December 2026
 
 In that day's second check, 39 of the 481 repair replies weren't used:

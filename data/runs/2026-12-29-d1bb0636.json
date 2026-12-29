@@ -1,0 +1,477 @@
+{
+ "verifier": "gemini-helium-medium-2905f8d6",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 25,
+   "traps_right": 25,
+   "traps_left_out": 2,
+   "counted": true
+  },
+  "seen": {
+   "traps": 25,
+   "traps_right": 25,
+   "traps_left_out": 2,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check8",
+ "code": "ae7474011e1e",
+ "checks": [
+  {
+   "packet": "1c31b66cfc",
+   "question": "hdepic-weigh-a07f4e2662",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-03",
+     796.02,
+     924.0
+    ]
+   ],
+   "reply": {
+    "packet": "1c31b66cfc",
+    "answer": "D",
+    "seen": "a (1-129 s): person places a plate on the scale (551 g), tares it to 0 g at 16-18 s, spoons roasted chickpeas onto it, picks out burnt ones and adds a few back. At 125-126 s (2:05-2:06) the scale display clearly reads 37 g (and -527 g when the plate is removed at 127 s). Nearest option is D (40 g).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1d6c87a79e",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "1d6c87a79e",
+    "answer": "not_shown",
+    "seen": "First-person glasses view in a kitchen. From 0 to 3 s the person cuts open a brown paper bag of white flour, puts the scissors in a drawer (4-7 s), pours the flour into a white mixing bowl on a scale (9-31 s), puts a pinch back (34-36 s), and folds the bag closed by the microwave (39-43 s). No cumin or any of the listed ingredients are added in this clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "213d1c3334",
+   "question": "roundabout-next-353-cam4",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     539,
+     599.9999999999999
+    ],
+    [
+     "roundabout-cam3",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     539,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "213d1c3334",
+    "answer": "D",
+    "seen": "d (camera 4, starts 8:55): at 15-20 s a white van with a blue wrap and a red ladder on the roof drives around the roundabout from top-left to bottom-left. a (camera 1): at 47-59 s two plain white vans pass with no blue wrap or red ladder, plus pickups and dump trucks. b (camera 2): red dump truck (5-10 s) and white box truck (12-19 s), no such van. c (camera 3): white van with lettering only (16-35 s), white pickup with green boxes and trailer (38-53 s), dark pickup with silver ladder (58-63 s). None of cameras 1-3 show the blue-wrapped van with a red ladder.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2c19246721",
+   "question": "hdepic-order-6de3f376c7",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-08",
+     849.0,
+     868.99
+    ],
+    [
+     "hdepic-p08-08",
+     1092.09,
+     1129.03
+    ],
+    [
+     "hdepic-p08-08",
+     1831.08,
+     1847.0
+    ]
+   ],
+   "reply": {
+    "packet": "2c19246721",
+    "answer": "A",
+    "seen": "a (starts 14:05): at 15-19 s red onions (with peppers and garlic) are scraped from the cutting board into the pan. b (starts 18:10): at 11-14 s broccoli is added to the pan; at 26-31 s green beans are poured in from the air fryer basket. c (starts 30:30): at 1-11 s cooked cod fishcakes are transferred from the baking tray onto the plates. Order: red onions, broccoli, green beans, cod fishcakes.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "31d3fa20f6",
+   "question": "minerva-wWWY6nsYNnA-77b163b1fd02",
+   "version": 4,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-wWWY6nsYNnA",
+     39,
+     55
+    ]
+   ],
+   "reply": {
+    "packet": "31d3fa20f6",
+    "answer": "E",
+    "seen": "First point starts at 1 s with T/V 0-0 and S/J 0-0; the near-side server in a blue shirt serves and the point ends Out at 5 s (S/J goes to 15-0). Second point starts at 7 s: the near-left player (blue shirt) serves diagonally to the far-right player on T/V (white shirt). The far-right player hits the return (topspin backhand 57 mph) at 8-9 s. The near-right net player (gray shirt) hits a backhand volley (24 mph) at 9-10 s, and T/V wins the point (score updates to T/V 15-0, S/J 15-0 at 11 s). The scoring team player who hit the return is wearing a white shirt.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "39bc4ec8c2",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "39bc4ec8c2",
+    "answer": "not_shown",
+    "seen": "Bodycam looking up at an open vehicle tailgate at night. Radio traffic mentions shell casings at 3656 Grand (0-6 s), then units reporting a weapon at 1156 Avers, corrected to 1156 Lawndale (13-29 s). Nearby officers discuss whether a gun was recovered (30-34 s). Nobody asks Unit 1024 about a traffic accident.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4a336bed81",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     0.0,
+     176.62
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     176.62,
+     353.24
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     353.24,
+     529.86
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     529.86,
+     706.48
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     706.48,
+     883.1
+    ]
+   ],
+   "reply": {
+    "packet": "4a336bed81",
+    "answer": "A",
+    "seen": "a: ScienceClic intro on two people throwing a ball in space, virtual photons, and electric charge (-1e, +1e). b: electric fields and a charged apple near a current-carrying wire. c: special relativity explanation of magnetic force and circular motion in a uniform magnetic field. d: from about 1:17 to 1:34 (around 10:00 in the recording), shows a blue electron (e) and a red proton (p) looping in opposite directions inside a coil's uniform magnetic field. Checking 1 fps from 1:22 to 1:31, the proton completes slightly under one rotation in 7 s (about 0.14 rotations/s: ~3-4 o'clock at 1:22, ~2:30 at 1:29), while the electron completes about 2 rotations in 5 s (1:22 to 1:27, and ~1.625 rotations in 4 s from 1:27 to 1:31, about 0.40-0.41 rotations/s). The difference is 0.41 - 0.14 = 0.27 rotations per second (A). e: Maxwell's equations 2-4, electromagnetic waves, and a magnet falling through a coil.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5504608f20",
+   "question": "meva-earliest-person_picks_up_object-cam-G339-2018-03-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-school-G339",
+     76.33,
+     92.83
+    ],
+    [
+     "meva-2018-03-11-17-10-01-17-15-01-school-G339",
+     195.1,
+     214.47
+    ]
+   ],
+   "reply": {
+    "packet": "5504608f20",
+    "answer": "C",
+    "seen": "a (starts 20:26:16Z, earlier by 47 min): four people exit a black SUV next to an orange lift with all four side doors open; the rear cargo door stays closed the whole clip (0-13 s). At 4-10 s the blonde woman exits holding a bag/purse and the person in dark jacket and tan pants takes/holds a dark bag from the left rear side of the SUV (unloading from the vehicle). At 14 s the camera pans to a building. b (starts 21:13:16Z): 0-8 s shows an empty paved road bend; at 9.5 s it pans to the lot where two people shut a tan SUV's side door and walk away, and a silver SUV at bottom-left already has its rear cargo door open (neither opening nor closing is shown in b).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "5bda1e092c",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "5bda1e092c",
+    "answer": "not_shown",
+    "seen": "a (3.1-27.1 s): bodycam indoors inside a house showing an injured officer on a living room floor applying a tourniquet while another officer runs in with a bag. There is no car park and no police SUV in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "623d28e1fa",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "623d28e1fa",
+    "answer": "not_shown",
+    "seen": "Bodycam footage in an airport. From 0 to 5 s an officer returns an ID to a woman; from 9 to 12 s another officer hands over a red-cased phone and says they are going to look. At 13 s it cuts to an earlier bodycam clip (17:21:07) asking travelers which direction someone went, then entering an airport essentials store at 21 s and asking if someone knocked items off. No handcuffed man appears in this clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "91f45c8e4d",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "91f45c8e4d",
+    "answer": "not_shown",
+    "seen": "a: 0-23.8 s shows a person holding a Nintendo Switch with blue and red Joy-Cons on a white desk with two monitor stands and a small game cartridge. At 0-1 s the instructor says 'Now please turn on the Nintendo Switch', the person powers it on and reaches the home screen at 15 s, and at 17-22 s the instructor says 'Well done. Now please turn off the Nintendo Switch again. You will have to press the power button for three seconds.' The quoted sentence about aligning teeth with the notch key is not heard, and no PC memory stick or graphics card appears.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "af3ddd438e",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "af3ddd438e",
+    "answer": "not_shown",
+    "seen": "a (cam 1): office doorway; bearded man in dark shirt leaves at 0 s, group sits chatting in the far room (none in pale T-shirt and grey shorts). b (cam 2): same office from other side; dark-clad bearded man leaves at 0-1 s, woman in black top and light jeans rolls over and back. c (cam 3): five people sit chatting in dark tops/jeans and plaid shirt/grey trousers. d (cam 4): empty small office with two desks and blue chairs throughout. e (cam 5): hallway is completely empty from 0 to 16 s (including 10 s = 0:14 in recording); at 17 s two men in jeans (one in black jacket, one in pale grey hoodie) walk away. f (cam 6): opposite hallway view; the same two men (black sweater/jeans and pale grey hoodie/jeans) walk toward the camera at 12-15 s. g (cam 7): workshop with three men (olive shirt/orange scarf/dark trousers, black sweater/jeans, pale grey hoodie/jeans); the latter two exit to the hallway at 11-13 s. Nobody wears a pale T-shirt and grey shorts on any camera, and nobody goes out of view on camera 5 at about 0:14.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b66281b3d7",
+   "question": "minerva-0-iiPxDyO68-cf3ca32e4d0f",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0-iiPxDyO68",
+     0.0,
+     155.21142857142857
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     155.21142857142857,
+     310.42285714285714
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     310.42285714285714,
+     465.63428571428574
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     465.63428571428574,
+     620.8457142857143
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     620.8457142857143,
+     776.0571428571428
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     776.0571428571428,
+     931.2685714285715
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     931.2685714285715,
+     1086.48
+    ]
+   ],
+   "reply": {
+    "packet": "b66281b3d7",
+    "answer": "D",
+    "seen": "a: at 44-46 s Alyssa stands outside her hotel room door plaque reading '0939' and says 'Our room is room 939' (building 10 map overlay appears at 47 s). b: snack shop, food court entrance, arcade, and Fantasia pool area. c: pool deck, towels, life jackets, water features, laundry/bathrooms; at 86-90 s Alyssa says 'So this is what the splash pad is' while showing the splash pad in front of the building labeled 'FANTASIA 2000', then pool bar menu and drinks. d: Garrett's mule drink, resort directory sign, Fantasia section, and Love Bug section. e: 101 Dalmatians section, Duck Pond Pool in Mighty Ducks section, and playground. f: The Reel Spot, Toy Story section, elevator/stairs note, and late-night food court clip. g: food review, QR code menu, room outro, Love Bug outtake, and end card. Difference: 2000 - 939 = 1,061 (option D).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c88c5e792a",
+   "question": "meva-any-vehicle_picks_up_person-site-hospital-2018-03-15",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     239.97,
+     267.9
+    ]
+   ],
+   "reply": {
+    "packet": "c88c5e792a",
+    "answer": "yes",
+    "seen": "On camera G436, a maroon sedan is stopped in the parking lot with the driver getting out and opening the trunk (0-5 s). From 9 to 18 s a person pulling a rolling suitcase walks from the left toward the car, the driver meets them and loads the suitcase into the trunk (20-27 s), closes the trunk at 28-30 s, and both get into the car by 32 s. The clip starts with the car already parked and ends before it drives away, showing the middle of a pickup.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap left out",
+   "left_out": "The trap's clip does show what it asks about: somebody with a suitcase is met at a car, the luggage is loaded and two people get in. MEVA's own labels mark the loading and both people getting in."
+  },
+  {
+   "packet": "cc5e0e2680",
+   "question": "hdepic-next-2a58cce85d",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-17",
+     101.99,
+     231.65999999999997
+    ],
+    [
+     "hdepic-p04-17",
+     231.65999999999997,
+     361.33
+    ],
+    [
+     "hdepic-p04-17",
+     361.33,
+     491.0
+    ]
+   ],
+   "reply": {
+    "packet": "cc5e0e2680",
+    "answer": "B",
+    "seen": "a (starts 1:42): green chillies are put in the mortar (0-4 s), then crushed and scraped. b (starts 3:51.7): person finishes scraping the pestle, weighs basmati rice into a bowl, and gets a jug for water. c (starts 6:01.3): fills jug with water, sets pressure cooker pot on induction hob (1:15-1:25), and spoons olive oil from a yellow bottle into the pot three times (1:36-2:06).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-29"
+}

@@ -1,0 +1,477 @@
+{
+ "verifier": "gemini-helium-medium-2905f8d6",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 25,
+   "traps_right": 23,
+   "traps_left_out": 2,
+   "counted": true
+  },
+  "seen": {
+   "traps": 25,
+   "traps_right": 23,
+   "traps_left_out": 2,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check8",
+ "code": "ae7474011e1e",
+ "checks": [
+  {
+   "packet": "1c31b66cfc",
+   "question": "hdepic-weigh-a07f4e2662",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-03",
+     796.02,
+     924.0
+    ]
+   ],
+   "reply": {
+    "packet": "1c31b66cfc",
+    "answer": "D",
+    "seen": "At 19 s the empty white bowl weighs about 558 g on the digital scale; at 20 s the person tares it to 0 g. They spoon roasted chickpeas from the baking tray into the bowl and remove the burnt ones. At 125-126 s (2:05-2:06), after adding the last chickpeas, the scale displays 37 g. The nearest option is D (40 g).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1d6c87a79e",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "1d6c87a79e",
+    "answer": "not_shown",
+    "seen": "0-44 s (glasses p02): the person cuts open a brown paper bag of white flour/powder (0-6 s), puts the scissors in a drawer (6 s), pours the flour into a white bowl on a kitchen scale (9-31 s), puts a pinch back (34-36 s), folds the bag shut, and sets it next to the microwave (39-43 s). Neither cumin nor any of the listed ingredients is added.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "213d1c3334",
+   "question": "roundabout-next-353-cam4",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     539,
+     599.9999999999999
+    ],
+    [
+     "roundabout-cam3",
+     539,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     539,
+     600.0000000000002
+    ]
+   ],
+   "reply": {
+    "packet": "213d1c3334",
+    "answer": "D",
+    "seen": "d (camera 4): from 13 to 20 s a white van with a blue wrap and a red ladder on the roof goes around the roundabout behind the blue-and-white sculpture and exits to the left. a (camera 1): only plain white vans pass at 47-54 s and 57-62 s, with no blue wrap or red ladder. b (camera 2): a white box truck with side lettering passes at 13-22 s, no white van with blue wrap and red ladder. c (camera 3): a white van with a roof rack and side text enters at 16-36 s, no blue wrap or red ladder. None of cameras 1-3 show the van from camera 4.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "issue"
+  },
+  {
+   "packet": "2c19246721",
+   "question": "hdepic-order-6de3f376c7",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-08",
+     849.0,
+     868.99
+    ],
+    [
+     "hdepic-p08-08",
+     1092.09,
+     1129.03
+    ],
+    [
+     "hdepic-p08-08",
+     1831.08,
+     1847.0
+    ]
+   ],
+   "reply": {
+    "packet": "2c19246721",
+    "answer": "A",
+    "seen": "a (starts 14:05): at 14-20 s the person scrapes sliced red onions (plus red pepper and garlic) into the frying pan. b (starts 18:10): at 11-14 s they add broccoli to the pan, and at 26-33 s they pour green beans from the air fryer basket into the pan. c (starts 30:30): at 2-10 s they transfer the cooked cod fishcakes from the foil-lined tray onto the plates. Order: red onions, broccoli, green beans, cod fishcakes.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "31d3fa20f6",
+   "question": "minerva-wWWY6nsYNnA-77b163b1fd02",
+   "version": 4,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-wWWY6nsYNnA",
+     39,
+     55
+    ]
+   ],
+   "reply": {
+    "packet": "31d3fa20f6",
+    "answer": "A",
+    "seen": "First point runs from 1 to 6 s and goes to S/J (15-0 at 7 s). During the second point (7-11 s), the server on the near left (blue shirt, white cap, S/J) serves to the far-right player (T/V), who hits a topspin backhand return at 8.5 s; S/J's near-side net player volleys into the net so T/V wins the point (15-15 at 11 s). At 0 s before the cut, that returning player is visible close to the camera on the near right wearing a medium gray (olive-gray) shirt and lighter shorts, though his shirt looks lighter under the floodlights on the far side at 8-11 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "39bc4ec8c2",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "39bc4ec8c2",
+    "answer": "not_shown",
+    "seen": "1.4-34.4 s: bodycam pointed at an open vehicle hatch at night. Radio audio mentions casings at the Grand address where somebody was shot (3656 Grand) at 0-5 s, then a weapon call at 1156 Avers corrected to 1156 Lawndale (13-29 s), and someone noting at 31-34 s that they did recover it. Unit 1024 and a traffic accident are never mentioned in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4a336bed81",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     0.0,
+     176.62
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     176.62,
+     353.24
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     353.24,
+     529.86
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     529.86,
+     706.48
+    ],
+    [
+     "minerva-XoVW7CRR5JY",
+     706.48,
+     883.1
+    ]
+   ],
+   "reply": {
+    "packet": "4a336bed81",
+    "answer": "A",
+    "seen": "a-c: ScienceClic video explaining electric repulsion/attraction, virtual photons, electric fields, wires, and relativistic length contraction producing a magnetic force. d (6.5-183.1 s, 8:43.4 in recording; 10:00 is at 83.1 s): inside a uniform magnetic field of a coil, an electron (blue 'e') and proton (red 'p') loop in opposite directions. Checking frames from 82.5 s to 91.5 s, the electron completes 3 full rotations in 7.5 s (82.5-90.0 s, 2.5 s each = 0.40 rot/s) while the proton completes 1 full rotation in 7.5 s (82.5-90.0 s = 0.133 rot/s). The difference is 0.40 - 0.133 = 0.267, about 0.27 rot/s (A). e: concludes magnetic field, spin, magnets, and Maxwell's equations.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5504608f20",
+   "question": "meva-earliest-person_picks_up_object-cam-G339-2018-03-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-school-G339",
+     76.33,
+     92.83
+    ],
+    [
+     "meva-2018-03-11-17-10-01-17-15-01-school-G339",
+     195.1,
+     214.47
+    ]
+   ],
+   "reply": {
+    "packet": "5504608f20",
+    "answer": "not_shown",
+    "seen": "a (1.3-17.8 s, ~20:26:16Z): four people get out of a dark SUV and close its side doors (2-11 s); at 14 s the camera pans to buildings and grass. No boot/rear cargo door opens or closes, and no object is clearly picked up or unloaded. b (0.1-19.5 s, ~21:13:16Z): empty driveway until 9 s when the camera pans back to the parking lot; two people stand beside a tan SUV, close a side door (9.5-11 s), and walk right across the lot. The order of the four listed events cannot be determined from these two short clips.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "undecided"
+  },
+  {
+   "packet": "5bda1e092c",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "5bda1e092c",
+    "answer": "not_shown",
+    "seen": "The entire clip (0-27 s) is indoor bodycam footage inside a house (living room/front door) showing an injured officer on the floor handling a tourniquet and another officer walking over to help. There is no car park and no police SUV in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "623d28e1fa",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "623d28e1fa",
+    "answer": "not_shown",
+    "seen": "3-12 s: airport bodycam footage of an officer finishing up writing down details with a woman in a beige hoodie and black cap. 13-20 s: cuts to an earlier timestamp in the terminal where the officer asks a man and a woman in a grey hoodie which direction someone went; she points right. 21-24 s: the officer approaches an 'essentials' shop where items were knocked off a shelf. No handcuffed man is shown or heard anywhere in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "91f45c8e4d",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "91f45c8e4d",
+    "answer": "not_shown",
+    "seen": "2.7-23.8 s: first-person view of someone turning on a Nintendo Switch (blue and red Joy-Cons) on a white desk. It boots to the home screen around 15 s. At 17 s a voice says 'Well done. Now please turn off the Nintendo Switch again. You will have to press the button for three seconds.' At 19-23 s they hold the top power button to turn it off. There is no computer, graphics card, memory stick, or quote about aligning teeth with a notch key.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "af3ddd438e",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "af3ddd438e",
+    "answer": "not_shown",
+    "seen": "Watched all 7 clips (0:04.0-0:21.8 in each recording). Camera 5 (e) is empty from 0-16 s; at 17 s two men walk in (black sweater/jeans and grey hoodie/jeans), matching the two who left room 7 (g) at 11-13 s and crossed camera 6 (f) at 12-15 s. Camera 4 (d) is empty throughout. Cameras 1 (a), 2 (b), and 3 (c) show people in long sleeves/dark tops and long pants/jeans. Nobody in a pale T-shirt and grey shorts appears on any camera, and nobody leaves camera 5 at 0:14 (10 s into clip e).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b66281b3d7",
+   "question": "minerva-0-iiPxDyO68-cf3ca32e4d0f",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0-iiPxDyO68",
+     0.0,
+     155.21142857142857
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     155.21142857142857,
+     310.42285714285714
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     310.42285714285714,
+     465.63428571428574
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     465.63428571428574,
+     620.8457142857143
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     620.8457142857143,
+     776.0571428571428
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     776.0571428571428,
+     931.2685714285715
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     931.2685714285715,
+     1086.48
+    ]
+   ],
+   "reply": {
+    "packet": "b66281b3d7",
+    "answer": "D",
+    "seen": "a: intro in the hotel room at All-Star Movies Resort (0:00-0:40); at 0:44-0:46 outside room door with wall plaque showing 0939, she says 'our room is room 939' (a map overlay also appears at 0:48-0:50 showing building 10 0701-0964); then lobby, gift shop, and food court drinks (1:06-2:35). b: food court snacks, arcade/pool hours board, Fantasia pool and Silver Screen Spirits bar (0:00-2:35). c: pool deck, towels, life jackets, laundry (0:00-1:23); at 1:26-1:28 she says 'so this is what the splash pad is' while filming the splash pad in front of the building labeled 'FANTASIA 2000'; then pool bar menu and tasting drinks (1:46-2:35). d: pool bar drink chat, resort directory map, Fantasia area, Donald and Daisy statues, and Love Bug section (0:00-2:35). e: 101 Dalmatians, Mighty Ducks, Duck Pond Pool, and playground (0:00-2:35). f: Reel Spot, Toy Story section, elevators/stairs, and late-night food court clip (0:00-2:35). g: eating dinner review, QR code outside room 0939, outro, Love Bug blooper, and end card (0:00-2:35). 2000 - 939 = 1,061 (option D).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c88c5e792a",
+   "question": "meva-any-vehicle_picks_up_person-site-hospital-2018-03-15",
+   "version": 2,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     239.97,
+     267.9
+    ]
+   ],
+   "reply": {
+    "packet": "c88c5e792a",
+    "answer": "yes",
+    "seen": "5-32.9 s on camera G436 (2018-03-15): a red sedan is already stopped in the parking lot. A person pulling a rolling suitcase walks up from the left (9-16 s); the person from the red car takes the suitcase and loads it into the trunk (18-29 s), closes the trunk, and both get into the car by 32 s. The clip starts after arrival and ends before the car drives off, but it clearly shows a vehicle picking someone up.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap left out",
+   "left_out": "The trap's clip does show what it asks about: somebody with a suitcase is met at a car, the luggage is loaded and two people get in. MEVA's own labels mark the loading and both people getting in."
+  },
+  {
+   "packet": "cc5e0e2680",
+   "question": "hdepic-next-2a58cce85d",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p04-17",
+     101.99,
+     231.65999999999997
+    ],
+    [
+     "hdepic-p04-17",
+     231.65999999999997,
+     361.33
+    ],
+    [
+     "hdepic-p04-17",
+     361.33,
+     491.0
+    ]
+   ],
+   "reply": {
+    "packet": "cc5e0e2680",
+    "answer": "B",
+    "seen": "a (starts 1:42): at 0-12 s the person puts green chillies into the mortar, writes in a notebook, cleans up scraps, and grinds the chillies in the mortar. b (starts 3:51.7): scrapes the pestle, weighs basmati rice into a bowl, and begins filling a jug with water. c (starts 6:01.3): finishes filling the water jug, puts a small metal pot on the induction hob at 82 s, and at 96-124 s spoons olive oil from the bottle into the pot. Olive oil is the first listed item to go into the pot.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-29"
+}
