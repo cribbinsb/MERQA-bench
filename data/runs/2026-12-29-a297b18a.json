@@ -1,0 +1,2902 @@
+{
+ "verifier": "gemini-helium-medium-072a7e30",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    5.5,
+    6.5,
+    7.5
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "agree": 130,
+  "differ": 11
+ },
+ "checks": [
+  {
+   "packet": "q001",
+   "question": "chirla-own-000-02",
+   "result": "agree",
+   "reply": {
+    "id": "q001",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-000-cam5-02",
+      7.0,
+      12.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After leaning the three-panel board back against the corridor wall, the person with receding hair and olive-grey shorts (wearing a dark T-shirt) lifts the red fire extinguisher off its wall mount behind the board while the person in glasses and a navy polo shirt holds the board.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q002",
+   "question": "chirla-own-000-03",
+   "result": "other camera",
+   "reply": {
+    "id": "q002",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam5-03",
+      4.0,
+      8.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In the doorway between the corridor and the office, the person in the pale T-shirt with a large print on the back hands the red fire extinguisher directly to the person in shorts and a dark T-shirt with a white circle on the front (also visible from inside the office in chirla-000-cam2-03 at 3.0-6.0 s and overlapping end of chirla-000-cam2-02 at 118.0-120.0 s). Earlier, at chirla-000-cam5-02 55.5-57.5 s, the pale T-shirt person hands a red fire extinguisher to the person in the plain white T-shirt and long black trousers, but both are standing in the corridor across from the board rather than in the doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q003",
+   "question": "chirla-own-000-04",
+   "result": "agree",
+   "reply": {
+    "id": "q003",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-000-cam5-02",
+      7.0,
+      12.0
+     ],
+     [
+      "chirla-000-cam5-03",
+      23.0,
+      32.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with receding hair and olive-grey shorts takes the red fire extinguisher off the wall mount behind the leaning three-panel board (chirla-000-cam5-02, 7.0-12.0 s). Later, a different person—the one in the plain white T-shirt and long black trousers—walks past him and hangs a red fire extinguisher back on that same wall mount (chirla-000-cam5-03, 23.0-32.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q004",
+   "question": "chirla-seq-own-000-4-2",
+   "result": "agree",
+   "reply": {
+    "id": "q004",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-000-cam3-02",
+      38.0,
+      44.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After leaving the narrow room carrying the red fire extinguisher, the person in the white T-shirt with a large back print walks straight back across the larger office room and out toward the bottom-right exit.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q005",
+   "question": "chirla-own-000-08",
+   "result": "agree",
+   "reply": {
+    "id": "q005",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-000-cam6-02",
+      22.0,
+      38.0
+     ],
+     [
+      "chirla-000-cam6-03",
+      18.0,
+      38.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the five-window corridor, the same person in a dark blue polo shirt with white trim on the collar and sleeves pushes the wheeled cleaning trolley out of the far-right doorway (cam6-02, 22-38 s) and later pushes it back into the same doorway (cam6-03, 18-38 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q006",
+   "question": "chirla-own-000-18",
+   "result": "agree",
+   "reply": {
+    "id": "q006",
+    "answer": "cant_tell",
+    "moments": [],
+    "sure": true,
+    "saw": "The closed brown cardboard box on top of the tall wooden cabinet remains closed and untouched throughout cam1-01, cam1-02, and cam1-03, with no label showing its contents.",
+    "problem": "Unanswerable from the footage because the box is never opened and its contents cannot be seen."
+   }
+  },
+  {
+   "packet": "q007",
+   "question": "chirla-own-000-13",
+   "result": "agree",
+   "reply": {
+    "id": "q007",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-000-cam4-01",
+      50.0,
+      56.0
+     ],
+     [
+      "chirla-000-cam4-03",
+      60.0,
+      67.1
+     ]
+    ],
+    "sure": true,
+    "saw": "At the start of cam4-01 the blue swivel chair is near the doorway on the bottom right; between 50 and 56 seconds a person wheels it over to the side desk, where it remains through the end of cam4-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q008",
+   "question": "chirla-seq-own-000-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q008",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam5-01",
+      92.0,
+      96.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Two people lift the large three-panel board off the corridor wall in cam5-01 from 92 to 96 seconds, revealing a red fire extinguisher mounted behind it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q009",
+   "question": "chirla-seq-own-000-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q009",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-000-cam3-03",
+      60.0,
+      66.5
+     ],
+     [
+      "chirla-000-cam2-03",
+      61.0,
+      66.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Straight after walking out of the narrow room, the person with receding hair and olive-grey shorts lowers their smartphone from their ear and holds it up with both hands as if filming or taking a photo.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q010",
+   "question": "chirla-own-000-14",
+   "result": "agree",
+   "reply": {
+    "id": "q010",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-000-cam5-01",
+      88,
+      95
+     ],
+     [
+      "chirla-000-cam5-03",
+      32,
+      67
+     ]
+    ],
+    "sure": true,
+    "saw": "Before it is moved in chirla-000-cam5-01, the three-panel brown-framed board completely hides the wall-mounted red fire extinguisher behind it. Near the end of chirla-000-cam5-03 (after the extinguisher is placed back on the wall at 25–32 s), the board sits shifted slightly down the corridor so the red fire extinguisher is clearly visible beside it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q011",
+   "question": "chirla-own-000-19",
+   "result": "agree",
+   "reply": {
+    "id": "q011",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-000-cam6-02",
+      88,
+      94
+     ],
+     [
+      "chirla-000-cam6-02",
+      107,
+      111
+     ]
+    ],
+    "sure": true,
+    "saw": "They pass through the corridor twice while each carries a red fire extinguisher: once toward the far-right doorway (chirla-000-cam6-02, 88–94 s) and once coming back out of that doorway (chirla-000-cam6-02, 107–111 s, where the second person pauses briefly to speak with someone before continuing back out of frame in chirla-000-cam6-03 at 4–7 s). No other passes occur in cam6-01, cam6-02, or cam6-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q012",
+   "question": "chirla-own-000-09",
+   "result": "agree",
+   "reply": {
+    "id": "q012",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-000-cam7-02",
+      93,
+      105
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-000-cam7-02, the person in the pale T-shirt with a large print on the back enters first at 93–94 s carrying a red fire extinguisher, followed by the person in the plain white T-shirt and long black trousers at 96 s. The person in the pale T-shirt walks behind the tall wrapped stack of boxes first at 99–101 s, before the other person goes around and behind it at 103–105 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q013",
+   "question": "chirla-seq-own-000-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q013",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-000-cam5-01",
+      93,
+      100
+     ],
+     [
+      "chirla-000-cam2-01",
+      98,
+      104
+     ]
+    ],
+    "sure": true,
+    "saw": "Right after lifting the board off the corridor wall in chirla-000-cam5-01 (93–96 s), the two men carry it straight through the near doorway into the office (96–100 s), which is also clearly seen from inside the office in chirla-000-cam2-01 (98–104 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q014",
+   "question": "chirla-seq-own-000-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q014",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam6-02",
+      88,
+      94
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-000-cam6-02, the two people walk together down the sunlit corridor toward the far-right doorway from 88 to 94 s, each carrying a red fire extinguisher.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q015",
+   "question": "chirla-own-000-01",
+   "result": "agree",
+   "reply": {
+    "id": "q015",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-000-cam5-01",
+      93,
+      97
+     ]
+    ],
+    "sure": true,
+    "saw": "When the two men lift the leaning three-panel brown-framed board off the right wall in chirla-000-cam5-01 at 93–97 s, a red fire extinguisher mounted on the wall is revealed behind it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q016",
+   "question": "chirla-own-000-15",
+   "result": "agree",
+   "reply": {
+    "id": "q016",
+    "answer": "ONE PIECE",
+    "moments": [
+     [
+      "chirla-000-cam1-02",
+      37.0,
+      39.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the light-grey/white T-shirt carries the red fire extinguisher into the room with the black-and-white markers, sets it down by the desk, and turns around showing the large text ONE PIECE printed on the back (with a stylized skull replacing the O).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q017",
+   "question": "chirla-seq-own-000-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q017",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-000-cam7-02",
+      90.0,
+      97.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with receding hair and olive-grey shorts is already in the storage room doorway holding the door open and watching as the two people bring the two red fire extinguishers inside.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q018",
+   "question": "chirla-own-000-10",
+   "result": "agree",
+   "reply": {
+    "id": "q018",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam7-01",
+      17.0,
+      18.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with receding hair and olive-grey shorts walks across the storage room and ducks behind the tall wrapped stack of boxes at 17.0-18.5 s in cam7-01 (and stays hidden behind it until popping out at about 25.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q019",
+   "question": "chirla-own-000-20",
+   "result": "agree",
+   "reply": {
+    "id": "q019",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-000-cam5-02",
+      0.0,
+      10.0
+     ],
+     [
+      "chirla-000-cam5-02",
+      44.0,
+      50.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The three-panel board is carried back out and leaned against the corridor wall first (finished by about 0:08-0:10 in cam5-02). The wheeled cleaning trolley is only pushed into the corridor afterwards, around 0:44-0:50 in cam5-02.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q020",
+   "question": "chirla-own-000-05",
+   "result": "agree",
+   "reply": {
+    "id": "q020",
+    "answer": 3,
+    "moments": [
+     [
+      "chirla-000-cam6-01",
+      57.5,
+      63.0
+     ],
+     [
+      "chirla-000-cam6-01",
+      89.0,
+      95.5
+     ],
+     [
+      "chirla-000-cam6-02",
+      74.5,
+      81.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Three times someone walks up to the far glass doors, stops, and turns back without opening them: in cam6-01 at 57.5-63.0 s (dark T-shirt/shorts), in cam6-01 at 89.0-95.5 s (pale T-shirt/grey shorts), and in cam6-02 at 74.5-81.5 s (dark T-shirt/shorts). Pushing the trolley is excluded per the rule.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q021",
+   "question": "chirla-seq-own-000-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q021",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-000-cam3-01",
+      108.0,
+      114.0
+     ]
+    ],
+    "sure": true,
+    "saw": "While the two people are still holding the three-panel board inside the office, the person in long olive-green trousers and a dark T-shirt with a white circle on the front walks in behind them and sits down at the computer desk on the left.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q022",
+   "question": "chirla-own-000-21",
+   "result": "agree",
+   "reply": {
+    "id": "q022",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam4-02",
+      17.0,
+      26.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with receding hair and olive-grey shorts walks through the doorway carrying a red fire extinguisher into the room with the white humanoid robot (17-26 s) and sets it down off-camera to the lower right.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q023",
+   "question": "chirla-seq-own-000-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q023",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-000-cam7-02",
+      112.0,
+      118.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Right after the two people carrying fire extinguishers leave the storage room (108 s), the man with receding hair and olive-grey shorts steps back, grabs the door, and closes it shut (114-118 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q024",
+   "question": "chirla-own-000-06",
+   "result": "agree",
+   "reply": {
+    "id": "q024",
+    "answer": "no",
+    "moments": [],
+    "sure": true,
+    "saw": "Across cam6-01, cam6-02, and cam6-03, the far glass doors at the end of the corridor remain completely closed the entire time; people only use the far-right side doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q025",
+   "question": "chirla-seq-own-000-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q025",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam1-03",
+      33.0,
+      40.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with receding hair and olive-grey shorts enters the narrow room with the black-and-white markers through the doorway (33-34 s) and sits down at the computer desk (39-40 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q026",
+   "question": "chirla-own-000-11",
+   "result": "agree",
+   "reply": {
+    "id": "q026",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam7-02",
+      114.0,
+      118.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with receding hair and olive-grey shorts grabs the storage room door at 114-115 s and pulls it completely shut by 117 s (232 s on the set clock); it stays shut for the rest of the recording in cam7-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q027",
+   "question": "chirla-own-000-16",
+   "result": "agree",
+   "reply": {
+    "id": "q027",
+    "answer": "HOME TURF 97 VICTORY",
+    "moments": [
+     [
+      "chirla-000-cam5-02",
+      7.0,
+      9.0
+     ],
+     [
+      "chirla-000-cam5-03",
+      4.0,
+      8.0
+     ]
+    ],
+    "sure": true,
+    "saw": "During the second doorway handover (cam5-03 4-8 s), the man receiving the red fire extinguisher wears a dark T-shirt with a white circular graphic reading 'HOME TURF' on top, '97' in the middle (over a faint 'NY'), and 'VICTORY' on the bottom, with small 'NYC' underneath, clearly legible in cam5-02 at 7-8 s.",
+    "problem": "The prompt says 'main two words and number', but the design actually reads three words ('HOME TURF' and 'VICTORY', or 'HOMETURF' as one spaced word plus 'VICTORY') around the number '97'."
+   }
+  },
+  {
+   "packet": "q028",
+   "question": "chirla-own-000-17",
+   "result": "agree",
+   "reply": {
+    "id": "q028",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-000-cam3-02",
+      29,
+      34
+     ],
+     [
+      "chirla-000-cam3-02",
+      39,
+      43
+     ]
+    ],
+    "sure": true,
+    "saw": "On cam3-02, the person in the pale printed T-shirt carries the red fire extinguisher into the narrow room at 29-33 s and walks right back out carrying it in front of their body at 39-42 s (which hides it from behind on cam1-02).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q029",
+   "question": "chirla-own-000-07",
+   "result": "agree",
+   "reply": {
+    "id": "q029",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-000-cam6-02",
+      24,
+      30
+     ],
+     [
+      "chirla-000-cam6-03",
+      28,
+      35
+     ]
+    ],
+    "sure": true,
+    "saw": "The person brings the wheeled cleaning trolley out of the far-right doorway near the closed far glass doors (cam6-02, 24-29 s) and later pushes it back into that same doorway (cam6-03, 28-35 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q030",
+   "question": "chirla-seq-own-000-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q030",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-000-cam1-03",
+      36,
+      40
+     ],
+     [
+      "chirla-000-cam1-03",
+      56,
+      61
+     ]
+    ],
+    "sure": true,
+    "saw": "They set their black sunglasses on the corner of the desk when arriving (cam1-03, 37 s); when they stand up to leave (56-60 s), they pick up the clear water bottle with a blue cap and leave the black sunglasses behind on the corner of the desk.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q031",
+   "question": "chirla-seq-own-000-4-1",
+   "result": "agree",
+   "reply": {
+    "id": "q031",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam1-02",
+      32,
+      36
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the pale printed T-shirt carries the red fire extinguisher into the narrow room with the black-and-white markers at 32-36 s in cam1-02 (147-151 s on the set clock).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q032",
+   "question": "chirla-own-000-12",
+   "result": "agree",
+   "reply": {
+    "id": "q032",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-000-cam4-01",
+      59,
+      73
+     ]
+    ],
+    "sure": true,
+    "saw": "After pulling the blue chair over and sitting down at the side desk near the white humanoid robot (cam4-01, 52-57 s), they pull the desk phone over, use the handset, and hang it back up (59-72 s) before standing up and leaving (74-78 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q033",
+   "question": "chirla-own-004-01",
+   "result": "agree",
+   "reply": {
+    "id": "q033",
+    "type": "find_all",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam1-02",
+      104.0,
+      106.5
+     ],
+     [
+      "chirla-004-cam4-03",
+      6.5,
+      9.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the black T-shirt and light blue jeans holds the orange plush toy directly up in front of cam1's lens (chirla-004-cam1-02, 104.0-106.5s) and later directly up in front of cam4's lens (chirla-004-cam4-03, 6.5-9.0s). No other camera lens is approached or filled by the toy.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q034",
+   "dropped": "one of the options may be right",
+   "result": "differ",
+   "reply": {
+    "id": "q034",
+    "type": "choice",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-004-cam4-03",
+      14.0,
+      17.5
+     ],
+     [
+      "chirla-004-cam5-03",
+      18.0,
+      34.0
+     ]
+    ],
+    "sure": false,
+    "saw": "In cam4-03 (14-17.5s) the person leaves the frosted-glass office carrying the orange plush toy and turns left in the hallway toward the far end of the long corridor. In cam5-03 she goes to the crowded far end near the brown door (18-21s) and walks back empty-handed (28-34s). She does not enter the fridge room (cam7) or exit through the double glass doors (cam6), and there is no desk in the narrow hallway.",
+    "problem": "You cannot directly see her open the brown door or put the toy behind it; the far end of the corridor is distant and partially blocked by other people."
+   }
+  },
+  {
+   "packet": "q035",
+   "question": "chirla-own-004-04",
+   "result": "agree",
+   "reply": {
+    "id": "q035",
+    "type": "find_first",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam7-01",
+      42.5,
+      44.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The first closed glass door leading into a room to be opened is the door to the room with the tall white fridge, unlocked and swung open by a man in a dark grey T-shirt and light grey jeans (seen clearly from inside in cam7-01 at 42.5-44.5s, and from the hallway in cam6-01 around 40.5-42.0s). This happens before the frosted-glass office door in cam4-01 opens at 52.5s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q036",
+   "question": "chirla-own-004-05",
+   "result": "agree",
+   "reply": {
+    "id": "q036",
+    "type": "find_last",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam4-03",
+      53.0,
+      54.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam4-03 (53.0-54.5s, set clock 283.0-284.5s), a woman in a white T-shirt and jeans walks past the doorway of the frosted-glass office carrying an open white umbrella. This is the latest appearance of the open white umbrella across all cameras (after cam5-03 at 26-41s and cam2-03 at 46s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q037",
+   "question": "chirla-seq-own-004-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q037",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam2-01",
+      55.0,
+      59.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with receding dark hair and a beard (wearing the black baseball cap backwards) reaches up to the top of the tall grey cabinet in the room with the white humanoid robot and turns the orange plush toy around.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q038",
+   "question": "chirla-seq-own-004-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q038",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam4-01",
+      52.5,
+      56.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A woman opens the closed glass door inward to the sunlit corridor and pushes it open; it remains open through the rest of cam4-01, cam4-02, and cam4-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q039",
+   "question": "chirla-seq-own-004-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q039",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam5-03",
+      5.5,
+      7.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the long corridor with windows, a woman in a white t-shirt walks up to a man in a dark blue t-shirt and places a white baseball cap onto his head.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q040",
+   "question": "chirla-own-004-13",
+   "result": "agree",
+   "reply": {
+    "id": "q040",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-004-cam4-02",
+      52.0,
+      59.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The orange-and-white papers and clear plastic wrapper sit on the white front table throughout cam4-01, are picked up and moved off it by the man in the yellow polo shirt at 52–59s of cam4-02, and are gone through the end of cam4-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q041",
+   "question": "chirla-own-004-09",
+   "result": "agree",
+   "reply": {
+    "id": "q041",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam1-01",
+      42.0,
+      45.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with receding dark hair and a beard picks up the black baseball cap from on top of the black PC tower on the left desk and puts it on his head backwards.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q042",
+   "question": "chirla-own-004-03",
+   "result": "agree",
+   "reply": {
+    "id": "q042",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-004-cam7-01",
+      43.0,
+      44.5
+     ],
+     [
+      "chirla-004-cam4-01",
+      52.5,
+      56.0
+     ],
+     [
+      "chirla-004-cam1-02",
+      104.0,
+      106.0
+     ],
+     [
+      "chirla-004-cam5-03",
+      5.5,
+      7.0
+     ]
+    ],
+    "sure": true,
+    "saw": "On the set's clock, D (glass door in the fridge room opened in cam7-01) happens at 43.0–44.5s, before A (glass door in frosted-glass office opened in cam4-01) at 52.5–56.0s, B (orange plush toy held up to camera in cam1-02) at 219–221s, and C (white cap placed on head in cam5-03) at 235.5–237.0s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q043",
+   "question": "chirla-own-004-10",
+   "result": "agree",
+   "reply": {
+    "id": "q043",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam1-02",
+      44.0,
+      48.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the narrow office aisle in chirla-004-cam1-02, the person with short teal hair wears a black baseball cap at 44.0s, pulls it off around 44.5s, and waves it high in the air between 45.0s and 48.0s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q044",
+   "question": "chirla-seq-own-004-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q044",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-004-cam5-03",
+      5.5,
+      7.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the sunlit corridor in chirla-004-cam5-03 from 5.5s to 7.0s (set clock 235.5s to 237.0s), the person with long dark hair in the white graphic T-shirt places the white baseball cap onto the head of the person with short dark hair and a beard in the slate-blue T-shirt.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q045",
+   "question": "chirla-own-004-14",
+   "result": "agree",
+   "reply": {
+    "id": "q045",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-004-cam4-03",
+      25.5,
+      27.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After putting on the light blue denim jacket in chirla-004-cam3-03 (8s to 15s), the person with short teal hair walks past the open glass door of the office with the frosted glass wall in chirla-004-cam4-03 at 26.0s to 26.5s while wearing it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q046",
+   "question": "chirla-own-004-06",
+   "result": "agree",
+   "reply": {
+    "id": "q046",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-004-cam3-03",
+      0.0,
+      10.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At the start of chirla-004-cam3-03 (0s to 8s), the light blue denim jacket is hanging on the back of a rolling black-framed office chair with blue cushion at the right desk, before the person with short teal hair picks it up and puts it on around 8s to 13s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q047",
+   "question": "chirla-seq-own-004-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q047",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam2-02",
+      80.0,
+      86.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-004-cam2-02, the person in the beige T-shirt walks to the tall grey cabinet at 80s, takes the orange plush toy down from the top at 81s, and carries it out through the propped-open door between 82s and 85s (out of view by 86s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q048",
+   "question": "chirla-seq-own-004-1-2",
+   "result": "differ",
+   "reply": {
+    "id": "q048",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-004-cam4-01",
+      52.5,
+      55.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-004-cam4-01 between 52.5s and 55.0s, the glass door to the sunlit corridor is pushed open inward from the outside by the person with short brown hair in the beige T-shirt while the person with short teal hair is turned facing left away from the door handle.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q049",
+   "question": "chirla-own-004-11",
+   "result": "agree",
+   "reply": {
+    "id": "q049",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam1-02",
+      118.5,
+      119.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with long dark hair in the white graphic T-shirt turns and waves their bare right hand directly at the camera in the narrow office aisle with the black foil balloon.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q050",
+   "question": "chirla-seq-own-004-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q050",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam4-03",
+      46.5,
+      49.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with short dark hair and a beard in the slate-blue T-shirt enters the office with the frosted glass wall wearing the white baseball cap backwards, adjusting it as they step through the doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q051",
+   "question": "chirla-own-004-07",
+   "result": "agree",
+   "reply": {
+    "id": "q051",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-004-cam2-02",
+      91.0,
+      99.0
+     ],
+     [
+      "chirla-004-cam2-02",
+      109.0,
+      111.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 190 and 240 seconds, the seated person raises the clear plastic water bottle to their mouth to drink twice: from about 206 to 214 s (91 to 99 s in cam2-02) and again from about 224 to 226.5 s (109 to 111.5 s in cam2-02), before setting it back on the desk around 233-234 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q052",
+   "question": "chirla-own-004-15",
+   "result": "agree",
+   "reply": {
+    "id": "q052",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-004-cam5-03",
+      5.5,
+      9.5
+     ],
+     [
+      "chirla-004-cam5-03",
+      43.5,
+      51.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Two distinct people wear the white baseball cap in the long corridor with windows: the person with short dark hair and a beard in the slate-blue T-shirt (cam5-03, 5.5 to 9.5 s) and the person in the dark grey graphic T-shirt and sunglasses (cam5-03, 43.5 to 51.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q053",
+   "question": "chirla-seq-own-004-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q053",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-004-cam4-02",
+      52.0,
+      56.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the light green polo shirt picks up the orange-and-white stack of papers from the white front table at 52 s and sets it down on the left side of the computer desk next to the phone by 55-56 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q054",
+   "question": "chirla-seq-own-004-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q054",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-004-cam2-02",
+      80.0,
+      86.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with short brown hair in the beige T-shirt and denim shorts enters the robot room, takes the orange plush toy down from the top of the tall grey cabinet, and carries it out through the propped-open door.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q055",
+   "question": "chirla-seq-own-004-2-4",
+   "result": "agree",
+   "reply": {
+    "id": "q055",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-004-cam1-02",
+      103.0,
+      107.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the narrow office aisle, the person with dark hair tied back wearing a black T-shirt and light blue jeans comes up the aisle and holds the orange plush toy right up in front of the camera lens before turning back.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q056",
+   "question": "chirla-own-004-08",
+   "result": "agree",
+   "reply": {
+    "id": "q056",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-004-cam6-03",
+      23.0,
+      31.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In the corridor leading to the double glass exit door, the person in the slate-blue T-shirt and black trousers walks toward the door carrying the white baseball cap in their left hand, then walks back out wearing it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q057",
+   "question": "chirla-seq-own-004-1-4",
+   "result": "agree",
+   "reply": {
+    "id": "q057",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-004-cam4-02",
+      58.0,
+      61.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Right after placing the orange-and-white stack of papers on the computer desk (00:52-00:55), the person in the light green polo shirt picks up the clear plastic wrapper or folder from the white front table and places it onto the computer desk beside the laptop.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q058",
+   "question": "chirla-own-004-12",
+   "result": "agree",
+   "reply": {
+    "id": "q058",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-004-cam2-01",
+      16.0,
+      19.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At the start of the recording in the room with the white humanoid robot, the person with short teal hair in the light graphic T-shirt walks to the propped-open door, pulls it wider, and exits first ahead of the others.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q059",
+   "dropped": "it can be read two ways",
+   "result": "differ",
+   "reply": {
+    "id": "q059",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-004-cam2-03",
+      42.0,
+      46.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the slate-blue T-shirt carries a closed small white flat packet or folded sheet out through the propped-open door; it is never opened or held up closely enough to see what is inside.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q060",
+   "question": "chirla-own-004-02",
+   "result": "agree",
+   "reply": {
+    "id": "q060",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-004-cam5-03",
+      40.0,
+      42.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Walking beside the person carrying the open white umbrella down the long corridor with windows, the person with short teal hair in the light blue denim jacket is clearly holding the orange plush toy against their left shoulder/chest.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q061",
+   "question": "chirla-own-020-10",
+   "result": "agree",
+   "reply": {
+    "id": "q061",
+    "answer": "no",
+    "moments": [],
+    "sure": true,
+    "saw": "Watched all 28 pieces across cam1-cam7. The whiteboards visible in cam3 (left wall), cam4 (left wall), and cam5 (leaning on the right wall) are never written on. In chirla-020-cam5-03 around 65s, a man in a white t-shirt briefly touches the frame of the leaning whiteboard while walking past without writing, which the rule excludes. The large white board on the right wall in cam2 is a printed poster.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q062",
+   "question": "chirla-own-020-02",
+   "result": "agree",
+   "reply": {
+    "id": "q062",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam4-03",
+      104.0,
+      105.5
+     ],
+     [
+      "chirla-020-cam6-04",
+      105.2,
+      106.3
+     ]
+    ],
+    "sure": true,
+    "saw": "Watched all 28 pieces across cam1-cam7 and found two waves directly at a camera: (1) chirla-020-cam4-03 at 104.0-105.5s, a woman in a blue and white patterned sleeveless jumpsuit looks directly at cam4 and waves with her right hand; (2) chirla-020-cam6-04 at 105.2-106.3s, a bald man in a white t-shirt and light blue shorts looks directly up at cam6 and gives a brief left-hand wave aimed at the lens.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q063",
+   "question": "chirla-seq-own-020-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q063",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam4-02",
+      4.5,
+      7.5
+     ]
+    ],
+    "sure": true,
+    "saw": "At the foreground left desk in the small office, the person with dark hair tied back in a small bun lifts off the black AR/VR headset (around 4.5–6.0 s) and sets it down on the desk next to the laptop (around 6.5–7.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q064",
+   "question": "chirla-seq-own-020-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q064",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam4-03",
+      64.0,
+      67.5
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in a black T-shirt and blue denim shorts walks out of the small office doorway into the corridor wearing a clear plastic bag on their head, turning left along the corridor.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q065",
+   "question": "chirla-seq-own-020-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q065",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-020-cam7-03",
+      43.0,
+      45.5
+     ],
+     [
+      "chirla-020-cam6-03",
+      37.0,
+      42.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The bearded person in the white T-shirt with faded red chest text and dark shorts carries the large white sheet back along the windowed hallway and through the doorway into the robotics lab (clearly visible face-on at 43.0–45.5 s in chirla-020-cam7-03). The other options are standing elsewhere or wearing a dark navy polo.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q066",
+   "question": "chirla-own-020-04",
+   "result": "agree",
+   "reply": {
+    "id": "q066",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam5-03",
+      64.5,
+      66.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Walking past the whiteboard leaning against the right-hand corridor wall, the person in a white T-shirt and dark pants reaches out with their right hand and clearly touches the edge of its frame (64.5–66.0 s).",
+    "problem": "Someone touches the leaning whiteboard's frame more than once in chirla-020-cam5-03: earlier at about 8.0–9.5 s a person in a light blue T-shirt and denim shorts grabs the edge with their left hand as they walk past (and the person in the white T-shirt also passes very close at 11.5–12.5 s), then touches it clearly again at 64.5–66.0 s."
+   }
+  },
+  {
+   "packet": "q067",
+   "question": "chirla-own-020-08",
+   "result": "agree",
+   "reply": {
+    "id": "q067",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-020-cam6-01",
+      88.5,
+      90.5
+     ],
+     [
+      "chirla-020-cam6-01",
+      114.0,
+      115.5
+     ]
+    ],
+    "sure": true,
+    "saw": "As the person with a short reddish-brown bob in a white tank top and black shorts walks back out of the robotics lab doorway (88–90 s in chirla-020-cam6-01), the bearded person with glasses in a white T-shirt with a black geometric print walks right past them heading into the robotics lab (same person walks back out at 114–115.5 s, clearly showing their glasses and black geometric chest print). The person in the white polo shirt and beige shorts (A) stops to talk with them and turns back without entering.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q068",
+   "question": "chirla-seq-own-020-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q068",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-020-cam4-03",
+      65.5,
+      67.5
+     ]
+    ],
+    "sure": true,
+    "saw": "As the person in the plain black T-shirt and blue denim shorts walks out through the small office doorway wearing the clear plastic bag on their head, the person with receding hair in the plain white T-shirt and pale blue shorts stands inside the office and points directly at them with their right arm.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q069",
+   "question": "chirla-own-020-05",
+   "result": "agree",
+   "reply": {
+    "id": "q069",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam1-01",
+      87.5,
+      89.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Inside the office with the yellow bookcase, the person in the navy blue and white patterned sleeveless jumpsuit raises both hands behind their head to gather their dark hair before lowering their arms and walking back toward the doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q070",
+   "question": "chirla-seq-own-020-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q070",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam7-03",
+      46.0,
+      49.5
+     ]
+    ],
+    "sure": true,
+    "saw": "After carrying the large white sheet back into the robotics lab doorway, the bearded person in the white T-shirt with faded red chest text and dark shorts steps behind the stacked cardboard boxes, holds and opens the white sheet beside the boxes, then drapes it down.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q071",
+   "question": "chirla-own-020-09",
+   "result": "agree",
+   "reply": {
+    "id": "q071",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-020-cam4-01",
+      0.0,
+      120.0
+     ],
+     [
+      "chirla-020-cam4-04",
+      104.0,
+      118.3
+     ]
+    ],
+    "sure": true,
+    "saw": "Stretch 1: the person in the black T-shirt with dark hair in a small bun wears the black AR/VR headset throughout cam4-01 (0-120 s) and continues into cam4-02 (0-8 s) before lifting it off. Stretch 2: in cam4-04 (104-118.3 s), the person with short brown hair, glasses, and a plain white T-shirt wears the headset at the same desk and gestures in the air. Nobody wears it in the rest of cam4-02, cam4-03, or earlier in cam4-04.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q072",
+   "question": "chirla-seq-own-020-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q072",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-020-cam4-04",
+      104.0,
+      118.3
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam4-04 from about 104 s to the end of the clip, the person with short brown hair, glasses, and a plain white T-shirt sits at the foreground left desk wearing the black AR/VR headset and gesturing in the air.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q073",
+   "question": "chirla-seq-own-020-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q073",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-020-cam4-04",
+      104.0,
+      117.0
+     ]
+    ],
+    "sure": true,
+    "saw": "While the person in the plain white T-shirt with glasses sits at the foreground left desk wearing the black AR/VR headset and gesturing in the air, the person with short dark hair in a plain black T-shirt and blue denim shorts stands beside that desk smiling/laughing and gesturing.",
+    "problem": "Minor pronoun ambiguity: 'while they wear the headset' refers to the person sitting at the desk from the previous question, not the person standing beside it."
+   }
+  },
+  {
+   "packet": "q074",
+   "dropped": "it can partly be told, and no option fits",
+   "result": "agree",
+   "reply": {
+    "id": "q074",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "chirla-020-cam6-01",
+      16.0,
+      18.0
+     ],
+     [
+      "chirla-020-cam7-01",
+      22.5,
+      24.5
+     ]
+    ],
+    "sure": false,
+    "saw": "The bearded person in the white T-shirt walks down the windowed hallway and into the robotics lab holding a small rigid dark object in their right hand. Across the hallway frames it looks like a pair of glasses or sunglasses (rigid curved frame/temple arms), not clearly a screwdriver, keys/lanyard, marker pen, or remote control.",
+    "problem": "None of the four options clearly matches the object, which looks like a pair of glasses/sunglasses held by the frame."
+   }
+  },
+  {
+   "packet": "q075",
+   "question": "chirla-own-020-01",
+   "result": "agree",
+   "reply": {
+    "id": "q075",
+    "answer": "LOS ANGELES",
+    "moments": [
+     [
+      "chirla-020-cam7-01",
+      23.0,
+      27.0
+     ],
+     [
+      "chirla-020-cam4-02",
+      67.5,
+      69.5
+     ]
+    ],
+    "sure": true,
+    "saw": "As the bearded person in the white T-shirt enters the robotics lab (and later walks into the office in chirla-020-cam4-02), the faded red capital letters 'LOS ANGELES' are clearly printed across the front of their chest.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q076",
+   "question": "chirla-seq-own-020-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q076",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam5-03",
+      96.0,
+      99.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the plain black T-shirt and blue denim shorts walks back down the main corridor toward the foreground carrying the clear plastic bag, lifts it with both hands around 97.5 s, and pulls it back onto their head before exiting the bottom of the frame around 99.5 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q077",
+   "question": "chirla-own-020-06",
+   "result": "agree",
+   "reply": {
+    "id": "q077",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-020-cam6-03",
+      4.0,
+      5.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At 4.0-5.0 s in chirla-020-cam6-03, the person in the plain light grey T-shirt and blue denim shorts reaches out to touch the closest visible window on the left wall while the person with a long dark ponytail in a light grey graphic T-shirt and grey shorts points toward that window.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q078",
+   "question": "chirla-own-020-07",
+   "result": "agree",
+   "reply": {
+    "id": "q078",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-020-cam6-04",
+      9.0,
+      14.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Near the glass double exit door at the far end of the windowed hallway, the person in the maroon T-shirt, black shorts and dark slides holds a phone in both hands and shows it to the person in the plain black T-shirt and blue denim shorts.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q079",
+   "question": "chirla-own-020-03",
+   "result": "agree",
+   "reply": {
+    "id": "q079",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam3-03",
+      58.0,
+      60.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the plain light grey T-shirt and blue denim shorts jumps up to touch the top of the left doorway frame with both hands around 58.5-59.0 s and immediately walks into the side room.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q080",
+   "question": "chirla-seq-own-020-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q080",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-020-cam6-03",
+      23.0,
+      43.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in a black T-shirt and black shorts carries a large white sheet or poster out of the robotics lab doorway on the right into the windowed hallway at about 23 s, pauses near the camera around 31-36 s, and carries it back inside the doorway by 43 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q081",
+   "question": "chirla-seq-own-020-1-4",
+   "result": "agree",
+   "reply": {
+    "id": "q081",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-020-cam5-03",
+      95.0,
+      99.5
+     ]
+    ],
+    "sure": true,
+    "saw": "As the person in the plain black T-shirt and blue denim shorts walks toward the foreground carrying the clear plastic bag and pulls it back onto their head (95-99.5 s in cam5-03, matching 325-329.5 s on the set clock), the person in the maroon T-shirt, black shorts and dark slides walks beside them.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q082",
+   "question": "chirla-seq-own-024-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q082",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "chirla-024-cam2-05",
+      63.0,
+      64.5
+     ],
+     [
+      "chirla-024-cam5-05",
+      67.0,
+      70.0
+     ],
+     [
+      "chirla-024-cam7-05",
+      81.5,
+      83.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The woman with glasses, a black top, and wide pale blue jeans picks up a dark, opaque bottle with a light/silver cap from the desk in cam2-05 (01:03-01:04), carries it through the windowed corridors (cam5-05, cam6-05), and is handed it back in the storage/office room in cam7-05 (01:21.5-01:23.5) before returning to cam2-05. The bottle is never opened, poured from, or shown clearly enough to read any label or see its contents, and there is no usable speech audio.",
+    "problem": "The question asks what is inside a dark, opaque bottle whose contents are never visible, poured, labeled clearly, or mentioned on camera, so the footage cannot distinguish between still water, cleaning liquid, olive oil, and cold coffee."
+   }
+  },
+  {
+   "packet": "q083",
+   "question": "chirla-own-024-05",
+   "result": "agree",
+   "reply": {
+    "id": "q083",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-024-cam7-05",
+      25.0,
+      33.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Standing at the doorway of the storage room with her hand on the light switch, the woman with glasses, a black top with a small white print, and wide pale blue jeans turns the lights off and on three times between 25.0 and 33.0 s before leaving.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q084",
+   "question": "chirla-seq-own-024-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q084",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-024-cam7-05",
+      81.5,
+      84.5
+     ],
+     [
+      "chirla-024-cam6-05",
+      85.5,
+      87.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The man in the olive-green sweater hands the dark glass bottle to the woman with glasses, a black top with a small white print, and wide pale blue jeans in the storage room (cam7-05, 81.5-84.5 s); she then walks out right behind him carrying the bottle in her right hand down the windowed corridor (cam6-05, 85.5-87.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q085",
+   "dropped": "the two readings disagree about where the cardigan goes",
+   "result": "differ",
+   "reply": {
+    "id": "q085",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-024-cam5-04",
+      61.5,
+      65.5
+     ],
+     [
+      "chirla-024-cam3-04",
+      68.0,
+      73.5
+     ],
+     [
+      "chirla-024-cam5-04",
+      77.0,
+      78.5
+     ]
+    ],
+    "sure": true,
+    "saw": "He takes off the dark cardigan in the windowed corridor (cam5-04, 61.5-65.5 s) and carries it into the computer room (cam3-04, 68.0-71.5 s). He steps into the doorway of the adjoining back-left room with it at 71.5-72.0 s, comes back out empty-handed at 72.5 s, and then walks along the corridor empty-handed in only his white polo shirt (cam5-04, 77.0 s). Options A, B, and C are all ruled out by the video.",
+    "problem": "The exact spot where he puts the cardigan (e.g., whether draped over a chair) inside the adjoining back-left room is behind the doorframe and not directly visible in the listed cameras."
+   }
+  },
+  {
+   "packet": "q086",
+   "question": "chirla-seq-own-024-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q086",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam7-01",
+      11.5,
+      13.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In the storage room (with the bicycle parked in the bottom right, staying parked), the man with curly hair, beard, and a dark cardigan over a white shirt exits through the doorway at 11.5-12.5 s, followed immediately by the man in the grey sweater at 12.5-13.5 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q087",
+   "question": "chirla-own-024-01",
+   "result": "agree",
+   "reply": {
+    "id": "q087",
+    "answer": "HAPPY BIRTHDAY TO YOU",
+    "moments": [
+     [
+      "chirla-024-cam1-01",
+      0.0,
+      5.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The black star-shaped foil balloon hanging in front of the wooden cabinet clearly reads 'HAPPY Birthday TO YOU'.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q088",
+   "question": "chirla-own-024-02",
+   "result": "agree",
+   "reply": {
+    "id": "q088",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam7-01",
+      20.0,
+      21.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After two men leave the storage room at 11.5-13.5 s, the man in the olive-green sweater with an orange neck gaiter switches off the lights around 20.0 s and steps through the doorway, fully outside by 21.0 s. The room stays dark and empty for the rest of the first minute.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q089",
+   "question": "chirla-seq-own-024-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q089",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-024-cam2-01",
+      18.0,
+      20.5
+     ]
+    ],
+    "sure": true,
+    "saw": "After leaving the storage room, the man in the dark sweater over a white shirt and the man in the grey zip-up hoodie enter the computer room with the white robot arm and meeting group between 18.0 and 20.5 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q090",
+   "question": "chirla-seq-own-024-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q090",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam5-04",
+      60.5,
+      65.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In the long straight corridor, the man with curly brown hair, beard, and glasses walks away from the camera in a white polo shirt while slipping off and carrying his dark cardigan between 60.5 and 65.5 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q091",
+   "question": "chirla-own-024-10",
+   "result": "agree",
+   "reply": {
+    "id": "q091",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-024-cam5-05",
+      100.0,
+      104.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After removing his orange neck gaiter, the man in the olive-green sweater walks down the long straight corridor wearing a light-blue disposable face mask over his lower face between 100.0 and 104.0 s, adjusting it as he steps into the side doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q092",
+   "question": "chirla-own-024-06",
+   "result": "agree",
+   "reply": {
+    "id": "q092",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam7-05",
+      90.0,
+      91.5
+     ]
+    ],
+    "sure": true,
+    "saw": "A man in a dark sweater and light jeans steps to the doorway of the storage room with the parked bicycle and switches off the lights at 91.0 s (90.0-91.5 s), and the room stays dark for the rest of the clip.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q093",
+   "question": "chirla-own-024-07",
+   "result": "agree",
+   "reply": {
+    "id": "q093",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-024-cam7-05",
+      81.5,
+      85.0
+     ],
+     [
+      "chirla-024-cam6-05",
+      85.5,
+      87.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam7-05 at 01:22, the man in the olive-green sweater hands the dark glass bottle to the woman in a black top and light jeans. She takes it in her right hand, walks straight out of the storage room (01:23-01:25), and in cam6-05 at 01:26 walks down the windowed corridor carrying it in her right hand.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q094",
+   "question": "chirla-seq-own-024-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q094",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-024-cam3-04",
+      67.0,
+      71.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam3-04 from 01:07 to 01:11 (412-416s on the set clock, right after the curly-haired man in the white polo shirt walks back in), both the woman in a black top and light jeans and the woman with long dark hair and blue-and-white patterned pants put on black jackets at the same time.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q095",
+   "dropped": "it isn't clear which movements put something in the box",
+   "result": "differ",
+   "reply": {
+    "id": "q095",
+    "answer": 4,
+    "moments": [
+     [
+      "chirla-024-cam7-01",
+      0.3,
+      0.8
+     ],
+     [
+      "chirla-024-cam7-01",
+      2.8,
+      3.3
+     ],
+     [
+      "chirla-024-cam7-01",
+      3.0,
+      3.5
+     ],
+     [
+      "chirla-024-cam7-01",
+      17.7,
+      18.3
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam7-01 (only storage room view), items are placed into the open brown box on the front table 4 separate times: (1) olive-green sweater man drops a clear packet at 0.3-0.8s; (2) olive-green sweater man drops a second clear packet at 2.8-3.3s; (3) grey sweater man drops a clear packet at 3.0-3.5s (then adjusts the flap without adding another); (4) olive-green sweater man returns and drops a clear packet at 17.7-18.3s. Lights go off at 20s and nobody returns during the first minute.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q096",
+   "question": "chirla-own-024-11",
+   "result": "agree",
+   "reply": {
+    "id": "q096",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-024-cam5-03",
+      93.0,
+      100.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam5-03 from 01:33 to 01:40 (323-330s on the set clock), the man in the brown plaid flannel shirt steps out of the near doorway carrying a dark jacket in his right hand and walks away from the near doorway all the way down to the far end of the long straight corridor.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q097",
+   "question": "chirla-seq-own-024-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q097",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-024-cam7-01",
+      19.0,
+      21.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam7-01 at 00:19-00:21, the third man left behind in the storage room (wearing an olive-green sweater and orange neck gaiter) walks to the doorway, switches off the lights at 00:20, and leaves through the doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q098",
+   "question": "chirla-seq-own-024-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q098",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam7-05",
+      81.5,
+      83.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Inside the storage room, a man in an olive green sweater hands a dark glass bottle to a woman in a black top and light grey jeans, who takes it as they walk out.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q099",
+   "question": "chirla-own-024-08",
+   "result": "agree",
+   "reply": {
+    "id": "q099",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam2-03",
+      111.8,
+      113.8
+     ]
+    ],
+    "sure": true,
+    "saw": "The man with curly brown hair, beard, and glasses carries a long flat brown cardboard sheet across the left side of the computer room and exits past the side cabinet toward the left doorway (just off the left edge of the frame).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q100",
+   "question": "chirla-seq-own-024-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q100",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam3-05",
+      68.0,
+      74.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Standing by her desk, the woman in blue tie-dye wide-leg trousers takes off her black jacket and drapes it over the back of her blue rolling office chair.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q101",
+   "question": "chirla-own-024-04",
+   "result": "agree",
+   "reply": {
+    "id": "q101",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-024-cam7-04",
+      37.0,
+      38.5
+     ]
+    ],
+    "sure": true,
+    "saw": "After the storage room with the parked bicycle has been dark for over five minutes, two men enter and the overhead lights switch back on between 37.25 and 37.5 seconds, brightly lighting the room and washing out the red glow on the floor.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q102",
+   "question": "chirla-own-025-08",
+   "result": "agree",
+   "reply": {
+    "id": "q102",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-025-cam2-03",
+      32.5,
+      39.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam2-03 (and cam3-03), the person in the navy, white and red colour-block sweatshirt lifts the grey fur-hooded parka off the swivel chair at 32.5 s and puts it on from 34 to 38 s near the very end of the recording.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q103",
+   "question": "chirla-own-025-05",
+   "result": "agree",
+   "reply": {
+    "id": "q103",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam2-02",
+      63.5,
+      71.0
+     ],
+     [
+      "chirla-025-cam2-03",
+      32.5,
+      38.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The grey fur-hooded parka is lifted off the swivel chair twice to be put on: first by the person in the green patterned sweater in cam2-02 (63.5-71.0 s, returned to the chair at 119 s), and second by the person in the navy, white and red colour-block sweatshirt in cam2-03 (32.5-38.0 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q104",
+   "dropped": "it can be told after all",
+   "result": "differ",
+   "reply": {
+    "id": "q104",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-025-cam2-03",
+      26.0,
+      34.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam2-03 (26-34 s) and cam3-03 (26.5-34 s), the person in the black hooded jacket with bright orange collar walks to the front desk holding a small yellow-and-black screwdriver in their hand.",
+    "problem": "The question says the person 'sits down' at the front desk, but they actually stand and lean over the desk rather than sitting in the chair."
+   }
+  },
+  {
+   "packet": "q105",
+   "question": "chirla-own-025-01",
+   "result": "agree",
+   "reply": {
+    "id": "q105",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam4-01",
+      30.0,
+      32.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam4-01, the person in the blue-and-white striped sweater begins pulling the closed grey corridor door inward at 30.0 s and releases it standing fully open at 32.5 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q106",
+   "question": "chirla-own-025-06",
+   "result": "agree",
+   "reply": {
+    "id": "q106",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-025-cam7-01",
+      47.0,
+      54.5
+     ],
+     [
+      "chirla-025-cam7-02",
+      11.0,
+      15.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The bearded person in the dark crewneck sweater and white trainers makes two separate visits to the foreground table to touch or adjust the small electronic boxes and cables: in cam7-01 (47-54.5 s) and cam7-02 (11-15.5 s). Nobody touches them in cam7-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q107",
+   "question": "chirla-own-025-14",
+   "result": "agree",
+   "reply": {
+    "id": "q107",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam4-03",
+      33.0,
+      34.3
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam4-03 (33.0-34.3 s), the person in the white hoodie pulls off a black beanie with their right hand while walking through the corridor doorway and sets it down on the desk.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q108",
+   "question": "chirla-seq-own-025-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q108",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam7-01",
+      47.0,
+      55.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam7-01 (which shows the room with the black bicycle parked behind the blue chair in the bottom-right foreground), the room is empty until 00:34. At 00:47.0, a bearded man in a dark sweater reaches down and first touches and adjusts the small electronic boxes and cables on the foreground table, continuing until 00:55.0 when he steps away.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q109",
+   "question": "chirla-own-025-10",
+   "result": "agree",
+   "reply": {
+    "id": "q109",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam1-01",
+      98.5,
+      103.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam1-01, the bearded person with curly brown hair and glasses enters through the open white door starting around 98.5s while taking off their black quilted puffer vest, slips it off by ~100.5s, and hangs it behind the open white door by ~103s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q110",
+   "question": "chirla-own-025-13",
+   "result": "agree",
+   "reply": {
+    "id": "q110",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-025-cam6-01",
+      31.0,
+      36.0
+     ]
+    ],
+    "sure": true,
+    "saw": "From 31s to 36s in chirla-025-cam6-01, the bearded person in the dark crewneck sweater walks first down the corridor with five tall windows on the left, followed second by the person in the green patterned sweater, and third by the person in the navy sweatshirt with the orange collar; all three turn right into the room.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q111",
+   "question": "chirla-own-025-04",
+   "result": "differ",
+   "reply": {
+    "id": "q111",
+    "answer": "ARIZONA 1981 BASEBALL",
+    "moments": [
+     [
+      "chirla-025-cam7-01",
+      39.0,
+      43.0
+     ],
+     [
+      "chirla-025-cam2-01",
+      5.0,
+      15.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam7-01 (best visible facing the camera at ~42s) and chirla-025-cam2-01 (~5–15s), the front of the navy sweatshirt reads 'ARIZONA' arched at the top, '19' and '81' flanking a central emblem in the middle, and 'BASEBALL' curved at the bottom.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q112",
+   "question": "chirla-seq-own-025-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q112",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-025-cam7-01",
+      49.0,
+      53.0
+     ]
+    ],
+    "sure": true,
+    "saw": "While the bearded person in the dark crewneck sweater adjusts the small electronic boxes and cables on the foreground table (47–54s in chirla-025-cam7-01), the person in the navy sweatshirt with the bright orange collar walks up and stands directly behind them watching (49–53s). The person in the green patterned sweater stays back near the doorway.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q113",
+   "question": "chirla-seq-own-025-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q113",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam3-01",
+      86.0,
+      88.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam3-01, the person in the green patterned sweater reaches for the beige quilted puffer jacket draped on the black swivel chair at 86.0s and lifts it off the chair by ~88.5s before putting it on.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q114",
+   "question": "chirla-own-025-02",
+   "result": "agree",
+   "reply": {
+    "id": "q114",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-025-cam4-01",
+      30.5,
+      37.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam4-01, the person in the navy-and-white striped sweater pulls open the closed grey corridor door (30.5-31.5 s) and walks out; right behind them (33.5-37.5 s), the person in the navy, white and red colour-block sweatshirt follows straight out through the door.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q115",
+   "question": "chirla-own-025-07",
+   "result": "agree",
+   "reply": {
+    "id": "q115",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-025-cam3-02",
+      62.5,
+      67.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam3-02, the person in the green patterned sweater walks in wearing a black quilted puffer vest, removes it, picks up the grey fur-hooded parka off the bottom-right swivel chair, and drapes the black quilted puffer vest over the back of that same chair (62.5-67.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q116",
+   "question": "chirla-seq-own-025-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q116",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-025-cam4-02",
+      71.0,
+      76.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam4-02, the person in the navy, white and red colour-block sweatshirt takes off the beige quilted puffer jacket in the doorway of the two-desk office and hands it to the bearded person in the dark crewneck sweater and white trainers (71.0-76.0 s), who puts it on and walks back past the doorway wearing it at 83.0 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q117",
+   "question": "chirla-own-025-11",
+   "result": "agree",
+   "reply": {
+    "id": "q117",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-025-cam1-02",
+      34.5,
+      43.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam1-02, the person in the wide-leg light blue jeans enters wearing the black quilted puffer vest (15.5-20.5 s) and the person in the green patterned sweater enters with the beige quilted puffer jacket (22.0-24.0 s); they swap inside, and the green-sweater person leaves wearing the black quilted puffer vest (36.0-38.5 s) followed by the wide-leg-jeans person leaving wearing the beige quilted puffer jacket (38.5-43.0 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q118",
+   "dropped": "the timing is too close to call",
+   "result": "agree",
+   "reply": {
+    "id": "q118",
+    "answer": "yes",
+    "moments": [
+     [
+      "chirla-025-cam3-03",
+      3.5,
+      5.5
+     ]
+    ],
+    "sure": false,
+    "saw": "In chirla-025-cam3-03 (and from the opposite angle in cam2-03), the person in the green patterned sweater drapes the grey fur-hooded parka over the back of the black swivel chair between 3.5 and 4.5s. Right at 4.5s, as her hands are still finishing on the parka, the bearded person extends the beige quilted puffer jacket toward her, and she reaches from the chair to take it at 4.75–5.0s.",
+    "problem": "Borderline timing: she finishes placing the parka with both hands at ~4.5s and takes the beige jacket with both hands immediately after at 4.75–5.0s, so she does not hold both at once, though his offer overlaps with the end of her hanging the parka."
+   }
+  },
+  {
+   "packet": "q119",
+   "question": "chirla-own-025-03",
+   "result": "agree",
+   "reply": {
+    "id": "q119",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-025-cam4-01",
+      28.0,
+      32.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam4-01, the grey corridor door in the two-desk office is closed until around 28–30s, when it is opened wide by the person in the blue-and-white striped sweater. It remains wide open through the rest of cam4-01, all of cam4-02, and all of cam4-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q120",
+   "question": "chirla-seq-own-025-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q120",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-025-cam3-03",
+      3.5,
+      5.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam3-03 (and cam2-03), the bearded person in the dark crewneck sweater and white trainers takes off the beige quilted puffer jacket and hands it back to the person in the green patterned sweater and blue jeans.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q121",
+   "question": "chirla-own-025-12",
+   "result": "agree",
+   "reply": {
+    "id": "q121",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-025-cam3-02",
+      98.5,
+      100.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-025-cam3-02 from 98.5 to 100.0s, the bearded person with curly brown hair and glasses walks up to the blue swivel chair next to the open doorway on the left and drapes the black jacket with white fleece lining over its backrest.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q122",
+   "question": "chirla-own-026-01",
+   "result": "agree",
+   "reply": {
+    "id": "q122",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-026-cam2-02",
+      42.0,
+      48.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person with short brown bobbed hair, grey sweater and cream wide-leg trousers takes the light blue-grey fur-hooded parka off, holds it, and drapes it back over the blue desk chair in cam2-02/cam3-02 around 42–48 s. It stays on that chair until the recording ends (and she briefly reaches into/touches it around 138–139 s in cam3-02/cam2-02).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q123",
+   "question": "chirla-own-026-10",
+   "result": "agree",
+   "reply": {
+    "id": "q123",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam5-01",
+      58.0,
+      59.5
+     ]
+    ],
+    "sure": true,
+    "saw": "After putting on the white VR headset in cam4-01 (~43–47 s), the person in the black long-sleeve top with the triangular graphic walks into the hallway and lifts the headset completely off his eyes and head in cam5-01 at 58.0–59.5 s before putting it back on.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q124",
+   "question": "chirla-own-026-09",
+   "result": "agree",
+   "reply": {
+    "id": "q124",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam4-01",
+      27.5,
+      30.0
+     ],
+     [
+      "chirla-026-cam7-01",
+      69.5,
+      72.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Two closed interior room doors are opened inward and left propped open for the rest of the recording: the door in cam4-01 opened at 27.5–30.0 s by the person in the grey sweater and cream trousers, and the door in cam7-01 opened at 69.5–72.5 s by the person in the blue-and-grey horizontally striped sweater. Both remain open through the end of cam4-02 and cam7-02.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q125",
+   "dropped": "it was only lifted off once",
+   "result": "differ",
+   "reply": {
+    "id": "q125",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam2-01",
+      33.0,
+      35.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the grey sweater and cream wide-leg trousers lifts the light blue-grey fur-hooded parka off the blue desk chair in cam2-01/cam3-01 at 33.0–35.0 s. She later drapes it back over that same chair in cam2-02/cam3-02 (~46–48 s), and it remains on the chair until the end of the recording without being lifted off again.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q126",
+   "question": "chirla-own-026-07",
+   "result": "agree",
+   "reply": {
+    "id": "q126",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "chirla-026-cam7-01",
+      74.0,
+      91.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam7-01, the person in the blue-and-grey horizontally striped sweater goes behind the wrapped stack of boxes at 01:14 and bends completely out of view below the stack from 01:16 to 01:21, then stands back up behind the boxes until 01:31. The wrapped stack completely obscures whether they plugged anything into a socket.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q127",
+   "question": "chirla-seq-own-026-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q127",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam4-01",
+      43.0,
+      45.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam4-01, the person in the black long-sleeve top picks up the white VR headset from the desk at 00:39, lifts it onto their head and adjusts it between 00:43 and 00:45.5, then turns to leave wearing it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q128",
+   "question": "chirla-seq-own-026-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q128",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam7-02",
+      4.5,
+      15.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam7-02, near the doorway, the person with short brown bobbed hair removes the cream, brown and orange striped shawl at 00:04.5-00:05.5 while the person with long dark hair removes the light blue-grey fur-hooded parka at 00:06.5-00:08.5; by 00:10-00:15 they have swapped and are wearing each other's item.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q129",
+   "question": "chirla-own-026-03",
+   "result": "differ",
+   "reply": {
+    "id": "q129",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-026-cam7-01",
+      91.5,
+      94.5
+     ],
+     [
+      "chirla-026-cam4-01",
+      93.0,
+      99.0
+     ]
+    ],
+    "sure": false,
+    "saw": "After the VR headset is put on (cam4-01 00:43-00:45.5), A, B, and C all happen after 115s (in the -02 clips). D (striped sweater person walking out of the room in cam7-01 holding the small black-and-silver object) happens at 01:31.5-01:34.5, just before E (long-haired person putting on the fur-hooded parka outside the VR room doorway in cam4-01) at 01:33-01:39. However, the striped sweater person does not raise the object right near their face until leaving the hallway in cam6-01 around 01:42 (102s).",
+    "problem": "D and E are nearly simultaneous and ambiguous: the person in D exits the room holding the object at chest height at 91.5-94.5s (before E puts on the parka at 93-99s), but only holds it right near their face around 102s in cam6-01 (after E)."
+   }
+  },
+  {
+   "packet": "q130",
+   "question": "chirla-own-026-08",
+   "result": "agree",
+   "reply": {
+    "id": "q130",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam5-02",
+      12,
+      16
+     ]
+    ],
+    "sure": true,
+    "saw": "In the long windowed corridor (cam5), the person in the blue-and-grey horizontally striped sweater enters and puts both arms into a dark navy quilted jacket while walking forward between 12 and 16 seconds of chirla-026-cam5-02.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q131",
+   "question": "chirla-seq-own-026-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q131",
+    "answer": "D",
+    "moments": [
+     [
+      "chirla-026-cam6-02",
+      15,
+      18
+     ]
+    ],
+    "sure": true,
+    "saw": "Right after the swap (around 121-129s on the set clock), at 15-18s of chirla-026-cam6-02 the long-haired person wearing the striped shawl exits the room on the right and walks briskly back toward the camera along the corridor wing with four tall windows on the left, followed by the bobbed-haired person in the fur-hooded parka.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q132",
+   "question": "chirla-own-026-04",
+   "result": "agree",
+   "reply": {
+    "id": "q132",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "chirla-026-cam6-02",
+      138,
+      141.2
+     ]
+    ],
+    "sure": false,
+    "saw": "At 138-141.2s of chirla-026-cam6-02, the person in the blue-and-grey horizontally striped sweater walks out of the room holding a very small elongated black-and-silver object near their chin/collar and rotating it in their right hand. Even at high resolution, it is too small and ambiguous (with no clarifying action like inhaling, writing, or speaking into it) to tell whether it is a vape, pen, key fob, microphone/recorder, or lip balm.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q133",
+   "question": "chirla-seq-own-026-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q133",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam5-01",
+      55,
+      60
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam5-01, the person in the black long-sleeve top with a triangular graphic raises both hands to the white VR headset at 55s, lifts it off their head at 56-57s, holds it out in front of them to look at it at 58-59s, and puts it back on at 60s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q134",
+   "question": "chirla-own-026-12",
+   "result": "agree",
+   "reply": {
+    "id": "q134",
+    "answer": 2,
+    "moments": [
+     [
+      "chirla-026-cam7-01",
+      74.0,
+      91.5
+     ],
+     [
+      "chirla-026-cam7-02",
+      132.5,
+      136.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the blue-and-grey horizontally striped sweater enters behind the wrapped stack of boxes near the microwave twice: first from 74s to 91.5s in cam7-01 (crouching completely out of view for several seconds before standing up and exiting), and a second time from 132.5s to 136.5s in cam7-02 (stepping behind the box stack briefly, then turning and walking back out).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q135",
+   "dropped": "it was one person seen by two cameras",
+   "result": "differ",
+   "reply": {
+    "id": "q135",
+    "answer": "no",
+    "moments": [
+     [
+      "chirla-026-cam1-01",
+      28.0,
+      34.5
+     ],
+     [
+      "chirla-026-cam3-01",
+      30.0,
+      33.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Around 28s in cam1-01, the bearded person with glasses, curly brown hair, grey sweater and blue jeans stands up beside the large wooden box and walks straight through the connecting doorway (30-34.5s) directly into the whiteboard office shown in cam3-01 (30-33.5s) and cam2-01 (31-34s). In cam1-01 at 32-34.5s you can see the doorway into that same whiteboard office with the bobbed-haired person walking past; it is the same person, not someone else wearing very similar clothes.",
+    "problem": "The question implies there is a second person wearing very similar clothes walking through a different office at the same moment, when it is actually the same person walking through the connecting doorway from the wooden-box room into the whiteboard office (with a ~1-2s offset between camera clocks)."
+   }
+  },
+  {
+   "packet": "q136",
+   "question": "chirla-seq-own-026-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q136",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-026-cam3-02",
+      112.0,
+      143.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam3-02 (and cam2-02), from 112s to 117s, the bobbed-haired person takes off the cream, brown and orange striped shawl and drapes it over the head and shoulders of the person in the dark zip-up hoodie standing at the whiteboard, who keeps it over their head through the end of the recording at 142-143s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q137",
+   "question": "chirla-seq-own-026-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q137",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-026-cam7-02",
+      4.0,
+      14.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In cam7-02 from 4s to 14s, the person with short brown bobbed hair in cream trousers and the person with long dark hair in black trousers swap the light blue-grey fur-hooded parka and the cream, brown and orange striped shawl directly in front of the person wearing the white VR headset.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q138",
+   "question": "chirla-own-026-02",
+   "result": "agree",
+   "reply": {
+    "id": "q138",
+    "answer": "C",
+    "moments": [
+     [
+      "chirla-026-cam7-02",
+      4.0,
+      15.0
+     ]
+    ],
+    "sure": true,
+    "saw": "From 4 to 15 seconds in chirla-026-cam7-02, the two women swap the fur-trimmed parka and the striped shawl near the doorway while the person in the black long-sleeve top with a triangular graphic and white VR headset stands in the room watching them; nobody else is in the room during the swap.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q139",
+   "question": "chirla-own-026-06",
+   "result": "agree",
+   "reply": {
+    "id": "q139",
+    "answer": "no",
+    "moments": [],
+    "sure": true,
+    "saw": "In both cam2 (cam2-01, cam2-02) and cam3 (cam3-01, cam3-02), the two men talking beside the whiteboard (one in a dark blue hoodie with beige trousers, one in a red-and-black plaid shirt with jeans) remain in that office throughout the entire recording and never leave.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q140",
+   "question": "chirla-own-026-13",
+   "result": "agree",
+   "reply": {
+    "id": "q140",
+    "answer": "PERSPECTIVE",
+    "moments": [
+     [
+      "chirla-026-cam1-02",
+      9.0,
+      11.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The word printed vertically bottom-to-top in bold black capital letters down the back of the white pullover hoodie reads PERSPECTIVE (visible in cam1-02 at 9-11 s and 82-84 s, and clearly legible at high resolution in cam7-02 at 26-29 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q141",
+   "question": "chirla-seq-own-026-1-4",
+   "result": "agree",
+   "reply": {
+    "id": "q141",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-026-cam4-02",
+      65.5,
+      75.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam4-02, the person in the black long-sleeve top with the triangular graphic lifts the white VR headset off their head from 65.5 to 68.5 s, walks to the right desk, and sets it back down beside the monitor between 72 and 75 s.",
+    "problem": ""
+   }
+  }
+ ],
+ "date": "2026-12-29"
+}

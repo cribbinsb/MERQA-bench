@@ -16,7 +16,7 @@ For choice, "options" has the right answer first; it's shuffled here.
 
 data/written/<source>-asked.json has more questions, made from our own earlier test sets, for a source that already has some.
 
-data/written/<source>-more.json has still more, with "sets" of its own. For a source built by a program, it can be the only file.
+data/written/<source>-more.json has still more, with "sets" of its own. A source built by a program needs no first file.
 
 data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
 
@@ -65,7 +65,7 @@ def parts(source, s):
 
 def read(out, source):
     """A source's hand-written file, with the questions from its second file at the end, and then its sequences."""
-    d = read_json(Path(out, f"written/{source}.json"))
+    d = read_json(f) if (f := Path(out, f"written/{source}.json")).exists() else {"questions": []}
     if (more := Path(out, f"written/{source}-asked.json")).exists():
         d["questions"] = d["questions"] + read_json(more)["questions"]
     if (more := more.with_name(f"{source}-more.json")).exists():

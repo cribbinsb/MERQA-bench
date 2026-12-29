@@ -6,6 +6,8 @@ recording, and only for clothes that nobody else there could be confused with an
 
 The cameras' clocks agree to about a second, so nothing here turns on less than two.
 
+The questions about what people do are in data/written/chirla-more.json and chirla-sequences.json.
+
     python -m merqa.build.chirla --root chirla --out data
 """
 import argparse
@@ -18,6 +20,7 @@ from pathlib import Path
 
 from ..data import read_json
 from ..picture import hide
+from . import written
 from .common import LETTERS, Out, existing, probe, rng_for
 
 FPS, CAMS = 30, range(1, 8)
@@ -339,6 +342,7 @@ def main():
             q["options"] = dict(zip("ABCD", [f"Camera {z}" for z in cams] + ["None of them"]))
         ask("picture", "picture-" + hashlib.sha1(f"{s} {i} {c} {kind} {cams} {lo}".encode()).hexdigest()[:10], "picture", 99, q, {"events": views, "picture_from": source, **ans})
         made["picture, never appears"] += not good
+    written.add(out, written.read(a.out, "chirla"))
     print(dict(made))
     out.save()
 

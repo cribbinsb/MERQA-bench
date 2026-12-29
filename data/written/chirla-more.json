@@ -1,0 +1,4207 @@
+{
+ "sets": {},
+ "questions": [
+  {
+   "id": "own-000-01",
+   "type": "choice",
+   "q": "A large white three-panel board with a brown wooden frame leans against the wall in the corridor with tall windows on the right. What is revealed behind it when two people lift it away?",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      93,
+      96
+     ]
+    ]
+   ],
+   "options": [
+    "A red fire extinguisher mounted on the wall",
+    "A yellow wet-floor sign",
+    "A wooden noticeboard with leaflets",
+    "A light switch and power socket",
+    "A folded blue camping chair"
+   ],
+   "needs": [
+    "motion",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ],
+    [
+     "chirla-000-cam2"
+    ],
+    [
+     "chirla-000-cam3"
+    ],
+    [
+     "chirla-000-cam4"
+    ],
+    [
+     "chirla-000-cam5"
+    ],
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-02",
+   "type": "choice",
+   "q": "After the three-panel board is leaned back against the corridor wall, who is the first person to take the red fire extinguisher off its wall mount behind the board?",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      121,
+      127
+     ]
+    ]
+   ],
+   "options": [
+    "The person with receding hair and olive-grey shorts",
+    "The person in glasses and a navy polo shirt",
+    "The person in the pale T-shirt with a large print on the back",
+    "The person in the plain white T-shirt and long black trousers",
+    "The person in shorts and a dark T-shirt with a white circle on the front"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ],
+    [
+     "chirla-000-cam2"
+    ],
+    [
+     "chirla-000-cam3"
+    ],
+    [
+     "chirla-000-cam4"
+    ],
+    [
+     "chirla-000-cam5"
+    ],
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-03",
+   "type": "find_all",
+   "q": "Find every time a red fire extinguisher is handed directly from one person to another in the corridor with the leaning three-panel board, or in the office doorway beside it.",
+   "rule": "Give each separate time once.",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      170,
+      172.5
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam5",
+      234.5,
+      238
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-04",
+   "type": "yes_no",
+   "q": "Is the person who hangs a red fire extinguisher back on the wall mount behind the leaning three-panel board the same person who originally took it off that mount?",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      121,
+      127
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam5",
+      252,
+      262
+     ]
+    ]
+   ],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ],
+    [
+     "chirla-000-cam2"
+    ],
+    [
+     "chirla-000-cam3"
+    ],
+    [
+     "chirla-000-cam4"
+    ],
+    [
+     "chirla-000-cam5"
+    ],
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-05",
+   "type": "count",
+   "q": "In the corridor with five tall windows, how many times does someone walk all the way up to the far glass doors, stop, and turn back without opening them?",
+   "rule": "Do not count pushing or turning the wheeled cleaning trolley in front of the doors.",
+   "views": [
+    [
+     [
+      "chirla-000-cam6",
+      58,
+      62
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam6",
+      90,
+      94
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam6",
+      192.5,
+      195.5
+     ]
+    ]
+   ],
+   "value": 3,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-06",
+   "type": "yes_no",
+   "q": "Does anyone ever open the far glass doors at the end of the corridor with five tall windows?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-07",
+   "type": "choice",
+   "q": "In the corridor with five tall windows, where is the wheeled cleaning trolley first brought out from, and where is it taken back to later in the recording?",
+   "views": [
+    [
+     [
+      "chirla-000-cam6",
+      143,
+      151
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam6",
+      264,
+      269
+     ]
+    ]
+   ],
+   "options": [
+    "Out of the far-right doorway near the far glass doors, and later back into the same doorway",
+    "From the nearer right-hand doorway into the storage room, and later left beside the tall windows",
+    "From the far end past the far glass doors, and later pushed back outside through them",
+    "From the near end of the corridor, and later left parked in front of the far glass doors"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-08",
+   "type": "yes_no",
+   "q": "In the corridor with five tall windows, is the wheeled cleaning trolley pushed out of the far-right doorway and later pushed back into it by the same person?",
+   "views": [
+    [
+     [
+      "chirla-000-cam6",
+      143,
+      154
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam6",
+      248,
+      269
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-09",
+   "type": "choice",
+   "q": "Two people enter the storage room with the tall wrapped stack of boxes, each carrying a red fire extinguisher. Who goes behind the stack of boxes first?",
+   "views": [
+    [
+     [
+      "chirla-000-cam7",
+      207,
+      223
+     ],
+     [
+      "chirla-000-cam6",
+      201,
+      207
+     ]
+    ]
+   ],
+   "options": [
+    "The person in the pale T-shirt with a large print on the back",
+    "The person in the plain white T-shirt and long black trousers",
+    "The person in glasses and a navy polo shirt",
+    "The person with receding hair and olive-grey shorts",
+    "The person in shorts and a dark T-shirt with a white circle on the front"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-10",
+   "type": "find_first",
+   "q": "Find the first time someone goes behind the tall wrapped stack of boxes in the storage room.",
+   "rule": "Only the first time counts.",
+   "views": [
+    [
+     [
+      "chirla-000-cam7",
+      16,
+      20
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam7",
+      23,
+      27
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam7",
+      122,
+      125
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam7",
+      213,
+      219
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-11",
+   "type": "find_last",
+   "q": "Find the last time someone closes the door to the storage room with the tall wrapped stack of boxes.",
+   "rule": "Count only times the door is actually shut.",
+   "views": [
+    [
+     [
+      "chirla-000-cam7",
+      117,
+      120
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam7",
+      229,
+      233
+     ],
+     [
+      "chirla-000-cam6",
+      231,
+      233
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-12",
+   "type": "choice",
+   "q": "After pulling a blue chair over to the side desk near the white humanoid robot and sitting down, what does the person with receding hair and olive-grey shorts do before leaving the room?",
+   "views": [
+    [
+     [
+      "chirla-000-cam4",
+      59,
+      72
+     ]
+    ]
+   ],
+   "options": [
+    "Uses the desk phone handset and hangs it back up",
+    "Writes notes on the wall-mounted whiteboard",
+    "Packs a laptop into a black rucksack",
+    "Turns the white humanoid robot toward the doorway",
+    "Places a red fire extinguisher on top of the desk"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-13",
+   "type": "choice",
+   "q": "What is different about the furniture in the room with the white humanoid robot between the start and the end of the recording?",
+   "views": [
+    [
+     [
+      "chirla-000-cam4",
+      52,
+      56
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam4",
+      290,
+      297
+     ]
+    ]
+   ],
+   "options": [
+    "A blue swivel chair has been moved from near the doorway to the side desk",
+    "The white humanoid robot has been moved closer to the doorway",
+    "A red fire extinguisher has been placed on top of the main desk",
+    "The desk phone has been moved onto the cabinet",
+    "A tall wrapped stack of boxes has been brought inside"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-14",
+   "type": "choice",
+   "q": "Compare how the leaning three-panel brown-framed board sits against the corridor wall before it is moved and near the end of the recording. What has changed?",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      75,
+      80
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam5",
+      275,
+      285
+     ]
+    ]
+   ],
+   "options": [
+    "The red fire extinguisher is visible beside the board instead of completely hidden behind it",
+    "The board has been moved to the opposite wall under the tall windows",
+    "The board has been laid flat on the corridor floor",
+    "The board has been taken out of the corridor completely",
+    "A second board has been leaned in front of it"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-15",
+   "type": "read_text",
+   "q": "Read the large text printed on the back of the white or light-grey T-shirt worn by the person who carries the red fire extinguisher into the narrow room with the black-and-white markers.",
+   "rule": "Give the exact letters only.",
+   "views": [
+    [
+     [
+      "chirla-000-cam1",
+      152,
+      155
+     ]
+    ]
+   ],
+   "value": "ONE PIECE",
+   "needs": [
+    "text",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-16",
+   "type": "read_text",
+   "q": "In the doorway between the corridor and the office, the person in the pale T-shirt with a large print on the back hands a red fire extinguisher to somebody. What do the large words and number on the front of that person's dark T-shirt say?",
+   "rule": "Leave out the very small text.",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      181,
+      185
+     ]
+    ]
+   ],
+   "value": "HOMETURF 97 VICTORY",
+   "needs": [
+    "text",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-17",
+   "type": "yes_no",
+   "q": "When the person in the pale T-shirt with a large print on the back carries the red fire extinguisher into the narrow room with the black-and-white markers, do they leave it there?",
+   "views": [
+    [
+     [
+      "chirla-000-cam1",
+      148,
+      155
+     ],
+     [
+      "chirla-000-cam3",
+      147,
+      156
+     ]
+    ]
+   ],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ],
+    [
+     "chirla-000-cam3"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-000-18",
+   "type": "choice",
+   "q": "What is inside the closed brown cardboard box sitting on top of the tall wooden cabinet?",
+   "views": [
+    [
+     [
+      "chirla-000-cam1",
+      0,
+      10
+     ]
+    ]
+   ],
+   "options": [
+    "Spare computer cables",
+    "A small 3D printer",
+    "Printed lab manuals",
+    "Cleaning supplies",
+    "Bottled water"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam1"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-19",
+   "type": "count",
+   "q": "In the corridor with five tall windows, how many times do two people travel together through the corridor while each is carrying a red fire extinguisher?",
+   "rule": "Count one pass toward the far-right doorway and one pass back as separate times.",
+   "views": [
+    [
+     [
+      "chirla-000-cam6",
+      201,
+      207
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam6",
+      221,
+      229
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-20",
+   "type": "yes_no",
+   "q": "Is the wheeled cleaning trolley pushed into the corridor with the leaning three-panel board before the board is carried back out and leaned against the wall?",
+   "views": [
+    [
+     [
+      "chirla-000-cam5",
+      115,
+      121
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam5",
+      160,
+      165
+     ]
+    ]
+   ],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-000-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-000-21",
+   "type": "find_one",
+   "q": "Find the moment when a red fire extinguisher is carried into the room with the white humanoid robot.",
+   "views": [
+    [
+     [
+      "chirla-000-cam4",
+      132,
+      143
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-000-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-004-01",
+   "type": "find_all",
+   "q": "Find every time the orange plush toy is held right up in front of a camera lens.",
+   "rule": "Include every camera whose view is approached and filled by the orange plush toy being held directly in front of the lens.",
+   "views": [
+    [
+     [
+      "chirla-004-cam1",
+      218.5,
+      221.5
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam4",
+      236.5,
+      239.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-02",
+   "type": "choice",
+   "q": "Near the end of the recording, the person with short teal hair wearing a light blue denim jacket walks down the long corridor with windows beside the person carrying an open white umbrella. What are they carrying?",
+   "views": [
+    [
+     [
+      "chirla-004-cam5",
+      269.5,
+      272.0
+     ]
+    ]
+   ],
+   "options": [
+    "The orange plush toy",
+    "Two orange dumbbells",
+    "A black baseball cap",
+    "A white baseball cap",
+    "A folded sheet of white paper"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-03",
+   "type": "choice",
+   "q": "Which of these events happens first in the recording?",
+   "views": [
+    [
+     [
+      "chirla-004-cam7",
+      42.5,
+      44.5
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam4",
+      52.5,
+      55.0
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam1",
+      218.5,
+      221.5
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam5",
+      234.5,
+      237.0
+     ]
+    ]
+   ],
+   "options": [
+    "The glass door in the room with the tall white fridge is opened",
+    "The glass door to the sunlit corridor in the office with the frosted glass wall is opened",
+    "The orange plush toy is held up to the camera in the narrow office aisle",
+    "A white baseball cap is placed onto someone's head in the long corridor with windows"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-04",
+   "type": "find_first",
+   "q": "Find the first time a closed glass door leading into a room is opened during the recording.",
+   "rule": "Count only doors that start closed and are swung open; do not count doors that are already propped open at the start.",
+   "views": [
+    [
+     [
+      "chirla-004-cam7",
+      42.5,
+      44.5
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam4",
+      52.5,
+      55.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-05",
+   "type": "find_last",
+   "q": "Find the last time someone is seen carrying an open white umbrella.",
+   "rule": "Only the last time counts.",
+   "views": [
+    [
+     [
+      "chirla-004-cam5",
+      269.5,
+      272.0
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam2",
+      275.5,
+      278.0
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam4",
+      282.5,
+      285.4
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-06",
+   "type": "choice",
+   "q": "Where is the light blue denim jacket before the person with short teal hair puts it on?",
+   "views": [
+    [
+     [
+      "chirla-004-cam3",
+      238.0,
+      245.0
+     ]
+    ]
+   ],
+   "options": [
+    "Hanging on the back of a rolling black chair at the right desk",
+    "Folded on top of the tall grey storage cabinet",
+    "Resting on the wooden shelf beside the black PC tower",
+    "Lying across the white table near the front of the office"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-07",
+   "type": "count",
+   "q": "Between 190 and 240 seconds, how many separate times does the seated person in the dark grey graphic T-shirt and light grey trousers raise the clear plastic water bottle to their mouth to drink in the room with the white humanoid robot?",
+   "rule": "Count each time the bottle is lifted to the mouth and then lowered back down to the desk or lap.",
+   "views": [
+    [
+     [
+      "chirla-004-cam2",
+      205.0,
+      211.0
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam2",
+      224.0,
+      226.0
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-004-cam2",
+     190,
+     240
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-004-08",
+   "type": "choice",
+   "q": "After receiving the white baseball cap in the long corridor with windows, how is the person in the slate-blue T-shirt and black trousers next seen with it in the corridor leading to the double glass exit door?",
+   "views": [
+    [
+     [
+      "chirla-004-cam6",
+      253.0,
+      261.0
+     ]
+    ]
+   ],
+   "options": [
+    "Carrying it in their left hand, then stepping back out wearing it",
+    "Wearing it backwards the whole time without taking it off",
+    "Carrying it tucked under their right arm past the exit door",
+    "Handing it straight to the person in the light green polo shirt"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-09",
+   "type": "find_one",
+   "q": "Find the moment someone picks up a black baseball cap from on top of the black PC tower in the narrow office aisle and puts it on.",
+   "views": [
+    [
+     [
+      "chirla-004-cam1",
+      41.5,
+      44.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-10",
+   "type": "find_one",
+   "q": "Find the moment the person with short teal hair takes off their black baseball cap and waves it high in the air in the narrow office aisle.",
+   "views": [
+    [
+     [
+      "chirla-004-cam1",
+      159.0,
+      162.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-11",
+   "type": "find_one",
+   "q": "Find the moment someone waves their bare hand directly at the camera in the narrow office aisle with the black foil balloon on the wall.",
+   "rule": "Do not count waving a cap or gesturing toward the doorway.",
+   "views": [
+    [
+     [
+      "chirla-004-cam1",
+      233.0,
+      235.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-12",
+   "type": "choice",
+   "q": "At the start of the recording, several people are in the room with the white humanoid robot. Who walks out through the propped-open door first?",
+   "views": [
+    [
+     [
+      "chirla-004-cam2",
+      17.0,
+      19.5
+     ]
+    ]
+   ],
+   "options": [
+    "The person with short teal hair in the light graphic T-shirt",
+    "The person with short brown hair in the beige T-shirt",
+    "The person with curly dark hair in the dark grey graphic T-shirt",
+    "The person with long dark hair in the white graphic T-shirt",
+    "The person with short dark hair and a beard in the slate-blue T-shirt"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam2"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-004-13",
+   "type": "choice",
+   "q": "What changes on the white front table in the office with the frosted glass wall between the start and the end of the recording?",
+   "views": [
+    [
+     [
+      "chirla-004-cam4",
+      167.0,
+      175.0
+     ]
+    ]
+   ],
+   "options": [
+    "The orange-and-white papers and clear plastic wrapper are moved off it",
+    "A black laptop and desk phone are placed on it",
+    "A white baseball cap is left sitting on it",
+    "Two cardboard boxes are stacked on top of it"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-004-14",
+   "type": "yes_no",
+   "q": "After putting on the light blue denim jacket, does the person with short teal hair walk past the open glass door of the office with the frosted glass wall while wearing it?",
+   "views": [
+    [
+     [
+      "chirla-004-cam4",
+      255.0,
+      257.5
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ],
+    [
+     "chirla-004-cam2"
+    ],
+    [
+     "chirla-004-cam3"
+    ],
+    [
+     "chirla-004-cam4"
+    ],
+    [
+     "chirla-004-cam5"
+    ],
+    [
+     "chirla-004-cam6"
+    ],
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-004-15",
+   "type": "count",
+   "q": "How many different people wear a white baseball cap in the long corridor with windows during the recording?",
+   "rule": "Count each distinct person once, even if they wear or adjust the cap for several seconds.",
+   "views": [
+    [
+     [
+      "chirla-004-cam5",
+      235.0,
+      240.5
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam5",
+      274.0,
+      281.5
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-004-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-020-01",
+   "type": "read_text",
+   "q": "In the robotics lab near the start of the recording, a bearded person in a white short-sleeved T-shirt and dark shorts walks in from the corridor carrying a small dark object. What words are printed on the front of their T-shirt?",
+   "rule": "Give the words in capital letters as printed on the chest.",
+   "views": [
+    [
+     [
+      "chirla-020-cam7",
+      22.0,
+      24.0
+     ]
+    ]
+   ],
+   "value": "LOS ANGELES",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-02",
+   "type": "find_all",
+   "q": "Find every time someone waves directly at a camera.",
+   "rule": "Include brief single-hand waves aimed at the lens.",
+   "views": [
+    [
+     [
+      "chirla-020-cam4",
+      334.0,
+      335.5
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam6",
+      449.5,
+      450.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-03",
+   "type": "find_one",
+   "q": "Find the moment someone jumps up to touch the top of a doorframe before walking into a side room.",
+   "views": [
+    [
+     [
+      "chirla-020-cam3",
+      288.5,
+      289.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-04",
+   "type": "find_one",
+   "q": "Find the moment someone touches the frame of the whiteboard leaning against the right-hand corridor wall as they walk past.",
+   "views": [
+    [
+     [
+      "chirla-020-cam5",
+      238,
+      239.5
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam5",
+      295.0,
+      296.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-05",
+   "type": "find_one",
+   "q": "Find the moment the person in the navy blue and white patterned sleeveless jumpsuit raises both hands behind their head to gather or tie up their long dark hair inside the office with the bookcase.",
+   "views": [
+    [
+     [
+      "chirla-020-cam1",
+      87.5,
+      89.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-06",
+   "type": "choice",
+   "q": "In the windowed hallway, the person in the plain light grey T-shirt and blue denim shorts reaches out to touch the closest visible window on the left wall. Who points toward that window at the same moment?",
+   "views": [
+    [
+     [
+      "chirla-020-cam6",
+      233.5,
+      235.0
+     ]
+    ]
+   ],
+   "options": [
+    "The person with a long dark ponytail in a light grey graphic T-shirt and grey shorts",
+    "The person with a short reddish-brown bob in a white tank top and black shorts",
+    "The person in a navy blue and white patterned sleeveless jumpsuit",
+    "The person with receding hair in a plain white T-shirt and pale blue shorts"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-07",
+   "type": "choice",
+   "q": "Near the far end of the windowed hallway in front of the glass double exit door, who shows a phone held in both hands to the person in the plain black T-shirt and blue denim shorts?",
+   "views": [
+    [
+     [
+      "chirla-020-cam6",
+      351.0,
+      360.0
+     ]
+    ]
+   ],
+   "options": [
+    "The person in the maroon T-shirt, black shorts and dark slides",
+    "The person in the navy blue and white patterned sleeveless jumpsuit",
+    "The person in the white polo shirt and beige shorts",
+    "The person in the plain white T-shirt and black slim-fit trousers"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-08",
+   "type": "choice",
+   "q": "When the person with a short reddish-brown bob in a white tank top and black shorts walks back out of the robotics lab doorway along the windowed hallway, who walks past them heading into the robotics lab?",
+   "views": [
+    [
+     [
+      "chirla-020-cam6",
+      88.0,
+      93.0
+     ]
+    ]
+   ],
+   "options": [
+    "The bearded person with glasses in the white T-shirt with a black geometric print",
+    "The bearded person in the white T-shirt with faded red chest text",
+    "The person in the white polo shirt and beige shorts",
+    "The person in the maroon T-shirt and dark slides"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-020-09",
+   "type": "count",
+   "q": "How many separate stretches of time is someone seen wearing the black AR/VR headset at the foreground left desk of the small office?",
+   "rule": "Count each continuous period the headset is worn on someone's head at that desk as one stretch.",
+   "views": [
+    [
+     [
+      "chirla-020-cam4",
+      0.0,
+      122.5
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam4",
+      448.5,
+      463.3
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-020-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-020-10",
+   "type": "yes_no",
+   "q": "Does anybody write on a whiteboard anywhere in the footage?",
+   "rule": "Touching a whiteboard frame without writing does not count as writing.",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-020-cam1"
+    ],
+    [
+     "chirla-020-cam2"
+    ],
+    [
+     "chirla-020-cam3"
+    ],
+    [
+     "chirla-020-cam4"
+    ],
+    [
+     "chirla-020-cam5"
+    ],
+    [
+     "chirla-020-cam6"
+    ],
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-01",
+   "type": "read_text",
+   "q": "What text is printed on the black star-shaped foil balloon hanging in front of the wooden cabinet?",
+   "rule": "Give the words in capitals.",
+   "views": [
+    [
+     [
+      "chirla-024-cam1",
+      0.0,
+      5.0
+     ]
+    ]
+   ],
+   "value": "HAPPY BIRTHDAY TO YOU",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-02",
+   "type": "find_last",
+   "q": "In the first minute of the recording, find the last time someone leaves the storage room with the parked bicycle and microwave.",
+   "rule": "Count from when the person steps through the doorway until they are outside the room.",
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      11.5,
+      13.0
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam7",
+      12.0,
+      14.0
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam7",
+      20.0,
+      21.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-024-cam1",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam2",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam3",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam4",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam5",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam6",
+     0,
+     60
+    ],
+    [
+     "chirla-024-cam7",
+     0,
+     60
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-04",
+   "type": "find_one",
+   "q": "After the storage room with the parked bicycle has been dark for over five minutes, find the moment when its lights are switched back on.",
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      381.5,
+      383.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-05",
+   "type": "choice",
+   "q": "Around eight minutes into the recording, someone stands at the doorway of the storage room and switches the lights off and on several times in quick succession. Who does it?",
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      484.5,
+      493.5
+     ]
+    ]
+   ],
+   "options": [
+    "The woman with glasses, a black top with a small white print and wide pale blue jeans",
+    "The woman with a fringe and blue tie-dye wide-leg trousers",
+    "The man in the olive-green sweater and black trousers",
+    "The man in the black long-sleeve sweater and light blue slim jeans"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-06",
+   "type": "find_one",
+   "q": "Near the end of the recording, find the moment when the lights in the storage room with the parked bicycle are switched off for the final time.",
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      550.0,
+      552.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-07",
+   "type": "choice",
+   "q": "Near the end of the recording, a dark glass bottle is handed from one person to another in the storage room. Where does the person who receives it go straight afterwards?",
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      541.5,
+      546.0
+     ],
+     [
+      "chirla-024-cam6",
+      545.4,
+      547.8
+     ]
+    ]
+   ],
+   "options": [
+    "Out of the room and down the windowed corridor carrying it in their right hand",
+    "To the fridge on the right side of the storage room to put it inside",
+    "To the computer desk at the far side of the storage room to set it down",
+    "Back through the doorway into the storage room with the lights switched off"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-08",
+   "type": "find_one",
+   "q": "Find the moment when the man with curly brown hair, beard and glasses carries a long flat brown cardboard sheet out through the back door of the computer room.",
+   "views": [
+    [
+     [
+      "chirla-024-cam2",
+      341.5,
+      344.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-10",
+   "type": "choice",
+   "q": "Near the end of the recording, the man in the olive-green sweater takes off his bright orange neck gaiter. What does he briefly wear over his lower face a short time later?",
+   "views": [
+    [
+     [
+      "chirla-024-cam4",
+      526.5,
+      529.0
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam4",
+      554.8,
+      558.8
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam5",
+      560.0,
+      563.5
+     ]
+    ]
+   ],
+   "options": [
+    "A light-blue disposable face mask",
+    "A black cloth face mask",
+    "A white paper napkin",
+    "The bright orange neck gaiter pulled back up"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-024-11",
+   "type": "choice",
+   "q": "Just after five minutes into the recording, the man in the brown plaid flannel shirt leaves the meeting room carrying a dark jacket. Which way does he walk once he steps into the long straight corridor?",
+   "views": [
+    [
+     [
+      "chirla-024-cam3",
+      320.0,
+      323.0
+     ],
+     [
+      "chirla-024-cam5",
+      323.0,
+      331.0
+     ],
+     [
+      "chirla-024-cam4",
+      324.0,
+      325.5
+     ]
+    ]
+   ],
+   "options": [
+    "Away from the near doorway towards the far end of the corridor",
+    "Towards the windowed corridor leading to the storage room",
+    "Back into the computer room through the doorway he just used",
+    "He stands by the near doorway and waits for someone else"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-01",
+   "type": "find_first",
+   "q": "When is the closed grey corridor door in the two-desk office first pulled open?",
+   "rule": "Give the stretch from when the person starts pulling the door inward until it stands open.",
+   "views": [
+    [
+     [
+      "chirla-025-cam4",
+      29.5,
+      32.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-02",
+   "type": "choice",
+   "q": "After the closed grey corridor door in the two-desk office is pulled open, who follows straight out behind the person who opened it?",
+   "views": [
+    [
+     [
+      "chirla-025-cam4",
+      29.5,
+      37.5
+     ]
+    ]
+   ],
+   "options": [
+    "The person in the navy, white and red colour-block sweatshirt",
+    "The person in the green patterned sweater and blue jeans",
+    "The person in the white hoodie and blue jeans",
+    "The bearded person in the dark crewneck sweater and white trainers",
+    "The person in the navy sweatshirt with the bright orange collar"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-03",
+   "type": "yes_no",
+   "q": "After the grey corridor door in the two-desk office is opened near the start, is it ever closed again?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam4"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-025-04",
+   "type": "read_text",
+   "q": "What two words are printed on the front of the navy sweatshirt with the bright orange high collar?",
+   "rule": "Leave out the numbers.",
+   "views": [
+    [
+     [
+      "chirla-025-cam5",
+      28.0,
+      30.0
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam3",
+      68.5,
+      70.0
+     ]
+    ]
+   ],
+   "value": "ARIZONA BASEBALL",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-05",
+   "type": "find_all",
+   "q": "Find every time the grey fur-hooded parka is picked up from the swivel chair it is draped over in the open-plan computer room.",
+   "rule": "Count each time someone lifts the parka off the chair to put it on.",
+   "views": [
+    [
+     [
+      "chirla-025-cam2",
+      177.0,
+      188.0
+     ],
+     [
+      "chirla-025-cam3",
+      177.0,
+      186.0
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam2",
+      262.0,
+      267.0
+     ],
+     [
+      "chirla-025-cam3",
+      263.0,
+      267.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-06",
+   "type": "count",
+   "q": "How many separate times does someone touch or adjust the small electronic boxes and cables on the foreground table in the room with the parked bicycle?",
+   "rule": "Count each continuous visit to the table as one time.",
+   "views": [
+    [
+     [
+      "chirla-025-cam7",
+      47.0,
+      54.0
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam7",
+      125.0,
+      129.0
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-07",
+   "type": "choice",
+   "q": "When the person in the green patterned sweater takes the grey fur-hooded parka off the swivel chair, what item of clothing do they drape over that same chair?",
+   "views": [
+    [
+     [
+      "chirla-025-cam2",
+      177.5,
+      186.0
+     ],
+     [
+      "chirla-025-cam3",
+      177.5,
+      186.0
+     ]
+    ]
+   ],
+   "options": [
+    "A black quilted puffer vest",
+    "A beige quilted puffer jacket",
+    "A black jacket with white fleece lining",
+    "A navy hooded sweatshirt",
+    "A black knitted scarf"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-08",
+   "type": "choice",
+   "q": "Who is the last person seen wearing the grey fur-hooded parka?",
+   "views": [
+    [
+     [
+      "chirla-025-cam2",
+      262.0,
+      269.4
+     ],
+     [
+      "chirla-025-cam3",
+      263.0,
+      267.5
+     ]
+    ]
+   ],
+   "options": [
+    "The person in the navy, white and red colour-block sweatshirt",
+    "The person in the green patterned sweater and blue jeans",
+    "The bearded person in the dark crewneck sweater and white trainers",
+    "The bearded person with curly brown hair and glasses",
+    "The person in the navy sweatshirt with the bright orange collar"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-10",
+   "type": "find_one",
+   "q": "Find the moment when the bearded person with curly brown hair and glasses takes off their black quilted puffer vest and hangs it up behind an open white door.",
+   "views": [
+    [
+     [
+      "chirla-025-cam1",
+      99.0,
+      102.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-11",
+   "type": "choice",
+   "q": "Around two minutes in, the person in the green patterned sweater enters the narrow room with the 3D printer wearing the beige quilted puffer jacket, and the person in the wide-leg light blue jeans enters wearing the black quilted puffer vest. What are they wearing when they leave back through the open doorway?",
+   "views": [
+    [
+     [
+      "chirla-025-cam1",
+      125.0,
+      127.5
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      130.0,
+      135.0
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      145.0,
+      155.0
+     ]
+    ]
+   ],
+   "options": [
+    "They have swapped: the green-sweater person wears the vest and the wide-leg-jeans person wears the beige jacket",
+    "Neither person has changed their outer layer",
+    "Both leave wearing only their sweaters, without either outer layer",
+    "The green-sweater person leaves wearing both the vest and the beige jacket"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-12",
+   "type": "find_one",
+   "q": "Find the moment when the bearded person with curly brown hair and glasses drapes a black jacket with white fleece lining over the back of a blue swivel chair next to an open doorway in the open-plan computer room.",
+   "views": [
+    [
+     [
+      "chirla-025-cam3",
+      214.0,
+      217.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-13",
+   "type": "choice",
+   "q": "About half a minute into the recording, three people walk down the corridor with five tall windows on the left and turn right into the room with the parked bicycle. In what order do they walk?",
+   "views": [
+    [
+     [
+      "chirla-025-cam6",
+      31.0,
+      36.5
+     ]
+    ]
+   ],
+   "options": [
+    "Dark crewneck sweater first, green patterned sweater second, navy sweatshirt with orange collar third",
+    "Green patterned sweater first, dark crewneck sweater second, navy sweatshirt with orange collar third",
+    "Navy sweatshirt with orange collar first, green patterned sweater second, dark crewneck sweater third",
+    "Dark crewneck sweater first, navy sweatshirt with orange collar second, green patterned sweater third"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-025-14",
+   "type": "find_last",
+   "q": "When is the person in the white hoodie seen pulling off a black beanie as they walk through a doorway?",
+   "rule": "Only the last time counts.",
+   "views": [
+    [
+     [
+      "chirla-025-cam4",
+      262.5,
+      264.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam3"
+    ],
+    [
+     "chirla-025-cam4"
+    ],
+    [
+     "chirla-025-cam5"
+    ],
+    [
+     "chirla-025-cam6"
+    ],
+    [
+     "chirla-025-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-01",
+   "type": "choice",
+   "q": "A light blue-grey parka with a fur-trimmed hood is lifted from a desk chair and later worn or carried by different people. Who is the last person seen holding or carrying it?",
+   "rule": "Count the last person seen touching, lifting or carrying it before the recording ends.",
+   "views": [
+    [
+     [
+      "chirla-026-cam2",
+      33.0,
+      38.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam5",
+      37.5,
+      40.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam4",
+      96.5,
+      99.8
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam6",
+      104.0,
+      106.5
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam7",
+      121.0,
+      129.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam6",
+      130.5,
+      133.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam3",
+      153.0,
+      163.0
+     ],
+     [
+      "chirla-026-cam2",
+      157.0,
+      160.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam3",
+      252.0,
+      258.3
+     ]
+    ]
+   ],
+   "options": [
+    "The one with short brown bobbed hair, grey sweater and cream wide-leg trousers",
+    "The one with long dark brown hair, dark top, black trousers and white trainers",
+    "The one in the white pullover hoodie with black text down the back",
+    "The one in the black long-sleeve top with a triangular graphic",
+    "The one in the blue-and-grey horizontally striped sweater"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-02",
+   "type": "choice",
+   "q": "In the room with the fridge, microwave and wrapped stack of boxes, two people swap a fur-trimmed parka for a striped shawl. Which other person is in the room watching them swap?",
+   "views": [
+    [
+     [
+      "chirla-026-cam7",
+      121.0,
+      129.0
+     ]
+    ]
+   ],
+   "options": [
+    "The one in the black long-sleeve top with a triangular graphic, wearing a white VR headset",
+    "The one in the white pullover hoodie with black text down the back",
+    "The one in the blue-and-grey horizontally striped sweater",
+    "The one in the dark grey crew-neck sweater and blue jeans",
+    "The one in the light grey short-sleeve T-shirt and black trousers"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-03",
+   "type": "choice",
+   "q": "After the white VR headset is put on for the first time, which of these happens first?",
+   "views": [
+    [
+     [
+      "chirla-026-cam4",
+      42.0,
+      46.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam4",
+      96.5,
+      99.8
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam1",
+      165.0,
+      169.0
+     ],
+     [
+      "chirla-026-cam2",
+      166.0,
+      169.0
+     ],
+     [
+      "chirla-026-cam3",
+      164.0,
+      172.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam4",
+      184.5,
+      189.5
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam2",
+      221.0,
+      233.0
+     ],
+     [
+      "chirla-026-cam3",
+      217.0,
+      233.0
+     ]
+    ]
+   ],
+   "options": [
+    "The long-haired person in black trousers puts on the fur-hooded parka outside the doorway of the room with the VR desk",
+    "The person with short brown bobbed hair puts on the olive quilted jacket",
+    "The person in the dark zip-up hoodie wears the striped shawl over their head",
+    "The person in the black long-sleeve top sets the white VR headset back down on the desk"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-04",
+   "type": "choice",
+   "q": "Near the end of the recording, the person in the blue-and-grey horizontally striped sweater walks out of the room with the fridge and bike into the windowed corridor wing holding a small black-and-silver object near their mouth. What is it?",
+   "views": [
+    [
+     [
+      "chirla-026-cam6",
+      252.5,
+      256.5
+     ]
+    ]
+   ],
+   "options": [
+    "A vape or e-cigarette",
+    "A small microphone or recorder",
+    "A key fob",
+    "A lip balm",
+    "A pen"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam6"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-026-06",
+   "type": "yes_no",
+   "q": "Does either of the two people talking beside the whiteboard ever leave that office during the recording?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-07",
+   "type": "yes_no",
+   "q": "Did the person in the blue-and-grey horizontally striped sweater plug something into a socket behind the wrapped stack of boxes the first time they went back there?",
+   "views": [
+    [
+     [
+      "chirla-026-cam7",
+      74.5,
+      90.0
+     ]
+    ]
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-026-08",
+   "type": "find_one",
+   "q": "Find the moment when the person in the blue-and-grey horizontally striped sweater puts on a dark navy quilted jacket while heading into the long windowed corridor.",
+   "views": [
+    [
+     [
+      "chirla-026-cam3",
+      123.0,
+      125.0
+     ],
+     [
+      "chirla-026-cam5",
+      126.5,
+      130.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-09",
+   "type": "find_all",
+   "q": "Find every time a closed room door is opened inward and left propped open for the rest of the recording.",
+   "rule": "Include only closed interior room doors that are swung open inward and stay propped open afterwards.",
+   "views": [
+    [
+     [
+      "chirla-026-cam4",
+      26.0,
+      30.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam7",
+      69.5,
+      72.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-10",
+   "type": "find_first",
+   "q": "Find the first time the person in the black long-sleeve top removes the white VR headset after putting it on.",
+   "rule": "Count moments when the headset is lifted completely off the eyes and head.",
+   "views": [
+    [
+     [
+      "chirla-026-cam5",
+      55.5,
+      59.5
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam4",
+      183.0,
+      187.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam2"
+    ],
+    [
+     "chirla-026-cam3"
+    ],
+    [
+     "chirla-026-cam4"
+    ],
+    [
+     "chirla-026-cam5"
+    ],
+    [
+     "chirla-026-cam6"
+    ],
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  },
+  {
+   "id": "own-026-12",
+   "type": "count",
+   "q": "How many times does the person in the blue-and-grey horizontally striped sweater go behind the wrapped stack of boxes near the microwave?",
+   "rule": "Count each separate visit that enters the hidden corner behind the wrapped box stack and later comes back out.",
+   "views": [
+    [
+     [
+      "chirla-026-cam7",
+      74.5,
+      90.0
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam7",
+      243.0,
+      251.0
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own"
+  },
+  {
+   "id": "own-026-13",
+   "type": "read_text",
+   "q": "What word is printed vertically in black letters down the back of the white pullover hoodie?",
+   "rule": "Write the single word in capital letters.",
+   "views": [
+    [
+     [
+      "chirla-026-cam1",
+      19.5,
+      21.5
+     ],
+     [
+      "chirla-026-cam5",
+      36.0,
+      38.0
+     ]
+    ]
+   ],
+   "value": "PERSPECTIVE",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ],
+    [
+     "chirla-026-cam5"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "chirla-own",
+   "combine": true
+  }
+ ]
+}
