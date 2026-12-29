@@ -15,9 +15,9 @@ from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
 from .hide import one_each
-from .verify import LETTERS, WHERE, clock, cut, cut_for, find, held_back, link, made_before, match, self_passed, self_test, whole
+from .verify import LETTERS, WHERE, clock, cut, cut_for, find, held_back, link, made_before, match, pieces, self_passed, self_test, whole
 
-AROUND, TOTAL = 20, 900
+AROUND, TOTAL, WHOLE, SAMPLE = 20, 900, 1800, 6
 IN_CLIP = "from the start of the recording"  # what the model is told, as its own clips start later
 METHOD = "Shown a question, its answer, the reported problem and the footage around it, it repairs the question with the smallest change it can."
 LIMITS = "It sees the answer, so its repairs are never counted as verified until a blind check has passed them. It doesn't search the rest of the footage."
@@ -39,7 +39,7 @@ def to_look_at(ds, history, i, issues, have=None):
     if not cuts:
         cuts = cut_for(ds, q, {**a, "evidence": "all"} if q["type"] != "find_one" else a, random.Random(i), TOTAL)
     if not cuts:
-        return None
+        return instead(ds, q, a, i)
     same = sorted({(c, *m[:2]) for c, s, e in cuts if (m := match(have or {}, c, s, e))})
     if q["type"] != "find_one" and same and all(match(have, *x) for x in cuts) and len(same) <= len(LETTERS) and sum(e - s for _, s, e in same) <= TOTAL:
         apart = all(c != d or e <= s2 for (c, _, e), (d, s2, _) in zip(same, same[1:]))
@@ -61,7 +61,54 @@ def to_look_at(ds, history, i, issues, have=None):
             else:
                 join.append([s, e])
         out += [(c, s, e) for s, e in join]
-    return out if len(out) <= len(LETTERS) and sum(e - s for _, s, e in out) <= TOTAL else None
+    if a["provenance"]["source"] == "egolife":  # faces are blurred, so the other cameras show who is who
+        more = other_views(ds, out)
+        out += more if sum(e - s for _, s, e in out + more) <= TOTAL else []
+    return out if len(out) <= len(LETTERS) and sum(e - s for _, s, e in out) <= TOTAL else instead(ds, q, a, i)
+
+
+def instead(ds, q, a, i):
+    """What to show when the evidence is too long, or no moment is marked: all the footage, if that's short enough, or else some of the marked moments."""
+    scope = ds.scope(q)
+    if sum(e - s for _, s, e in scope) <= (TOTAL if a["events"] else WHOLE):
+        out = pieces(scope, a["events"])
+        return out if len(out) <= len(LETTERS) else None
+    rng, out, room = random.Random(i), [], 0
+    for ev in rng.sample(a["events"], min(SAMPLE, len(a["events"]))):
+        v = min(ev, key=lambda v: (v["end"] - v["start"], v["clip"]))
+        lo, hi = next(((s, e) for c, s, e in scope if c == v["clip"] and s - 0.1 <= v["start"] <= e), (0, ds.duration(v["clip"])))
+        s, e = max(lo, v["start"] - AROUND), min(hi, v["end"] + AROUND)
+        if room + e - s <= TOTAL:
+            out.append((v["clip"], s, e))
+            room += e - s
+    return sorted(join(out)) or None
+
+
+def other_views(ds, cuts):
+    """What the other people's own cameras saw at the same times, where that's here. Faces are blurred, so this is how to tell who somebody is."""
+    out = []
+    for c, s, e in cuts:
+        me, at = ds.clips[c], ds.clock(c)
+        if at is None or len({x[0] for x in cuts}) > 1:
+            continue
+        for d, x in sorted(ds.clips.items()):
+            if d != c and x["dataset"] == me["dataset"] and x.get("group") == me.get("group") and x.get("camera") != me.get("camera") and (t := ds.clock(d)) is not None:
+                lo, hi = max(0, at + s - t), min(ds.duration(d), at + e - t)
+                if hi - lo > 5:
+                    out.append((d, round(lo, 2), round(hi, 2)))
+    return out
+
+
+def join(cuts):
+    """The same stretches, with ones that overlap made into one."""
+    out = []
+    for c, s, e in cuts:
+        k = next((k for k, (d, x, y) in enumerate(out) if c == d and s < y and e > x), None)
+        if k is None:
+            out.append((c, s, e))
+        else:
+            out[k] = (c, min(s, out[k][1]), max(e, out[k][2]))
+    return out
 
 
 def shown(v, cuts):
@@ -82,8 +129,8 @@ def packet(ds, i, p, issues, names, cuts, marked, checked=None):
     said, about = " ".join([q["question"], *(q.get("options") or {}).values(), *notes]), []
     for n, (c, s, e) in zip(names, cuts):
         x = ds.clips[c]
-        about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {})})
-    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), "answer": a.get("value"), "problems": notes, **({"checks": checked} if checked else {}), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
+        about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {}), **({"only_to_see_who": True} if not any(c == d for d, _, _ in ds.scope(q)) else {})})
+    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), **({"asked_at": q["now"]} if q.get("now") else {}), "answer": a.get("value"), "problems": notes, **({"checks": checked} if checked else {}), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
             "clips": names, "about": about, **({"all_footage": True} if sorted(cuts) == sorted(map(tuple, ds.scope(q))) else {}), "marked": marked}
 
 

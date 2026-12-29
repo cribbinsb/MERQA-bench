@@ -21,7 +21,7 @@ from pathlib import Path
 
 from . import evidence, ondemand, picture, sequence, verify
 from .data import digest, read_json, write_json
-from .repair import IN_CLIP, shown
+from .repair import IN_CLIP, join, other_views, shown
 
 LONG, SAMPLE, PART, BOTH = 60, 6, 900, 20  # seconds of a moment shown; moments at most; seconds in one packet when there's a lot to watch; planted packets for a group
 SAID = ("supported", "contradicted", "cant_tell")
@@ -64,6 +64,10 @@ def of_moments(ds, q, a, rng):
         pad = 15 if sum(map(len, a["events"])) < 3 else 5
         cuts = [(v["clip"], max(0, v["start"] - pad), min(ds.duration(v["clip"]), v["end"] + pad)) for ev in a["events"] for v in ev]
         cuts = cuts if sum(e - s for _, s, e in cuts) <= PART else [(c, s, min(e, s + LONG)) for c, s, e in cuts]
+        if more := other_views(ds, cuts):
+            cuts += more
+        elif len(cuts) == 1:  # only one person's camera is here, so show more, as names may be said before or after
+            cuts = [(c, max(0, s - 45), min(ds.duration(c), e + 45)) for c, s, e in cuts]
     elif not q["type"].startswith("find") and q["type"] != "count" and not WHOLE_ONLY.search(q["question"]):
         cuts = verify.cut_for(ds, q, {**a, "evidence": "all"}, rng, 1500, len(verify.LETTERS))
         cuts = cuts and verify.pieces(cuts, a["events"])
@@ -83,18 +87,6 @@ def of_moments(ds, q, a, rng):
     return cuts if len(cuts) <= len(verify.LETTERS) and all(e - s > 0.5 for _, s, e in cuts) else None
 
 
-def join(cuts):
-    """The same stretches, with ones that overlap made into one."""
-    out = []
-    for c, s, e in cuts:
-        k = next((k for k, (d, x, y) in enumerate(out) if c == d and s < y and e > x), None)
-        if k is None:
-            out.append((c, s, e))
-        else:
-            out[k] = (c, min(s, out[k][1]), max(e, out[k][2]))
-    return out
-
-
 def of_everything(ds, q, a, scope=None):
     """All the footage, as [stretches] for each packet it takes."""
     scope = scope or ds.scope(q)
@@ -109,6 +101,10 @@ def of_everything(ds, q, a, scope=None):
                 room = 0
             out[-1].append((x[0], round(x[1], 2), round(x[2], 2)))
             room += x[2] - x[1]
+    for c, t in cue if len(cue) == 1 and len(out) > 1 else ():  # every part needs to show what to look for
+        for x in out:
+            if not any(c == d and s <= t <= e for d, s, e in x) and len(x) < len(verify.LETTERS):
+                x.insert(0, (c, round(max(0, t - 10), 2), round(min(ds.duration(c), t + 10), 2)))
     return out
 
 
@@ -121,6 +117,8 @@ def claim(q, a, value, events, all_of_it):
     if q["type"] == "yes_no":
         return f"The answer is {value}."
     look = group(q, a)
+    if look == "people" and q.get("options") and re.search(r"\b(last|first) time\b|\bfirst\b|\bago\b|^When\b", q["question"] + " ".join(q["options"].values())):
+        return f"The answer is {value}: {q['options'][value]}. The marked moment is the one that it's about. Judge whether it shows what the question describes, and whether its time fits the answer, counting from asked_at. You aren't shown the rest, so ignore whether it also happened earlier or later."
     if look == "place":
         return "The marked moment shows the place that the question asks about, seen going the same way if the question says so."
     if look == "follow":
@@ -210,6 +208,7 @@ def planted(ds, real, sure, rng, each=BOTH):
                     y = rng.choice(ys)
                     mine = [c for c in x["cuts"] if any(c[0] == d and c[1] <= t <= c[2] for d, t in cue) and not any(c[0] == v["clip"] and v["start"] < c[2] and v["end"] > c[1] for ev in x["events"] for v in ev)]
                     theirs = [c for c in y["cuts"] if any(c[0] == v["clip"] and v["start"] < c[2] and v["end"] > c[1] for ev in y["events"] for v in ev)]
+                    theirs = y["cuts"] if g == "people" else theirs
                     if theirs and (mine or not cue):
                         add(g, i, mine + theirs, y["events"], x["value"], "another question's moment")
         if g == "moments":
@@ -255,9 +254,9 @@ def packet(ds, x, p, names, cuts):
     about, cue, said = [], cues(ds, q), " ".join([q["question"], *(q.get("options") or {}).values()])
     for n, (c, s, e) in zip(names, cuts):
         y, at = ds.clips[c], [round(t - s, 1) for d, t in cue if d == c and s <= t <= e]
-        about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": y.get("camera"), "starts_at": verify.clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": y["start_utc"]} if y.get("start_utc") and x["group"] != "people" else {}), **({"the_time_in_the_question": at[0]} if at else {})})
+        about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": y.get("camera"), "starts_at": verify.clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": y["start_utc"]} if y.get("start_utc") else {}), **({"only_to_see_who": True} if x["group"] == "people" and not any(c == d for d, _, _ in ds.scope(q)) else {}), **({"the_time_in_the_question": at[0]} if at else {})})
     part = x.get("part")
-    return {"packet": p, "kind": "told", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}),
+    return {"packet": p, "kind": "told", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), **({"asked_at": q["now"]} if q.get("now") else {}),
             "claim": claim(q, a, x["value"], x["events"], bool(part)), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
             **({"camera_layout": m} if x["group"] == "layout" and (m := layout(ds, q, cuts)) else {}), "clips": names, "about": about, "marked": marked,
             **({"all_footage": True} if part and part[1] == 1 and not x.get("some") else {}), **({"part": f"{part[0]} of {part[1]}", "judge": "only whether the claim holds in this part" if part[2] == "all" else "cant_tell, if this part has nothing about it"} if part and part[1] > 1 else {})}

@@ -63,6 +63,8 @@ A packet in `batch-001/packets.json` has:
 - `marked`: the moments now recorded as right, in seconds from the start of each clip. Moments with the same `event` number are one event, seen more than once or by several cameras. It's empty if none were recorded, which isn't a fault.
 - `earlier`: only there if the question is one part of a conversation. It lists the parts asked before it, with their right answers, so you know what words like "he" or "that moment" mean. Repair only this question.
 - `all_footage`: if it's `true`, the clips are everything that the question covers. If it isn't there, the question covers more than you're shown.
+- `asked_at`: when the question is asked, if it matters. Words like "an hour ago" and "this morning" count from then. `recording_started_utc` and `starts_at` say when each clip is.
+- `only_to_see_who`, in `about`: another person's camera at the same time. The question doesn't cover it. Use it to work out who is who, and never put `moments` in it.
 
 **Times.** There are three kinds, so check which one you're reading:
 
