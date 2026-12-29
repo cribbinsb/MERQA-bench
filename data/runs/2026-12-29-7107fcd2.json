@@ -1,0 +1,611 @@
+{
+ "verifier": "gemini-helium-medium-4ad932e1",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "code": "b6dbc90ea95f",
+ "checks": [
+  {
+   "packet": "daa14b7e2c",
+   "question": "egolife-jake-6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-11094208",
+     1450.0,
+     1543.55
+    ],
+    [
+     "ego-alice-1-11092500",
+     1470.0,
+     1560.95
+    ],
+    [
+     "ego-katrina-1-11094606",
+     1445.0,
+     1539.65
+    ],
+    [
+     "ego-lucia-1-11095607",
+     1435.0,
+     1529.6
+    ],
+    [
+     "ego-shure-1-11094410",
+     1450.0,
+     1541.45
+    ],
+    [
+     "ego-tasha-1-11103508",
+     1400.0,
+     1490.55
+    ]
+   ],
+   "reply": {
+    "packet": "daa14b7e2c",
+    "outcome": "fix",
+    "seen": "a (Jake): around the checkered dining table, Katrina (pink hair, white shirt) explains her plan to buy cut flowers, give everyone a vase, wake them for 1-2 days, keep them for 7 days, and press the petals. At 27-48 s Jake brings a flower box from the hallway to the table. b (Alice): confirms the conversation and helps open the box, then gets scissors from Shure (77 s). c (Katrina): confirms Katrina is the speaker; at 36-48 s she explicitly says she gave up on planting something from seed because seven days is too short to sprout, so she bought cut flowers (peonies and carnations) instead. d (Lucia), e (Shure), f (Tasha): all confirm the same conversation and unboxing around the table.",
+    "why": "Katrina explicitly says she gave up on planting seeds because seven days is too short to sprout, and instead bought cut flowers to wake up and keep/tend for seven days.",
+    "change": {
+     "question": "Who plans to tend flowers for seven days?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "1b80c03a17",
+   "question": "egolife-jake-12",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-11094208",
+     2170.0,
+     2264.65
+    ],
+    [
+     "ego-alice-1-11092500",
+     2190.0,
+     2282.05
+    ],
+    [
+     "ego-katrina-1-11094606",
+     2170.0,
+     2260.75
+    ],
+    [
+     "ego-lucia-1-11095607",
+     2160.0,
+     2250.7
+    ],
+    [
+     "ego-shure-1-11094410",
+     2170.0,
+     2262.55
+    ],
+    [
+     "ego-tasha-1-11103508",
+     2120.0,
+     2211.65
+    ]
+   ],
+   "reply": {
+    "packet": "1b80c03a17",
+    "outcome": "unclear",
+    "seen": "a (Jake): from 0 to 94.7 s (Day 1 11:45:53-11:47:27, about 46 minutes before asked_at 12:33:12Z), everyone is around the dining table discussing an Earth Day activity. Alice presents a round wooden animal jigsaw puzzle and proposes daffodil bulbs as prizes; Shure writes on the whiteboard; Katrina flips through printed cards; Lucia listens; Tasha takes a brief phone call (22-48 s) then listens; Jake watches and tells Alice around 62-68 s that hair is blocking her glasses. b (Alice), c (Katrina), d (Lucia), e (Shure), f (Tasha): all confirm the exact same puzzle-discussion scene. Nobody hands out charging cables or charges a device anywhere in any clip.",
+    "why": "None of the clips show anyone handing out charging cables or charging a device; they show a group meeting about a wooden puzzle 46 minutes before the question is asked, so the footage provided does not cover when the question says this happened."
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "2446697ebb",
+   "question": "egolife-jake-54",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     1655.0,
+     1749.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     1670.0,
+     1761.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     1670.0,
+     1760.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     1640.0,
+     1732.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     1650.0,
+     1742.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     1675.0,
+     1766.8
+    ]
+   ],
+   "reply": {
+    "packet": "2446697ebb",
+    "outcome": "fix",
+    "seen": "a (Jake): in the supermarket produce aisle with a shared cart, Jake asks about scallions, ginger, and garlic. At 30-50 s, Alice (white top, light blue skirt) picks a pack of garlic and a bunch of scallions from the chilled shelf and discusses with Tasha whether to buy them. b (Alice): confirms Alice grabs the garlic and scallions from the shelf herself (32-44 s) and asks Tasha if they should buy them. f (Tasha): confirms the same produce-aisle scene. c (Katrina), d (Lucia), e (Shure): show the other three in a different aisle looking at drinks and grape juice. Nobody pays at checkout in these clips.",
+    "why": "In a group supermarket trip with a shared cart, 'purchased' is ambiguous between picking an item off the shelf and paying at checkout; Alice is seen picking up the scallion from the shelf.",
+    "change": {
+     "question": "Who picked up the scallion in my hand?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "ed19d126b1",
+   "question": "egolife-jake-56",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-14000000",
+     35.0,
+     125.0
+    ],
+    [
+     "ego-alice-1-14000000",
+     35.0,
+     125.0
+    ],
+    [
+     "ego-lucia-1-14000000",
+     35.0,
+     125.0
+    ],
+    [
+     "ego-shure-1-14000000",
+     35.0,
+     125.0
+    ],
+    [
+     "ego-tasha-1-14000000",
+     35.0,
+     125.0
+    ]
+   ],
+   "reply": {
+    "packet": "ed19d126b1",
+    "outcome": "fix",
+    "seen": "a (Jake): Jake washes a metal mixing bowl at the sink (0-25 s). At 26-39 s he picks up two metal egg-mixer beaters from the sink/bowl and asks what they are. Shure (peach/orange shirt, curly hair) says they are for beating eggs, takes the beaters around 42 s, picks up the dry white electric mixer body from the counter, demonstrates how the beaters attach and spin (44-52 s), and sets them down. Jake resumes washing the metal bowl (53-84 s). b (Alice): leaves the kitchen around 22 s to write on the whiteboard. c (Lucia): watches briefly then leaves. d (Shure): confirms Shure only demonstrates how the beaters attach to the mixer without washing or cleaning anything. e (Tasha): organizes bowls on the left counter and watches.",
+    "why": "Nobody cleans the egg mixer; Jake is washing a mixing bowl and holds up the beaters asking what they are, and Shure comes over only to demonstrate how they attach to the electric mixer.",
+    "change": {
+     "question": "While I was at the sink holding the egg-mixer beaters, who showed me how they attach to the mixer?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "d8f8396c5f",
+   "question": "egolife-jake-116",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-13000000",
+     765.0,
+     857.35
+    ],
+    [
+     "ego-alice-1-13000000",
+     765.0,
+     857.35
+    ],
+    [
+     "ego-katrina-1-13000000",
+     765.0,
+     857.35
+    ],
+    [
+     "ego-lucia-1-13000000",
+     765.0,
+     857.35
+    ],
+    [
+     "ego-shure-1-13000000",
+     765.0,
+     857.35
+    ],
+    [
+     "ego-tasha-1-13000000",
+     765.0,
+     857.35
+    ]
+   ],
+   "reply": {
+    "packet": "d8f8396c5f",
+    "outcome": "unclear",
+    "seen": "a (Jake): Jake (blue shirt), Katrina (pink hair, white shirt), and Shure (peach shirt) assemble a white metal whiteboard stand. During the marked 37.4-57.4 s window (Day 1 13:13:22-13:13:42), at 43-44 s Jake takes a small grey connector piece from Katrina's hand, not Shure's; Katrina refers to the board around 13:13:40-41. c (Katrina): confirms Katrina hands the grey piece directly to Jake at 43-44 s. e (Shure): holds the upright pole earlier (14-30 s) with Jake and later walks to check the whiteboard without handing an item to Jake. b (Alice), d (Lucia), f (Tasha): all three sit at the checkered table doing a wooden puzzle.",
+    "why": "During the marked moment, Jake takes a connector piece from Katrina's hand (not Shure's) while assembling a whiteboard stand (not a shelf). Because the question is asked a day later and covers more footage than is shown, we cannot tell if there was another moment involving Shure."
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "217a99ee7b",
+   "question": "egolife-jake-132",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     2835.0,
+     2929.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     2850.0,
+     2941.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     2850.0,
+     2940.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     2820.0,
+     2912.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     2830.0,
+     2922.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     2855.0,
+     2946.8
+    ]
+   ],
+   "reply": {
+    "packet": "217a99ee7b",
+    "outcome": "fix",
+    "seen": "a (Jake): on Day 1 afternoon (17:58:17-17:59:51, the day before asked_at 2000-01-02T18:08:57Z), Jake pushes a cart through the supermarket; during the originally marked 39-59 s window, Tasha puts sweet potatoes and yellow potatoes in the cart. At 86-94 s (17:59:43-17:59:51), Jake, Alice, and Tasha push their cart up to Katrina, Lucia, and Shure right beside the butcher counter and meat freezer, where the other group's cart holds trays of sliced red meat. b (Alice) and f (Tasha): confirm the same potato shopping and meeting at the butcher counter. c (Katrina), d (Lucia), e (Shure): show Katrina, Lucia, and Shure selecting trays of sliced beef, frozen lamb rolls, and meatballs (5-6 packs of meat) from the butcher counter and meat freezer at 17:58:42-17:59:35 on Day 1 before meeting Jake's group.",
+    "why": "The meat was picked up on Day 1 afternoon (yesterday afternoon), confirming answer B, but the marked moment on Jake's camera pointed to sweet potatoes and potatoes rather than when Jake meets the other group with the meat at the butcher counter (86-94 s).",
+    "change": {
+     "moments": [
+      {
+       "event": 1,
+       "clip": "217a99ee7b-a",
+       "start": 86.0,
+       "end": 94.0
+      }
+     ]
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "64fd9a96e9",
+   "question": "egolife-jake-144",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-2-13000000",
+     330.0,
+     420.0
+    ],
+    [
+     "ego-alice-2-13000000",
+     330.0,
+     420.0
+    ],
+    [
+     "ego-lucia-2-13000000",
+     330.0,
+     420.0
+    ],
+    [
+     "ego-tasha-2-13000000",
+     330.0,
+     420.0
+    ]
+   ],
+   "reply": {
+    "packet": "64fd9a96e9",
+    "outcome": "fix",
+    "seen": "a: At 37-65 s (13:06:07-13:06:35 on DAY2, about 8.5 hours before asked_at), a blonde-haired man in a black graphic t-shirt standing by the bedroom doorway tells Jake that his tooth got better today after bleeding, shows a photo on his phone at 52 s of what he calls a blood clot ('血包'), and points to his jaw at 63 s. He does not mention having a toothache. b, c, d: Alice, Lucia, and Tasha sit at the dining table doing makeup; none of them discuss a tooth.",
+    "why": "The speaker says his tooth got better after bleeding and shows a blood clot photo, without mentioning a toothache. The phrase 'a couple of days ago' is also ambiguous because the conversation took place earlier the same day.",
+    "change": {
+     "question": "Who told me about their tooth bleeding before it got better?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "85345e3af2",
+   "question": "egolife-jake-237",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-3-20000000",
+     515.0,
+     698.6
+    ]
+   ],
+   "reply": {
+    "packet": "85345e3af2",
+    "outcome": "fix",
+    "seen": "a: At 10-33 s two women (one in a blue cap and white shirt, one in an olive-green jacket) bring three eggs to the kitchen and ask Jake to help crack them without breaking the yolks. Jake cracks and separates eggs at 40-48 s, 63-73 s, and 79-87 s (20:09:15-20:10:02). Nobody whisks or beats the eggs. At 90 s Jake leaves to go outside to the grill.",
+    "why": "Jake helps crack and separate eggs rather than whisk or beat them ('打蛋' in Mandarin covers both). Rewording 'beat' to 'crack' matches the footage, and the egg-cracking action runs from 40 to 88 s.",
+    "change": {
+     "question": "Who helped Tasha and Lucia crack the eggs?",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "85345e3af2-a",
+       "start": 40,
+       "end": 88
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "9ed5275e93",
+   "question": "egolife-jake-275",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-2-11000000",
+     1700.0,
+     1791.75
+    ],
+    [
+     "ego-alice-2-11000000",
+     1700.0,
+     1791.75
+    ],
+    [
+     "ego-katrina-2-11000000",
+     1700.0,
+     1791.75
+    ],
+    [
+     "ego-tasha-2-11000000",
+     1700.0,
+     1791.75
+    ]
+   ],
+   "reply": {
+    "packet": "9ed5275e93",
+    "outcome": "fix",
+    "seen": "a: Jake sits at the dining table making instant coffee (tears green packet 34-41 s, pours into glass 43-59 s, stirs with chopsticks 62-66 s). Three women sit across the table from him. Someone in plaid shorts and yellow slides sits immediately to his left on the same side (visible at 6-7 s, 10-11 s, 26-27 s, 46-50 s). b (Alice): confirms Alice (beige long-sleeve) sits across from Jake at the far end. c (Katrina): confirms Katrina (plaid skirt, yellow slides) sits directly to Jake's left on the same side, talking to him about the coffee. d (Tasha): confirms Tasha (white shirt) sits directly across from Jake next to the woman in black wearing camera glasses (Lucia), with no one on Jake's right.",
+    "why": "The only person sitting next to Jake (on the same side of the table) while he makes coffee is Katrina, on his left. Tasha, Lucia, and Alice all sit across the table from him.",
+    "change": {
+     "options": {
+      "A": "Alice",
+      "B": "Lucia",
+      "C": "Tasha",
+      "D": "Katrina"
+     }
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "2e253fcb93",
+   "question": "egolife-jake-360",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-3-16000000",
+     3446.5,
+     3600.0
+    ]
+   ],
+   "reply": {
+    "packet": "2e253fcb93",
+    "outcome": "unclear",
+    "seen": "a: At 80-100 s (16:58:46-16:59:06 on DAY3), Jake stops at a supermarket dairy aisle sample stand and tastes a cup of yogurt. A woman in an olive-green jacket and blue cap walks right past him on the left at 80-81 s; a woman with reddish-brown hair in a white shirt and long skirt stands next to him on the right at 90-99 s; a woman in a white shirt and blue cap stands nearby on the right; and a blonde/pink-haired woman in a white t-shirt walks right beside him at 98-100 s. All four appear around him as he continues tasting from 100-135 s. No names are spoken and no other cameras are provided.",
+    "why": "Four different companions stand near Jake at different moments while he taste-tests the yogurt, and without other cameras or spoken names it cannot be verified which pair corresponds to the options.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "25ab1bc472",
+   "question": "egolife-jake-406",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-5-22140000",
+     386.0,
+     566.0
+    ]
+   ],
+   "reply": {
+    "packet": "25ab1bc472",
+    "outcome": "unclear",
+    "seen": "a: 0 to 49 s Jake talks with a man in a dark blue shirt working on a laptop in a bedroom. From 50 to 70 s Jake walks to the dining table and checks the forehead of a seated woman using a thermometer. During the marked 80 to 100 s window, a man in a blue t-shirt stands in the kitchen holding his phone while Jake mentions in Mandarin that Lucia was bitten by a dog at a coffee shop yesterday; that man walks into the hall and the laptop man brings his laptop to the table. From 100 to 180 s the group eats fried eggs/pancakes at the table. Nobody drinks coffee anywhere in the clip.",
+    "why": "The marked moment shows only a passing verbal mention of a coffee shop, not Shure drinking coffee. Because the question spans multiple days and only this three-minute clip is provided, the footage here cannot settle when Shure last drank coffee."
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "e766206ad2",
+   "question": "meva-any-person_closes_vehicle_door-site-bus-2018-03-15",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     230.0,
+     293.63
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     180.0,
+     240.03
+    ],
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     95.0,
+     152.83
+    ]
+   ],
+   "reply": {
+    "packet": "e766206ad2",
+    "outcome": "fine",
+    "seen": "a: a red sedan is parked in the lot; around 34 to 40 s its side doors are visibly closed as people get in. b: a large blue coach bus (#473) sits under the canopy; the driver closes a side luggage bay door at 0 to 4 s, boards, and the main passenger side door closes between 30.7 and 36.0 s before the bus departs at 51 s. c: in the upper-right background a white bus is parked and its side door closes around 30.9 to 33.8 s before departing near the end.",
+    "why": "All three clips clearly show vehicle side doors closing, so the answer yes is correct as written. Even if another car door closes elsewhere, that does not change the yes/no question or its answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "394a5e2a7c",
+   "question": "meva-order-person_purchases-vehicle_makes_u_turn-site-bus-2018-03-15",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     210.0,
+     270.37
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     130.0,
+     195.53
+    ]
+   ],
+   "reply": {
+    "packet": "394a5e2a7c",
+    "outcome": "unclear",
+    "seen": "a (G505, 19:48:30-19:49:30 UTC): blue coach bus #473 pulls out to the right at 21-33 s; at 33-37 s in the background a dark red SUV drives right along the grass strip, rounds its end, and turns back left along the opposite lane (marked U-turn 33.4-36.4 s, 19:49:03.4-19:49:06.4 UTC); another or the same blue coach enters from the right at 48-59 s. b (G331, 19:52:10-19:53:15 UTC): a man in a black jacket and blue jeans walks to the service window next to the ATM at 27-33 s, transacts through the window at 34.9-41.5 s (19:52:44.9-19:52:51.5 UTC), and walks away checking what he received. Both clips are silent. The marked U-turn happens before the purchase, matching the answer 'no', but these two ~1-minute clips do not cover the rest of 15 March so I cannot check the reported other U-turns.",
+    "why": "The marked U-turn and purchase are real and in the order that gives the answer 'no', but the clips cover only two minutes of the day, so it is not possible to verify whether other U-turns occurred on 15 March at the bus station.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "3327a9cfa9",
+   "question": "meva-all-vehicle_reverses-day-2018-03-05",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G424",
+     45.0,
+     103.6
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     110.0,
+     180.8
+    ]
+   ],
+   "reply": {
+    "packet": "3327a9cfa9",
+    "outcome": "fix",
+    "seen": "a (G424): at 25.2-35.6 s a red SUV backs out of its parking spot in one continuous reversing manoeuvre, then drives forward off to the bottom-left at 37-41 s. b (G340): after two men transfer a black rolling suitcase near a white SUV (0-12 s), the white SUV starts reversing at 26.3-30.4 s (marked event 1), pauses for about 2.5 seconds (30.4-32.9 s) without moving forward, and resumes reversing from 32.9-47.8 s (marked event 2), then stops at 48 s and drives forward out of the bottom edge at 49-52 s. Both clips are silent.",
+    "why": "The white SUV pauses for about 2.5 seconds without moving forward during one reversing manoeuvre, and the rule did not say whether a short pause keeps it as one event. Added a 10-second pause rule and merged the two split reversing moments into one event.",
+    "change": {
+     "rule": "The vehicle moves backwards. If it pauses for less than 10 seconds without moving forward, it is still one time. Very small or distant cases are optional: finding them is neither required nor wrong.",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "3327a9cfa9-b",
+       "start": 26.3,
+       "end": 47.8
+      },
+      {
+       "event": 3,
+       "clip": "3327a9cfa9-a",
+       "start": 25.2,
+       "end": 35.6
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "3fe4a18fa1",
+   "question": "meva-order-vehicle_makes_u_turn-person_purchases-site-bus-2018-03-15",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     210.0,
+     270.37
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     130.0,
+     195.53
+    ]
+   ],
+   "reply": {
+    "packet": "3fe4a18fa1",
+    "outcome": "unclear",
+    "seen": "a (G505, 19:48:30-19:49:30 UTC): blue coach bus #473 pulls out to the right at 21-33 s; at 33-37 s in the background a dark red SUV rounds the end of the grass strip and turns back left onto the opposite lane (marked U-turn 33.4-36.4 s, 19:49:03.4-19:49:06.4 UTC); a blue coach re-enters on the right at 48-59 s. b (G331, 19:52:10-19:53:15 UTC): a man in a black jacket and blue jeans walks to the service window next to the ATM at 27-33 s, transacts through the window at 34.9-41.5 s (19:52:44.9-19:52:51.5 UTC), and walks away checking what he received. Both clips are silent. The marked U-turn starts before the purchase, matching 'yes', but the clips do not cover the rest of 15 March so I cannot verify whether other U-turns occurred.",
+    "why": "The marked U-turn and purchase are real and in the order that gives the answer 'yes', but the clips cover only two minutes of the day, so it is not possible to verify whether other U-turns occurred on 15 March at the bus station.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "8ee358ec4a",
+   "question": "meva-look-canvas-bag-court",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-15-01-10-20-01-school-G638",
+     60.0,
+     118.0
+    ]
+   ],
+   "reply": {
+    "packet": "8ee358ec4a",
+    "outcome": "unclear",
+    "seen": "a (G638, 15:16:01-15:16:59 UTC): brick courtyard is empty from 0-23 s; at 24-38 s a person in dark clothes with a cream canvas bag over their right shoulder walks from the bottom-right across the courtyard to the far-left doorway alongside a person in a blue jacket and white cap. The courtyard is empty from 39-55 s, and two people in dark clothes enter from the right at 56-57 s. Silent. The reported other person at 15:15:04-15:15:14 UTC is before this clip begins (15:16:01 UTC), so it is not shown.",
+    "why": "The marked person walking across the courtyard matches the description, but the reported earlier sighting at 15:15:04 to 15:15:14 UTC falls before this clip starts at 15:16:01 UTC, so the clip does not show enough to verify the report.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  }
+ ],
+ "date": "2026-12-29"
+}
