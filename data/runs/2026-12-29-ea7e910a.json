@@ -1,0 +1,288 @@
+{
+ "verifier": "gemini-helium-medium-ae8314a6",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.2,
+    2.2,
+    6.2,
+    7.2,
+    8.2
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  },
+  "seen": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check6",
+ "code": "ae7474011e1e",
+ "checks": [
+  {
+   "packet": "0207bad9d4",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "0207bad9d4",
+    "answer": "not_shown",
+    "seen": "All seven cameras cover 0:04 to 0:21.8 (0 to 17.8 s of clip). e (camera 5): hallway is empty from 0 to 16 s; at 17 s two people in dark/grey long-sleeve tops and jeans enter. a (camera 1): people in dark tops/jeans sit in the far room; one walks past at 0 s. b (camera 2): woman in black top and light jeans sits at the desk, a man in black top and jeans exits at 0 to 1 s. c (camera 3): group in black/plaid/striped long-sleeve tops and jeans/grey pants. d (camera 4): empty room. f (camera 6): empty until 12 s when two men (black top and light grey hoodie, jeans) walk through to camera 5. g (camera 7): three men (olive shirt/black pants, light grey hoodie/jeans, black jacket/jeans); the latter two leave at 12 to 13 s. Nobody in a pale T-shirt and grey shorts appears on any camera.",
+    "not_seen": [],
+    "question_problem": "The question assumes a person in a pale T-shirt and grey shorts leaves camera 5 around 0:14, but camera 5 is empty from 0:04 to 0:20 and no one in those clothes appears on any of the seven cameras during this clip."
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "04965e180d",
+   "question": "chicago-s067",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-252",
+     0.0,
+     28
+    ]
+   ],
+   "reply": {
+    "packet": "04965e180d",
+    "answer": "not_shown",
+    "seen": "a: daytime bodycam (2020-01-02 18:42:52Z-18:43:20Z) walking down an alley between garages on a clear sunny day, passing another officer at 19-23 s. Radio audio and the wearer discuss a guy with a backpack seen walking southbound on Austin who is clear (0-27 s), and the wearer mentions going back to find his car. No officer asks about a police helicopter and no answer about a helicopter is given.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "2966b827a9",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "2966b827a9",
+    "answer": "not_shown",
+    "seen": "a (3.0 to 24.0 s): in an airport, an officer finishes talking to a woman in a brown hoodie and receives a phone in a red case from another officer (3 to 12 s); then another bodycam shows an officer walking into an 'essentials' shop asking if someone knocked items over (13 to 24 s). No handcuffed man is shown.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "4d758f53ee",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "4d758f53ee",
+    "answer": "not_shown",
+    "seen": "a (3.1 to 27.1 s): inside a house, an injured officer lies on the floor holding a tourniquet while another officer brings a medical bag over. There is no car park and no police SUV pulling in for cover.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "72ecafada9",
+   "question": "l2d-longest-0-030",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-030",
+     0.0,
+     157.38571428571427
+    ],
+    [
+     "l2d-0-030",
+     157.38571428571427,
+     310.77142857142854
+    ],
+    [
+     "l2d-0-030",
+     310.77142857142854,
+     466.1571428571428
+    ],
+    [
+     "l2d-0-030",
+     466.1571428571428,
+     621.5428571428571
+    ],
+    [
+     "l2d-0-030",
+     621.5428571428571,
+     776.9285714285713
+    ],
+    [
+     "l2d-0-030",
+     776.9285714285713,
+     932.3142857142856
+    ],
+    [
+     "l2d-0-030",
+     932.3142857142856,
+     1087.6999999999998
+    ]
+   ],
+   "reply": {
+    "packet": "72ecafada9",
+    "answer": "A",
+    "seen": "a: stops at the T-junction from about 24 s to 31 s (~7 s) for a blue car and pedestrian (option D), then stops at a red light behind a dark Peugeot from about 121 s (2:01) to the end of the clip at 157 s. b: continues behind the Peugeot at the start and starts moving at ~1-2 s (so option B lasts ~38 s total), stops briefly for a pedestrian at 15-17 s, stops at a red light behind a silver VW from 47-56 s, and stops behind a silver Mercedes at 150-153 s. c: continues behind the Mercedes until ~11-12 s, stops at a right-turn red light from 42-64 s, then stops at a red light from ~89 s (6:40 in recording) to ~131 s (~42 s, option C). d: drives continuously with no stops. e: stops at a red light behind a red VW Golf next to an orange dump truck from ~63 s to ~120 s (~57 s, not an option). f: stops briefly behind a silver Ford Fiesta at ~8-11 s (~3 s) and approaches a red light at the end (154-155 s). g: stopped at the left-turn red light from 0-27 s, then stops at a red left-turn light at ~82 s (16:54-16:55 in recording) and stays stopped until the clip ends at 155 s (~73+ s, option A). Stop A is clearly the longest.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "740d1029dc",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "740d1029dc",
+    "answer": "not_shown",
+    "seen": "a: nighttime bodycam (2019-05-04 01:21:49Z-01:22:22Z) pointed up at an open vehicle hatch and streetlight, with officers briefly visible at bottom left/right from 11-34 s. Radio audio mentions casings at a Grand address where someone was shot (0-5 s), a weapon at 1156 Avers corrected to 1156 Lawndale (13-29 s), and recovering it (31-34 s). Unit 1024 is never mentioned, nobody asks about a traffic accident, and no one says no or gives a reason.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "773eca1bb9",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "773eca1bb9",
+    "answer": "not_shown",
+    "seen": "a: from 0 s to 23.8 s, a person with painted nails (purple left, mint green right) holds a Nintendo Switch on a white desk. A male instructor tells them to turn on the Nintendo Switch (~1 s), they press the power button and it boots to the Home menu (~15 s), then he tells them to turn it off again by holding the power button for three seconds (~17-22 s), and the screen goes dark. There is no computer, graphics card, memory stick, or quote about aligning teeth with a notch key.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "85c4cafaad",
+   "question": "cuts-428166444b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "l2d-0-990",
+     1151,
+     1219.11
+    ]
+   ],
+   "reply": {
+    "packet": "85c4cafaad",
+    "answer": "yes",
+    "seen": "a (1.0 to 69.1 s): the filming car stops at a red light behind a white/checked hatchback around 4 to 6 s (19:14 to 19:16 in the recording) with the sun directly ahead. The light turns green around 54 s; at 60 to 64 s the car turns left roughly a quarter circle at the junction onto a bridge, leaving the sun behind and to the right.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c26c0c1c12",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "c26c0c1c12",
+    "answer": "not_shown",
+    "seen": "a (0 to 44 s): the person cuts open a brown paper bag of flour, puts scissors in a drawer, pours flour into a white mixing bowl on a kitchen scale, pinches a little back into the bag, then folds the bag shut beside the microwave. A pan of diced yellow food sizzles on the stove. No cumin or any of the listed ingredients is added.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  }
+ ],
+ "date": "2026-12-29"
+}

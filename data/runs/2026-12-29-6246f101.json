@@ -1,0 +1,5098 @@
+{
+ "verifier": "gemini-helium-medium-e00d021d",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.2,
+    2.2,
+    6.2,
+    7.2,
+    8.2
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "kabr, seen": {
+   "empty wrong": 0,
+   "yes": 9,
+   "empty right": 11,
+   "no": 1,
+   "counted": true
+  },
+  "holoassist, heard": {
+   "empty right": 18,
+   "no": 3,
+   "empty wrong": 0,
+   "yes": 17,
+   "counted": true
+  },
+  "holoassist, seen": {
+   "empty right": 15,
+   "no": 0,
+   "empty wrong": 3,
+   "yes": 3,
+   "counted": false
+  },
+  "meva, seen": {
+   "empty wrong": 2,
+   "yes": 23,
+   "empty right": 22,
+   "no": 5,
+   "counted": true
+  },
+  "roundabout, seen": {
+   "empty right": 18,
+   "no": 0,
+   "empty wrong": 0,
+   "yes": 6,
+   "counted": true
+  },
+  "chicago, heard": {
+   "empty wrong": 1,
+   "yes": 14,
+   "empty right": 16,
+   "no": 0,
+   "counted": true
+  },
+  "okutama, seen": {
+   "empty wrong": 1,
+   "yes": 37,
+   "empty right": 36,
+   "no": 15,
+   "unclear": 7,
+   "counted": true
+  },
+  "notsofar, heard": {
+   "empty right": 16,
+   "no": 0,
+   "empty wrong": 0,
+   "yes": 2,
+   "counted": true
+  },
+  "meva_uav, seen": {
+   "empty wrong": 0,
+   "yes": 2,
+   "empty right": 18,
+   "no": 0,
+   "counted": true
+  },
+  "starss23, heard": {
+   "empty right": 16,
+   "no": 0,
+   "empty wrong": 0,
+   "yes": 5,
+   "counted": true
+  },
+  "hdepic, seen": {
+   "empty right": 18,
+   "no": 0,
+   "empty wrong": 0,
+   "yes": 1,
+   "counted": true
+  }
+ },
+ "seed": "check6",
+ "code": "ae7474011e1e",
+ "checks": [
+  {
+   "packet": "0abd84c17c",
+   "versions": {},
+   "cuts": [
+    [
+     "roundabout-cam4",
+     13.01,
+     23.01
+    ],
+    [
+     "roundabout-cam4",
+     550.32,
+     560.32
+    ],
+    [
+     "roundabout-cam4",
+     160.94,
+     170.94
+    ],
+    [
+     "roundabout-cam4",
+     32.19,
+     42.19
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "0abd84c17c",
+    "clips": {
+     "0abd84c17c-a": "no",
+     "0abd84c17c-b": "no",
+     "0abd84c17c-c": "no",
+     "0abd84c17c-d": "no"
+    },
+    "seen": "a: roundabout shows dark cars, a blue car and a white work van (9 s); no red lorry. b: white sedans/SUVs, grey SUV, white/blue van and black pickup; no red lorry. c: cars, white pickup truck, silver/black SUVs and a red sedan exiting left (6-9 s); no red lorry. d: white SUV, black pickup, white utility truck and dark cars/SUVs; no red lorry on the road.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "0fc38d152d",
+   "versions": {
+    "meva-all-vehicle_turns_left-cam-G505-2018-03-11": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-00-16-45-00-bus-G505",
+     111.68,
+     119.68
+    ],
+    [
+     "meva-2018-03-11-16-40-00-16-45-00-bus-G505",
+     26.87,
+     34.87
+    ],
+    [
+     "meva-2018-03-11-16-40-00-16-45-00-bus-G505",
+     205.8,
+     213.8
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "meva-all-vehicle_turns_left-cam-G505-2018-03-11",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "0fc38d152d",
+    "clips": {
+     "0fc38d152d-a": "no",
+     "0fc38d152d-b": "no",
+     "0fc38d152d-c": "yes"
+    },
+    "seen": "a: silver SUV drives left to right along the road (0-7 s), curving slightly downward/closer to the camera, which is a right turn from the driver's view. b: empty view under the canopy with no moving vehicles. c: maroon SUV enters from the lower right and follows the road curving left around the bend (heading from up-left at 0 s to straight left at 4-7 s), a left turn from the driver's view.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "12a8f90ef0",
+   "versions": {},
+   "cuts": [
+    [
+     "roundabout-cam4",
+     586.2,
+     596.2
+    ],
+    [
+     "roundabout-cam4",
+     174.94,
+     184.94
+    ],
+    [
+     "roundabout-cam4",
+     290.45,
+     300.45
+    ],
+    [
+     "roundabout-cam4",
+     426.74,
+     436.74
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "12a8f90ef0",
+    "clips": {
+     "12a8f90ef0-a": "no",
+     "12a8f90ef0-b": "no",
+     "12a8f90ef0-c": "no",
+     "12a8f90ef0-d": "no"
+    },
+    "seen": "a: a dark grey/black dump truck drives around the roundabout from right to upper-left along with white SUVs and cars; no red lorry. b: regular cars, SUVs, a maroon sedan leaving left at 0-1 s, and a grey pickup entering left at 9 s. c: white SUV, white van, red sedan, and silver SUV. d: black SUV and a silver/grey pickup truck entering upper-left at 8-9 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "12bf92ae63",
+   "versions": {
+    "okutama-every-shake-morning": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-9",
+     9.02,
+     17.02
+    ],
+    [
+     "okutama-1-1-4",
+     5.01,
+     13.01
+    ],
+    [
+     "okutama-2-1-4",
+     18.52,
+     26.52
+    ],
+    [
+     "okutama-2-1-6",
+     16.45,
+     24.45
+    ],
+    [
+     "okutama-1-1-5",
+     30.03,
+     38.04
+    ],
+    [
+     "okutama-2-1-1",
+     28.5,
+     36.51
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      11,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      16,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      8,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "12bf92ae63",
+    "clips": {
+     "12bf92ae63-a": "unclear",
+     "12bf92ae63-b": "unclear",
+     "12bf92ae63-c": "yes",
+     "12bf92ae63-d": "no",
+     "12bf92ae63-e": "unclear",
+     "12bf92ae63-f": "unclear"
+    },
+    "seen": "a: high straight-overhead view; a person in blue walks alone at bottom left, 3-4 people move close together near a white tarp on the upper grass (0.0-7.5 s), and a pair is near the red bench at top right from 5.0 s, too tiny and overhead to tell whether anyone shakes or holds hands. b: high straight-overhead view; four people stay clustered near each other on the grass while others are by the white tarp and red bench (0.0-7.5 s), too small to tell if hands touch. c: from 3.5 to 4.5 s on the grass near the dirt edge, two pairs clearly shake/hold hands (both the bottom pair in grey/light tops and the top-left pair in light grey and dark coats, confirmed by their shadows). d: wide overhead view; two people near the white tarp pass a white flat square object/box from one to the other around 4.0-5.5 s, with no handshaking or holding hands. e: straight-overhead view; four people stand close in a cluster on the lower-left grass from 2.0 to 7.5 s, too overhead/distant to tell if any pair is shaking or holding hands. f: wide angled view flying over the dirt infield; three people sit tightly bunched near the dugout/fence line (0.0-5.0 s), too far and obscured to see their hands.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "12de369362",
+   "versions": {
+    "chicago-s111": 2
+   },
+   "cuts": [
+    [
+     "chicago-193",
+     3.0,
+     17.0
+    ],
+    [
+     "chicago-116",
+     40.5,
+     54.5
+    ],
+    [
+     "chicago-157",
+     32.06,
+     40.06
+    ],
+    [
+     "chicago-134",
+     42.6,
+     51.0
+    ],
+    [
+     "chicago-193",
+     32.0,
+     47.0
+    ],
+    [
+     "chicago-157",
+     0,
+     8.0
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "chicago-s111",
+      5,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "chicago-s111",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s111",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s111",
+      3,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "12de369362",
+    "clips": {
+     "12de369362-a": "yes",
+     "12de369362-b": "no",
+     "12de369362-c": "no",
+     "12de369362-d": "yes",
+     "12de369362-e": "yes",
+     "12de369362-f": "yes"
+    },
+    "seen": "a: officers jump a chain-link fence; camera-wearing officer yells 'Hey, you guys good?' at 2-3 s and 'You good?' at 11 s. b: inside patrol car at night, radio notifications and officers talking about a car being hit; nobody asks if a colleague is hurt or all right. c: on a street, radio asks if David can call CPIC/CPAC and officer replies '10-63'; no injury question. d: officer approaches a colleague in a grey/blue shirt with a yellow Taser holstered on his hip by an open SUV trunk and asks 'You good? You good? Sit down.' at 2-3 s. e: officer runs up to a colleague in a gangway between houses and asks 'You okay? Are you okay? ... I'm just making sure you're okay.' at 2-9 s. f: radio dispatcher asks at 2-5 s 'and nobody's injured, correct? No officers were injured?'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "16dad9f25c",
+   "versions": {
+    "meva-all-person_embraces_person-hour-2018-03-12-15": 3,
+    "meva-all-person_embraces_person-hour-2018-03-11-20": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-12-11-00-00-11-05-00-bus-G340",
+     94.85,
+     102.85
+    ],
+    [
+     "meva-2018-03-12-11-00-00-11-05-00-bus-G340",
+     213.08,
+     221.08
+    ],
+    [
+     "meva-2018-03-11-16-20-08-16-25-08-hospital-G341",
+     150.4,
+     160.5
+    ],
+    [
+     "meva-2018-03-11-16-20-08-16-25-08-hospital-G341",
+     33.25,
+     41.25
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_embraces_person-hour-2018-03-12-15",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_embraces_person-hour-2018-03-11-20",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "16dad9f25c",
+    "clips": {
+     "16dad9f25c-a": "yes",
+     "16dad9f25c-b": "no",
+     "16dad9f25c-c": "yes",
+     "16dad9f25c-d": "no"
+    },
+    "seen": "a: at bottom right, two people in beanies and dark/grey jackets step toward each other and briefly hug at 3.5-4.5 s before walking off right. b: empty parking lot and driveway for the entire 8 s with no people visible. c: outside Brush Creek Public Transit, two of three people on the right near the doors hug closely at 4.5-7.5 s. d: same transit building view, completely empty with no people visible.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "1756ae7473",
+   "versions": {
+    "chicago-seizure-1": 2
+   },
+   "cuts": [
+    [
+     "chicago-66",
+     46.7,
+     54.7
+    ],
+    [
+     "chicago-51",
+     28,
+     41
+    ],
+    [
+     "chicago-66",
+     0,
+     17
+    ],
+    [
+     "chicago-52",
+     0,
+     8.0
+    ],
+    [
+     "chicago-72",
+     11.0,
+     19.0
+    ],
+    [
+     "chicago-72",
+     34.36,
+     51.36
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "chicago-seizure-1",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-seizure-1",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-seizure-1",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-seizure-1",
+      4,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "1756ae7473",
+    "clips": {
+     "1756ae7473-a": "no",
+     "1756ae7473-b": "yes",
+     "1756ae7473-c": "yes",
+     "1756ae7473-d": "yes",
+     "1756ae7473-e": "yes",
+     "1756ae7473-f": "no"
+    },
+    "seen": "a: bodycam in an alley next to garages and trash bins; brief remarks about appreciating it and 'this one?', no mention of a seizure. b: officer attends to a man lying on the ground in front of a garage; at 1-2 s someone says 'He's seizing' and at 8-11 s someone says 'for the unresponsive person having a seizure'. c: bodycam in the alley; at 5-8 s someone says 'He's having like a seizure. He's having a seizure.' d: another bodycam at the same moment; at 3-6 s someone says 'He's having like a seizure. He's having a seizure.' e: officers talking in the alley; at 3-7 s one says 'he was having like a seizure' and another says 'he seized up'. f: officer talks to the man sitting up on the ground asking his name and saying an ambulance is on the way; no mention of a seizure.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "1b4a5e52db",
+   "versions": {
+    "meva-all-vehicle_reverses-day-2018-03-05": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     134.3,
+     142.4
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     140.9,
+     159.8
+    ],
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G424",
+     68.2,
+     82.6
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     81.88,
+     100.78
+    ],
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G424",
+     129.92,
+     144.32
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-vehicle_reverses-day-2018-03-05",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-vehicle_reverses-day-2018-03-05",
+      1,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-vehicle_reverses-day-2018-03-05",
+      2,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "1b4a5e52db",
+    "clips": {
+     "1b4a5e52db-a": "yes",
+     "1b4a5e52db-b": "yes",
+     "1b4a5e52db-c": "yes",
+     "1b4a5e52db-d": "no",
+     "1b4a5e52db-e": "no"
+    },
+    "seen": "a: white Hyundai SUV in the lower left begins reversing backwards to the right from about 4 to 8 s. b: same white Hyundai SUV reverses backwards across the bottom of the frame to the right from 0 to 15 s. c: maroon SUV backs out (reverses) from its parking space behind the black pickup truck from 2 to 14 s. d: white Hyundai SUV moves slightly forward to the left (0-2 s) and stops; a man in a grey shirt opens the hatch and unloads a black suitcase (9-18 s). e: same parking lot view as c, completely static with no vehicle moving.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "21852e9cb3",
+   "versions": {},
+   "cuts": [
+    [
+     "notsofar-mtg-32047",
+     350.45,
+     360.45
+    ],
+    [
+     "notsofar-mtg-32047",
+     142.0,
+     152.0
+    ],
+    [
+     "notsofar-mtg-32047",
+     178.61,
+     188.61
+    ],
+    [
+     "notsofar-mtg-32047",
+     152.97,
+     162.97
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "21852e9cb3",
+    "clips": {
+     "21852e9cb3-a": "no",
+     "21852e9cb3-b": "no",
+     "21852e9cb3-c": "no",
+     "21852e9cb3-d": "no"
+    },
+    "seen": "Audio-only clips. a: speaker discusses sending details of photographers. b: woman says it will cost less the more they target them specifically. c: discussion about geographic focus in the US and urban vs non-urban areas. d: woman says as a marketing specialist they can target slices of the market. The word 'products' is not said in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "257a426c6c",
+   "versions": {
+    "chicago-seizure-1": 2
+   },
+   "cuts": [
+    [
+     "chicago-65",
+     27.5,
+     35.5
+    ],
+    [
+     "chicago-65",
+     2.47,
+     10.47
+    ],
+    [
+     "chicago-52",
+     47.6,
+     55.6
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "chicago-seizure-1",
+      2,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "257a426c6c",
+    "clips": {
+     "257a426c6c-a": "yes",
+     "257a426c6c-b": "no",
+     "257a426c6c-c": "no"
+    },
+    "seen": "a: around 3 s an officer kneeling says \"he's seizing\" and at 4.5 to 6.5 s the camera wearer radios \"looks like he's having a seizure, he's unresponsive.\" b: officers yell at a bystander to get back and the bystander says \"Bro, look at him!\" with no mention of a seizure. c: officer tells the man on the ground to stay on his side and relax, with no mention of a seizure.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "259cdb66a2",
+   "versions": {
+    "meva-look-ginger-all": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420",
+     130.0,
+     145.0
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G420",
+     236.0,
+     253.0
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G420",
+     125.26,
+     140.26
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G420",
+     158.2,
+     175.2
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-look-ginger-all",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-look-ginger-all",
+      1,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "259cdb66a2",
+    "clips": {
+     "259cdb66a2-a": "yes",
+     "259cdb66a2-b": "yes",
+     "259cdb66a2-c": "no",
+     "259cdb66a2-d": "no"
+    },
+    "seen": "a: from 3 to 12 s a woman with very long golden-blonde hair walks down the stairs and exits through the double doors. b: from 2 to 13 s a woman with very long golden-blonde hair walks down the stairs next to a woman in a navy jacket and goes out of sight down the left stairs. c: a man in a dark jacket and a woman with dark hair in a bun go down the stairs; no blonde or copper-haired woman. d: a woman with long dark brown/black hair in a black coat walks down the stairs and tries to open the door.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "25f2182903",
+   "versions": {
+    "notsofar-all-ten-somewhere-ten-3": 3
+   },
+   "cuts": [
+    [
+     "notsofar-mtg-30881",
+     29.54,
+     37.54
+    ],
+    [
+     "notsofar-mtg-30881",
+     151.84,
+     159.84
+    ],
+    [
+     "notsofar-mtg-30881",
+     127.79,
+     135.79
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "notsofar-all-ten-somewhere-ten-3",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "25f2182903",
+    "clips": {
+     "25f2182903-a": "no",
+     "25f2182903-b": "yes",
+     "25f2182903-c": "no"
+    },
+    "seen": "a: audio only; discussion about setting up a computer every time, does not say 'somewhere'. b: audio only; at 3-4 s a speaker says 'So you haven't taken it anywhere, tried to log in somewhere else besides your home?' c: audio only; discussion about an old tablet being connected, does not say 'somewhere'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "2ad39fcdd6",
+   "versions": {},
+   "cuts": [
+    [
+     "starss-room8-mix001",
+     179.5,
+     189.5
+    ],
+    [
+     "starss-room8-mix009",
+     314.31,
+     324.31
+    ],
+    [
+     "starss-room8-mix005",
+     76.66,
+     86.66
+    ],
+    [
+     "starss-room8-mix005",
+     65.4,
+     75.4
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "2ad39fcdd6",
+    "clips": {
+     "2ad39fcdd6-a": "no",
+     "2ad39fcdd6-b": "no",
+     "2ad39fcdd6-c": "no",
+     "2ad39fcdd6-d": "no"
+    },
+    "seen": "All four clips are 360-degree views of people talking around white tables in a meeting room. a: inviting someone to join a gala tonight. b: talking about watching movies and tickets. c: talking about Finland being a big country. d: talking about moving to another city for university in Finland. No telephone rings in any of the four clips.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "2e0087c53e",
+   "versions": {
+    "roundabout-kind-red-lorry-cam4": 3
+   },
+   "cuts": [
+    [
+     "roundabout-cam4",
+     81.6,
+     101.27
+    ],
+    [
+     "roundabout-cam4",
+     355.33,
+     380.47
+    ],
+    [
+     "roundabout-cam4",
+     65.2,
+     86.0
+    ],
+    [
+     "roundabout-cam4",
+     439.25,
+     464.39
+    ],
+    [
+     "roundabout-cam4",
+     372.47,
+     389.6
+    ],
+    [
+     "roundabout-cam4",
+     44.75,
+     61.88
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "roundabout-kind-red-lorry-cam4",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "roundabout-kind-red-lorry-cam4",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "roundabout-kind-red-lorry-cam4",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "roundabout-kind-red-lorry-cam4",
+      3,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "2e0087c53e",
+    "clips": {
+     "2e0087c53e-a": "yes",
+     "2e0087c53e-b": "yes",
+     "2e0087c53e-c": "yes",
+     "2e0087c53e-d": "no",
+     "2e0087c53e-e": "yes",
+     "2e0087c53e-f": "no"
+    },
+    "seen": "a: red cement mixer lorry enters from the top road at 4 s, goes around the roundabout, and exits lower-left at 17-18 s. b: red cement mixer lorry enters bottom-left at 2 s and exits up the top road at 12-14 s. c: dump truck with a red cab and silver/grey bed enters bottom-left at 2 s and exits up the top road at 11-13 s. d: dump truck with a white cab and black bed passes from bottom-left to upper-left, plus cars and a white van; no red lorry. e: red cement mixer lorry drives down the left side road from 2-15 s toward the bottom-left exit. f: only cars, SUVs, and white vans.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "32fcebbb93",
+   "versions": {
+    "okutama-every-lie-noon": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-6",
+     52.15,
+     72.15
+    ],
+    [
+     "okutama-2-2-10",
+     0,
+     52.45
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "okutama-every-lie-noon",
+      6,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "32fcebbb93",
+    "clips": {
+     "32fcebbb93-a": "no",
+     "32fcebbb93-b": "yes"
+    },
+    "seen": "a: overhead view of a fence, dirt/grass field, and parked white van; people walk across the field and stand/work by the van from 0.0 to 20.0 s, and nobody is lying down. b: overhead view of the grass field; throughout the entire clip (0.0 to 52.0 s) a person in a dark blue jacket and light grey/blue pants is clearly lying flat on their back on the grass while others walk past carrying stools/equipment.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "3c8b212082",
+   "versions": {},
+   "cuts": [
+    [
+     "chicago-51",
+     3.71,
+     13.71
+    ],
+    [
+     "chicago-72",
+     21.52,
+     31.52
+    ],
+    [
+     "chicago-52",
+     14.79,
+     24.79
+    ],
+    [
+     "chicago-51",
+     49.85,
+     59.85
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "3c8b212082",
+    "clips": {
+     "3c8b212082-a": "no",
+     "3c8b212082-b": "no",
+     "3c8b212082-c": "no",
+     "3c8b212082-d": "no"
+    },
+    "seen": "a: officer attends to injured man by a garage saying 'Come on buddy, we got you'; no mention of seizure. b: officers stand around the seated man discussing blood coming out of his ear and him breathing on his own; no mention of seizure. c: officers adjust handcuffs on the man while radio mentions a gun on the roof; no mention of seizure. d: officer attends to the injured man while radio says 'we're getting them all the way over there'; no mention of seizure.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "43187665fe",
+   "versions": {
+    "okutama-run-2.2.6": 1,
+    "okutama-run-1.1.3": 1,
+    "okutama-run-1.2.7": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-6",
+     1.24,
+     9.24
+    ],
+    [
+     "okutama-1-1-3",
+     25.69,
+     34.03
+    ],
+    [
+     "okutama-2-2-6",
+     11.8,
+     20.14
+    ],
+    [
+     "okutama-1-2-7",
+     0,
+     13.75
+    ],
+    [
+     "okutama-1-1-3",
+     1.13,
+     9.13
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-run-2.2.6",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-run-1.1.3",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-run-1.2.7",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "43187665fe",
+    "clips": {
+     "43187665fe-a": "no",
+     "43187665fe-b": "yes",
+     "43187665fe-c": "no",
+     "43187665fe-d": "no",
+     "43187665fe-e": "no"
+    },
+    "seen": "a: drone view of a white car parked near a green fence; two people stand at the rear and someone walks along the fence on the left at a normal walking pace from 2.7 to 4.3 s. b: drone view of the dirt baseball field; a person in a red top and white pants runs along the right foul line from 2 to 5 s, and two others in white and grey run near the top-right line from 6 to 7 s. c: same white car scene; a person in blue walks slowly past the front and two stand at the rear. d: wide drone view of the car and field; everyone visible is walking slowly or standing. e: drone view of the infield; one person slowly pulls a blue drag/cart and others walk slowly.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "4400761b24",
+   "versions": {
+    "kabr-flight-feed-0988": 3
+   },
+   "cuts": [
+    [
+     "kabr-120123-0988-13",
+     39.91,
+     53.91
+    ],
+    [
+     "kabr-120123-0988-13",
+     0.3,
+     20.3
+    ],
+    [
+     "kabr-120123-0988-13",
+     85.71,
+     110.21
+    ],
+    [
+     "kabr-120123-0988-15",
+     43.9,
+     68.4
+    ],
+    [
+     "kabr-120123-0988-15",
+     0,
+     26.2
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "kabr-flight-feed-0988",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "kabr-flight-feed-0988",
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      "kabr-flight-feed-0988",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "4400761b24",
+    "clips": {
+     "4400761b24-a": "yes",
+     "4400761b24-b": "no",
+     "4400761b24-c": "no",
+     "4400761b24-d": "yes",
+     "4400761b24-e": "yes"
+    },
+    "seen": "a: middle zebra lowers its head to graze on dry grass from 2 to 10 s, then lifts its head and walks off. b: three zebras walk steadily from left to right (0-20 s); middle zebra never lowers its head to feed. c: at 0 s middle zebra has its head slightly lowered and immediately raises it by 1 s, then stands facing right and slowly steps right until 24 s without feeding. d: middle zebra lowers its head and feeds on dry grass from 1 to 20 s, then lifts its head at 21-24 s. e: middle zebra grazes with head down on dry ground vegetation from 1 to 22 s, then lifts its head at 23-25 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "45e2855b52",
+   "versions": {
+    "notsofar-all-one-products-mtg-32047": 3
+   },
+   "cuts": [
+    [
+     "notsofar-mtg-32047",
+     263.86,
+     271.86
+    ],
+    [
+     "notsofar-mtg-32047",
+     38.81,
+     46.81
+    ],
+    [
+     "notsofar-mtg-32047",
+     196.45,
+     204.45
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "notsofar-all-one-products-mtg-32047",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "45e2855b52",
+    "clips": {
+     "45e2855b52-a": "yes",
+     "45e2855b52-b": "no",
+     "45e2855b52-c": "no"
+    },
+    "seen": "Audio-only clips. a: around 3.5 s a woman says 'sell our product in' (singular 'product', optional under the rule). b: discussion of audience, individuals, restaurants, and targeting; neither 'product' nor 'products' is said. c: discussion of starting on specific channels; neither 'product' nor 'products' is said.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "48b419cd15",
+   "versions": {
+    "starss23-room-phone-room8": 3
+   },
+   "cuts": [
+    [
+     "starss-room8-mix001",
+     53.35,
+     61.35
+    ],
+    [
+     "starss-room8-mix001",
+     120.82,
+     128.82
+    ],
+    [
+     "starss-room8-mix009",
+     172.29,
+     180.29
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "starss23-room-phone-room8",
+      4,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "48b419cd15",
+    "clips": {
+     "48b419cd15-a": "no",
+     "48b419cd15-b": "no",
+     "48b419cd15-c": "yes"
+    },
+    "seen": "a: people sit in a meeting room talking about wearing shorts outdoors; no phone rings. b: a man talks about having a small conversation in the cafeteria; no phone rings. c: a telephone rings twice from about 1 to 4 s and the woman in a light top on the right silences/handles her phone and apologizes.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "4bda6776d1",
+   "versions": {},
+   "cuts": [
+    [
+     "starss-room8-mix001",
+     2.67,
+     12.67
+    ],
+    [
+     "starss-room8-mix001",
+     32.31,
+     42.31
+    ],
+    [
+     "starss-room8-mix009",
+     1.99,
+     11.99
+    ],
+    [
+     "starss-room8-mix009",
+     303.47,
+     313.47
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "4bda6776d1",
+    "clips": {
+     "4bda6776d1-a": "no",
+     "4bda6776d1-b": "no",
+     "4bda6776d1-c": "no",
+     "4bda6776d1-d": "no"
+    },
+    "seen": "a: 360-degree room view; people greet each other ('Hi guys, how are you doing today?'); no telephone rings. b: people talk about wearing woolen sweaters; no telephone rings. c: man suggests chatting about hobbies and asks a woman about hers; no telephone rings. d: woman talks about liking to read as a hobby; no telephone rings.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5120734822",
+   "versions": {
+    "holoassist-asks-z024-02": 2,
+    "holoassist-asks-r140-01": 2,
+    "holoassist-asks-r114-02": 2,
+    "holoassist-asks-r074-04": 2
+   },
+   "cuts": [
+    [
+     "holo-r140-01",
+     31.39,
+     39.39
+    ],
+    [
+     "holo-r074-04",
+     158.58,
+     166.58
+    ],
+    [
+     "holo-z024-02",
+     74.84,
+     82.84
+    ],
+    [
+     "holo-r140-01",
+     224.48,
+     232.48
+    ],
+    [
+     "holo-r114-02",
+     74.98,
+     82.98
+    ],
+    [
+     "holo-r074-04",
+     26.9,
+     34.9
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "holoassist-asks-z024-02",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r140-01",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r114-02",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r074-04",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "5120734822",
+    "clips": {
+     "5120734822-a": "no",
+     "5120734822-b": "no",
+     "5120734822-c": "yes",
+     "5120734822-d": "no",
+     "5120734822-e": "no",
+     "5120734822-f": "yes"
+    },
+    "seen": "a: instructor points out the graphics card and camera wearer only replies \"Okay\" and \"Mm-hmm.\" b: instructor explains attaching the GoPro to the yellow handle; camera wearer says nothing. c: at 3 to 5 s the camera wearer asks \"Should I lock the bottom first?\" and the instructor answers \"No, because they go in from...\" d: camera wearer plugs in a white cable and says \"Okay\" as a statement. e: instructor says to pull the batteries and camera wearer acknowledges \"Oh, the batteries.\" as a statement. f: at 3 to 5 s the camera wearer asks \"We don't have another battery, right? So okay.\" and the instructor replies \"Yeah.\"",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "51ba511aad",
+   "versions": {},
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     710.84,
+     720.84
+    ],
+    [
+     "hdepic-p06-04",
+     2796.54,
+     2806.54
+    ],
+    [
+     "hdepic-p06-04",
+     2778.65,
+     2788.65
+    ],
+    [
+     "hdepic-p06-04",
+     2056.19,
+     2066.19
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "51ba511aad",
+    "clips": {
+     "51ba511aad-a": "no",
+     "51ba511aad-b": "no",
+     "51ba511aad-c": "no",
+     "51ba511aad-d": "no"
+    },
+    "seen": "a: runs a small blender/grinder cup, removes it, and reaches for a bowl on a rack. b: washes a small utensil/blender blade in the sink with a sponge. c: rinses a glass blender jar and a bowl in the sink. d: reads and writes in a notebook on the counter with a pen. No chilli powder is added in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5376cd1f7a",
+   "versions": {
+    "holoassist-asks-r087-05": 2,
+    "holoassist-asks-r194-02": 2,
+    "holoassist-asks-r097-03": 2,
+    "holoassist-asks-r074-04": 2
+   },
+   "cuts": [
+    [
+     "holo-r087-05",
+     163.4,
+     171.4
+    ],
+    [
+     "holo-r097-03",
+     320.08,
+     328.08
+    ],
+    [
+     "holo-r194-02",
+     31.5,
+     39.5
+    ],
+    [
+     "holo-r194-02",
+     181.44,
+     189.44
+    ],
+    [
+     "holo-r097-03",
+     243.2,
+     251.2
+    ],
+    [
+     "holo-r074-04",
+     120.45,
+     128.45
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "holoassist-asks-r087-05",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "holoassist-asks-r194-02",
+      1,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "holoassist-asks-r097-03",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r074-04",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "5376cd1f7a",
+    "clips": {
+     "5376cd1f7a-a": "yes",
+     "5376cd1f7a-b": "no",
+     "5376cd1f7a-c": "yes",
+     "5376cd1f7a-d": "no",
+     "5376cd1f7a-e": "yes",
+     "5376cd1f7a-f": "yes"
+    },
+    "seen": "a: folds legs on a white wheeled stand; at 3.5 s the camera wearer asks 'That?' and the instructor replies 'Yep.' b: places a white device into a black foam case; no question from the camera wearer. c: at 3-4 s the camera wearer asks 'You mean laying flat?' and the instructor answers 'Yes.' d: slides open the side panel of a black computer tower; no speech. e: at 3-4 s the camera wearer asks 'Should I turn it off?' and the instructor answers 'Yeah.' f: picks up an action camera mount clip and at 3-4 s asks 'Like that?'; instructor replies 'Uh, not that one.'",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "53f45f2898",
+   "versions": {
+    "okutama-every-lie-noon": 1,
+    "okutama-lie-1.2.11": 1,
+    "okutama-lie-2.1.5": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-2-6",
+     0,
+     15.68
+    ],
+    [
+     "okutama-1-2-8",
+     31.37,
+     50.05
+    ],
+    [
+     "okutama-1-2-11",
+     50.48,
+     58.48
+    ],
+    [
+     "okutama-1-2-11",
+     0,
+     4.97
+    ],
+    [
+     "okutama-2-2-8",
+     0.22,
+     5.19
+    ],
+    [
+     "okutama-2-1-5",
+     5.98,
+     13.98
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-lie-noon",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-lie-noon",
+      5,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-lie-noon",
+      2,
+      false
+     ],
+     [
+      "okutama-lie-1.2.11",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-lie-2.1.5",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "53f45f2898",
+    "clips": {
+     "53f45f2898-a": "yes",
+     "53f45f2898-b": "yes",
+     "53f45f2898-c": "no",
+     "53f45f2898-d": "no",
+     "53f45f2898-e": "no",
+     "53f45f2898-f": "yes"
+    },
+    "seen": "a: drone view of the foul line; a person in a white jacket lies flat on a red stretcher/cot from 0 to 12 s before sitting/standing up. b: higher drone view of the same red stretcher/cot near the dugout with the person lying flat on it. c: at 0-1.5 s a person stands/walks near a folding table on the grass; from 2 to 8 s the drone shows distant mountains and stands. d: people stand and crouch around a table and white object/cooler on the grass; nobody lies down. e: empty dirt field with a person walking in at the bottom edge from 2 to 4 s. f: a person in dark clothes walks onto a white sheet/tarp, lies down flat at 2-4 s, and sits up at 5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "544c783f97",
+   "versions": {},
+   "cuts": [
+    [
+     "mevauav-44",
+     36.76,
+     46.76
+    ],
+    [
+     "mevauav-44",
+     311.52,
+     321.52
+    ],
+    [
+     "mevauav-44",
+     127.14,
+     137.14
+    ],
+    [
+     "mevauav-27",
+     271.91,
+     281.91
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "544c783f97",
+    "clips": {
+     "544c783f97-a": "no",
+     "544c783f97-b": "no",
+     "544c783f97-c": "no",
+     "544c783f97-d": "no"
+    },
+    "seen": "a: drone footage starts high in the air above a campus parking lot and paths and tilts up; no takeoff. b: static high aerial shot looking down at a circular driveway and plaza; no takeoff. c: high aerial shot already airborne over campus buildings and grounds; no takeoff. d: static high aerial shot of the circular driveway and campus building; no takeoff.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "557316ffeb",
+   "versions": {
+    "meva-count-person_talks_on_phone-site-bus-2018-03-11": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-14-20-01-14-25-01-bus-G506",
+     13.84,
+     42.54
+    ],
+    [
+     "meva-2018-03-11-14-20-01-14-25-01-bus-G506",
+     168.26,
+     196.96
+    ],
+    [
+     "meva-2018-03-11-14-20-01-14-25-01-bus-G506",
+     264.3,
+     293.0
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "meva-count-person_talks_on_phone-site-bus-2018-03-11",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "557316ffeb",
+    "clips": {
+     "557316ffeb-a": "no",
+     "557316ffeb-b": "yes",
+     "557316ffeb-c": "yes"
+    },
+    "seen": "a: empty bus station entrance; no one appears near the building. b: a person in a grey hoodie stands by the right bench and column (0-19 s) then walks to the right side (20-28 s) holding a phone/hand to the right side of their head throughout. c: a person in a grey hoodie walks from the left past the front doors toward the right side, holding a phone to the side of their head for most of the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "55eddd2570",
+   "versions": {
+    "holoassist-fixed-z190-03": 2,
+    "holoassist-fixed-z064-03": 2,
+    "holoassist-fixed-z131-07": 2
+   },
+   "cuts": [
+    [
+     "holo-z190-03",
+     38.12,
+     58.12
+    ],
+    [
+     "holo-z064-03",
+     32.4,
+     50.5
+    ],
+    [
+     "holo-z130-01",
+     137.28,
+     157.28
+    ],
+    [
+     "holo-z130-01",
+     164.2,
+     183.1
+    ],
+    [
+     "holo-z064-03",
+     128.6,
+     146.4
+    ],
+    [
+     "holo-z131-07",
+     452.35,
+     471.25
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "holoassist-fixed-z190-03",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-fixed-z064-03",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "holoassist-fixed-z064-03",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-fixed-z131-07",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "55eddd2570",
+    "clips": {
+     "55eddd2570-a": "yes",
+     "55eddd2570-b": "yes",
+     "55eddd2570-c": "no",
+     "55eddd2570-d": "no",
+     "55eddd2570-e": "yes",
+     "55eddd2570-f": "yes"
+    },
+    "seen": "a: white cross-leg stand assembled the wrong way around (0-8 s); instructor says around 9-11 s it is the wrong way around and to turn it around. b: GoPro battery; at 0-2 s tries inserting a battery while the old one is still inside (instructor corrects), and at 8-10 s holds the battery backwards (instructor corrects). c: black metal table assembly; only metallic sounds, no instructor speaking or correcting. d: continued black metal table assembly; no instructor speaking or correcting. e: GoPro power; presses the top button at 6-7 s to turn it on, and instructor says at 8-9 s that is the record button. f: black rolling cart frame; starts on the upper/middle screw at 5-6 s, instructor corrects them at 7-9 s to start with the bottom screws first.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "575fce04cd",
+   "versions": {
+    "roundabout-picture-60af771951": 2
+   },
+   "cuts": [
+    [
+     "roundabout-cam2",
+     360.0,
+     375.0
+    ],
+    [
+     "roundabout-cam2",
+     60.12,
+     75.12
+    ],
+    [
+     "roundabout-cam2",
+     255.31,
+     270.31
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "roundabout-picture-60af771951",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "575fce04cd",
+    "clips": {
+     "575fce04cd-a": "yes",
+     "575fce04cd-b": "no",
+     "575fce04cd-c": "no"
+    },
+    "seen": "a: from about 6 to 13 s the matching teal SUV with a black panoramic glass roof, black roof rails, teal shark-fin antenna, tinted rear windows, and 5-split-spoke silver-and-black wheels drives around the roundabout and exits at the bottom left. b: white, grey, and dark SUVs/cars, a maroon minivan, and a blue-and-white van drive through; no teal SUV. c: a white van, silver SUV, black SUV, and grey minivan drive through; no teal SUV.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "58ebe2da90",
+   "versions": {
+    "kabr-flight-run-0006": 3,
+    "kabr-flight-run-0023": 3
+   },
+   "cuts": [
+    [
+     "kabr-17012023-0006-59",
+     57.02,
+     69.24
+    ],
+    [
+     "kabr-17012023-0006-56",
+     17.75,
+     29.97
+    ],
+    [
+     "kabr-130123-0023-48",
+     6.7,
+     16.55
+    ],
+    [
+     "kabr-17012023-0006-57",
+     62.7,
+     69.24
+    ],
+    [
+     "kabr-17012023-0006-57",
+     39.48,
+     49.33
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "kabr-flight-run-0006",
+      3,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "kabr-flight-run-0023",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "kabr-flight-run-0006",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "58ebe2da90",
+    "clips": {
+     "58ebe2da90-a": "yes",
+     "58ebe2da90-b": "no",
+     "58ebe2da90-c": "yes",
+     "58ebe2da90-d": "yes",
+     "58ebe2da90-e": "no"
+    },
+    "seen": "a: drone follows a zebra that runs/gallops kicking up dust from 3 to 11 s. b: middle zebra walks steadily across red dirt past bushes; another zebra off to the right trots briefly to catch up. c: single zebra in the middle trots briskly along a dirt path, clearly bounding/trotting from 2.5 to 5 s. d: middle zebra walks briefly then breaks into a trot/canter from 2 to 6 s. e: middle zebra walks slowly through bushes throughout the whole clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5be01a2f97",
+   "versions": {},
+   "cuts": [
+    [
+     "mevauav-27",
+     576.92,
+     586.92
+    ],
+    [
+     "mevauav-27",
+     485.97,
+     495.97
+    ],
+    [
+     "mevauav-44",
+     188.06,
+     198.06
+    ],
+    [
+     "mevauav-27",
+     223.03,
+     233.03
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "5be01a2f97",
+    "clips": {
+     "5be01a2f97-a": "no",
+     "5be01a2f97-b": "no",
+     "5be01a2f97-c": "no",
+     "5be01a2f97-d": "no"
+    },
+    "seen": "All four clips are high-altitude aerial drone views hovering over TRIO ACADEMY, its roundabout driveway, parking lot, grassy field, and white sheds. a and b: essentially static overhead views with no drone taking off visible. c: people walk in a line along the path toward the white sheds/road; no drone takeoff visible. d: a couple of people walk near the red vehicle in the roundabout (0-3 s); no drone takeoff visible.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5e42eeb2c5",
+   "versions": {
+    "meva-all-person_enters_vehicle-site-hospital-2018-03-15": 4
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-00-07-15-05-07-hospital-G436",
+     100.08,
+     108.08
+    ],
+    [
+     "meva-2018-03-15-15-00-07-15-05-07-hospital-G436",
+     207.9,
+     215.9
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     114.74,
+     122.74
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-person_enters_vehicle-site-hospital-2018-03-15",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "5e42eeb2c5",
+    "clips": {
+     "5e42eeb2c5-a": "no",
+     "5e42eeb2c5-b": "yes",
+     "5e42eeb2c5-c": "no"
+    },
+    "seen": "a: a light blue/silver sedan drives toward the bottom of the frame and pedestrians walk along the left sidewalk; nobody gets into a vehicle. b: a white bus is stopped on the left; between 0 and 2.5 s two people standing right at the open front doorway (brown/tan top and white jacket/pinkish pants) step into the bus and disappear inside. c: a person in a light blue jacket exits the white bus and walks down the sidewalk away from it (1-7 s); on the right near the tree a maroon car parks and people stand/walk outside it without getting in.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "69bd4b58f9",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-r114-02",
+     267.16,
+     277.16
+    ],
+    [
+     "holo-r087-05",
+     705.41,
+     715.41
+    ],
+    [
+     "holo-r074-04",
+     46.97,
+     56.97
+    ],
+    [
+     "holo-r114-02",
+     46.37,
+     56.37
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "69bd4b58f9",
+    "clips": {
+     "69bd4b58f9-a": "no",
+     "69bd4b58f9-b": "no",
+     "69bd4b58f9-c": "no",
+     "69bd4b58f9-d": "no"
+    },
+    "seen": "a: person packs white-hubbed wheels into a foam-lined case; only handling sounds, no speech. b: person places a wheel into the lid foam slot and secures elastic straps; no speech. c: person holds a GoPro over a desk while the instructor says 'Perfect. Now you are going to change the micro SD card.'; camera wearer asks no question. d: person lifts a white device into a black hard case while the instructor quietly says to put it in the box around 4 s; camera wearer asks no question.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6aed727e4d",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-z162-03",
+     222.81,
+     232.81
+    ],
+    [
+     "holo-z162-03",
+     76.13,
+     86.13
+    ],
+    [
+     "holo-z162-03",
+     361.03,
+     371.03
+    ],
+    [
+     "holo-z191-10",
+     52.58,
+     62.58
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "6aed727e4d",
+    "clips": {
+     "6aed727e4d-a": "no",
+     "6aed727e4d-b": "yes",
+     "6aed727e4d-c": "no",
+     "6aed727e4d-d": "no"
+    },
+    "seen": "a: person holds an Allen key and small screw while walking to the metal rack; nothing drops. b: while trying to insert a small black screw into the metal frame, it slips from the person's fingers and drops onto the white table around 5-6 s, then they reach down for it. c: person tightens a screw, flips the metal rack, and inserts another screw cleanly into the hole without dropping it. d: person moves caster wheels aside, picks up a small wrench, and shifts the rolling cart; nothing is dropped by accident.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6b20597d78",
+   "versions": {},
+   "cuts": [
+    [
+     "mevauav-44",
+     355.36,
+     365.36
+    ],
+    [
+     "mevauav-44",
+     22.85,
+     32.85
+    ],
+    [
+     "mevauav-44",
+     12.18,
+     22.18
+    ],
+    [
+     "mevauav-44",
+     84.86,
+     94.86
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "6b20597d78",
+    "clips": {
+     "6b20597d78-a": "no",
+     "6b20597d78-b": "no",
+     "6b20597d78-c": "no",
+     "6b20597d78-d": "no"
+    },
+    "seen": "All four clips start with the drone already high in the air filming a campus, roundabout, path, and parking lot. None show a drone taking off from the ground.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6e98c2e3d3",
+   "versions": {
+    "meva-all-hand_interacts_with_person-hour-2018-03-07-21": 3,
+    "meva-count-hand_interacts_with_person-hour-2018-03-07-21": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G509",
+     0.23,
+     17.83
+    ],
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G509",
+     109.07,
+     126.67
+    ],
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G509",
+     170.8,
+     188.4
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "meva-all-hand_interacts_with_person-hour-2018-03-07-21",
+      0,
+      false
+     ],
+     [
+      "meva-count-hand_interacts_with_person-hour-2018-03-07-21",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "6e98c2e3d3",
+    "clips": {
+     "6e98c2e3d3-a": "no",
+     "6e98c2e3d3-b": "no",
+     "6e98c2e3d3-c": "yes"
+    },
+    "seen": "a: a group of people walk up the stairs out of an underpass without touching each other. b: two women walk up the stairs side by side without touching; two distant figures emerge in shadow at 15-17 s. c: a man in a grey top and a woman in a brown hat/tan coat walk down the stairs; from 4 s to 14 s the woman puts her gloved left hand on the man's right arm/shoulder and keeps it there while descending.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "73f08f356c",
+   "versions": {},
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     522.88,
+     532.88
+    ],
+    [
+     "hdepic-p06-04",
+     2826.4,
+     2836.4
+    ],
+    [
+     "hdepic-p06-04",
+     658.04,
+     668.04
+    ],
+    [
+     "hdepic-p06-04",
+     171.65,
+     181.65
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "73f08f356c",
+    "clips": {
+     "73f08f356c-a": "no",
+     "73f08f356c-b": "no",
+     "73f08f356c-c": "no",
+     "73f08f356c-d": "no"
+    },
+    "seen": "a: person chops tomatoes on a wooden board and puts pieces into a blender cup; no chilli powder added. b: person washes hands at the kitchen sink; no chilli powder added. c: person writes in a notebook (0-3 s) then cuts a garlic clove beside chopped tomatoes (6-9 s); no chilli powder added. d: person cuts and peels a red onion over a grey plate; no chilli powder added.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "77c4941953",
+   "versions": {},
+   "cuts": [
+    [
+     "roundabout-cam2",
+     286.4,
+     296.4
+    ],
+    [
+     "roundabout-cam2",
+     131.64,
+     141.64
+    ],
+    [
+     "roundabout-cam2",
+     13.44,
+     23.44
+    ],
+    [
+     "roundabout-cam2",
+     182.2,
+     192.2
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "77c4941953",
+    "clips": {
+     "77c4941953-a": "no",
+     "77c4941953-b": "no",
+     "77c4941953-c": "no",
+     "77c4941953-d": "no"
+    },
+    "seen": "The pictured vehicle is a teal SUV with a black panoramic roof, black roof rails, teal shark-fin antenna, two-tone 5-spoke wheels, and silver lower rear bumper trim. a: white sedan, dark dump truck, black SUV, black pickup, silver SUV. b: maroon tanker truck, red dump truck, white van with green stripe, white car, white SUV, black SUV, silver sedan. c: black SUV/wagon, dark blue/grey SUV, silver sedan, maroon SUV, dark grey sedan, white SUV, black SUV. d: white SUV, grey/slate-blue hatchback/MPV with solid grey roof (not teal), maroon car, black sedan. The pictured teal SUV does not appear in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "79c2e445a8",
+   "versions": {
+    "okutama-every-shake-morning": 1,
+    "okutama-shake-1.1.1": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-1",
+     8.94,
+     19.32
+    ],
+    [
+     "okutama-2-1-8",
+     51.86,
+     62.24
+    ],
+    [
+     "okutama-1-1-9",
+     74.26,
+     84.64
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      0,
+      false
+     ],
+     [
+      "okutama-shake-1.1.1",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "79c2e445a8",
+    "clips": {
+     "79c2e445a8-a": "yes",
+     "79c2e445a8-b": "no",
+     "79c2e445a8-c": "no"
+    },
+    "seen": "a: checked at high resolution; on the dirt infield near the center, two people (dark/grey and white tops) reach out and shake/hold hands at 2-6 s. b: drone pans around the baseball field; people near the outfield, bleachers and benches are walking/standing apart with no hand-shaking or hand-holding seen. c: top-down rotating drone view of two people by a blue bench casting long shadows; they stay apart on opposite sides of the bench without shaking or holding hands.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "7ca35050ac",
+   "versions": {},
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     2759.21,
+     2769.21
+    ],
+    [
+     "hdepic-p06-04",
+     568.71,
+     578.71
+    ],
+    [
+     "hdepic-p06-04",
+     470.07,
+     480.07
+    ],
+    [
+     "hdepic-p06-04",
+     941.54,
+     951.54
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "7ca35050ac",
+    "clips": {
+     "7ca35050ac-a": "no",
+     "7ca35050ac-b": "no",
+     "7ca35050ac-c": "no",
+     "7ca35050ac-d": "no"
+    },
+    "seen": "a: person rinses a white bowl and a spoon in the kitchen sink. b: person chops tomatoes on a wooden cutting board. c: person slices a tomato on a wooden cutting board. d: person writes in a spiral notebook on the counter. No chilli powder is added in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8383d94ac8",
+   "versions": {
+    "chicago-s111": 2
+   },
+   "cuts": [
+    [
+     "chicago-134",
+     2.0,
+     10.5
+    ],
+    [
+     "chicago-157",
+     17.97,
+     26.47
+    ],
+    [
+     "chicago-157",
+     44.92,
+     53.42
+    ],
+    [
+     "chicago-116",
+     29.53,
+     37.53
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "chicago-s111",
+      1,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "chicago-s111",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "8383d94ac8",
+    "clips": {
+     "8383d94ac8-a": "yes",
+     "8383d94ac8-b": "no",
+     "8383d94ac8-c": "no",
+     "8383d94ac8-d": "yes"
+    },
+    "seen": "a: dusk/night alley bodycam; around 2 s and 5 s the officer asks a colleague 'You're all right? You're all right, right? You good, right?'. b: daytime street; officers discuss where someone pointed and the radio dispatcher asks whether shots were fired by the offender or he just pulled a gun. c: daytime street with officers and radio traffic; nobody asks if a colleague is hurt or all right. d: night inside a patrol car; around 3 s someone asks 'You okay?', then 'Are you?' and 'Yeah.' around 5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "89d4416fe4",
+   "versions": {
+    "holoassist-fixed-z131-07": 2,
+    "holoassist-fixed-z130-01": 2,
+    "holoassist-fixed-r210-01": 2,
+    "holoassist-fixed-z190-03": 2
+   },
+   "cuts": [
+    [
+     "holo-z130-01",
+     247.86,
+     267.76
+    ],
+    [
+     "holo-z131-07",
+     201.18,
+     221.98
+    ],
+    [
+     "holo-z130-01",
+     10.7,
+     30.6
+    ],
+    [
+     "holo-r210-01",
+     152.5,
+     183.3
+    ],
+    [
+     "holo-r210-01",
+     233.89,
+     251.59
+    ],
+    [
+     "holo-z190-03",
+     61.02,
+     78.72
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "holoassist-fixed-z131-07",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-fixed-z130-01",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-fixed-r210-01",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "holoassist-fixed-z190-03",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "89d4416fe4",
+    "clips": {
+     "89d4416fe4-a": "no",
+     "89d4416fe4-b": "yes",
+     "89d4416fe4-c": "yes",
+     "89d4416fe4-d": "yes",
+     "89d4416fe4-e": "no",
+     "89d4416fe4-f": "yes"
+    },
+    "seen": "a: person assembles a black metal shelf with only metal clanking audio; no instructor speaks or corrects them. b: person tightens lower basket of rolling cart (0-7 s); at 8-11 s instructor corrects them saying to finish screwing the top box first, so they move to the top basket. c: person tries attaching a leg to the wrong shelf at 8 s; at 10 s instructor corrects them that it goes on the bottom layer first. d: person tries to insert a RAM stick backwards into a motherboard slot (7-25 s); instructor tells them to check if the slot/notch matches together (27 s). e: person closes a PC case panel and moves the tower under the desk as instructed, with no correction. f: person starts placing the white metal ring on the table frame (0-7 s); at 8-10 s instructor corrects them to first put the longest screw in the top center.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8afc65a080",
+   "versions": {
+    "meva-count-person_loads_vehicle-day-2018-03-15": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     167.0,
+     180.2
+    ],
+    [
+     "meva-2018-03-15-15-35-00-15-40-00-school-G339",
+     107.4,
+     118.4
+    ],
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     258.2,
+     266.2
+    ],
+    [
+     "meva-2018-03-15-15-35-00-15-40-00-school-G339",
+     163.58,
+     174.58
+    ],
+    [
+     "meva-2018-03-15-15-15-00-15-20-00-school-G424",
+     144.37,
+     155.37
+    ],
+    [
+     "meva-2018-03-15-15-15-00-15-20-00-school-G424",
+     5.5,
+     16.4
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-count-person_loads_vehicle-day-2018-03-15",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-count-person_loads_vehicle-day-2018-03-15",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-count-person_loads_vehicle-day-2018-03-15",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "meva-count-person_loads_vehicle-day-2018-03-15",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "8afc65a080",
+    "clips": {
+     "8afc65a080-a": "yes",
+     "8afc65a080-b": "yes",
+     "8afc65a080-c": "no",
+     "8afc65a080-d": "no",
+     "8afc65a080-e": "no",
+     "8afc65a080-f": "yes"
+    },
+    "seen": "a: by the blue charter bus, a person bends down to put a light-colored bag into the open lower luggage bay at 8-12 s. b: in the parking lot, a person in dark clothes rolls a black suitcase up to a white SUV and loads it into the open hatch at 5-10 s. c: cyclist passes in front of a parked red sedan; a person standing by the open trunk closes the lid at 4-5 s without any object seen going in. d: white Jeep SUV drives past (0-4 s), then cut to wide campus/gas station shot with people walking and cycling; no loading. e: wide parking lot shot with a red sedan backing out and driving left; no loading. f: wider angle of the same moment as b; person in dark clothes loads the large black suitcase into the white SUV hatch at 0-9 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8f0e5f6c74",
+   "versions": {
+    "hdepic-addall-c7567b9be6": 3
+   },
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     2865.07,
+     2874.06
+    ],
+    [
+     "hdepic-p06-04",
+     1371.0,
+     1379.99
+    ],
+    [
+     "hdepic-p06-04",
+     2935.82,
+     2944.81
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "hdepic-addall-c7567b9be6",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "8f0e5f6c74",
+    "clips": {
+     "8f0e5f6c74-a": "no",
+     "8f0e5f6c74-b": "yes",
+     "8f0e5f6c74-c": "no"
+    },
+    "seen": "a: person dries hands with a checkered towel near the stove and turns toward the sink. b: from 0 to 7 s the person takes a glass jar of red-orange chilli powder with a green lid, scoops a spoonful, and adds it to the small white spice-mix bowl at about 4 s. c: person runs water over a pan in the sink and picks up a green container of cooked food and its lid.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "91d327b3c7",
+   "versions": {},
+   "cuts": [
+    [
+     "notsofar-mtg-30881",
+     283.12,
+     293.12
+    ],
+    [
+     "notsofar-mtg-30881",
+     182.46,
+     192.46
+    ],
+    [
+     "notsofar-mtg-30881",
+     310.84,
+     320.84
+    ],
+    [
+     "notsofar-mtg-30881",
+     108.21,
+     118.21
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "91d327b3c7",
+    "clips": {
+     "91d327b3c7-a": "no",
+     "91d327b3c7-b": "no",
+     "91d327b3c7-c": "no",
+     "91d327b3c7-d": "no"
+    },
+    "seen": "Sound-only clips. a: people talk about microphone permissions; nobody says somewhere. b: a speaker describes scrolling down to go to the next page; nobody says somewhere. c: people talk about tablet speakers; nobody says somewhere. d: people talk about going into settings and being on Wi-Fi; nobody says somewhere.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "929e59f230",
+   "versions": {
+    "holoassist-asks-r140-01": 2,
+    "holoassist-asks-r194-02": 2,
+    "holoassist-asks-r090-02": 2
+   },
+   "cuts": [
+    [
+     "holo-r140-01",
+     64.51,
+     72.51
+    ],
+    [
+     "holo-r140-01",
+     216.88,
+     224.88
+    ],
+    [
+     "holo-r194-02",
+     26.7,
+     34.7
+    ],
+    [
+     "holo-z024-02",
+     125.31,
+     133.31
+    ],
+    [
+     "holo-r090-02",
+     26.03,
+     34.03
+    ],
+    [
+     "holo-r090-02",
+     166.53,
+     174.53
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "holoassist-asks-r140-01",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r140-01",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-asks-r194-02",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "holoassist-asks-r090-02",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "929e59f230",
+    "clips": {
+     "929e59f230-a": "no",
+     "929e59f230-b": "yes",
+     "929e59f230-c": "yes",
+     "929e59f230-d": "no",
+     "929e59f230-e": "no",
+     "929e59f230-f": "yes"
+    },
+    "seen": "a: instructor says to push down and pull out; camera wearer repeats the instructions as statements, no question. b: at 3 to 4 s the camera wearer asks \"Power?\" while plugging in the power cable and the instructor answers \"Yeah.\" c: at 3 to 5 s the camera wearer asks \"mean this part down?\" and the instructor replies \"the other way.\" d: camera wearer silently attaches a screw to white furniture legs with only metallic clinking. e: only the instructor speaks about the shift arm; camera wearer asks nothing. f: at 2 to 5 s the camera wearer asks \"Do you want me to go take it apart?\" and the instructor answers \"Oh yes, finish taking it apart.\"",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "933b3e9ca6",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-z191-10",
+     29.73,
+     39.73
+    ],
+    [
+     "holo-z162-03",
+     143.24,
+     153.24
+    ],
+    [
+     "holo-z191-10",
+     40.21,
+     50.21
+    ],
+    [
+     "holo-z162-03",
+     265.38,
+     275.38
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "933b3e9ca6",
+    "clips": {
+     "933b3e9ca6-a": "no",
+     "933b3e9ca6-b": "no",
+     "933b3e9ca6-c": "no",
+     "933b3e9ca6-d": "yes"
+    },
+    "seen": "a: person unscrews a caster wheel from the black cart and intentionally sets it on the white table at 5 s. b: person with red nails uses an Allen key to tighten and insert a screw from a pile without dropping anything. c: person unscrews a caster wheel and places it down on the table at 4 to 4.5 s while moving on to the next wheel. d: at 5.5 to 6.5 s, as the person turns the black metal frame, an unattached black metal leg slips off and clatters loudly onto the white table.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "940a909ed2",
+   "versions": {
+    "chicago-s025": 2
+   },
+   "cuts": [
+    [
+     "chicago-302",
+     22.37,
+     28.77
+    ],
+    [
+     "chicago-241",
+     31.97,
+     41.97
+    ],
+    [
+     "chicago-280",
+     43.0,
+     51.0
+    ],
+    [
+     "chicago-280",
+     27.66,
+     34.06
+    ],
+    [
+     "chicago-302",
+     53.67,
+     60.07
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "chicago-s025",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s025",
+      1,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "chicago-s025",
+      2,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "940a909ed2",
+    "clips": {
+     "940a909ed2-a": "no",
+     "940a909ed2-b": "yes",
+     "940a909ed2-c": "yes",
+     "940a909ed2-d": "no",
+     "940a909ed2-e": "yes"
+    },
+    "seen": "a: officer walks through a gate past a house; only breathing and brief unintelligible radio, neither street name. b: driving a patrol car, radio says 'between Meade and McVicker, 21 to 61 Meade' around 2-5 s. c: officer in parked car says 'So he's supposed to be between Meade and McVicker, unless he got west of here or something' around 1-6 s. d: camera faces steering wheel inside parked car; only quiet rustling. e: walking down an alley, radio says 'between Meade and McVicker' around 3-6 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "948936a778",
+   "versions": {
+    "roundabout-kind-red-lorry-cam4": 3
+   },
+   "cuts": [
+    [
+     "roundabout-cam4",
+     472.81,
+     497.28
+    ],
+    [
+     "roundabout-cam4",
+     396.53,
+     421.0
+    ],
+    [
+     "roundabout-cam4",
+     134.08,
+     158.55
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "roundabout-kind-red-lorry-cam4",
+      4,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "948936a778",
+    "clips": {
+     "948936a778-a": "no",
+     "948936a778-b": "yes",
+     "948936a778-c": "no"
+    },
+    "seen": "a: only cars, SUVs, pickups, and a patterned car pass; no heavy lorry. b: from about 7 s to 21 s a heavy cement mixer lorry with a red cab and white/red-striped drum enters the roundabout from the top road, drives around behind the monument, and exits down the left road. c: only maroon/red SUV, grey SUV, white hatchback, silver SUV, and black sedan; no lorry.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "94af432a5f",
+   "versions": {
+    "okutama-every-shake-morning": 1,
+    "okutama-shake-1.1.6": 1,
+    "okutama-shake-2.1.6": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-1-6",
+     5.13,
+     13.13
+    ],
+    [
+     "okutama-1-1-6",
+     39.84,
+     47.84
+    ],
+    [
+     "okutama-2-1-4",
+     55.22,
+     63.22
+    ],
+    [
+     "okutama-2-1-6",
+     37.84,
+     45.84
+    ],
+    [
+     "okutama-1-1-1",
+     52.52,
+     60.86
+    ],
+    [
+     "okutama-1-1-4",
+     42.38,
+     50.72
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      9,
+      false
+     ],
+     [
+      "okutama-shake-1.1.6",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      20,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      25,
+      false
+     ],
+     [
+      "okutama-shake-2.1.6",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      4,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "94af432a5f",
+    "clips": {
+     "94af432a5f-a": "no",
+     "94af432a5f-b": "yes",
+     "94af432a5f-c": "no",
+     "94af432a5f-d": "yes",
+     "94af432a5f-e": "no",
+     "94af432a5f-f": "no"
+    },
+    "seen": "a: high drone view of a sports field, people spread out walking and one in red pulls a blue cart; nobody shakes or holds hands. b: closer drone view; from about 3.0 to 4.5 s a person in a dark patterned jacket and a person in a grey top with green shoes shake hands on the grass. c: top-down view of four people gathered near a white sheet and walking away; no handshake or holding hands. d: higher drone view of the same scene as b; from about 3.0 to 4.5 s the same two people stand facing each other and shake hands on the grass. e: high drone view of the empty dirt infield and distant sideline; no handshake. f: top-down view near the grass edge and white line as a small drone passes; people stand and walk apart with no handshake.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "97ce373888",
+   "versions": {},
+   "cuts": [
+    [
+     "chicago-116",
+     11.2,
+     21.2
+    ],
+    [
+     "chicago-116",
+     0.66,
+     10.66
+    ],
+    [
+     "chicago-134",
+     20.16,
+     30.16
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "97ce373888",
+    "clips": {
+     "97ce373888-a": "no",
+     "97ce373888-b": "no",
+     "97ce373888-c": "yes"
+    },
+    "seen": "a: patrol car interior at night; starts with 'no one is shot', siren and radio chatter about lights activated; no question about whether a colleague is hurt. b: at 4-6 s radio dispatcher asks '1799, is there someone shot at the scene?' and the officer answers 'Negative, no one shot' (general question about anyone shot, not specifically asking if an officer/colleague is hurt). c: at 0-2 s radio dispatcher asks if any officers are injured on scene, and the officer replies at 3-6 s that they just checked each other and were not hit.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "9e54fb6be7",
+   "versions": {
+    "starss23-room-phone-room8": 3,
+    "starss23-all-phone-room8-mix001": 3
+   },
+   "cuts": [
+    [
+     "starss-room8-mix009",
+     169.79,
+     177.79
+    ],
+    [
+     "starss-room8-mix009",
+     266.93,
+     274.93
+    ],
+    [
+     "starss-room8-mix005",
+     143.51,
+     151.51
+    ],
+    [
+     "starss-room8-mix001",
+     98.52,
+     106.52
+    ],
+    [
+     "starss-room8-mix009",
+     167.29,
+     175.29
+    ],
+    [
+     "starss-room8-mix005",
+     117.39,
+     125.39
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "starss23-room-phone-room8",
+      3,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "starss23-room-phone-room8",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "starss23-all-phone-room8-mix001",
+      0,
+      false
+     ],
+     [
+      "starss23-room-phone-room8",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "starss23-room-phone-room8",
+      2,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "9e54fb6be7",
+    "clips": {
+     "9e54fb6be7-a": "yes",
+     "9e54fb6be7-b": "no",
+     "9e54fb6be7-c": "yes",
+     "9e54fb6be7-d": "yes",
+     "9e54fb6be7-e": "yes",
+     "9e54fb6be7-f": "no"
+    },
+    "seen": "a: a telephone ringtone/chime rings loudly three times starting around 1.5 s, 4 s, and 6.5 s. b: quiet conversation in the room with no telephone ring. c: the same telephone ringtone/chime rings around 3.5 to 4.5 s. d: the same ringtone/chime rings around 4.0 to 5.0 s after someone speaks. e: the same ringtone/chime rings twice starting around 3.5 s and 6 s. f: quiet conversation with no telephone ring.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a2da833ca1",
+   "versions": {
+    "okutama-every-lie-noon": 1,
+    "okutama-lie-2.2.8": 1,
+    "okutama-lie-1.1.7": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-8",
+     25.46,
+     33.47
+    ],
+    [
+     "okutama-2-2-2",
+     10.68,
+     24.02
+    ],
+    [
+     "okutama-1-1-8",
+     35.97,
+     42.33
+    ],
+    [
+     "okutama-1-2-10",
+     48.72,
+     55.08
+    ],
+    [
+     "okutama-1-1-7",
+     58.73,
+     77.74
+    ],
+    [
+     "okutama-1-2-11",
+     25.14,
+     38.48
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-lie-noon",
+      10,
+      false
+     ],
+     [
+      "okutama-lie-2.2.8",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-lie-noon",
+      8,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-lie-noon",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-lie-1.1.7",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "a2da833ca1",
+    "clips": {
+     "a2da833ca1-a": "no",
+     "a2da833ca1-b": "yes",
+     "a2da833ca1-c": "no",
+     "a2da833ca1-d": "yes",
+     "a2da833ca1-e": "no",
+     "a2da833ca1-f": "no"
+    },
+    "seen": "a: ascending drone view over dirt field; person in blue walks left, two people near a grey bench on the right stand/crouch next to an orange item; no one lies down. b: on the left grass strip on a white tarp, a person in a grey top and dark pants lies flat on their back from about 2 to 7 s (arms behind head at 4-6 s), then sits up by 8-10 s. c: outfield grass and dirt near stands; empty white cloth on the grass and people walking/standing; no one lies down. d: angled view over outfield grass; person in a dark top and light pants reclines at 0 s and lies flat on their back on a white mat from about 1 to 5 s. e: circling view of wet infield; people sit upright on a bench and two stand in the infield; no one lies down. f: outfield grass with empty white mat and empty orange bench/stretcher; people walk/stand nearby; no one lies down.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a2e97f5db1",
+   "versions": {
+    "meva-count-person_reads_document-day-2018-03-05": 3,
+    "meva-count-person_reads_document-site-school-2018-03-13": 3,
+    "meva-all-person_reads_document-day-2018-03-13": 3,
+    "meva-all-person_reads_document-day-2018-03-09": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     83.5,
+     147.5
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     41.29,
+     53.09
+    ],
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G330",
+     245.3,
+     256.1
+    ],
+    [
+     "meva-2018-03-13-17-25-00-17-29-46-school-G421",
+     0,
+     62.0
+    ],
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G330",
+     101.78,
+     163.78
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G336",
+     203.3,
+     215.1
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-count-person_reads_document-day-2018-03-05",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-count-person_reads_document-day-2018-03-05",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-count-person_reads_document-site-school-2018-03-13",
+      0,
+      false
+     ],
+     [
+      "meva-all-person_reads_document-day-2018-03-13",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_reads_document-day-2018-03-09",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "a2e97f5db1",
+    "clips": {
+     "a2e97f5db1-a": "yes",
+     "a2e97f5db1-b": "no",
+     "a2e97f5db1-c": "yes",
+     "a2e97f5db1-d": "yes",
+     "a2e97f5db1-e": "no",
+     "a2e97f5db1-f": "no"
+    },
+    "seen": "a: waiting room; person in dark hoodie takes a brochure from the rack (0-2 s), sits on the left bench, and reads it continuously from about 14 to 62 s (another person uses a phone). b: same waiting room; two men stand by the door, man in cap sits down without reading, person in dark jacket stands at the window/kiosk; no paper read. c: gymnasium bleachers; person in dark clothes sits holding and looking down at open white papers/booklet throughout the 10 s clip. d: lobby with couches; person in a red vest sits in the blue armchair holding an open white book/paper with both hands and reading it throughout the 62 s clip. e: empty gymnasium with papers lying on bleachers; no people present. f: outdoor roundabout/sidewalk; two people walk past without reading anything.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a61014aa12",
+   "versions": {
+    "meva-all-person_enters_vehicle-site-hospital-2018-03-15": 4
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-00-07-15-05-07-hospital-G436",
+     202.55,
+     210.55
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     37.3,
+     45.3
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     84.47,
+     102.07
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     153.67,
+     164.27
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     13.1,
+     30.7
+    ],
+    [
+     "meva-2018-03-15-15-00-07-15-05-07-hospital-G436",
+     245.06,
+     253.06
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_enters_vehicle-site-hospital-2018-03-15",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_enters_vehicle-site-hospital-2018-03-15",
+      3,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_enters_vehicle-site-hospital-2018-03-15",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_enters_vehicle-site-hospital-2018-03-15",
+      2,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "a61014aa12",
+    "clips": {
+     "a61014aa12-a": "yes",
+     "a61014aa12-b": "yes",
+     "a61014aa12-c": "no",
+     "a61014aa12-d": "yes",
+     "a61014aa12-e": "yes",
+     "a61014aa12-f": "no"
+    },
+    "seen": "a: people walk up to the open door of the white bus and several board from 0 to 7 s. b: a person in dark clothes at the bus door boards and the door closes by about 4 s. c: passengers get off the white bus and walk down the sidewalk while a white pickup drives by; nobody boards. d: a person walks up to a dark blue car stopped on the left, opens the driver's door around 3 s, gets in and closes it by 6 s. e: people are at the open door of the white bus boarding between 0 and 17 s (one enters in the first few seconds, another enters near 15-17 s). f: pedestrians walk away from the white bus and the bus pulls away at 4-7 s; nobody gets into a vehicle.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ae9838dac1",
+   "versions": {
+    "meva-all-person_puts_down_object-cam-G299-2018-03-15": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-00-00-15-05-00-school-G299",
+     163.35,
+     171.35
+    ],
+    [
+     "meva-2018-03-15-15-00-00-15-05-00-school-G299",
+     38.85,
+     46.85
+    ],
+    [
+     "meva-2018-03-15-15-00-00-15-05-00-school-G299",
+     25.55,
+     33.55
+    ],
+    [
+     "meva-2018-03-15-15-00-00-15-05-00-school-G299",
+     210.96,
+     218.96
+    ],
+    [
+     "meva-2018-03-15-15-00-00-15-05-00-school-G299",
+     176.22,
+     184.22
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_puts_down_object-cam-G299-2018-03-15",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_puts_down_object-cam-G299-2018-03-15",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_puts_down_object-cam-G299-2018-03-15",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "ae9838dac1",
+    "clips": {
+     "ae9838dac1-a": "no",
+     "ae9838dac1-b": "no",
+     "ae9838dac1-c": "no",
+     "ae9838dac1-d": "no",
+     "ae9838dac1-e": "no"
+    },
+    "seen": "a: distant gym camera; four people stand/talk by far bleachers near bags already on the floor; no object clearly put down. b: two people sit/stand/move beside bags at far bleachers; no clear putting-down action. c: person in dark top/red pants stands up and leans slightly beside seated person and bags at far bleachers; no object clearly put down. d: person in white hat bounces/dribbles a basketball (does not count) while others stand near bleachers; no object put down. e: woman in red pants walks across court empty-handed while three others stand near bleachers; no object put down.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b264d6ccd4",
+   "versions": {
+    "okutama-every-shake-morning": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-1-4",
+     32.87,
+     40.87
+    ],
+    [
+     "okutama-1-1-4",
+     53.05,
+     61.06
+    ],
+    [
+     "okutama-1-1-1",
+     31.4,
+     39.41
+    ],
+    [
+     "okutama-2-1-4",
+     35.7,
+     43.7
+    ],
+    [
+     "okutama-1-1-9",
+     39.84,
+     47.84
+    ],
+    [
+     "okutama-1-1-9",
+     15.36,
+     23.36
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      17,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      5,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      18,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      12,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "b264d6ccd4",
+    "clips": {
+     "b264d6ccd4-a": "yes",
+     "b264d6ccd4-b": "no",
+     "b264d6ccd4-c": "unclear",
+     "b264d6ccd4-d": "yes",
+     "b264d6ccd4-e": "no",
+     "b264d6ccd4-f": "no"
+    },
+    "seen": "a: oblique view of the field edge with 4 standing people and 1 lying on a white tarp; at 6-7 s the two people in front (white shirt and dark jacket) step close face to face with hands meeting. b: top-down view of the same group; they stay spaced apart before moving out of frame around 5 s. c: wide oblique shot of the diamond; the group of 3 at the upper-left edge is too small and distant to tell whether hands touch. d: same scene as a shifted about 3 s earlier; the two people in front stand face to face and shake/hold hands at 4-5 s before parting at 6 s. e and f: top-down shots of 3 people near a white tarp; the person in a black jacket handles a light-coloured cardboard box on the ground while the others walk past/stand apart, with no shaking or holding hands.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b37b31e151",
+   "versions": {},
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     2506.06,
+     2516.06
+    ],
+    [
+     "hdepic-p06-04",
+     862.03,
+     872.03
+    ],
+    [
+     "hdepic-p06-04",
+     2426.05,
+     2436.05
+    ],
+    [
+     "hdepic-p06-04",
+     1183.16,
+     1193.16
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "b37b31e151",
+    "clips": {
+     "b37b31e151-a": "no",
+     "b37b31e151-b": "no",
+     "b37b31e151-c": "no",
+     "b37b31e151-d": "no"
+    },
+    "seen": "a: picks up a blue mug from the sink rack and sets it on the counter. b: opens a paneer package with scissors and places the block on a chopping board. c: stirs simmering Kadhai Paneer in a pan on the stove with a wooden spoon. d: fetches a small spoon and a red-lid jar, then writes in a notebook while holding the jar; does not add chilli powder to any bowl.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b383f039fe",
+   "versions": {
+    "meva-all-vehicle_turns_right-site-school-2018-03-12": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     205.74,
+     216.44
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     16.3,
+     26.4
+    ],
+    [
+     "meva-2018-03-12-10-45-01-10-50-01-school-G328",
+     7.9,
+     18.6
+    ],
+    [
+     "meva-2018-03-12-10-05-01-10-10-01-school-G328",
+     236.94,
+     247.64
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-vehicle_turns_right-site-school-2018-03-12",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-vehicle_turns_right-site-school-2018-03-12",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "b383f039fe",
+    "clips": {
+     "b383f039fe-a": "no",
+     "b383f039fe-b": "yes",
+     "b383f039fe-c": "yes",
+     "b383f039fe-d": "yes"
+    },
+    "seen": "a: a maroon SUV drives from the upper right and steers left (counter-clockwise from driver's view) into a parking space beside the tan car; no vehicle turns right. b: a maroon pickup enters from the left and turns right into the far-left parking space (2-7 s). c: a maroon SUV enters from the left and turns right into the parking space beside the tan car (0-10 s). d: a pickup truck drives from the upper-right aisle and turns right (clockwise from driver's view) into the far-right parking space (0-6 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b4a2a8c1b6",
+   "versions": {},
+   "cuts": [
+    [
+     "kabr-17012023-0006-57",
+     28.41,
+     38.41
+    ],
+    [
+     "kabr-17012023-0006-57",
+     0.94,
+     10.94
+    ],
+    [
+     "kabr-17012023-0006-57",
+     49.55,
+     59.55
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "b4a2a8c1b6",
+    "clips": {
+     "b4a2a8c1b6-a": "no",
+     "b4a2a8c1b6-b": "no",
+     "b4a2a8c1b6-c": "no"
+    },
+    "seen": "a: middle zebra walks slowly and steadily to the left for the whole 10 s. b: middle zebra walks left from 0 to 5 s, then slows to a stop and stands from 5 to 10 s. c: middle zebra walks steadily left past bushes for the whole 10 s; none of them break into a trot or run.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b97fb97c88",
+   "versions": {
+    "okutama-every-bench": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-8",
+     7.07,
+     15.74
+    ],
+    [
+     "okutama-2-1-7",
+     52.59,
+     61.26
+    ],
+    [
+     "okutama-1-2-6",
+     0,
+     15.68
+    ],
+    [
+     "okutama-1-2-8",
+     13.63,
+     25.64
+    ],
+    [
+     "okutama-2-2-8",
+     25.46,
+     33.47
+    ],
+    [
+     "okutama-2-1-7",
+     30.9,
+     42.91
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "okutama-every-bench",
+      6,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-bench",
+      2,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-bench",
+      8,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-bench",
+      5,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "b97fb97c88",
+    "clips": {
+     "b97fb97c88-a": "unclear",
+     "b97fb97c88-b": "yes",
+     "b97fb97c88-c": "no",
+     "b97fb97c88-d": "no",
+     "b97fb97c88-e": "unclear",
+     "b97fb97c88-f": "yes"
+    },
+    "seen": "a: top-down drone view over a baseball field; a red/orange bench on the grass near the white line has light/dark shapes on or beside it, too high up to tell clearly if someone is lying on it. b: angled drone view panning across the field; from about 2 to 6 s someone is lying stretched out on the light-blue bench near the left foul line. c: someone lifts and drags a red/orange bench or mat along the foul line while another drags a blue cart; no one lies on a bench. d: people stand and walk on the dirt infield; no one is seen lying on a bench. e: top-down drone view; the top-right red bench and bottom-left blue bench are empty, while a red bench at the far bottom-left edge has something light/dark on it, too small to be sure if it is a person lying down. f: same angled drone view as b; from about 2 to 9 s someone is lying stretched out on the light-blue bench near the left foul line.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ba687789ed",
+   "versions": {
+    "okutama-hug-2.2.1": 1,
+    "okutama-hug-1.1.2": 1,
+    "okutama-hug-2.1.6": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-1",
+     24.33,
+     32.33
+    ],
+    [
+     "okutama-1-1-2",
+     31.99,
+     39.99
+    ],
+    [
+     "okutama-1-1-2",
+     5.67,
+     15.35
+    ],
+    [
+     "okutama-2-1-6",
+     68.7,
+     76.7
+    ],
+    [
+     "okutama-1-1-6",
+     24.08,
+     32.08
+    ],
+    [
+     "okutama-2-2-1",
+     21.32,
+     29.32
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-hug-2.2.1",
+      1,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-hug-1.1.2",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-hug-2.1.6",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-hug-2.2.1",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "ba687789ed",
+    "clips": {
+     "ba687789ed-a": "yes",
+     "ba687789ed-b": "no",
+     "ba687789ed-c": "yes",
+     "ba687789ed-d": "no",
+     "ba687789ed-e": "no",
+     "ba687789ed-f": "no"
+    },
+    "seen": "a: overhead drone shot of a blue bench on the infield and a blue cart near the fence on the bottom right; at 6-7 s two people by the blue cart hug tightly. b: drone view of two people sitting/standing by a blue bench near the dugout and one lying on the grass far left; nobody hugs. c: on the dirt infield, a person in a dark top and one in a white/grey top walk together, hug at 7 s, and step apart at 8 s. d: at 5-7 s three people gather on the lower-right grass and one leans/reaches a hand toward another, but no hug. e: people walk separately across the outfield with clipboards and a blue cart. f: same overhead view as a, shifted earlier; ends at 8 s as the two people near the fence cart walk into frame, before the hug occurs.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "bf9404401a",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-z190-03",
+     99.34,
+     109.34
+    ],
+    [
+     "holo-z130-01",
+     83.89,
+     93.89
+    ],
+    [
+     "holo-z064-03",
+     72.3,
+     82.3
+    ],
+    [
+     "holo-r210-01",
+     265.34,
+     275.34
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "bf9404401a",
+    "clips": {
+     "bf9404401a-a": "no",
+     "bf9404401a-b": "no",
+     "bf9404401a-c": "no",
+     "bf9404401a-d": "no"
+    },
+    "seen": "a: person assembling a white round side table frame; at 5-8 s an instructor reminds them to screw in the bottom of the legs, not correcting a mistake. b: person tightens a screw on a black shelf frame with an Allen wrench; no instructor speaks. c: person holds a GoPro in front of a monitor while the instructor explains where the microSD card slot is; no wrong action or correction. d: person in a room asks how to stop capture after the instructor tells them to stop, and the instructor starts explaining; no wrong action or correction.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "c2d0e5edf9",
+   "versions": {
+    "kabr-flight-run-0006": 3,
+    "kabr-flight-run-0023": 3
+   },
+   "cuts": [
+    [
+     "kabr-17012023-0006-56",
+     62.43,
+     69.24
+    ],
+    [
+     "kabr-130123-0023-48",
+     0,
+     5.25
+    ],
+    [
+     "kabr-17012023-0006-72",
+     40.91,
+     47.18
+    ],
+    [
+     "kabr-17012023-0006-58",
+     61.13,
+     69.3
+    ],
+    [
+     "kabr-17012023-0006-56",
+     5.91,
+     12.18
+    ],
+    [
+     "kabr-17012023-0006-58",
+     25.1,
+     33.27
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "kabr-flight-run-0006",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "kabr-flight-run-0023",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "kabr-flight-run-0006",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "kabr-flight-run-0006",
+      2,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "c2d0e5edf9",
+    "clips": {
+     "c2d0e5edf9-a": "yes",
+     "c2d0e5edf9-b": "no",
+     "c2d0e5edf9-c": "yes",
+     "c2d0e5edf9-d": "yes",
+     "c2d0e5edf9-e": "no",
+     "c2d0e5edf9-f": "no"
+    },
+    "seen": "a: tracked zebra in middle trots/runs left from 0.0 to 6.5 s. b: single zebra walks slowly right along a dirt track. c: tracked zebra in middle trots/runs left around 0.5-4.5 s before slowing near the end. d: tracked zebra in middle walks 0-2 s then trots/runs left from about 2.5 to 6.5 s. e: two zebras in middle walk slowly left; background antelopes ignored. f: four zebras walk slowly left together throughout the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "c888b2b375",
+   "versions": {
+    "meva_uav-moment-d434982c72": 2
+   },
+   "cuts": [
+    [
+     "mevauav-27",
+     0,
+     6
+    ],
+    [
+     "mevauav-27",
+     557.08,
+     564.08
+    ],
+    [
+     "mevauav-27",
+     376.18,
+     383.18
+    ],
+    [
+     "mevauav-44",
+     0,
+     7
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva_uav-moment-d434982c72",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "meva_uav-moment-d434982c72",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "c888b2b375",
+    "clips": {
+     "c888b2b375-a": "yes",
+     "c888b2b375-b": "no",
+     "c888b2b375-c": "no",
+     "c888b2b375-d": "yes"
+    },
+    "seen": "a: drone starts sitting on the grass (0-1 s), lifts off past the standing operator holding a controller (1-2 s), and rises above head height looking down (3-5 s). b: footage starts already high in the air hovering over a building and roundabout. c: footage starts already high in the air hovering over the building and roundabout. d: drone starts sitting in the grass (0-1 s), takes off at 2 s, passes sidewalk and bush (3-4 s), and climbs above tree/roof height (5-6 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "c9f619ca17",
+   "versions": {},
+   "cuts": [
+    [
+     "notsofar-mtg-32047",
+     12.07,
+     22.07
+    ],
+    [
+     "notsofar-mtg-32047",
+     365.5,
+     375.5
+    ],
+    [
+     "notsofar-mtg-32047",
+     306.85,
+     316.85
+    ],
+    [
+     "notsofar-mtg-32047",
+     280.95,
+     290.95
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "c9f619ca17",
+    "clips": {
+     "c9f619ca17-a": "no",
+     "c9f619ca17-b": "no",
+     "c9f619ca17-c": "no",
+     "c9f619ca17-d": "no"
+    },
+    "seen": "a: sound only; men talk about VP marketing, CEO, and marketing strategy for the robotic device; 'products'/'product' not said. b: sound only; woman talks about selling it, understanding the concept of the robotic kitchen and equipment; 'products'/'product' not said. c: sound only; discussion of action items and putting together the next meeting; 'products'/'product' not said. d: sound only; woman asks about concentrating on the home kitchen and sophisticated robotics; 'products'/'product' not said.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d0e09c2ab0",
+   "versions": {},
+   "cuts": [
+    [
+     "starss-room8-mix009",
+     189.31,
+     199.31
+    ],
+    [
+     "starss-room8-mix009",
+     54.73,
+     64.73
+    ],
+    [
+     "starss-room8-mix001",
+     193.22,
+     203.22
+    ],
+    [
+     "starss-room8-mix001",
+     165.64,
+     175.64
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "d0e09c2ab0",
+    "clips": {
+     "d0e09c2ab0-a": "no",
+     "d0e09c2ab0-b": "no",
+     "d0e09c2ab0-c": "no",
+     "d0e09c2ab0-d": "no"
+    },
+    "seen": "a: woman in a light sweater talks quietly on a call ('about five minutes... yeah'); no phone rings. b: man on the left talks about moving his schedule for running; no phone rings. c: group chats about meeting Mark; no phone rings. d: group laughs and talks about someone being hilarious; no phone rings.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d1fdfdf159",
+   "versions": {
+    "okutama-lie-1.1.8": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-8",
+     20.02,
+     31.03
+    ],
+    [
+     "okutama-2-2-2",
+     36.21,
+     47.22
+    ],
+    [
+     "okutama-1-2-8",
+     0.92,
+     11.93
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-lie-1.1.8",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "d1fdfdf159",
+    "clips": {
+     "d1fdfdf159-a": "yes",
+     "d1fdfdf159-b": "unclear",
+     "d1fdfdf159-c": "no"
+    },
+    "seen": "a: at the top left along the foul line (2 to 8 s), someone is lying down across the blue bench. b: at 0 to 2 s three people appear to be sitting on the orange bench; on the grass near the top right around 2 to 6 s a motionless figure in dark blue and white next to a white sheet is elongated, but from straight overhead it is unclear whether they are lying down or crouching/bending over. c: high angled drone view of the baseball field with people walking on dirt and grass and empty benches; nobody is lying down.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d34835973e",
+   "versions": {
+    "okutama-every-shake-morning": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-9",
+     54.23,
+     62.23
+    ],
+    [
+     "okutama-1-1-5",
+     11.85,
+     19.85
+    ],
+    [
+     "okutama-2-1-5",
+     24.49,
+     35.5
+    ],
+    [
+     "okutama-2-1-6",
+     63.73,
+     72.74
+    ],
+    [
+     "okutama-2-1-5",
+     41.51,
+     50.52
+    ],
+    [
+     "okutama-2-1-6",
+     48.29,
+     57.3
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      13,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      7,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      23,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      24,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "d34835973e",
+    "clips": {
+     "d34835973e-a": "unclear",
+     "d34835973e-b": "unclear",
+     "d34835973e-c": "yes",
+     "d34835973e-d": "no",
+     "d34835973e-e": "yes",
+     "d34835973e-f": "no"
+    },
+    "seen": "a: straight-overhead high-altitude view of a grassy field; a person in blue walks alone on the left and two tiny figures stand/walk close together at top right (1.5-7.5 s), too small and overhead to tell whether they shake or hold hands. b: high overhead view; three people walk near each other on the left with another approaching around 6.5-7.5 s, plus people near a red object at top right from 3.5 s, too tiny to confirm handshaking or holding hands. c: in a group of five on the grass, the person on the left in dark clothes and the middle person in grey clearly hold/shake hands from about 2.5 to 8.5 s. d: wide angled view; one person stands up from a white tarp and everyone stays spread out across the field and bleachers with no handshaking. e: in a group of five on the grass, the leftmost person in dark clothes shakes hands with a middle person around 3.5-4.5 s, and the front-middle person in grey shakes hands with the rightmost person around 4.0-6.0 s. f: people stand near a white object on the grass and disperse; no handshaking or holding hands.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d63500499b",
+   "versions": {},
+   "cuts": [
+    [
+     "mevauav-27",
+     389.58,
+     399.58
+    ],
+    [
+     "mevauav-27",
+     421.39,
+     431.39
+    ],
+    [
+     "mevauav-27",
+     365.7,
+     375.7
+    ],
+    [
+     "mevauav-44",
+     252.34,
+     262.34
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "d63500499b",
+    "clips": {
+     "d63500499b-a": "no",
+     "d63500499b-b": "no",
+     "d63500499b-c": "no",
+     "d63500499b-d": "no"
+    },
+    "seen": "All four clips start with the drone already high in the air hovering over the campus building ('THE ACADEMY') and roundabout. None show a drone taking off from the ground.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d7123970a5",
+   "versions": {
+    "okutama-every-shake-morning": 1,
+    "okutama-shake-2.1.8": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-4",
+     38.38,
+     46.38
+    ],
+    [
+     "okutama-2-1-4",
+     12.85,
+     20.85
+    ],
+    [
+     "okutama-1-1-6",
+     57.41,
+     65.41
+    ],
+    [
+     "okutama-2-1-8",
+     31.09,
+     39.09
+    ],
+    [
+     "okutama-1-1-5",
+     7.53,
+     15.53
+    ],
+    [
+     "okutama-2-1-8",
+     14.95,
+     22.95
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      15,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      26,
+      false
+     ],
+     [
+      "okutama-shake-2.1.8",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      6,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "d7123970a5",
+    "clips": {
+     "d7123970a5-a": "yes",
+     "d7123970a5-b": "yes",
+     "d7123970a5-c": "no",
+     "d7123970a5-d": "no",
+     "d7123970a5-e": "yes",
+     "d7123970a5-f": "no"
+    },
+    "seen": "a: overhead drone view of a cluster of four people on the grass; at 4 s the bottom-left person (light top) and bottom-right person (dark top) reach out and shake/hold hands. b: cluster of five people on the grass; at 3-4 s two people in light/grey tops on the left reach out and shake/hold hands. c: people walk separately around a blue cart on the grass; nobody touches. d: wide shot; three people stand close near a white tarp and one near the foul line, none seen shaking or holding hands. e: cluster on the left grass; a person in a dark jacket and one in a light grey top reach out and shake/hold hands from 3 to 5 s. f: wide pan across the empty infield and backstop; people on the far left sit on a bench or walk separately.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d904d9e65f",
+   "versions": {
+    "holoassist-drops-z191-10": 3,
+    "holoassist-drops-z162-03": 3
+   },
+   "cuts": [
+    [
+     "holo-z191-10",
+     160.95,
+     168.95
+    ],
+    [
+     "holo-z162-03",
+     205.15,
+     213.15
+    ],
+    [
+     "holo-z191-10",
+     76.72,
+     84.72
+    ],
+    [
+     "holo-z191-10",
+     127.05,
+     135.05
+    ],
+    [
+     "holo-z191-10",
+     288.87,
+     296.87
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "holoassist-drops-z191-10",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "holoassist-drops-z162-03",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "holoassist-drops-z191-10",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "d904d9e65f",
+    "clips": {
+     "d904d9e65f-a": "yes",
+     "d904d9e65f-b": "yes",
+     "d904d9e65f-c": "no",
+     "d904d9e65f-d": "yes",
+     "d904d9e65f-e": "no"
+    },
+    "seen": "a: person assembling a black metal mesh cart; a bolt/part slips and clatters loudly at 3-4 s, and another drops at 6-7 s. b: person with red nails using a small Allen wrench on a frame leg; the wrench slips from their hand at 2-3 s and falls to the carpet, picked up at 6-7 s. c: person holds a mesh basket threading a bolt into a corner hole; nothing drops. d: assembling the black mesh cart; a black bracket slips off and clatters loudly onto the white table at 4-5 s. e: deliberately sorting and setting metal frame legs down on the table; nothing drops.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "dd93a7ad0a",
+   "versions": {
+    "okutama-every-bench": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-1-7",
+     71.94,
+     83.77
+    ],
+    [
+     "okutama-2-1-7",
+     8.54,
+     19.22
+    ],
+    [
+     "okutama-1-1-7",
+     1.06,
+     11.74
+    ],
+    [
+     "okutama-1-1-7",
+     37.33,
+     48.01
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-bench",
+      7,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-bench",
+      4,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "dd93a7ad0a",
+    "clips": {
+     "dd93a7ad0a-a": "yes",
+     "dd93a7ad0a-b": "yes",
+     "dd93a7ad0a-c": "no",
+     "dd93a7ad0a-d": "no"
+    },
+    "seen": "a: drone view shows someone stretched out lying horizontally along the blue bench next to the foul line from about 2 to 9 s. b: same scene from a drone, with the person clearly lying horizontally along the blue bench by the foul line from about 2 to 7 s. c: static top-down view of home plate and the empty dirt infield with a blue cart and no bench or person lying down. d: top-down view panning over open grass with one or two people walking; no bench.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "e3859c1e76",
+   "versions": {},
+   "cuts": [
+    [
+     "kabr-120123-0988-15",
+     29.45,
+     39.45
+    ],
+    [
+     "kabr-120123-0988-15",
+     75.56,
+     85.56
+    ]
+   ],
+   "claims": [
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "e3859c1e76",
+    "clips": {
+     "e3859c1e76-a": "no",
+     "e3859c1e76-b": "no"
+    },
+    "seen": "a: drone tracks a zebra walking steadily with two others across dry dirt and sparse grass with its head up the entire clip. b: drone tracks a zebra walking with two others, pausing briefly around 5-7 s with its head up before walking forward again; never feeds on grass or leaves.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "e912425d2b",
+   "versions": {
+    "okutama-hug-2.2.3": 1,
+    "okutama-hug-1.1.6": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-3",
+     12.52,
+     20.52
+    ],
+    [
+     "okutama-2-1-6",
+     5.76,
+     13.76
+    ],
+    [
+     "okutama-1-1-2",
+     49.02,
+     57.02
+    ],
+    [
+     "okutama-1-1-6",
+     71.04,
+     79.04
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-hug-2.2.3",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "okutama-hug-1.1.6",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "e912425d2b",
+    "clips": {
+     "e912425d2b-a": "no",
+     "e912425d2b-b": "no",
+     "e912425d2b-c": "no",
+     "e912425d2b-d": "yes"
+    },
+    "seen": "a: overhead drone view of a baseball infield with scattered people near the bench and edge; no hug. b: high drone view of outfield/stands with people spaced apart; no hug. c: drone tilts down over an empty baseball infield; two distant figures at the edge at 0-1 s leave frame. d: in the lower-left grass, a person in a light jacket and a person in a dark jacket walk together and hug from 3.0 s to 4.3 s before stepping apart as a third person approaches with a bag.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ea69daa949",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-z162-03",
+     91.53,
+     101.53
+    ],
+    [
+     "holo-z162-03",
+     181.17,
+     191.17
+    ],
+    [
+     "holo-z162-03",
+     436.01,
+     446.01
+    ],
+    [
+     "holo-z162-03",
+     298.16,
+     308.16
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "ea69daa949",
+    "clips": {
+     "ea69daa949-a": "no",
+     "ea69daa949-b": "no",
+     "ea69daa949-c": "no",
+     "ea69daa949-d": "yes"
+    },
+    "seen": "a: tightens a screw on a black metal frame with an Allen key; nothing dropped. b: picks up a screw and tries to insert it into a vertical black metal leg while holding the Allen key; nothing dropped. c: tightens a screw, pulls the Allen key out cleanly at 8 s holding it in the right hand, and flips the shelf. d: at 7.5-8.5 s the black shelf frame slips and falls over onto the white table.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f2350b7b30",
+   "versions": {},
+   "cuts": [
+    [
+     "holo-z162-03",
+     235.96,
+     245.96
+    ],
+    [
+     "holo-z162-03",
+     313.98,
+     323.98
+    ],
+    [
+     "holo-z191-10",
+     90.26,
+     100.26
+    ],
+    [
+     "holo-z191-10",
+     270.45,
+     280.45
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "f2350b7b30",
+    "clips": {
+     "f2350b7b30-a": "no",
+     "f2350b7b30-b": "no",
+     "f2350b7b30-c": "no",
+     "f2350b7b30-d": "no"
+    },
+    "seen": "a: person holds black shelf, sets it down intentionally, aligns a leg and inserts a screw cleanly (0-10 s); nothing drops. b: person tightens a screw with an Allen wrench, picks up another screw and puts it in cleanly (0-10 s); nothing slips or drops. c: person deliberately sets a wrench down on the table at 3 s, adjusts the black mesh basket, pulls off a corner bracket and lays it on the table at 8-9 s; no accidental drop. d: person puts a screw into a black metal frame hole and drives it in with a blue-and-black screwdriver (0-10 s); nothing drops.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f25da61eb7",
+   "versions": {
+    "okutama-every-bench": 1
+   },
+   "cuts": [
+    [
+     "okutama-2-2-8",
+     0.05,
+     18.73
+    ],
+    [
+     "okutama-1-1-7",
+     58.73,
+     77.74
+    ],
+    [
+     "okutama-1-2-8",
+     31.37,
+     50.05
+    ],
+    [
+     "okutama-1-1-8",
+     20.02,
+     31.03
+    ],
+    [
+     "okutama-1-1-7",
+     15.07,
+     34.08
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "okutama-every-bench",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-bench",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-bench",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "f25da61eb7",
+    "clips": {
+     "f25da61eb7-a": "no",
+     "f25da61eb7-b": "yes",
+     "f25da61eb7-c": "no",
+     "f25da61eb7-d": "yes",
+     "f25da61eb7-e": "no"
+    },
+    "seen": "a: top-down view of open asphalt/dirt with one person walking; no bench. b: top-down rotating view of a baseball field; from about 2 to 14 s a person in dark/grey clothes is clearly lying full-length on the blue bench near the foul line. c: oblique view of the field; the light-blue benches are empty and nobody is clearly lying on a bench. d: top-down view of the same blue bench near the foul line as b; a person is lying full-length on it from 0 to 8 s. e: people standing/facing each other on the grass near the foul line (15.5-19 s) with no bench under them.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f461091414",
+   "versions": {
+    "okutama-every-lie-noon": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-2-10",
+     0,
+     51.05
+    ],
+    [
+     "okutama-2-2-6",
+     0,
+     42.11
+    ],
+    [
+     "okutama-1-2-2",
+     9.34,
+     23.69
+    ],
+    [
+     "okutama-2-2-10",
+     49.79,
+     60.01
+    ],
+    [
+     "okutama-2-1-5",
+     16.18,
+     58.29
+    ],
+    [
+     "okutama-1-1-7",
+     4.4,
+     55.45
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-lie-noon",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-lie-noon",
+      9,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-lie-noon",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-lie-noon",
+      7,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "f461091414",
+    "clips": {
+     "f461091414-a": "yes",
+     "f461091414-b": "yes",
+     "f461091414-c": "yes",
+     "f461091414-d": "yes",
+     "f461091414-e": "no",
+     "f461091414-f": "no"
+    },
+    "seen": "a: rotating oblique view of the baseball field; a person in a white top/dark pants lies flat on the grass throughout 0-51 s. b: top-down view beside a white parked car; a person in a yellow top/dark pants lies flat on their back near the car's front throughout 0-42 s. c: oblique view of the baseball diamond; a person lies flat near the third-base dugout fence throughout 0-14 s. d: top-down view of the outfield; a person in a white top/blue pants lies flat on the grass/mat throughout 0-10 s. e: drone orbits a group of 5 standing/walking on the grass; the silver tarp is empty and nobody lies down. f: top-down flyover of the diamond and outfield; everyone visible is standing or walking (verified at 26-30 s and 42-46 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f8b92bc091",
+   "versions": {
+    "okutama-every-shake-morning": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-9",
+     4.84,
+     12.84
+    ],
+    [
+     "okutama-1-1-6",
+     21.8,
+     32.47
+    ],
+    [
+     "okutama-2-1-6",
+     25.31,
+     33.31
+    ],
+    [
+     "okutama-2-1-4",
+     48.05,
+     58.72
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "okutama-every-shake-morning",
+      10,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      19,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "f8b92bc091",
+    "clips": {
+     "f8b92bc091-a": "yes",
+     "f8b92bc091-b": "no",
+     "f8b92bc091-c": "yes",
+     "f8b92bc091-d": "yes"
+    },
+    "seen": "a: top-down outfield view; around 6-7 s two people in white tops in the top-center group extend their arms straight toward each other to shake or hold hands (after a third person carries a box away). b: drone pans from dirt to grass; everyone is spaced well apart walking individually. c: around 6-7 s two people in the lower center (white top and dark/grey top) meet face to face and reach out to shake or hold hands. d: around 1-2 s two people in the top-center group clearly extend their arms and shake or hold hands.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "fbbaa3ed43",
+   "versions": {
+    "okutama-every-shake-morning": 1
+   },
+   "cuts": [
+    [
+     "okutama-1-1-6",
+     6.05,
+     13.66
+    ],
+    [
+     "okutama-2-1-8",
+     0.21,
+     7.82
+    ],
+    [
+     "okutama-1-1-4",
+     24.53,
+     32.53
+    ],
+    [
+     "okutama-2-1-5",
+     4.98,
+     12.98
+    ],
+    [
+     "okutama-2-1-1",
+     5.07,
+     16.08
+    ],
+    [
+     "okutama-2-1-4",
+     62.73,
+     70.34
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "okutama-every-shake-morning",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      22,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      14,
+      false
+     ]
+    ],
+    [
+     [
+      "okutama-every-shake-morning",
+      21,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "fbbaa3ed43",
+    "clips": {
+     "fbbaa3ed43-a": "no",
+     "fbbaa3ed43-b": "unclear",
+     "fbbaa3ed43-c": "unclear",
+     "fbbaa3ed43-d": "yes",
+     "fbbaa3ed43-e": "yes",
+     "fbbaa3ed43-f": "yes"
+    },
+    "seen": "a: wide angled view of the baseball field (with a brief straight-down shot of empty grass at 1.5-2.0 s); people are spread out individually across the grass and near the bleachers with no handshaking or holding hands. b: wide angled shot panning left; 3-4 people sit/stand tightly around a blue/white table near the fence line (0.0-3.5 s), too distant and bunched up to see whether they shake or hold hands. c: straight-overhead view; four people cluster near the grass/dirt edge while a fifth sits by a white tarp before the group exits top frame (0.0-5.0 s), too overhead to confirm handshaking or holding hands. d: on the grass in the center, a person in dark clothes (left) and a person in grey/white (middle) clearly reach out and shake/hold hands from about 0.5 to 1.5 s. e: on the dirt infield (left-center), a person in a white shirt and a person in dark clothes walk together and clearly hold/shake hands from 3.0 to 10.5 s. f: on the grass near the dirt edge, a person in a dark top/blue jeans and a person in a grey top clearly shake/hold hands from 2.0 to 4.0 s while another person lies on a white tarp nearby.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  }
+ ],
+ "date": "2026-12-29"
+}
