@@ -1,0 +1,672 @@
+{
+ "verifier": "gemini-helium-medium-a814d24f",
+ "told_the_answer": true,
+ "model_said_it_was": "Gemini (High) did this self-test; the replies in this folder are from Gemini Helium (Medium), after a switch part-way through the run",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High) did this self-test; the replies in this folder are from Gemini Helium (Medium), after a switch part-way through the run",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "everything": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 10,
+   "contradicted": 0,
+   "cant_tell": 2,
+   "counted": false
+  },
+  "moments": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 0,
+   "contradicted": 0,
+   "cant_tell": 0,
+   "counted": false
+  },
+  "people": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 0,
+   "contradicted": 0,
+   "cant_tell": 0,
+   "counted": false
+  }
+ },
+ "seed": "check7",
+ "code": "e6508ef78c54",
+ "checks": [
+  {
+   "packet": "251c331073",
+   "question": "roundabout-next-468-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     234,
+     254
+    ],
+    [
+     "roundabout-cam3",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam3",
+     478.0,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     234,
+     356.0
+    ],
+    [
+     "roundabout-cam4",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam4",
+     478.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "251c331073",
+    "verdict": "supported",
+    "seen": "a: at camera 1 (3:54-4:14), a distinctive slate-blue-grey crossover SUV with a black panoramic roof, sloped rear, and white lettering on the left rear side window enters from bottom-left at 0:04-0:05 and exits straight up the road around 0:09-0:12 (4:04 in the recording). b: watched camera 3 from 0:00 to 2:02 (5:56-7:58); that SUV never appears (grey/silver SUVs seen at 0:00, 0:18, 1:04-1:11, and 1:46 are different boxy SUVs, with 1:04-1:11 confirmed at high resolution as a blue-grey Subaru Forester with roof rails). c: watched camera 3 from 0:00 to 2:02 (7:58-10:00); that SUV never appears (only conventional grey/dark SUVs at 0:34, 1:26, 1:28, 1:54, and 2:00). d: watched camera 4 from 0:00 to 2:02 (3:54-5:56); that SUV never appears (grey minivan at 0:16-0:20, silver RAV4-style SUV at 1:04-1:08). e: watched camera 4 from 0:00 to 2:02 (5:56-7:58); that SUV never appears (a silver Lexus RX at 1:36-1:40 was checked at high resolution and has a silver roof with a small sunroof and no rear window lettering). f: watched camera 4 from 0:00 to 2:02 (7:58-10:00); that SUV never appears (only conventional silver SUVs at 1:00 and 1:18).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "4d2b42eca8",
+   "question": "roundabout-next-181-cam4",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam4",
+     160,
+     180
+    ],
+    [
+     "roundabout-cam1",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam1",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam1",
+     453.33,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam2",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam2",
+     453.33,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "4d2b42eca8",
+    "verdict": "cant_tell",
+    "seen": "a (cam 4, 2:40-3:00, silent): the target vehicle at 00:03-00:10 (2:43-2:50) is a white Ford F-150 crew cab pickup with an empty open black-lined bed, silver alloy wheels, black door handles and mirrors, no running boards, no topper/toolbox/rack, and a small dark decal or text on the front passenger door; it exits camera 4 heading counterclockwise. b (cam 1, 2:40-5:06.7): at 01:36-01:40 (4:16-4:20 in the recording), a white Ford F-150 crew cab with an empty black-lined open bed, silver alloy wheels, black handles/mirrors, no running boards, no topper/toolbox/rack, and a small dark mark on the front driver's door drives counterclockwise through camera 1 from top-left to down-left. Every visible feature matches camera 4's truck, but it is seen from the opposite side at a distance without a readable plate or door text, so I cannot confirm whether it is the same truck or rule out the claim 'None of them'. At 01:52-01:58 in b there is a different white pickup with a white camper shell/topper. c (cam 1, 5:06.7-7:33.3): 01:13-01:17 white pickup with white camper shell/topper; 01:59-02:03 white Chevy/GMC pickup with silver toolbox, cargo in bed, dark wheels. d (cam 1, 7:33.3-10:00.0): 00:19-00:23 white Chevy/GMC crew cab; 00:51-00:56 white pickup with red object in bed; 00:54-00:58 white GMC Sierra; 01:29-01:33 white Ford F-150 with tailgate down and black wheels; 02:05-02:07 white regular-cab pickup with door logo. e (cam 2, 2:40-5:06.7): no white pickup truck. f (cam 2, 5:06.7-7:33.3): 00:07-00:13 white pickup with white camper shell/topper. g (cam 2, 7:33.3-10:00.0): 00:12-00:17 white pickup with red object in bed; 00:42-00:47 white Ford F-150 with tailgate down and black wheels; 01:17-01:26 white regular-cab pickup; 01:30-01:36 white Ram crew cab with black tonneau cover. None of the other pickups match, but the white F-150 in b at 01:36-01:40 leaves the claim unsettled.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "55c22e3c0d",
+   "question": "roundabout-next-445-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     123,
+     143
+    ],
+    [
+     "roundabout-cam2",
+     441.0,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     123,
+     282.0
+    ],
+    [
+     "roundabout-cam3",
+     282.0,
+     441.0
+    ],
+    [
+     "roundabout-cam3",
+     441.0,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     123,
+     282.0
+    ]
+   ],
+   "reply": {
+    "packet": "55c22e3c0d",
+    "verdict": "supported",
+    "seen": "All six clips have silent audio. a (camera 1, 2:03.0): from 1 to 10 s a distinctive white AT&T high-roof cargo van with a large light-blue curving graphic and globe logo on its side and lower rear doors enters from the bottom-left and exits straight up the top road around 8–10 s. b (camera 2, 7:21.0): watched 0–159 s; only a white service van with ladders and a red/dark logo (16–20 s), a small plain white van at the far left (34 s), and a white box truck with a yellow/blue graphic (106–114 s); no AT&T van. c (camera 3, 2:03.0): watched 0–159 s; only a plain white cargo van at the left (8–11 s), a plain white cargo van around the top (86–92 s), and a white box truck around the top (94–101 s); no AT&T van. d (camera 3, 4:42.0): watched 0–159 s; only a plain white cargo van (16–28 s), a white semi trailer (20–32 s), a green-and-white box truck (118–120 s), and a white service van with ladders and red/dark/yellow markings (120–127 s); no AT&T van. e (camera 3, 7:21.0): watched 0–159 s; only a white box truck with a yellow/green graphic (38–44 s), a plain white van (74–88 s), and a white high-roof van with a roof rack and small blue/dark text on its sides (110–128 s, lacking the large light-blue AT&T graphic); no AT&T van. f (camera 4, 2:03.0): watched 0–159 s; only a plain white van exiting at the top-left (46–53 s); no AT&T van. The same AT&T van does not appear in any of the clips in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "6282ddd662",
+   "question": "roundabout-next-445-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    3,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     123,
+     143
+    ],
+    [
+     "roundabout-cam4",
+     282.0,
+     441.0
+    ],
+    [
+     "roundabout-cam4",
+     441.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "6282ddd662",
+    "verdict": "supported",
+    "seen": "a: at camera 1 (2:03-2:23), a white AT&T service van with a solid light-blue diagonal lower wrap, white AT&T globe logo, white roof equipment unit, and no roof ladder enters from bottom-left at 0:01 and exits straight up the road at 0:10-0:12 (2:13 in the recording). b: watched camera 4 from 0:00 to 2:39 (4:42-7:21); the AT&T van never appears (other white vehicles include a box truck and utility van with a ladder at 0:00-0:06, a green-striped box truck at 0:56-1:02, a work van with dark/red logo at 1:04-1:10, plain box trucks at 1:28-1:34 and 1:38-1:44, and a cargo van with small logo at 1:54-2:00). c: watched camera 4 from 0:00 to 2:39 (7:21-10:00); the AT&T van never appears (other white vans are a plain cargo van at 0:18 and a different white-and-blue service van with an orange/red roof ladder and text wrap at 1:46-1:55, verified at high resolution).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "64c100d98a",
+   "question": "roundabout-next-282-cam3",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     221,
+     347.33
+    ],
+    [
+     "roundabout-cam1",
+     347.33,
+     473.67
+    ],
+    [
+     "roundabout-cam1",
+     473.67,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     221,
+     347.33
+    ],
+    [
+     "roundabout-cam2",
+     347.33,
+     473.67
+    ],
+    [
+     "roundabout-cam2",
+     473.67,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     221,
+     347.33
+    ]
+   ],
+   "reply": {
+    "packet": "64c100d98a",
+    "verdict": "supported",
+    "seen": "g (camera 3, starts 3:41.0): At 00:09-00:13 (around 3:51), a bright red compact crossover SUV with silver wheels and no roof rails drives across the bottom of the roundabout from left to right and exits right. Also seen are a red sedan at 00:00-00:03, a dark red/maroon SUV on the far top side at 00:32-00:39, a grey dump truck at 01:53-01:57, a dark red sedan at 01:56-01:59, and a dark maroon pickup truck at 02:02-02:05. In camera 2 (d 3:41-5:47, e 5:47-7:54, f 7:54-10:00) and camera 1 (a 3:41-5:47, b 5:47-7:54, c 7:54-10:00), the same bright red compact SUV never appears. Using the grey dump truck (g 01:53 -> e 00:49 -> b 01:37) and maroon pickup (g 02:02 -> e 01:03 -> b 01:52), travel time is ~62-67 s from camera 3 to camera 2 and ~48-55 s from camera 2 to camera 1, yet no red SUV passes camera 2 around d 01:12-01:19 or camera 1 around a 02:00-b 00:05. Other red/maroon vehicles in a-f do not match: a has red sedans (00:00, 00:57, 01:41), a maroon minivan (00:15), and a red dump truck (00:56); d has red sedans/coupes (00:03, 00:58) and a red dump truck (01:49); e has a clearly different darker maroon, boxier SUV with black wheels and roof rails at 00:24-00:28, a maroon minivan/SUV going the other way at 00:53, a maroon pickup at 01:03, a maroon SUV at 01:12, and a red sedan at 01:25; b has dark maroon SUVs/minivans going the opposite direction (00:14, 00:28, 01:48), a red sedan (00:48), the darker maroon SUV with black wheels/roof rails (01:01), a maroon pickup (01:52), and a maroon SUV (01:58); c has a maroon pickup (00:08), a maroon SUV (01:49), and a red dump truck (02:01); f has a red sedan going the other way (00:00-00:08), a maroon pickup (00:44), and a red dump truck (01:06). All seven clips have ambient/silent audio with no speech.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "7107efa524",
+   "question": "roundabout-next-468-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     234,
+     356.0
+    ],
+    [
+     "roundabout-cam1",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam1",
+     478.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     234,
+     356.0
+    ],
+    [
+     "roundabout-cam2",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam2",
+     478.0,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     234,
+     356.0
+    ]
+   ],
+   "reply": {
+    "packet": "7107efa524",
+    "verdict": "supported",
+    "seen": "a (cam 1, 3:54-5:56): at 00:04.5-00:13.5 (around 4:04), a slate blue-grey crossover/SUV with a black roof and white lettering across the rear window follows a dark maroon minivan through the roundabout from bottom-left and exits straight north; other grey/silver SUVs later (e.g., 00:32, 00:36, 01:24, and a silver/grey Range Rover-style SUV with black roof at 01:31-01:35) are different vehicles. b (cam 1, 5:56-7:58) and c (cam 1, 7:58-10:00): watched to the end; continuous traffic, the 4:04 grey SUV does not reappear. d (cam 2, 3:54-5:56), e (cam 2, 5:56-7:58), f (cam 2, 7:58-10:00): watched to the end; traffic flows from cam 2 to cam 1 ~40-48 s later (e.g., the light silver/grey SUV with black roof in d at 00:48 matches a at 01:32, and the grey dump truck in e at 00:41 matches b at 01:29), and the 4:04 grey SUV never appears. g (cam 3, 3:54-5:56): watched to the end; traffic flows from cam 3 to cam 2 ~55-63 s later (e.g., the grey dump truck in g at 01:40 matches e at 00:41 and b at 01:29; the silver SUV with black roof at 00:00-00:03 is a different vehicle without white rear-window text). In this part, the SUV does not pass camera 2 or camera 3 after 4:04 (camera 3 after 5:56 and camera 4 are not in this part).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "75ec01441f",
+   "question": "roundabout-next-282-cam3",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam3",
+     221,
+     241
+    ],
+    [
+     "roundabout-cam3",
+     347.33,
+     473.67
+    ],
+    [
+     "roundabout-cam3",
+     473.67,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     221,
+     347.33
+    ],
+    [
+     "roundabout-cam4",
+     347.33,
+     473.67
+    ],
+    [
+     "roundabout-cam4",
+     473.67,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "75ec01441f",
+    "verdict": "supported",
+    "seen": "All clips are silent traffic-camera views of roundabouts. a (camera 3, 3:41.0-4:01.0): at 9-14 s a bright/coral-red compact SUV/crossover with dark pillars and a curved rear hatch drives left to right past the foreground yield signs and exits right (a red sedan appears earlier at 0-3 s). b (camera 3, 5:47.3-7:53.6): a different bright red-orange SUV with a black panoramic sunroof enters from bottom left at 46-51 s and exits right; no match to a. c (camera 3, 7:53.7-10:00.0): larger dark maroon SUVs pass at 13-17 s and 103-106 s, a distant red/maroon car crosses behind the island at 57-61 s, and a darker maroon compact SUV passes at 90-95 s (same camera 3 anyway). d (camera 4, 3:41.0-5:47.3): no matching red SUV; a red sedan passes at 74-79 s, a darker maroon Chevy Equinox-style SUV with a thick angled C-pillar and roof rails passes at 92-99 s, and a dark maroon minivan crosses at 107-113 s. e (camera 4, 5:47.3-7:53.6): no red SUV; only a maroon sedan at 5-7 s and an orange/copper sedan at 120-125 s. f (camera 4, 7:53.7-10:00.0): no matching red SUV; a dark maroon minivan/SUV turns left at 30-36 s, a larger dark maroon Jeep Grand Cherokee with chrome trim passes at 64-68 s, and a red Prius hatchback passes at 104-109 s. The red SUV from a does not appear on camera 4 in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "dd819df312",
+   "question": "roundabout-next-593-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     195,
+     215
+    ],
+    [
+     "roundabout-cam3",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam3",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam3",
+     465.0,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam4",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam4",
+     465.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "dd819df312",
+    "verdict": "supported",
+    "seen": "a (camera 1, 3:15-3:35): a dark maroon/red sleeper cab lorry pulling a shiny silver cylindrical tanker trailer waits at the bottom-left entrance (0-4 s), enters the roundabout (5-11 s), and exits upper-right (12-16 s). b (camera 3, 3:15-5:30): no tanker lorry; only a red/dark truck leaving far left at 0-2 s (too early), a white cab dump truck (10-25 s), a white box truck (106-120 s), and a grey cab dump truck entering at 131-135 s. c (camera 3, 5:30-7:45): grey cab dump truck exits (0-9 s), red cab dump truck (52-60 s), white box truck (64-76 s), dark blue/black cab dump truck enters (126-135 s); no tanker lorry. d (camera 3, 7:45-10:00): dark blue/black cab dump truck exits (0-4 s), red cab dump truck (4-12 s), white box van (14-22 s), grey/black dump truck (74-82 s), white pickup with green-crate trailer (107-122 s); no tanker lorry. e (camera 4, 3:15-5:30): red cab dump truck with grey bed (0-14 s) and white box truck (87-95 s); no tanker lorry. f (camera 4, 5:30-7:45): white box trucks (6-15 s, 48-56 s), red-and-white imi cement mixers (26-36 s, 44-56 s, 80-86 s), white cab dump truck (107-120 s); no tanker lorry. g (camera 4, 7:45-10:00): dark cab dump truck with grey bed (116-130 s); no tanker lorry. All clips watched to the end with audio (quiet/silent traffic). The maroon sleeper cab tanker from camera 1 never passes camera 3 or camera 4 in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "ddecd76358",
+   "question": "roundabout-next-181-cam4",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam3",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam3",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam3",
+     453.33,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam4",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam4",
+     453.33,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "ddecd76358",
+    "verdict": "cant_tell",
+    "seen": "All six clips are silent (no audible sound). d (camera 4, 2:40.0-5:06.7): at 00:04-00:11 a white crew-cab pickup truck (open black bed, Ford F-150 style window dip near mirror, small dark text/logo on the front passenger door, small dark decal on the rear bed side) enters from the bottom-left, goes counterclockwise around the roundabout, and exits straight up the road at the top of the frame. At 00:44-00:46 another white pickup goes from top-left toward bottom-left. a (camera 3, 2:40.0-5:06.7): at 01:33-01:41 a white crew-cab pickup (Ram/Dodge-style, straight window line, rounded wheel arches, plain white doors with no logo or rear bed decal) enters from top-left and exits right, visibly different from the truck in d. b (camera 3, 5:06.7-7:33.3): at 01:00-01:05 a white pickup with a white bed topper/camper shell; at 01:44-01:52 on the far side a white utility/service pickup with rack/compartments; at 01:46-01:52 in the foreground a white Ram/Dodge-style crew-cab pickup with plain white doors and no logo—all visibly different from the truck in d. c (camera 3, 7:33.3-10:00.0): at 00:37-00:42 a white Ram/Dodge-style crew-cab pickup with plain white doors and no logo; at 02:00-02:14 a white pickup carrying green bins and towing a trailer with green bins—different from the truck in d. However, at 02:15-02:19 on the far side of camera 3, an open-bed white crew-cab pickup drives right-to-left around the far side of the roundabout; it is too small and distant to tell whether it has the dark door logo or rear bed decal of the truck in d. e (camera 4, 5:06.7-7:33.3): no matching truck; a plain white pickup goes top-left to bottom-left at 02:18-02:23. f (camera 4, 7:33.3-10:00.0): no matching truck; a white pickup goes top-left to bottom-left at 00:54-00:59 and a white pickup with a white bed topper enters bottom and exits top-right at 01:30-01:35.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "e72066d1da",
+   "question": "roundabout-next-593-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam1",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam1",
+     465.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam2",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam2",
+     465.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "e72066d1da",
+    "verdict": "supported",
+    "seen": "a (cam 1, 3:15-5:30): at 0:00-0:12 (3:15-3:27 in recording), a dark maroon/reddish-brown semi-truck cab pulling a shiny silver cylindrical tanker trailer enters the roundabout from bottom-left and exits toward the top of the frame. Later in a, a white box semi passes north at 1:18-1:22 and a red dump truck passes southbound at 1:24-1:28. b (cam 1, 5:30-7:45) and c (cam 1, 7:45-10:00): watched to the end; dump trucks pass (white at b 0:04-0:10, grey at b 1:54-1:58, dark truck with trailer southbound at b 2:06-2:10, blue at c 1:46-1:50, red at c 2:10-2:14) but the maroon/silver tanker lorry never reappears. d (cam 2, 3:15-5:30), e (cam 2, 5:30-7:45), and f (cam 2, 7:45-10:00): watched to the end; camera 2 shows other trucks (including the same red dump truck southbound at d 2:04-2:15 into e 0:00, and the blue and red dump trucks northbound at f 1:00-1:04 and f 1:16-1:20, showing northbound traffic passes camera 2 before camera 1), and the maroon/silver tanker lorry never appears on camera 2. In this part (cameras 1 and 2 from 3:15 to 10:00), the claim that it passes none of the other cameras holds. All six clips are silent.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "e77485287a",
+   "question": "roundabout-next-445-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     123,
+     282.0
+    ],
+    [
+     "roundabout-cam1",
+     282.0,
+     441.0
+    ],
+    [
+     "roundabout-cam1",
+     441.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     123,
+     282.0
+    ],
+    [
+     "roundabout-cam2",
+     282.0,
+     441.0
+    ]
+   ],
+   "reply": {
+    "packet": "e77485287a",
+    "verdict": "supported",
+    "seen": "a (cam 1, 2:03-4:42): At 00:01-00:09 (about 2:04-2:12), a white cargo van with large light-blue graphics on its sides and rear doors enters from the bottom-left, drives around the roundabout, and exits up the top-right road, disappearing by ~00:10 (2:13). Later only different vans pass (e.g., white van with green graphics entering bottom-left at 01:22-01:33, yellow van at 01:37-01:44, white minivan at 02:37-02:38). b (cam 1, 4:42-7:21): Watched to end; only plain white vans appear (00:14-00:19, 02:14-02:20, 02:35-02:38), not the white-and-blue van. c (cam 1, 7:21-10:00): Watched to end; only plain white vans and a white work van with ladder rack and red lettering (01:00-01:06) appear, not the white-and-blue van. d (cam 2, 2:03-4:42): Watched to end; no white-and-blue van appears. Same traffic stream passes cam 2 about 55-66 s before cam 1 (e.g., red dump truck and silver tanker at 00:10-00:15, white van with green graphics at 00:16-00:22). Other white vans/trucks in d are plain white or minivans. e (cam 2, 4:42-7:21): Watched to end; no white-and-blue van appears (only a plain white cargo van at 00:58-01:03 and white minivan at 02:35-02:38). Audio in all clips has no speech. In this part, the white-and-blue van does not appear at camera 2 or again at camera 1, so the claim holds.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "f07b2df7c3",
+   "question": "roundabout-next-171-cam4",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam2",
+     425.67,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     77,
+     251.33
+    ],
+    [
+     "roundabout-cam3",
+     251.33,
+     425.67
+    ],
+    [
+     "roundabout-cam3",
+     425.67,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     77,
+     251.33
+    ]
+   ],
+   "reply": {
+    "packet": "f07b2df7c3",
+    "verdict": "supported",
+    "seen": "All five clips have silent audio tracks and were watched to the end. e (camera 4, 1:17.0-4:11.3): at 0:02-0:13 a teal 'Total Wine' van enters the roundabout from the bottom, goes right around the island, and exits up the far road; it does not return in the rest of the clip (0:30-2:54). a (camera 2, 7:05.7-10:00.0): regular roundabout traffic including a white service van with ladder rack (0:32), blue dump truck (1:38-1:40), red dump truck (1:54-1:56), and white box van (2:02-2:04); no teal van appears. b (camera 3, 1:17.0-4:11.3): regular traffic including a red dump truck (0:02-0:06), white tow truck (1:00-1:04), yellow SUV (1:28-1:36), red cement mixer (1:48-1:56), and white dump truck (2:14-2:22); no teal van appears. c (camera 3, 4:11.3-7:05.7): regular traffic including a white box truck (0:52-1:02), dark dump truck (1:20-1:28), small light-blue hatchback (1:36-1:38), green-and-white box truck (2:26-2:32), and white service van (2:32-2:36); no teal van appears. d (camera 3, 7:05.7-10:00.0): regular traffic including a yellow car (0:16-0:26), blue dump truck (0:34-0:42), red dump truck (0:46-0:52), white box van (0:54-1:00), white service van (2:06-2:18), pickup towing bright green boxes (2:26-2:40), and black ladder-rack pickup (2:48-2:52); no teal van appears. In this part (2 of 3), the teal van does not pass camera 2 or camera 3, supporting D.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  }
+ ],
+ "date": "2026-12-29"
+}

@@ -127,6 +127,23 @@ In the fourth check that day, 11 of the 72 repair replies weren't used:
 
 Those questions keep their open issues too. In the blind part, 22 replies went partly by stills, for the same reason, and count neither way.
 
+### Repairs not used on 29 December 2026
+
+In that day's second check, 39 of the 481 repair replies weren't used:
+
+- 13 changed how many people speak in a meeting, or how often a word is said. The dataset's own transcripts, which people made, agree with our answers.
+- 7 changed an answer, and stills of the footage didn't show that the change was right.
+- 5 judged a question about five minutes of footage from less than two of them.
+- 4 wanted to remove most of the moments that people had marked. Nothing would have checked those again.
+- 4 wanted to withdraw a question because small writing couldn't be read. This model often misses small details.
+- 2 changed who laughs, or when, against people's own labels.
+- 3 changed a question in a way that was wrong or didn't match the reason given: one removed a moment when somebody is lying on a bench.
+- 1 wanted to withdraw a question that is meant to have no answer.
+
+2 more couldn't be applied. All the questions keep their open issues, except the ones about meetings, which were settled from the transcripts.
+
+A stronger model, Gemini Neon, did most of the part that was told the answer, before a switch to the usual one, Gemini Helium. Each model's replies are recorded and judged separately. Helium's 15 weren't enough to include any planted wrong answers, so they count neither way, which left 5 questions without a result.
+
 ## Measuring how good a source is
 
 ```bash

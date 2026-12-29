@@ -1,0 +1,2280 @@
+{
+ "verifier": "gemini-helium-medium-4ad932e1",
+ "model_said_it_was": "Gemini (High) did this self-test; the repairs are from Gemini Helium (Medium), after a switch part-way through the run",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High) did this self-test; the repairs are from Gemini Helium (Medium), after a switch part-way through the run",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "code": "b6dbc90ea95f",
+ "checks": [
+  {
+   "packet": "748442ff3d",
+   "question": "minerva-u62j1So3Zwo-613db4bad680",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-u62j1So3Zwo",
+     0.0,
+     150.28
+    ],
+    [
+     "minerva-u62j1So3Zwo",
+     145.145,
+     300.56
+    ],
+    [
+     "minerva-u62j1So3Zwo",
+     299.833,
+     450.84
+    ],
+    [
+     "minerva-u62j1So3Zwo",
+     450.84,
+     601.12
+    ],
+    [
+     "minerva-u62j1So3Zwo",
+     601.12,
+     751.4
+    ]
+   ],
+   "reply": {
+    "packet": "748442ff3d",
+    "outcome": "fine",
+    "seen": "a: gorillas come out of an indoor doorway into the green-walled yard and eat vegetables along the walls and glass. b: the silverback male and female eat near the glass, interact by a doorway, and walk around the yard and climbing ropes. c: cuts to apes on high platforms, then returns to the gorillas where the male chases a female past a wooden stump. d: around 1:45 the male silverback stands on a platform, and from 1:46 to 1:48 the camera pans up and left to show a smaller black female gorilla/ape sitting on a higher platform above him from 1:48 to 1:53 (corresponding to 09:19 in the recording). e: close-ups of gorillas resting and chewing on platforms and by the glass before they all run inside an opened doorway and an outro screen appears.",
+    "why": "At 09:19 the camera pans from the male gorilla up to a higher platform showing the other gorilla above him. The wording complaints about 'behind' and 'in front of' only concern two wrong options that do not compete with 'Above him.'."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "af07280c42",
+   "question": "minerva-rbCXajpMaiU-295a9f0fff2c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-rbCXajpMaiU",
+     0.0,
+     156.856
+    ],
+    [
+     "minerva-rbCXajpMaiU",
+     153.5,
+     313.712
+    ],
+    [
+     "minerva-rbCXajpMaiU",
+     312.5,
+     470.56800000000004
+    ],
+    [
+     "minerva-rbCXajpMaiU",
+     468.5,
+     627.424
+    ],
+    [
+     "minerva-rbCXajpMaiU",
+     627.0,
+     784.28
+    ]
+   ],
+   "reply": {
+    "packet": "af07280c42",
+    "outcome": "fine",
+    "seen": "a: Kasparov (white shirt) and Nakamura (blue shirt) play the Nimzo-Indian opening with both queens still on the board through ...h6. b: at 56.5 s (03:30) the white-shirted player is still thinking; at 58.0 s (03:31.5) he starts moving his queen; at 58.5 s (03:32.0) he captures the blue-shirted player's black queen on d5 on both the physical board and digital overlay; at 59.0 s (03:32.5) he sets the captured queen aside and hits the clock; by 59.5-60.5 s (03:33-03:34) the blue-shirted player has already recaptured with his knight and hit the clock. c: endgame play continues without queens (Rh4, Rd4, Bg2 vs Rb8, a6, Bb5, f5). d: rooks and knights are traded down to an opposite-colored bishops endgame. e: white pushes a passed b-pawn and plays Be7, after which the blue-shirted player resigns around 2:22.",
+    "why": "The entire capture sequence—moving the queen, removing the opponent's queen, and hitting the clock—takes place between 03:31.5 and 03:32.5, squarely at 03:32. At 03:30 the move has not begun, and at 03:34 the recapture is already finished, so no extra rule defining the exact instant is needed."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "56674a66b6",
+   "question": "minerva-q4GkZRdGGEI-5a6cabc51872",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-q4GkZRdGGEI",
+     0.0,
+     147.26
+    ],
+    [
+     "minerva-q4GkZRdGGEI",
+     147.26,
+     294.52
+    ],
+    [
+     "minerva-q4GkZRdGGEI",
+     293.867,
+     441.7799999999999
+    ],
+    [
+     "minerva-q4GkZRdGGEI",
+     440.8,
+     589.04
+    ],
+    [
+     "minerva-q4GkZRdGGEI",
+     587.733,
+     736.3
+    ]
+   ],
+   "reply": {
+    "packet": "56674a66b6",
+    "outcome": "fix",
+    "seen": "a-e: A commentator reviews the '2013 High Desert Monopoly Tournament - Final Round (w/5-way trade among pros)' video, scrubbing mainly between frozen pre-trade (14:00) and post-trade (21:44-23:25) frames. Five players stay seated around a red table throughout. In b at 00:50 (22:55 in the video), the top-right player in a white/grey plaid shirt wears a blue-bordered name tag reading 'MATT'. In b at 00:22 (22:47), the bottom-left player's arm shows a pale grey/light-blue long sleeve with a single white stripe/band at the cuff. In b at 00:55, the bottom-right player wears a light blue patterned short-sleeve shirt and a black watch; the top-left and top-middle players wear dark/black shirts. From the camera's viewpoint, Matt (top-right) is above and diagonally across from the bottom-left player (Option A).",
+    "why": "Clarified that the directional terms ('above', 'below', 'left', 'right') are from the camera's viewpoint. The players stay in the same seats throughout the video, and Matt is identified by his name tag.",
+    "change": {
+     "question": "From the camera's viewpoint, where is Matt in relation to the player wearing a blue shirt with a single white stripe on the sleeve?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "213ad11402",
+   "question": "minerva-s-r38R6jtgk-f826dc334c48",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-s-r38R6jtgk",
+     0.0,
+     153.624
+    ],
+    [
+     "minerva-s-r38R6jtgk",
+     149.149,
+     307.248
+    ],
+    [
+     "minerva-s-r38R6jtgk",
+     303.036,
+     460.872
+    ],
+    [
+     "minerva-s-r38R6jtgk",
+     460.46,
+     614.496
+    ],
+    [
+     "minerva-s-r38R6jtgk",
+     608.341,
+     768.12
+    ]
+   ],
+   "reply": {
+    "packet": "213ad11402",
+    "outcome": "fix",
+    "seen": "a-e: An animated Monopoly strategy video ('How to Win Monopoly Every Time', advanced version). In d from 00:44-00:46 (08:24.5-08:26.5 in the recording), the Scottie dog trades St. James Place to the Top Hat. At 00:47-00:48 (08:27.5-08:28.5, covering 08:28), the Iron game piece is shown holding the Tennessee Avenue title deed card and says 'OK ILLINOIS AND $100' before passing Tennessee Avenue to the Top Hat at 00:49. At 00:52, the Wheelbarrow holds New York Avenue. The pieces are trading title deed cards rather than sitting on board spaces.",
+    "why": "Clarified 'holding' to 'owns' because at 08:28 the Iron owns the Tennessee Avenue title deed card (just before trading it away) rather than sitting on the board space.",
+    "change": {
+     "question": "At 08:28, which game piece owns Tennessee Avenue?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "a1e99e8180",
+   "question": "minerva--KpTOB2hoG4-a692202dfa07",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--KpTOB2hoG4",
+     0.0,
+     163.612
+    ],
+    [
+     "minerva--KpTOB2hoG4",
+     163.612,
+     327.224
+    ],
+    [
+     "minerva--KpTOB2hoG4",
+     327.224,
+     490.83599999999996
+    ],
+    [
+     "minerva--KpTOB2hoG4",
+     490.83599999999996,
+     654.448
+    ],
+    [
+     "minerva--KpTOB2hoG4",
+     654.448,
+     818.06
+    ]
+   ],
+   "reply": {
+    "packet": "a1e99e8180",
+    "outcome": "fine",
+    "seen": "a: fighter introductions and Round 1 from 2:47 down to 1:28. b: rest of Round 1, between-round judges' scores, and start of Round 2 down to 2:44. c: Round 2 continues; at 127 s (2:07) the bottom-left scoreboard graphic reads R16, 52kg, aiba, HUN L. BERNATH, POL J. KRZPIET, Round 2, 0:35. There are no fighter records or scores on this graphic. The sum of every number shown is 16 + 52 + 2 + 0 + 35 = 105 (option D). d: end of Round 2, judges' scores, and Round 3 down to 1:17. e: rest of Round 3, replays, unanimous 5:0 decision for L. Bernath, and final scores.",
+    "not_seen": [],
+    "why": "The scoreboard graphic when 0:35 remains in Round 2 contains only R16, 52kg, Round 2, and 0:35, with no fighter records or scores. Summing every number shown gives 16 + 52 + 2 + 0 + 35 = 105, which matches option D unambiguously."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "9daaef34e2",
+   "question": "minerva-XoVW7CRR5JY-b773329cee2c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     0.0,
+     883.1
+    ]
+   ],
+   "reply": {
+    "packet": "9daaef34e2",
+    "outcome": "fix",
+    "seen": "a: around 10:00 (600 s) the narrator shows a uniform upward magnetic field and launches an electron (blue e) and a proton (red P) into opposite circular loops. Measuring from 603.0 to 617.5 s: the electron returns to the right edge of its loop at 604.5, 607.0, 609.5, 612.0, 614.5, and 617.0 s (period 2.5 s, rate 0.40 rotations/s). The proton returns to the same point on its loop (e.g. 608.0 to 615.5 s, 608.5 to 616.0 s, 609.0 to 616.5 s, 609.5 to 617.0 s) every 7.5 s (rate 0.133 rotations/s). The difference is 0.40 - 0.133 = 0.267 rotations/s, about 0.27 rotations/s.",
+    "not_seen": [],
+    "why": "The electron completes a loop every 2.5 s (0.40 rotations/s) and the proton every 7.5 s (0.133 rotations/s), so the difference is about 0.27 rotations/s. The original options 0.28 and 0.3 were slightly off and too close together for a visual estimate without an on-screen timer, so option A is set to 0.27 and option B is widened to 0.5.",
+    "change": {
+     "options": {
+      "A": "0.27 rotations per second.",
+      "B": "0.5 rotations per second.",
+      "C": "1 rotation per second.",
+      "D": "0.14 rotations per second.",
+      "E": "0.42 rotations per second."
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "b4979fc9d0",
+   "question": "minerva-XoVW7CRR5JY-2e265f708a96",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-XoVW7CRR5JY",
+     0.0,
+     883.1
+    ]
+   ],
+   "reply": {
+    "packet": "b4979fc9d0",
+    "outcome": "fix",
+    "seen": "a: 224-230 s (3:44-3:50): a red proton (p) is shown with a red arrow pointing up and left and, from 227 s, a blue arrow pointing down and left. At 231 s (3:51) it changes to a blue electron (e) with its blue arrow pointing down and left (231-234 s), then at 235-237 s (3:55-3:57) the electron's blue arrow points up and right. At 271-274 s (4:31-4:34) chains of electrons on the left and protons on the right fade in. At 275 s (4:35) faint horizontal field lines begin appearing, and at 276 s (4:36) the horizontal field lines are complete as the narrator says 'we can create a uniform electric field'.",
+    "why": "The uniform electric field diagram builds up from 4:30 to 4:36, and 45 seconds earlier spans when the particle is still a proton (before 3:51), when the electron's blue arrow points down and left (3:51-3:54), and when it points up and right (3:55-3:57). Specifying when the horizontal field lines finish appearing fixes the timing unambiguously to 4:36, 45 seconds after 3:51.",
+    "change": {
+     "question": "In what direction is the blue arrow extended from the electron pointing 45 seconds before the horizontal field lines of the uniform electric field finish appearing?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "daa0b8c2cb",
+   "question": "minerva-gVDj6ptNDpA-eb97d071324c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-gVDj6ptNDpA",
+     0.0,
+     158.79333333333332
+    ],
+    [
+     "minerva-gVDj6ptNDpA",
+     158.79333333333332,
+     317.58666666666664
+    ],
+    [
+     "minerva-gVDj6ptNDpA",
+     317.58666666666664,
+     476.37999999999994
+    ],
+    [
+     "minerva-gVDj6ptNDpA",
+     476.37999999999994,
+     635.1733333333333
+    ],
+    [
+     "minerva-gVDj6ptNDpA",
+     635.1733333333333,
+     793.9666666666667
+    ],
+    [
+     "minerva-gVDj6ptNDpA",
+     793.9666666666667,
+     952.76
+    ]
+   ],
+   "reply": {
+    "packet": "daa0b8c2cb",
+    "outcome": "fine",
+    "seen": "a (0:00-2:38.8): Doubles tennis match at night, SwingVision footage. In the first game (0:00-0:56), the near server in a dark shirt, pink shoes, and a backwards white hat hits the first serve at 0:01 (0-0), the serve for the second point at 0:07 (0-15), and the first '2nd Serve' after a fault at 0:18 (0-30), and continues serving the rest of the first game. His partner at the net wears a blue hat; the far team has a player in a maroon shirt and a player in a yellow hat. At 0:57 a player in a burgundy shirt (no hat) with a yellow-hat partner serves the second game. b (2:38.8-5:17.6): Match continues with far team serving then white-hat player serving (1:27-2:25). c (5:17.6-7:56.4): Match continues through 4-4 and white-hat player serving again at 2:07. d (7:56.4-10:35.2): White-hat player holds serve to 5-4, burgundy-shirt player serves to win the first set 6-4, second set begins. e (10:35.2-13:14.0): Second set continues with far team, white-hat player (1:14-2:18), and burgundy-shirt player (2:20-2:38) serving. f (13:14.0-15:52.8): Second set continues until camera is picked up at the end.",
+    "why": "The player in the dark shirt, pink shoes, and white hat serves the entire first game of the match (0:00 to 0:56). Whether 'the second serve of the video' is taken to mean the serve for the second point (0:07) or the first '2nd Serve' after a fault (0:18), it is made by the same player wearing a white hat, so the answer D (White.) is unaffected.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "ca66e3ff06",
+   "question": "agentvid-074",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-73",
+     0.0,
+     164.4114285714286
+    ],
+    [
+     "agentvid-73",
+     164.4114285714286,
+     328.8228571428572
+    ],
+    [
+     "agentvid-73",
+     328.8228571428572,
+     493.23428571428576
+    ],
+    [
+     "agentvid-73",
+     493.23428571428576,
+     657.6457142857143
+    ],
+    [
+     "agentvid-73",
+     657.6457142857143,
+     822.0571428571429
+    ],
+    [
+     "agentvid-73",
+     822.0571428571429,
+     986.4685714285715
+    ],
+    [
+     "agentvid-73",
+     986.4685714285715,
+     1150.88
+    ]
+   ],
+   "reply": {
+    "packet": "ca66e3ff06",
+    "outcome": "fix",
+    "seen": "a (view2): intro to Ulaanbaatar railway station, history of the Trans-Mongolian Railway (0:28-2:15), city map (2:16-2:31), enters station (2:32-2:44). b (view2): station interior and timetable (0:00-0:38), platform with passing freight train (0:39-1:57), clocks and historical photos (2:02-2:30), enters CU store (2:31-2:44). c (view2): convenience store, bao bun, Pokka coffee, 60th anniversary plaque, passing freight and blue-green passenger train (0:00-2:10); then explains and shows the displayed black Soviet Class L steam locomotive marked Л-3167 on its side cab (2:16) and rear tender (2:24), red star front, Google search screenshot (2:40). d (view2): Russian and English Wikipedia pages and 1979 stamp for Soviet Class L (0:00-0:18), wheels and side cab view of Л-3167 (0:19-0:35), freight/oil trains, diesel ТЭМ18ДМ-3326 (1:42-2:08), VIP sign and underground tunnel entrance (2:13-2:44). e: tunnel posters, coal cars, diesel ТЭМ18ДМ-3005 with blue wooden caboose, Japan-Mongolia plaque, pedestrian bridge. f: container trains, blue locomotives, and gantry crane seen from the pedestrian bridge. g: passenger train from bridge, Russian-Mongolian joint monument (0:42-1:19), choir outro (1:20-2:44). Only option G (3167) matches.",
+    "why": "The answer 3167 is clearly shown as Л-3167 on the locomotive's side cab and rear tender. Removed the leftover 'Question:' prefix and fixed the ungrammatical second sentence with the smallest wording change.",
+    "not_seen": [],
+    "change": {
+     "question": "In the video, there is a segment explaining the Soviet Class L locomotive. What is its numerical identifier?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "3968fb5ad6",
+   "question": "agentvid-078",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-78",
+     0.0,
+     165.85666666666665
+    ],
+    [
+     "agentvid-78",
+     165.85666666666665,
+     331.7133333333333
+    ],
+    [
+     "agentvid-78",
+     331.7133333333333,
+     497.57
+    ],
+    [
+     "agentvid-78",
+     497.57,
+     663.4266666666666
+    ],
+    [
+     "agentvid-78",
+     663.4266666666666,
+     829.2833333333333
+    ],
+    [
+     "agentvid-78",
+     829.2833333333333,
+     995.14
+    ]
+   ],
+   "reply": {
+    "packet": "3968fb5ad6",
+    "outcome": "fix",
+    "seen": "a: at 2:05-2:27 the user points on the Athens Metro map to seven stations: [2:05] Piraeus, [2:09] Aghia Varvara, [2:13] Egaleo, [2:16] Eleonas, [2:21] Monastiraki, [2:24] Thissio, and [2:27] Syntagma. b: Piraeus has no artifacts shown; at Aghia Varvara (1:56-2:45) the exhibit displays a Hellenistic era clay water supply pipe (terracotta pipeline for transporting water from springs and wells) and a restoration video. c: Aghia Varvara's restoration video and 1893 Kaupert map end at 0:31; Egaleo (0:41-2:23) displays cemetery vases, terracotta ornaments, figurines, and grave stelai (tombstones). d: Eleonas (0:00-0:37) shows the ancient bridge of Kifissos River; Monastiraki (1:47-2:45) displays ancient bricks explicitly captioned as a Roman-era sewer built atop the River Eridanos (wastewater/drainage, not water supply). e: Monastiraki glass floor and platform, train ride past the Temple of Hephaestus, and Thissio (0:49-2:10) with historic railway expansion photos and a view of the Parthenon. f: Syntagma (0:38-2:17) displays tombstones, burial trinkets, a mosaic floor, a repurposed column game table, soil stratigraphy, and at 1:38-1:44 an ancient clay pipeline explicitly captioned 'like the one we saw in Aghia Varvara Station'.",
+    "why": "Only Aghia Varvara ([2:09]) and Syntagma ([2:27]) display artifacts from the water supply system (clay water supply pipelines). The ancient brick structure at Monastiraki ([2:21]) is explicitly captioned as a sewer built atop the River Eridanos, not a water supply system, so the correct answer is H rather than C.",
+    "change": {
+     "answer": "H"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "95070d91bb",
+   "question": "agentvid-089",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-88",
+     0.0,
+     169.53857142857143
+    ],
+    [
+     "agentvid-88",
+     169.53857142857143,
+     339.07714285714286
+    ],
+    [
+     "agentvid-88",
+     339.07714285714286,
+     508.61571428571426
+    ],
+    [
+     "agentvid-88",
+     508.61571428571426,
+     678.1542857142857
+    ],
+    [
+     "agentvid-88",
+     678.1542857142857,
+     847.6928571428572
+    ],
+    [
+     "agentvid-88",
+     847.6928571428572,
+     1017.2314285714285
+    ],
+    [
+     "agentvid-88",
+     1017.2314285714285,
+     1186.77
+    ]
+   ],
+   "reply": {
+    "packet": "95070d91bb",
+    "outcome": "fix",
+    "seen": "a: no writing shots (intro, Hilo, driving, hiking, entering cave, interview). b: 1:25.7-1:27.0 researcher in white helmet, white mask, purple gloves holds a black marker against a white sample bag/package making brief marking strokes (1); zoomed in at 4 fps. c: 0:27-0:36 researcher in blue helmet holds notebook and red pen while gesturing toward projector grid, not writing; 1:14.0-1:16.0 close-up of researcher in blue helmet and purple gloves writing on clear sample tube with marker (2); 2:10.5-2:12.5 close-up of researcher in white helmet and purple gloves writing on clear sample tube with Sharpie marker (3). d: 0:17.5-0:20.5 far wide shot of researcher sitting in cave writing in open white notebook on lap (4); 0:37.5-0:40.5 two researchers sitting in cave, left one in white helmet and orange vest leaning over writing in small white notebook on lap (5); 0:50.5-0:52.0 close-up of researcher in blue jacket and black/yellow gloves writing on silver foil gas bag with marker (6); 1:03.0-1:05.5 close-up of researcher in floral blue shirt, white helmet, tan gloves writing in open notebook with orange pen while holding meter (7); 2:13.5-2:17.5 close-up of researcher in blue shirt, black cap, tan gloves writing on silver foil gas bag with grey Sharpie (8). e: no writing shots (LIDAR, UV rig, tablet use, swabbing, opens notebook at end before writing). f: 0:04.25-0:04.45 researcher brings orange pen down toward open notebook beside meter reading 8208, cutting away before any clear writing stroke; rest is interviews, walking, pickaxe sampling, XRF scanning, Mars footage. g: 0:43.5-0:48.5 researcher on left (blue helmet, orange vest) actively writing in yellow notebook with orange pen (9); rest is laptop typing, projector grid, Mars animations, credits.",
+    "not_seen": [],
+    "why": "Nine distinct shots in the video show a researcher writing on a physical surface (a sample bag, sample tubes, silver foil gas bags, or notebooks) with a pen or marker, so the answer should be 9 (option C) rather than 7 (option E). The earlier shot of a researcher merely holding a notebook and red pen near the projector grid and the brief cut-away as an orange pen approaches a notebook beside the 8208 meter are excluded.",
+    "change": {
+     "answer": "C"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "e3ccf3b1dc",
+   "question": "agentvid-095",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-95",
+     0.0,
+     169.78857142857143
+    ],
+    [
+     "agentvid-95",
+     169.78857142857143,
+     339.57714285714286
+    ],
+    [
+     "agentvid-95",
+     339.57714285714286,
+     509.36571428571426
+    ],
+    [
+     "agentvid-95",
+     509.36571428571426,
+     679.1542857142857
+    ],
+    [
+     "agentvid-95",
+     679.1542857142857,
+     848.9428571428572
+    ],
+    [
+     "agentvid-95",
+     848.9428571428572,
+     1018.7314285714285
+    ],
+    [
+     "agentvid-95",
+     1018.7314285714285,
+     1188.52
+    ]
+   ],
+   "reply": {
+    "packet": "e3ccf3b1dc",
+    "outcome": "fix",
+    "seen": "a: 0:00-1:58 intro/narration; 1:58-2:49 Dr. Amanda Stockton in office blazer and floral top, subtitled at 2:30. b: 0:47-0:53 woman in grey headband, sunglasses, blue jacket and orange vest (Dr. Amanda Stockton field outfit 1), no subtitle; 1:17-1:58 Dr. Morgan Cable in red headband, blue jacket and orange vest, subtitled at 1:17; 2:05-2:47 Dr. Amanda Stockton in grey beanie, blue jacket, salmon shirt and orange vest (field outfit 2, no sunglasses), no subtitle. c: 0:03-0:36 and 1:51-2:25 Dr. Diana Gentry in black headscarf, sunglasses and orange vest, subtitled at 0:06; 0:36-1:14, 1:29-1:34 and 2:40-2:49 Dr. Morgan Cable (same field outfit). d: 0:00-0:51 Dr. Alex Sessa in black Patagonia cap, glasses and orange vest, subtitled at 0:02; 0:52-0:59 Dr. Morgan Cable (field outfit); 1:00-1:35 Dr. Erika Radar in orange cap, glasses and orange vest, subtitled at 1:03; 1:50-2:05 Dr. Amanda Stockton in lab wearing white face mask and sleeveless red floral top, no subtitle; 2:18-2:31 Dr. Diana Gentry in lab wearing white face mask and black polo with hair in bun, no subtitle. e: 0:49-0:54 and 1:25-1:30 Dr. Amanda Stockton (same masked lab outfit), no subtitle; 1:06-1:13 and 1:31-1:37 Dr. Diana Gentry (same masked lab outfit), no subtitle; 2:08-2:19 Dr. Morgan Cable in lab wearing white face mask, tie-dye bandana, glasses and black shirt, no subtitle. f: 0:02-0:05 Dr. Morgan Cable in lab without mask wearing black hoodie, glasses and red/pink bandana, no subtitle; 0:19-0:23, 0:56-1:00 and 1:06-1:09 Dr. Amanda Stockton (office outfit); 0:37-0:42 Julia Fraser in pink shirt and glasses, subtitled at 0:38; 1:21-1:38 George Tan in lab coat and safety glasses, subtitled at 1:24; 1:40-1:51, 2:01-2:07, 2:19-2:23 and 2:35-2:41 Scott Sutton in lab coat and safety glasses, subtitled at 1:43. g: 0:07-0:26, 0:33-0:46 and 0:55-1:06 Dr. Amanda Stockton (office outfit); 1:47-1:53 Dr. Morgan Cable (field outfit); 1:57-2:49 end credits and NASA logo.",
+    "why": "Every unsubtitled interviewee appearance in the video is a different outfit, hairstyle, or mask-status appearance of someone who already has a name subtitle in another appearance (three of Dr. Amanda Stockton, two of Dr. Morgan Cable, and one of Dr. Diana Gentry, for 6 total). Without specifying that each counted appearance must be introduced by a subtitle during that appearance, a viewer could fairly answer 0 instead of 6.",
+    "change": {
+     "question": "Throughout the entire video, how many distinct interviewees are featured whose names are never introduced by an on-screen subtitle?\nPlease follow these specific counting rules:\n- Definition of an Interviewee: A person who speaks directly to the camera. This does not include the video's narrator.\n- Definition of a Name Subtitle: Any text displayed on screen that provides a name, title, or affiliation for the speaker.\n- Counting Variations as Different People: Even if it is the same individual, you must count them as separate interviewees if they appear in:\n1. Distinctly different attire (outfits).\n2. Different hairstyles.\n3. A different mask status (e.g., once with a mask on and once with it off).\nJudge each counted appearance separately: a name subtitle shown in one appearance does not count for a different appearance of the same individual.\nDo not consider names introduced only in the ending credits as \"introduced by a subtitle.\""
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "10bab00ed1",
+   "question": "agentvid-098",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-95",
+     0.0,
+     169.78857142857143
+    ],
+    [
+     "agentvid-95",
+     169.78857142857143,
+     339.57714285714286
+    ],
+    [
+     "agentvid-95",
+     339.57714285714286,
+     509.36571428571426
+    ],
+    [
+     "agentvid-95",
+     509.36571428571426,
+     679.1542857142857
+    ],
+    [
+     "agentvid-95",
+     679.1542857142857,
+     848.9428571428572
+    ],
+    [
+     "agentvid-95",
+     848.9428571428572,
+     1018.7314285714285
+    ],
+    [
+     "agentvid-95",
+     1018.7314285714285,
+     1188.52
+    ]
+   ],
+   "reply": {
+    "packet": "10bab00ed1",
+    "outcome": "fix",
+    "seen": "a: NASA+ intro, 'Our Alien Earth' title sequence, Iceland/Holuhraun lava fields, and Dr. Amanda Stockton discussing CRISM 1 km^2 pixels; no vehicle interior scene. b: 'The Mission' section; at 1:02-1:05 inside the green Land Rover Defender, Dr. Morgan Cable (red headband, bright cyan jacket) gives two thumbs up and says 'It is 5 AM'. Seated immediately to her right (her perspective, viewer's left) is a man in a yellow jacket, glasses, and black Patagonia cap; Dr. Amanda Stockton is to her left (viewer's right). At 1:17 Dr. Morgan Cable is interviewed outdoors, followed by drone mapping. c: 'Sampling' section introducing Dr. Diana Gentry, lava fields, sampling, and ATP biomarker explanation; no vehicle interior scene. d: At 0:02-0:04 the man in the black Patagonia cap and glasses is introduced with a lower-third reading 'DR. ALEX SESSA / GRADUATE STUDENT / GEORGIA TECH'; later Dr. Erika Radar and the University of Akureyri field lab are shown. e: Lab analysis in Akureyri (ATP assay with luciferase) and Dr. Morgan Cable discussing Mars sample return and rover instruments. f: Sample return analysis at Georgia Tech with Julia Fraser (XRD), George Tan (DNA sequencing), and Scott Sutton (PCR). g: Data visualizations, Dr. Amanda Stockton wrap-up, Mars sample return animation, and end credits; at 2:18-2:20 under 'GEORGIA INSTITUTE OF TECHNOLOGY / PHD SCIENTISTS' the name is credited as 'ALEX SESSA'. Nowhere is 'Alexander' shown or spoken.",
+    "why": "The footage shows the name as 'Alex Sessa' (in both the lower-third and end credits), never 'Alexander Sessa', so adding '(exactly as shown on screen)' resolves the ambiguity between options G and H without altering the options or difficulty.",
+    "change": {
+     "question": "In the scene where Dr. Morgan Cable is shown seated inside a vehicle, what is the name (exactly as shown on screen) of the person seated immediately to her right (from her own perspective, not the viewer's)?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "12065cef17",
+   "question": "holoassist-any-z077-09-half-frame",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z077-09",
+     0.0,
+     170.35666666666665
+    ],
+    [
+     "holo-z077-09",
+     170.35666666666665,
+     340.7133333333333
+    ],
+    [
+     "holo-z077-09",
+     340.7133333333333,
+     511.06999999999994
+    ],
+    [
+     "holo-z077-09",
+     511.06999999999994,
+     681.4266666666666
+    ],
+    [
+     "holo-z077-09",
+     681.4266666666666,
+     851.7833333333332
+    ],
+    [
+     "holo-z077-09",
+     851.7833333333332,
+     1022.1399999999999
+    ]
+   ],
+   "reply": {
+    "packet": "12065cef17",
+    "outcome": "fix",
+    "seen": "a: at 0:00-0:16 the narrator introduces the task of assembling an IKEA bathroom cabinet/cart. At 0:18-2:16 the wearer joins and screws together two pairs of straight side-frame tubes. At 2:22 the narrator says to assemble the bottom piece, and from 2:28 to 2:50 the wearer pushes the curved black base-frame tubes together into two U-shaped halves. b: at 0:00-0:15 the wearer places the two U-shaped base halves flat on the desk facing each other to form the rectangular base frame, slides both side-frame pieces onto the upturned ends at 0:16-0:28, and screws all four lower joints with the blue screwdriver from 0:30 to 2:40. c: places and secures the bottom mesh basket to the frame with side brackets and bolts/nuts (0:00-2:50). d: slides the middle and top mesh baskets onto the frame and secures the top basket brackets (0:00-2:50). e: finishes securing the top basket and attaches the middle basket brackets on both sides (0:00-2:50). f: finishes securing the middle basket (0:00-0:54), attaches all four caster wheels to the bottom frame with a wrench (0:57-2:43), and ends the task at 2:44-2:49.",
+    "not_seen": [],
+    "why": "The recorded answer 'no' is wrong. Following the narrator's instruction to assemble the bottom piece, the person wearing the camera pushes the curved black base tubes together into two U-shaped halves, lays them on the desk to form the rectangular base frame, and attaches and screws the side-frame pieces onto it.",
+    "change": {
+     "answer": "yes"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "4a8ecddb18",
+   "question": "minerva-5Jrv1h4AztM-80667c00ca4b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-5Jrv1h4AztM",
+     0.0,
+     171.595
+    ],
+    [
+     "minerva-5Jrv1h4AztM",
+     171.595,
+     343.19
+    ],
+    [
+     "minerva-5Jrv1h4AztM",
+     343.19,
+     514.785
+    ],
+    [
+     "minerva-5Jrv1h4AztM",
+     514.785,
+     686.38
+    ],
+    [
+     "minerva-5Jrv1h4AztM",
+     686.38,
+     857.9749999999999
+    ],
+    [
+     "minerva-5Jrv1h4AztM",
+     857.9749999999999,
+     1029.57
+    ]
+   ],
+   "reply": {
+    "packet": "4a8ecddb18",
+    "outcome": "fix",
+    "seen": "a: Nature montage after the intro credits. Three insects appear in consecutive hard-cut shots: a dark dragonfly landing on a stick (42.5-43.0 s), an orange-red dragonfly flying over water near a grass blade (43.5-45.0 s), and a green katydid on leaves (45.5-46.7 s). Strictly between the katydid shot and the shot of two dark birds perched on two vertical wooden sticks (53.7-54.3 s), there are 4 distinct hard-cut shots of orange butterflies: close-up on green buds flying off (47.0-48.7 s), wider shot of two butterflies on foliage (49.0-49.7 s), butterfly taking off with grass blade on right (50.0-51.7 s), and close-up on green buds flapping wings (52.0-53.3 s). b-f: Fishing boats arriving, unloading/weighing/packing fish in ice, cooking fish, motorbike ride to crab and fish farm, interview and crab/fish demonstrations, kids on beach, sorting small fish, collecting and boiling clams, woman harvesting and roasting oysters in mangroves, closing nature montage (birds on treetop, flowers, sunset), and end credits. No other insect-to-two-birds-on-sticks sequence appears.",
+    "why": "There are 4 hard-cut shots of butterflies strictly between the shot showing the third insect (katydid) and the shot showing the two birds on sticks, so answer C (4.) is right. Because the options include consecutive numbers (3, 4, 5, 6, 7), the rule should state that a shot is delimited by a hard cut and that the boundary shots are excluded.",
+    "change": {
+     "rule": "Count each shot separated by a hard cut strictly between the shot showing the third insect and the shot showing the two birds on sticks, excluding both boundary shots. If the footage can't settle it, the answer is \"can't tell\"."
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "cd35e6d5ed",
+   "question": "minerva-3wEth2tcL5k-3ddb0072fa8d",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-3wEth2tcL5k",
+     0.0,
+     163.46
+    ],
+    [
+     "minerva-3wEth2tcL5k",
+     159.5,
+     326.92
+    ],
+    [
+     "minerva-3wEth2tcL5k",
+     323.5,
+     490.37999999999994
+    ],
+    [
+     "minerva-3wEth2tcL5k",
+     484.5,
+     653.84
+    ],
+    [
+     "minerva-3wEth2tcL5k",
+     652.5,
+     817.3000000000001
+    ],
+    [
+     "minerva-3wEth2tcL5k",
+     812.167,
+     980.76
+    ]
+   ],
+   "reply": {
+    "packet": "cd35e6d5ed",
+    "outcome": "fine",
+    "seen": "a: The video presents mathematical constants numbered explicitly 1 to 50 in the bottom-right corner. #1 is Pi (3.1415926...) at 5-7 s, #2 is Tau (6.283...) at 9-12 s, #3 is Euler's number e (2.71828...) at 15-23 s, #4 is Imaginary Unit i at 27-33 s, #5 is Reciprocal Fibonacci constant (3.3598856662...) at 47-50 s, #6 is Golden ratio (1.618...) at 57-72 s, #7 is Supergolden ratio (1.465...) at 74-80 s, #8 is Silver ratio (2.4142...) at 83-90 s, #9 is Plastic ratio (1.3247...) at 92 s, #10 is Golden Angle (137.5 deg) at 96-102 s, #11 is Magic Angle (54.7356 deg) at 105-115 s, #12 is Tribonacci constant (1.839...) at 134-136 s, #13 is Viswanath's constant (1.131988...) at 155-160 s. b: continues #13 then #14 Embree-Trefethen (0.70258), #15 Pythagoras (sqrt(2)), #16 Lochs (0.9702701...), #17 Khinchin's (2.68545...), #18 Euler-Mascheroni (0.5772...), #19 Meissel-Mertens (0.261497), #20 Legendre's (1.0), and introduces #21 Omega constant at 164 s. c: #21 Omega constant is 0.56714... at 0-9 s; continues through #31 Brun's constant for prime quadruplets. d: #32 Niven's through #36 Gauss's constant, starting Landau-Ramanujan at 168 s. e: #37 Landau-Ramanujan through #44 Mill's constant. f: #45 Fransen-Robinson through #50 Erdos-Borwein constant (1.606695...) at 154-155 s. Computing (13th - 21st)^(3rd) = (1.131988 - 0.56714)^2.71828 = 0.21168, which matches option E exactly.",
+    "why": "The reported problems came from reading the question without watching the video. The video explicitly numbers each constant sequentially from 1 to 50 in the bottom-right corner, so 3rd (Euler's number, 2.71828...), 13th (Viswanath's constant, 1.131988...), and 21st (Omega constant, 0.56714...) are unambiguous, and (1.131988 - 0.56714)^2.71828 = 0.21168 matches option E.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "dbe0a7eb51",
+   "question": "minerva-E4F77emUnqQ-0fa24fece634",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-E4F77emUnqQ",
+     0.0,
+     157.75333333333333
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     153.933,
+     315.50666666666666
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     312.8,
+     473.26
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     470.0,
+     631.0133333333333
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     627.0,
+     788.7666666666668
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     786.633,
+     946.52
+    ]
+   ],
+   "reply": {
+    "packet": "dbe0a7eb51",
+    "outcome": "fix",
+    "seen": "a: 0:00-0:27 intro, 0:28-1:15 fork (speaker even says 'all your pieces including a pawn'), 1:16-2:13 pins, 2:14-2:37 skewer begins. From 2:14 to 2:27 while the speaker defines a skewer, the board shows 6 items in total: white rook on a3, white king on g1, white pawns on g2 and h2, black king on h4, and black queen on h7 (4 non-pawn pieces plus 2 pawns). At 2:28 rook moves to h3, at 2:30 black king moves to g5, at 2:32 rook captures the queen on h7 leaving 5 items. b: 0:00-0:13 end of skewer (5 items left; speaker says 'you can skewer only with three pieces, the queen, the rook, and the bishop'), 0:14-1:25 discovered attack/check/double check, 1:26-1:56 windmill, 1:57-2:23 interference, 2:24-2:41 overloading. c: 0:00-0:22 overloading, 0:23-0:54 deflection, 0:55-1:52 decoy, 1:53-2:40 x-ray attack. d: 0:00-0:16 x-ray attack, 0:17-0:48 zugzwang, 0:49-1:22 zwischenzug, 1:23-1:48 undermining, 1:49-2:23 forcing a stalemate, 2:24-2:41 perpetual checks. e: 0:00-0:28 perpetual checks, 0:29-1:09 underpromotion, 1:10-1:32 queen sacrifice, 1:33-1:58 exchange sacrifice, 1:59-2:41 clearance sacrifice. f: 0:00-0:24 exposing hanging pieces, 0:25-0:58 trapping a piece, 0:59-1:17 support mate, 1:18-1:55 smothered mate, 1:56-2:19 back-rank mate, 2:20-2:39 puzzle and outro.",
+    "why": "When the speaker defines a skewer, the board holds 4 non-pawn pieces (a white rook, white king, black king, and black queen) and 2 white pawns, so both 6 (option A) and 4 (option E) could be defended. Adding \"including pawns\" removes the ambiguity and leaves 6 as the only right answer.",
+    "change": {
+     "question": "How many chess pieces, including pawns, are on the board when the speaker explains the definition of a \"skewer\"?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "deb6e4e831",
+   "question": "minerva-tBdwetBS1DA-7fa07288ee9c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-tBdwetBS1DA",
+     0.0,
+     177.23000000000002
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     177.23000000000002,
+     354.46000000000004
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     354.46000000000004,
+     531.69
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     531.69,
+     708.9200000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     708.9200000000001,
+     886.1500000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     886.1500000000001,
+     1063.38
+    ]
+   ],
+   "reply": {
+    "packet": "deb6e4e831",
+    "outcome": "fine",
+    "seen": "a: Izumo Taisha shrine priests, Izumoshi station exterior, ticket, LED departure board switching English/Japanese at 56.6 s. A simple crossfade transition from the departure board to the first Google Earth map image runs from about 57.0-57.2 s to 58.8 s (~1.6-1.8 s), with no zoom, pan, or preceding title; route animations follow (59-75 s), then boarding and room tour. b: departing Izumoshi, cab view, room features, making bed. c: storing bag, speedtest (5.2 Mbps), coast view, Matsue station welcome, tour of other cars and restroom. d: washbasin, reading, picking up bento, rural scenery, Neu station at dusk. e: sunset, eating dinner bento, Niimi and Bitchu-Takahashi stops, sake tasting, Sunrise Izumo train. f: eating breakfast bento, VR headset, sleeping, waking near Osaka, arriving at Kyoto station.",
+    "why": "The transition into the first Google Earth image is a simple crossfade from the station departure board lasting roughly 1.6 to 1.8 seconds (about 57.0-57.2 s to 58.8 s), with no zoom, pan, or extra title animation. With options spaced 2 seconds apart (2, 4, 6, 8, 10 s), 2 seconds is clearly the only fitting answer.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "bfd2b4d7d4",
+   "question": "minerva-E4F77emUnqQ-1cdfc1276ed2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-E4F77emUnqQ",
+     0.0,
+     157.75333333333333
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     153.933,
+     315.50666666666666
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     312.8,
+     473.26
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     470.0,
+     631.0133333333333
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     627.0,
+     788.7666666666668
+    ],
+    [
+     "minerva-E4F77emUnqQ",
+     786.633,
+     946.52
+    ]
+   ],
+   "reply": {
+    "packet": "bfd2b4d7d4",
+    "outcome": "fix",
+    "seen": "a: 0:00-0:32 intro. At 0:32-1:02 the first tactic shown is a fork: a white rook on c2 moves to c7 at 0:49 to double-attack a black knight on a7 and a black bishop on d7, while the white king on e1 and black king on g6 play no part in the fork. At 1:04-1:15 quick examples show forks with a knight, bishop, queen, king, and pawn. 1:16-2:38 covers pins and skewer. b: skewer, discovered attack, discovered check, double check, windmill, interference, overloading. c: overloading, deflection, decoy, x-ray attack. d: x-ray attack, zugzwang, zwischenzug, undermining, forcing a stalemate, perpetual checks. e: perpetual checks, underpromotion, queen sacrifice, exchange sacrifice, clearance sacrifice. f: exposing hanging pieces, trapping a piece, support mate, smothered mate, back-rank mate, closing puzzle.",
+    "why": "In the first fork demonstration, the white rook moves from c2 to c7 to attack a black knight on a7 and a black bishop on d7; the white king on e1 is not involved in the fork. None of the original options named these three pieces accurately, so option A was updated to list the white rook, black knight, and black bishop.",
+    "change": {
+     "options": {
+      "A": "A white rook, a black knight, and a black bishop.",
+      "B": "A black knight and a white bishop.",
+      "C": "A black knight and a white king.",
+      "D": "A black rook and a black knight.",
+      "E": "A white rook and a white bishop."
+     }
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "d91ae444ac",
+   "question": "minerva-tBdwetBS1DA-efc30df1b8a3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-tBdwetBS1DA",
+     0.0,
+     177.23000000000002
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     177.23000000000002,
+     354.46000000000004
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     354.46000000000004,
+     531.69
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     531.69,
+     708.9200000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     708.9200000000001,
+     886.1500000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     886.1500000000001,
+     1063.38
+    ]
+   ],
+   "reply": {
+    "packet": "d91ae444ac",
+    "outcome": "fix",
+    "seen": "a: Intro montage of the West Express Ginga sleeper train, shrine visit, Izumoshi Station, map of routes, train arrival, car layout sign, boarding car 6 Premier room 4. b: Leaving Izumo Station, cab view, room tour (hanger, blinds, AC, outlets, charging phone), converting sofa into bed, storing backpack. c: Train Wi-Fi speed test, riding along water, arriving at Matsue Station, walking through train cars (lounges, couchettes, family cabin, reserved seats), entering the bathroom stall at 159-177 s (No Smoking sign, toilet, waist-level sink on left, baby seat instructions). d: Baby seat diagram at 0-5 s; at 6-11 s the person washes a hand under the waist-level basin in the bathroom, which has a grey sign above the faucet reading '飲料水ではありません。 / Not for drink.'; then vanity sink at 12-18 s, car 1 tour, Yonago Station, bento pickup, countryside views, Neu Station at dusk. e: Leaving Neu Station at dusk, eating bento with tea, nighttime stop, Bitchu-Takahashi Station with sake tasting and bento pickup, Sunrise Izumo train arriving and departing. f: Boarding room 4, eating second bento, VR goggles in lounge car, sleeping overnight, morning approach to Osaka/Kyoto, exiting Kyoto Station. Audio is ambient train/station sound, Japanese announcements, chimes, and background music with no mention of the basin.",
+    "why": "A label directly above the spout reads \"Not for drink.\" (\"飲料水ではありません。\"). Rewording the question to ask what the sign says ensures \"Drinking water.\" is the only right answer rather than other plausibly unintended uses such as cleaning dishes or pet usage.",
+    "change": {
+     "question": "What does the sign on the waist-level water fountain in the train's private bathroom say it is not intended for?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "476eff49ae",
+   "question": "minerva-0-iiPxDyO68-eaa1c4259890",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0-iiPxDyO68",
+     0.0,
+     155.21142857142857
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     155.21142857142857,
+     310.42285714285714
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     310.42285714285714,
+     465.63428571428574
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     465.63428571428574,
+     620.8457142857143
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     620.8457142857143,
+     776.0571428571428
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     776.0571428571428,
+     931.2685714285715
+    ],
+    [
+     "minerva-0-iiPxDyO68",
+     931.2685714285715,
+     1086.48
+    ]
+   ],
+   "reply": {
+    "packet": "476eff49ae",
+    "outcome": "fine",
+    "seen": "a: 0:00–0:40 intro in hotel room. 0:41–0:51 woman outside room 0939 says 'our room is room 939, we are in building 10, which is in the Toy Story section'. A resort map appears on the right at 0:47.5–0:51.5 showing room ranges 3701-3964, 2701-2964, 4701-4964, 1701-1964, 5701-5964, 8701-8964, 9701-9964, and 0701-0964, plus building numbers 1–5, 9, 10 and '101 DALMATIANS'; the legend is cut off with no numbers and there is no scale. As the map zooms onto buildings 9 and 10 at 0:49.5–0:51.0, 9701-9964 stays visible. 9964 - 9701 = 263 (D). 0:52–2:35 walkway, lobby, gift shop, food court, drink coolers. b: snacks, food court, arcade, recreation sign, Fantasia pool and bar. c: pool deck, towels, life jackets, laundry, splash pad, pool bar menu and drinks. d: directory sign and tours of Fantasia and Love Bug areas with map overlays (0:35, 1:39–1:44). e: tours of 101 Dalmatians, Mighty Ducks, Duck Pond pool, and playground with map overlays (0:11–0:14, 1:07–1:10, 2:10–2:15). f: The Reel Spot, Toy Story area tour with map overlay (0:33–0:37), night-before food court dinner. g: food review, menu QR code, room outro, bloopers, end card. 'Room 939' is only said once, in a.",
+    "why": "Right after the woman says 'Room 939', the map appears showing room-number ranges with no legend numbers or scale numbers; the largest and second largest numbers are 9964 and 9701 in both the full map and zoomed-in view (and in every later map or directory in the video), giving a difference of 263."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "900965d9a8",
+   "question": "minerva-6jvaV9NJrTo-3cdd245c3885",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-6jvaV9NJrTo",
+     0.0,
+     159.88857142857142
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     159.88857142857142,
+     319.77714285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     319.77714285714285,
+     479.6657142857143
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     479.6657142857143,
+     639.5542857142857
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     639.5542857142857,
+     799.4428571428572
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     799.4428571428572,
+     959.3314285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     959.3314285714285,
+     1119.22
+    ]
+   ],
+   "reply": {
+    "packet": "900965d9a8",
+    "outcome": "fix",
+    "seen": "a: woman in blue feeds chickens and catches them into a bamboo basket at the farm (0 to 159.9 s). b: she packs chickens into the basket, collects eggs into a blue colander, and leaves the fenced area (0 to 159.9 s). c: she transfers chickens into a wire cage, packs eggs in bags, loads her motorcycle, rides to the market (144 to 149 s), and begins setting up her stall (150 to 159.9 s). d: she arranges eggs and chickens and sells to customers at the market (0 to 159.9 s), not eating yet. e: she sells more chickens (0 to 128 s), then eats a fried snack on a stick while squatting by her stall (103.5 to 111.5 s): two stopped motorcycles have people on them (one rider in a dark jacket under the green/white umbrella, and a driver in a blue jacket with a red helmet plus a passenger on a white scooter near the photocopy shop); empty parked motorcycles are nearby. Close-up of the snack (112 to 116 s). Then from a side angle she eats wrapped food (116.5 to 122.5 s) and one person in a white jacket rides a scooter past from right to left behind the red-and-white pole (119 to 120.5 s), making 3 distinct occupied motorcycles total (3 + 5 = 8, A). She then packs up and rides away (128 to 159.9 s). f: she rides home (0 to 9 s), releases the rooster (10 to 24 s), and changes clothes to build bamboo fencing with a man (29 to 159.9 s). g: she and the man finish the bamboo fence and she plants bulbs (0 to 159.9 s).",
+    "why": "While the woman in blue eats at the market, two motorcycles with people sitting on them are stopped in the background during the first angle and one additional rider passes by in the second angle, for 3 distinct occupied motorcycles in total (3 + 5 = 8). Without clarifying the rule, a viewer could reasonably count only the peak single-frame total of 2 (giving 7) or exclude stopped motorcycles.",
+    "change": {
+     "rule": "Count distinct motorcycles with at least one person sitting on or riding them across the whole scene, whether parked or moving. If the footage can't settle it, the answer is \"can't tell\"."
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "475555563e",
+   "question": "minerva-6jvaV9NJrTo-c0b9eb66cfff",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-6jvaV9NJrTo",
+     0.0,
+     159.88857142857142
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     159.88857142857142,
+     319.77714285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     319.77714285714285,
+     479.6657142857143
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     479.6657142857143,
+     639.5542857142857
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     639.5542857142857,
+     799.4428571428572
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     799.4428571428572,
+     959.3314285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     959.3314285714285,
+     1119.22
+    ]
+   ],
+   "reply": {
+    "packet": "475555563e",
+    "outcome": "fix",
+    "seen": "a: woman in light blue shirt feeds chickens in a pen and puts 2 chickens into a bamboo basket. b: she catches a 3rd chicken, collects eggs into a blue basket, and carries both out. c: she transfers the 3 chickens to a wire cage, packs the eggs into a blue bag, loads everything onto her motorbike, and rides to a market curb. d: at the market, a buyer in a green helmet watches as the woman in light blue places rooster #1 on the green scale at 56-58 s and rooster #2 on the green scale at 65-76 s; later a woman in black bags eggs and stands up. e: the woman in black hands money to the woman in light blue at 5-6 s (payer #1); a man in an orange hard hat and a woman in red look at chickens, and at 46 s the woman in light blue places a tan hen onto the green scale (chicken #3); at 50-58 s the man in the orange hard hat hands money to the woman in light blue (payer #2) and leaves with two chickens; she buys a snack, packs up, and rides home with the remaining rooster. f: she releases the rooster, changes into a brown plaid shirt, and builds a bamboo fence with a man. g: they finish the bamboo fence and gate and plant garlic/onion bulbs.",
+    "why": "Across the footage, three chickens are placed on the green scale (two roosters for the first buyer, and a tan hen right before the cut to the second buyer paying), and two distinct people are seen handing money to the woman in the light blue shirt (a woman in black buying eggs and a man in an orange hard hat buying chickens). Multiplying 3 by 2 gives 6, not 4. The rule should also specify counting each chicken placed on the green scale and each distinct person handing money to the seller in the light blue shirt.",
+    "not_seen": [],
+    "change": {
+     "options": {
+      "A": "12.",
+      "B": "2.",
+      "C": "8.",
+      "D": "16.",
+      "E": "6."
+     },
+     "rule": "Count each chicken placed on the green scale and each distinct person seen handing money to the woman selling chickens in the light blue shirt. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "77a22a5442",
+   "question": "minerva-4M0lZPaJKto-a6638dbd9c0e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-4M0lZPaJKto",
+     0.0,
+     164.9
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     164.9,
+     329.8
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     329.8,
+     494.69999999999993
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     494.69999999999993,
+     659.6
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     659.6,
+     824.5
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     824.5,
+     989.3999999999999
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     989.3999999999999,
+     1154.3
+    ]
+   ],
+   "reply": {
+    "packet": "77a22a5442",
+    "outcome": "fine",
+    "seen": "a-e: Class 144 ASB Hunter Country Pleasure Championship footage of riders trotting, walking, cantering, reversing, extending gaits, lining up, and waiting for results; no 1st prize announcement or red names shown. f: Around 0:40-0:49 the announcer awards 1st place to #1355 Champion Lovin' Louie and Anna Hudson of Roanoke, Virginia. At 0:48-0:51 the camera cuts to cheering spectators beneath two white plaques listing four horse names in red: top left BELLE LE ROSE (1933/1934), lower left NIGHT FLOWER (1935), top right CHIEF OF SPINDLETOP (1936), and lower right DELAINE HOURS (1937). CHIEF OF SPINDLETOP has 17 letters (5+2+10) and NIGHT FLOWER has 11 letters (5+6); 17 - 11 = 6 (option E). Rest of f announces 2nd through 8th place. g: Victory pass, gallop, post-class interview with the winning rider and her mother, and reporter sign-off; no red names shown.",
+    "why": "When the announcer says where the 1st prize rider is from, the plaques behind the cheering spectators clearly show the red horse names CHIEF OF SPINDLETOP (17 letters) at the top right and NIGHT FLOWER (11 letters) at the lower left, giving a difference of 6 (option E). Neither name has hyphens or initials, and spaces are not letters, so the reported wording issue is a quibble and no change is needed.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "113e1926b7",
+   "question": "minerva-tBdwetBS1DA-6491f47b9b39",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-tBdwetBS1DA",
+     0.0,
+     177.23000000000002
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     177.23000000000002,
+     354.46000000000004
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     354.46000000000004,
+     531.69
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     531.69,
+     708.9200000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     708.9200000000001,
+     886.1500000000001
+    ],
+    [
+     "minerva-tBdwetBS1DA",
+     886.1500000000001,
+     1063.38
+    ]
+   ],
+   "reply": {
+    "packet": "113e1926b7",
+    "outcome": "fix",
+    "seen": "a: intro to West Express Ginga sleeper train, shrine visit, ticket, route map, car diagram (car 2 ladies, car 5 couchette, car 6 Premier), entering Premier room 4 with black/yellow cube floor and blue-striped bed. b: departure, PA announcement, tour of Premier room 4 (bed, blankets, curtains, outlets, luggage storage). c: luggage, Wi-Fi speed test, lake view, Matsue station welcome; tour of train cars including car 5 Nobi-Nobi Couchette (1:37-1:50: 4 beds, 2 upper and 2 lower, green/olive striped mats and bolsters, silver railings, 1 small white window table, folded dark blue blankets/white sheets on each bed, concentric-ring carpet in green/olive; lower-bunk area at 1:43-1:50 also green with silver railings and concentric-ring carpet) and car 2 women's only Nobi-Nobi Couchette (2:36-2:38: 4 beds, 2 upper and 2 lower, red/pink/orange striped mats and bolsters, silver railings, 1 small white window table, folded dark blue blankets/white sheets on each bed, same concentric-ring carpet pattern but in tan/beige/brown). d: washroom, car 1 green car, reading in Premier room, Yonago station, getting bento from lounge, countryside views, Neu station at dusk. e: departing Neu, sunset, eating evening bento with green tea, night market stop at Bitchu-Takahashi, Sunrise Izumo train arriving/departing. f: midnight bento, 10:34 PM watch, VR headset in lounge, sleeping, morning arrival in Osaka and Kyoto, train departure, exiting Kyoto station.",
+    "why": "Removed the subjective phrase 'most noticeable' by asking which two listed features differ. Also changed 'floor pattern' to 'floor color' in options D and E because both couchette cars have the same concentric-circle carpet pattern and differ in carpet color (green/olive in car 5 versus tan/beige/brown in the women's only car), while railing color (silver), bed count (4), table count (1), and blankets per bed are the same.",
+    "change": {
+     "question": "Which 2 of the following differ between the Nobi-Nobi Couchette in car 5 and the Nobi-Nobi Couchette in the women's only car?",
+     "options": {
+      "A": "The color of the railing and the number of beds.",
+      "B": "The number of tables and the number of blankets.",
+      "C": "The number of beds and the color scheme.",
+      "D": "The color scheme and the floor color.",
+      "E": "The number of blankets and the floor color."
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "576ddb3ec1",
+   "question": "minerva-4M0lZPaJKto-21cd9a9a4359",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-4M0lZPaJKto",
+     0.0,
+     164.9
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     164.9,
+     329.8
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     329.8,
+     494.69999999999993
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     494.69999999999993,
+     659.6
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     659.6,
+     824.5
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     824.5,
+     989.3999999999999
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     989.3999999999999,
+     1154.3
+    ]
+   ],
+   "reply": {
+    "packet": "576ddb3ec1",
+    "outcome": "fix",
+    "seen": "a: horses trot around the arena during class 144; at 1:36 announcer starts the class at the trot and at 2:24 calls for an extended trot. No halt. b: at 0:15 walk, at 0:46-0:48 announcer says 'Halt and stand, please. Halt and stand.' (shot shows rider in olive jacket on chestnut horse). One shot later (0:49-0:51): white-haired man in blue suit with a rider stopped behind him. Two shots later (0:52-0:54): rider in blue jacket on black horse wearing 247 and rider in olive jacket on chestnut horse wearing 576; 247 + 576 = 823. Then walk on (0:56), canter (1:10), extended canter (2:29). c: walk (0:20), then at 0:47-0:51 announcer says 'Reverse and halt. Reverse, halt and stand.' (shot shows rider in green jacket and rider 450 turning). One shot later (0:55-0:58): riders stopped at rail (1269? in green and a rider in blue). Two shots later (0:59-1:00): single rider on chestnut horse facing right near a man by a water cooler, no number visible. Then trot (1:06), extended trot (2:10). d: walk (0:17), canter (0:55), extended canter (1:45), walk and line up (2:26). No halt. e: riders line up in center ring while music plays; no halt. f: awards presentation (1st 1355, 2nd 890, 3rd 1138, 4th 151, 5th 832, 6th 450, 7th 388, 8th 247); no halt. g: victory lap and post-class interviews; no halt.",
+    "not_seen": [],
+    "why": "The announcer tells the riders to halt twice during the class: first 'Halt and stand' (around 3:31 in the recording), where two shots later riders 247 and 576 are visible (sum 823), and later 'Reverse and halt' (around 6:17 in the recording), where no rider number is visible two shots later. Specifying the first time removes the ambiguity.",
+    "change": {
+     "question": "After the first time the announcer tells the riders to \"halt,\" what is the sum of the numbers visible on the riders who are seen two shots after the shot where \"halt\" is heard?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "478ddbbc9d",
+   "question": "police-asked-air-u10-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     0.0,
+     161.905
+    ],
+    [
+     "police-airport",
+     161.905,
+     323.81
+    ],
+    [
+     "police-airport",
+     323.81,
+     485.715
+    ],
+    [
+     "police-airport",
+     485.715,
+     647.62
+    ],
+    [
+     "police-airport",
+     647.62,
+     809.525
+    ],
+    [
+     "police-airport",
+     809.525,
+     971.43
+    ]
+   ],
+   "reply": {
+    "packet": "478ddbbc9d",
+    "outcome": "fix",
+    "seen": "a: intro teaser (0:00-0:06), title card and narration stating September 21st 2023 (0:07-0:26), witness interview (0:27-1:05), then a woman in a tan hooded top and black cap shows her phone video of the assault to officers from 1:06-2:41 (bodycam 09/21/2023 17:16:56-17:21:02), too angled/far to read the phone header. b: close-up of her iPhone playing the video (0:15-0:44, bodycam 09/21/2023 17:21:20-17:21:59). From 0:30-0:43 the bright/overexposed iOS Photos header under the notch shows a faint short word 'Today' above a tiny timestamp with status bar time 5:21, matching the bodycam timestamp 09/21/2023 17:21. Later (1:25-2:42) officers visit the store and approach the suspect at the gate. c-f: arrest, restraint chair, transport to the patrol SUV, re-cuffing after she slips her handcuffs, and booking garage arrival (all timestamped 09/21/2023, no other phone video date shown).",
+    "why": "When the woman holds her iPhone directly in front of the body camera, the iOS Photos header displays 'Today' with the status bar reading 5:21, while the body camera timestamp reads 09/21/2023 17:21 (matching the September 21st 2023 date shown in the intro). That identifies the date of the video as 21 September, not can't tell.",
+    "change": {
+     "answer": "C"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "24abe1cbf5",
+   "question": "police-asked-air-u12-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     0.0,
+     161.905
+    ],
+    [
+     "police-airport",
+     161.905,
+     323.81
+    ],
+    [
+     "police-airport",
+     323.81,
+     485.715
+    ],
+    [
+     "police-airport",
+     485.715,
+     647.62
+    ],
+    [
+     "police-airport",
+     647.62,
+     809.525
+    ],
+    [
+     "police-airport",
+     809.525,
+     971.43
+    ]
+   ],
+   "reply": {
+    "packet": "24abe1cbf5",
+    "outcome": "fine",
+    "seen": "a: brief teaser at 0:00-0:06 showing the arrest by a terminal window overlooking a jet bridge and white utility truck, followed by intro narration and witness interviews inside the airport terminal until 2:41. b: witness interviews and phone video review inside the terminal, a clerk showing a photo at Air Essentials, narration, then officer approaching the suspect seated by the window overlooking the tarmac at 2:21-2:41. c: officers handcuff the suspect by the window and seat her in a gate chair; jet bridge and distant white utility truck visible outside. d: officers strap the suspect into a wheeled chair and take her indoors through Gate C-18 to a freight elevator. e: elevator ride, then outside on the tarmac beside a white police SUV near the jet bridge (0:16-2:34) with distant white utility vehicles/vans far behind on the tarmac, too small and blurred to read any number plate; officer enters the SUV at 2:35-2:41. f: officers remove the suspect from the SUV on the tarmac after she slipped her cuffs, re-secure her, and place her back inside (0:00-1:18), with distant tarmac vehicles still far too small and blurred for any legible plate; arrival at the indoor garage sally port (1:18-2:18) and outro (2:18-2:41).",
+    "why": "This is an intentionally unanswerable question whose correct answer is already \"can't tell\". Throughout the entire recording, all white utility vehicles parked behind the police SUV under the jet bridge on the tarmac remain far too distant, small, and blurred for any number plate to be legible, so the answer \"can't tell\" is right as it stands."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "d90db2bb60",
+   "question": "agentvid-100",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-100",
+     0.0,
+     179.5957142857143
+    ],
+    [
+     "agentvid-100",
+     179.5957142857143,
+     359.1914285714286
+    ],
+    [
+     "agentvid-100",
+     359.1914285714286,
+     538.7871428571428
+    ],
+    [
+     "agentvid-100",
+     538.7871428571428,
+     718.3828571428572
+    ],
+    [
+     "agentvid-100",
+     718.3828571428572,
+     897.9785714285715
+    ],
+    [
+     "agentvid-100",
+     897.9785714285715,
+     1077.5742857142857
+    ],
+    [
+     "agentvid-100",
+     1077.5742857142857,
+     1257.17
+    ]
+   ],
+   "reply": {
+    "packet": "d90db2bb60",
+    "outcome": "fix",
+    "seen": "b: at 0:16.5-0:17.5 the scooter passes the light-blue 'Shekinah' building on the right; 0:18-2:59.6 shows coastal/residential roads following a green utility truck (no cones noticed in the road). c: at 1:14.5 there is a white/yellow A-frame warning sign on the left edge of the road with an orange cone-like marker/top attached; at 1:17.0-1:19.0 around a parked white bucket truck on the left side of the road there are 4 clearly visible standalone orange traffic cones with white reflective collars (one behind the worker in the high-vis vest, one behind the center-left of the truck, one at the rear-right corner, and one ahead at the front-right of the truck), plus a small distant orange shape further ahead along the left edge near the green truck at 1:18.5; the rest of c (0:00-1:13 and 1:22-2:59.6) shows open road and a roundabout. d: at 0:20 the scooter enters the causeway, at 0:26-0:28 passes a utility truck with a light bar, and at 1:19.5 passes a blue-and-yellow Bermuda police car coming the other way on the causeway. a, e, f, g: driving footage before 'Shekinah' or after the causeway; g ends at a stone fort with one cone at 2:52 outside the asked interval.",
+    "why": "The options are consecutive integers (5-12) and the rule gave no boundary criteria, which makes a 1-cone difference ambiguous. Added a rule defining 'on the road', how the start and end 'passes' boundaries work, and that distant cones clearly visible within that interval count once each.",
+    "change": {
+     "rule": "Count each distinct orange traffic cone once. 'On the road' means on the paved carriageway (either lane or paved shoulder/edge), excluding sidewalks, driveways, and private yards. Start counting immediately after the scooter passes the 'Shekinah' building sign and stop as it passes the police car on the causeway; exclude cones only visible at or before the start boundary or after the end boundary. Include distant orange traffic cones that are clearly identifiable on the road during that stretch, even if the scooter does not pass right next to them, and include cones attached to or part of signs on the road. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "e0d57ea77e",
+   "question": "minerva-1QiiEPNv9wM-1570cd493aa5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-1QiiEPNv9wM",
+     0.0,
+     171.3975
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     171.3975,
+     342.795
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     342.795,
+     514.1925
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     514.1925,
+     685.59
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     685.59,
+     856.9875000000001
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     856.9875000000001,
+     1028.385
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     1028.385,
+     1199.7825
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     1199.7825,
+     1371.18
+    ]
+   ],
+   "reply": {
+    "packet": "e0d57ea77e",
+    "outcome": "fix",
+    "seen": "a (view2): Matt, Patrick, Will, and Aaron are introduced; only Aaron wears glasses throughout. b: Matt plays without glasses until 1:41 (about 4:32 in the recording), when he puts on dark-framed glasses; Aaron wears glasses throughout; Patrick and Will do not. c: Aaron and Matt wear glasses; Patrick and Will do not. d: Aaron and Matt wear glasses; Patrick leaves and Bart takes his seat around 2:13 with no glasses; Will has no glasses. e, f, g, h: Aaron and Matt wear glasses throughout; Bart and Will do not.",
+    "why": "Only one player (Aaron, in the grey-green playing card t-shirt) wears glasses throughout the entire video. Matt (in the tan plaid shirt) plays without glasses for the first 4 minutes and 32 seconds before putting them on, and the other players (Patrick, Will, and Bart) never wear glasses.",
+    "change": {
+     "answer": "E"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "a393a6dc62",
+   "question": "minerva-vcMxTGsmAS4-4693182f2aac",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-vcMxTGsmAS4",
+     0.0,
+     173.595
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     173.595,
+     347.19
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     347.19,
+     520.785
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     520.785,
+     694.38
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     694.38,
+     867.975
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     867.975,
+     1041.57
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     1041.57,
+     1215.165
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     1215.165,
+     1388.76
+    ]
+   ],
+   "reply": {
+    "packet": "a393a6dc62",
+    "outcome": "fine",
+    "seen": "a: Intro to Universal Studios Japan (USJ) food tour; Gryffindor churro shown at 2:02 for ¥850 ($5.90); walks to the Butterbeer barrel cart at the end. b: At 0:04-0:08 at the Butterbeer cart, subtitles state that serving it in the commemorative cup on the far right costs \"5,400 yen ($37.5)\"; at 0:18 Frozen Butterbeer in a regular cup is ¥900 ($6.13); then visits Hogwarts Castle, wands stand, and JAWS area. c: At Amity Landing Restaurant, Shark Nuggets + French Fries are ¥650 ($4.43) at 0:11 and Cream Soda Roll Cake is ¥600 ($4.00) at 0:20; then visits the Pokémon Halloween show and Studio Stars Restaurant entrance. d: Inside Studio Stars Restaurant, the Mimikyu White Cream Cutlet Burger Plate is shown at 1:14 with the price ¥2,400 ($16.36); also Black Beef Stew Pie Plate ¥2,400 ($16.36) at 1:24, Pikachu Lemon Soda ¥700 ($4.77) at 1:35, and Round Pumpkaboo Pumpkin Cake ¥950 ($6.48) at 1:48. e: Finishes eating the Gengar stew, lemon soda, Mimikyu burger plate, and pumpkin cake (no new prices). f: Finishes cake, sees Hello Kitty, returns to Harry Potter area for Butterbeer and pork ribs at ¥2,400 ($16.36) at 1:02, watches Hogwarts night projection and Death Eater duel. g: Enters Super Nintendo World at night and orders food at Toad's Café (no USD price difference for the asked items). h: Eats the Super Nintendo World dishes, explores outside at night, sees Donkey Kong area, and video ends. Subtracting the USD prices shown in the video gives $37.50 - $16.36 = $21.14 (option A).",
+    "why": "The video itself displays both prices in U.S. dollars alongside Japanese yen: the commemorative cup Butterbeer is stated in the subtitles as 5,400 yen ($37.5) and the Mimikyu White Cream Cutlet Burger Plate is overlaid as ¥2,400 ($16.36). No exchange rate conversion is needed, and the difference is $37.50 - $16.36 = $21.14, matching option A.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "0c8e43467b",
+   "question": "minerva-vcMxTGsmAS4-c5fa47fcd9d5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-vcMxTGsmAS4",
+     0.0,
+     173.595
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     173.595,
+     347.19
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     347.19,
+     520.785
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     520.785,
+     694.38
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     694.38,
+     867.975
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     867.975,
+     1041.57
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     1041.57,
+     1215.165
+    ],
+    [
+     "minerva-vcMxTGsmAS4",
+     1215.165,
+     1388.76
+    ]
+   ],
+   "reply": {
+    "packet": "0c8e43467b",
+    "outcome": "fine",
+    "seen": "a: USJ intro and Harry Potter area, Gryffindor churro ¥850. b: Frozen Butterbeer ¥900, Hogwarts tour, moves to JAWS area. c: Amity Landing meal (Shark Nuggets + Fries ¥650, Cream Soda Roll Cake ¥600, JAWS Cola), then Pokemon Halloween stage show and Studio Stars Restaurant exterior. d: Studio Stars Restaurant Pokemon meal (Mimikyu plate ¥2,400, Gengar stew plate ¥2,400, Pikachu Lemon Soda ¥700, Pumpkaboo cake ¥950). e: Continues eating the Pokemon meal. f: Finishes Pokemon cake, meets Hello Kitty, eats pork ribs and corn plate (¥2,400) with regular Butterbeer by Hogwarts, then evening castle show and Death Eaters. g: Enters Super Nintendo World and goes to Toad's Cafe (Kinopio's Cafe) for the final meal; at 1:46–1:48 the cashier at the register says the total is 4,600 yen (お会計、4600円ですね) and hands over order plate 55; food arrives (Teriyaki Chicken & Super Star Rice, Mushroom Soup, Goal Pole Cake, iced drink). h: Finishes the Toad's Cafe meal, walks around Super Nintendo World at night, sees Donkey Kong area, outro.",
+    "why": "The reported concern came from reading the question without watching the footage. The vlogger eats the final meal at Toad's Cafe with no separate snacks purchased around it, and the cashier explicitly announces the exact register total as ¥4,600, making option B clearly correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "06dc8fb015",
+   "question": "minerva-mZPbhxl2ark-c3d27c150a98",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-mZPbhxl2ark",
+     0.0,
+     171.94285714285712
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     168.0,
+     343.88571428571424
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     343.0,
+     515.8285714285714
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     511.0,
+     687.7714285714285
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     683.5,
+     859.7142857142857
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     853.0,
+     1031.6571428571428
+    ],
+    [
+     "minerva-mZPbhxl2ark",
+     1028.0,
+     1203.6
+    ]
+   ],
+   "reply": {
+    "packet": "06dc8fb015",
+    "outcome": "fix",
+    "seen": "All 7 clips cover a chess tutorial titled 'Tips & Tricks - Brutally PUNISH Scholar's Mate' shown from Black's perspective. a (0:00-2:51.9): after e2-e4, e7-e5, Qd1-h5, and the blunder g7-g6, White plays Qh5 to e5 at 1:04-1:06 capturing Black's e5 pawn (the first piece taken out of the game). Next White plays Qe5 to h8 at ~1:13 capturing the rook. At ~1:32 it resets and shows Qh5xe5 again after Nf6. At 2:29 after Nc6, Bc4, Nf6, White plays Qh5 to f7 capturing the f7 pawn for checkmate. b (2:48-5:43.9): discusses Qf6, Qe7, recommending g6; then Qf3, Nf6, and the g4 line. c (5:43-8:35.8): continues the g4 line with Qd3 (Black plays Nf6 to g4 capturing White's g4 pawn at ~0:09), Qd1, d5, exd5, Bxg4, and White's defenses Ne2, Be2, and f3 (including fxg4 capturing the bishop at ~2:38). d (8:31-11:27.8): covers the Qb3 line, including White's bishop from c4 to f7 capturing the pawn at ~1:08 and ~1:27. e (11:23.5-14:19.7): covers White's Ne2 line with Bg7, O-O, h6, g5, d5, exd5, Nb4. f (14:13-17:11.7): finishes the Ne2 line (trapping White's queen via g4 or Bg4) and starts the c3 line. g (17:08-20:03.6): finishes the c3 line with Bg4, Qe3, Nxd5, Bxd5 Qxd5, Nf3, f5, f4, and video outro.",
+    "why": "The reported problem is right: the original distractors (e2-e4, e7-e5, d1-h5, f1-c4) are non-capturing opening moves, so anyone who knows chess can pick the only possible capture (h5 to e5) without watching the video. Replacing those four distractors with other capture moves that actually appear later in the video keeps the question about the same moment and requires watching the footage to tell which capture happens first.",
+    "not_seen": [],
+    "change": {
+     "options": {
+      "A": "White queen from e5 to h8.",
+      "B": "White queen from h5 to f7.",
+      "C": "White queen from h5 to e5.",
+      "D": "White bishop from c4 to f7.",
+      "E": "Black knight from f6 to g4."
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "d0e518c760",
+   "question": "minerva-pQgxiQAMTTo-ea701668de33",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-pQgxiQAMTTo",
+     0.0,
+     166.12
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     162.7,
+     332.24
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     330.967,
+     498.36
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     497.7,
+     664.48
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     662.467,
+     830.6
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     827.733,
+     996.72
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     991.3,
+     1162.8400000000001
+    ],
+    [
+     "minerva-pQgxiQAMTTo",
+     1161.733,
+     1328.96
+    ]
+   ],
+   "reply": {
+    "packet": "d0e518c760",
+    "outcome": "fix",
+    "seen": "a: intro at a suspension bridge (0:00-0:36), then Civil Engineering map animation (0:37-2:37). Across the map before clip b's discussion of 'the planning of building a building' (b 0:07-0:54), high-res frames at 1:34-1:38 and 2:24-2:26 show 10 road vehicles (3 box trucks: blue, brown, green; and 7 cars: tan hatchback at far left cropped by 2:24, green car left, green car on ramp, tan car on ramp, blue car at tunnel, tan car on lower road, blue car on lower road), plus 2 more cars (tan and green) in front of the city buildings, a blue train on the railway, a blue dump truck and mine cart in mining, and an orange excavator in the earthworks inset; earlier at 1:12 a red tank appears briefly and at 1:24 a boat appears in the Egypt inset. b: speaker finishes sentence (0:00-0:06), discusses 'the planning of building a building' with a skyscraper graphic (0:07-0:54), then covers remaining Civil Engineering and Chemical Engineering. c-h: cover Chemical, Bio/Biomedical, Mechanical, Aerospace, Marine, Electrical, Computer, and Photonics engineering, ending with a full map overview and ad.",
+    "why": "The footage shows far more than 9 vehicles on the map before 'the planning of building a building' is discussed (10 road vehicles alone, plus 2 cars by the city buildings, a train, a dump truck, a mine cart, an excavator, a tank, and a boat). However, there are exactly 9 distinct cars across the Civil Engineering map up to that point (7 on the road and 2 by the buildings). Narrowing the question to cars and adding a rule to count distinct cars across camera moves while excluding other vehicle types makes the question unambiguous and matches answer B (9.).",
+    "change": {
+     "question": "How many cars are shown on the Civil Engineering map before the \"planning of building a building\" is discussed?",
+     "rule": "Count all distinct cars shown anywhere on the map up to that point, including across camera moves. Do not count trucks, trains, tanks, excavators, mine carts, or boats. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "7ac3e189d5",
+   "question": "minerva--QACREXoI9w-6a8713f80824",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--QACREXoI9w",
+     0.0,
+     171.3657142857143
+    ],
+    [
+     "minerva--QACREXoI9w",
+     167.5,
+     342.7314285714286
+    ],
+    [
+     "minerva--QACREXoI9w",
+     338.233,
+     514.0971428571428
+    ],
+    [
+     "minerva--QACREXoI9w",
+     511.2,
+     685.4628571428572
+    ],
+    [
+     "minerva--QACREXoI9w",
+     682.167,
+     856.8285714285713
+    ],
+    [
+     "minerva--QACREXoI9w",
+     851.867,
+     1028.1942857142856
+    ],
+    [
+     "minerva--QACREXoI9w",
+     1026.867,
+     1199.56
+    ]
+   ],
+   "reply": {
+    "packet": "7ac3e189d5",
+    "outcome": "fine",
+    "seen": "a (0:00.0-2:51.4): 00:00-00:01 text on black screen; 00:02-00:09 Lichess database table; 00:10-00:12 scrolling list of multiple small chess game thumbnails stacked vertically; 00:13-00:14 text on black screen; 00:15-00:17 sepia street scene; 00:18 painted scene of people on a checkered floor; 00:19.0 the first single full-screen digital chess board fades in (fully clear by 00:19.3) with a white queen attacking a castled black king and mate at 00:22; 00:24-00:26 gambit covers; 00:29 (E) B&W portrait of Paul Morphy beside a chess table; 00:32 (C) Steinitz portrait left and AI figures with a child holding a board right; 00:39-01:07 single board analysis including 00:51 (B) and 01:00 (A) where the board is already on screen; 01:08-01:35 intro montage including three side-by-side boards; 01:36-02:51 Tal vs Botvinnik 1961 game 18. b (2:47.5-5:42.7), c (5:38.2-8:34.1), d (8:31.2-11:25.5), e (11:22.2-14:16.9), f (14:11.9-17:08.2), g (17:06.9-19:59.6): continuous chess game analyses on a single digital chess board (Tal vs Botvinnik 1961, a 2111 vs 2167 blitz game, and an 1121 vs 1219 blitz game ending in Qxh2# mate).",
+    "why": "The first single chess board unambiguously fades in at 00:19.0 and is fully visible by 00:19.3; none of the other options show a single chess board first appearing (00:29 is a portrait, 00:32 is a split image with a portrait, and 00:51 and 01:00 are well into an already-visible board sequence), so the reported wording concerns do not affect choosing D.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "b6ba2c6c6a",
+   "question": "minerva-J1gKFnNU7XM-aaf8f652a905",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-J1gKFnNU7XM",
+     0.0,
+     176.95714285714286
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     172.906,
+     353.9142857142857
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     353.82,
+     530.8714285714286
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     529.996,
+     707.8285714285714
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     705.939,
+     884.7857142857143
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     881.781,
+     1061.7428571428572
+    ],
+    [
+     "minerva-J1gKFnNU7XM",
+     1059.191,
+     1238.7
+    ]
+   ],
+   "reply": {
+    "packet": "b6ba2c6c6a",
+    "outcome": "fix",
+    "seen": "a: Show intro and rules (0:00-1:06), Maya and Elizabeth intro (1:07-2:20) with a midair catch off Elizabeth's back (1:59-2:01), a distant park toss (2:02-2:04), a still photo of a catch (2:07-2:09), and a close-up toss where the frisbee hits/bounces near Maya's mouth (2:13-2:15). Competition run starts around 2:24: clean catch 50 pts (2:24-2:28), miss/drop (2:34-2:39), clean catch 50 pts (2:42-2:46), clean catch 50 pts (2:53-2:56). b: Overlaps start with that same 3rd competition catch (0:00-0:03), then a clean catch that doesn't score because Maya didn't return to the throw zone (0:08-0:12, replayed 0:15-0:17), clean catch 50 pts (0:19-0:23), clean catch 50 pts (0:30-0:35), clean catch 50 pts (0:41-0:45). Total 7 competition catches (6 scoring for 300 pts + 1 non-scoring). At 0:54-1:20 Elizabeth holds a red towel under her frisbees while petting Maya and being interviewed; replay of the non-scoring catch at 0:59-1:04. Wonder Bennie and Luke start at 1:24. c: Elizabeth and Maya on hot seat briefly at 0:00-0:01 (red towel still partly visible), Wonder Bennie finishes with 175 pts (0:02-0:54), scoreboard shows Maya 1st (1:29), Chewy and Anh-Thu introduced and begin (1:37-2:56). d: Chewy finishes with 425 pts (0:00-1:39), Elizabeth leaves hot seat (1:10-1:13), Justice and Gordon introduced and begin (1:47-2:57). e: Justice finishes segment at 350 pts before break, continues in f? Actually e ends with Betty and Mark at 150 pts; Justice scored 400 pts in f (0:49-1:26). f: Betty and Mark finish with 450 pts (0:00-1:23), Poison Ivy and Chris introduced and begin (1:28-2:59). g: Poison Ivy finishes with 400 pts (0:00-1:40), final standings show Betty 1st, Chewy 2nd, Justice and Poison Ivy tied 3rd, Maya 4th (300 pts), Wonder Bennie 5th; medal ceremony through 2:40. Maya does not compete again.",
+    "why": "Maya makes only 7 catches during her competition run (6 scoring and 1 that does not count for points, plus 1 drop), so calling it her 9th catch depends on counting ambiguous intro footage, a bobble/bounce, or replays. Her owner can clearly be seen holding a red towel right after Maya finishes her competition run.",
+    "change": {
+     "question": "Right after Maya finishes her competition run, what color towel can her owner be seen holding?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "a4712a84a1",
+   "question": "agentvid-046",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-46",
+     0.0,
+     164.634
+    ],
+    [
+     "agentvid-46",
+     164.634,
+     329.268
+    ],
+    [
+     "agentvid-46",
+     329.268,
+     493.90199999999993
+    ],
+    [
+     "agentvid-46",
+     493.90199999999993,
+     658.536
+    ],
+    [
+     "agentvid-46",
+     658.536,
+     823.1699999999998
+    ],
+    [
+     "agentvid-46",
+     823.1699999999998,
+     987.8039999999999
+    ],
+    [
+     "agentvid-46",
+     987.8039999999999,
+     1152.4379999999999
+    ],
+    [
+     "agentvid-46",
+     1152.4379999999999,
+     1317.072
+    ],
+    [
+     "agentvid-46",
+     1317.072,
+     1481.706
+    ],
+    [
+     "agentvid-46",
+     1481.706,
+     1646.34
+    ]
+   ],
+   "reply": {
+    "packet": "a4712a84a1",
+    "outcome": "fix",
+    "seen": "a: watched 0:15 to 0:55 with sound (background music track, no speech relevant to counting). At 0:20 there are no vehicles parked on the left side of the road (only a dark building and yellow no-parking lines). Between 0:20 and 0:50, eight vehicles are parked along the left curb: (1) 0:24-0:27 a white flatbed pickup/ute; (2) 0:26-0:28 a blue station wagon/SUV with a black roof box; (3) 0:30-0:32 a white SUV (Hyundai); (4) 0:31-0:34 a white dual-cab pickup/ute with a canopy (Mitsubishi); (5) 0:35-0:38 a silver SUV/crossover (BMW X6) outside Eat Thai; (6) 0:37-0:39 a dark/black SUV/wagon outside Cancun Eats; (7) 0:38-0:40 a red SUV/crossover (Mazda); (8) 0:39-0:42 a grey/silver station wagon (Subaru). No further vehicles are parked along the left curb between 0:42 and 0:50; at 0:46.5-0:51.5 a black pickup truck is on the intersecting side street on the left near the white gazebo, facing out toward the main road (not parked along the curb). Clips b through j start at 2:44.6 or later and are outside the 00:20-00:50 window.",
+    "why": "Eight vehicles are parked along the left curb between 00:20 and 00:50: two pickups/utes and six SUVs/wagons. At 00:47-00:50 a black pickup is also on an intersecting side street near the gazebo, which should not be counted as parked on the road. Adding a concise rule that includes SUVs, vans, and pickups/utes parked along the curb and excludes vehicles on side streets or off-road areas settles the ambiguity while keeping the answer of 8.",
+    "change": {
+     "rule": "Count all passenger vehicles, SUVs, vans, and pickups/utes parked along the left curb of the road being driven on, including any partially visible at the start or end of the time window. Do not count vehicles moving, stopped, or parked on intersecting side streets, driveways, or off-road lots. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "6ee48ce656",
+   "question": "minerva-LhVqb5ifpac-72fd390d9d91",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-LhVqb5ifpac",
+     0.0,
+     176.05333333333334
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     170.704,
+     352.1066666666667
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     348.181,
+     528.1600000000001
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     526.059,
+     704.2133333333334
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     700.7,
+     880.2666666666667
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     879.779,
+     1056.3200000000002
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     1051.05,
+     1232.3733333333334
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     1231.764,
+     1408.4266666666667
+    ],
+    [
+     "minerva-LhVqb5ifpac",
+     1408.374,
+     1584.48
+    ]
+   ],
+   "reply": {
+    "packet": "6ee48ce656",
+    "outcome": "fix",
+    "seen": "a: 0:20-0:28 and 0:42-0:44 show Mack Meller with 2077 (Lexington, KY) and Ian Weinstein with 2041 (FL) on the pre-match matchup screen. b: finishes Game 1 (Ian wins 436-427) and most of Game 2; no ratings shown. c: finishes Game 2 (Ian wins 445-323) and part of Game 3; no ratings shown. d: finishes Game 3 (Mack wins 476-373) and part of Game 4; no ratings shown. e: continues Game 4 through Ian playing WIT (341); no ratings shown. f: finishes Game 4 (Mack wins 421-416) and starts Game 5; no ratings shown. g: continues Game 5 through Mack playing URGE (355-363); no ratings shown. h: Game 5 endgame through Mack playing JO for 9; no ratings shown. i: Mack wins Game 5 (441-396) and the match 3-2; at 1:26-1:36 a 'Top Players in North America' table (Rank, Rating, Name) lists 1 Mack Meller 2126 and 2 Ian Weinstein 2091 (sum 4217). 2077 + 2041 = 4118 (D).",
+    "why": "The values are ratings rather than rank positions, so 'ELO rankings' should be 'Elo ratings'. The video also shows two pairs of ratings (2077 and 2041 before the match; 2126 and 2091 afterward in a 'Top Players in North America' table), so specifying 'pre-match' ensures only 2077 + 2041 = 4118 fits.",
+    "change": {
+     "question": "What is the mathematical sum of the pre-match Elo ratings for Mack and Ian?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "451bb3b66d",
+   "question": "minerva-LmUe4mh9wcA-b2082e1a3b71",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-LmUe4mh9wcA",
+     0.0,
+     168.74
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     166.0,
+     337.48
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     334.033,
+     506.22
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     504.233,
+     674.96
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     674.0,
+     843.7
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     842.667,
+     1012.44
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1008.0,
+     1181.18
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1176.933,
+     1349.92
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1344.933,
+     1518.66
+    ]
+   ],
+   "reply": {
+    "packet": "451bb3b66d",
+    "outcome": "fine",
+    "seen": "a: intro and Trap 1 (Englund Gambit). b: finishes Trap 1, then Trap 2 (Tennison Gambit). c: finishes Trap 2, starts Trap 3 (Hector Gambit). d: finishes Trap 3 with brief b-roll at 75 s (knight moving near black king), then Trap 4 (Albin Countergambit). e: finishes Trap 4, subscribe graphic at 141-143 s, starting board b-roll at 143.5-147 s, starts Trap 5 (Scandinavian Defense). f: finishes Trap 5, purple-lit pieces b-roll at 154-157 s, starts Trap 6 (Falkbeer Countergambit). g: finishes Trap 6, JOIN NOW banner at 141-144.3 s, then at 144.7-147.8 s a physical board shows the white king slowly falling backward with a white pawn directly to its left and a white bishop directly to its right (and a black pawn closer in the foreground left, blurred pieces behind), overlaid with 'Fajarowicz Gambit' from 146.7 s; then Trap 7 (Fajarowicz Gambit) starts. h: Trap 7 variations 1 and 2. i: finishes Trap 7 variations 2 and 3, Trap 8 (Budapest Gambit), and Question of the Day. Only option B matches the two pieces flanking the falling white king.",
+    "not_seen": [],
+    "why": "When the white king slowly falls on the physical board, a white pawn stands directly to its left and a white bishop directly to its right. Only option B matches, so the wording 'on either side' is unambiguous once the footage is viewed and the question and answer are correct as they stand."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "6b49556517",
+   "question": "minerva-LmUe4mh9wcA-8fe0022a6b68",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-LmUe4mh9wcA",
+     0.0,
+     168.74
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     166.0,
+     337.48
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     334.033,
+     506.22
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     504.233,
+     674.96
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     674.0,
+     843.7
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     842.667,
+     1012.44
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1008.0,
+     1181.18
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1176.933,
+     1349.92
+    ],
+    [
+     "minerva-LmUe4mh9wcA",
+     1344.933,
+     1518.66
+    ]
+   ],
+   "reply": {
+    "packet": "6b49556517",
+    "outcome": "fix",
+    "seen": "a (0:00–2:48.7): Intro 'How to Trap a Queen?' and start of Trap 1 (Englund Gambit). b (0:00–2:51.5): Finishes Trap 1; at 0:32 shows Tennison Gambit title card and Trap 2. c (0:00–2:52.2): Finishes Trap 2; at 1:54.5–1:57.0 the narrator says 'Now let's look at a queen trap in Hector Gambit' while a dark title card displays 'Hector Gambit' over 3 pieces—1 upright black queen in the center and 2 fallen gold pawns—before cutting at 1:57.5 to the full 2D chessboard. d (0:00–2:50.7): Finishes Trap 3 (Hector Gambit) and starts Trap 4 (Albin Countergambit). e (0:00–2:49.7): Finishes Trap 4 and starts Trap 5 (Scandinavian Defense). f (0:00–2:49.8): Finishes Trap 5 and starts Trap 6 (Falkbeer Countergambit). g (0:00–2:53.2): Finishes Trap 6 and starts Trap 7 (Fajarowicz Gambit). h (0:00–2:53.0): Continues Trap 7. i (0:00–2:53.7): Finishes Trap 7, shows Trap 8 (Budapest Gambit), and ends with 'Question of the Day!'.",
+    "why": "The title card introducing the Hector Gambit shows one upright black queen and two fallen gold pawns for the entire shot. Because strict chess usage excludes pawns from 'pieces' and '1.' is also an option, the rule should state that pawns count as chess pieces so '3.' is the only right answer.",
+    "change": {
+     "rule": "Count pawns as chess pieces. If the footage can't settle it, the answer is \"can't tell\"."
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "bcf178d998",
+   "question": "minerva-0wbPOJ7gG4Q-37f54bb9053e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0wbPOJ7gG4Q",
+     0.0,
+     169.818
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     169.818,
+     339.636
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     339.636,
+     509.454
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     509.454,
+     679.272
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     679.272,
+     849.0899999999999
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     849.0899999999999,
+     1018.908
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1018.908,
+     1188.726
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1188.726,
+     1358.544
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1358.544,
+     1528.362
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1528.362,
+     1698.18
+    ]
+   ],
+   "reply": {
+    "packet": "bcf178d998",
+    "outcome": "fine",
+    "seen": "c (5:39.6-8:29.4): Tom N (white shirt, grey shorts) and his opponent (blue shirt, blue shorts, white cap) play from 3-2 to 4-4. At the end of c, Tom N is serving (dot beside his name on the scoreboard) at 30-30. d (8:29.5-11:19.3): At 0-9 s the man in blue wins the point to reach 30-40. At 10-12 s (around 08:40-08:42 in the recording), the scoreboard shows Tom N (serving, dot) 4, 30 and Opponent 4, 40 with 'Break Point' displayed. The point is played from 12 to 18 s and Tom N wins it to make it 40-40 (Deuce); Tom N holds for 5-4 at 29 s, the opponent holds for 5-5 at 63 s, and they go on to a tiebreak at 6-6 (115 s). At no point around 08:42 is anyone called or shown as 'vindicated' in the video or audio.",
+    "why": "At 08:42 the score is 4-4, 30-40 on Tom N's serve (labeled Break Point on the scoreboard), so winning that point would break Tom N's serve to lead 5-4, not win the set or match or make the score 40-30. The options do not overlap in the footage, and there is no commentary about being vindicated, so D is clearly the only right answer."
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "fc90d6f540",
+   "question": "minerva-ECMMct_jnEM-70b05926945b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-ECMMct_jnEM",
+     0.0,
+     177.82
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     175.833,
+     355.64
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     350.833,
+     533.46
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     530.833,
+     711.28
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     710.833,
+     889.1
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     885.833,
+     1066.92
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1065.833,
+     1244.74
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1240.833,
+     1422.56
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1420.833,
+     1600.38
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1595.833,
+     1778.2
+    ]
+   ],
+   "reply": {
+    "packet": "fc90d6f540",
+    "outcome": "fix",
+    "seen": "a: Chess openings video on the London System. First 'pyramid' at 1:48 ('completing one side of what we call a pyramid'). Second 'pyramid' at 1:51 ('And then the pyramid will be complete like this'). Third 'pyramid' at 2:34 ('stands inside of the pyramid'). From 2:34.5 to 2:36.0, 8 squares on the board are neither light brown nor dark brown: 5 blue (b2, c3, d4, e3, f2), 1 red (d3), and 2 yellow (e8, g8). Clips b-j start at 2:55.8 or later, after the third mention.",
+    "why": "At the third mention of 'pyramid' (2:34), 8 squares are colored something other than light brown or dark brown (5 blue, 1 red, 2 yellow), confirming answer E (8.). Replaced 'non-light brown or dark brown squares' with 'squares that are neither light brown nor dark brown' to remove the logical ambiguity.",
+    "change": {
+     "question": "How many squares that are neither light brown nor dark brown are shown on the board when the word \"pyramid\" is said for the third time?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "a66a072a5b",
+   "question": "minerva-ECMMct_jnEM-7c792d206a5a",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-ECMMct_jnEM",
+     0.0,
+     177.82
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     175.833,
+     355.64
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     350.833,
+     533.46
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     530.833,
+     711.28
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     710.833,
+     889.1
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     885.833,
+     1066.92
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1065.833,
+     1244.74
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1240.833,
+     1422.56
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1420.833,
+     1600.38
+    ],
+    [
+     "minerva-ECMMct_jnEM",
+     1595.833,
+     1778.2
+    ]
+   ],
+   "reply": {
+    "packet": "a66a072a5b",
+    "outcome": "fix",
+    "seen": "a: London System chess opening tutorial. From 1:25.0 to 1:31.0 (85.0 to 91.0 s) the host says 'Now, what I'm gonna show you is a typical position that you are after in the London' (the quoted phrase itself spans ~87.4 s to ~91.0 s, midpoint ~89.2 s). He then plays moves and at ~1:47-1:48 draws the first orange arrow of what he calls a 'pyramid' (d4 to f2). At 1:51.4 (111.4 s) he draws the second side (d4 to b2), and at 1:52.4 (112.4 s) he draws the third/last side (f2 to b2) completing the triangle. So depending on whether you measure from the start (87.4 s), middle (89.2 s), or end (91.0 s) of the quoted phrase to 112.4 s, the elapsed time is 25.0 s, 23.2 s, or 21.4 s (and 'in the London' gives ~22 s), making the original 1-second-apart options (20, 21, 22, 23, 25 seconds) genuinely ambiguous. b: continues explaining e4/e5 control, attacking plans, and c5/c3 and dxc5 responses (0:00 to 2:59.8); does not repeat the quote.",
+    "why": "The host draws a three-sided orange 'pyramid' on the board, finishing its last side about 21 to 25 seconds after introducing the concept (depending on whether timing starts at the beginning, middle, or end of the quoted phrase). The original options were only 1 to 2 seconds apart (20, 21, 22, 23, 25 seconds), so multiple options fit. Replacing 'this position' with 'the pyramid' clarifies what is drawn, and spreading out the wrong options makes 23 seconds the only fair choice.",
+    "not_seen": [
+     "a66a072a5b-c",
+     "a66a072a5b-d",
+     "a66a072a5b-e",
+     "a66a072a5b-f",
+     "a66a072a5b-g",
+     "a66a072a5b-h",
+     "a66a072a5b-i",
+     "a66a072a5b-j"
+    ],
+    "change": {
+     "question": "After the host introduces the concept of a \"typical position that you are after in the London\", how much time passes before the last side of the pyramid is drawn?",
+     "options": {
+      "A": "38 seconds.",
+      "B": "15 seconds.",
+      "C": "10 seconds.",
+      "D": "23 seconds.",
+      "E": "32 seconds."
+     }
+    }
+   },
+   "result": "fix"
+  }
+ ],
+ "date": "2026-12-29"
+}

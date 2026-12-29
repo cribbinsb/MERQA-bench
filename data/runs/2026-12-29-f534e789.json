@@ -1,0 +1,219 @@
+{
+ "verifier": "gemini-helium-medium-a814d24f",
+ "told_the_answer": true,
+ "model_said_it_was": "Gemini (High) did this self-test; the replies in this folder are from Gemini Helium (Medium), after a switch part-way through the run",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High) did this self-test; the replies in this folder are from Gemini Helium (Medium), after a switch part-way through the run",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "everything": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 3,
+   "contradicted": 0,
+   "cant_tell": 0,
+   "counted": false
+  },
+  "moments": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 0,
+   "contradicted": 0,
+   "cant_tell": 0,
+   "counted": false
+  },
+  "people": {
+   "planted": 0,
+   "planted_caught": 0,
+   "supported": 0,
+   "contradicted": 0,
+   "cant_tell": 0,
+   "counted": false
+  }
+ },
+ "seed": "check7",
+ "code": "e6508ef78c54",
+ "checks": [
+  {
+   "packet": "7107efa524",
+   "question": "roundabout-next-468-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     234,
+     356.0
+    ],
+    [
+     "roundabout-cam1",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam1",
+     478.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     234,
+     356.0
+    ],
+    [
+     "roundabout-cam2",
+     356.0,
+     478.0
+    ],
+    [
+     "roundabout-cam2",
+     478.0,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     234,
+     356.0
+    ]
+   ],
+   "reply": {
+    "packet": "7107efa524",
+    "verdict": "supported",
+    "seen": "a (cam 1, 3:54-5:56): at 0:05-0:10 (about 4:04) a grey/slate-blue crossover SUV drives past the roundabout right behind a dark burgundy minivan (0:04-0:09) and exits top-right. Comparing matching vehicle sequences shows cam 2 is upstream of cam 1 by ~45-54 s (e.g., in d at 0:31-0:52 vs a at 1:24-1:46: silver SUV, grey minivan, white SUV, red car, silver/grey SUV with black roof, and white dump truck; in e at 0:41-0:55 vs b at 1:24-1:44: grey dump truck, light blue hatchback, maroon pickup; in f at 0:47-1:03 vs c at 1:34-1:57: blue dump truck and red dump truck). So the 4:04 grey SUV in a does not pass cam 2 afterwards in d, e, or f. g (cam 3, 3:54-5:56): shows a different roundabout and no matching grey/slate-blue crossover SUV with the surrounding traffic pattern appears. Sound is ambient/quiet across all clips.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "dd819df312",
+   "question": "roundabout-next-593-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     195,
+     215
+    ],
+    [
+     "roundabout-cam3",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam3",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam3",
+     465.0,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam4",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam4",
+     465.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "dd819df312",
+    "verdict": "supported",
+    "seen": "a (cam 1, 3:15-3:35): from 0 s to 19 s a dark red/maroon semi-truck cab pulling a shiny silver cylindrical tanker trailer waits at the roundabout entrance, enters at ~7 s, and exits straight ahead toward the top-right; no other lorries appear. b (cam 3, 3:15-5:30): white dump truck with dark bed (0-26 s), white box truck (106-122 s), dark cab truck entering at 130-134 s. c (cam 3, 5:30-7:45): grey/silver cab dump truck with black bed (0-10 s), red cab dump truck with black bed (48-62 s), white box truck (66-76 s), dark blue/black cab dump truck entering at 126-134 s. d (cam 3, 7:45-10:00): dark blue/black cab dump truck finishing exit (0-4 s), red cab dump truck with grey/black bed (4-12 s), utility truck (72-82 s), white pickup with trailer of green boxes (106-122 s), white and dark vans. e (cam 4, 3:15-5:30): red/maroon cab dump truck with box-shaped dump bed (0-12 s), white box van and ladder van (86-96 s). f (cam 4, 5:30-7:45): white box truck (8-14 s), red/white concrete mixer 'imi' (26-36 s), red cab concrete mixer (44-56 s), white box truck (48-56 s), red/white concrete mixer (78-88 s), white cab dump truck with black bed (108-122 s). g (cam 4, 7:45-10:00): cars/SUVs/vans and a dark blue/grey cab dump truck with silver/grey bed (116-130 s). Across all of cameras 3 and 4 from 3:15 to 10:00, the maroon semi-truck pulling a silver cylindrical tanker trailer from camera 1 never appears.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "e72066d1da",
+   "question": "roundabout-next-593-cam1",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam1",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam1",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam1",
+     465.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     195,
+     330.0
+    ],
+    [
+     "roundabout-cam2",
+     330.0,
+     465.0
+    ],
+    [
+     "roundabout-cam2",
+     465.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "e72066d1da",
+    "verdict": "supported",
+    "seen": "All six clips are silent (no audible sound). a (camera 1, 3:15-5:30): at 0:00-0:15 (3:15-3:30, in the roundabout at 0:10 / 3:25), a dark maroon/reddish-brown semi cab pulling a silver cylindrical tanker trailer enters from bottom-left and exits toward the top; later a white box semi passes at 1:18-1:28 and a red dump truck with a dark bed goes from top-left to bottom-left at 1:22-1:29. b (camera 1, 5:30-7:45): no tanker truck; white dump truck with black tarp at 0:04-0:14, silver dump truck at 1:54-2:04, dark grey dump truck at 2:07-2:12. c (camera 1, 7:45-10:00): no tanker truck; white box semi at 1:38-1:46, blue dump truck at 1:47-1:54, red dump truck with dark bed entering bottom-left at 2:10-2:14. d (camera 2, 3:15-5:30): different roundabout with a blue sculpture; no tanker truck (tow truck at 0:07-0:11, white box semi at 0:11-0:21, white box truck at 0:41-0:49, white dump truck with black tarp at 1:28-1:36, red dump truck at 2:07-2:14). e (camera 2, 5:30-7:45): no tanker truck (red dump truck finishes exiting at 0:00-0:03, silver dump truck at 1:06-1:12). f (camera 2, 7:45-10:00): no tanker truck (dark grey dump truck at 0:28-0:33, blue dump truck at 1:00-1:04, red dump truck at 1:16-1:21). The tanker lorry from camera 1 at about 3:25 does not appear on camera 2 in this part (3:15-10:00), so claim D holds in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  }
+ ],
+ "date": "2026-12-29"
+}
