@@ -11,14 +11,14 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,244 different candidate questions (6,919 with the ones asked again over other footage), plus 87 multi-part ones. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,290 different candidate questions (6,965 with the ones asked again over other footage), plus 87 multi-part ones. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
-| Body-worn and head-worn | 1,485 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,408 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Body-worn and head-worn | 1,500 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
+| Fixed CCTV and street | 1,439 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
 | Indoor cameras | 736 | STARSS23, MultiSensor-Home, CHIRLA |
 | General video | 390 | MINERVA, Out the Window, AgentVidBench |
 | Vehicle | 456 | L2D, PIE, BDD-X |
@@ -78,7 +78,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 
 - **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Over 40% haven't passed a check.** Leaving out copies, 3,690 of 6,244 questions, and 171 of the 197 parts of multi-part ones, have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed. Another 1,720 have weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it. 310 have an open problem. Many others were corrected, and 94 of those need checking again. Some of those corrections change answers that were published with the footage; the original is kept in each question's history. The other 430 have no result yet. Five faulty traps were left out, and the hearing test was widened, after seeing the results; [labels.md](docs/labels.md) says what that changed. `merqa history --questions data/candidates` gives the current numbers.
+- **Over 40% haven't passed a check.** Leaving out copies, 3,690 of 6,290 questions, and 171 of the 197 parts of multi-part ones, have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. Only AI models have checked those. A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed. Another 1,720 have weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it. 310 have an open problem. Many others were corrected, and 94 of those need checking again. Some of those corrections change answers that were published with the footage; the original is kept in each question's history. The other 476 have no result yet. Five faulty traps were left out, and the hearing test was widened, after seeing the results; [labels.md](docs/labels.md) says what that changed. `merqa history --questions data/candidates` gives the current numbers.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
 - **All the answers here are public.** Use this version for development, not for ranking systems.

@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ..data import read_json
+from . import written
 from .common import LETTERS, Out, existing, ladder, probe, rng_for
 
 URL = "https://data.bris.ac.uk/datasets/3cqb5b81wk2dc2379fx1mrxh47/"
@@ -329,6 +330,8 @@ def main():
                f"The picture is from the same recording, just {'before' if scope['start'] else 'after'} the footage to search. {MOVE_RULE}", picture={"clip": c, "time": round(at, 3), "box": box}):
             kinds[kind] += 1
             values[len(ev)] += kind == "count"
+    if (more := Path(a.out, "written/hdepic-more.json")).exists():
+        written.add(out, read_json(more))
     print(dict(made), dict(kinds), dict(values))
     out.save()
 

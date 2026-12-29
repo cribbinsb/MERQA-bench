@@ -16,6 +16,8 @@ For choice, "options" has the right answer first; it's shuffled here.
 
 data/written/<source>-asked.json has more questions, made from our own earlier test sets, for a source that already has some.
 
+data/written/<source>-more.json has still more, with "sets" of its own. For a source built by a program, it can be the only file.
+
 data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
 
     {"sequences": [{"id", "scope", ..., "parts": [{"type", "q", "at", "in_words", ...}, {"type", "q", "builds_on": [1], ...}]}]}
@@ -63,9 +65,12 @@ def parts(source, s):
 
 def read(out, source):
     """A source's hand-written file, with the questions from its second file at the end, and then its sequences."""
-    d, more = read_json(Path(out, f"written/{source}.json")), Path(out, f"written/{source}-asked.json")
-    if more.exists():
+    d = read_json(Path(out, f"written/{source}.json"))
+    if (more := Path(out, f"written/{source}-asked.json")).exists():
         d["questions"] = d["questions"] + read_json(more)["questions"]
+    if (more := more.with_name(f"{source}-more.json")).exists():
+        x = read_json(more)
+        d["questions"], d["sets"] = d["questions"] + x["questions"], {**d.get("sets", {}), **x.get("sets", {})}
     if (more := more.with_name(f"{source}-sequences.json")).exists():
         d["questions"] = d["questions"] + [p for s in read_json(more)["sequences"] for p in parts(source, s)]
     return d

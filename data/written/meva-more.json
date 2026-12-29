@@ -1,0 +1,1409 @@
+{
+ "sets": {
+  "busy": [
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G505",
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G506",
+   "meva-2018-03-05-13-15-00-13-20-00-hospital-G341",
+   "meva-2018-03-05-13-15-00-13-20-00-school-G423",
+   "meva-2018-03-05-13-15-00-13-20-00-school-G424",
+   "meva-2018-03-05-13-15-01-13-20-01-school-G328",
+   "meva-2018-03-05-13-20-00-13-25-00-bus-G340",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G336",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G423",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G424",
+   "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G419",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G420",
+   "meva-2018-03-09-10-10-00-10-15-00-bus-G506",
+   "meva-2018-03-09-10-10-00-10-15-00-bus-G508",
+   "meva-2018-03-09-10-10-00-10-15-00-bus-G509",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G300",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G336",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G639",
+   "meva-2018-03-09-10-10-00-10-15-01-school-G328",
+   "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+   "meva-2018-03-09-10-10-01-10-15-01-admin-G329",
+   "meva-2018-03-09-10-10-01-10-15-01-bus-G340",
+   "meva-2018-03-09-10-10-01-10-15-01-bus-G505",
+   "meva-2018-03-09-10-10-01-10-15-01-school-G339",
+   "meva-2018-03-09-10-10-01-10-15-01-school-G638",
+   "meva-2018-03-09-10-10-02-10-15-02-hospital-G341",
+   "meva-2018-03-09-10-15-00-10-20-00-bus-G506",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G300",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G336",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G421",
+   "meva-2018-03-09-10-15-01-10-20-01-admin-G326",
+   "meva-2018-03-09-10-15-01-10-20-01-admin-G329",
+   "meva-2018-03-09-10-15-01-10-20-01-bus-G340",
+   "meva-2018-03-09-10-15-01-10-20-01-bus-G505",
+   "meva-2018-03-09-10-15-01-10-20-01-hospital-G301",
+   "meva-2018-03-09-10-15-01-10-20-01-hospital-G436",
+   "meva-2018-03-09-10-15-01-10-20-01-school-G328",
+   "meva-2018-03-09-10-15-01-10-20-01-school-G638",
+   "meva-2018-03-09-10-20-00-10-25-00-bus-G506",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G336",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G419",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G423",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G424",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G639",
+   "meva-2018-03-09-10-20-01-10-25-01-hospital-G436",
+   "meva-2018-03-09-10-20-01-10-25-01-school-G328",
+   "meva-2018-03-09-10-20-01-10-25-01-school-G420",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G299",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G336",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G419",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G421",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G423",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G639",
+   "meva-2018-03-09-10-25-01-10-30-01-hospital-G436",
+   "meva-2018-03-09-10-25-01-10-30-01-school-G420",
+   "meva-2018-03-09-10-30-00-10-35-00-bus-G340",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G330",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G419",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G423",
+   "meva-2018-03-09-10-30-01-10-35-01-admin-G326",
+   "meva-2018-03-09-10-30-01-10-35-01-admin-G329",
+   "meva-2018-03-09-10-30-01-10-35-01-bus-G505",
+   "meva-2018-03-09-10-30-01-10-35-01-hospital-G301",
+   "meva-2018-03-09-10-30-01-10-35-01-school-G328",
+   "meva-2018-03-09-10-30-01-10-35-01-school-G420",
+   "meva-2018-03-09-10-30-01-10-35-01-school-G424",
+   "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+   "meva-2018-03-09-10-35-00-10-40-00-school-G423",
+   "meva-2018-03-09-10-35-00-10-40-00-school-G639",
+   "meva-2018-03-09-10-35-01-10-40-00-bus-G340",
+   "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+   "meva-2018-03-09-10-35-01-10-40-01-admin-G329",
+   "meva-2018-03-09-10-35-01-10-40-01-bus-G505",
+   "meva-2018-03-09-10-35-01-10-40-01-hospital-G301",
+   "meva-2018-03-09-10-35-01-10-40-01-hospital-G436",
+   "meva-2018-03-09-10-35-01-10-40-01-school-G328",
+   "meva-2018-03-09-10-35-01-10-40-01-school-G339",
+   "meva-2018-03-09-10-35-01-10-40-01-school-G424",
+   "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+   "meva-2018-03-09-10-40-00-10-45-00-bus-G506",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G330",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G336",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+   "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+   "meva-2018-03-09-10-40-01-10-45-01-school-G339",
+   "meva-2018-03-09-10-40-02-10-45-02-hospital-G341",
+   "meva-2018-03-11-11-15-08-11-20-08-hospital-G436",
+   "meva-2018-03-11-11-20-08-11-25-08-hospital-G436",
+   "meva-2018-03-11-11-25-08-11-30-08-hospital-G436",
+   "meva-2018-03-11-11-30-08-11-35-08-hospital-G436",
+   "meva-2018-03-11-11-35-08-11-40-08-hospital-G436",
+   "meva-2018-03-11-11-40-08-11-45-08-hospital-G436",
+   "meva-2018-03-11-11-45-08-11-50-08-hospital-G436",
+   "meva-2018-03-11-11-50-08-11-55-08-hospital-G341",
+   "meva-2018-03-11-11-50-08-11-55-08-hospital-G436",
+   "meva-2018-03-11-11-55-08-12-00-08-hospital-G341",
+   "meva-2018-03-11-11-55-08-12-00-08-hospital-G436",
+   "meva-2018-03-11-13-50-08-13-55-08-hospital-G341",
+   "meva-2018-03-11-14-10-08-14-15-08-hospital-G436",
+   "meva-2018-03-11-14-15-08-14-20-08-hospital-G436",
+   "meva-2018-03-11-14-20-08-14-25-08-hospital-G341",
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+   "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+   "meva-2018-03-11-16-10-08-16-15-08-hospital-G341",
+   "meva-2018-03-11-16-15-00-16-20-00-hospital-G479",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+   "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+   "meva-2018-03-11-16-15-08-16-20-08-hospital-G341",
+   "meva-2018-03-11-16-15-08-16-20-08-hospital-G436",
+   "meva-2018-03-11-16-20-00-16-25-00-hospital-G479",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+   "meva-2018-03-11-16-20-08-16-25-08-hospital-G301",
+   "meva-2018-03-11-16-20-08-16-25-08-hospital-G341",
+   "meva-2018-03-11-16-20-08-16-25-08-hospital-G436",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G326",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G329",
+   "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+   "meva-2018-03-11-16-25-08-16-30-08-hospital-G341",
+   "meva-2018-03-11-16-25-08-16-30-08-hospital-G436",
+   "meva-2018-03-11-16-30-00-16-35-00-hospital-G476",
+   "meva-2018-03-11-16-30-00-16-35-00-hospital-G479",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G326",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G329",
+   "meva-2018-03-11-16-30-08-16-35-08-hospital-G301",
+   "meva-2018-03-11-16-30-08-16-35-08-hospital-G436",
+   "meva-2018-03-11-16-30-09-16-35-08-hospital-G341",
+   "meva-2018-03-11-16-35-00-16-40-00-hospital-G479",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+   "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+   "meva-2018-03-11-16-35-08-16-40-08-hospital-G341",
+   "meva-2018-03-11-16-35-08-16-40-08-hospital-G436",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G329",
+   "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+   "meva-2018-03-11-16-40-08-16-45-08-hospital-G341",
+   "meva-2018-03-11-16-40-08-16-45-08-hospital-G436",
+   "meva-2018-03-11-17-10-09-17-15-09-hospital-G341",
+   "meva-2018-03-11-17-20-08-17-25-08-hospital-G436",
+   "meva-2018-03-15-14-50-00-14-55-00-bus-G508",
+   "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+   "meva-2018-03-15-14-55-00-15-00-00-bus-G505",
+   "meva-2018-03-15-15-00-04-15-05-04-bus-G340",
+   "meva-2018-03-15-15-05-00-15-10-00-bus-G508",
+   "meva-2018-03-15-15-30-01-15-35-01-bus-G506",
+   "meva-2018-03-15-15-35-04-15-40-04-bus-G340",
+   "meva-2018-03-15-15-40-00-15-45-00-bus-G508",
+   "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+   "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+   "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+   "meva-2018-03-15-15-50-00-15-55-00-bus-G508",
+   "meva-2018-03-15-15-55-00-16-00-00-bus-G331"
+  ],
+  "red-door-11": [
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G326",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G326",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G326"
+  ],
+  "red-stairs-11": [
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G329",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G329",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G329"
+  ],
+  "yard-11": [
+   "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+   "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+   "meva-2018-03-11-16-20-08-16-25-08-hospital-G301",
+   "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+   "meva-2018-03-11-16-30-08-16-35-08-hospital-G301",
+   "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+   "meva-2018-03-11-16-40-08-16-45-08-hospital-G301"
+  ],
+  "door-and-stairs-11": [
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G326",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G326",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+   "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+   "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+   "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+   "meva-2018-03-11-16-25-01-16-30-01-admin-G329",
+   "meva-2018-03-11-16-30-01-16-35-01-admin-G329",
+   "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+   "meva-2018-03-11-16-40-01-16-45-01-admin-G329"
+  ],
+  "pale-stairs-09": [
+   "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G419",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G419",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G419",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G419"
+  ],
+  "hall-09": [
+   "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G299",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G330",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G330"
+  ],
+  "waiting-room": [
+   "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+   "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+   "meva-2018-03-15-15-55-00-16-00-00-bus-G331"
+  ],
+  "lockers": [
+   "meva-2018-03-05-13-15-00-13-20-00-school-G423",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G423",
+   "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G423",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G423",
+   "meva-2018-03-09-10-30-00-10-35-00-school-G423",
+   "meva-2018-03-09-10-35-00-10-40-00-school-G423"
+  ],
+  "round-table-09": [
+   "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G421",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G421"
+  ],
+  "road-15": [
+   "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+   "meva-2018-03-15-15-00-04-15-05-04-bus-G340",
+   "meva-2018-03-15-15-35-04-15-40-04-bus-G340"
+  ],
+  "grass-09": [
+   "meva-2018-03-09-10-10-00-10-15-00-school-G336",
+   "meva-2018-03-09-10-15-00-10-20-00-school-G336",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G336",
+   "meva-2018-03-09-10-20-00-10-25-00-school-G424",
+   "meva-2018-03-09-10-25-00-10-30-00-school-G336",
+   "meva-2018-03-09-10-30-01-10-35-01-school-G424",
+   "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+   "meva-2018-03-09-10-35-01-10-40-01-school-G424",
+   "meva-2018-03-09-10-40-00-10-45-00-school-G336"
+  ],
+  "station-09": [
+   "meva-2018-03-09-10-10-01-10-15-01-bus-G505",
+   "meva-2018-03-09-10-10-02-10-15-02-hospital-G341",
+   "meva-2018-03-09-10-15-01-10-20-01-bus-G505",
+   "meva-2018-03-09-10-30-01-10-35-01-bus-G505",
+   "meva-2018-03-09-10-35-01-10-40-01-bus-G505",
+   "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+   "meva-2018-03-09-10-40-02-10-45-02-hospital-G341"
+  ],
+  "day-05": [
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G505",
+   "meva-2018-03-05-13-15-00-13-20-00-bus-G506",
+   "meva-2018-03-05-13-15-00-13-20-00-hospital-G341",
+   "meva-2018-03-05-13-15-00-13-20-00-school-G423",
+   "meva-2018-03-05-13-15-00-13-20-00-school-G424",
+   "meva-2018-03-05-13-15-01-13-20-01-school-G328",
+   "meva-2018-03-05-13-20-00-13-25-00-bus-G340",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G336",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G423",
+   "meva-2018-03-05-13-20-00-13-25-00-school-G424",
+   "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G419",
+   "meva-2018-03-05-13-20-01-13-25-01-school-G420"
+  ]
+ },
+ "questions": [
+  {
+   "id": "more-flat-cap-coat",
+   "type": "choice",
+   "q": "On 11 March, a little before 20:16 UTC, somebody in a checked flat cap comes in through the red door with the glass panes. Later they go out by it, and come back in. What's different when they come back?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h01",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "Their dark jacket is over their arm",
+    "They have a different hat on",
+    "They're carrying a cardboard box",
+    "They've put on a red scarf",
+    "Nothing they wear or carry has changed"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+      37,
+      42
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+      226,
+      238
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+      207,
+      212
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-red-stairs",
+   "type": "find_all",
+   "q": "Find every time somebody goes up or down the big red staircase that climbs out of view on the right, on the camera in the administration building's corridor.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h02",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every movement in that part of the picture, and nothing was missed.",
+   "rule": "From when they're first seen on that staircase until they're off it or out of view. People who only walk past the foot of it, or use the lower stairs behind the banister, don't count.",
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+      26,
+      32.5
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+      64,
+      69
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+      247,
+      252
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+      280,
+      285
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-01-16-45-01-admin-G329",
+      110,
+      116
+     ]
+    ]
+   ],
+   "complete": "source",
+   "in": "red-stairs-11",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-tan-jacket-gap",
+   "type": "choice",
+   "q": "On 11 March, shortly after 20:20 UTC, somebody in a tan-brown jacket goes up the big red staircase indoors. About how long is it until they come down it again?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h03",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "19 minutes",
+    "1 minute",
+    "5 minutes",
+    "10 minutes",
+    "26 minutes"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+      26,
+      32
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+      247,
+      252
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-red-jacket-gap",
+   "type": "choice",
+   "q": "On 11 March, somebody with curly hair, a red jacket and a tan shoulder bag comes in by the red door with the glass panes at about 20:13 UTC, and goes out again a few minutes later. About how long is it from then until they come back in by that door?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h04",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "22 minutes",
+    "4 minutes",
+    "9 minutes",
+    "15 minutes",
+    "They aren't seen coming back"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+      203,
+      210
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+      184,
+      194
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+      35,
+      42
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-knitted-hat-back",
+   "type": "yes_no",
+   "q": "On 11 March, somebody in a red jumper and a grey-green knitted hat goes out by the red door with the glass panes at about 20:20 UTC. Are they seen coming back in by it before the footage ends?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h05",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every movement in that part of the picture, and nothing was missed.",
+   "value": "no",
+   "complete": "source",
+   "in": "red-door-11",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-tan-jacket-out",
+   "type": "yes_no",
+   "q": "On 11 March, somebody in a tan-brown jacket and a dark cap comes down the big red staircase indoors at about 20:39 UTC. Are they seen going out by the red door with the glass panes after that?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h06",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every movement in that part of the picture, and nothing was missed.",
+   "value": "no",
+   "complete": "source",
+   "in": "door-and-stairs-11",
+   "combine": true,
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-bald-hand",
+   "type": "choice",
+   "q": "On 9 March at about 15:36 UTC, a bald person in a dark jacket goes out by the red door with the glass panes, behind somebody in a light cap. What do they have in their hand when they come back in a few minutes later?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h07",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "A blue folder",
+    "A white mug",
+    "A cardboard box",
+    "A black umbrella",
+    "A brown paper bag"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+      81,
+      87
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+      275,
+      280
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-scarf-and-hat-gap",
+   "type": "choice",
+   "q": "On 9 March at about 15:14 UTC, two people go out together by the red door with the glass panes: one with grey hair and a light grey scarf, one in a white jumper and a grey hat. About how long is it until they next come in by it together?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h08",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "31 minutes",
+    "2 minutes",
+    "8 minutes",
+    "15 minutes",
+    "22 minutes"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+      239,
+      246
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+      272,
+      278
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-newspapers-bin",
+   "type": "yes_no",
+   "q": "On 15 March at about 19:05 UTC, two people read newspapers on a wooden bench in the underground passage with the painting of two eyes. When they get up and go, do they put their newspapers in the green bin beside the bench?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h10",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "value": "no",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-15-15-05-00-15-10-00-bus-G508"
+    ]
+   ],
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-white-seats",
+   "type": "choice",
+   "q": "On 15 March, just before 18:51 UTC, somebody in a dark coat and cap and somebody in a red jacket sit down side by side on the white seats in the underground passage. What happens in the next four minutes?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h12",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "The one in the dark coat leaves, and the one in red stays",
+    "The one in red leaves, and the one in the dark coat stays",
+    "They leave together",
+    "Both stay"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-15-14-50-00-14-55-00-bus-G508",
+      49,
+      54
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-15-14-50-00-14-55-00-bus-G508",
+      159,
+      166
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-red-vehicles",
+   "type": "find_all",
+   "q": "Find every time a red or dark red vehicle drives through the yard in front of the two garage doors.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h13",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every movement in that part of the picture, and nothing was missed.",
+   "rule": "From when it comes into view until it's out of view.",
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+      286,
+      290
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+      288,
+      292
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+      113,
+      118
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+      225,
+      229
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+      225.5,
+      229
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+      6,
+      9
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+      272,
+      275.5
+     ]
+    ]
+   ],
+   "complete": "source",
+   "in": "yard-11",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-minivan-back",
+   "type": "yes_no",
+   "q": "A white minivan drives out of a garage in the yard at about 20:12 UTC. Is it seen going back into the garage before the footage ends?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h14",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also found that the garage door doesn't open again.",
+   "value": "no",
+   "complete": "source",
+   "in": "yard-11",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-dark-red-hood",
+   "type": "find_all",
+   "q": "Find every time somebody in a dark red hooded jacket and a light cap is on the stairs in the school's pale stairwell.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h15",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every movement in that part of the picture, and nothing was missed.",
+   "rule": "From when they come into view until they're out of view, going up or down.",
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+      275.5,
+      284
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-20-00-10-25-00-school-G419",
+      230.5,
+      234.5
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-25-00-10-30-00-school-G419",
+      33.5,
+      39
+     ]
+    ]
+   ],
+   "complete": "source",
+   "in": "pale-stairs-09",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-coat-over-arm",
+   "type": "find_one",
+   "q": "Find somebody going up a pale stairwell with a red coat or cloth over their arm, beside somebody in a long dark grey coat.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h16",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "From when they come into view until they're out of view.",
+   "at": [
+    [
+     173,
+     183
+    ]
+   ],
+   "clip": "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-black-suitcase",
+   "type": "choice",
+   "q": "On 15 March, shortly before 19:55 UTC, somebody in black with a black suitcase on wheels comes into the bus station's waiting room and sits down on the front bench. When do they get up and leave?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h17",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "They're still sitting there when the footage ends at 20:00",
+    "At about 19:55",
+    "At about 19:56",
+    "At about 19:57",
+    "At about 19:58"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+      292,
+      299
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+      0,
+      299
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-rubbish-lorry",
+   "type": "find_one",
+   "q": "Find a rubbish lorry driving through the grounds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k01",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "From when it comes into view on a camera until it's out of view.",
+   "views": [
+    [
+     [
+      "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+      170,
+      184
+     ],
+     [
+      "meva-2018-03-05-13-20-00-13-25-00-bus-G340",
+      203,
+      213.5
+     ]
+    ]
+   ],
+   "in": "day-05",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-camouflage-driver",
+   "type": "choice",
+   "q": "On 9 March, somebody in camouflage clothes gets out of a white people carrier at the kerb and walks off. About how long is it until they come back to it, and with whom?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k03",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "Two and a half minutes, with two other people",
+    "Two and a half minutes, alone",
+    "Half a minute, alone",
+    "Half a minute, with two other people",
+    "They aren't seen coming back"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-10-00-10-15-00-school-G300",
+      95,
+      104
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-10-00-10-15-00-school-G300",
+      244,
+      256
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-grass-runner",
+   "type": "find_one",
+   "q": "Find somebody in a dark top and light trousers running across the grass, on either of the school's two outdoor cameras here.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k04",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "From when they come into view on a camera until they're out of view.",
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-35-01-10-40-01-school-G424",
+      29.5,
+      40
+     ],
+     [
+      "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+      49.5,
+      64
+     ]
+    ]
+   ],
+   "in": "grass-09",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-motorbike",
+   "type": "yes_no",
+   "q": "Does anybody ride past on a motorbike or a motor scooter on this camera?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k05",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "Bicycles don't count.",
+   "value": "no",
+   "complete": "source",
+   "in": "road-15",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-last-bicycle",
+   "type": "find_last",
+   "q": "Find the last time somebody rides past on a bicycle.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k06",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. MEVA's own labels have the same ride, and none after it in this footage.",
+   "rule": "From when the rider comes into view until they're out of view or hidden.",
+   "at": [
+    [
+     186.6,
+     196
+    ]
+   ],
+   "clip": "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+   "complete": "source",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-striped-jumper-gap",
+   "type": "choice",
+   "q": "On 9 March, somebody in a black and white striped jumper walks out of the big sports hall during a gathering. About how long is it until they come back in?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k08",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "2 minutes",
+    "20 seconds",
+    "5 minutes",
+    "9 minutes",
+    "They aren't seen coming back"
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+      70,
+      79
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+      203,
+      212
+     ]
+    ]
+   ],
+   "all": true,
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-suitcase-falls",
+   "type": "find_one",
+   "q": "Find a suitcase falling over while people are standing beside it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k09",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "From when it falls until it's upright again.",
+   "at": [
+    [
+     115,
+     118
+    ]
+   ],
+   "clip": "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-orange-buggy",
+   "type": "find_one",
+   "q": "Find a small orange utility buggy driving past the bus station.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k10",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also looked for anything else orange that moves.",
+   "rule": "From when it comes into view on a camera until it's out of view.",
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-35-01-10-40-01-bus-G505",
+      178.5,
+      182.5
+     ],
+     [
+      "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+      176,
+      181.5
+     ]
+    ]
+   ],
+   "in": "station-09",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-basketball",
+   "type": "yes_no",
+   "q": "Does anybody throw a ball at one of the baskets in the big sports hall?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k11",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "value": "no",
+   "complete": "source",
+   "in": "hall-09",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-cash-machine",
+   "type": "yes_no",
+   "q": "Does anybody use the cash machine in the bus station's waiting room?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k13",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every time somebody was in front of it.",
+   "rule": "Walking past it, standing in front of it without touching it, and using the ticket window beside it don't count.",
+   "value": "no",
+   "complete": "source",
+   "in": "waiting-room",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-fountain",
+   "type": "find_one",
+   "q": "Find somebody drinking from the drinking fountain in the school corridor with the lockers.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k14",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "While they're bent over the fountain.",
+   "at": [
+    [
+     78,
+     84
+    ]
+   ],
+   "clip": "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-pink-bench",
+   "type": "yes_no",
+   "q": "Does anybody sit down on the long pink bench below the ticket window in the bus station's waiting room?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k15",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also listed every time somebody was in front of it.",
+   "rule": "The dark benches and the small pink seat by the wall don't count.",
+   "value": "no",
+   "complete": "source",
+   "in": "waiting-room",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-paper-cup",
+   "type": "yes_no",
+   "q": "Does anybody take away the paper cup that stands on the dark round table nearest the camera?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k16",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also found that it's there in all of this footage.",
+   "value": "no",
+   "complete": "source",
+   "in": "round-table-09",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-last-suitcase",
+   "type": "find_last",
+   "q": "Find the last time somebody puts a suitcase into a car.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k21",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. MEVA's own labels have the same loading.",
+   "rule": "From when it's lifted until the boot is shut. A coach doesn't count.",
+   "at": [
+    [
+     258,
+     264
+    ]
+   ],
+   "clip": "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+   "complete": "source",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-coach-hold",
+   "type": "find_one",
+   "q": "Find the luggage hold in the side of a coach being open at the bus station.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k23",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. MEVA's own labels have it being opened then.",
+   "rule": "From when it's opened until it's shut.",
+   "at": [
+    [
+     165,
+     183
+    ]
+   ],
+   "clip": "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+   "in": "busy",
+   "origin": "meva-more"
+  },
+  {
+   "id": "more-lockers",
+   "type": "yes_no",
+   "q": "Does anybody go up to one of the lockers in the long school corridor and open it?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k24",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. A program also found no movement beside the lockers.",
+   "value": "no",
+   "complete": "source",
+   "in": "lockers",
+   "origin": "meva-more"
+  }
+ ]
+}

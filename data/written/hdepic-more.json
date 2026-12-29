@@ -1,0 +1,551 @@
+{
+ "sets": {
+  "kitchens": [
+   "hdepic-p02-01",
+   "hdepic-p07-01",
+   "hdepic-p07-02",
+   "hdepic-p07-03",
+   "hdepic-p07-04",
+   "hdepic-p07-05",
+   "hdepic-p07-06",
+   "hdepic-p07-07",
+   "hdepic-p07-08",
+   "hdepic-p07-09",
+   "hdepic-p08-01",
+   "hdepic-p08-02",
+   "hdepic-p08-03",
+   "hdepic-p08-04",
+   "hdepic-p08-05",
+   "hdepic-p08-06",
+   "hdepic-p08-07",
+   "hdepic-p08-08",
+   "hdepic-p08-09",
+   "hdepic-p08-10",
+   "hdepic-p08-11",
+   "hdepic-p08-12"
+  ],
+  "kitchen-p07": [
+   "hdepic-p07-01",
+   "hdepic-p07-02",
+   "hdepic-p07-03",
+   "hdepic-p07-04",
+   "hdepic-p07-05",
+   "hdepic-p07-06",
+   "hdepic-p07-07",
+   "hdepic-p07-08",
+   "hdepic-p07-09"
+  ]
+ },
+ "questions": [
+  {
+   "id": "more-coffee-light-on",
+   "type": "find_one",
+   "q": "Somebody spends over 40 minutes cleaning a kitchen. Find when they switch on the light under the wall cupboards above the coffee machine.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h20",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "rule": "The moment that the light comes on, and a second or two either side.",
+   "at": [
+    [
+     436.5,
+     440
+    ]
+   ],
+   "clip": "hdepic-p07-08",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-hood-light-on",
+   "type": "find_one",
+   "q": "Somebody wipes the wall and cupboards round a hob. Find when they switch on the lamp in the cooker hood.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h21",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "The moment that the lamp comes on, and a second or two either side.",
+   "at": [
+    [
+     2084.5,
+     2088.5
+    ]
+   ],
+   "clip": "hdepic-p07-08",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-coffee-light-off",
+   "type": "find_one",
+   "q": "Somebody spends over 40 minutes cleaning a kitchen. Find when they switch off the light under the wall cupboards above the coffee machine again.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h22",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "The moment that the light goes off, and a second or two either side.",
+   "at": [
+    [
+     2569,
+     2572.5
+    ]
+   ],
+   "clip": "hdepic-p07-08",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-salmon-out",
+   "type": "find_all",
+   "q": "Somebody roasts salmon skewers on a tray lined with foil. Find every time the tray with the skewers comes out of the oven.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h23",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "From reaching into the oven until the tray is on the hob.",
+   "at": [
+    [
+     532.5,
+     536.5
+    ],
+    [
+     766,
+     769
+    ],
+    [
+     889.5,
+     895
+    ]
+   ],
+   "clip": "hdepic-p08-06",
+   "complete": "source",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-salmon-time",
+   "type": "choice",
+   "q": "Somebody roasts salmon skewers on a tray lined with foil, and takes the tray out more than once to brush on more sauce. How long is it in the oven altogether, not counting the time outside it?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h24",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "options": [
+    "About 11 and a half minutes",
+    "About 4 minutes",
+    "About 7 minutes",
+    "About 16 minutes",
+    "About 20 minutes"
+   ],
+   "at": [
+    [
+     131,
+     536
+    ],
+    [
+     566,
+     769
+    ],
+    [
+     808,
+     895
+    ]
+   ],
+   "clip": "hdepic-p08-06",
+   "all": true,
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-salad-notes",
+   "type": "find_all",
+   "q": "Find every time the person writes on the sheet of paper by the window.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h18",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "From when the pen touches the paper until it's lifted for good. A pause of under 5 seconds doesn't make it two times.",
+   "at": [
+    [
+     66,
+     71
+    ],
+    [
+     143,
+     150
+    ],
+    [
+     294,
+     299
+    ],
+    [
+     397,
+     402
+    ],
+    [
+     485,
+     494
+    ],
+    [
+     551,
+     559
+    ]
+   ],
+   "clip": "hdepic-p07-03",
+   "complete": "source",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-garage-cheese",
+   "type": "choice",
+   "q": "While a pan of tomato sauce is cooking, the cook goes out twice to the dim room with the red floor. What do they do there the second time?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "h19",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "Put back the bag of grated cheese that they fetched the first time",
+    "Fetch a bag of grated cheese",
+    "Fetch a bottle of vinegar",
+    "Throw away the packaging from the mushrooms",
+    "Get a clean frying pan"
+   ],
+   "at": [
+    [
+     1262,
+     1287
+    ],
+    [
+     1530,
+     1547
+    ]
+   ],
+   "clip": "hdepic-p02-01",
+   "all": true,
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-last-wine",
+   "type": "find_last",
+   "q": "Find the last time somebody pours wine out of a bottle.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k02",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "While it's being poured. Pouring it from a jug doesn't count.",
+   "at": [
+    [
+     147,
+     159
+    ]
+   ],
+   "clip": "hdepic-p07-05",
+   "complete": "source",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-cookies-time",
+   "type": "choice",
+   "q": "Somebody bakes two trays of cookies. The recording stops while they're in the oven, and another starts just before they come out. About how long were they in the oven?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k07",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "options": [
+    "14 minutes",
+    "1 minute",
+    "5 minutes",
+    "9 minutes",
+    "25 minutes"
+   ],
+   "views": [
+    [
+     [
+      "hdepic-p07-06",
+      2050,
+      2061
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-07",
+      9,
+      28
+     ]
+    ]
+   ],
+   "all": true,
+   "combine": true,
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-last-eggs",
+   "type": "count",
+   "q": "The last time that somebody in this footage cracks eggs into a bowl, how many eggs do they crack?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k12",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "value": 2,
+   "at": [
+    [
+     314,
+     320
+    ],
+    [
+     325,
+     330
+    ]
+   ],
+   "clip": "hdepic-p08-03",
+   "complete": "source",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-refill-bottle",
+   "type": "find_one",
+   "q": "Find somebody topping up a small bottle of washing-up liquid from a large white container at the sink.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k17",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "While it's being poured.",
+   "at": [
+    [
+     337,
+     358
+    ]
+   ],
+   "clip": "hdepic-p07-01",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-cling-film",
+   "type": "choice",
+   "q": "What does somebody cover with cling film and then put in the fridge?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k18",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer.",
+   "options": [
+    "An opened tin",
+    "Half a cucumber",
+    "A plate of chicken",
+    "Half an onion",
+    "A jug of sauce"
+   ],
+   "at": [
+    [
+     1457,
+     1480
+    ]
+   ],
+   "clip": "hdepic-p08-07",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-blender",
+   "type": "find_one",
+   "q": "Find somebody blending something in an electric blender until it turns green.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k19",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "While the blender is running.",
+   "at": [
+    [
+     890,
+     902
+    ]
+   ],
+   "clip": "hdepic-p07-09",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-vacuum",
+   "type": "find_one",
+   "q": "Find somebody using a cordless vacuum cleaner on a kitchen floor.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k20",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations say the same.",
+   "rule": "While it's being used.",
+   "at": [
+    [
+     1218,
+     1267
+    ]
+   ],
+   "clip": "hdepic-p07-05",
+   "in": "kitchens",
+   "origin": "hdepic-more"
+  },
+  {
+   "id": "more-washing-machine",
+   "type": "yes_no",
+   "q": "Does anybody put anything into the washing machine in this kitchen, or take anything out of it?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "label": "k22",
+   "checked": "Claude looked at still frames from the recording, and they agree with the answer. HD-EPIC's own narrations only mention the outside of it being wiped.",
+   "rule": "The dishwasher doesn't count, and nor does wiping the outside of the washing machine.",
+   "value": "no",
+   "complete": "source",
+   "in": "kitchen-p07",
+   "origin": "hdepic-more"
+  }
+ ]
+}

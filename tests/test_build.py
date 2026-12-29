@@ -67,3 +67,12 @@ def test_a_second_file_adds_questions_that_search_parts_of_clips(tmp_path, monke
     monkeypatch.setattr("sys.argv", ["haystack", "--out", str(tmp_path)])
     haystack.main()
     assert {q["nest"] for q in read_json(tmp_path / "candidates/haystack/questions.json")} == {"agh-plate-1"}
+
+
+def test_written_more_joins_the_rest(tmp_path):
+    from merqa.build import written
+    from merqa.data import write_json
+    write_json(tmp_path / "written/x.json", {"sets": {"a": ["c1"]}, "questions": [{"id": "1"}]})
+    write_json(tmp_path / "written/x-more.json", {"sets": {"b": ["c2"]}, "questions": [{"id": "2"}]})
+    d = written.read(tmp_path, "x")
+    assert [q["id"] for q in d["questions"]] == ["1", "2"] and set(d["sets"]) == {"a", "b"}
