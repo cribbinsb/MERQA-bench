@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from . import hide, join, picture
-from .data import Dataset
+from .data import Dataset, read_json
 from .history import History
 from .taxonomy import place
 
@@ -63,17 +63,27 @@ def publisher(c, origins):
     return {k: x for k, x in out.items() if x}
 
 
-def where(ds, media, originals, public):
-    """For each clip: how it's played, the file, the part of the file, and a local file to take a still from."""
+def where(ds, media, originals, public, published=None):
+    """For each clip: how it's played, the file, the part of the file, and a local file to take a still from. published is a folder that
+    lists what --media-url has (files.json, and packed.json for joined files), so the joined copies needn't be on this machine."""
+    online = published and set(read_json(Path(published, "files.json")))
     raw = {i: dict(c) for i, c in ds.clips.items()}
-    if media:
-        join.place(ds, media)
+    if published or media:
+        join.place(ds, published or media)
     out = {}
     for i, c in ds.clips.items():
         first, f = raw[i], (c.get("video") or c["audio"])["file"]
         o = (first.get("video") or first["audio"])["file"]
-        kind, at, local, sound = None, first["part"]["start"], None, (first.get("audio") or {}).get("file") if first.get("video") else None
-        if media and Path(media, f).exists():
+        kind, at, local, sound, local_at = None, first["part"]["start"], None, (first.get("audio") or {}).get("file") if first.get("video") else None, None
+        if published:
+            f = f if f in online else str(Path(f).with_suffix(".mp4"))
+            local = next((x for d, n in ((media, o), (media, str(Path(o).with_suffix(".mp4"))), (originals, o)) if d and (x := Path(d, n)).exists()), None)
+            sound = "s:" + sound if sound in online else None
+            if f in online:
+                kind, at, local_at = "s", c["part"]["start"], first["part"]["start"]
+            else:
+                sound = None
+        elif media and Path(media, f).exists():
             kind, at, local = "s", c["part"]["start"], Path(media, f)
             sound = sound and next((k + ":" + sound for k, d in (("s", media), ("o", originals)) if d and Path(d, sound).exists() and not (public and k == "o")), None)
         elif originals and Path(originals, o).exists():
@@ -92,7 +102,7 @@ def where(ds, media, originals, public):
             kind, local = None, None
         if c["dataset"] in WARN:
             local = None
-        out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "sound": sound if kind else None, "sound_at": first["part"]["start"], "page": page}
+        out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "local_at": at if local_at is None else local_at, "sound": sound if kind else None, "sound_at": first["part"]["start"], "page": page}
     ds.clips = raw
     return out
 
@@ -110,13 +120,13 @@ def added(folder):
     return out
 
 
-def build(questions, sources, out, media=None, originals=None, url=None):
+def build(questions, sources, out, media=None, originals=None, url=None, published=None):
     parts = set(Path(questions).resolve().parts)
     if not parts & OPEN:
         raise SystemExit(f"This site shows the answers, so it only takes questions from a folder called {' or '.join(sorted(OPEN))}")
     ds, one = Dataset.load(questions, sources), Dataset.load(questions, sources)
     main = set(hide.one_each(History(Path(sources).parent).mark(one), checked=True).questions)
-    labels, files, public = ds.labels(), where(ds, media, originals, bool(url)), bool(url)
+    labels, files, public = ds.labels(), where(ds, media, originals, bool(url), published), bool(url)
     past, family = History(Path(sources).parent), defaultdict(list)
     for i in ds.questions:
         family[root(ds, i)].append(i)
@@ -149,7 +159,7 @@ def build(questions, sources, out, media=None, originals=None, url=None):
                     used.add(x["clip"])
                 if f["local"]:
                     d["picture"]["file"] = f"pictures/{short(i)}.jpg"
-                    shots[short(i)] = (f["local"], f["at"] + x["time"], x, secret)
+                    shots[short(i)] = (f["local"], f["local_at"] + x["time"], x, secret)
             if past.issues(i):
                 d["issues"] = past.issues(i)
             if past.reviews.get(i):
@@ -207,7 +217,7 @@ def pictures(stills, clips, shots, out, jobs=4):
         if clips[c].get("aud"):
             how = ["-i", str(f["local"]), "-filter_complex", "aformat=channel_layouts=mono,showwavespic=s=1200x240:colors=white:scale=sqrt", "-frames:v", "1"]
         else:
-            how = ["-ss", str(f["at"] + 0.35 * clips[c]["len"]), "-i", str(f["local"]), "-frames:v", "1", "-an", "-vf", "scale=400:-2"]
+            how = ["-ss", str(f["local_at"] + 0.35 * clips[c]["len"]), "-i", str(f["local"]), "-frames:v", "1", "-an", "-vf", "scale=400:-2"]
         r = subprocess.run(["nice", "-n", "19", "ffmpeg", "-v", "error", "-nostdin", "-y", "-threads", "2", *how, "-pix_fmt", "yuvj420p", "-q:v", "6", str(tmp)], capture_output=True, text=True)
         if r.returncode or not tmp.exists():
             bad.append(c)

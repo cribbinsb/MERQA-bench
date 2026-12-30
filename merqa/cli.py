@@ -444,7 +444,7 @@ def cmd_review(a):
 def cmd_explore(a):
     if not (a.media or a.originals):
         raise SystemExit("Say where the footage is, with --media, --originals or both")
-    allowed, stills, clips, shots = explore.build(a.questions, a.sources, a.out, a.media, a.originals, a.media_url)
+    allowed, stills, clips, shots = explore.build(a.questions, a.sources, a.out, a.media, a.originals, a.media_url, a.published)
     if a.pictures:
         explore.pictures(stills, clips, shots, a.out, a.jobs)
     if a.serve:
@@ -518,7 +518,7 @@ def main(argv=None):
     s.add_argument("--events", type=int, default=100); s.add_argument("--scopes", type=int, default=10); s.add_argument("--port", type=int, default=8765)
     s = add("explore", cmd_explore, "Make a website for looking through the questions and playing their footage")
     s.add_argument("--media", help="footage made by merqa convert, pack or join"); s.add_argument("--originals", help="original footage, played on this machine only, where there's no converted copy yet")
-    s.add_argument("--media-url", help="make the public version: footage is played from this address, and sources we can't share have none"); s.add_argument("--out", required=True)
+    s.add_argument("--media-url", help="make the public version: footage is played from this address, and sources we can't share have none"); s.add_argument("--published", help="a folder with files.json and packed.json, listing what that address has, if the joined files aren't on this machine"); s.add_argument("--out", required=True)
     s.add_argument("--pictures", action="store_true", help="also make the small stills; slow the first time"); s.add_argument("--jobs", type=int, default=4)
     s.add_argument("--serve", action="store_true", help="then open it on this machine"); s.add_argument("--port", type=int, default=8770); s.add_argument("--who", default="Local reviewer", help="the name put on issues logged from the page")
     s = sub.add_parser("compare", help="Compare two scores.json files"); s.add_argument("first"); s.add_argument("second"); s.set_defaults(fn=cmd_compare)
