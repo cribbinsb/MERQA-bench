@@ -2,7 +2,7 @@
 import hashlib
 import json
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 
@@ -36,6 +36,17 @@ def digest(value):
 ASKED = ("id", "type", "question", "picture", "rule", "options", "use", "now", "time_limit", "merge_gap")
 
 
+def unpack(file):
+    """A dates.json, with when each recording starts worked out: {collection: {"timezone", "runs", "clips", "within", "starts"}}.
+
+    The file has when each run of recordings starts in each collection, and once for them all, how many seconds into its run each one does ("within").
+    """
+    late = lambda t, s: (datetime.fromisoformat(t) + timedelta(seconds=s)).isoformat().replace("+00:00", "Z")
+    within = file["within"]
+    same = digest(within)
+    return {n: {**v, "clips": same, "within": within, "starts": {c: late(t, s) for r, t in v["runs"].items() for c, s in within[r].items()}} for n, v in file["collections"].items()}
+
+
 def by_id(records):
     out = {}
     for r in records:
@@ -54,6 +65,7 @@ class Dataset:
     layouts: dict = field(default_factory=dict)  # dataset -> where its cameras are, for the few that have it
 
     verification: dict = field(default_factory=dict)  # question id -> its status, version and who checked which version; see History.verified
+    dates: dict = field(default_factory=dict)  # collection -> when its recordings are said to start, for the mixes with made-up dates; see docs/format.md
     known: dict = field(default_factory=dict, repr=False, compare=False)  # collections already worked out by scope()
 
     @classmethod
@@ -69,7 +81,8 @@ class Dataset:
                 cols[name] = entries
         ans = [a for p in sorted(q.rglob("answers*.json*")) for a in read_json(p)] if answers else []
         qs = [x for p in sorted(q.rglob("questions*.json*")) for x in read_json(p)]
-        return cls(by_id(clips), cols, by_id(qs), by_id(ans), {p.parent.name: read_json(p) for p in sorted(s.rglob("cameras.json"))})
+        dates = {n: v for p in sorted(s.rglob("dates.json")) for n, v in unpack(read_json(p)).items()}
+        return cls(by_id(clips), cols, by_id(qs), by_id(ans), {p.parent.name: read_json(p) for p in sorted(s.rglob("cameras.json"))}, dates=dates)
 
     def scope(self, question):
         """The question's scope as a list of (clip, start, end), with collections expanded."""
@@ -83,6 +96,16 @@ class Dataset:
                 old = self.known[e["collection"]] = entries, len(entries), self.spans(entries)
             out += old[2]
         return out
+
+    def dated(self, question):
+        """The made-up dates that go with what a question searches. Empty for nearly all of them."""
+        return {e["collection"]: self.dates[e["collection"]] for e in question["scope"] if e.get("collection") in self.dates}
+
+    def told(self, name):
+        """What a system is told about when each recording in such a mix starts, all written alike: {clip: the fields}."""
+        d = self.dates[name]
+        when = lambda c: datetime.fromisoformat(d["starts"].get(c) or self.clips[c]["start_utc"])
+        return {c: {"start_utc": when(c).isoformat(timespec="milliseconds").replace("+00:00", "Z"), "timezone": d["timezone"], "clock": "nominal"} for c, _, _ in self.scope({"scope": [{"collection": name}]})}
 
     def spans(self, entries):
         return [(x, 0.0, float(self.duration(x))) if isinstance(x, str) else (x["clip"], float(x.get("start", 0)), float(x.get("end", self.duration(x["clip"])))) for x in entries]
@@ -103,8 +126,12 @@ class Dataset:
 
     def asked(self, question):
         """Fingerprint of everything a system is told, with a sequence's earlier parts. If it changes, old replies no longer apply."""
-        own = [{k: question[k] for k in ASKED if question.get(k) is not None}, self.scope(question)]
+        own = [{k: question[k] for k in ASKED if question.get(k) is not None}, self.scope(question), *([self.stamp(question)] if self.dated(question) else [])]
         return digest([*own, question["sequence"]["part"], [self.asked(q) for q in self.before(question)]] if question.get("sequence") else own)
+
+    def stamp(self, question):
+        """Fingerprint of the made-up dates that go with a question."""
+        return digest({n: {k: v[k] for k in ("timezone", "runs", "clips")} for n, v in self.dated(question).items()})
 
     def labels(self):
         """Fingerprint of the questions and answers together. Scores compare only when it matches."""

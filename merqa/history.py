@@ -8,6 +8,7 @@ data/records/<source>.jsonl holds every version of every question in full, with 
 data/history/<source>.jsonl has a line for every change to a question or its answer, and is only ever added to:
     {"question": "...", "version": 2, "date": "2026-12-25", "change": "changed", "by": "...", "why": "...", "content": "<fingerprint>", "was": {"value": "A"}}
     change is added, changed, retired, or restored. "was" holds the old value of every part that changed, so any version can be worked out.
+    Where a collection has made-up dates, "dates" is their fingerprint, listed in data/records/dates.jsonl. "clips" there is the fingerprint of a line of its own.
 
 data/verifiers.jsonl lists everything that checks questions: a person, an AI model with one set of instructions, or a program. Other files name one by its id:
     {"id": "gemini-4-neon-high-1a2b3c4d", "kind": "model", "name": "...", "saw": "footage", "method": "...", "limits": "...", "prompt": "<fingerprint>", "agree": 2, "date": "..."}
@@ -53,6 +54,8 @@ def content(ds, q, a):
     out = {k: q[k] for k in ASKED if q.get(k) is not None} | {k: a[k] for k in ANSWER if a.get(k) not in (None, [])}
     if any("collection" in e for e in q["scope"]):
         out["footage"] = digest(ds.scope(q))
+    if ds.dated(q):
+        out["dates"] = ds.stamp(q)
     if before := ds.before(q):
         out["earlier"] = digest([content(ds, x, ds.answers[x["id"]]) for x in before])
     return out
@@ -127,10 +130,12 @@ class History:
 
     def __init__(self, data):
         self.data, self.log, self.reviews, self.raised, self.source = Path(data), defaultdict(list), defaultdict(list), defaultdict(list), {}
-        self.records, self.footage = {}, {}
+        self.records, self.footage, self.dates = {}, {}, {}
         for f in sorted(self.data.glob("records/*.jsonl")):
             if f.stem == "footage":
                 self.footage = {x["footage"]: x["scope"] for x in read_json(f)}
+            elif f.stem == "dates":
+                self.dates = {x["dates"]: x["value"] for x in read_json(f)}
             else:
                 self.records |= {(x["question"], x["version"]): x for x in read_json(f)}
         for f in sorted(self.data.glob("history/*.jsonl")):
@@ -311,7 +316,7 @@ class History:
 
     def record(self, ds, by, why, on=None):
         """Add a new version of everything that has changed. The versions before it stay as they are."""
-        rows, kept, seen, fixed = defaultdict(list), defaultdict(list), [], {}
+        rows, kept, seen, dated, fixed = defaultdict(list), defaultdict(list), [], [], {}
         for s in {a["provenance"]["source"] for a in ds.answers.values()}:
             fixed |= {f["question"]: f for f in Fixes(self.data, s).all if "question" in f}
         for i, change, now, n in self.pending(ds):
@@ -326,6 +331,11 @@ class History:
                 if new.get("footage") and new["footage"] not in self.footage:
                     self.footage[new["footage"]] = ds.scope(ds.questions[i])
                     seen.append({"footage": new["footage"], "scope": self.footage[new["footage"]]})
+                if new.get("dates") and new["dates"] not in self.dates:
+                    d = ds.dated(ds.questions[i])
+                    more = {v["clips"]: v["within"] for v in d.values()} | {new["dates"]: {c: {k: v[k] for k in ("timezone", "runs", "clips")} for c, v in d.items()}}
+                    dated += [{"dates": k, "value": v} for k, v in more.items() if k not in self.dates]
+                    self.dates |= more
                 if n > 1:
                     old = self.at(i, n - 1)
                     was = {k: old.get(k) for k in [*old, *(k for k in new if k not in old)] if old.get(k) != new.get(k)}
@@ -333,6 +343,7 @@ class History:
                         x["was"] = was
             rows[source].append(x)
         append(self.data / "records/footage.jsonl", seen)
+        append(self.data / "records/dates.jsonl", dated)
         for s, v in kept.items():
             append(self.data / f"records/{s}.jsonl", v)
             self.records |= {(x["question"], x["version"]): x for x in v}
@@ -361,6 +372,8 @@ class History:
         say = {"added": "has no history", "changed": "has changed since its history was written", "retired": "is gone, but its history doesn't say so", "restored": "is back, but its history says it was retired"}
         out = [(i, f"{say[c]}; run merqa record") for i, c, _, _ in self.pending(ds)]
         sound = {k for k, v in self.footage.items() if digest(v) == k}
+        dated = {k for k, v in self.dates.items() if digest(v) == k}
+        dated -= {k for k in dated for v in self.dates[k].values() if isinstance(v, dict) and "clips" in v and v["clips"] not in dated}
         for i, log in self.log.items():
             n = 0
             for x in log:
@@ -374,6 +387,8 @@ class History:
                     out.append((i, f"version {x['version']} isn't on record, or has been changed"))
                 elif kept["record"].get("footage") and kept["record"]["footage"] not in sound:
                     out.append((i, f"what version {x['version']} searched isn't on record, or has been changed"))
+                elif kept["record"].get("dates") and kept["record"]["dates"] not in dated:
+                    out.append((i, f"the dates that went with version {x['version']} aren't on record, or have been changed"))
             if [x["date"] for x in log] != sorted(x["date"] for x in log):
                 out.append((i, "its history is out of order"))
         for i, a in ds.answers.items():

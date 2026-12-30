@@ -1,11 +1,14 @@
 """How the hard set's answers are marked, and that it's kept apart. The replies are real ones from a blind check, or likely wrong ones."""
 import json
+from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pytest
 
 from merqa.baselines import run
-from merqa.check import check_dataset
+from merqa.check import check_dataset, check_dates
 from merqa.data import Dataset
 from merqa.hide import one_each
 from merqa.score import score_all, score_question
@@ -117,3 +120,25 @@ def test_the_traps_look_like_the_rest(hard):
     for q in hard.questions.values():
         assert "If it never happened, the answer is \"didn't happen\"." in q["rule"]
         assert q["type"] == "find_one" or "the answer is \"can't tell\"" in q["rule"]
+
+
+def test_dates_alone_cant_separate_the_mix():
+    """Unrelated footage is on the days asked about too, isn't from after the question, and no camera is in two places at once."""
+    ds = Dataset.load("data/candidates", "data/sources")
+    days = {s["id"]: s["days"] for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"]}
+    at = lambda t: datetime.fromisoformat(t).timestamp()
+    mixes = {e["collection"]: q for q in ds.questions.values() for e in q["scope"] if e.get("collection", "").startswith("hard-mix-")}
+    assert len(mixes) == 15 and mixes.keys() == ds.dates.keys()
+    for name, q in mixes.items():
+        assert not check_dates(ds, name)
+        told, made = ds.told(name), ds.dates[name]["starts"]
+        asked = days[ds.answers[q["id"]]["provenance"]["source_label"].split(",")[0]]
+        zone, hours, busy = ZoneInfo(ds.dates[name]["timezone"] or "UTC"), [0, 0], defaultdict(list)
+        assert len({(v["timezone"], v["clock"], len(v["start_utc"])) for v in told.values()}) == 1  # all written alike
+        for c in made:
+            clip, start = ds.clips[c], at(told[c]["start_utc"])
+            long = clip["part"]["end"] - clip["part"]["start"]
+            hours[datetime.fromtimestamp(start, zone).date().isoformat() in asked] += long
+            busy[clip["dataset"], clip["group"] if clip["dataset"] in ("bddx", "l2d") else "", clip["camera"] or c].append((start, start + long))
+        assert hours[1] > 0.65 * sum(hours)
+        assert not [a for v in busy.values() for a, b in zip(sorted(v), sorted(v)[1:]) if b[0] < a[1] - 6]  # EgoLife's published times overlap by 5 seconds in one place

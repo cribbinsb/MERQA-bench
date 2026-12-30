@@ -258,8 +258,11 @@ def cmd_export(a):
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
     write_json(Path(a.out, "questions.json"), single)
     write_json(Path(a.out, "sequences.json"), many)  # apart, so that nobody asks a part by itself by mistake
-    write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope(ds.collections[c]) for c in sorted(cols)})
-    write_json(Path(a.out, "clips.json"), [{k: c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
+    told = {c: ds.told(c) for c in cols if c in ds.dates}  # recordings in these have their own start times, some of them made up
+    whole = lambda c, e: {**({"clip": e} if isinstance(e, str) else e), **told[c][e if isinstance(e, str) else e["clip"]]} if c in told else e
+    write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope([whole(c, e) for e in ds.collections[c]]) for c in sorted(cols)})
+    plain = {c for q in qs if not ds.dated(q) for c, _, _ in ds.scope(q)} | {x["clip"] for x in pictures.values() if x}
+    write_json(Path(a.out, "clips.json"), [{k: None if k in ("start_utc", "timezone", "clock", "sync_error") and i not in plain else c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
                                          | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
                                          for i, c in ds.clips.items() if i in used])
     cams = defaultdict(set)

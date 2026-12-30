@@ -4,6 +4,7 @@
 data/
   sources/<source>/clips.json          the footage
   sources/<source>/collections.json    named groups of clips, shared by many questions
+  sources/hard/dates.json              made-up dates for unrelated footage in the hard set's mixes (see footage.md)
   sources/<source>/cameras.json        where the cameras are, for sources that have it
   sources/<source>/pack.json           how short pieces are joined, for sources that need it
   candidates/<source>/questions.json   questions
@@ -206,6 +207,7 @@ A question's status is worked out from its open issues and the reviews of its pr
 
 - `candidates/` holds only the newest version of each question, in the form the tools read. It's made from the importers and fixes.
 - `records`, `history`, `reviews`, `issues`, `verifiers.jsonl`, `prompts` and `runs` only grow. `merqa check` fails if any of them has lost or changed something since the last commit, or if a version doesn't match its fingerprint.
+- A question over a mix with made-up dates has a fingerprint of them, in `dates`. `records/dates.jsonl` lists them.
 - A question that searches a named collection has a fingerprint of what was in it, in `footage`. `records/footage.jsonl` lists the contents.
 - Reviews and issues name a question and a version, so it's always clear what was checked.
 

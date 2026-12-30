@@ -43,6 +43,8 @@ for sequence in json.load(open("sequences.json")):
 
 **`collections.json`** lists the footage in each named collection. An entry is a clip id, meaning the whole clip, or a clip with `start` and `end`.
 
+In the hard set's mixes, every entry also has its own `start_utc`, `timezone` and `clock`. `start_utc` is when the whole clip starts, even if the entry only covers part of it. Use these for that collection, not the ones in `clips.json`, which can differ or be missing. All of them are marked `nominal`, because some may be made up. We don't say which, and your system mustn't work it out by comparing them with `clips.json`.
+
 **`clips.json`** describes each clip:
 
 | Field | Meaning |

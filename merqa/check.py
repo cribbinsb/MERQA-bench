@@ -1,6 +1,7 @@
 """Reject bad questions, answers and replies before anything is scored."""
 import re
 from collections import defaultdict
+from datetime import datetime
 
 from . import picture, sequence, words
 from .score import CANT_TELL, DIDNT_HAPPEN, clean_reply, length, overlap, tiling_score, views
@@ -224,9 +225,20 @@ def check_layout(ds, name, v):
     return e
 
 
+def check_dates(ds, name):
+    """In a mix with made-up dates, every recording has a time, and is over when the question is asked."""
+    if name not in ds.collections:
+        return ["dates for an unknown collection"]
+    now = [datetime.fromisoformat(q["now"]).timestamp() for q in ds.questions.values() if q.get("now") and {"collection": name} in q["scope"]]
+    starts, spans = ds.dates[name]["starts"], ds.scope({"scope": [{"collection": name}]})
+    e = [f"{c} has no start" for c, _, _ in spans if not starts.get(c) and not ds.clips[c].get("start_utc")]
+    return e + [f"{c} is from after the question is asked" for c, _, end in spans if now and starts.get(c) and datetime.fromisoformat(starts[c]).timestamp() + end > min(now) + 0.1]
+
+
 def check_dataset(ds, tier="development", tiling=True):
     """All problems, as a list of (id, message)."""
     out = [(c["id"], m) for c in ds.clips.values() for m in check_clip(c)]
+    out += [(n, m) for n in ds.dates for m in check_dates(ds, n)]
     out += [(f"{n} cameras", m) for n, v in ds.layouts.items() for m in check_layout(ds, n, v)]
     pairs, words = defaultdict(list), {}
     for qid, q in ds.questions.items():

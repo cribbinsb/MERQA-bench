@@ -59,7 +59,12 @@ Each hard conversation searches 573 to 665 hours: about 9,900 recordings from 20
 - **Left out because we can't share the footage:** AgentVidBench, AGH, CHAD, the Chicago recordings, MINERVA, the police videos and WILDTRACK.
 - **Left out because it could hold another right answer:** MEVA's drones, which filmed the same place on some of the same days.
 - **Checked for other right answers:** for each conversation, we searched the added datasets' labels, captions, transcripts and narrations, and our own questions about them, for its people, clothes, objects and places (suitcases, coaches, ski jackets, shawls, grapes, guitars, vases and so on). The closest were a denim jacket and a striped shawl in CHIRLA, suitcases and silver cars in Out the Window, and grapes in HD-EPIC. None fits a whole question. Things that nobody labelled could have been missed, as we didn't watch all of it.
-- **Dates:** each question gives its date or day number, and only MEVA has footage from those dates in 2018. EgoLife's clock is nominal: day 1 is 1 January 2000. Most of the other footage has no date. A system that reads dates from `clips.json` can rule much of the mix out that way, so say so if yours does.
+- **Made-up dates:** in these mixes, the 18 added datasets, and whichever of MEVA and EgoLife isn't being asked about, have dates and times that **we made up**. They put the footage on the days asked about, so it can't be skipped by date. Most of it was published with no date. The footage that holds the answers keeps its own dates.
+    - They're in `data/sources/hard/dates.json`, and they only count inside these mixes. `clips.json` still has the published ones.
+    - Recordings made together stay in step, and one camera's recordings stay in order without overlapping. Outdoor footage is in daylight, or at night if it looks dark. Nothing is from after the moment the question is asked.
+    - Between 68% and 81% of the added hours are on the days asked about in the MEVA mixes, and 98% or more in the EgoLife ones. The rest is on the days before, because one camera can't film that much in a day.
+    - The questions over these mixes also say that everything asked about happened at one site, or around the six people in EgoLife, so that a stranger filmed elsewhere on the "same day" can't be a second right answer.
+    - **What still gives footage away:** file paths, camera names, dates and logos in the picture, and the published dates in `clips.json` where other questions use the same clips. MEVA's recordings are also nearly all five minutes long and start on five-minute marks, which about 37% of the added hours don't. Your system mustn't use any of these to skip footage.
 
 ## Watching part of a recording
 
