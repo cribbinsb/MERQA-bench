@@ -21,6 +21,6 @@ A question that we've since corrected has a line in `history` saying what change
 
 Each question's entry in [origins.json](origins.json), named by `provenance.origin`, says who wrote it and what we changed.
 
-`cuts` and `haystack` copy questions from other sources, and each copy keeps its original's terms. `provenance.from` and `nest` name the original. In `hard`, `nest` only links two copies of a question of our own.
+`cuts` and `haystack` copy questions from other sources, and each copy keeps its original's terms. `provenance.from` and `nest` name the original. In `hard`, `nest` only links two copies of a question of our own. Those about CHIRLA, CoMind, MultiSensor-Home, RoundaboutHD and Toulouse Campus were written from the footage itself, not from the datasets' labels.
 
 If you hold rights in something here and want it changed or removed, open an issue on this repository, or write privately to bernandocribbenza@gmail.com.

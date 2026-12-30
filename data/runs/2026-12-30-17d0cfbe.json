@@ -1,0 +1,832 @@
+{
+ "verifier": "claude-opus-5-6-a6ce7a7e",
+ "results": {
+  "agree": 47,
+  "differ": 3,
+  "replaced": 1
+ },
+ "checks": [
+  {
+   "packet": "campus-silver-hatchback-1",
+   "question": "hard-seq-campus-silver-hatchback-1",
+   "version": 1,
+   "asked": [
+    "Someone in a light cardigan spreads both arms wide as a silver hatchback drives off outside a building. Where does that car pick someone up later?"
+   ],
+   "result": "agree",
+   "reply": [
+    "On the paved crossing outside the building with the covered porch, beside the bollards and the row of bike racks; someone in a dark top and blue jeans gets in there."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "campus-silver-hatchback-2",
+   "question": "hard-seq-campus-silver-hatchback-2",
+   "version": 1,
+   "asked": [
+    "How long had the car waited parked further back along that road before pulling up there?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 58 seconds (about 209 to 267 s on the campus clock)."
+   ],
+   "sure": [
+    "high"
+   ],
+   "another_fair_answer": [
+    "About a minute; 55-62 s is fair depending on when 'parked' starts."
+   ]
+  },
+  {
+   "packet": "campus-silver-hatchback-3",
+   "question": "hard-seq-campus-silver-hatchback-3",
+   "version": 1,
+   "asked": [
+    "Does it pass through a lift-arm barrier after driving away from there?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Yes. It waits at the barrier in C9's view, then drives through when the arm lifts."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "campus-silver-hatchback-4",
+   "question": "hard-seq-campus-silver-hatchback-4",
+   "version": 1,
+   "asked": [
+    "Who was driving the car when it stopped there to pick someone up?"
+   ],
+   "result": "agree",
+   "reply": [
+    "It can't be told: the windscreen only shows reflections and the driver is never visible."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "campus-motorcycles-1",
+   "question": "hard-seq-campus-motorcycles-1",
+   "version": 1,
+   "asked": [
+    "A motorcyclist rides around the right end of a closed barrier past a waiting silver car. Who do they pass going the opposite way on the road beyond it?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Another motorcyclist, in dark clothing on a black-and-chrome cruiser."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "campus-motorcycles-2",
+   "question": "hard-seq-campus-motorcycles-2",
+   "version": 1,
+   "asked": [
+    "Which side of that closed barrier does that other rider go around when coming back?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The left end, as seen from camera C9."
+   ],
+   "sure": [
+    "high"
+   ],
+   "another_fair_answer": [
+    "If the viewpoint is the rider's own, it is their right-hand side."
+   ]
+  },
+  {
+   "packet": "campus-motorcycles-3",
+   "question": "hard-seq-campus-motorcycles-3",
+   "version": 1,
+   "asked": [
+    "When does that cruiser rider next pass the front of the university building?"
+   ],
+   "result": "agree",
+   "reply": [
+    "At about 324.5 s on the campus clock (in view on C2 about 323.6-326)."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "campus-motorcycles-4",
+   "question": "hard-seq-campus-motorcycles-4",
+   "version": 1,
+   "asked": [
+    "How many seconds earlier had that same rider passed the front of that building before?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 213 seconds earlier (at about 111.3 s)."
+   ],
+   "sure": [
+    "high"
+   ],
+   "another_fair_answer": [
+    "213-214 s"
+   ]
+  },
+  {
+   "packet": "home-kitchen-counter-1",
+   "question": "hard-seq-home-kitchen-counter-1",
+   "version": 1,
+   "asked": [
+    "A man in a cream sweatshirt carries a yellow-and-white tissue box from a dining table around a kitchen island. Where on the counter does he stop to wipe?"
+   ],
+   "result": "agree",
+   "reply": [
+    "At the hob, the flat cooktop at the window end of the kitchen island."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-kitchen-counter-2",
+   "question": "hard-seq-home-kitchen-counter-2",
+   "version": 1,
+   "asked": [
+    "Later, he walks past that hob empty-handed. Where does he stop?"
+   ],
+   "result": "agree",
+   "reply": [
+    "At the window, where he lowers the blind."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-kitchen-counter-3",
+   "question": "hard-seq-home-kitchen-counter-3",
+   "version": 1,
+   "asked": [
+    "When does he exit through the entrance door right after leaving there?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 25 s into recording 7: the door opens at about 24.4 and he is out by about 25.6."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-kitchen-counter-4",
+   "question": "hard-seq-home-kitchen-counter-4",
+   "version": 0,
+   "asked": [
+    "When he next returns through that door, does he drink straight from the water bottle?"
+   ],
+   "result": "agree",
+   "reply": [
+    "No. He pours from the bottle into a glass and drinks from the glass."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-black-phone-1",
+   "question": "hard-seq-home-black-phone-1",
+   "version": 1,
+   "asked": [
+    "A man in a cream sweatshirt reads a white booklet on a brown sofa, picks up a black phone, and leaves. When does he exit the entrance door?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 50-51 s into recording 5."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-black-phone-2",
+   "question": "hard-seq-home-black-phone-2",
+   "version": 1,
+   "asked": [
+    "Had he already vacuumed near the entrance before that exit?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Yes, in recording 3."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-black-phone-3",
+   "question": "hard-seq-home-black-phone-3",
+   "version": 1,
+   "asked": [
+    "When he is next shown entering that door, where in the room does he sit?"
+   ],
+   "result": "agree",
+   "reply": [
+    "On a chair at the dining table, on the kitchen-island side."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "home-black-phone-4",
+   "question": "hard-seq-home-black-phone-4",
+   "version": 1,
+   "asked": [
+    "After he leaves that seat, when is he next seen holding that black phone?"
+   ],
+   "result": "agree",
+   "reply": [
+    "At the very start of recording 9, on the brown sofa."
+   ],
+   "sure": [
+    "high"
+   ],
+   "another_fair_answer": [
+    "If times are given on one running clock, that is about 536 s."
+   ]
+  },
+  {
+   "packet": "home-black-phone-5",
+   "question": "hard-seq-home-black-phone-5",
+   "version": 1,
+   "asked": [
+    "Can you tell how he brought that phone back into the room?"
+   ],
+   "result": "agree",
+   "reply": [
+    "No. The footage doesn't show it: he comes in with nothing visible in his hands and the phone is next seen already in his hand on the sofa."
+   ],
+   "sure": [
+    "high"
+   ],
+   "another_fair_answer": [
+    "A pocket is a reasonable guess, but it is not shown."
+   ]
+  },
+  {
+   "packet": "kitchen-salad-1",
+   "question": "hard-seq-kitchen-salad-1",
+   "version": 0,
+   "asked": [
+    "While two men in dark glasses cook and one mixes salad with two spoons, a woman in a scarf taps both men's glasses. Who does she tap first?",
+    "Earlier, right after both men return from the fridge, where does he take something from?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in the light blue sweatshirt with white shoulder panels and stripes, who is mixing the salad.",
+    "The far-left upper cabinet, above the dish rack; he takes a white plate from it."
+   ],
+   "sure": [
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "kitchen-salad-2",
+   "question": "hard-seq-kitchen-salad-2",
+   "version": 0,
+   "asked": [
+    "Does he take a salad bowl from there earlier?"
+   ],
+   "result": "differ",
+   "reply": [
+    "No. The second salad bowl came from the cabinet next to it, one door to the right."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "Yes, if the upper cabinets above the dish rack are counted as one place."
+   ]
+  },
+  {
+   "packet": "kitchen-salad-3",
+   "question": "hard-seq-kitchen-salad-3",
+   "version": 1,
+   "asked": [
+    "Just before going to the fridge, he washes his hands and walks away. Where does he go?"
+   ],
+   "result": "agree",
+   "reply": [
+    "To the large grey kitchen island behind them, where he dries his hands on a towel."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "kitchen-salad-4",
+   "question": "hard-seq-kitchen-salad-4",
+   "version": 0,
+   "asked": [
+    "Earlier, the other man crouches there to fetch cookware. Which camera shows where he takes it from?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The front camera, which faces the island. He takes a dark frying pan from one of its low drawers."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "Neither camera clearly shows the drawer itself: the back one shows the crouch, the front one the place, partly blocked."
+   ]
+  },
+  {
+   "packet": "kitchen-blender-cup-1",
+   "question": "hard-seq-kitchen-blender-cup-1",
+   "version": 1,
+   "asked": [
+    "While two men cook pasta, a clear blender cup is emptied of orange sauce into a black pot and set aside. Who moves it last?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in a sage-green sweatshirt, blue jeans and blue sandals."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "kitchen-blender-cup-2",
+   "question": "hard-seq-kitchen-blender-cup-2",
+   "version": 1,
+   "asked": [
+    "Where had he first taken it from earlier?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The low cabinet under the counter to the left of the oven (as seen from behind the men)."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "kitchen-blender-cup-3",
+   "question": "hard-seq-kitchen-blender-cup-3",
+   "version": 1,
+   "asked": [
+    "After rinsing it the first time, which cabinet did he put it back into?"
+   ],
+   "result": "agree",
+   "reply": [
+    "None. He put it back on the counter, by the green colander, not in a cabinet."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "kitchen-blender-cup-4",
+   "question": "hard-seq-kitchen-blender-cup-4",
+   "version": 1,
+   "asked": [
+    "Who poured out the puree from it right before that first rinse?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in a black half-zip top and dark grey joggers."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-orange-toy-1",
+   "question": "hard-seq-office-orange-toy-1",
+   "version": 1,
+   "asked": [
+    "Someone holds an orange plush toy right up to the lens in an office. Who is the last person seen carrying it?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The person in the blue denim jacket over a pale printed T-shirt and black trousers, with short dark hair and a teal fringe."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-orange-toy-2",
+   "question": "hard-seq-office-orange-toy-2",
+   "version": 1,
+   "asked": [
+    "Who was seen carrying it before them?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The woman in the black short-sleeved T-shirt, pale blue jeans and white trainers, dark hair tied back."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-orange-toy-3",
+   "question": "hard-seq-office-orange-toy-3",
+   "version": 1,
+   "asked": [
+    "Who handed it to them?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in the plain beige T-shirt and denim shorts."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-orange-toy-4",
+   "question": "hard-seq-office-orange-toy-4",
+   "version": 1,
+   "asked": [
+    "Where had they taken it from?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The top of the tall grey metal cabinet in the lab with the white robot."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-orange-toy-5",
+   "question": "hard-seq-office-orange-toy-5",
+   "version": 0,
+   "asked": [
+    "Who had moved it there earlier?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in the grey T-shirt with a dark red and orange print, blue jeans and black cap, with a beard."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "Nobody is seen putting it there: it is already on that cabinet when the recording starts, and he only shifts it."
+   ]
+  },
+  {
+   "packet": "office-parka-1",
+   "question": "hard-seq-office-parka-1",
+   "version": 1,
+   "asked": [
+    "In a room with a mountain bike and fridge, two people swap a fur-hooded parka for a striped scarf. Who first picked up that parka earlier?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The person with short brown hair in a grey sweater, cream wide-leg trousers and black boots."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-parka-2",
+   "question": "hard-seq-office-parka-2",
+   "version": 1,
+   "asked": [
+    "Where did they pass that parka to the other person before the swap?"
+   ],
+   "result": "agree",
+   "reply": [
+    "In the long window-lined corridor (the one with the red box and wooden door at the far end), just outside the small office."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-parka-3",
+   "question": "hard-seq-office-parka-3",
+   "version": 1,
+   "asked": [
+    "After getting it back in the swap, which room did they visit right before taking it off?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The small office with the orange bookshelf and the wooden box covered in black-and-white square markers, where a bearded man sits at the desk."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-parka-4",
+   "question": "hard-seq-office-parka-4",
+   "version": 1,
+   "asked": [
+    "Once they took it off and left it on a chair, did anyone pick it up again?"
+   ],
+   "result": "agree",
+   "reply": [
+    "No. It stays on the chair until the recording ends."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-headset-and-door-1",
+   "question": "hard-seq-office-headset-and-door-1",
+   "version": 1,
+   "asked": [
+    "Had the person wearing the white VR headset already put it on when the closed door to the room with a mountain bike was first opened?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Yes. They put it on in the small office about 27 seconds before the door was opened."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-headset-and-door-2",
+   "question": "hard-seq-office-headset-and-door-2",
+   "version": 1,
+   "asked": [
+    "Who opened that closed door and left it propped open?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man with a beard in the blue-and-grey striped jumper and dark jeans."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-headset-and-door-3",
+   "question": "hard-seq-office-headset-and-door-3",
+   "version": 0,
+   "asked": [
+    "Before they opened it, who walked to that doorway and turned back, in order?"
+   ],
+   "result": "differ",
+   "reply": [
+    "First the man in the black STAR WARS top, then the man with curly dark hair and glasses in the dark grey sweater and blue jeans."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "The same two and then the man in the striped jumper himself, who also tried the door and turned back at about 47 s before returning to open it."
+   ]
+  },
+  {
+   "packet": "office-headset-and-door-4",
+   "question": "hard-seq-office-headset-and-door-4",
+   "version": 1,
+   "asked": [
+    "After the headset was returned, who went behind the wrapped boxes in that room, in order?"
+   ],
+   "result": "agree",
+   "reply": [
+    "First the woman in the olive-brown puffer jacket (dark teal top underneath), then the man in the black STAR WARS top, then the man in the striped jumper."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-fire-extinguisher-1",
+   "question": "hard-seq-office-fire-extinguisher-1",
+   "version": 1,
+   "asked": [
+    "A red fire extinguisher is hung on a corridor wall behind a leaning whiteboard. Who puts it there last?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The man in the plain white T-shirt, black trousers and white shoes, with dark hair and a beard."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-fire-extinguisher-2",
+   "question": "hard-seq-office-fire-extinguisher-2",
+   "version": 1,
+   "asked": [
+    "Who did he stop and talk to in another corridor just before bringing it back?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The balding, bearded man in the black T-shirt with a white print and grey shorts, sunglasses on his head."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "office-fire-extinguisher-3",
+   "question": "hard-seq-office-fire-extinguisher-3",
+   "version": 0,
+   "asked": [
+    "Earlier, which room had that man carried a fire extinguisher into and left behind?",
+    "Who went into that room later to fetch the extinguisher back out?"
+   ],
+   "result": "differ",
+   "reply": [
+    "The small office with the L-shaped desk, laptop, monitor and desk phone, with a frosted glass wall and a door onto the corridor.",
+    "Nobody comes in later for it. The man in the pale T-shirt with a large print on the back and dark grey shorts takes it from him straight away, on the lab side."
+   ],
+   "sure": [
+    "high",
+    "medium"
+   ],
+   "another_fair_answer": [
+    "He does not really leave it behind: he seems to pass it straight to another man at the other side of the room.",
+    "The man in the pale T-shirt with the large back print and dark grey shorts."
+   ]
+  },
+  {
+   "packet": "office-fire-extinguisher-4",
+   "question": "hard-seq-office-fire-extinguisher-4",
+   "version": 0,
+   "asked": [
+    "Earlier, which room had that man carried a fire extinguisher into and left behind?",
+    "Who went into that room later to fetch the extinguisher back out?"
+   ],
+   "result": "replaced",
+   "reply": [
+    "The small office with the L-shaped desk, laptop, monitor and desk phone, with a frosted glass wall and a door onto the corridor.",
+    "Nobody comes in later for it. The man in the pale T-shirt with a large print on the back and dark grey shorts takes it from him straight away, on the lab side."
+   ],
+   "sure": [
+    "high",
+    "medium"
+   ],
+   "another_fair_answer": [
+    "He does not really leave it behind: he seems to pass it straight to another man at the other side of the room.",
+    "The man in the pale T-shirt with the large back print and dark grey shorts."
+   ]
+  },
+  {
+   "packet": "roundabout-tanker-1",
+   "question": "hard-seq-roundabout-tanker-1",
+   "version": 1,
+   "asked": [
+    "A maroon tanker semi, a white-and-green InnoServ van, and a red-cab silver-bed dump truck pass a roundabout by a Dollar Tree. In what order do they pass?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The maroon tanker first, then the InnoServ van, then the dump truck."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "roundabout-tanker-2",
+   "question": "hard-seq-roundabout-tanker-2",
+   "version": 1,
+   "asked": [
+    "Where does the last one overtake the first?"
+   ],
+   "result": "agree",
+   "reply": [
+    "At the next roundabout, the one with the coloured starburst sculpture (cam2), passing on the tanker's right at the entry."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "roundabout-tanker-3",
+   "question": "hard-seq-roundabout-tanker-3",
+   "version": 1,
+   "asked": [
+    "Had it already passed the middle vehicle before reaching that roundabout?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Yes. It was last at cam3 but reaches cam2 ahead of the van."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "roundabout-tanker-4",
+   "question": "hard-seq-roundabout-tanker-4",
+   "version": 1,
+   "asked": [
+    "How many seconds after the overtaker does the vehicle passed there cross into the yellow-car roundabout?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 20 seconds, by when each front reaches the give-way line."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "About 14 s if timed from when each first comes into view (178.4 and 192.4)."
+   ]
+  },
+  {
+   "packet": "roundabout-red-sports-car-1",
+   "question": "hard-seq-roundabout-red-sports-car-1",
+   "version": 1,
+   "asked": [
+    "A red two-door sports car follows a white coupe with a red stripe past a tall blue-and-white sculpture. Which roundabout is the last one the red car passes?"
+   ],
+   "result": "agree",
+   "reply": [
+    "The one with the yellow open-wheel racing car on it (cam1)."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "roundabout-red-sports-car-2",
+   "question": "hard-seq-roundabout-red-sports-car-2",
+   "version": 1,
+   "asked": [
+    "How many seconds after entering the first roundabout does it enter that last one?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 166 seconds, line to line."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "About 160-163 s if timed from first coming into view."
+   ]
+  },
+  {
+   "packet": "roundabout-red-sports-car-3",
+   "question": "hard-seq-roundabout-red-sports-car-3",
+   "version": 1,
+   "asked": [
+    "Did the white five-axle truck ahead of it earlier reach that last roundabout first?"
+   ],
+   "result": "agree",
+   "reply": [
+    "No. The red car got there first."
+   ],
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "roundabout-red-sports-car-4",
+   "question": "hard-seq-roundabout-red-sports-car-4",
+   "version": 1,
+   "asked": [
+    "How many seconds separate the two vehicles entering that last roundabout?"
+   ],
+   "result": "agree",
+   "reply": [
+    "About 9-10 seconds, red car first."
+   ],
+   "sure": [
+    "medium"
+   ],
+   "another_fair_answer": [
+    "About 11 s if timed from first coming into view (323.7 and 334.7)."
+   ]
+  },
+  {
+   "packet": "roundabout-red-sports-car-5",
+   "question": "hard-seq-roundabout-red-sports-car-5",
+   "version": 1,
+   "asked": [
+    "How many seconds after leaving the Dollar Tree roundabout did it overtake that truck?"
+   ],
+   "result": "agree",
+   "reply": [
+    "Not settled: the overtaking isn't on camera. It happens after the red car leaves cam3 at about 225 s and before it appears on cam2 at about 279 s, so within about 53 s."
+   ],
+   "sure": [
+    "low"
+   ],
+   "another_fair_answer": [
+    "Can't be told, or 'somewhere in the 53 s between the two roundabouts'."
+   ]
+  }
+ ],
+ "date": "2026-12-30"
+}

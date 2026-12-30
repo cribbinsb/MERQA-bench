@@ -3324,6 +3324,2286 @@
      ]
     }
    ]
+  },
+  {
+   "id": "campus-silver-hatchback",
+   "now": "2017-07-17T09:09:40Z",
+   "footage": "toulouse",
+   "only": [
+    "toulouse-2-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Someone in a light cardigan spreads both arms wide as a silver hatchback drives off. Where does that car pick someone up later?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "At the crossing by the bike racks, outside the ITP1 porch",
+     "accept": [
+      "crosswalk|crossing|crossway",
+      "itp1",
+      "bike|bicycle|cycle rack|stand|parking|hoop",
+      "bollard|bollards",
+      "porch|canopy"
+     ],
+     "reject": [
+      "irit",
+      "barrier"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "toulouse-2-c2",
+        112,
+        118
+       ],
+       [
+        "toulouse-2-c3",
+        112,
+        118
+       ],
+       [
+        "toulouse-2-c15",
+        112,
+        118
+       ],
+       [
+        "toulouse-2-c24",
+        112,
+        118
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c13",
+        204,
+        235
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c8",
+        269,
+        281
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long had it stood parked further back along that road just before then?",
+     "rule": "Answer in seconds, from the moment it stopped to the moment it pulled away.",
+     "value": 57,
+     "within": 6,
+     "unit": "seconds",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "toulouse-2-c13",
+        208,
+        268
+       ],
+       [
+        "toulouse-2-c8",
+        208,
+        268
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Does it go through a lift-arm barrier after that?",
+     "value": "yes",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "toulouse-2-c9",
+        293,
+        325
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c10",
+        318,
+        333
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who was driving it?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "campus-motorcycles",
+   "now": "2017-07-17T09:09:40Z",
+   "footage": "toulouse",
+   "only": [
+    "toulouse-2-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A motorcyclist in a blue jacket rides round the end of a closed barrier, past a waiting silver car. Who do they meet coming the other way on the road beyond it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Another motorcyclist, in dark clothes on a black cruiser",
+     "accept": [
+      "motorcyclist|motorcycle|motorbike|motorcyle|biker|cruiser|motorcyclists",
+      "bike black|dark|rider"
+     ],
+     "reject": [
+      "cyclist|bicycle|pedestrian|walker|van|car|hatchback"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "toulouse-2-c9",
+        155,
+        173
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c10",
+        167,
+        184
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "When that person came back, which end of the barrier did they go round?",
+     "rule": "Answer left or right, as it looks on the recording that shows the barrier.",
+     "value": "The left end, as seen in the picture",
+     "accept": [
+      "left"
+     ],
+     "reject": [
+      "right"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "toulouse-2-c10",
+        262,
+        281
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c9",
+        274,
+        294
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did they next ride past the front of the building with the red IRIT banner?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "within": 5,
+     "in_words": "The rider of the black cruiser passes the front of the IRIT building for the second time",
+     "at_utc": [
+      "2017-07-17T09:09:23.5Z",
+      "2017-07-17T09:09:26Z"
+     ],
+     "seen_on": [
+      "toulouse-2-c3",
+      "toulouse-2-c2",
+      "toulouse-2-c15",
+      "toulouse-2-c24",
+      "toulouse-2-c4",
+      "toulouse-2-c21",
+      "toulouse-2-c23"
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "toulouse-2-c2",
+        323,
+        326
+       ],
+       [
+        "toulouse-2-c15",
+        323,
+        326
+       ],
+       [
+        "toulouse-2-c3",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c4",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c21",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c23",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c24",
+        323,
+        328
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long before that had they last ridden past it?",
+     "rule": "Answer in seconds.",
+     "value": 213,
+     "within": 5,
+     "unit": "seconds",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "toulouse-2-c2",
+        109.5,
+        113
+       ],
+       [
+        "toulouse-2-c15",
+        109.5,
+        113
+       ],
+       [
+        "toulouse-2-c3",
+        110.5,
+        113
+       ],
+       [
+        "toulouse-2-c4",
+        110.5,
+        113
+       ],
+       [
+        "toulouse-2-c21",
+        110.5,
+        113
+       ],
+       [
+        "toulouse-2-c23",
+        110.5,
+        113
+       ],
+       [
+        "toulouse-2-c24",
+        109,
+        115
+       ]
+      ],
+      [
+       [
+        "toulouse-2-c2",
+        323,
+        326
+       ],
+       [
+        "toulouse-2-c15",
+        323,
+        326
+       ],
+       [
+        "toulouse-2-c3",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c4",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c21",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c23",
+        323.5,
+        326
+       ],
+       [
+        "toulouse-2-c24",
+        323,
+        328
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home-kitchen-counter",
+   "footage": "multisensor_home",
+   "only": [
+    "home2-06-171-",
+    "home2-06-172-",
+    "home2-06-173-",
+    "home2-06-174-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A man in a cream sweatshirt carries a yellow-and-white tissue box from the dining table round the kitchen counter. Where on the counter does he stop to wipe?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The hob",
+     "accept": [
+      "hob|cooktop|stove|stovetop|cooker|burner|induction|hotplate"
+     ],
+     "reject": [
+      "sink|table"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "home2-06-171-part1-cam3",
+        45.5,
+        60.5
+       ],
+       [
+        "home2-06-171-part1-cam5",
+        44.5,
+        60.5
+       ],
+       [
+        "home2-06-171-part1-cam4",
+        49,
+        60.5
+       ],
+       [
+        "home2-06-171-part1-cam2",
+        44.5,
+        54.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Later he walks past it with nothing in his hands. Where does he stop?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "At the window",
+     "accept": [
+      "window|windowsill|blind|curtain"
+     ],
+     "reject": [
+      "sink|hob|sofa|door|table"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "home2-06-173-part2-cam3",
+        0,
+        13.5
+       ],
+       [
+        "home2-06-173-part2-cam5",
+        0,
+        13.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does he go out of the front door after that?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "within": 4,
+     "in_words": "He goes out of the front door after lowering the blind",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "home2-06-173-part2-cam1",
+        23,
+        25.6
+       ],
+       [
+        "home2-06-173-part2-cam2",
+        23,
+        25.6
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The next time he comes back in, what does he drink from?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A glass",
+     "accept": [
+      "glass|tumbler|cup"
+     ],
+     "reject": [
+      "mug|can|straight|directly"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "home2-06-173-part3-cam1",
+        4,
+        13
+       ],
+       [
+        "home2-06-173-part3-cam2",
+        4,
+        34.5
+       ]
+      ],
+      [
+       [
+        "home2-06-173-part3-cam4",
+        12,
+        34.5
+       ],
+       [
+        "home2-06-173-part3-cam5",
+        14.5,
+        34.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home-black-phone",
+   "footage": "multisensor_home",
+   "only": [
+    "home2-06-171-",
+    "home2-06-172-",
+    "home2-06-173-",
+    "home2-06-174-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A man in a cream sweatshirt reads a white booklet on a brown sofa, picks up a black phone and goes out. When does he go out of the door?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "within": 4,
+     "in_words": "He goes out of the front door with the phone",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "home2-06-172-part2-cam1",
+        48,
+        51
+       ],
+       [
+        "home2-06-172-part2-cam2",
+        48,
+        51
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Had he vacuumed near that door before then?",
+     "value": "yes",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "home2-06-171-part3-cam1",
+        15.5,
+        48.5
+       ],
+       [
+        "home2-06-171-part3-cam2",
+        14,
+        49
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The next time he comes in, where does he sit down?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "At the dining table",
+     "accept": [
+      "dining|dinner|kitchen|eating table|chair",
+      "=table",
+      "=chair table",
+      "=table chair"
+     ],
+     "reject": [
+      "sofa|couch|coffee|desk|bed|armchair|floor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "home2-06-173-part1-cam1",
+        3,
+        11.5
+       ],
+       [
+        "home2-06-173-part1-cam2",
+        3,
+        25
+       ]
+      ],
+      [
+       [
+        "home2-06-173-part1-cam2",
+        11.5,
+        25
+       ],
+       [
+        "home2-06-173-part1-cam3",
+        11.5,
+        20
+       ],
+       [
+        "home2-06-173-part1-cam5",
+        12.5,
+        19.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When is he next seen holding the phone?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "within": 5,
+     "in_words": "He sits on the sofa using the phone, from the start of that recording",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "home2-06-174-part1-cam4",
+        0,
+        89.5
+       ],
+       [
+        "home2-06-174-part1-cam5",
+        0,
+        89.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "How did he bring it back in?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-salad",
+   "footage": "comind",
+   "only": [
+    "comind-806c599c-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A woman in a scarf taps the dark glasses worn by two men who are cooking. Where had the one she tapped first taken a plate from, straight after both men came back from the fridge?",
+     "rule": "Answer in a few words, with one answer only. Say it as seen from behind the cooks.",
+     "value": "The far-left upper cupboard, above the dish rack",
+     "accept": [
+      "cupboard|cabinet|cupboards left|leftmost|dish|rack|sink|draining|drainer|toaster"
+     ],
+     "reject": [
+      "lower|under|bottom|island|drawer|fridge|second|middle|oven"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe",
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "comind-806c599c-back",
+        1415,
+        1420
+       ],
+       [
+        "comind-806c599c-front",
+        1415,
+        1420
+       ]
+      ],
+      [
+       [
+        "comind-806c599c-back",
+        1233,
+        1250
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Earlier he fetched a second salad bowl. Did it come from that same cupboard?",
+     "rule": "Each door is a cupboard of its own.",
+     "value": "no",
+     "complete": "watched",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "comind-806c599c-back",
+        673,
+        692
+       ]
+      ],
+      [
+       [
+        "comind-806c599c-back",
+        1233,
+        1250
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Just before that trip to the fridge he washed his hands. Where did he go straight from the sink?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "To the kitchen island behind him",
+     "accept": [
+      "island"
+     ],
+     "reject": [
+      "fridge|stove|hob"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "comind-806c599c-front",
+        1215,
+        1225
+       ],
+       [
+        "comind-806c599c-back",
+        1215,
+        1225
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Earlier, the other man crouched down there. What did he take out?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A black frying pan",
+     "accept": [
+      "frying|fry pan",
+      "pan|skillet|frypan"
+     ],
+     "reject": [
+      "pot|saucepan|bowl|plate|lid|knife"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "comind-806c599c-front",
+        794,
+        800
+       ],
+       [
+        "comind-806c599c-back",
+        794,
+        800
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-blender-cup",
+   "footage": "comind",
+   "only": [
+    "comind-39097cb5-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Two men are cooking pasta. A clear blender cup of orange sauce gets emptied into a black pot and put down. Who is the last to move the cup?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the olive-green sweatshirt and blue jeans",
+     "accept": [
+      "green|olive|sage|khaki",
+      "blue jean",
+      "sandal|flip|slipper"
+     ],
+     "reject": [
+      "black|jogger|zip"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "comind-39097cb5-front",
+        1899,
+        1952
+       ],
+       [
+        "comind-39097cb5-back",
+        1950,
+        1953
+       ]
+      ],
+      [
+       [
+        "comind-39097cb5-back",
+        2076,
+        2092
+       ],
+       [
+        "comind-39097cb5-front",
+        2075,
+        2088
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where had he first got it from?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The low cupboard left of the oven",
+     "accept": [
+      "cupboard|cabinet lower|low|bottom|base|under|beneath|underneath|below|floor",
+      "cupboard|cabinet left oven|stove|cooker"
+     ],
+     "reject": [
+      "upper|overhead|wall|fridge|pantry|sink|tall|drawer"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "comind-39097cb5-back",
+        249.5,
+        271
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Which cupboard did he put it in after he first rinsed it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "didnt_happen",
+     "complete": "watched",
+     "in_words": "He put it on the counter beside the stove",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had poured the purée out of it just before that rinse?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the black half-zip top and dark grey joggers",
+     "accept": [
+      "black|half|zip",
+      "dark|grey|gray jogger|sweatpants"
+     ],
+     "reject": [
+      "green|olive|sage|jean"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "comind-39097cb5-front",
+        748,
+        766
+       ],
+       [
+        "comind-39097cb5-back",
+        748,
+        766
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-orange-toy",
+   "footage": "chirla",
+   "only": [
+    "chirla-004-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Someone holds an orange plush toy right up to the lens in an office. Who is the last person seen carrying it?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The person in the light blue denim jacket, with a teal fringe",
+     "accept": [
+      "denim|jean jacket",
+      "teal|turquoise|aqua",
+      "blue jacket",
+      "blue green hair|fringe"
+     ],
+     "reject": [
+      "beige|cap|beard|bearded|ponytail"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "chirla-004-cam4",
+        236.5,
+        247.5
+       ],
+       [
+        "chirla-004-cam1",
+        219,
+        221.5
+       ]
+      ],
+      [
+       [
+        "chirla-004-cam5",
+        261,
+        272
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who was carrying it before them?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The woman in the black T-shirt and light blue jeans",
+     "accept": [
+      "black|dark shirt|tee|top|tshirt jean|woman|ponytail|girl|lady|hair|cap"
+     ],
+     "reject": [
+      "jacket|teal|turquoise|beige|cream|beard|bearded|grey|gray"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-004-cam5",
+        196,
+        200
+       ],
+       [
+        "chirla-004-cam2",
+        207,
+        211
+       ],
+       [
+        "chirla-004-cam3",
+        213.5,
+        235
+       ],
+       [
+        "chirla-004-cam1",
+        215,
+        226.5
+       ],
+       [
+        "chirla-004-cam4",
+        236.5,
+        247.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had given it to that person?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the beige T-shirt and denim shorts",
+     "accept": [
+      "beige|cream|tan|sand|ecru|off shirt|tee|top|tshirt|man|guy|shorts",
+      "denim|jean|blue shorts"
+     ],
+     "reject": [
+      "jacket|teal|beard|bearded|cap|black|grey|gray|green"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "chirla-004-cam5",
+        193.5,
+        197.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where had they got it from?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The top of the tall grey cabinet",
+     "accept": [
+      "cabinet|cupboard|locker|wardrobe"
+     ],
+     "reject": [
+      "shelf|floor|chair|drawer"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "chirla-004-cam2",
+        194.5,
+        201.5
+       ],
+       [
+        "chirla-004-cam3",
+        200,
+        204.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Earlier, someone reached up and moved it a little there. Who?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The bearded man in the grey T-shirt and black cap",
+     "accept": [
+      "grey|gray shirt|tee|top|tshirt",
+      "beard|bearded",
+      "skull"
+     ],
+     "reject": [
+      "beige|jacket|teal|woman|cabinet"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      4
+     ],
+     "views": [
+      [
+       [
+        "chirla-004-cam2",
+        54,
+        60
+       ],
+       [
+        "chirla-004-cam3",
+        55,
+        59
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-parka",
+   "footage": "chirla",
+   "only": [
+    "chirla-026-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "In a room with a mountain bike and a fridge, two people swap a fur-hooded parka for a striped scarf. Who had picked up that parka first?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The person in the grey sweater and cream wide-leg trousers",
+     "accept": [
+      "grey|gray sweater|jumper|pullover|top|sweatshirt cream|white|beige|ivory|wide|trousers|pants",
+      "cream|white|beige|ivory|off|wide trousers|pants|slacks"
+     ],
+     "reject": [
+      "long|jogger|hoodie|beard|bearded|jean|curly|sweatpants|trainer|sneaker"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "chirla-026-cam7",
+        119,
+        129
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam2",
+        33,
+        38
+       ],
+       [
+        "chirla-026-cam3",
+        34,
+        36
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where did they hand it to the other person, before the swap?",
+     "rule": "Answer in a few words, with one answer only and enough to tell it from similar places.",
+     "value": "In the corridor outside the small glass-walled office",
+     "accept": [
+      "corridor|hallway|hall|passage blind|venetian|glass|frosted|office|narrow|long|window|door|doorway",
+      "outside|doorway|door glass|frosted|small office"
+     ],
+     "reject": [
+      "four|bike|bicycle|fridge|whiteboard"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-026-cam5",
+        89,
+        101.5
+       ],
+       [
+        "chirla-026-cam4",
+        93,
+        100
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "After the swap, which small room did they go into just before they took it off?",
+     "rule": "Answer in a few words, with one answer only. Say what is in the room.",
+     "value": "The one with the 3D printer and the birthday balloon",
+     "accept": [
+      "printer",
+      "balloon|birthday",
+      "marker|aruco|qr|checkered|fiducial|squares",
+      "bookshelf|bookcase|shelf|shelves|shelving",
+      "wooden|wood box|crate",
+      "beard|bearded|curly man|guy|person"
+     ],
+     "reject": [
+      "bike|bicycle|fridge|headset|whiteboard"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-026-cam3",
+        138,
+        141
+       ],
+       [
+        "chirla-026-cam1",
+        139,
+        158
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam3",
+        153,
+        163
+       ],
+       [
+        "chirla-026-cam2",
+        156,
+        161
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Did anyone pick it up again after that?",
+     "rule": "Touching or straightening something isn't picking it up.",
+     "value": "no",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-headset-and-door",
+   "footage": "chirla",
+   "only": [
+    "chirla-026-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "yes_no",
+     "q": "Someone puts on a white VR headset. Had they already done so when the closed door to a room with a mountain bike was first opened?",
+     "value": "yes",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "chirla-026-cam4",
+        39,
+        47
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam7",
+        69.5,
+        74
+       ],
+       [
+        "chirla-026-cam6",
+        63.5,
+        70.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who opened that door?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The bearded man in the blue-and-grey striped jumper",
+     "accept": [
+      "striped|stripe|stripy"
+     ],
+     "reject": [
+      "scarf|shawl|star|hoodie"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-026-cam7",
+        69.5,
+        74
+       ],
+       [
+        "chirla-026-cam6",
+        63.5,
+        70.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "q": "Who got right up to that door before then and walked away again, in order?",
+     "rule": "Give a list in order, with one entry for each and nothing else. Describe people by what they're wearing, and leave out anyone who turned back before reaching it.",
+     "value": [
+      "The man in the black Star Wars top",
+      "The curly-haired man in the grey sweater",
+      "The man in the striped jumper"
+     ],
+     "accept": [
+      [
+       "star|black"
+      ],
+      [
+       "curly",
+       "grey|gray|olive|dark sweater|jumper|pullover|sweatshirt|top"
+      ],
+      [
+       "striped|stripe|stripy"
+      ]
+     ],
+     "reject": [
+      "hoodie|perspective"
+     ],
+     "ordered": true,
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "chirla-026-cam6",
+        17.5,
+        30
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam6",
+        38,
+        45
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam6",
+        44.5,
+        48.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "q": "Once the headset was back on its desk, who went behind the wrapped boxes in that room, in order?",
+     "rule": "Give a list in order, with one entry for each and nothing else. Describe people by what they're wearing.",
+     "value": [
+      "The woman in the brown padded jacket",
+      "The man in the black Star Wars top",
+      "The man in the striped jumper"
+     ],
+     "accept": [
+      [
+       "puffer|puffy|quilted|padded",
+       "brown|tan|olive|taupe|beige jacket|coat",
+       "long hair"
+      ],
+      [
+       "star|black"
+      ],
+      [
+       "striped|stripe|stripy"
+      ]
+     ],
+     "reject": [
+      "hoodie"
+     ],
+     "ordered": true,
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-026-cam4",
+        180,
+        190
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam7",
+        221,
+        232
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam7",
+        230,
+        247
+       ]
+      ],
+      [
+       [
+        "chirla-026-cam7",
+        243,
+        252
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-fire-extinguisher",
+   "footage": "chirla",
+   "only": [
+    "chirla-000-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A red fire extinguisher hangs on a corridor wall behind a leaning whiteboard. Who is the last to put it back there?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the plain white T-shirt and black trousers",
+     "accept": [
+      "white shirt|tee|tshirt|top trousers|pants|black|plain|trainer|sneaker|shoe|beard|bearded"
+     ],
+     "reject": [
+      "print|printed|graphic|logo|navy|polo|bald|balding|grey|gray"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "chirla-000-cam5",
+        244,
+        267
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who did he stop beside in another corridor just before that?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The balding, bearded man in the black T-shirt and grey shorts",
+     "accept": [
+      "bald|balding|receding",
+      "black|dark shirt|tee|tshirt|top shorts|beard|bearded|logo|print|sunglasses"
+     ],
+     "reject": [
+      "polo|navy|trousers|cart|trolley|circular|circle|pale"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "chirla-000-cam6",
+        223,
+        237.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Earlier, that second man carried an extinguisher into an office. Who took it from him there?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the pale T-shirt with a big print on the back and dark grey shorts",
+     "accept": [
+      "white|pale|light|grey|gray shirt|tee|tshirt|top print|printed|graphic|logo|design|back|shorts"
+     ],
+     "reject": [
+      "bald|balding|polo|navy|trousers|pants|trolley|cart|cap"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "chirla-000-cam4",
+        132,
+        143
+       ],
+       [
+        "chirla-000-cam5",
+        122,
+        134
+       ]
+      ],
+      [
+       [
+        "chirla-000-cam3",
+        139.5,
+        145
+       ],
+       [
+        "chirla-000-cam4",
+        139.5,
+        141.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who did that person give it to next?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the plain white T-shirt and black trousers",
+     "accept": [
+      "white shirt|tee|tshirt|top trousers|pants|black|plain|trainer|sneaker|shoe|beard|bearded"
+     ],
+     "reject": [
+      "print|printed|graphic|logo|navy|polo|bald|balding|grey|gray",
+      "black shirt|tee|tshirt back|front"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "chirla-000-cam5",
+        168,
+        173.5
+       ],
+       [
+        "chirla-000-cam2",
+        171,
+        177
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roundabout-tanker",
+   "footage": "roundabout",
+   "only": [
+    "roundabout-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "list",
+     "q": "A maroon tanker truck, a white-and-green InnoServ van and a red-cab dump truck all drive into a roundabout with a big grey sculpted head in the middle, within half a minute. In what order?",
+     "rule": "Give a list in order, with one entry for each and nothing else.",
+     "value": [
+      "The tanker",
+      "The van",
+      "The dump truck"
+     ],
+     "accept": [
+      [
+       "tanker|maroon"
+      ],
+      [
+       "van|innoserv"
+      ],
+      [
+       "dump|tipper|red"
+      ]
+     ],
+     "ordered": true,
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        54,
+        73
+       ]
+      ],
+      [
+       [
+        "roundabout-cam3",
+        57,
+        75
+       ]
+      ],
+      [
+       [
+        "roundabout-cam3",
+        75,
+        86
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where does the last of them overtake the first?",
+     "rule": "Answer in a few words, with one answer only. Say what stands there.",
+     "value": "Going into the roundabout with the coloured starburst sculpture",
+     "accept": [
+      "starburst|star|burst|sunburst|firework|spiky|spikes",
+      "coloured|colored|colourful|colorful|multicoloured|multicolored sculpture|roundabout|statue",
+      "dealer|dealership"
+     ],
+     "reject": [
+      "head|helmet|racing|race|marmon"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam2",
+        133,
+        149
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Had it already passed the middle one by then?",
+     "value": "yes",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        57,
+        86
+       ]
+      ],
+      [
+       [
+        "roundabout-cam2",
+        133,
+        152
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long after it did the one it overtook drive into the roundabout with the yellow racing car?",
+     "rule": "Answer in seconds, from the front of one crossing the give-way line to the front of the other crossing it.",
+     "value": 20,
+     "within": 3,
+     "unit": "seconds",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam1",
+        177,
+        188
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        191,
+        208
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roundabout-red-sports-car",
+   "footage": "roundabout",
+   "only": [
+    "roundabout-"
+   ],
+   "origin": "hard-gemini",
+   "checked": "Gemini wrote it. Claude answered it from still frames without seeing Gemini's answers, and looked at the footage again where the two differed.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A red two-door sports car follows a white car with a red stripe past a tall blue-and-white sculpture. Which is the last roundabout it drives round?",
+     "rule": "Answer in a few words, with one answer only. Say what stands in the middle.",
+     "value": "The one with the yellow racing car on it",
+     "accept": [
+      "yellow car|racing|race|racer|racecar|vehicle",
+      "marmon",
+      "racing|race|vintage car",
+      "racecar"
+     ],
+     "reject": [
+      "starburst|head|helmet|studebaker"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "roundabout-cam4",
+        162,
+        170.5
+       ]
+      ],
+      [
+       [
+        "roundabout-cam3",
+        218,
+        225
+       ]
+      ],
+      [
+       [
+        "roundabout-cam2",
+        279,
+        288
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        322.5,
+        334
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long was that after it drove into the first one?",
+     "rule": "Answer in seconds, from the front of the car crossing the first give-way line to its front crossing the last one's.",
+     "value": 165,
+     "within": 6,
+     "unit": "seconds",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam4",
+        162,
+        170.5
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        322.5,
+        332
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "A white five-axle truck had been ahead of it earlier. Did that get to the last roundabout first?",
+     "value": "no",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        205,
+        225
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        322.5,
+        344.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How far apart did the two of them drive into it?",
+     "rule": "Answer in seconds, from the front of one crossing the give-way line to the front of the other crossing it.",
+     "value": 10,
+     "within": 2,
+     "unit": "seconds",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam1",
+        322.5,
+        332
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        334,
+        344.5
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long after leaving the roundabout with the big grey head did the car overtake the truck?",
+     "rule": "Answer in seconds.",
+     "value": "cant_tell",
+     "unit": "seconds",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ]
+    }
+   ]
   }
  ]
 }

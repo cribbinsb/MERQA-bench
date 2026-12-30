@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 import pytest
 
 from merqa.baselines import run
+from merqa.build.hard import SAID
 from merqa.check import check_dataset, check_dates
 from merqa.data import Dataset
 from merqa.hide import one_each
@@ -34,6 +35,25 @@ RIGHT = {
     "ego-grape-juice-4": ["green onions (scallions) and peeled garlic"],
     "ego-ride-home-2": ["Jiukeshu subway station, on the stairs and platform"],
     "ego-presents-3": ["A small choker (with handmade stud earrings)"],
+    "campus-silver-hatchback-1": ["On the paved crossing outside the building with the covered porch, beside the bollards and the row of bike racks"],
+    "campus-motorcycles-1": ["Another motorcyclist, in dark clothing on a black-and-chrome cruiser."],
+    "campus-motorcycles-2": ["The left end", "left"],
+    "home-kitchen-counter-1": ["At the hob, the flat cooktop at the window end of the kitchen island."],
+    "home-black-phone-3": ["On a chair at the dining table, on the kitchen-island side."],
+    "kitchen-salad-1": ["The far-left upper cabinet, above the dish rack"],
+    "kitchen-salad-3": ["To the large grey kitchen island behind them"],
+    "kitchen-blender-cup-2": ["The low cabinet under the counter to the left of the oven (as seen from behind the men)."],
+    "kitchen-blender-cup-4": ["The man in a black half-zip top and dark grey joggers."],
+    "office-orange-toy-1": ["The person in the blue denim jacket over a pale printed T-shirt and black trousers, with short dark hair and a teal fringe"],
+    "office-orange-toy-5": ["The man in the grey T-shirt with a dark red and orange print, blue jeans and black cap, with a beard"],
+    "office-parka-1": ["The person with short brown hair in a grey sweater, cream wide-leg trousers and black boots."],
+    "office-headset-and-door-2": ["The man with a beard in the blue-and-grey striped jumper and dark jeans."],
+    "office-fire-extinguisher-2": ["The balding, bearded man in the black T-shirt with a white print and grey shorts, sunglasses on his head."],
+    "roundabout-tanker-1": [["The maroon tanker", "the InnoServ van", "the dump truck"]],
+    "roundabout-tanker-2": ["At the next roundabout, the one with the coloured starburst sculpture"],
+    "roundabout-tanker-4": [20, 22.5],
+    "roundabout-red-sports-car-1": ["The one with the yellow open-wheel racing car on it"],
+    "roundabout-red-sports-car-5": ["cant_tell"],
 }
 WRONG = {
     "meva-suitcase-driver-1": ["The bus station", "the school car park", "The roundabout or the car park", "didnt_happen", "cant_tell"],
@@ -48,6 +68,19 @@ WRONG = {
     "ego-puppy-3": ["Katrina", "Shure or Katrina", "Shure and Katrina"],
     "ego-presents-3": ["Earrings", "a bracelet"],
     "ego-presents-5": ["Katrina"],
+    "campus-motorcycles-1": ["A cyclist", "a white van"],
+    "campus-motorcycles-2": ["The right end"],
+    "home-kitchen-counter-4": ["Straight from the bottle", "didnt_happen"],
+    "kitchen-salad-4": ["A saucepan", "a salad bowl"],
+    "kitchen-blender-cup-1": ["The man in the black half-zip top"],
+    "kitchen-blender-cup-3": ["The upper cupboard", "cant_tell"],
+    "office-orange-toy-3": ["The person in the denim jacket", "The bearded man in the grey T-shirt"],
+    "office-headset-and-door-4": [["The man in the black Star Wars top", "The woman in the brown padded jacket", "The man in the striped jumper"]],
+    "office-fire-extinguisher-1": ["The balding man in the black T-shirt and grey shorts"],
+    "roundabout-tanker-1": [["The van", "The tanker", "The dump truck"]],
+    "roundabout-tanker-4": [14],
+    "roundabout-red-sports-car-1": ["The starburst one"],
+    "roundabout-red-sports-car-5": [20],
 }
 
 
@@ -125,14 +158,14 @@ def test_the_traps_look_like_the_rest(hard):
 def test_dates_alone_cant_separate_the_mix():
     """Unrelated footage is on the days asked about too, isn't from after the question, and no camera is in two places at once."""
     ds = Dataset.load("data/candidates", "data/sources")
-    days = {s["id"]: s["days"] for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"]}
+    days = {s["id"]: s.get("days") for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"]}
     at = lambda t: datetime.fromisoformat(t).timestamp()
     mixes = {e["collection"]: q for q in ds.questions.values() for e in q["scope"] if e.get("collection", "").startswith("hard-mix-")}
-    assert len(mixes) == 15 and mixes.keys() == ds.dates.keys()
+    assert len(mixes) == 23 and mixes.keys() == ds.dates.keys()
     for name, q in mixes.items():
         assert not check_dates(ds, name)
         told, made = ds.told(name), ds.dates[name]["starts"]
-        asked = days[ds.answers[q["id"]]["provenance"]["source_label"].split(",")[0]]
+        asked = days[ds.answers[q["id"]]["provenance"]["source_label"].split(",")[0]] or SAID[ds.answers[q["id"]]["group"]][0]
         zone, hours, busy = ZoneInfo(ds.dates[name]["timezone"] or "UTC"), [0, 0], defaultdict(list)
         assert len({(v["timezone"], v["clock"], len(v["start_utc"])) for v in told.values()}) == 1  # all written alike
         for c in made:
@@ -142,3 +175,14 @@ def test_dates_alone_cant_separate_the_mix():
             busy[clip["dataset"], clip["group"] if clip["dataset"] in ("bddx", "l2d") else "", clip["camera"] or c].append((start, start + long))
         assert hours[1] > 0.65 * sum(hours)
         assert not [a for v in busy.values() for a, b in zip(sorted(v), sorted(v)[1:]) if b[0] < a[1] - 6]  # EgoLife's published times overlap by 5 seconds in one place
+
+
+def test_no_other_footage_of_the_same_place_is_in_the_mix():
+    """Where only some of a source's recordings were searched for the answer, the rest could hold another, so they're left out."""
+    ds = Dataset.load("data/candidates", "data/sources")
+    only = {f"hard-seq-{s['id']}-1": s for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"] if "only" in s}
+    mixes = [(q, only[q["nest"]]) for q in ds.questions.values() if q.get("nest") in only]
+    assert len(mixes) == 12
+    for q, s in mixes:
+        same = {c for c, _, _ in ds.scope(q) if ds.clips[c]["dataset"] == s["footage"]}
+        assert same == {c for c, _, _ in ds.scope(ds.questions[q["nest"]])} and all(c.startswith(tuple(s["only"])) for c in same)

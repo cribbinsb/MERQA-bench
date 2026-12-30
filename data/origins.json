@@ -450,5 +450,12 @@
   "answers": "Written from still frames by an AI model. A second one then answered every part from the footage without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected or replaced. The reviews say which parts have changed since.",
   "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 18 other datasets as well.",
   "terms": "CC BY-NC 4.0"
+ },
+ "hard-gemini": {
+  "name": "The hard set: conversations of our own, about CHIRLA, CoMind, MultiSensor-Home, RoundaboutHD and Toulouse Campus",
+  "wrote": "Gemini Neon (High), an AI model, wrote it for this benchmark from the footage. Claude, another AI model, then reworded nearly all of it and rewrote a few parts",
+  "answers": "Written from the footage by Gemini. Claude then answered every part from still frames, without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected, replaced or dropped. The reviews say which parts have changed since.",
+  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 19 other datasets as well.",
+  "terms": "CC BY-NC 4.0"
  }
 }

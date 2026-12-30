@@ -94,8 +94,10 @@ def windows(day, zone, hours):
     return [(at(a), at(b)) for a, b in hours]
 
 
-def dates(clips, days, now, zone=None):
-    """When every run starts in one mix: {run: start_utc}. days are the ones asked about, and now is the moment it's asked."""
+def dates(clips, days, now, zone=None, mark=MARK, late=LATE):
+    """When every run starts in one mix: {run: start_utc}. days are the ones asked about, and now is the moment it's asked.
+
+    With a time zone, runs start on marks, like the footage that has real dates: every so many seconds, or a little late."""
     known, tz, out = {c["id"]: c for c in clips}, ZoneInfo(zone) if zone else timezone.utc, {}
     days = [datetime.fromisoformat(d) for d in days]
     for f, order in runs(clips).items():
@@ -123,8 +125,8 @@ def dates(clips, days, now, zone=None):
                 end = room[-1][1]
             t = end - long[r]
             if zone and c["dataset"] not in CLOSE:
-                mark = t // MARK * MARK
-                t = min(t, mark + rng.choice(LATE)) if mark >= room[-1][0] else t
+                on = t // mark * mark
+                t = min(t, on + rng.choice(late)) if on >= room[-1][0] else t
                 t = float(int(t)) if t >= room[-1][0] + 1 else t
             elif not zone:
                 t = float(int(t)) if rng.random() < 0.6 else int(t * 20) / 20  # EgoLife's times go by frames, 20 a second, and most are whole seconds

@@ -2,7 +2,7 @@
 export const AXES = {
   verification: { name: 'Verification', about: 'Whether anything has checked it since it was written. Being built from labels, or checked by its writer, doesn’t count', values: {
     passed: ['Verified by a person', 'A person checked the present version and found it right'], passed_model: ['Verified by AI', 'An AI model checked the present version and found it right. No person has'], evidence_model: ['Evidence confirmed by AI', 'An AI model confirmed that moments it claims are real, or was told the answer and found that the footage supports it. It isn’t a full check: moments could have been missed, so a count is “at least”'], flagged: ['Issue logged', 'Somebody, or an automatic check, noted a possible problem. It has to be settled before the question can pass'], doubted: ['In doubt', 'A reviewer found a problem, or couldn’t confirm it'],
-    outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not verified', 'Nothing has checked it since it was written'] } },
+    outdated: ['Out of date', 'Only an earlier version or draft was reviewed'], unreviewed: ['Not verified', 'It hasn’t had enough checks to count as verified'] } },
   checked: { name: 'Checked by', about: 'What has checked the present version, whatever it found', many: true, values: { person: ['A person', ''], model: ['AI', 'An AI model'], nothing: ['Nothing yet', ''] } },
   understanding: { name: 'Understanding', about: 'What has to be understood to answer', values: {
     still_image: ['Still image', 'One good frame is enough'], action: ['Action', 'Needs moving pictures: actions, direction, picking up or putting down'], reading: ['Reading', 'Something has to be read, such as a sign or a plate'],

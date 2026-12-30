@@ -4,7 +4,7 @@
 data/
   sources/<source>/clips.json          the footage
   sources/<source>/collections.json    named groups of clips, shared by many questions
-  sources/hard/dates.json              made-up dates for unrelated footage in the hard set's mixes (see footage.md)
+  sources/hard/dates.json              made-up dates for the hard set's mixes (see footage.md)
   sources/<source>/cameras.json        where the cameras are, for sources that have it
   sources/<source>/pack.json           how short pieces are joined, for sources that need it
   candidates/<source>/questions.json   questions
