@@ -1,0 +1,139 @@
+{
+ "verifier": "gemini-helium-medium-3764283c",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 6,
+   "beep_times": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "agree": 5,
+  "differ": 0
+ },
+ "checks": [
+  {
+   "packet": "q905",
+   "question": "chirla-own-000-16",
+   "result": "agree",
+   "reply": {
+    "id": "q905",
+    "answer": "HOME TURF 97 VICTORY",
+    "moments": [
+     [
+      "chirla-000-cam5-03",
+      6.0,
+      8.5
+     ],
+     [
+      "chirla-000-cam5-02",
+      68.5,
+      70.5
+     ]
+    ],
+    "sure": true,
+    "saw": "At 6.0-8.5 s in chirla-000-cam5-03, the person in the pale T-shirt with a large back print hands a red fire extinguisher in the office doorway to the man in the dark T-shirt. At 68.5-70.5 s in chirla-000-cam5-02 (and 42.0-44.5 s in chirla-000-cam5-03), the front of his dark T-shirt clearly shows the large text 'HOME TURF', the number '97' (over a faint 'NY' graphic), and 'VICTORY', leaving out the very small text.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q906",
+   "question": "chirla-own-000-03",
+   "result": "agree",
+   "reply": {
+    "id": "q906",
+    "answer": null,
+    "moments": [
+     [
+      "chirla-000-cam5-02",
+      55.0,
+      57.5
+     ],
+     [
+      "chirla-000-cam5-03",
+      6.0,
+      8.5
+     ]
+    ],
+    "sure": true,
+    "saw": "There are two direct handoffs of a red fire extinguisher in the corridor or office doorway: in chirla-000-cam5-02 at 55.0-57.5 s, the person in the pale T-shirt with a large back print hands one to the man in the plain white T-shirt and black pants; in chirla-000-cam5-03 at 6.0-8.5 s, the same person in the pale T-shirt hands one in the office doorway to the man in the dark T-shirt.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q907",
+   "question": "chirla-seq-own-020-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q907",
+    "answer": "B",
+    "moments": [
+     [
+      "chirla-020-cam4-04",
+      104.5,
+      116.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-020-cam4-04, while the person with short brown hair, glasses, and a plain white T-shirt wears the black AR/VR headset at the foreground left desk and gestures in the air, the person with short dark hair in a plain black T-shirt and blue denim shorts stands right beside the desk, smiling/laughing and gesturing.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q908",
+   "question": "chirla-own-025-04",
+   "result": "agree",
+   "reply": {
+    "id": "q908",
+    "answer": "ARIZONA BASEBALL",
+    "moments": [
+     [
+      "chirla-025-cam7-01",
+      39.0,
+      43.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A man wearing a navy sweatshirt with a bright orange neck gaiter/high collar walks into the room and stands facing the camera. The front of the sweatshirt clearly reads \"ARIZONA\" above a crossed-bats emblem with the numbers \"19\" and \"81\" and \"BASEBALL\" below. Leaving out the numbers per the rule gives \"ARIZONA BASEBALL\".",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q909",
+   "question": "chirla-own-026-03",
+   "result": "agree",
+   "reply": {
+    "id": "q909",
+    "answer": "A",
+    "moments": [
+     [
+      "chirla-026-cam4-01",
+      43.0,
+      47.0
+     ],
+     [
+      "chirla-026-cam4-01",
+      96.5,
+      100.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In chirla-026-cam4-01 (set clock starts at 0 s), the person in the black long-sleeve top puts on the white VR headset at 43-47 s. At 93.5 s the person with short brown bobbed hair hands the fur-hooded parka out the doorway, and from 96.5 to 100.5 s the long-haired person in black trousers puts it on right outside the doorway of the VR desk room. All other events occur much later in the 02 pieces (starting at 115 s on the set clock): the olive quilted jacket (B) is worn in cam4-02 around 58 s (173 s set clock; she is still in a grey sweater in cam3-02 at 41.8 s / 156.8 s), the VR headset is placed back on the desk (C) in cam4-02 at 71-74 s (186-189 s), and the striped shawl is worn over the hoodie wearer's head (D) in cam2-02/cam3-02 around 101-137 s (216-252 s).",
+    "problem": ""
+   }
+  }
+ ],
+ "date": "2026-12-30"
+}

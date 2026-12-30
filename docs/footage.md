@@ -32,6 +32,7 @@ The repository holds no video. Smaller copies of some sources are on [Hugging Fa
 | [CHAD](https://github.com/TeCSAR-UNCC/CHAD) | 0.4 | Apache 2.0 on the repository. Not stated separately for the video | By hand |
 | [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
 | [Astoria webcam](https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc), a street in New York on three days | 1.7 | CC BY-NC-SA 4.0 | By hand. Each day is one file of 24 hours. `merqa/build/astoria.py` says how to cut out the parts we use |
+| [CoMind](https://comind.ethz.ch/), pairs of people cooking, seen by two fixed cameras | 25 | CC BY 4.0. The people filmed agreed to non-profit public research | Yes |
 | [BDD-X](https://github.com/JinkyuKimUCB/BDD-X-dataset), over [BDD100K](http://bdd-data.berkeley.edu/) videos | 0.8 | UC Berkeley's: free to use, change and share for education, research and not-for-profit purposes, if its notices go with every copy | By hand |
 | [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/) | 0.1 | **Unclear:** none stated; free to download, please cite. We use two-minute pieces from four of its cameras | By hand |
 | [AGH parking](https://qoe.agh.edu.pl/parking-database) | 0.1 | Free to the research community, please cite. Re-hosting not mentioned | By hand |
