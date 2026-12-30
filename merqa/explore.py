@@ -175,15 +175,19 @@ def build(questions, sources, out, media=None, originals=None, url=None):
                 f.unlink()
     shutil.copytree(WEB, out, dirs_exist_ok=True)
 
+    stamp = hashlib.sha256()
+
     def save(name, value):
-        (out / "data" / name).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")))
+        text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+        stamp.update(text.encode())
+        (out / "data" / name).write_text(text)
     for s, d in details.items():
         save(f"{s}.json", d)
     save("clips.json", clips)
     save("origins.json", past.origins)
     save("verifiers.json", past.verifiers)
     save("collections.json", {c: ds.collections[c] for c in sorted(cols)})
-    save("index.json", {"labels": labels, "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
+    save("index.json", {"labels": labels, "stamp": stamp.hexdigest()[:12], "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/"}, "questions": rows})
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)
     print(f"{len(rows)} questions, {len(used)} clips, {ready} of them ready to play, written to {out}")
     return {(k, f) for x in files.values() for k, f in [(x["kind"], x["file"]), tuple((x["sound"] or ":").split(":", 1))] if k in ("s", "o")}, stills, clips, shots

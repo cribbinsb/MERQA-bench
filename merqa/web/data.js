@@ -34,7 +34,8 @@ export const SENSE = { still_image: 'eyes', action: 'eyes', reading: 'eyes', spe
 export const SENSES = { eyes: 'Seen', ears: 'Heard', both: 'Seen and heard' };
 
 export const db = { questions: [], byId: new Map(), sequences: new Map(), index: null };
-const get = async path => { const r = await fetch(path); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
+// A browser may keep an old copy of one file and get another fresh, which wouldn't fit together. So the list is always asked for again, and the rest by the build they belong to.
+const get = async path => { const r = await (db.index ? fetch(`${path}?v=${db.index.stamp}`) : fetch(path, { cache: 'no-cache' })); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
 const once = {};
 const load = path => once[path] ??= get(path).catch(e => { delete once[path]; throw e; });
 
