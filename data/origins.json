@@ -302,6 +302,36 @@
   "changed": "The dataset has no such question.",
   "terms": "CC BY-NC 4.0"
  },
+ "comind": {
+  "name": "CoMind",
+  "url": "https://comind.ethz.ch/",
+  "wrote": "Nobody: we use only its recordings",
+  "answers": "None of its labels are used",
+  "changed": "The dataset has no such question.",
+  "terms": "CC BY 4.0"
+ },
+ "comind-own": {
+  "name": "MERQA's own questions about CoMind",
+  "wrote": "An AI model wrote it, after watching both fixed cameras and writing down everything that happens. Claude (an AI model) then chose the best and edited them",
+  "answers": "An AI model's record of the footage, which it checked against the video again when writing the question. A separate session then answered from the video without seeing the answer. Where the two disagreed, the question was corrected or dropped.",
+  "changed": "The dataset has no such question.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "astoria": {
+  "name": "Astoria webcam, on the Internet Archive",
+  "url": "https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc",
+  "wrote": "Nobody: it's only a recording",
+  "answers": "It has no labels",
+  "changed": "The recording comes with no questions.",
+  "terms": "CC BY-NC-SA 4.0"
+ },
+ "astoria-own": {
+  "name": "MERQA's own questions about the Astoria webcam",
+  "wrote": "An AI model wrote it, after watching the whole stretch and writing down everything that happens. Claude (an AI model) then chose the best and edited them",
+  "answers": "An AI model's record of the footage, which it checked against the video again when writing the question. A separate session then answered from the video without seeing the answer. Where the two disagreed, the question was corrected or dropped.",
+  "changed": "The recording comes with no questions.",
+  "terms": "CC BY-NC 4.0"
+ },
  "chad-asked": {
   "name": "Another earlier test set of our own, about CHAD",
   "wrote": "Claude (an AI model) reworked it from the earlier question",

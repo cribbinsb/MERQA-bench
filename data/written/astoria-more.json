@@ -1,0 +1,3542 @@
+{
+ "sets": {},
+ "questions": [
+  {
+   "id": "own-july-01",
+   "type": "read_text",
+   "q": "What price is printed in large green lettering on the side and rear door of the white rental cargo van?",
+   "rule": "Include the dollar sign and decimal point.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      688.5,
+      694.5
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      8055.0,
+      8075.0
+     ]
+    ]
+   ],
+   "value": "$19.95",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-02",
+   "type": "read_text",
+   "q": "A large box truck with an orange cab and strawberry graphics on its white side drives past. What brand name is written on the side of its trailer?",
+   "rule": "Lowercase or standard capitalisation are both fine.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1245.0,
+      1254.0
+     ]
+    ]
+   ],
+   "value": "freshdirect",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-03",
+   "type": "find_first",
+   "q": "When does the white U-Haul cargo van first drive into view from the bottom-right?",
+   "rule": "Give the moment it comes into view.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      688.5,
+      698.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-04",
+   "type": "choice",
+   "q": "Roughly how long passes between the white U-Haul cargo van first arriving on the street and the end of the recording?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      688.5,
+      694.5
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      8050.0,
+      8100.0
+     ]
+    ]
+   ],
+   "options": [
+    "About two hours (roughly 123 minutes)",
+    "About 45 minutes",
+    "About 90 minutes",
+    "About three hours (roughly 180 minutes)"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-05",
+   "type": "find_first",
+   "q": "Find the first time the rear cargo doors of the white U-Haul van are opened after it parks on the near side of the street.",
+   "rule": "Only the first time counts.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1589.0,
+      1596.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july",
+     1548.0,
+     8100.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-06",
+   "type": "choice",
+   "q": "When the white U-Haul cargo van finishes reversing into the near lane, what is the person who steps out of the driver's door wearing?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1575.0,
+      1579.0
+     ]
+    ]
+   ],
+   "options": [
+    "A black sleeveless tank top, dark shorts, and white trainers",
+    "A light-coloured short-sleeved T-shirt, light trousers, and a dark backpack",
+    "A dark maroon top with bare shoulders and dark bottoms",
+    "A bright blue high-visibility vest over a dark shirt"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-07",
+   "type": "choice",
+   "q": "The first time the movers close both rear doors of the white U-Haul van, which door is shut first?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1705.5,
+      1711.0
+     ]
+    ]
+   ],
+   "options": [
+    "The left rear door is shut first, then the right rear door",
+    "The right rear door is shut first, then the left rear door",
+    "Both doors are swung shut at the exact same moment",
+    "Only the right rear door is shut; the left door is already closed"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-08",
+   "type": "find_one",
+   "q": "Find the dark blue-grey Amazon Prime delivery van arriving and parking on the near side of the street ahead of the white U-Haul van.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1794.0,
+      1801.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-09",
+   "type": "choice",
+   "q": "The delivery driver in the bright blue vest returns from behind the utility pole to the parked Amazon Prime van. Where do they go next?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1962.0,
+      1966.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      1993.0,
+      1998.0
+     ]
+    ]
+   ],
+   "options": [
+    "They cross the street diagonally in front of the white U-Haul van toward the far pavement",
+    "They climb straight into the driver's seat and drive away through the intersection",
+    "They walk back down past the rear of the white U-Haul van toward the bottom edge",
+    "They stand beside the rear doors of the white U-Haul van helping the movers"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-10",
+   "type": "find_one",
+   "q": "Find the red-and-white FDNY ambulance driving through the street toward the intersection.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      3348.0,
+      3356.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-11",
+   "type": "yes_no",
+   "q": "Between 61 and 64 minutes into the recording, do the movers unload anything through the open front passenger-side door of the white U-Haul van?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      3723.0,
+      3755.0
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july",
+     3660.0,
+     3840.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-13",
+   "type": "find_one",
+   "q": "Find the brown UPS delivery truck driving straight through the street toward the intersection.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      4185.5,
+      4190.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-14",
+   "type": "count",
+   "q": "How many times does a white-and-blue NYPD police SUV drive through the main street from bottom-right to top-left across the entire recording?",
+   "rule": "Include only vehicles travelling along the main street past the rowhouses, not the distant cross-street.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      4617.5,
+      4622.5
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      6596.5,
+      6601.5
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-15",
+   "type": "find_one",
+   "q": "Find the bright yellow utility or service van driving past the white U-Haul van.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      5338.0,
+      5342.0
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-16",
+   "type": "find_one",
+   "q": "Find the moment when a large white rectangular panel or flat box is carried out of the back of the white U-Haul van.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      5578.0,
+      5582.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-17",
+   "type": "find_one",
+   "q": "Find the moment when a large flat dark object is carried out of the rear of the white U-Haul van, just before the right rear door is closed.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      6181.0,
+      6185.5
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-18",
+   "type": "choice",
+   "q": "In what order do these four distinctive vehicles drive past the rowhouses on the main street?",
+   "rule": "Consider only the first pass of the NYPD SUV.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      1245.0,
+      1254.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      3348.0,
+      3356.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      4185.5,
+      4190.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      4617.5,
+      4622.5
+     ]
+    ]
+   ],
+   "options": [
+    "Orange-cab FreshDirect truck, FDNY ambulance, brown UPS truck, NYPD police SUV",
+    "FDNY ambulance, orange-cab FreshDirect truck, brown UPS truck, NYPD police SUV",
+    "Orange-cab FreshDirect truck, brown UPS truck, FDNY ambulance, NYPD police SUV",
+    "Orange-cab FreshDirect truck, FDNY ambulance, NYPD police SUV, brown UPS truck"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-19",
+   "type": "choice",
+   "q": "Roughly how long after the brown UPS delivery truck drives through does the white USPS mail truck arrive on the street?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      4185.5,
+      4190.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      4711.0,
+      4719.0
+     ]
+    ]
+   ],
+   "options": [
+    "About 9 minutes",
+    "About 2 minutes",
+    "About 20 minutes",
+    "About 35 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-20",
+   "type": "yes_no",
+   "q": "Between 120 and 121 minutes into the recording, do the two movers carry a large white-and-grey box out of the back of the white U-Haul van together?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      7232.0,
+      7244.0
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july",
+     7200.0,
+     7260.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-22",
+   "type": "choice",
+   "q": "When the recording ends at 135 minutes, what state are the rear cargo doors of the white U-Haul van in?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      8058.0,
+      8094.0
+     ]
+    ]
+   ],
+   "options": [
+    "The right rear door is open and the left rear door is closed",
+    "Both rear doors are fully closed and latched",
+    "Both rear doors are wide open",
+    "The left rear door is open and the right rear door is closed"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july",
+     8050.0,
+     8100.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-23",
+   "type": "find_last",
+   "q": "Between 132 minutes and 134 minutes 10 seconds into the recording, two brown cardboard boxes are pulled out of the back of the white U-Haul van one after the other. Find the last one being carried out.",
+   "rule": "Only the last time counts.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      7989.0,
+      7995.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      8021.0,
+      8027.0
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july",
+     7920.0,
+     8050.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-24",
+   "type": "choice",
+   "q": "Which large flat item is carried out of the back of the white U-Haul van first?",
+   "rule": "Compare the two flat items unloaded between 92 and 104 minutes into the recording.",
+   "views": [
+    [
+     [
+      "astoria-july",
+      5578.0,
+      5582.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      6181.0,
+      6184.0
+     ]
+    ]
+   ],
+   "options": [
+    "The large white rectangular panel or flat box",
+    "The large flat dark object",
+    "Both are carried out at the exact same moment",
+    "Neither is carried out during that stretch"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july",
+     5520.0,
+     6215.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-25",
+   "type": "yes_no",
+   "q": "Between 77 and 78 minutes into the recording, does a mover carry a large blue-grey blanket or cloth bundle away from the white U-Haul van toward the bottom edge?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      4638.0,
+      4645.0
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july",
+     4620.0,
+     4680.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-26",
+   "type": "choice",
+   "q": "What is inside the closed brown cardboard boxes that the movers pull out of the white U-Haul van near the end of the recording?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      7989.0,
+      7995.0
+     ]
+    ],
+    [
+     [
+      "astoria-july",
+      8021.0,
+      8027.0
+     ]
+    ]
+   ],
+   "options": [
+    "Books and framed pictures",
+    "Kitchen dishes and cookware",
+    "Folded clothes and bedding",
+    "Small electronics and cables"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-july-27",
+   "type": "yes_no",
+   "q": "In the final minute of the recording, are both primary movers—the one in the light T-shirt and the one in the black sleeveless tank top—still working at the open right rear door of the white U-Haul van?",
+   "views": [
+    [
+     [
+      "astoria-july",
+      8058.0,
+      8094.0
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-july",
+     8040.0,
+     8100.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-01",
+   "type": "choice",
+   "q": "After the technician in the bright yellow-green jacket puts the two orange cones into the back of the white Spectrum van and climbs into the driver's seat, roughly how long does the van stay parked before pulling away?",
+   "rule": "Measure from when the technician gets into the driver's seat to when the van begins pulling out from the kerb.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      1359,
+      1366
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2280,
+      2287
+     ]
+    ]
+   ],
+   "options": [
+    "About 15 minutes",
+    "About 2 minutes",
+    "About 6 minutes",
+    "About 30 minutes",
+    "About 45 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-02",
+   "type": "choice",
+   "q": "On the second trip from the white Spectrum van to the dark brown brick house on the right, what does the technician in the bright yellow-green jacket carry up the steps?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      599,
+      629
+     ]
+    ]
+   ],
+   "options": [
+    "A white box or piece of equipment",
+    "Two orange traffic cones",
+    "A ladder from the roof rack",
+    "A blue-and-white bag and a dark case",
+    "A tall brown cardboard box"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-03",
+   "type": "choice",
+   "q": "When the technician in the bright yellow-green jacket first crosses the road to the white Spectrum van, what are they carrying?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      359,
+      403
+     ]
+    ]
+   ],
+   "options": [
+    "A blue-and-white bag and a dark case",
+    "A small white box",
+    "Nothing, they walk over empty-handed",
+    "A pair of orange traffic cones",
+    "A rolled-up bundle of cable"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-04",
+   "type": "yes_no",
+   "q": "Between 0 and 40 minutes into the recording, does the technician ever take a ladder off the roof of the white Spectrum van?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14",
+     0,
+     2400
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-05",
+   "type": "choice",
+   "q": "After the technician carries the white box into the dark brown brick house on the right, roughly how long is it before they come back out of that doorway?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      625,
+      629
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      1276,
+      1280
+     ]
+    ]
+   ],
+   "options": [
+    "About 11 minutes",
+    "About 2 minutes",
+    "About 5 minutes",
+    "About 20 minutes",
+    "About 35 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-06",
+   "type": "choice",
+   "q": "When the technician returns from the dark brown brick house and opens the rear doors of the white Spectrum van, what is inside the dark bag or case they place in the back before picking up the orange cones?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      1315,
+      1324
+     ]
+    ]
+   ],
+   "options": [
+    "Hand tools",
+    "A cable modem or router",
+    "Spare electrical wiring",
+    "Measuring equipment",
+    "Paperwork and a clipboard"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-07",
+   "type": "choice",
+   "q": "After the white Spectrum van leaves its spot on the near kerb, what vehicle stops in that same space next?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2280,
+      2287
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2434,
+      2443
+     ]
+    ]
+   ],
+   "options": [
+    "A large plain white box truck",
+    "A black sedan with a yellow strip on the boot",
+    "A white USPS mail truck",
+    "A white FedEx Express truck",
+    "A black SUV with roof rails"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-08",
+   "type": "count",
+   "q": "How many different workers operate from the back of the large plain white box truck while it is stopped in front of the camera?",
+   "rule": "Count each distinct person seen working at or stepping out of the open rear cargo bay.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2484,
+      2489
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2489,
+      2499
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2875,
+      2888
+     ]
+    ]
+   ],
+   "value": 3,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14",
+     2430,
+     2900
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-09",
+   "type": "choice",
+   "q": "After two workers carry the large brown cardboard box off to the right, what does the third worker who stayed inside the white box truck do?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2875,
+      2889
+     ]
+    ]
+   ],
+   "options": [
+    "Steps down, pulls the rear roll-up door shut, and walks left along the near side of the truck",
+    "Carries a second brown box off to the right after them",
+    "Leaves the rear door open and climbs into the driver's cab",
+    "Crosses the road to the tan rowhouses opposite",
+    "Stacks two empty pallets beside the rear bumper"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-10",
+   "type": "yes_no",
+   "q": "While the large plain white box truck is stopped on the street, do the workers unload the second large brown cardboard box that can be seen inside the rear of the truck?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-11",
+   "type": "yes_no",
+   "q": "When the two workers return diagonally across the street to the back of the white box truck after it has pulled forward near the crossing, is the one in the black jacket and dark hood walking ahead of the one in the light grey or white knit beanie?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      3485.5,
+      3495
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-12",
+   "type": "choice",
+   "q": "Roughly how long does the large plain white box truck remain on this stretch of street, from when it first pulls up until it drives away through the left crossing?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2434,
+      2443
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      3540,
+      3556
+     ]
+    ]
+   ],
+   "options": [
+    "About 18 to 19 minutes",
+    "About 5 minutes",
+    "About 9 minutes",
+    "About 30 minutes",
+    "About 40 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-13",
+   "type": "find_one",
+   "q": "Find when the person in the dark coat and tan trousers puts a white shopping bag into the rear left door of the black sedan parked in front of the tan rowhouses.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2030,
+      2040
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-14",
+   "type": "choice",
+   "q": "After the black sedan pulls out from in front of the tan rowhouses and drives away left, roughly how long does that far-kerb parking space stay empty before another vehicle parks in it?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2152,
+      2160
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      4281,
+      4309
+     ]
+    ]
+   ],
+   "options": [
+    "About 35 minutes",
+    "About 4 minutes",
+    "About 12 minutes",
+    "About 55 minutes",
+    "It stays empty until the end of the recording"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-15",
+   "type": "find_one",
+   "q": "Find when the driver gets out of the black SUV that parallel parked between the dark blue hatchback and the black SUV in front of the dark brown brick house and walks away to the right.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4352,
+      4361
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-16",
+   "type": "choice",
+   "q": "A black sedan with a yellow strip along the rear edge of the boot parks briefly behind the white Spectrum van on the near kerb. Roughly how long does it stay parked there?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      1791,
+      1795
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      1916,
+      1923
+     ]
+    ]
+   ],
+   "options": [
+    "About 2 minutes",
+    "About 15 seconds",
+    "About 8 minutes",
+    "About 15 minutes",
+    "About 25 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-17",
+   "type": "yes_no",
+   "q": "While the black sedan with the yellow strip along its boot is parked behind the white Spectrum van, does the recording show someone getting into the driver's seat before it leaves?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      1886,
+      1894
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-18",
+   "type": "read_text",
+   "q": "A white shuttle bus drives past from right to left. What is the company name written in dark letters on its side?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      3595,
+      3605
+     ]
+    ]
+   ],
+   "value": "CITICARE",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-19",
+   "type": "choice",
+   "q": "About 13 minutes into the recording, a white delivery box truck drives past from right to left. Which company is it from?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      775,
+      780
+     ]
+    ]
+   ],
+   "options": [
+    "FedEx",
+    "UPS",
+    "Amazon Prime",
+    "DHL",
+    "USPS"
+   ],
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan14",
+     690,
+     900
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-20",
+   "type": "find_one",
+   "q": "Find when a dark blue Amazon Prime delivery van drives past from right to left while the third worker is shutting the rear door of the white box truck.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2878,
+      2882.5
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-21",
+   "type": "yes_no",
+   "q": "Between 0 and 10 minutes into the recording, two white USPS mail trucks travel along the street. Are both of them the same type of smaller boxy mail truck?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14",
+     0,
+     600
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-22",
+   "type": "find_last",
+   "q": "Find the last time a white USPS mail truck drives along this street during the recording.",
+   "rule": "Only the last time counts.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      137,
+      179
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      474,
+      482
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2682,
+      2707
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-23",
+   "type": "yes_no",
+   "q": "Does the dark blue hatchback parked in front of the tan rowhouse with the red-and-white striped awning stay in that same spot for the entire 90-minute recording?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      0,
+      10
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      5390,
+      5400
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-24",
+   "type": "choice",
+   "q": "Three people meet near the blue bins and the bare tree on the far pavement: one in an orange-yellow jacket, one in dark clothing, and one pulling a light-blue wheeled cart. What happens immediately after they pause together?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4140,
+      4145
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      4152,
+      4185
+     ]
+    ]
+   ],
+   "options": [
+    "The ones in the orange-yellow jacket and dark clothing walk off to the right together",
+    "All three walk off to the left toward the red brick house",
+    "The one in the orange-yellow jacket takes the cart and walks right",
+    "They cross the road together toward the camera",
+    "The two in dark clothing walk off right while the orange-yellow jacket stays by the bins"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-25",
+   "type": "count",
+   "q": "Between 60 and 75 minutes into the recording, how many people are seen pulling or pushing a wheeled bag, suitcase or shopping cart along the street or far pavement?",
+   "rule": "Count each distinct person once, even if they stop near the bins.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4138.5,
+      4164
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      4369,
+      4389
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14",
+     3600,
+     4500
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-27",
+   "type": "find_one",
+   "q": "Find when a white-and-blue NYPD police hatchback stops waiting at the left crossing.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4474,
+      4503
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-28",
+   "type": "find_one",
+   "q": "Find when a yellow school bus crosses along the far-left cross street beyond the intersection.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4596,
+      4600
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan14",
+     4500,
+     4650
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-30",
+   "type": "yes_no",
+   "q": "When a person in a reddish-coral jacket pushes a stroller left to right along the far pavement, are they accompanied by another person in dark clothing?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      690,
+      703
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-31",
+   "type": "choice",
+   "q": "A person carrying a pink-or-burgundy tote bag crosses the street diagonally away from the camera. Where do they go once they reach the far side?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2374,
+      2389
+     ]
+    ]
+   ],
+   "options": [
+    "Right past the parked black SUV and off frame",
+    "Up the steps of the dark brown brick house on the right",
+    "Left along the pavement toward the red brick house",
+    "Into the doorway under the red-and-white striped awning",
+    "To the blue recycling bins beside the bare tree"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-32",
+   "type": "find_one",
+   "q": "Find when somebody in bright red trousers rides an electric kick scooter along the road from right to left.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      3664,
+      3669
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-33",
+   "type": "find_one",
+   "q": "Between 85 and 90 minutes into the recording, find when a person crosses the road diagonally from the near kerb and passes someone carrying a bright pink bag near the blue bins.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      5240,
+      5260
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "scope": [
+    [
+     "astoria-jan14",
+     5100,
+     5400
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-34",
+   "type": "choice",
+   "q": "In what order do these three vehicles appear in the recording: the white CitiCare shuttle bus, the white-and-blue NYPD police hatchback, and the yellow school bus?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      3595,
+      3605
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      4474,
+      4503
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      4596,
+      4600
+     ]
+    ]
+   ],
+   "options": [
+    "CitiCare shuttle bus, then NYPD police hatchback, then yellow school bus",
+    "NYPD police hatchback, then CitiCare shuttle bus, then yellow school bus",
+    "CitiCare shuttle bus, then yellow school bus, then NYPD police hatchback",
+    "Yellow school bus, then CitiCare shuttle bus, then NYPD police hatchback",
+    "Yellow school bus, then NYPD police hatchback, then CitiCare shuttle bus"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-35",
+   "type": "find_one",
+   "q": "Find when a person in a light cream or beige coat comes out of the dark brown brick house on the right and walks left past the tan rowhouses.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4806,
+      4847
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-36",
+   "type": "find_last",
+   "q": "Find the last cyclist who rides right to left along the street before the recording ends.",
+   "rule": "Include cyclists with a visible rear bag.",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      5386,
+      5392
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14",
+     4830,
+     5400
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-38",
+   "type": "yes_no",
+   "q": "While the large brown cardboard box is sticking out of the back of the white box truck, does a large silver or grey SUV have to pause or slow down behind it before getting past?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2692,
+      2704
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan14-39",
+   "type": "yes_no",
+   "q": "When the white CitiCare shuttle bus drives through from right to left, is a bright red pickup truck waiting ahead of it at the left crossing?",
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      3595,
+      3600
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-01",
+   "type": "choice",
+   "q": "Right at the start of the recording, what kind of large vehicle drives along the main street from right to left?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      0,
+      4
+     ]
+    ]
+   ],
+   "options": [
+    "A red-and-white fire engine",
+    "A yellow school bus",
+    "A brown delivery truck",
+    "A white refuse lorry"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-02",
+   "type": "choice",
+   "q": "A white cargo van waits behind the white postal truck stopped at the far-left crossing. Which vehicle pulls away across the intersection first?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      147,
+      151
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      179,
+      188
+     ]
+    ]
+   ],
+   "options": [
+    "The white postal truck",
+    "The white cargo van",
+    "A dark grey SUV waiting behind them",
+    "A yellow short school bus"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-03",
+   "type": "yes_no",
+   "q": "A person in a bright yellow-green high-visibility jacket walks from right to left along the far pavement near the 2-minute mark. Do they walk back from left to right within the next 4 minutes?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      114,
+      133
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      318,
+      331
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan13",
+     110,
+     360
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-04",
+   "type": "choice",
+   "q": "Roughly how long does the white plumbing van stay stopped in the traffic lane before driving away?",
+   "rule": "Count from when it comes to a full stop until it begins moving forward again.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      351,
+      362
+     ]
+    ]
+   ],
+   "options": [
+    "About 11 seconds",
+    "About 35 seconds",
+    "About 1 minute",
+    "About 2 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-05",
+   "type": "find_one",
+   "q": "Find the white FedEx delivery truck driving right to left along the main street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      485,
+      494
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-06",
+   "type": "choice",
+   "q": "Just after a FedEx truck drives past, a person in a white hat and purple jacket crosses the street diagonally. What are they carrying?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      493,
+      508
+     ]
+    ]
+   ],
+   "options": [
+    "A dark green shopping bag",
+    "A large cardboard parcel",
+    "A rolled-up umbrella",
+    "Nothing in their hands"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-07",
+   "type": "choice",
+   "q": "Where does the person in the white hat and purple jacket go after stepping onto the far pavement?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      498,
+      508
+     ]
+    ]
+   ],
+   "options": [
+    "To the right past the parked dark SUV toward the dark brown brick house",
+    "To the left past the red-and-white striped awning",
+    "Straight back across the street to the near side",
+    "They stand still beside the blue bins until the end of the minute"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-08",
+   "type": "find_one",
+   "q": "Find the black stretch limousine driving right to left along the main street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      700.5,
+      710
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-09",
+   "type": "find_one",
+   "q": "Find the moment when someone in a white helmet rides a dark moped or scooter from left to right along the far pavement.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      852,
+      858
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-10",
+   "type": "choice",
+   "q": "At about 16 minutes into the recording, a short yellow school bus drives past. What else happens on the street while it is crossing the frame?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      956,
+      970
+     ]
+    ]
+   ],
+   "options": [
+    "A dark SUV drives through behind the bus and a pedestrian walks left along the far pavement",
+    "A white postal truck stops double-parked in front of the awning",
+    "Two cyclists ride past the bus on the near side",
+    "A yellow taxi reverses at the far-left intersection"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan13",
+     950,
+     975
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-11",
+   "type": "find_one",
+   "q": "Find the brown UPS delivery truck driving right to left along the main street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1089.5,
+      1097.5
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-13",
+   "type": "choice",
+   "q": "In which direction does the first dog in a red or orange coat travel along the far pavement, and which way does the small white dog seen around 39 minutes travel?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1039,
+      1053
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2334,
+      2360
+     ]
+    ]
+   ],
+   "options": [
+    "Both go from right to left",
+    "Both go from left to right",
+    "The dog in the coat goes left to right; the white dog goes right to left",
+    "The dog in the coat goes right to left; the white dog goes left to right"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan13",
+     1030,
+     2370
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-14",
+   "type": "find_one",
+   "q": "Find the moment when a person in a blue helmet on a black moped overtakes a bright green taxi driving right to left.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1375.5,
+      1385
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-15",
+   "type": "yes_no",
+   "q": "Within 10 seconds after the bright green taxi drives through, does a rider on a bright green electric bike or moped follow it from right to left?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1380,
+      1384
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      1387,
+      1389.5
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-16",
+   "type": "count",
+   "q": "Between 25 and 35 minutes into the recording, how many dark Amazon Prime delivery vans drive right to left along the main street?",
+   "rule": "Count each distinct Amazon Prime van that enters the main street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1510,
+      1516
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      1894,
+      1922
+     ]
+    ]
+   ],
+   "value": 2,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13",
+     1500,
+     2100
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-17",
+   "type": "find_one",
+   "q": "Find the pedestrian in a dark jacket and bright red or coral trousers walking from left to right along the far pavement.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1676,
+      1692
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-18",
+   "type": "count",
+   "q": "Between 30 and 35 minutes into the recording, how many yellow school buses (of any length) drive right to left along the main street?",
+   "rule": "Only count buses on the main street, not on the distant cross street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1838,
+      1866
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      1927,
+      1933
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      1987,
+      1994
+     ]
+    ]
+   ],
+   "value": 3,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13",
+     1800,
+     2100
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-19",
+   "type": "choice",
+   "q": "How long does the short yellow school bus wait at the far-left intersection just after 30 minutes and 40 seconds into the recording?",
+   "rule": "Count from when it stops at the crossing until it begins pulling away again.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      1844,
+      1862
+     ]
+    ]
+   ],
+   "options": [
+    "About 18 seconds",
+    "About 4 seconds",
+    "About 45 seconds",
+    "It does not stop at all"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan13",
+     1835,
+     1870
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-20",
+   "type": "yes_no",
+   "q": "When a person in a white or cream jacket walks a small white dog along the far pavement, is a yellow taxi waiting at the far-left intersection?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2332,
+      2340
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2334,
+      2360
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-21",
+   "type": "yes_no",
+   "q": "A pedestrian in dark clothing walks left to right along the far pavement around 39 minutes 20 seconds into the recording, passing the person with the small white dog. Do they go inside the right tan brick rowhouse?",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13",
+     2350,
+     2370
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-22",
+   "type": "find_one",
+   "q": "Find the moment when a rider on a black stand-up electric scooter passes the queue of three stopped vehicles led by the white industrial van.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2524.5,
+      2529
+     ]
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-23",
+   "type": "choice",
+   "q": "An unmarked white high-roof cargo van stops near the far-left crossing and stays there for a while. Roughly how long does it remain stopped before driving away?",
+   "rule": "Count from when it stops at the crossing until it pulls away to the left.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2644,
+      2645
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2826,
+      2830
+     ]
+    ]
+   ],
+   "options": [
+    "About 3 minutes",
+    "About 30 seconds",
+    "About 10 minutes",
+    "About 20 minutes"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-24",
+   "type": "choice",
+   "q": "A person in a dark blue jacket walks away from the back of the stopped unmarked white cargo van toward the near side of the street. What do they do roughly 26 seconds later?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2662,
+      2665
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2688,
+      2692
+     ]
+    ]
+   ],
+   "options": [
+    "They walk back from the near side to the rear of the white cargo van",
+    "They cross the road to the red-and-white striped awning",
+    "They get into the parked dark grey SUV on the near side",
+    "They walk right past the tan brick houses and out of view"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-25",
+   "type": "choice",
+   "q": "What is inside the back of the unmarked white high-roof cargo van stopped near the far-left crossing?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2662,
+      2692
+     ]
+    ]
+   ],
+   "options": [
+    "Cardboard delivery boxes",
+    "Plumbing pipes and tools",
+    "Flat-pack furniture",
+    "Large laundry bags"
+   ],
+   "value": "cant_tell",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-26",
+   "type": "yes_no",
+   "q": "Just after 2 minutes into the recording, while the white postal truck is stopped at the far-left crossing, does a yellow short school bus drive past it from right to left?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      120.5,
+      131
+     ]
+    ]
+   ],
+   "value": "yes",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "all": true,
+   "scope": [
+    [
+     "astoria-jan13",
+     115,
+     140
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-27",
+   "type": "find_one",
+   "q": "Near 49 minutes 30 seconds into the recording, find the person in a long beige or cream coat walking from right to left along the far pavement.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      2971,
+      2990
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "scope": [
+    [
+     "astoria-jan13",
+     2950,
+     3000
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-28",
+   "type": "choice",
+   "q": "A person in a bright orange or red jacket stands briefly at the base of the brown brick house steps on the far right. Which way do they walk straight afterwards?",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      3450,
+      3478
+     ]
+    ]
+   ],
+   "options": [
+    "Right to left along the far pavement past the tan and red brick houses",
+    "Up the steps and into the brown brick house",
+    "Away to the right behind the parked black SUV",
+    "Straight across the street toward the near side"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-29",
+   "type": "yes_no",
+   "q": "Do any of the five cars parked along the kerb at the very start of the recording (the four dark ones on the far side and the dark grey SUV on the near side) move or get driven away during the hour?",
+   "rule": "Do not count the white postal truck stopped at the far-left crossing at the start.",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-30",
+   "type": "count",
+   "q": "Across the whole hour-long recording, how many times is a white US Postal Service mail truck seen on the main street?",
+   "rule": "Count each separate visit by a USPS truck to the main street.",
+   "views": [
+    [
+     [
+      "astoria-jan13",
+      0,
+      183
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      1902,
+      1927
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2570.5,
+      2589
+     ]
+    ]
+   ],
+   "value": 3,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "count"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  },
+  {
+   "id": "own-jan13-31",
+   "type": "yes_no",
+   "q": "Does any car or van ever drive from left to right along the main street during the recording?",
+   "rule": "Only count cars, vans, buses and lorries on the main roadway, not pedestrians or riders on the pavement.",
+   "views": [],
+   "value": "no",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "compare"
+   ],
+   "all": true,
+   "complete": "watched",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own"
+  }
+ ]
+}

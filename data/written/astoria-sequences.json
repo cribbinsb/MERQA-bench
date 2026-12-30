@@ -1,0 +1,1023 @@
+{
+ "sequences": [
+  {
+   "id": "own-july-1",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the moment when the white U-Haul cargo van reverses out of its initial spot near the intersection and backs into the near-side lane.",
+     "views": [
+      [
+       [
+        "astoria-july",
+        1513.0,
+        1548.0
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "From about 1513 to 1548 seconds, the white U-Haul cargo van reverses diagonally across the street and parks along the near-side lane facing up-left."
+    },
+    {
+     "type": "choice",
+     "q": "Once it has parked, which front cab door opens first?",
+     "views": [
+      [
+       [
+        "astoria-july",
+        1575.0,
+        1579.0
+       ]
+      ]
+     ],
+     "options": [
+      "The driver's door (left side)",
+      "The passenger door (right side)",
+      "Both front doors open at the exact same moment",
+      "Neither front door opens; the movers climb straight out the back"
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Straight after the rear cargo doors are unlocked and opened, what does a third person approaching from the bottom edge wear?",
+     "views": [
+      [
+       [
+        "astoria-july",
+        1591.0,
+        1594.0
+       ]
+      ]
+     ],
+     "options": [
+      "A dark maroon top with bare shoulders and dark bottoms",
+      "A bright blue high-visibility vest over a dark shirt",
+      "A yellow short-sleeved T-shirt and dark shorts",
+      "A light beige shirt and dark trousers with a white tote bag"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-july-2",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the white USPS mail truck stopping in the lane ahead of the white U-Haul van.",
+     "views": [
+      [
+       [
+        "astoria-july",
+        4715.0,
+        4733.0
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "From about 4715 to 4733 seconds, a white USPS mail truck waits stopped in the main lane ahead of the white U-Haul van near the utility pole."
+    },
+    {
+     "type": "choice",
+     "q": "What happened about 90 seconds before that USPS truck stopped?",
+     "views": [
+      [
+       [
+        "astoria-july",
+        4617.5,
+        4622.5
+       ]
+      ]
+     ],
+     "options": [
+      "A white-and-blue NYPD police SUV drove through the street past the U-Haul van",
+      "A brown UPS delivery truck drove through the street past the U-Haul van",
+      "A red-and-white FDNY ambulance drove through the street past the U-Haul van",
+      "A dark blue-grey Amazon Prime van parked ahead of the U-Haul van"
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which two road users pass directly behind the USPS truck as it finally moves off through the intersection?",
+     "views": [
+      [
+       [
+        "astoria-july",
+        4735.0,
+        4741.0
+       ]
+      ]
+     ],
+     "options": [
+      "A bright yellow taxi and a dark scooter or moped",
+      "A white SUV and a cyclist on a blue rental bicycle",
+      "A dark pickup truck and a yellow service van",
+      "Two black sedans travelling bumper to bumper"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-july-3",
+   "scope": [
+    [
+     "astoria-july",
+     7935.0,
+     8100.0
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Between 132 and 134 minutes into the recording, find the mover in the light T-shirt opening the right rear door of the white U-Haul van and carrying out a brown cardboard box.",
+     "views": [
+      [
+       [
+        "astoria-july",
+        7974.0,
+        7995.0
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "At about 7974 to 7977 seconds the mover in the light T-shirt opens the right rear door, climbs in, and carries a brown cardboard box out toward the bottom edge between 7989 and 7995 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "Who carries out the very next brown cardboard box from the open rear door?",
+     "views": [
+      [
+       [
+        "astoria-july",
+        8021.0,
+        8027.0
+       ]
+      ]
+     ],
+     "options": [
+      "The mover in the black sleeveless tank top and dark shorts",
+      "The same mover in the light T-shirt and light trousers",
+      "A helper wearing a bright blue high-visibility vest",
+      "Both movers carry the next box together"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "After that second brown cardboard box is taken away and the door is shut, does the right rear door stay closed until the end of the recording?",
+     "views": [],
+     "value": "no",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan14-1",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when the technician in the bright yellow-green jacket comes out of the dark brown brick house on the right for the last time before getting into the white Spectrum van.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        1276,
+        1290
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "The technician exits the dark brown brick house front door and walks down the steps, from about 1276 to 1290 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "What do they do to the two orange cones behind the van before climbing into the driver's seat?",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        1345,
+        1355
+       ]
+      ]
+     ],
+     "options": [
+      "Stack them together and load them into the back of the van",
+      "Leave them standing on the road behind the van",
+      "Carry them back up the steps of the dark brown house",
+      "Move them onto the near pavement beside the kerb",
+      "Kick them flat onto the asphalt"
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Find when the white Spectrum van finally pulls away from the near kerb and leaves.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2280,
+        2287
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      2
+     ],
+     "in_words": "The white Spectrum van pulls out from the near kerb and drives away left, from about 2280 to 2287 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "When the van pulls away, which vehicles stay in the far-kerb spots directly in front of the tan rowhouses with the red-and-white striped awning?",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2280,
+        2287
+       ]
+      ]
+     ],
+     "options": [
+      "The dark blue hatchback remains, but the black sedan next to it has already left",
+      "Both the dark blue hatchback and the black sedan are still there",
+      "Both spaces are now completely empty",
+      "A new black SUV has taken the black sedan's spot"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan14-2",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when the large plain white box truck arrives and stops on the near side of the street.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2434,
+        2443
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "The large plain white box truck arrives from the right and stops in the near-side space vacated by the Spectrum van, from about 2434 to 2443 seconds."
+    },
+    {
+     "type": "find_one",
+     "q": "Find when the workers unload the large brown cardboard box onto the street and carry it off to the right.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2822,
+        2876
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1
+     ],
+     "in_words": "The worker in the dark hoodie pulls the tall brown cardboard box out of the back of the truck, lowers it to the street, and carries it off right with the worker in the light grey knit beanie, from about 2822 to 2876 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "What does the driver of the white box truck do a few seconds after the rear roll-up door is shut?",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2905,
+        2913
+       ]
+      ]
+     ],
+     "options": [
+      "Pulls forward toward the left crossing and stops again",
+      "Immediately drives off left out of view",
+      "Reverses back toward the right side of the frame",
+      "Waits in the exact same spot until the workers return"
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan14-3",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when the person carrying a white shopping bag gets into the driver's seat of the parked black sedan in front of the tan rowhouses.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2046,
+        2055
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "The person gets into the driver's seat of the parked black sedan and closes the door, from about 2046 to 2055 seconds."
+    },
+    {
+     "type": "find_one",
+     "q": "Find when that black sedan pulls out and leaves its parking space.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        2152,
+        2160
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1
+     ],
+     "in_words": "The black sedan pulls out from between the dark blue hatchback and the parked black SUV and drives off left, from about 2152 to 2160 seconds."
+    },
+    {
+     "type": "find_one",
+     "q": "Find when another vehicle finally parks in that empty space between the dark blue hatchback and the parked black SUV.",
+     "views": [
+      [
+       [
+        "astoria-jan14",
+        4281,
+        4309
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      2
+     ],
+     "in_words": "A black SUV reverses into the empty parallel parking spot between the dark blue hatchback and the black SUV, from about 4281 to 4309 seconds."
+    }
+   ]
+  },
+  {
+   "id": "own-jan13-1",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the white high-roof plumbing van stopping in the traffic lane in front of the tan brick building.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        351,
+        362
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "A white high-roof van with a ladder rack stops in the traffic lane in front of the tan brick building from about 351 to 362 seconds."
+    },
+    {
+     "type": "read_text",
+     "q": "What is the company name on the side of the van?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        351,
+        362
+       ]
+      ]
+     ],
+     "value": "Wynne Plumbing & Heating Corp.",
+     "needs": [
+      "text"
+     ],
+     "steps": [
+      "describe"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which vehicle is waiting directly ahead of the plumbing van at the far-left crossing while it is stopped?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        346,
+        363
+       ]
+      ]
+     ],
+     "options": [
+      "A black sedan",
+      "A white postal truck",
+      "A yellow school bus",
+      "A brown delivery truck"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan13-2",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the dark Amazon Prime delivery van waiting at the far-left crossing.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        1898,
+        1922
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "The dark Amazon Prime delivery van stops at the far-left crossing from about 1898 to 1922 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "Which two vehicles stop in line behind the Amazon Prime van while it waits?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        1903,
+        1927
+       ]
+      ]
+     ],
+     "options": [
+      "A white postal truck, then a boxy silver-tan SUV",
+      "A yellow school bus, then a white postal truck",
+      "A black sedan, then a yellow taxi",
+      "A white cargo van, then a black pickup truck"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who overtakes the white postal truck on its near side as the queue starts moving?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        1921,
+        1924
+       ]
+      ]
+     ],
+     "options": [
+      "A moped or scooter rider wearing a blue helmet",
+      "A cyclist in a bright yellow jacket",
+      "A rider on a stand-up electric scooter in red",
+      "A pedestrian carrying a green shopping bag"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan13-3",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the white cargo van with a blue gear logo stopping at the far-left crossing.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2486,
+        2532
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "A white cargo van with 'M&D INDUSTRIAL' and a blue gear logo on its side stops at the far-left crossing from about 2486 to 2532 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "Which two vehicles stop behind the white van, in order?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2493,
+        2522
+       ]
+      ]
+     ],
+     "options": [
+      "A grey minivan, then a dark red minivan",
+      "A black pickup truck, then a black SUV",
+      "A white SUV, then a silver sedan",
+      "A yellow taxi, then a dark blue hatchback"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Find the rider who passes all three stopped vehicles along the near side of the street.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2524.5,
+        2529
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      2
+     ],
+     "in_words": "A person on a black stand-up electric scooter rides right to left past the three stopped vehicles at about 2524.5 to 2529 seconds."
+    }
+   ]
+  },
+  {
+   "id": "own-jan13-4",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find a moment when a person in a dark blue jacket is walking behind the unmarked white cargo van stopped near the far-left crossing.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2662,
+        2665
+       ]
+      ],
+      [
+       [
+        "astoria-jan13",
+        2688,
+        2692
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "A person in a dark blue jacket walks behind the stopped white cargo van, at about 2662 to 2665 seconds and again at about 2688 to 2692 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "Later, while that van is still stopped there, what queue of three vehicles forms behind it?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2749.5,
+        2771
+       ]
+      ]
+     ],
+     "options": [
+      "A black pickup truck, a black SUV with a roof box, and a silver sedan",
+      "A grey minivan, a dark red minivan, and a yellow taxi",
+      "Two white SUVs and a yellow school bus",
+      "A white postal truck, a brown delivery truck, and a red sedan"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Soon afterwards, a yellow DHL van stops behind the white cargo van. Which one drives away first?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        2824,
+        2834
+       ]
+      ]
+     ],
+     "options": [
+      "The unmarked white cargo van",
+      "The yellow DHL van",
+      "They stay parked until the end of the recording",
+      "Neither; a police car pulls up between them"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "own-jan13-5",
+   "scope": [
+    [
+     "astoria-jan13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the yellow construction backhoe loader driving right to left along the main street.",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        3067,
+        3073
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "complete": "watched",
+     "in_words": "A yellow John Deere backhoe loader drives right to left along the main street from about 3067 to 3073 seconds."
+    },
+    {
+     "type": "choice",
+     "q": "What kind of vehicle follows directly behind the backhoe loader?",
+     "views": [
+      [
+       [
+        "astoria-jan13",
+        3071,
+        3076
+       ]
+      ]
+     ],
+     "options": [
+      "A maroon Jeep-style SUV",
+      "A silver minivan",
+      "A yellow taxi",
+      "A black pickup truck"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "complete": "watched",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

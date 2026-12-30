@@ -1,0 +1,2674 @@
+{
+ "verifier": "gemini-helium-medium-e48a7bcb",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.2,
+    2.2,
+    6.2,
+    7.2,
+    8.2
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "agree": 121,
+  "differ": 9
+ },
+ "checks": [
+  {
+   "packet": "q001",
+   "question": "astoria-own-july-14",
+   "result": "agree",
+   "reply": {
+    "id": "q001",
+    "answer": 2,
+    "moments": [
+     [
+      "astoria-july-street-g-05",
+      17.5,
+      23.0
+     ],
+     [
+      "astoria-july-street-j-04",
+      41.0,
+      47.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Watched all 71 pieces (a-01 through l-05). Two white-and-blue NYPD SUVs with roof lightbars drove along the main street from bottom-right to top-left: a compact NYPD SUV in g-05 (17.5-23.0s, 15:45:51-15:45:56) and a larger NYPD SUV in j-04 (41.0-47.0s, 16:18:46-16:18:52). Other white SUVs checked at high resolution (e.g., h-05, j-02) were plain civilian vehicles, and an NYPD vehicle seen on the distant cross-street in j-05 (around 74-76s) was excluded per the rule.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q002",
+   "question": "astoria-own-july-03",
+   "result": "agree",
+   "reply": {
+    "id": "q002",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-a-06",
+      113.5,
+      116.5
+     ]
+    ],
+    "sure": true,
+    "saw": "At 2 fps in a-06, the white U-Haul cargo van ('$19.95') is not yet visible at 113.5s, enters from the bottom-right at 114.0s, and is fully in view by 115.5-116.5s (about 689s into the recording, around 14:40:25 on the camera clock).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q003",
+   "question": "astoria-own-july-04",
+   "result": "agree",
+   "reply": {
+    "id": "q003",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-july-street-a-06",
+      113.5,
+      116.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The U-Haul cargo van first arrives in a-06 at 114s (575 + 114 = 689s into the recording, ~11.5 minutes in). The final piece l-05 runs from 8050s to 8100s (135 minutes total). That leaves 8100 - 689 = 7411s, or about 123.5 minutes (roughly two hours) until the end of the recording.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q004",
+   "question": "astoria-own-july-06",
+   "result": "agree",
+   "reply": {
+    "id": "q004",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-july-street-c-02",
+      81,
+      84
+     ]
+    ],
+    "sure": true,
+    "saw": "At 01:21-01:23 in astoria-july-street-c-02, the driver steps out of the left (driver's) door wearing a black sleeveless tank top, dark shorts, and white trainers.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q005",
+   "question": "astoria-own-july-20",
+   "result": "agree",
+   "reply": {
+    "id": "q005",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-july-street-k-03",
+      100,
+      115
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 01:40 and 01:55 in astoria-july-street-k-03 (7230-7245 s), the two movers lift a large white-and-grey box out of the back of the white U-Haul van and carry it together toward the bottom edge of the frame.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q006",
+   "question": "astoria-own-july-25",
+   "result": "agree",
+   "reply": {
+    "id": "q006",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-july-street-g-05",
+      39.5,
+      43.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 00:39.5 and 00:43.5 in astoria-july-street-g-05 (4639.5-4643.5 s), a mover carries a large blue-grey blanket or cloth bundle away from the right side of the white U-Haul van toward the bottom edge of the frame.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q007",
+   "question": "astoria-seq-own-july-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q007",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-july-street-g-06",
+      20,
+      27
+     ]
+    ],
+    "sure": true,
+    "saw": "As the white USPS mail truck moves off toward the intersection in astoria-july-street-g-06, a bright yellow taxi (00:20-00:26) followed by a dark scooter or moped (00:23-00:27) drive directly behind it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q008",
+   "question": "astoria-seq-own-july-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q008",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-c-02",
+      34,
+      55
+     ]
+    ],
+    "sure": true,
+    "saw": "From 00:34 to 00:55 in astoria-july-street-c-02, the white U-Haul cargo van reverses out of its initial spot near the intersection and backs into the near-side lane, coming to a stop along the curb.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q009",
+   "question": "astoria-own-july-15",
+   "result": "agree",
+   "reply": {
+    "id": "q009",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-h-05",
+      49,
+      54
+     ]
+    ],
+    "sure": true,
+    "saw": "From 00:49 to 00:54 in astoria-july-street-h-05, a bright yellow utility/service van with a roof rack drives past the white U-Haul van toward the intersection.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q010",
+   "question": "astoria-own-july-23",
+   "result": "agree",
+   "reply": {
+    "id": "q010",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-l-04",
+      86.0,
+      91.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Two closed brown cardboard boxes are pulled out of the back of the white U-Haul van in l-04 (first around 54-58s, second around 86-91.5s). The last one is pulled out and carried off toward the bottom-right from 86s to 91.5s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q011",
+   "question": "astoria-own-july-16",
+   "result": "agree",
+   "reply": {
+    "id": "q011",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-i-01",
+      50.0,
+      63.0
+     ]
+    ],
+    "sure": true,
+    "saw": "From 50s to 63s in i-01, a mover pulls a large white rectangular panel or flat box out of the back of the white U-Haul van and carries it away toward the bottom-right.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q012",
+   "question": "astoria-own-july-11",
+   "result": "agree",
+   "reply": {
+    "id": "q012",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-july-street-f-03",
+      44.0,
+      52.0
+     ],
+     [
+      "astoria-july-street-f-03",
+      66.0,
+      74.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In f-03, a mover pulls a white bag/bundle out through the open front passenger-side door around 44-52s, and another mover reaches into the same front passenger-side door and pulls out a brown cardboard box/item around 66-74s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q013",
+   "question": "astoria-seq-own-july-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q013",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-july-street-c-02",
+      80.5,
+      89.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After the van parks facing up-left, the driver's door (left side) opens first around 81s and the driver steps out at 82s. The passenger door (right side) does not open until about 86s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q014",
+   "dropped": "cyclists fill most of its 40 seconds",
+   "result": "agree",
+   "reply": {
+    "id": "q014",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-k-04",
+      63.5,
+      65.0
+     ],
+     [
+      "astoria-july-street-k-04",
+      69.5,
+      71.0
+     ],
+     [
+      "astoria-july-street-k-04",
+      77.5,
+      79.0
+     ],
+     [
+      "astoria-july-street-k-04",
+      82.0,
+      83.5
+     ],
+     [
+      "astoria-july-street-k-04",
+      84.5,
+      86.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 55s and 95s in k-04, five cyclists ride along the main street toward the intersection and pass the parked white U-Haul van at roughly 64s, 70s, 78s, 82.5s, and 85.5s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q015",
+   "question": "astoria-own-july-26",
+   "result": "agree",
+   "reply": {
+    "id": "q015",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "astoria-july-street-l-04",
+      55.0,
+      58.0
+     ],
+     [
+      "astoria-july-street-l-04",
+      86.0,
+      91.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In l-04, movers carry out two closed brown cardboard boxes (around 55-58s and 86-91s), but neither box is ever opened and no labels or contents are visible from the elevated street camera.",
+    "problem": "Impossible to answer: the brown cardboard boxes are completely closed and never opened on camera, and the distant elevated street view shows no labels or contents."
+   }
+  },
+  {
+   "packet": "q016",
+   "question": "astoria-seq-own-july-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q016",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-l-04",
+      38.0,
+      58.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In l-04, a mover in a light T-shirt and grey pants approaches the back of the white U-Haul van at 38s, opens the right rear door around 39-42s, reaches inside, and pulls out and carries away a closed brown cardboard box from 55s to 58s.",
+    "problem": "Minor discrepancy: the question text says between 132 and 134 minutes (7920-8040s), while only_between is [7935.0, 8100.0] (132m15s to 135m00s); the event falls inside both."
+   }
+  },
+  {
+   "packet": "q017",
+   "question": "astoria-seq-own-july-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q017",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-july-street-l-04",
+      87.0,
+      91.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After the mover in the light T-shirt carries out a brown cardboard box at 00:54-00:59 of astoria-july-street-l-04, the mover in the black sleeveless tank top and dark shorts goes into the open right rear door and carries out the very next brown cardboard box between 01:27 and 01:31, then closes the door.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q018",
+   "question": "astoria-seq-own-july-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q018",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-july-street-c-02",
+      96.0,
+      114.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-july-street-c-02, straight after the person in the light shirt and light trousers unlocks and opens the rear cargo doors at 01:33-01:36, a third person approaches from the bottom edge wearing a dark maroon top with bare shoulders and dark bottoms.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q019",
+   "question": "astoria-own-july-24",
+   "result": "agree",
+   "reply": {
+    "id": "q019",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-july-street-i-01",
+      50.0,
+      64.0
+     ],
+     [
+      "astoria-july-street-i-06",
+      79.0,
+      86.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The large white rectangular panel or flat box is carried out in astoria-july-street-i-01 at 00:50-01:04 (5570-5584 s), about 10 minutes before the large flat dark object is carried out in astoria-july-street-i-06 at 01:19-01:26 (6174-6181 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q020",
+   "question": "astoria-own-july-27",
+   "result": "agree",
+   "reply": {
+    "id": "q020",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-july-street-l-05",
+      33.0,
+      44.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Yes. In astoria-july-street-l-05, the mover in the light T-shirt opens the right rear door and climbs in at 00:09-00:14, the mover in the black sleeveless tank top joins at 00:20-00:26 and opens the door wider, and both work together at the open right rear door through 00:43.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q021",
+   "question": "astoria-own-july-17",
+   "result": "agree",
+   "reply": {
+    "id": "q021",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-i-06",
+      79.0,
+      86.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-july-street-i-06, the mover in the black sleeveless tank top pulls out and carries away a large flat dark object from the rear of the white U-Haul van at 01:19-01:26, just before closing the right rear door at 01:27-01:30.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q022",
+   "question": "astoria-own-july-22",
+   "result": "agree",
+   "reply": {
+    "id": "q022",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-july-street-l-05",
+      45.0,
+      49.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At the end of astoria-july-street-l-05 (8100 s), the right rear cargo door of the white U-Haul van is open while the left rear door remains closed.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q023",
+   "dropped": "one of the two wears a T-shirt",
+   "result": "differ",
+   "reply": {
+    "id": "q023",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-july-street-f-05",
+      6.0,
+      12.0
+     ]
+    ],
+    "sure": true,
+    "saw": "No. Between 65 and 68 minutes (astoria-july-street-f-04 01:45-02:00, f-05, and f-06 00:00-00:55), only one person wears a black sleeveless tank top (dark shorts, no cap). Another person working at the van at the same time (visible together at f-05 00:06-00:12) wears a black short-sleeved T-shirt, light shorts, and a cap, not a sleeveless tank top. A third person wears a light beige shirt.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q024",
+   "question": "astoria-own-july-08",
+   "result": "agree",
+   "reply": {
+    "id": "q024",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-c-04",
+      69.0,
+      76.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At 69-76 s in astoria-july-street-c-04, the dark blue-grey Amazon Prime delivery van passes the parked white U-Haul van and pulls in to park on the near side of the street ahead of it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q025",
+   "question": "astoria-own-july-10",
+   "result": "agree",
+   "reply": {
+    "id": "q025",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-e-06",
+      13.0,
+      23.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At 13-23 s in astoria-july-street-e-06, the red-and-white FDNY ambulance enters from the lower right, drives past the white U-Haul van, and passes through the intersection.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q026",
+   "question": "astoria-seq-own-july-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q026",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-july-street-l-05",
+      8.0,
+      12.0
+     ],
+     [
+      "astoria-july-street-l-05",
+      21.0,
+      26.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-july-street-l-04 the right rear door is shut around 91-92 s after the second brown box is carried out, but in astoria-july-street-l-05 the mover in the light T-shirt reopens it at 8-12 s (closing it briefly at 13-14 s) and the mover in the black tank top opens it again at 21-26 s and leaves it open until the end of the recording.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q027",
+   "question": "astoria-own-july-01",
+   "result": "agree",
+   "reply": {
+    "id": "q027",
+    "answer": "$19.95",
+    "moments": [
+     [
+      "astoria-july-street-l-03",
+      0.0,
+      10.0
+     ],
+     [
+      "astoria-july-street-c-02",
+      92.0,
+      95.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white U-Haul rental cargo van clearly displays '$19.95' in large green lettering on both its side and rear door.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q028",
+   "question": "astoria-seq-own-july-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q028",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-g-06",
+      0.0,
+      18.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white USPS mail truck arrives at the end of astoria-july-street-g-05 (112-120 s) and sits stopped in the lane ahead of the white U-Haul van from 0 to 18 s in astoria-july-street-g-06 before pulling away.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q029",
+   "question": "astoria-own-july-05",
+   "result": "agree",
+   "reply": {
+    "id": "q029",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-c-02",
+      94.0,
+      100.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white U-Haul van finishes backing up and parks at 53 s (1548 s on the set clock) in astoria-july-street-c-02; the mover in the light shirt first opens the right and left rear cargo doors between 94 and 100 s (1589-1595 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q030",
+   "question": "astoria-own-july-09",
+   "result": "agree",
+   "reply": {
+    "id": "q030",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-july-street-c-06",
+      36.5,
+      43.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At 36.5-43 s in astoria-july-street-c-06, the delivery driver in the bright blue vest walks past the utility pole and crosses the street diagonally in front of the white U-Haul van to the far sidewalk.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q031",
+   "question": "astoria-own-july-07",
+   "result": "agree",
+   "reply": {
+    "id": "q031",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-july-street-c-03",
+      95.5,
+      100.0
+     ]
+    ],
+    "sure": true,
+    "saw": "At 95.5-100 s in astoria-july-street-c-03, the mover in the black tank top shuts the left rear door first (finished around 97.7-98 s), and then the mover in the white shirt swings the right rear door shut (around 98-99.3 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q032",
+   "question": "astoria-seq-own-july-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q032",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-july-street-g-05",
+      17,
+      23
+     ]
+    ],
+    "sure": true,
+    "saw": "At 17-23s in astoria-july-street-g-05 (set clock ~4617-4623s, about 90-98 seconds before the USPS truck stopped at ~4715s), a white-and-blue NYPD police SUV drove straight through the street past the parked white U-Haul van.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q033",
+   "question": "astoria-own-july-13",
+   "result": "agree",
+   "reply": {
+    "id": "q033",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-july-street-g-01",
+      45,
+      58
+     ]
+    ],
+    "sure": true,
+    "saw": "From 45 to 58s in astoria-july-street-g-01 (set clock ~4185-4198s), a brown UPS delivery truck enters at the bottom right, drives straight past the white U-Haul van, and continues through the intersection.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q034",
+   "question": "astoria-own-july-18",
+   "result": "agree",
+   "reply": {
+    "id": "q034",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-july-street-b-05",
+      95.5,
+      98.5
+     ],
+     [
+      "astoria-july-street-e-06",
+      12,
+      22
+     ],
+     [
+      "astoria-july-street-g-01",
+      45,
+      58
+     ],
+     [
+      "astoria-july-street-g-05",
+      17,
+      23
+     ]
+    ],
+    "sure": true,
+    "saw": "Checked all b, e, and g clips: the orange-cab FreshDirect truck passed in b-05 (~96s, set clock 1246s), the red-and-white FDNY ambulance passed in e-06 (12-22s, set clock 3347-3357s), the brown UPS truck passed in g-01 (45-58s, set clock 4185-4198s), and the NYPD police SUV passed in g-05 (17-23s, set clock 4617-4623s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q035",
+   "question": "astoria-own-july-19",
+   "result": "agree",
+   "reply": {
+    "id": "q035",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-july-street-g-01",
+      45,
+      58
+     ],
+     [
+      "astoria-july-street-g-05",
+      111,
+      120
+     ]
+    ],
+    "sure": true,
+    "saw": "The brown UPS truck drives through in g-01 at 45-58s (set clock ~4185-4198s, camera 15:38:38) and the white USPS mail truck arrives in g-05 at ~111-120s (set clock ~4711-4720s, camera 15:47:25), roughly 8 minutes 46 seconds (about 9 minutes) later.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q036",
+   "question": "astoria-own-july-02",
+   "result": "agree",
+   "reply": {
+    "id": "q036",
+    "answer": "freshdirect",
+    "moments": [
+     [
+      "astoria-july-street-b-05",
+      95.5,
+      98.5
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-july-street-b-05 at 95.5-98.5s (high-res zoom), the white box trailer pulled by an orange cab with strawberry graphics clearly reads 'freshdirect' on the side.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q037",
+   "question": "astoria-own-jan14-14",
+   "result": "agree",
+   "reply": {
+    "id": "q037",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan14-street-d-01",
+      82,
+      88
+     ],
+     [
+      "astoria-jan14-street-g-02",
+      28,
+      48
+     ]
+    ],
+    "sure": true,
+    "saw": "The black sedan in front of the tan rowhouses pulls out and drives away left in d-01 at 01:22-01:28 (14:04:46-14:04:52). The spot remains empty until a black SUV backs into it in g-02 at 00:28-00:48 (14:40:15-14:40:35), about 35.5 minutes later.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q038",
+   "dropped": "a dog that far away is too small to be sure of",
+   "result": "differ",
+   "reply": {
+    "id": "q038",
+    "answer": 1,
+    "moments": [
+     [
+      "astoria-jan14-street-e-03",
+      62,
+      73
+     ]
+    ],
+    "sure": false,
+    "saw": "One clear dog-walker is seen on the far pavement during the recording: a person in a dark coat and tan pants walking left-to-right with a medium dark dog on a leash in e-03 at 01:02-01:13 (best seen 01:03-01:10). Other potential sightings (a-06/b-01 and c-03) were checked at high resolution and were people pushing strollers.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q039",
+   "question": "astoria-own-jan14-23",
+   "result": "agree",
+   "reply": {
+    "id": "q039",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-a-01",
+      0,
+      5
+     ],
+     [
+      "astoria-jan14-street-h-05",
+      104,
+      109
+     ]
+    ],
+    "sure": true,
+    "saw": "The dark blue hatchback in front of the tan rowhouse with the red-and-white striped awning is in the exact same spot from the start of a-01 (13:28:55) through the end of h-05 (14:58:49). A white box truck double-parked in front of it during d-04 to e-02 (~7 minutes), and when it pulled forward in e-02 the hatchback was still in the same place.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q040",
+   "question": "astoria-own-jan14-22",
+   "result": "agree",
+   "reply": {
+    "id": "q040",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-d-06",
+      38,
+      62
+     ]
+    ],
+    "sure": true,
+    "saw": "The last white USPS mail truck drives right-to-left along the street in d-06 from 00:38 to 01:02 (14:13:36-14:14:00), passing behind the double-parked white box truck with the blue USPS logo and red-and-blue stripe clearly visible at 00:39. Earlier USPS mail trucks passed in a-02 (00:24-01:02) and a-05 (00:16-00:22); none appear in e-01 through h-05.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q041",
+   "question": "astoria-own-jan14-01",
+   "result": "agree",
+   "reply": {
+    "id": "q041",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan14-street-b-06",
+      96,
+      100
+     ],
+     [
+      "astoria-jan14-street-d-02",
+      95,
+      102
+     ]
+    ],
+    "sure": true,
+    "saw": "The technician puts both orange cones into the back of the Spectrum van, shuts the rear doors, and gets into the driver's seat around 13:51:37 (b-06 96-100s, ~1363s). The van begins pulling out from the kerb around 14:06:54 (d-02 95-102s, ~2281s), about 15 minutes and 20 seconds later.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q042",
+   "question": "astoria-own-jan14-21",
+   "result": "agree",
+   "reply": {
+    "id": "q042",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-jan14-street-a-02",
+      24,
+      28
+     ],
+     [
+      "astoria-jan14-street-a-05",
+      15,
+      19
+     ]
+    ],
+    "sure": true,
+    "saw": "The first USPS mail truck in a-02 (24-28s) is a smaller boxy mail truck (Grumman LLV). The second USPS truck in a-05 (15-19s) is a noticeably larger, longer USPS box/step van with a longer body and rear overhang.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q043",
+   "question": "astoria-own-jan14-32",
+   "result": "agree",
+   "reply": {
+    "id": "q043",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-d-03",
+      54,
+      57
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in dark clothes rides a standing electric kick-scooter along the street from right to left across the frame from 54s to 57s in d-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q044",
+   "question": "astoria-own-jan14-31",
+   "result": "differ",
+   "reply": {
+    "id": "q044",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan14-street-d-03",
+      78,
+      88
+     ]
+    ],
+    "sure": true,
+    "saw": "After crossing diagonally away from the camera, the person carrying the pink-or-burgundy tote bag steps onto the far sidewalk near the parked black SUV, continues walking right past the steps of the dark brown brick house and past the black SUV, and exits the frame on the right.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q045",
+   "question": "astoria-seq-own-jan14-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q045",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-b-06",
+      12,
+      24
+     ]
+    ],
+    "sure": true,
+    "saw": "In b-06, the technician in the bright yellow-green jacket opens the door and comes out of the dark brown brick house on the right at 12s, walks down the steps to the bottom by 24s, then loads both orange cones into the back of the Spectrum van and gets into the driver's seat at 96-100s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q046",
+   "question": "astoria-seq-own-jan14-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q046",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan14-street-e-02",
+      8,
+      40
+     ]
+    ],
+    "sure": true,
+    "saw": "The worker shuts the rear roll-up door at 8-12s. Around 30-38s the white box truck pulls forward toward the left crossing and stops again, remaining stopped there through the end of the clip.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q047",
+   "question": "astoria-own-jan14-16",
+   "result": "agree",
+   "reply": {
+    "id": "q047",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan14-street-c-04",
+      66,
+      72
+     ],
+     [
+      "astoria-jan14-street-c-05",
+      78,
+      84
+     ]
+    ],
+    "sure": true,
+    "saw": "The black sedan with a yellow strip along the rear edge of its boot parks behind the white Spectrum van around 13:58:48 (c-04 01:10) and pulls out around 14:00:51 (c-05 01:18), staying parked for about 2 minutes.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q048",
+   "question": "astoria-seq-own-jan14-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q048",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan14-street-b-06",
+      83,
+      91
+     ]
+    ],
+    "sure": true,
+    "saw": "After coming down from the dark brown house and working at the van, the technician picks up the two orange cones behind the van, stacks them together, and loads them into the back of the van before closing the doors and heading to the driver's seat.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q049",
+   "question": "astoria-own-jan14-17",
+   "result": "agree",
+   "reply": {
+    "id": "q049",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-c-05",
+      48,
+      57
+     ]
+    ],
+    "sure": true,
+    "saw": "While the black sedan is parked behind the white Spectrum van, someone opens the driver's door, gets into the driver's seat, and closes the door around 00:48 to 00:57 of c-05 before the car drives away at 01:18.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q050",
+   "question": "astoria-own-jan14-33",
+   "result": "agree",
+   "reply": {
+    "id": "q050",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-h-04",
+      71,
+      80
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 01:11 and 01:20 of h-04 (about 87.4 to 87.6 minutes into the recording), a person in a dark coat crosses the street diagonally from the near kerb and passes right next to someone carrying a bright pink bag on the far sidewalk near the blue bins around 01:17 to 01:19.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q051",
+   "question": "astoria-own-jan14-36",
+   "result": "agree",
+   "reply": {
+    "id": "q051",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-h-05",
+      98,
+      102
+     ]
+    ],
+    "sure": true,
+    "saw": "Near the very end of the recording in h-05 (01:38 to 01:41), a cyclist with a visible rear bag rides right to left along the street. Earlier riders in h-01 and h-03 were on motorized mopeds or scooters.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q052",
+   "question": "astoria-seq-own-jan14-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q052",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-c-06",
+      94,
+      100
+     ]
+    ],
+    "sure": true,
+    "saw": "In c-06, the person carrying a white shopping bag first opens the rear driver's-side door to place the bag inside, then steps forward to the front driver's door, opens it, gets into the driver's seat, and closes it from 01:34 to 01:40.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q053",
+   "question": "astoria-own-jan14-35",
+   "result": "agree",
+   "reply": {
+    "id": "q053",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-g-06",
+      91,
+      119
+     ]
+    ],
+    "sure": true,
+    "saw": "Starting at 01:31 of g-06, a person in a light cream or beige coat exits the dark brown brick house on the right, goes down the steps, and begins walking left past the tan rowhouses, continuing past them into the start of h-01.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q054",
+   "question": "astoria-seq-own-jan14-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q054",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-d-01",
+      83.0,
+      90.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The parked black sedan in front of the tan rowhouses pulls out of its space and drives away to the left past the white Spectrum van.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q055",
+   "question": "astoria-own-jan14-39",
+   "result": "agree",
+   "reply": {
+    "id": "q055",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-f-02",
+      30.0,
+      39.0
+     ]
+    ],
+    "sure": true,
+    "saw": "As the white CitiCare shuttle bus enters from the right and drives left, a bright red pickup truck is stopped waiting ahead of it at the left crossing before pulling through the intersection.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q056",
+   "question": "astoria-own-jan14-38",
+   "result": "agree",
+   "reply": {
+    "id": "q056",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-d-06",
+      49.0,
+      59.0
+     ]
+    ],
+    "sure": true,
+    "saw": "While the large brown cardboard box is sticking out of the back of the double-parked white box truck, a large silver/grey SUV approaches from behind, pauses/slows down for several seconds behind the box, and then squeezes past.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q057",
+   "question": "astoria-own-jan14-19",
+   "result": "agree",
+   "reply": {
+    "id": "q057",
+    "answer": "E",
+    "moments": [
+     [
+      "astoria-jan14-street-b-01",
+      86.0,
+      90.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A white FedEx box truck drives past from right to left; its side and rear doors show the purple-and-orange FedEx logo labeled 'FedEx Ground'.",
+    "problem": "The truck is actually labeled 'FedEx Ground', not 'FedEx Express' (option E is the only FedEx choice)."
+   }
+  },
+  {
+   "packet": "q058",
+   "question": "astoria-own-jan14-30",
+   "result": "agree",
+   "reply": {
+    "id": "q058",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-b-01",
+      0.0,
+      12.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in a reddish-coral jacket pushes a stroller left to right along the far pavement while another person in dark clothing walks closely beside/behind them.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q059",
+   "question": "astoria-seq-own-jan14-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q059",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-d-02",
+      97.0,
+      103.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The white Spectrum van pulls away from the near kerb on the right and drives off to the left through the intersection.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q060",
+   "question": "astoria-own-jan14-24",
+   "result": "agree",
+   "reply": {
+    "id": "q060",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan14-street-g-01",
+      13.0,
+      40.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After pausing together near the blue bins and bare tree, the person with the light-blue wheeled cart continues walking left toward the red brick house, while the person in the orange-yellow jacket and the other person in dark clothing walk off to the right together.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q061",
+   "dropped": "there are more on the cross street, too far away to count for certain",
+   "result": "differ",
+   "reply": {
+    "id": "q061",
+    "answer": 4,
+    "moments": [
+     [
+      "astoria-jan14-street-c-06",
+      75.0,
+      79.0
+     ],
+     [
+      "astoria-jan14-street-f-02",
+      7.0,
+      10.0
+     ],
+     [
+      "astoria-jan14-street-f-05",
+      30.0,
+      33.0
+     ],
+     [
+      "astoria-jan14-street-f-05",
+      100.0,
+      116.0
+     ]
+    ],
+    "sure": false,
+    "saw": "Four separate lime-green NYC Boro Taxi sightings: three crossing the far-left cross street (c-06 75-79s, f-02 7-10s, f-05 30-33s) and one driving right to left along the main street (f-05 100-116s; its tail overlaps the start of f-06). Yellow cabs seen on the cross street in d-03, d-06, e-05, and e-06 were excluded.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q062",
+   "dropped": "it's somebody in red trousers on a scooter",
+   "result": "differ",
+   "reply": {
+    "id": "q062",
+    "answer": "cant_tell",
+    "moments": [],
+    "sure": false,
+    "saw": "No person walks quickly from right to left along the roadway pulling a bright red wheeled suitcase in astoria-jan14-street-f-01, f-02, or f-05. In f-02 at 100.0–102.5 s, a person wearing a dark hoodie, backpack, and bright red pants rides an electric kick scooter right to left along the roadway.",
+    "problem": "The described event does not appear in f-01, f-02, or f-05. In f-02 (100.0–102.5 s), the bright red shape moving quickly right to left along the roadway is a person wearing bright red pants riding an e-scooter, not someone walking and pulling a red suitcase. (Outside q062's look_in, in g-03 at 1–17 s, a person walks right to left on the far pavement pulling a reddish-orange wheeled bag/suitcase.)"
+   }
+  },
+  {
+   "packet": "q063",
+   "question": "astoria-own-jan14-15",
+   "result": "agree",
+   "reply": {
+    "id": "q063",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-g-02",
+      97,
+      106
+     ]
+    ],
+    "sure": true,
+    "saw": "At 97–106 s in astoria-jan14-street-g-02, the driver opens the door of the newly parked black SUV, gets out, closes the door, walks around the front onto the pavement, and heads away to the right.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q064",
+   "question": "astoria-seq-own-jan14-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q064",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-g-02",
+      30,
+      50
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-jan14-street-g-02, a black SUV pulls up beside the dark blue hatchback at 30 s, reverses into the empty space between the dark blue hatchback and the parked black SUV from 37 to 45 s, and finishes straightening and parking by 50 s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q065",
+   "question": "astoria-own-jan14-27",
+   "result": "agree",
+   "reply": {
+    "id": "q065",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-g-03",
+      107,
+      120
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-jan14-street-g-03, a white-and-blue NYPD hatchback slows beside the dark blue hatchback and stops waiting at the left crossing around 107–108 s, remaining stopped through the end of the clip (and continuing to wait into g-04 until driving off around 14 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q066",
+   "question": "astoria-own-jan14-25",
+   "result": "differ",
+   "reply": {
+    "id": "q066",
+    "answer": 2,
+    "moments": [
+     [
+      "astoria-jan14-street-g-01",
+      5,
+      24
+     ],
+     [
+      "astoria-jan14-street-g-03",
+      1,
+      17
+     ]
+    ],
+    "sure": false,
+    "saw": "Two distinct people pull a wheeled bag or suitcase along the far pavement between 3600 and 4500 s: (1) in g-01 at 5–24 s, a person in dark clothes pulls a light-blue/mint wheeled bag right to left and stops near the blue recycling bins; (2) in g-03 at 1–17 s (also entering at the very end of g-02), a person in dark clothes pulls a reddish-orange wheeled suitcase/bag right to left along the far pavement. The person in a tan coat in f-03 at 60–70 s carries a shopping bag by hand rather than wheeling it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q067",
+   "question": "astoria-own-jan14-28",
+   "result": "agree",
+   "reply": {
+    "id": "q067",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-g-04",
+      111.5,
+      114.5
+     ]
+    ],
+    "sure": true,
+    "saw": "A yellow school bus crosses along the far-left cross street beyond the intersection from 111.5 to 114.5 s in astoria-jan14-street-g-04 (about 4596.5–4599.5 s on the set clock).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q068",
+   "question": "astoria-own-jan14-34",
+   "result": "agree",
+   "reply": {
+    "id": "q068",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan14-street-f-02",
+      30,
+      44
+     ],
+     [
+      "astoria-jan14-street-g-03",
+      104,
+      120
+     ],
+     [
+      "astoria-jan14-street-g-04",
+      111.5,
+      114.5
+     ]
+    ],
+    "sure": true,
+    "saw": "The white CitiCare shuttle bus passes right to left in f-02 at 30–44 s (~3595–3609 s), the white-and-blue NYPD police hatchback arrives and stops at the left crossing in g-03 at 104–120 s (~4474–4490 s, leaving in g-04 around 14 s), and the yellow school bus crosses the far-left cross street in g-04 at 111.5–114.5 s (~4596.5–4599.5 s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q069",
+   "question": "astoria-seq-own-jan14-1-4",
+   "result": "agree",
+   "reply": {
+    "id": "q069",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan14-street-d-02",
+      95,
+      102
+     ]
+    ],
+    "sure": true,
+    "saw": "When the white Spectrum van pulls away from the near kerb in astoria-jan14-street-d-02 at 95–102 s, the dark blue hatchback is still parked in front of the tan rowhouses with the red-and-white striped awning, while the space to its right (occupied by the black sedan in a-05) is empty.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q070",
+   "question": "astoria-seq-own-jan14-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q070",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-d-04",
+      20,
+      34
+     ]
+    ],
+    "sure": true,
+    "saw": "In d-04, the large plain white box truck enters from the right and pulls up along the near side kerb, coming to a stop in the spot the Spectrum van had vacated.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q071",
+   "question": "astoria-own-jan14-13",
+   "result": "agree",
+   "reply": {
+    "id": "q071",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-c-06",
+      72,
+      82
+     ]
+    ],
+    "sure": true,
+    "saw": "In c-06, the person in a dark coat and tan trousers walks along the far sidewalk carrying a white shopping bag, opens the rear left door of the black sedan parked in front of the tan rowhouses, and places the bag inside.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q072",
+   "question": "astoria-own-jan14-03",
+   "result": "agree",
+   "reply": {
+    "id": "q072",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan14-street-a-04",
+      38,
+      54
+     ]
+    ],
+    "sure": true,
+    "saw": "In a-04, the technician first walks down from the dark brown brick house and crosses to the Spectrum van carrying a blue-and-white bag in one hand and a dark rectangular case in the other.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q073",
+   "question": "astoria-own-jan14-04",
+   "result": "agree",
+   "reply": {
+    "id": "q073",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-jan14-street-d-02",
+      96,
+      102
+     ]
+    ],
+    "sure": true,
+    "saw": "Across a-01 through d-02 the ladder remains strapped on the van's roof rack, and in d-02 (around 1:36-1:42) the van drives away with the ladder still on the roof.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q074",
+   "question": "astoria-own-jan14-02",
+   "result": "agree",
+   "reply": {
+    "id": "q074",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan14-street-a-06",
+      30,
+      54
+     ]
+    ],
+    "sure": true,
+    "saw": "On the first trip back (a-04/a-05) the technician carries nothing clearly visible, and on the second trip (a-06) they close the van's rear doors and carry a white box or piece of equipment across the road and up the steps into the dark brown brick house.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q075",
+   "question": "astoria-own-jan14-06",
+   "result": "agree",
+   "reply": {
+    "id": "q075",
+    "answer": "cant_tell",
+    "moments": [
+     [
+      "astoria-jan14-street-b-06",
+      44,
+      62
+     ]
+    ],
+    "sure": true,
+    "saw": "In b-06 the technician carries a closed dark bag or case from the house and places it straight into the back of the van without opening it; its contents are never visible from the fixed street camera.",
+    "problem": "The question asks about the contents of a closed bag or case that cannot be seen from this camera."
+   }
+  },
+  {
+   "packet": "q076",
+   "question": "astoria-own-jan14-07",
+   "result": "agree",
+   "reply": {
+    "id": "q076",
+    "answer": "E",
+    "moments": [
+     [
+      "astoria-jan14-street-d-04",
+      20,
+      34
+     ]
+    ],
+    "sure": true,
+    "saw": "The Spectrum van drives away in d-02, the space stays empty through d-03, and the next vehicle to stop in that spot is the large plain white box truck in d-04.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q077",
+   "question": "astoria-own-jan14-05",
+   "result": "agree",
+   "reply": {
+    "id": "q077",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan14-street-a-06",
+      52,
+      54
+     ],
+     [
+      "astoria-jan14-street-b-06",
+      12,
+      14
+     ]
+    ],
+    "sure": true,
+    "saw": "The technician enters the house with the white box at about 13:39:22 (a-06, 0:52-0:54) and comes back out at about 13:50:11 (b-06, 0:12), roughly 10 minutes 50 seconds (about 11 minutes) later.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q078",
+   "question": "astoria-own-jan14-09",
+   "result": "agree",
+   "reply": {
+    "id": "q078",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan14-street-e-02",
+      5.0,
+      17.0
+     ]
+    ],
+    "sure": true,
+    "saw": "After the other two workers carry the large brown box off to the right, the third worker steps down from the back of the truck, pulls the rear roll-up door shut and latches it, and then walks left along the near side of the truck.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q079",
+   "question": "astoria-own-jan14-10",
+   "result": "agree",
+   "reply": {
+    "id": "q079",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-jan14-street-e-02",
+      0.0,
+      7.0
+     ],
+     [
+      "astoria-jan14-street-f-01",
+      43.0,
+      57.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The second large brown cardboard box remains inside the rear cargo bay when the third worker shuts the roll-up door. Later, after the truck pulls forward near the crossing, the two workers return to the back only briefly and do not open the door or unload anything before the truck drives away.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q080",
+   "question": "astoria-seq-own-jan14-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q080",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-e-01",
+      65.0,
+      118.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Starting at 65s in astoria-jan14-street-e-01, the worker in the black jacket and dark hood pulls the large brown cardboard box out of the truck onto the street, lays it down, and then with the worker in the light grey/white knit beanie carries it off to the right by 118s (just after the start of e-02).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q081",
+   "question": "astoria-own-jan14-18",
+   "result": "agree",
+   "reply": {
+    "id": "q081",
+    "answer": "CITICARE",
+    "moments": [
+     [
+      "astoria-jan14-street-f-02",
+      32.0,
+      37.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A white shuttle bus drives past from right to left from 32s to 37s with 'CITICARE' written in bold dark capital letters on its side.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q082",
+   "question": "astoria-own-jan14-11",
+   "result": "agree",
+   "reply": {
+    "id": "q082",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan14-street-f-01",
+      36.0,
+      44.0
+     ]
+    ],
+    "sure": true,
+    "saw": "As the two workers cross the street diagonally toward the back of the parked white box truck (36s to 44s), the worker in the black jacket and dark hood clearly walks ahead of the worker in the light grey/white knit beanie.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q083",
+   "question": "astoria-own-jan14-08",
+   "result": "agree",
+   "reply": {
+    "id": "q083",
+    "answer": 3,
+    "moments": [
+     [
+      "astoria-jan14-street-d-04",
+      80.0,
+      83.0
+     ],
+     [
+      "astoria-jan14-street-d-04",
+      95.0,
+      98.0
+     ],
+     [
+      "astoria-jan14-street-d-04",
+      100.0,
+      102.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 2430s and 2900s, three distinct workers operate from the open rear cargo bay: one in a light grey/white knit beanie, one in a black jacket with a dark hood up, and a third in dark clothing who stays inside to close the door after the other two carry the box away. No other worker appears at the rear bay.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q084",
+   "question": "astoria-own-jan14-20",
+   "result": "agree",
+   "reply": {
+    "id": "q084",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan14-street-e-02",
+      4.0,
+      7.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A dark blue Amazon Prime delivery van drives past from right to left from 4s to 7s in astoria-jan14-street-e-02 while the third worker steps down and pulls the rear roll-up door of the white box truck shut.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q085",
+   "question": "astoria-own-jan14-12",
+   "result": "agree",
+   "reply": {
+    "id": "q085",
+    "answer": "E",
+    "moments": [
+     [
+      "astoria-jan14-street-d-04",
+      19.0,
+      28.0
+     ],
+     [
+      "astoria-jan14-street-f-01",
+      91.0,
+      104.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white box truck pulls up and stops around 2434s (d-04 19s, ~14:09:27) and drives away through the left crossing around 3541–3554s (f-01 91–104s, ~14:27:53–14:28:06), which is about 18 to 19 minutes total.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q086",
+   "question": "astoria-own-jan13-30",
+   "result": "agree",
+   "reply": {
+    "id": "q086",
+    "answer": 3,
+    "moments": [
+     [
+      "astoria-jan13-street-a-01",
+      0,
+      120
+     ],
+     [
+      "astoria-jan13-street-c-05",
+      62.5,
+      89
+     ],
+     [
+      "astoria-jan13-street-d-05",
+      41,
+      62
+     ]
+    ],
+    "sure": true,
+    "saw": "I counted 3 separate visits by a white USPS mail truck on the main street: (1) already stopped at the far-left crossing from the start of a-01 (0s) and continuing into a-02 before driving off left around 68s; (2) entering from the right in c-05 around 62.5s, pausing behind a parked Amazon Prime van, and leaving to the left around 89s; (3) entering from the right in d-05 around 41s, pausing briefly at the far-left crossing, and leaving to the left around 62s. Other delivery/utility vehicles seen (e.g., FedEx, UPS, Amazon Prime, DHL, and unmarked or contractor white vans) were excluded.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q087",
+   "question": "astoria-own-jan13-31",
+   "result": "agree",
+   "reply": {
+    "id": "q087",
+    "answer": "no",
+    "moments": [],
+    "sure": true,
+    "saw": "The main roadway is a one-way street carrying motor traffic exclusively from right to left across all 32 pieces. No car, van, bus, or lorry ever drove from left to right; only cyclists/riders used the contraflow bike lane going left to right.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q088",
+   "question": "astoria-own-jan13-29",
+   "result": "agree",
+   "reply": {
+    "id": "q088",
+    "answer": "no",
+    "moments": [],
+    "sure": true,
+    "saw": "All five parked cars visible at the very start of a-01 (the four dark vehicles along the far kerb and the dark grey SUV along the near kerb) remain parked in the exact same spots through the end of e-08 without moving or being driven away.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q089",
+   "question": "astoria-own-jan13-03",
+   "result": "agree",
+   "reply": {
+    "id": "q089",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan13-street-a-03",
+      88.0,
+      100.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in the bright yellow-green high-visibility jacket walks right to left along the far pavement at the end of a-01 into the start of a-02 (around set time 114-127s), and walks back from left to right along the same far pavement at 01:28-01:40 of a-03 (set time 318-330s), within 4 minutes.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q090",
+   "question": "astoria-own-jan13-25",
+   "result": "agree",
+   "reply": {
+    "id": "q090",
+    "answer": "cant_tell",
+    "moments": [],
+    "sure": true,
+    "saw": "The unmarked white high-roof cargo van sits stopped at the far-left crossing from d-05 (~01:57) until e-01 (~01:04), but its rear doors and interior are never visible from this camera angle; a utility box and pole sit in front of the back of the van.",
+    "problem": "Impossible to answer from the footage: the inside of the back of the van is never visible."
+   }
+  },
+  {
+   "packet": "q091",
+   "question": "astoria-own-jan13-23",
+   "result": "agree",
+   "reply": {
+    "id": "q091",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-d-05",
+      116.0,
+      119.0
+     ],
+     [
+      "astoria-jan13-street-e-01",
+      62.0,
+      66.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The unmarked white high-roof cargo van stops near the far-left crossing near the end of d-05 (about 01:57, set time ~2647s, clock 15:42:43) and pulls away to the left in e-01 (about 01:02-01:06, set time ~2824s, clock 15:45:40), remaining stopped for about 3 minutes (roughly 177 seconds).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q092",
+   "question": "astoria-seq-own-jan13-4-1",
+   "result": "differ",
+   "reply": {
+    "id": "q092",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-d-06",
+      44.0,
+      46.5
+     ]
+    ],
+    "sure": false,
+    "saw": "At 00:44-00:46 in d-06, a person in a dark blue jacket carrying a white bag walks out from behind the grey utility box at the back of the unmarked white cargo van and moves diagonally away toward the near side past the foreground pole.",
+    "problem": "A person in a dark blue jacket appears briefly at the back of the van twice (also at 00:17.5-00:20.0 in d-06), and the utility box and pole partially obscure their path."
+   }
+  },
+  {
+   "packet": "q093",
+   "question": "astoria-own-jan13-22",
+   "result": "agree",
+   "reply": {
+    "id": "q093",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-d-04",
+      110.0,
+      114.0
+     ]
+    ],
+    "sure": true,
+    "saw": "A rider on a black stand-up electric scooter travels right to left along the street, passing the queue of three stopped vehicles (maroon minivan, silver minivan, and white M&D Industrial van) at 01:50-01:54 in d-04.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q094",
+   "question": "astoria-own-jan13-02",
+   "result": "agree",
+   "reply": {
+    "id": "q094",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan13-street-a-02",
+      62.0,
+      69.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white cargo van waits behind the white postal truck at the far-left crossing (arriving around 00:36-00:38), with a dark grey SUV stopping behind them around 01:00. At 01:02-01:06 the white postal truck pulls away across the intersection first, followed by the white cargo van and then the dark grey SUV.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q095",
+   "question": "astoria-seq-own-jan13-1-1",
+   "result": "agree",
+   "reply": {
+    "id": "q095",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-a-04",
+      7.0,
+      17.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white high-roof Wonne Plumbing & Heating van stops in the traffic lane in front of the tan brick building at 00:07 in a-04, stays stopped until 00:16, and begins moving away at 00:17.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q096",
+   "question": "astoria-seq-own-jan13-3-1",
+   "result": "agree",
+   "reply": {
+    "id": "q096",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-d-04",
+      72.0,
+      78.0
+     ]
+    ],
+    "sure": true,
+    "saw": "The white M&D Industrial cargo van with a blue gear logo enters and pulls up along the lane at 01:12-01:16, coming to a stop at the far-left crossing at about 01:16-01:17 in d-04.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q097",
+   "question": "astoria-own-jan13-04",
+   "result": "agree",
+   "reply": {
+    "id": "q097",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan13-street-a-04",
+      6,
+      17
+     ]
+    ],
+    "sure": true,
+    "saw": "The white high-roof Wynne Plumbing & Heating Corp. van comes to a full stop in the traffic lane around 6 seconds into astoria-jan13-street-a-04 and begins moving forward again around 17 seconds, staying stopped for about 11 seconds.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q098",
+   "question": "astoria-seq-own-jan13-3-2",
+   "result": "agree",
+   "reply": {
+    "id": "q098",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-d-04",
+      78,
+      108
+     ]
+    ],
+    "sure": true,
+    "saw": "After the white M&D Industrial cargo van stops at the far-left crossing (around 72-76 seconds in astoria-jan13-street-d-04), a grey minivan stops behind it (around 78-82 seconds), followed by a dark red minivan (around 104-108 seconds).",
+    "problem": "The wording says 'second and third behind the white van', but the grey minivan and dark red minivan are the first and second vehicles behind the white van (second and third in the queue including the van)."
+   }
+  },
+  {
+   "packet": "q099",
+   "question": "astoria-seq-own-jan13-1-2",
+   "result": "agree",
+   "reply": {
+    "id": "q099",
+    "answer": "Wynne Plumbing & Heating Corp.",
+    "moments": [
+     [
+      "astoria-jan13-street-a-04",
+      5,
+      6
+     ]
+    ],
+    "sure": true,
+    "saw": "The side of the white high-roof plumbing van clearly reads 'Wynne' above 'Plumbing & Heating Corp.'.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q100",
+   "question": "astoria-seq-own-jan13-4-2",
+   "result": "agree",
+   "reply": {
+    "id": "q100",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan13-street-d-06",
+      106,
+      120
+     ],
+     [
+      "astoria-jan13-street-e-01",
+      0,
+      5
+     ]
+    ],
+    "sure": true,
+    "saw": "Behind the stopped unmarked white cargo van at the end of astoria-jan13-street-d-06 and start of astoria-jan13-street-e-01, a black pickup truck stops first, followed by a black SUV with a roof box, and then a silver sedan.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q101",
+   "question": "astoria-own-jan13-20",
+   "result": "agree",
+   "reply": {
+    "id": "q101",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan13-street-d-03",
+      34,
+      50
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-jan13-street-d-03, while a person in a white or cream jacket walks a small white dog along the far pavement (roughly 34-56 seconds), a yellow taxi is waiting at the far-left intersection (roughly 32-50 seconds).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q102",
+   "question": "astoria-own-jan13-24",
+   "result": "agree",
+   "reply": {
+    "id": "q102",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-d-06",
+      17,
+      20
+     ],
+     [
+      "astoria-jan13-street-d-06",
+      43,
+      45
+     ]
+    ],
+    "sure": true,
+    "saw": "The person in a dark blue jacket walks from the rear of the stopped unmarked white cargo van toward the near side around 18 seconds into astoria-jan13-street-d-06, and roughly 26 seconds later (around 44 seconds) walks back from the near side to the rear of the van.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q103",
+   "question": "astoria-own-jan13-21",
+   "result": "differ",
+   "reply": {
+    "id": "q103",
+    "answer": "no",
+    "moments": [
+     [
+      "astoria-jan13-street-d-03",
+      55,
+      64
+     ]
+    ],
+    "sure": true,
+    "saw": "The pedestrian in dark clothing walks left to right along the far pavement past the person with the small white dog around 56 seconds, walks right past the doorway of the right tan brick rowhouse without entering around 61-62 seconds, and continues right behind the parked black SUV.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q104",
+   "question": "astoria-own-jan13-13",
+   "result": "agree",
+   "reply": {
+    "id": "q104",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan13-street-b-04",
+      5,
+      18
+     ],
+     [
+      "astoria-jan13-street-d-03",
+      36,
+      62
+     ]
+    ],
+    "sure": true,
+    "saw": "The first dog in a bright red/orange coat is walked right to left along the far pavement in b-04 (5-18s, ~17.5 min), and the small white dog is also walked right to left along the far pavement in d-03 (36-62s, ~39 min).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q105",
+   "question": "astoria-seq-own-jan13-1-3",
+   "result": "agree",
+   "reply": {
+    "id": "q105",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan13-street-a-04",
+      6,
+      17
+     ]
+    ],
+    "sure": true,
+    "saw": "While the white high-roof Wynne Plumbing & Heating Corp. van is stopped in the traffic lane in front of the tan brick building (6-17s), a black sedan is waiting directly ahead of it at the far-left crossing before both pull away.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q106",
+   "dropped": "it could fairly be answered either way",
+   "result": "differ",
+   "reply": {
+    "id": "q106",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan13-street-b-04",
+      5,
+      18
+     ],
+     [
+      "astoria-jan13-street-c-02",
+      86,
+      100
+     ]
+    ],
+    "sure": false,
+    "saw": "At both times a person in matching dark clothes walks what appears to be the same small dog in the exact same bright red/orange coat along the far pavement, heading left around 15:16 and returning right about 9 minutes later around 15:25. Faces are too far away to confirm with 100% certainty.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q107",
+   "question": "astoria-own-jan13-10",
+   "result": "agree",
+   "reply": {
+    "id": "q107",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan13-street-b-03",
+      36,
+      52
+     ]
+    ],
+    "sure": true,
+    "saw": "While the short yellow school bus drives right to left across the frame (36-50s), a dark SUV drives through behind it (44-46s) and a pedestrian walks right to left along the far pavement (40-52s).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q108",
+   "question": "astoria-own-jan13-15",
+   "result": "agree",
+   "reply": {
+    "id": "q108",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan13-street-c-01",
+      7,
+      10
+     ]
+    ],
+    "sure": true,
+    "saw": "Right after the bright green taxi drives through right to left (exiting ~4-6s), a rider on a bright green electric bike/moped follows it from right to left in the bike lane at 7-10s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q109",
+   "question": "astoria-own-jan13-14",
+   "result": "agree",
+   "reply": {
+    "id": "q109",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-b-06",
+      115,
+      119
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in a blue helmet on a black moped with a rear box rides right to left in the near-side bike lane and overtakes the bright green taxi at 115-119s in b-06.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q110",
+   "question": "astoria-seq-own-jan13-3-3",
+   "result": "agree",
+   "reply": {
+    "id": "q110",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-d-04",
+      110,
+      117
+     ]
+    ],
+    "sure": true,
+    "saw": "While the white M&D Industrial cargo van, grey minivan, and dark red minivan are stopped at the far-left crossing, a rider on a scooter travels right to left along the near-side bike lane and passes all three vehicles from 110-117s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q111",
+   "question": "astoria-seq-own-jan13-4-3",
+   "result": "agree",
+   "reply": {
+    "id": "q111",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-e-01",
+      62,
+      74
+     ]
+    ],
+    "sure": true,
+    "saw": "The yellow DHL van stops behind the unmarked white cargo van (~46s). At 62-68s the unmarked white cargo van drives away first through the intersection, and the yellow DHL van follows afterwards (~66-74s, turning right).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q112",
+   "question": "astoria-own-jan13-05",
+   "result": "agree",
+   "reply": {
+    "id": "q112",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-a-05",
+      24,
+      36
+     ]
+    ],
+    "sure": true,
+    "saw": "A white FedEx Express delivery truck enters from the right at 24s, drives right to left along the main street, crosses the far-left intersection, and exits left by 36s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q113",
+   "question": "astoria-seq-own-jan13-5-1",
+   "result": "agree",
+   "reply": {
+    "id": "q113",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-e-03",
+      78,
+      82
+     ]
+    ],
+    "sure": true,
+    "saw": "A yellow John Deere construction backhoe loader enters from the right at 78s, drives right to left along the main street, and crosses out of view past the far-left intersection at 82s.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q114",
+   "question": "astoria-own-jan13-07",
+   "result": "agree",
+   "reply": {
+    "id": "q114",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-a-05",
+      43,
+      50
+     ]
+    ],
+    "sure": true,
+    "saw": "After stepping between the parked dark sedan and dark SUV onto the far pavement at 42-43s, the person in the white hat and purple jacket turns right and walks past the parked dark SUV toward the dark brown brick house.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q115",
+   "question": "astoria-seq-own-jan13-2-1",
+   "result": "agree",
+   "reply": {
+    "id": "q115",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-c-05",
+      58,
+      80
+     ]
+    ],
+    "sure": true,
+    "saw": "A dark Amazon Prime delivery van enters from the right at 54s, stops and waits at the far-left crossing from 58s to 79s (with a USPS truck stopped behind it), and pulls forward at 80s. (A different dark Amazon Prime van in c-02 at 15-23s drives straight through without waiting.)",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q116",
+   "question": "astoria-own-jan13-27",
+   "result": "agree",
+   "reply": {
+    "id": "q116",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-e-02",
+      96,
+      113
+     ]
+    ],
+    "sure": false,
+    "saw": "Near 49:30 (95s in e-02, which starts at 2875s), a person in a dark jacket and a person in a light beige/cream long coat both walk along the far pavement, but in opposite directions: the dark-jacket pedestrian walks left to right (passing the blue bins and parked dark sedan before exiting right around 105s) while the beige-coat pedestrian walks right to left (passing the dark-jacket pedestrian at 100-101s and continuing past the red-and-white awning at 113s).",
+    "problem": "The question describes them as a pair walking right to left, but they are not walking together in the same direction: the person in the dark jacket walks left to right, and the person in the light beige/cream long coat walks right to left, passing each other around 100-101s."
+   }
+  },
+  {
+   "packet": "q117",
+   "question": "astoria-own-jan13-06",
+   "result": "agree",
+   "reply": {
+    "id": "q117",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan13-street-a-05",
+      33,
+      44
+     ]
+    ],
+    "sure": true,
+    "saw": "Immediately after the white FedEx truck passes (32-33s), the person in the white hat and purple jacket crosses the street diagonally carrying a dark green shopping bag in their left hand, clearly visible while crossing and stepping onto the far pavement.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q118",
+   "question": "astoria-own-jan13-08",
+   "result": "agree",
+   "reply": {
+    "id": "q118",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-b-01",
+      10,
+      21
+     ]
+    ],
+    "sure": true,
+    "saw": "A black stretch limousine drives right to left along the main street behind a yellow taxi SUV, entering on the right around 00:10 and crossing the far-left intersection around 00:20-00:21.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q119",
+   "question": "astoria-seq-own-jan13-2-2",
+   "result": "agree",
+   "reply": {
+    "id": "q119",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan13-street-c-05",
+      66,
+      80
+     ]
+    ],
+    "sure": true,
+    "saw": "While the dark Amazon Prime van waits at the far-left crossing, a white USPS postal truck stops right behind it, followed by a boxy silver-tan SUV stopping behind the postal truck.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q120",
+   "question": "astoria-seq-own-jan13-5-2",
+   "result": "agree",
+   "reply": {
+    "id": "q120",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan13-street-e-03",
+      78,
+      85
+     ]
+    ],
+    "sure": true,
+    "saw": "The yellow John Deere backhoe loader drives right to left from 01:18 to 01:21, and a maroon 4-door Jeep-style SUV with a black top and roof rack follows directly behind it from 01:22 to 01:25.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q121",
+   "question": "astoria-own-jan13-28",
+   "result": "agree",
+   "reply": {
+    "id": "q121",
+    "answer": "D",
+    "moments": [
+     [
+      "astoria-jan13-street-e-07",
+      0,
+      24
+     ]
+    ],
+    "sure": true,
+    "saw": "A person in a bright orange-red jacket stands briefly at the base of the brown brick house steps on the far right (00:00-00:09 in e-07, after arriving near the end of e-06), then walks right to left along the far pavement past the tan and red brick houses (00:10-00:24).",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q122",
+   "question": "astoria-own-jan13-11",
+   "result": "agree",
+   "reply": {
+    "id": "q122",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-b-04",
+      56,
+      62
+     ]
+    ],
+    "sure": true,
+    "saw": "A brown UPS delivery truck drives right to left along the main street, entering from the right at 00:56 and exiting past the far-left crosswalk by 01:02.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q123",
+   "question": "astoria-own-jan13-26",
+   "result": "agree",
+   "reply": {
+    "id": "q123",
+    "answer": "yes",
+    "moments": [
+     [
+      "astoria-jan13-street-a-02",
+      6,
+      12
+     ]
+    ],
+    "sure": true,
+    "saw": "While the white postal truck is stopped at the far-left crossing, a yellow short school bus drives right to left along the main street from 00:06 to 00:12 in a-02 (121-127 s on the recording clock), passing right next to it.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q124",
+   "question": "astoria-own-jan13-17",
+   "result": "agree",
+   "reply": {
+    "id": "q124",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-c-03",
+      68.0,
+      81.5
+     ]
+    ],
+    "sure": true,
+    "saw": "A pedestrian wearing a dark jacket and bright red/coral trousers walks from left to right along the far pavement between 68.0 and 81.5 s in astoria-jan13-street-c-03.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q125",
+   "question": "astoria-own-jan13-01",
+   "result": "agree",
+   "reply": {
+    "id": "q125",
+    "answer": "C",
+    "moments": [
+     [
+      "astoria-jan13-street-a-01",
+      0.0,
+      3.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Right at the start of astoria-jan13-street-a-01 (0.0 to 3.5 s), a red-and-white FDNY ladder fire engine (Ladder 116) drives right to left along the main street.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q126",
+   "question": "astoria-own-jan13-16",
+   "result": "agree",
+   "reply": {
+    "id": "q126",
+    "answer": 2,
+    "moments": [
+     [
+      "astoria-jan13-street-c-02",
+      15.0,
+      22.0
+     ],
+     [
+      "astoria-jan13-street-c-05",
+      54.0,
+      81.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Two distinct dark Amazon Prime delivery vans drive right to left along the main street in the provided clips: one in astoria-jan13-street-c-02 (15.0 to 22.0 s, 1510 to 1517 s on set clock) and one in astoria-jan13-street-c-05 (54.0 to 81.0 s, 1894 to 1921 s on set clock).",
+    "problem": "The last 25 seconds of the 25–35 minute window (2075–2100 s) are not covered by the provided clips."
+   }
+  },
+  {
+   "packet": "q127",
+   "question": "astoria-seq-own-jan13-2-3",
+   "result": "agree",
+   "reply": {
+    "id": "q127",
+    "answer": "B",
+    "moments": [
+     [
+      "astoria-jan13-street-c-05",
+      80.5,
+      83.5
+     ]
+    ],
+    "sure": true,
+    "saw": "As the queue behind the dark Amazon Prime van starts moving in astoria-jan13-street-c-05 (80.5 to 83.5 s), a moped/scooter rider wearing a blue helmet overtakes the white postal truck on its near side.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q128",
+   "question": "astoria-own-jan13-19",
+   "result": "agree",
+   "reply": {
+    "id": "q128",
+    "answer": "A",
+    "moments": [
+     [
+      "astoria-jan13-street-c-05",
+      5.0,
+      23.0
+     ]
+    ],
+    "sure": true,
+    "saw": "In astoria-jan13-street-c-05, the short yellow school bus stops at the far-left crosswalk at 5.0 s (1845 s) and begins pulling away again at 23.0 s (1863 s), waiting about 18 seconds.",
+    "problem": ""
+   }
+  },
+  {
+   "packet": "q129",
+   "question": "astoria-own-jan13-18",
+   "result": "agree",
+   "reply": {
+    "id": "q129",
+    "answer": 3,
+    "moments": [
+     [
+      "astoria-jan13-street-c-05",
+      0.0,
+      27.0
+     ],
+     [
+      "astoria-jan13-street-c-05",
+      87.0,
+      95.0
+     ],
+     [
+      "astoria-jan13-street-c-06",
+      33.0,
+      39.0
+     ]
+    ],
+    "sure": true,
+    "saw": "Three distinct yellow school buses drive right to left along the main street in the provided clips: a short bus spanning the c-04/c-05 overlap (1839–1867 s, shown at 0.0 to 27.0 s in c-05), a second short bus at 87.0 to 95.0 s in c-05 (1927–1935 s), and a long bus at 33.0 to 39.0 s in c-06 (1988–1994 s).",
+    "problem": "The last 25 seconds of the 30–35 minute window (2075–2100 s) are not covered by the provided clips."
+   }
+  },
+  {
+   "packet": "q130",
+   "question": "astoria-own-jan13-09",
+   "result": "agree",
+   "reply": {
+    "id": "q130",
+    "answer": null,
+    "moments": [
+     [
+      "astoria-jan13-street-b-02",
+      47.0,
+      53.5
+     ]
+    ],
+    "sure": true,
+    "saw": "Between 47.0 and 53.5 s in astoria-jan13-street-b-02, a person wearing a white helmet rides a dark moped/scooter from left to right along the far pavement.",
+    "problem": ""
+   }
+  }
+ ],
+ "date": "2026-12-30"
+}

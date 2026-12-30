@@ -11,14 +11,14 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,366 different candidate questions (7,041 with the ones asked again over other footage), plus 104 multi-part ones. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,457 different candidate questions (7,132 with the ones asked again over other footage), plus 115 multi-part ones. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,500 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,439 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH |
+| Fixed CCTV and street | 1,527 | MEVA, RoundaboutHD, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam |
 | Indoor cameras | 815 | STARSS23, MultiSensor-Home, CHIRLA |
 | General video | 390 | MINERVA, Out the Window, AgentVidBench |
 | Vehicle | 456 | L2D, PIE, BDD-X |
@@ -30,7 +30,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 144 questions come with a picture of what to look for: a thing (55, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
-87 multi-part questions come on top of these, with 197 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
+115 multi-part questions come on top of these, with 283 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
 
 Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
 
@@ -78,7 +78,7 @@ This repository holds questions, answers and tools, **not video**. Smaller AV1 c
 
 - **The labels are not finished.** When 72 questions were checked against the footage, 58 were right, 3 were wrong and 11 were unclear or couldn't be judged.
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and a few hundred were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Over 40% haven't passed a check.** Leaving out copies, 3,764 of 6,366 questions, and 223 of the 250 parts of multi-part ones, have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. For 127 of these, all about CHIRLA, one of the two was the AI model that wrote the question from a full record of the footage. Only AI models have checked those. A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed. Another 1,841 have weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it. 318 have an open problem. Many others were corrected, and 25 of those need checking again. Some of those corrections change answers that were published with the footage; the original is kept in each question's history. The other 418 have no result yet. Five faulty traps were left out, and the hearing test was widened, after seeing the results; [labels.md](docs/labels.md) says what that changed. `merqa history --questions data/candidates` gives the current numbers.
+- **Over 40% haven't passed a check.** Leaving out copies, 3,853 of 6,457 questions, and 253 of the 283 parts of multi-part ones, have passed blind checks, in which an AI model that wasn't told the answer found the same one twice from the footage. For 246 of these, about CHIRLA and the Astoria webcam, one of the two was the AI model that wrote the question from a full record of the footage. Only AI models have checked those. A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed. Another 1,841 have weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it. 318 have an open problem. Many others were corrected, and 25 of those need checking again. Some of those corrections change answers that were published with the footage; the original is kept in each question's history. The other 420 have no result yet. Five faulty traps were left out, and the hearing test was widened, after seeing the results; [labels.md](docs/labels.md) says what that changed. `merqa history --questions data/candidates` gives the current numbers.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't fetch everything automatically.** About a quarter of the questions need footage you must get by hand or build.
 - **All the answers here are public.** Use this version for development, not for ranking systems.
