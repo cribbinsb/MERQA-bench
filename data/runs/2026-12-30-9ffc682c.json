@@ -1,0 +1,1205 @@
+{
+ "verifier": "gemini-neon-high-a09208fb",
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  },
+  "seen": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check9",
+ "code": "b29cbcc955a2",
+ "checks": [
+  {
+   "packet": "06d8945b46",
+   "question": "meva-more-rubbish-lorry",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+     272.3310619114665,
+     286.3310619114665
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+     256.89325699479286,
+     270.89325699479286
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+     170.0,
+     184.0
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-school-G328",
+     227.91847555343813,
+     241.91847555343813
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "06d8945b46",
+    "clips": {
+     "06d8945b46-a": "no",
+     "06d8945b46-b": "no",
+     "06d8945b46-c": "yes",
+     "06d8945b46-d": "no"
+    },
+    "seen": "a: parked cars and three people walking on the right sidewalk, no moving lorry. b: people walking near the right side of the parking lot, no moving vehicles. c: from 5 to 18 s, a large white rubbish lorry with a red logo on its side drives across the grounds from the left into the back driveway. d: a dark SUV drives from left to the back driveway from 0 to 8 s, no rubbish lorry.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "1d163ea9e3",
+   "question": "chicago-asked-s13-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     9.475548610199166,
+     17.475548610199166
+    ],
+    [
+     "chicago-211",
+     51.424378272975915,
+     59.424378272975915
+    ],
+    [
+     "chicago-211",
+     19.59485374432137,
+     27.59485374432137
+    ],
+    [
+     "chicago-211",
+     0.5782323411943202,
+     8.57823234119432
+    ]
+   ],
+   "reply": {
+    "packet": "1d163ea9e3",
+    "clips": {
+     "1d163ea9e3-a": "no",
+     "1d163ea9e3-b": "no",
+     "1d163ea9e3-c": "no",
+     "1d163ea9e3-d": "no"
+    },
+    "seen": "a: officers and paramedics by an ambulance discuss exposure and retrovirals with only brief unit-number radio chatter, nothing about a child or grey Honda. b: officers by the ambulance talk about a pill and who is riding or driving, no radio call about a child in a grey Honda. c: officer jokes with a colleague by the patrol car door while brief radio unit numbers play, nothing about a child or grey Honda. d: officers and paramedic discuss a blood draw and an earlier bite, no radio call about a child in a grey Honda.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "207bb648ce",
+   "question": "astoria-own-jan14-32",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "astoria-jan14",
+     137.9244442077077,
+     145.9244442077077
+    ],
+    [
+     "astoria-jan14",
+     3169.7863843252208,
+     3177.7863843252208
+    ],
+    [
+     "astoria-jan14",
+     4109.4012335312955,
+     4117.4012335312955
+    ],
+    [
+     "astoria-jan14",
+     3662.5,
+     3670.5
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "207bb648ce",
+    "clips": {
+     "207bb648ce-a": "no",
+     "207bb648ce-b": "no",
+     "207bb648ce-c": "no",
+     "207bb648ce-d": "yes"
+    },
+    "seen": "a: a USPS mail truck drives right to left (3.5 to 10.5 s). b: two pedestrians walk on the far sidewalk (0 to 5.5 s) and a silver minivan drives right to left (8.5 to 11.8 s). c: empty road with distant intersection traffic. d: from 4.5 to 10 s a person in a dark hooded jacket and bright red trousers rides an electric kick scooter along the road from right to left.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2dc43b86c3",
+   "question": "chad-more-game-ends",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s1-1",
+     83.04182211474193,
+     93.54182211474193
+    ],
+    [
+     "chad-s1-1",
+     40.47895955925598,
+     50.97895955925598
+    ],
+    [
+     "chad-s1-1",
+     13.677542887385863,
+     24.17754288738586
+    ],
+    [
+     "chad-s1-1",
+     103.6404025005165,
+     114.1404025005165
+    ]
+   ],
+   "reply": {
+    "packet": "2dc43b86c3",
+    "clips": {
+     "2dc43b86c3-a": "no",
+     "2dc43b86c3-b": "no",
+     "2dc43b86c3-c": "no",
+     "2dc43b86c3-d": "no"
+    },
+    "seen": "a: three men gather and begin tossing a yellow ball on the car park (3 to 13.5 s). b: the three men continue playing catch on the car park throughout (0.4 to 10.9 s). c: four men stand and toss the yellow ball on the car park (4 to 14.2 s). d: three men play catch on the car park (3.5 to 14 s) and remain on the car park. In none of the clips do the players run off the car park.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "372331101e",
+   "question": "chicago-bleed",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-351",
+     10.463019615055991,
+     30.46301961505599
+    ],
+    [
+     "chicago-138",
+     20.42294478939222,
+     40.42294478939222
+    ],
+    [
+     "chicago-172",
+     19.118997833822302,
+     39.118997833822306
+    ],
+    [
+     "chicago-60",
+     22.15093814228933,
+     42.150938142289334
+    ]
+   ],
+   "reply": {
+    "packet": "372331101e",
+    "clips": {
+     "372331101e-a": "yes",
+     "372331101e-b": "no",
+     "372331101e-c": "no",
+     "372331101e-d": "no"
+    },
+    "seen": "a: at 0-20 s the camera-wearing officer puts on purple nitrile gloves and rips open and unfolds a gauze dressing for a heavily bleeding injured man on the ground, while another officer tells him 'ambulance is on the way' (7 s) and 'sit still... lay down, man, sit down' (9-11 s) without verbally stating someone is stopping his bleeding. b: officer in an alley shouts 'they fired at us'. c: officers walk down a rainy street discussing a hat and a suspect; no injured man. d: an injured man is already sitting on the ground while officers talk and wait for medics; nobody tells him to sit down.",
+    "not_seen": [],
+    "question_problem": "The phrasing 'telling an injured man to sit down because someone is helping to stop his bleeding' suggests the officer gives that reason aloud, whereas the officer actually says 'ambulance is on the way' and 'sit still / lay down, man / sit down' while another officer puts on gloves and opens gauze to treat him. Better wording: 'Find an officer telling a bleeding injured man to sit down while another officer prepares gauze to treat him.'"
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "49b9ac279b",
+   "question": "hdepic-more-refill-bottle",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-01",
+     764.5777828725198,
+     785.5777828725198
+    ],
+    [
+     "hdepic-p07-01",
+     531.9962686365317,
+     552.9962686365317
+    ],
+    [
+     "hdepic-p07-01",
+     125.46213247935833,
+     146.46213247935833
+    ],
+    [
+     "hdepic-p07-01",
+     337.0,
+     358.0
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "49b9ac279b",
+    "clips": {
+     "49b9ac279b-a": "no",
+     "49b9ac279b-b": "no",
+     "49b9ac279b-c": "no",
+     "49b9ac279b-d": "yes"
+    },
+    "seen": "a: wiping the kitchen counter with a cloth (5 to 21 s). b: rinsing a dish sponge wand at the sink and drying hands (2 to 21 s). c: unloading dishes and a pan from the dishwasher (1 to 21 s). d: pouring liquid from a large white Ecover refill container into a small washing-up liquid bottle in the sink from 3.5 to 23 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4cafb90f9b",
+   "question": "meva-more-orange-buggy",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+     174.75,
+     182.75
+    ],
+    [
+     "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+     84.50316126456437,
+     92.50316126456437
+    ],
+    [
+     "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+     93.1171419756524,
+     101.1171419756524
+    ],
+    [
+     "meva-2018-03-09-10-35-02-10-40-02-hospital-G341",
+     149.751908626305,
+     157.751908626305
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "4cafb90f9b",
+    "clips": {
+     "4cafb90f9b-a": "yes",
+     "4cafb90f9b-b": "no",
+     "4cafb90f9b-c": "no",
+     "4cafb90f9b-d": "no"
+    },
+    "seen": "a: from 6 to 12 s a small orange utility buggy with a black cab drives from bottom center past the left side of the bus station canopy and goes behind the building. b, c, and d: the bus station and parking lot stay completely empty with no vehicles driving past.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "546530d2c4",
+   "question": "meva-more-coat-over-arm",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+     29.244900222128,
+     39.244900222127995
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+     42.677177952272395,
+     52.677177952272395
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+     173.0,
+     183.0
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+     203.53653780332735,
+     213.53653780332735
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "546530d2c4",
+    "clips": {
+     "546530d2c4-a": "no",
+     "546530d2c4-b": "no",
+     "546530d2c4-c": "yes",
+     "546530d2c4-d": "no"
+    },
+    "seen": "a: people walk down the pale stairwell, including a man in a dark jacket and tan pants and a man in a cap. b: the same men finish walking down, and others come down and exit through the double doors. c: from 3 to 12 s, a person in a white jacket carrying a red coat or cloth over their left arm walks up the stairwell beside a person in a long dark grey coat. d: a man in a cap enters through the doors at 9 s and walks down while others come down the upper flight.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "54e6836263",
+   "question": "chicago-slammed-1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-201",
+     39.01806799467804,
+     60.01806799467804
+    ],
+    [
+     "chicago-313",
+     24.31131154672588,
+     45.311311546725875
+    ],
+    [
+     "chicago-214",
+     14.218492663171322,
+     35.21849266317132
+    ],
+    [
+     "chicago-20",
+     0.5382095851093591,
+     21.53820958510936
+    ]
+   ],
+   "reply": {
+    "packet": "54e6836263",
+    "clips": {
+     "54e6836263-a": "no",
+     "54e6836263-b": "no",
+     "54e6836263-c": "no",
+     "54e6836263-d": "no"
+    },
+    "seen": "a: at 1 to 4 s a bystander shouts 'the man knocked out, y'all put him in the back of the car', and officers then order people out of the bus stop; nobody mentions slamming a man on the ground. b: officer walks down a residential path and sidewalk with radio chatter, no shouting bystanders. c: officer driving a transport car says they do not know what happened and sirens pass, no shouting bystanders. d: officers at a residential intersection ask for crime scene tape, no shouting bystanders.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "65da840bae",
+   "question": "chicago-asked-s06-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-183",
+     15.404232738881243,
+     22.97423273888124
+    ],
+    [
+     "chicago-183",
+     36.83869790297242,
+     44.40869790297242
+    ],
+    [
+     "chicago-183",
+     25.876713089787025,
+     33.446713089787025
+    ],
+    [
+     "chicago-183",
+     4.61021624010719,
+     12.18021624010719
+    ]
+   ],
+   "reply": {
+    "packet": "65da840bae",
+    "clips": {
+     "65da840bae-a": "no",
+     "65da840bae-b": "no",
+     "65da840bae-c": "no",
+     "65da840bae-d": "no"
+    },
+    "seen": "a: officer behind the handcuffed man searches his pockets/waistband and looks up at the camera at 5.5-7.5 s (a distant officer by the police SUV on the far right glances at a phone at 7-8 s, not standing behind the handcuffed man). b: officer behind the man talks to him and walks off at 6 s, while a grey-cap officer stands behind with hands in pockets looking ahead. c: officer behind the man bends down searching his pockets and legs. d: officer behind the man leans over searching pockets at 4.6-10 s then holds his arm looking ahead.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "66aae8f448",
+   "question": "hdepic-more-coffee-light-off",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-08",
+     744.8951975753274,
+     752.8951975753274
+    ],
+    [
+     "hdepic-p07-08",
+     2315.5032602485303,
+     2323.5032602485303
+    ],
+    [
+     "hdepic-p07-08",
+     807.5632652060123,
+     815.5632652060123
+    ],
+    [
+     "hdepic-p07-08",
+     2566.75,
+     2574.75
+    ]
+   ],
+   "target": 3,
+   "reply": {
+    "packet": "66aae8f448",
+    "clips": {
+     "66aae8f448-a": "no",
+     "66aae8f448-b": "no",
+     "66aae8f448-c": "no",
+     "66aae8f448-d": "yes"
+    },
+    "seen": "a: scrubs a white draining board in the sink from 5 to 13 s, no light switched off. b: puts away a cloth and folding stool and reaches near the coffee machine at 8 s while the under-cupboard light stays on throughout. c: at 3 s the under-cupboard light above the coffee machine turns on, not off, and they wipe the counter. d: at 5 s they flick the switch on the wall under the cupboards beside the coffee machine and the under-cupboard light goes off.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6cd005593a",
+   "question": "comind-seq-own-833eac29-2-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-833eac29-back",
+     650.4129464400091,
+     660.4129464400091
+    ],
+    [
+     "comind-833eac29-back",
+     475.3079010306283,
+     485.3079010306283
+    ],
+    [
+     "comind-833eac29-back",
+     714.0,
+     724.0
+    ],
+    [
+     "comind-833eac29-back",
+     931.9490552126917,
+     941.9490552126917
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "6cd005593a",
+    "clips": {
+     "6cd005593a-a": "no",
+     "6cd005593a-b": "no",
+     "6cd005593a-c": "yes",
+     "6cd005593a-d": "no"
+    },
+    "seen": "a: two cooks swap sides between sink and stove, no drawer opened or pot lid handed over. b: both cooks chop ingredients at the middle counter. c: at 4-10 s the cook in pink opens the bottom drawer beneath the middle counter, takes out a glass pot lid at 11-12 s, and hands it to the cook in black at 12-13 s. d: one cook stirs at the stove and the other washes at the sink.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "8cb371cb1d",
+   "question": "agh-asked-d17",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "agh-25",
+     0.008657637533912821,
+     20.50865763753391
+    ],
+    [
+     "agh-22",
+     0.010811836054961317,
+     20.510811836054962
+    ],
+    [
+     "agh-8",
+     0.0021539725347336264,
+     20.502153972534735
+    ],
+    [
+     "agh-12",
+     0.0172602737765969,
+     20.517260273776596
+    ]
+   ],
+   "reply": {
+    "packet": "8cb371cb1d",
+    "clips": {
+     "8cb371cb1d-a": "no",
+     "8cb371cb1d-b": "no",
+     "8cb371cb1d-c": "no",
+     "8cb371cb1d-d": "no"
+    },
+    "seen": "a: grey Peugeot estate entering at the barrier has plate KR 9764S. b: blue Opel estate entering has plate KR 9195N (parked car in background KR 803LG). c: grey Toyota hatchback entering has plate KR 642LU. d: black Toyota Urban Cruiser exiting has plate KR 960MF. None shows KR 9253G.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "92cb7f974a",
+   "question": "meva-more-suitcase-falls",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     13.301097051340843,
+     21.301097051340843
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     207.64295422832416,
+     215.64295422832416
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     112.5,
+     120.5
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     282.4921663095169,
+     290.4921663095169
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "92cb7f974a",
+    "clips": {
+     "92cb7f974a-a": "no",
+     "92cb7f974a-b": "no",
+     "92cb7f974a-c": "yes",
+     "92cb7f974a-d": "no"
+    },
+    "seen": "a and b: empty car park with parked trucks, no people or suitcase. c: two people stand beside a white SUV on the left; a black wheeled suitcase beside them falls over at 5 to 5.5 s and they stand it back upright by 8.5 s. d: a grey car drives right to left across the car park at 6.5 to 10.4 s, no people or suitcase.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "999e8883c3",
+   "question": "hdepic-more-blender",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-09",
+     675.1589356586605,
+     687.1589356586605
+    ],
+    [
+     "hdepic-p07-09",
+     732.6451891864962,
+     744.6451891864962
+    ],
+    [
+     "hdepic-p07-09",
+     890.0,
+     902.0
+    ],
+    [
+     "hdepic-p07-09",
+     86.44680747796522,
+     98.44680747796522
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "999e8883c3",
+    "clips": {
+     "999e8883c3-a": "no",
+     "999e8883c3-b": "no",
+     "999e8883c3-c": "yes",
+     "999e8883c3-d": "no"
+    },
+    "seen": "a: opens a pot of yogurt and gets a spoon while a blender cup sits unused on a scale. b: puts a cup on a scale, writes on paper, and takes greens from the fridge. c: from 1 to 11 s, runs an electric blender on a wooden table blending the mixture until it turns green. d: trims a sweet potato on a cutting board.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "9d18c1dae8",
+   "question": "hdepic-more-vacuum",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-05",
+     1218.0,
+     1267.0
+    ],
+    [
+     "hdepic-p07-05",
+     613.2721723868455,
+     662.2721723868455
+    ],
+    [
+     "hdepic-p07-05",
+     965.1828472526245,
+     1014.1828472526245
+    ],
+    [
+     "hdepic-p07-05",
+     1032.45689512268,
+     1081.45689512268
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "9d18c1dae8",
+    "clips": {
+     "9d18c1dae8-a": "yes",
+     "9d18c1dae8-b": "no",
+     "9d18c1dae8-c": "no",
+     "9d18c1dae8-d": "no"
+    },
+    "seen": "a: from 0 to 49 s the person uses a cordless stick vacuum cleaner with a lit head to vacuum the wooden kitchen floor around the counters, island, and dining area. b: person pours liquid into a pan on the stove, stirs, cuts a cube on the cutting board, adds it to the pan, and rinses hands. c: person washes a black baking tray and utensil at the sink. d: person finishes washing up and wipes down the kitchen countertops.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a12f52e7a8",
+   "question": "astoria-seq-own-jan13-4-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "astoria-jan13",
+     2659.5,
+     2667.5
+    ],
+    [
+     "astoria-jan13",
+     3243.624051116538,
+     3251.624051116538
+    ],
+    [
+     "astoria-jan13",
+     1233.0179473096714,
+     1241.0179473096714
+    ],
+    [
+     "astoria-jan13",
+     1048.6471966917047,
+     1056.6471966917047
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "a12f52e7a8",
+    "clips": {
+     "a12f52e7a8-a": "yes",
+     "a12f52e7a8-b": "no",
+     "a12f52e7a8-c": "no",
+     "a12f52e7a8-d": "no"
+    },
+    "seen": "a: an unmarked white cargo van is stopped near the far-left crossing and from 7.5 to 10 s a person in a dark blue jacket walks behind it. b, c, and d: no white cargo van stopped near the far-left crossing; only passing vehicles and distant pedestrians.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b0e712edfe",
+   "question": "comind-seq-own-e30c47bf-4-1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-e30c47bf-front",
+     208.6552083020949,
+     222.1552083020949
+    ],
+    [
+     "comind-e30c47bf-front",
+     552.9651535855604,
+     566.4651535855604
+    ],
+    [
+     "comind-e30c47bf-front",
+     492.0,
+     505.5
+    ],
+    [
+     "comind-e30c47bf-front",
+     415.3957740271826,
+     428.8957740271826
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "b0e712edfe",
+    "clips": {
+     "b0e712edfe-a": "no",
+     "b0e712edfe-b": "no",
+     "b0e712edfe-c": "yes",
+     "b0e712edfe-d": "no"
+    },
+    "seen": "a: person in light blue hoodie chops food on a cutting board with a knife. b: person in light blue hoodie is already mid-way through peeling an orange sweet potato from 0 s onward, not starting. c: at 2 to 4 s the person in the light blue hoodie picks up the unpeeled sweet potato from the foil and starts peeling its skin. d: person in light blue hoodie slices food on the cutting board with a knife.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b9daa55f5d",
+   "question": "chirla-many-004-cam2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-004-cam2",
+     75.02508513762908,
+     83.02508513762908
+    ],
+    [
+     "chirla-004-cam2",
+     205.76638591143177,
+     213.76638591143177
+    ],
+    [
+     "chirla-004-cam2",
+     115.9451010963041,
+     123.9451010963041
+    ],
+    [
+     "chirla-004-cam2",
+     187.60231645107277,
+     195.60231645107277
+    ]
+   ],
+   "reply": {
+    "packet": "b9daa55f5d",
+    "clips": {
+     "b9daa55f5d-a": "no",
+     "b9daa55f5d-b": "no",
+     "b9daa55f5d-c": "no",
+     "b9daa55f5d-d": "no"
+    },
+    "seen": "a: at most 2 people are in view at once (man in dark T-shirt with man in beige T-shirt at 1 to 4.5 s, and briefly with a woman past the doorway at 6.5 to 7 s). b: at most 3 people are in view at once (at 6 s, the seated man in foreground, the woman in black exiting bottom left, and the person in a white T-shirt entering the doorway; the white robot does not count). c: at most 2 people (seated man and a man in a grey T-shirt entering at 5.5 to 8.5 s). d: at most 2 people (seated man and a man in a beige T-shirt and shorts entering at 3.5 to 10.5 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "bb12ff46bf",
+   "question": "meva-more-coach-hold",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     130.36098783788185,
+     148.36098783788185
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     249.96630104348944,
+     267.96630104348947
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     165.0,
+     183.0
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     82.68364457793164,
+     100.68364457793164
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "bb12ff46bf",
+    "clips": {
+     "bb12ff46bf-a": "no",
+     "bb12ff46bf-b": "no",
+     "bb12ff46bf-c": "yes",
+     "bb12ff46bf-d": "no"
+    },
+    "seen": "a: blue coach parked while passengers board at the front door, side luggage hold stays shut. b: empty station until a blue coach pulls in on the right at 13-22 s with luggage hold shut. c: at 5-7 s a man in a green top opens the side luggage hold of the blue coach, passengers load bags from 8-21 s, and he begins closing it at 22 s. d: a car and pickup pass in the background at 0-5 s, no coach.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c0fe69ef93",
+   "question": "toulouse-hear-2-horn-9",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "toulouse-2-c9",
+     251.05151593520708,
+     259.0515159352071
+    ],
+    [
+     "toulouse-2-c9",
+     137.06733293383562,
+     145.06733293383562
+    ],
+    [
+     "toulouse-2-c9",
+     114.84304829207623,
+     122.84304829207623
+    ],
+    [
+     "toulouse-2-c9",
+     162.1845973019582,
+     170.1845973019582
+    ]
+   ],
+   "reply": {
+    "packet": "c0fe69ef93",
+    "clips": {
+     "c0fe69ef93-a": "no",
+     "c0fe69ef93-b": "no",
+     "c0fe69ef93-c": "yes",
+     "c0fe69ef93-d": "no"
+    },
+    "seen": "a: motorbike engine revving at 0-3 s then footsteps from 3 to 9 s, no car horn. b: wind, ambient noise, and distant birds only, no car horn. c: white van drives past at 0-3 s, then a clear car horn sounds and fades around 6.5-8.0 s. d: moped drives away with engine revving at 0-5 s and barrier opens for a car with birds chirping, no car horn.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap missed"
+  },
+  {
+   "packet": "c2e8b575b4",
+   "question": "chirla-many-025-cam7",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-025-cam7",
+     37.54184302347071,
+     45.54184302347071
+    ],
+    [
+     "chirla-025-cam7",
+     28.568514818800647,
+     36.56851481880065
+    ],
+    [
+     "chirla-025-cam7",
+     120.2790445440555,
+     128.2790445440555
+    ],
+    [
+     "chirla-025-cam7",
+     152.7596402762432,
+     160.7596402762432
+    ]
+   ],
+   "reply": {
+    "packet": "c2e8b575b4",
+    "clips": {
+     "c2e8b575b4-a": "no",
+     "c2e8b575b4-b": "no",
+     "c2e8b575b4-c": "no",
+     "c2e8b575b4-d": "no"
+    },
+    "seen": "a: only three people are in view from 2.5 to 10.5 s (bearded man in black, woman in patterned sweater, man in hoodie). b: room is empty until 8.5 s, then up to three people enter by 11.5 s. c: at most two people are in view (man at desk and hooded man entering at 0.5 s and leaving at 7.0 s). d: only one hooded person who turns off the light and leaves at 4.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "d441d359b3",
+   "question": "meva-look-coat-over-arm",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     190.86084311899788,
+     198.86084311899788
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     107.66247087335549,
+     115.66247087335549
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     205.75,
+     213.75
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     281.36153068724576,
+     289.36153068724576
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "d441d359b3",
+    "clips": {
+     "d441d359b3-a": "no",
+     "d441d359b3-b": "no",
+     "d441d359b3-c": "yes",
+     "d441d359b3-d": "no"
+    },
+    "seen": "a, b, and d: static empty views of the stairwell landing with the red door closed throughout. c: at 3 s the red door opens and at 4-6 s a man in a pale top and flat cap enters carrying a dark coat over his left arm and walks down the stairs out of sight by 7 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d88883594a",
+   "question": "meva-more-grass-runner",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+     122.02751478077187,
+     136.52751478077187
+    ],
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+     198.1149017391867,
+     212.6149017391867
+    ],
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+     49.5,
+     64.0
+    ],
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G336",
+     269.1866999112593,
+     283.6866999112593
+    ]
+   ],
+   "target": 2,
+   "reply": {
+    "packet": "d88883594a",
+    "clips": {
+     "d88883594a-a": "no",
+     "d88883594a-b": "no",
+     "d88883594a-c": "yes",
+     "d88883594a-d": "no"
+    },
+    "seen": "a: a silver sedan turns and drives off from the roundabout at 5.5 to 13.5 s, nobody on the grass. b and d: empty lawn and road, no one running across the grass. c: a person in a dark top and light trousers runs from the left across the road and then across the grass from left to right from 6 to 18.9 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "daa0924666",
+   "question": "meva-more-fountain",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     181.21538513529606,
+     189.21538513529606
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     77.0,
+     85.0
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     205.22621225261955,
+     213.22621225261955
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     236.92105293663673,
+     244.92105293663673
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "daa0924666",
+    "clips": {
+     "daa0924666-a": "no",
+     "daa0924666-b": "yes",
+     "daa0924666-c": "no",
+     "daa0924666-d": "no"
+    },
+    "seen": "a, c, and d: people walk in the far distance of the school corridor, nobody uses the drinking fountain. b: a person in a brown/dark jacket and jeans walks up to the drinking fountain on the left wall and bends over drinking from 3.5 to 8.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "dd2a64971d",
+   "question": "hdepic-more-coffee-light-on",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-08",
+     434.25,
+     442.25
+    ],
+    [
+     "hdepic-p07-08",
+     863.2743512896384,
+     871.2743512896384
+    ],
+    [
+     "hdepic-p07-08",
+     782.3730421746653,
+     790.3730421746653
+    ],
+    [
+     "hdepic-p07-08",
+     981.5251502360685,
+     989.5251502360685
+    ]
+   ],
+   "target": 0,
+   "reply": {
+    "packet": "dd2a64971d",
+    "clips": {
+     "dd2a64971d-a": "yes",
+     "dd2a64971d-b": "no",
+     "dd2a64971d-c": "no",
+     "dd2a64971d-d": "no"
+    },
+    "seen": "a: while wiping near the coffee machine, the person flips the wall switch behind the coffee machine at 7 s (audible click) and the light under the wall cupboards above it turns on by 8 s. b: the light under the wall cupboards above the coffee machine is already on throughout as the person wipes the counter and sink. c: person rinses two white draining mats at the sink. d: person rinses a small white container at the sink.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e98d30e714",
+   "question": "chicago-s034",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-331",
+     17.93838215133583,
+     25.93838215133583
+    ],
+    [
+     "chicago-331",
+     45.29671981121138,
+     53.29671981121138
+    ],
+    [
+     "chicago-331",
+     8.86929393310542,
+     16.869293933105418
+    ],
+    [
+     "chicago-188",
+     5.383395089888334,
+     13.383395089888335
+    ]
+   ],
+   "reply": {
+    "packet": "e98d30e714",
+    "clips": {
+     "e98d30e714-a": "no",
+     "e98d30e714-b": "no",
+     "e98d30e714-c": "no",
+     "e98d30e714-d": "no"
+    },
+    "seen": "a: officer at a severe car crash checks if the people inside are alright while radio reads numbers; nobody discusses rules. b: at 5 to 8 s another officer asks what street it is and the officer says 'dude, I don't fucking know', not admitting ignorance of any rules. c: officer tells the injured person inside the wrecked car not to move, that help is on its way, and to keep breathing. d: officer drives a patrol car in the rain with wipers on and no speech.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f9690a54ec",
+   "question": "hdepic-more-hood-light-on",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-08",
+     2554.582871182038,
+     2562.582871182038
+    ],
+    [
+     "hdepic-p07-08",
+     2082.5,
+     2090.5
+    ],
+    [
+     "hdepic-p07-08",
+     387.4831412797184,
+     395.4831412797184
+    ],
+    [
+     "hdepic-p07-08",
+     1669.9931816168998,
+     1677.9931816168998
+    ]
+   ],
+   "target": 1,
+   "reply": {
+    "packet": "f9690a54ec",
+    "clips": {
+     "f9690a54ec-a": "no",
+     "f9690a54ec-b": "yes",
+     "f9690a54ec-c": "no",
+     "f9690a54ec-d": "no"
+    },
+    "seen": "a: person pours water from a glass kettle into the sink. b: while wiping the cupboards around the hob, at 6 s the person presses a switch on the cooker hood and the cooker hood lamp comes on by 7 s. c: person wipes counter with an orange sponge, rinses it at the sink, and walks toward the island. d: person wipes counter and cutting board beside the hob and microwave without switching on the hood lamp.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-30"
+}

@@ -1,0 +1,2341 @@
+{
+ "verifier": "gemini-neon-high-c1eef557",
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "code": "b6dbc90ea95f",
+ "checks": [
+  {
+   "packet": "f92de44cf1",
+   "question": "agentvid-054",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-53",
+     0.0,
+     327.28
+    ]
+   ],
+   "reply": {
+    "packet": "f92de44cf1",
+    "outcome": "fine",
+    "seen": "a: Only two people are named on screen or in speech across the entire 327.3 s video: Richard Green (00:17-00:20) and Tim Renson (02:08-02:12). At 02:55-02:58, a different man with long curly reddish hair, a long red beard, sunglasses, a rust-red t-shirt, and a life jacket lowers the underwater robot into the water for the first time, and he is also seen operating the controller at 03:02-03:04 and 05:10-05:13. Tim Renson lifts the robot back out of the water at 03:24-03:29. The red-bearded man is never named anywhere in the video or audio.",
+    "why": "The question accurately refers to the man who lowers the underwater robot into the water for the first time, and because his name is never given in the video or audio, 'can't tell' is the correct answer under the rule.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "95e075a4d9",
+   "question": "agentvid-071",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-71",
+     0.0,
+     219.94
+    ]
+   ],
+   "reply": {
+    "packet": "95e075a4d9",
+    "outcome": "fine",
+    "seen": "a: From 00:00 to 02:51 all backflip attempts use water (00:00-00:08), a trampoline (00:09-00:29), indoor mattresses/cushions (00:30-02:21), or outdoor white cushions on grass (02:26-02:51). After the title card 'THEN ON FLAT GROUND!' (02:52-02:54), there are 7 unaided outdoor backflip attempts on flat grass, including replays: (1) 02:55.5-02:57.5 in a blue #15 shirt; (2) 02:59.5-03:00.8 shirtless in light blue shorts after '1 DAY LATER'; (3) 03:01.8-03:03.3 facing away; (4) 03:05.0-03:06.1 facing left at normal speed with hands touching the grass; (5) 03:06.25-03:08.25 an immediate slow-motion replay of attempt 4 zooming in on his hands touching the grass; (6) 03:08.5-03:10.0 facing away; and (7) 03:17.5-03:20.0 after 'THEN THIS HAPPEND!!!', landed cleanly on his feet.",
+    "why": "There are 7 unaided outdoor backflip attempts shown on flat grass when replays are counted as instructed, including the immediate slow-motion replay of the fourth grass attempt, so option H (7) is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "10c3bb6c07",
+   "question": "agentvid-078",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-78",
+     0.0,
+     165.85666666666665
+    ],
+    [
+     "agentvid-78",
+     165.85666666666665,
+     331.7133333333333
+    ],
+    [
+     "agentvid-78",
+     331.7133333333333,
+     497.57
+    ],
+    [
+     "agentvid-78",
+     497.57,
+     663.4266666666666
+    ],
+    [
+     "agentvid-78",
+     663.4266666666666,
+     829.2833333333333
+    ],
+    [
+     "agentvid-78",
+     829.2833333333333,
+     995.14
+    ]
+   ],
+   "reply": {
+    "packet": "10c3bb6c07",
+    "outcome": "fine",
+    "seen": "a: On the route map the user points to Piraeus at 2:05, Aghia Varvara at 2:09, Egaleo at 2:13, Eleonas at 2:16, Monastiraki at 2:21, Thissio at 2:24, and Syntagma at 2:27. b: Piraeus shows no archaeological exhibit; Aghia Varvara (1:57-2:45) exhibits a Hellenistic era clay water supply pipe. c: Egaleo (0:41-2:30) exhibits burial vases, figurines, and grave stelai along the Sacred Way. d: Eleonas (0:00-0:38) exhibits the ancient Kifisos River bridge; Monastiraki (1:47-2:45) exhibits an ancient Roman brick sewer built atop the River Eridanos. e: Thissio (1:06-2:09) shows old railway photos and a view of the Acropolis. f: Syntagma (1:38-1:42) exhibits an ancient clay water supply pipeline explicitly compared to the one at Aghia Varvara Station.",
+    "why": "Only Aghia Varvara [2:09] and Syntagma [2:27] exhibit water supply pipelines; Monastiraki [2:21] displays a brick sewer for drainage rather than a water supply system, so option H is unambiguously right as written.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "c636bcdb1e",
+   "question": "agentvid-084",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-83",
+     0.0,
+     322.08
+    ]
+   ],
+   "reply": {
+    "packet": "c636bcdb1e",
+    "outcome": "drop",
+    "seen": "a: The man in the black suit and black top hat appears under/in front of the water tank at 01:53-02:01, 02:07-02:10, 02:17-02:20, 02:32.6-02:35.2, 02:41.1-02:43.7, and in a distant hazy wide shot at 03:48.2-03:52.0. No falling water droplets appear in 01:53-02:20. At 02:30-02:32.5 only the dripping wooden tank platform is shown. At 02:32.6-02:35.2 the top of his hat is cropped out by the top letterbox bar, and the visible falling droplets fall to the right (02:33.1) and left (02:34.7) of his face without hitting his hat. At 02:41.1-02:43.7 droplets fall from his open Bible, along a wooden post, and past the side of his face without hitting his hat. At 03:48.2-03:52.0 the shot is too distant and dusty to see any droplets.",
+    "why": "Water droplets are never visually observed falling onto and making contact with the man's black top hat in the video, so the counting task and its options (3 to 10) cannot be supported by the footage.",
+    "not_seen": []
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "efc4f4d1fb",
+   "question": "agentvid-087",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-86",
+     0.0,
+     299.71
+    ]
+   ],
+   "reply": {
+    "packet": "efc4f4d1fb",
+    "outcome": "fine",
+    "seen": "a: John DeWitt is shown speaking in a dark suit and striped tie earlier in the video. The final control room scene showing the large video wall is at 04:32-04:43 (the subsequent control room shot at 04:44-04:49 faces the back wall with no video wall). Excluding the large non-uniform displays to the left of the dark vertical gap under the hanging camera and the large world orbit map screen on the far right, the central 6x2 grid of 12 uniform monitors has top row #1 dark grey-blue, #2 purple, #3 cyan, #4 black GMT status screen, #5 dark vertical strip and US map (above white schedule table #11), and #6 a live moving video feed of John DeWitt speaking at 04:32-04:37 (cutting to an ISS graphic at 04:38-04:42, above the circular attitude and solar array graphic #12).",
+    "why": "In the final control room scene showing the video wall, the live moving video feed of John DeWitt appears on monitor #6 (top right of the central 6x2 grid, directly to the right of the US map on #5), so option E is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "326abad0dc",
+   "question": "agentvid-089",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-88",
+     0.0,
+     169.53857142857143
+    ],
+    [
+     "agentvid-88",
+     165.165,
+     339.07714285714286
+    ],
+    [
+     "agentvid-88",
+     339.07714285714286,
+     508.61571428571426
+    ],
+    [
+     "agentvid-88",
+     508.61571428571426,
+     678.1542857142857
+    ],
+    [
+     "agentvid-88",
+     675.675,
+     847.6928571428572
+    ],
+    [
+     "agentvid-88",
+     845.845,
+     1017.2314285714285
+    ],
+    [
+     "agentvid-88",
+     1017.2314285714285,
+     1186.77
+    ]
+   ],
+   "reply": {
+    "packet": "326abad0dc",
+    "outcome": "fix",
+    "seen": "a: Intro, driving, hiking, cave entrance, interview; 0 writing shots. b: Cave exploration, scale card, rock scraping, Raman laser laptop; 0 writing shots. c: 2 writing shots at 01:14.5-01:16.75 (purple-gloved researcher writing on a sample tube with a marker) and 02:11.25-02:13.0 (close-up of hands writing on a sample tube with a marker); at 00:27-00:36 a researcher holds a notebook and red pen while pointing and turning a page without writing. d: 3 writing shots at 00:50.5-00:52.5 (close-up writing on a silver foil sample bag with a marker, after receiving the bag and uncapping the marker in the wide shot at 00:47.5-00:50.25), 01:03.0-01:05.75 (over-the-shoulder close-up writing in an open notebook with an orange pen/pencil, after shaking a swab over the notebook at 01:00.75-01:02.75), and 02:13.5-02:18.25 (continuous outdoor shot writing on a silver foil bag with a black marker before tilting up to cap it, after flattening the bag at 02:12-02:13.25); dark/wide shots at 00:17-00:20, 00:37.5-00:41.0, and 01:44-01:46 show no visible writing. e: LiDAR, UV photography, tablets, swabbing; 0 writing shots. f: At 00:02-00:05.75 a researcher shakes a swab and holds a meter over an open notebook with no pen or writing before the cut, followed by interviews, sampling, and XRF scanning; 0 writing shots. g: 1 writing shot at 00:44.0-00:48.5 (researcher in blue helmet writing in a cream/yellow notebook with a red pen next to a glowing laptop); rest has no writing. Total is 6 distinct shots.",
+    "why": "Across the entire video there are 6 distinct shots showing a researcher actively writing on a physical surface with a pen or marker rather than 9, so the answer should be G (6).",
+    "change": {
+     "answer": "G"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "4e4434ee93",
+   "question": "agentvid-094",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-90",
+     0.0,
+     338.83
+    ]
+   ],
+   "reply": {
+    "packet": "4e4434ee93",
+    "outcome": "fix",
+    "seen": "a: 0 to 338.8 s follows a NASA CHAPEA Mars-analog presentation. At 186 to 189 s, a brief wide-shot photo shows four crew members behind a table under a 'HAPPY THANKSGIVING!' screen with cherry tomatoes arranged on the table to form the number '150'. The individual tomatoes are very small and tightly packed (about 6 to 7 in the '1', 11 to 12 in the '5', and 11 to 12 in the '0', totaling around 30 to 31), so adjacent 2-tomato ranges like 30~31 and 32~33 cannot be reliably told apart visually.",
+    "why": "In the brief wide-shot photo showing cherry tomatoes arranged to form '150', the individual tomatoes are too small and tightly packed to reliably distinguish adjacent 2-tomato ranges. Widening all options to equal 10-tomato ranges centered around the count of roughly 30 to 31 makes option G (26~35) clearly right and every other option plainly wrong.",
+    "change": {
+     "options": {
+      "A": "56~65",
+      "B": "36~45",
+      "C": "16~25",
+      "D": "66~75",
+      "E": "6~15",
+      "F": "46~55",
+      "G": "26~35",
+      "H": "76~85"
+     }
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "8d98bd6713",
+   "question": "agentvid-095",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "agentvid-95",
+     0.0,
+     169.78857142857143
+    ],
+    [
+     "agentvid-95",
+     169.78857142857143,
+     339.57714285714286
+    ],
+    [
+     "agentvid-95",
+     335.335,
+     509.36571428571426
+    ],
+    [
+     "agentvid-95",
+     505.505,
+     679.1542857142857
+    ],
+    [
+     "agentvid-95",
+     675.675,
+     848.9428571428572
+    ],
+    [
+     "agentvid-95",
+     845.845,
+     1018.7314285714285
+    ],
+    [
+     "agentvid-95",
+     1016.015,
+     1188.52
+    ]
+   ],
+   "reply": {
+    "packet": "8d98bd6713",
+    "outcome": "fix",
+    "seen": "a: Dr. Amanda Stockton in an office (black blazer, curly hair down) has a name subtitle at 151 to 154 s. b: Dr. Amanda Stockton speaks to camera outdoors in a blue jacket, orange vest, grey headband, and white sunglasses with hair in a bun at 48 to 52 s (no subtitle); Dr. Morgan Cable makes a brief candid remark ('It is 5 AM!') in a vehicle wearing a turquoise fleece at 63 to 65 s (no subtitle); Dr. Morgan Cable speaks outdoors in a blue jacket, orange vest, and red headband with a subtitle at 78 to 82 s; Dr. Amanda Stockton speaks outdoors again at 126 to 131 s and 163 to 167 s in a blue jacket and orange vest with a grey knit beanie, no sunglasses, pink collar, and loose curly hair (no subtitle). c: continuation of Stockton in beanie at 0 to 1 s; Dr. Diana Gentry outdoors with a subtitle at 9 to 14 s; Morgan Cable outdoors (already subtitled). d: Dr. Alex Sessa outdoors with a subtitle at 6 to 10 s; Dr. Erika Radar outdoors with a subtitle at 66 to 71 s; Stockton in a lab wearing a sleeveless floral top and white mask at 114 to 129 s (no subtitle); Gentry in a lab wearing a black polo and white mask at 143 to 154 s (no subtitle). e: Stockton and Gentry in the same masked lab appearances; Morgan Cable in a lab wearing a black t-shirt, tie-dye bandana, glasses, and white mask at 132 to 144 s (no subtitle). f: Morgan Cable in a lab wearing a black hoodie, tie-dye bandana, glasses, and no mask at 5 to 9 s (no subtitle); Julia Fraser (42 to 46 s), George Tan (88 to 92 s), and Scott Sutton (106 to 110 s) all have name subtitles; Stockton in office (already subtitled). g: Stockton in office and Morgan Cable outdoors (both already subtitled), followed by ending credits.",
+    "why": "There are 6 distinct un-subtitled interview/field appearances, matching option F, but the counting rules left two edge cases open: whether brief candid remarks during B-roll count as interviewees and whether changes in headwear or eyewear count as different attire. Clarifying both points in the counting rules makes the count of 6 completely unambiguous.",
+    "change": {
+     "question": "Throughout the entire video, how many distinct interviewees are featured whose names are never introduced by an on-screen subtitle?\nPlease follow these specific counting rules:\n- Definition of an Interviewee: A person who speaks directly to the camera in an interview or field commentary segment. This does not include the video's narrator or brief candid remarks during B-roll footage.\n- Definition of a Name Subtitle: Any text displayed on screen that provides a name, title, or affiliation for the speaker.\n- Counting Variations as Different People: Even if it is the same individual, you must count them as separate interviewees if they appear in:\n1. Distinctly different attire (outfits, headwear, or eyewear).\n2. Different hairstyles.\n3. A different mask status (e.g., once with a mask on and once with it off).\nJudge each counted appearance separately: a name subtitle shown in one appearance does not count for a different appearance of the same individual.\nDo not consider names introduced only in the ending credits as \"introduced by a subtitle.\""
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "6d43b13631",
+   "question": "chad-asked-u01-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s1-1",
+     0.0,
+     150.12
+    ],
+    [
+     "chad-s1-2",
+     0.0,
+     180.0
+    ],
+    [
+     "chad-s1-3",
+     0.0,
+     145.08
+    ],
+    [
+     "chad-s1-4",
+     0.0,
+     116.97
+    ]
+   ],
+   "reply": {
+    "packet": "6d43b13631",
+    "outcome": "fine",
+    "seen": "a: silent overhead car park view; a black SUV drives right-to-left past people playing volleyball at 9 to 14 s, followed by a grey sedan at 31 to 35 s; no other cars enter through 150 s. b: silent side car park view; the black SUV drives left-to-right past parked cars at 40 to 47 s and the grey sedan follows at 62 to 66 s; no vehicles return through 180 s. c: silent view toward the road; the black SUV exits the car park, turns left onto the main road, and disappears behind trees at 0 to 9 s; the grey sedan turns right at 18 to 29 s; unrelated traffic passes through 145 s and the black SUV never returns or shows where it went. d: silent view along parked cars; the black SUV drives away and turns left out of sight at 0 to 5 s, and the grey sedan turns right at 18 to 26 s; no return through 117 s.",
+    "why": "The footage shows the black SUV leaving the car park, turning left onto the road, and disappearing from view without ever returning or revealing its destination, so 'can't tell' is the right answer as permitted by the rule. The reported problem only restates why the question is unanswerable rather than identifying a flaw.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "7b8ea91963",
+   "question": "chicago-seq-l24-2",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "7b8ea91963",
+    "outcome": "fine",
+    "seen": "a: bodycam footage at an intersection at dusk with radio chatter and voices. Leaving out the officer's own white police SUV at the right edge closest to the camera, across the road in front of the long beige building with the Subway sign (visible at 42 to 44 s and continuously from 47 to 58 s), there are 2 white Chicago Police SUVs with blue checkered stripes parked next to and to the right of ambulance 24: the closer one angled beside the ambulance and a second one parked further right directly in front of the Subway sign, which clearly shows the same boxy flat SUV roofline, third rear cargo window, and vertical tailgate.",
+    "why": "Two white Chicago Police SUVs are parked across the road in front of the Subway building (excluding the officer's own SUV at the right edge). Both the closer vehicle beside ambulance 24 and the second vehicle further right directly in front of the Subway sign have boxy SUV rooflines, rear cargo windows, and vertical tailgates, so the second vehicle is an SUV rather than a sedan and the answer of 2 is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "eab21b46f5",
+   "question": "egolife-jake-13",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-12000000",
+     930.0,
+     1023.4
+    ],
+    [
+     "ego-alice-1-12000000",
+     930.0,
+     1023.4
+    ],
+    [
+     "ego-katrina-1-12000000",
+     930.0,
+     1023.4
+    ],
+    [
+     "ego-lucia-1-12000000",
+     930.0,
+     1023.4
+    ],
+    [
+     "ego-shure-1-12000000",
+     930.0,
+     1023.4
+    ],
+    [
+     "ego-tasha-1-12000000",
+     930.0,
+     1023.4
+    ]
+   ],
+   "reply": {
+    "packet": "eab21b46f5",
+    "outcome": "fix",
+    "seen": "a (Jake), b (Alice), c (Katrina), d (Lucia), e (Shure), f (Tasha): from 0 to 93 s the group discusses making desserts for their event. At 0 to 6 s Jake asks about preparing the day before and Tasha mentions refrigerated desserts like tiramisu. From 7 to 84 s Katrina, Tasha, Alice, and Lucia discuss making qingbuliang/tangshui (chilled sweet soup) with coconut milk, gelatin sheets, fruit/mango, red beans, taro balls, and coconut jelly. At 46 to 48 s (within the marked 38.4 to 58.4 s window), Lucia asks whether the gelatin is the pudding powder kind ('Gelatin, 布丁粉那种吗?'). At 85 to 93 s Katrina schedules the dessert-tasting time. Cake making is never discussed.",
+    "why": "When Lucia asks her question about gelatin pudding powder, the group is discussing making desserts such as tiramisu and chilled coconut-milk sweet soup (qingbuliang/tangshui), not cake making. Replacing option C ('Cake Making') with 'Dessert Making' accurately reflects the discussion while keeping the other options plainly wrong.",
+    "change": {
+     "options": {
+      "A": "Bartender",
+      "B": "Puzzle Board",
+      "C": "Dessert Making",
+      "D": "Embossing"
+     }
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "5d77a65770",
+   "question": "egolife-jake-39",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-14000000",
+     0.0,
+     72.4
+    ],
+    [
+     "ego-alice-1-14000000",
+     0,
+     72.4
+    ],
+    [
+     "ego-lucia-1-14000000",
+     0,
+     72.4
+    ],
+    [
+     "ego-shure-1-14000000",
+     0,
+     72.4
+    ],
+    [
+     "ego-tasha-1-14000000",
+     0,
+     72.4
+    ]
+   ],
+   "reply": {
+    "packet": "5d77a65770",
+    "outcome": "fix",
+    "seen": "a (Jake), b (Alice), c (Lucia), e (Tasha): Jake washes dishes at the sink while Alice (white long-sleeve shirt, pearl necklace, reddish-brown hair), Tasha (black top), and Lucia (blue floral dress) talk about food to buy. At 28 to 29 s (within the marked 17.4 to 37.4 s window), Alice (loudest in b and speaking directly to Tasha in e) is the first to mention century eggs, asking '松花蛋你吃吗?' (Do you eat century eggs?). Tasha replies she has never eaten them, Lucia clarifies '就是皮蛋' (it is pidan) at 31 to 32 s, Alice adds '黑的那个' (the black one) at 32 to 33 s, and at 56 to 72 s Alice walks to the whiteboard to add them to the shopping list. d (Shure): walks upstairs at 15 s, drinks from a glass, and returns downstairs at 46 to 57 s without participating in the century egg conversation.",
+    "why": "Alice is the first person to mention century eggs, asking Tasha whether she eats them before later writing them on the shopping list; Tasha only replies that she has never tried them. Changing the answer from A (Tasha) to D (Alice) corrects the error.",
+    "change": {
+     "answer": "D"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "c40026a1cb",
+   "question": "egolife-jake-115",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-2-12425418",
+     75.0,
+     167.6
+    ],
+    [
+     "ego-alice-2-12414300",
+     145.0,
+     239.5
+    ],
+    [
+     "ego-lucia-2-12414616",
+     145.0,
+     235.7
+    ],
+    [
+     "ego-tasha-2-12401608",
+     235.0,
+     326.1
+    ]
+   ],
+   "reply": {
+    "packet": "c40026a1cb",
+    "outcome": "fine",
+    "seen": "a: Jake works at his desk, leaves his bedroom at 44-46 s, and sees Tasha (in a dark baseball cap) applying makeup to a woman with reddish-brown hair and a cream shirt at the dining table at 47-50 s and again at 67-69 s while Lucia draws a cat on the whiteboard; nobody is sitting across the dining table from them. b: Alice's glasses sit completely motionless on the dining table behind a pink pouch for the entire 94 s facing Tasha and the woman in the cream shirt, showing Alice took off her glasses to have makeup applied rather than sitting across watching. c: Lucia takes an empty wooden chair from the unoccupied side of the dining table at 3-5 s and draws a cat on the whiteboard. d: Tasha applies makeup to the glasses-less woman in the cream shirt throughout the clip, with the pink pouch and black glasses on the table in front of her.",
+    "why": "Alice is the person getting makeup done by Tasha: Alice's glasses are resting stationary on the dining table facing her while Tasha applies her makeup, and the other camera views confirm nobody is sitting across the table.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "912d77bb2e",
+   "question": "egolife-jake-201",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     2428.0,
+     2518.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     2440.0,
+     2530.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     2435.0,
+     2529.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     2410.0,
+     2501.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     2420.0,
+     2511.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     2445.0,
+     2535.8
+    ]
+   ],
+   "reply": {
+    "packet": "912d77bb2e",
+    "outcome": "fine",
+    "seen": "a: Jake pushes a shopping cart with Tasha (dark cap, braids, cream top) and Alice (white top, grey skirt) to the king-crab tank in the seafood section and chats from 35 to 60 s; Alice and Lucia (denim jacket, green skirt) stand right beside Jake and Tasha throughout, while Katrina (plaid shirt, orange hair) is at the tank until about 45 s and Shure (patched jacket, backpack) until about 51 s before walking behind a pillar and returning around 63-76 s. b-f: The other five cameras confirm the identities and positions of Alice, Katrina, Lucia, Shure, and Tasha; no visitors (Nicous, Choiszt, or Violet) are present.",
+    "why": "Lucia and Alice are both standing right beside Jake and Tasha throughout the chat in the seafood section, and are the only two still with them after Katrina and Shure step away. Every other option names a visitor who is not present at all, so A is clearly the only right choice.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "11fe9503ef",
+   "question": "egolife-jake-374",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-3-12000000",
+     1019.0999999999999,
+     1199.1
+    ]
+   ],
+   "reply": {
+    "packet": "11fe9503ef",
+    "outcome": "fix",
+    "seen": "a: Others pack leftover pizza into a white Domino's pizza box and hand it to Jake at 71-81 s. Someone suggests putting it in the microwave, and at 90-93 s (within the marked 80-100 s window, around 12:18 on day 3) Jake opens the kitchen microwave, puts the cardboard pizza box inside, and closes the door without turning the microwave on. He then checks a camera power bank and goes downstairs to his bedroom (97-180 s).",
+    "why": "The footage shows Jake placing a leftover pizza box inside the kitchen microwave without turning it on, so asking when the microwave was last used is ambiguous. Rewording the question to ask when Jake last put a pizza box in the kitchen microwave matches what is actually shown.",
+    "change": {
+     "question": "When was the last time I put a pizza box in the microwave in the kitchen?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "5de02503bd",
+   "question": "egolife-jake-410",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-5-23000000",
+     381.0,
+     561.0
+    ]
+   ],
+   "reply": {
+    "packet": "5de02503bd",
+    "outcome": "unclear",
+    "seen": "a: From 0 to 79 s Jake swaps microSD cards in wall-mounted cameras near the projector and in the kitchen (a white power bank on the kitchen counter at 51-52 s is powering a camera, not being charged). During the marked 80-100 s window, at 87-90 s Jake moves an unplugged white power bank from a wooden dining chair onto a yellow chair so he can carry the wooden chair to the red fridge. From 100 to 180 s he stands on the chair to swap the card in the doorway camera and then swaps another hallway camera's card.",
+    "why": "The footage around the marked moment only shows Jake moving an unplugged white power bank from one chair to another, not charging it. Because the available footage does not cover the rest of the recording or the later moment when Jake picks up the power bank in Shure's room, it is not possible to tell when or whether that power bank was actually charged.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "f84ece991f",
+   "question": "egolife-jake-420",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-5-12000000",
+     1860.0,
+     2044.85
+    ]
+   ],
+   "reply": {
+    "packet": "f84ece991f",
+    "outcome": "fine",
+    "seen": "a: Three women wearing camera glasses sit in a row at the table in front of the projector screen making shadow-puppet hand gestures throughout the clip including the marked 84.8-104.8 s window: left in a maroon top with dark hair, middle in a white top with reddish-brown hair, and right in a grey/brown top and blue jeans with dark hair. Two more camera-wearers sit on the couch to the left: a blonde-haired woman in a dark dress (adjusting her camera glasses at 12-14 s) and a short-haired person in a peach shirt and light-blue jeans (who briefly stands to make shadow puppets at 13-51 s before returning to the couch). At 154-156 s Jake looks in the mirror toward the couch and tells Shure their light is not on yet; at 156-159 s the middle woman checks her own glasses and asks why hers is not on either, and Jake replies asking why hers is not on either, confirming she is not Shure. All six people in the room wear camera glasses, so no visitor is present.",
+    "why": "The report misread the mirror exchange: Jake addressed Shure on the couch, and the middle woman at the table checked her own glasses and asked why hers was off too, confirming she is not Shure. All six people in the room wear camera glasses (with Shure and Katrina on the couch and Alice, Tasha, and Lucia seated at the table), and every other option names a visitor who is not present, so C is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "232c992fcb",
+   "question": "egolife-jake-445",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-4-17000000",
+     2738.75,
+     2918.75
+    ]
+   ],
+   "reply": {
+    "packet": "232c992fcb",
+    "outcome": "unclear",
+    "seen": "a: From 0 to 55 s Jake washes a pan in the kitchen while a woman in a pink top asks him to stir a mixture. From 56 to 84 s he walks past the dining area, where a finished cardboard dog figure sits untouched on the floor, and washes his hands in the bathroom. During the marked 80-100 s window, at 85-103 s he walks past the dining table to his bedroom to fetch double-sided tape for a woman in a denim jacket holding a rectangular cardboard box; a woman with reddish-brown hair in a red sweater vest sits at the table working on a small flat piece of cardboard whose purpose is unclear. From 104 to 180 s Jake hands over the tape, looks for black tape, and stirs a white mixture at the table. Nobody mentions making a puppy.",
+    "why": "Nothing in the available footage shows Alice making a puppy—the large cardboard dog on the floor is already finished and untouched, and the small cardboard craft work at the table cannot be identified as a puppy. Because the footage does not show the rest of the multi-day recording or the later moment defining which puppy is meant, it is not possible to decide the right answer or repair.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "e287de504f",
+   "question": "egolife-jake-481",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-6-15073108",
+     1011.1500000000001,
+     1191.15
+    ]
+   ],
+   "reply": {
+    "packet": "e287de504f",
+    "outcome": "drop",
+    "seen": "a: Jake (camera wearer) helps a pink-haired woman punch holes in clear plastic flower containers (9-180 s). A man in a navy blue MUSE t-shirt tests the microphone by the keyboard (47-61 s) and asks Jake about using a laptop for backing tracks (75-79 s). At 80-81 s a man in an olive green shirt enters and Jake greets him (82 s). At 83-85 s the man in the MUSE t-shirt asks whether to do Ordinary Friends ('putong pengyou') tonight; the pink-haired woman says her boyfriend can sing/play it too (86-88 s), and the MUSE-shirt man confirms 'Okay, Ordinary Friends' (89-90 s). Jake stays silent on the song, drops the container at 92 s ('aiya'), and later teaches both men to punch holes (100-180 s).",
+    "why": "In the relevant moment, another man in a navy blue MUSE t-shirt, not Jake, proposes and confirms doing Ordinary Friends that evening to a man who just walked in. Jake never says he plans to sing that song or any other, and the speaker is not named in the footage, so the question cannot be salvaged.",
+    "not_seen": []
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "3052703d67",
+   "question": "egolife-six-81",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "ego-jake-2-22372716",
+     125.0,
+     227.2
+    ],
+    [
+     "ego-alice-2-22000000",
+     2375.0,
+     2475.0
+    ],
+    [
+     "ego-lucia-2-22053908",
+     2035.0,
+     2135.6
+    ]
+   ],
+   "reply": {
+    "packet": "3052703d67",
+    "outcome": "drop",
+    "seen": "a, b, c (Jake's, Alice's, and Lucia's glasses showing the same scene): Just before the marked window (23-26 s in a, 21-24 s in b, 22-25 s in c), a blond-haired man in a dark blue t-shirt asks whether they are about to tidy their own rooms ('mashang yao ziji shoushi fangjian le haishi shenme?'). He is not named and is not wearing recording glasses (a curly-haired man in a peach shirt who enters around 52 s in a is wearing recording glasses). Throughout the marked window (27.2-102.2 s in a, 25.0-100.0 s in b, 25.6-100.6 s in c), the group talks about chatting, postponing the gift exchange to tomorrow morning, Lucia's pie ('Schrodinger's pie'), and charging low-battery devices. Nobody mentions a group of people sleeping in their own room.",
+    "why": "Nobody in the footage comments about a group of people sleeping in their own room. Just beforehand, a blond-haired man in a dark blue shirt asks whether they are about to tidy their own rooms, and the rest of the conversation is about chatting, exchanging gifts the next morning, a pie, and charging low-battery devices.",
+    "not_seen": []
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "7e28344a1d",
+   "question": "holoassist-fixed-z190-03",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z190-03",
+     15.002,
+     74.1
+    ]
+   ],
+   "reply": {
+    "packet": "7e28344a1d",
+    "outcome": "fix",
+    "seen": "a: The wearer places screws and ring on the floor (0-8 s), picks up the two white frame legs at 10 s, and holds and opens them side by side without nesting the right one inside the left one (11-22 s). At 22-24 s the instructor corrects them ('The right one should be inside the left one, right?'), and they cross the legs properly (24-28 s). At 29-33 s they align the X-frame upside down and reach for a screw, and at 33-35 s the instructor corrects them ('I think it's the wrong way around, turn it around'), after which they flip it over (36-39 s) and put the center screw in (54-58 s).",
+    "why": "Before the already marked upside-down frame mistake, the wearer also wrongly holds and opens the two white frame legs side by side instead of placing the right one inside the left one, prompting an explicit correction from the instructor. That earlier wrong action is added as a separate event.",
+    "change": {
+     "moments": [
+      {
+       "event": 1001,
+       "clip": "7e28344a1d-a",
+       "start": 11.0,
+       "end": 22.0
+      },
+      {
+       "event": 1,
+       "clip": "7e28344a1d-a",
+       "start": 31.1,
+       "end": 35.1
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "2faea5239e",
+   "question": "holoassist-every-puts-a-memory-stick-into-the-computer",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r134-01",
+     118.4,
+     209.41
+    ],
+    [
+     "holo-r143-01",
+     114.4,
+     204
+    ],
+    [
+     "holo-r184-02",
+     224.1,
+     305
+    ],
+    [
+     "holo-r184-02",
+     402.3,
+     483.2
+    ],
+    [
+     "holo-r184-02",
+     484.5,
+     564.2
+    ],
+    [
+     "holo-r209-02",
+     119.1,
+     190
+    ]
+   ],
+   "reply": {
+    "packet": "2faea5239e",
+    "outcome": "fix",
+    "seen": "a: Removes four RAM sticks (0-17 s), installs all four consecutively (20-72 s), then closes the PC cover (74-91 s). b: Removes four RAM sticks (0-19 s), installs all four consecutively (20-68 s), then closes the PC cover (69-89 s). c: Already trying to insert RAM stick 1 at 0 s (with three sticks on the cart), pulls it out to reorient and keeps trying through 80.9 s. d: Finishes clicking in stick 1 (0-7 s), installs stick 2 (14-56 s), and picks up and starts installing stick 3 (66-80.9 s). e: Continues directly from d (1.3 s later) installing stick 3 (0-49 s), installs stick 4 (55-72 s), then picks up the side cover (73-79.7 s). f: Removes remaining RAM sticks (0-16 s), installs all four consecutively (19-50 s), then closes the PC cover (51-70.9 s).",
+    "why": "In one recording, installing all four RAM sticks one after another without stopping was split into seven separate events and missed the start of two stretches while running past the end into closing the PC cover. Those stretches are merged into one continuous event with corrected boundaries.",
+    "change": {
+     "moments": [
+      {
+       "event": 2,
+       "clip": "2faea5239e-a",
+       "start": 20.0,
+       "end": 73.8
+      },
+      {
+       "event": 8,
+       "clip": "2faea5239e-b",
+       "start": 20.0,
+       "end": 69.6
+      },
+      {
+       "event": 15,
+       "clip": "2faea5239e-c",
+       "start": 0.0,
+       "end": 80.9
+      },
+      {
+       "event": 15,
+       "clip": "2faea5239e-d",
+       "start": 0.0,
+       "end": 80.9
+      },
+      {
+       "event": 15,
+       "clip": "2faea5239e-e",
+       "start": 0.0,
+       "end": 72.0
+      },
+      {
+       "event": 25,
+       "clip": "2faea5239e-f",
+       "start": 20.0,
+       "end": 50.9
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "54c970c14d",
+   "question": "holoassist-every-takes-the-shift-arm-off-the-quad-bike",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r090-02",
+     200.565,
+     231.94
+    ],
+    [
+     "holo-r124-01",
+     280.934,
+     315.82
+    ],
+    [
+     "holo-r188-01",
+     270.88,
+     316.52
+    ],
+    [
+     "holo-r189-01",
+     184.91,
+     211.81
+    ],
+    [
+     "holo-r192-01",
+     304.667,
+     348.76
+    ],
+    [
+     "holo-r205-01",
+     210.097,
+     241.51
+    ]
+   ],
+   "reply": {
+    "packet": "54c970c14d",
+    "outcome": "fix",
+    "seen": "a: Returns bolt and washer to bins (4-21 s), then pops the shift linkage rod off its mounting peg and sets it free (22.5-26 s). b: Returns bolt and washer (7-22 s), pops the shift linkage rod off its mounting peg (23.5-26.5 s), then moves the front shift lever (27-34 s). c: Returns bolt and washer (0-19 s), works the shift linkage rod off its mounting peg (22-34 s), then moves the front lever (35-45 s). d: Returns bolt and washer (0-18 s), then slides the shift linkage rod off its mounting peg (21-25 s). e: Returns bolt and washer (0-17 s), pops the shift linkage rod off its mounting peg and releases it (20-23.5 s), then spends 24-39 s moving the front gear shift knob. f: Returns bolt and washer (0-14 s), moves the front lever (15-19 s), then pops the shift linkage rod off its mounting peg (24-27 s).",
+    "why": "In one recording, the wearer finishes popping the shift linkage rod off its mounting peg in the first few seconds of the marked interval and spends the rest of the interval moving the front gear selector knob. That moment is trimmed to end when the shift arm is released.",
+    "change": {
+     "moments": [
+      {
+       "event": 1,
+       "clip": "54c970c14d-a",
+       "start": 21.7,
+       "end": 26.4
+      },
+      {
+       "event": 4,
+       "clip": "54c970c14d-b",
+       "start": 23.8,
+       "end": 26.2
+      },
+      {
+       "event": 5,
+       "clip": "54c970c14d-c",
+       "start": 20.0,
+       "end": 34.3
+      },
+      {
+       "event": 6,
+       "clip": "54c970c14d-d",
+       "start": 20.4,
+       "end": 25.4
+      },
+      {
+       "event": 7,
+       "clip": "54c970c14d-e",
+       "start": 20.0,
+       "end": 23.5
+      },
+      {
+       "event": 11,
+       "clip": "54c970c14d-f",
+       "start": 23.2,
+       "end": 28.1
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "2e01d5cc03",
+   "question": "holoassist-every-takes-the-base-frame-apart",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z018-11",
+     355.533,
+     433.01
+    ],
+    [
+     "holo-z023-11",
+     259.173,
+     342.59
+    ],
+    [
+     "holo-z048-09",
+     164.919,
+     265.12
+    ],
+    [
+     "holo-z112-08",
+     238.003,
+     315.04
+    ],
+    [
+     "holo-z150-08",
+     194.875,
+     278.79
+    ],
+    [
+     "holo-z168-07",
+     249.705,
+     329.05
+    ]
+   ],
+   "reply": {
+    "packet": "2e01d5cc03",
+    "outcome": "fix",
+    "seen": "a: Unscrews upper side rail extensions (0-21 s), then unscrews both lower vertical side rail pairs from the curved U-shaped base (23-66 s) and separates both curved base pieces and sets them down (68-74 s). b: Already unscrewing the left vertical side rail pair from the curved base at 0 s through 45 s, removes both rail pairs (46-54 s), separates both curved base pieces and sets them down (55-63 s), then unscrews detached side rails (66-83.4 s). c: Removes bracket and mesh basket (0-22 s), briefly touches upper rail joint before instructor says to disconnect side pieces from feet (29-34 s), unscrews and removes both side rail pairs from the curved base (35-80 s), then separates both curved base pieces and sets them down (81-95 s). d: Unscrews and removes both vertical side rail pairs from the curved base (0-57 s), then separates both curved base pieces and sets them down (57-66.5 s), then unscrews detached rails (67-77 s). e: Finishes detaching an upper rail pair (0-4 s), unscrews the first lower side rail pair from the curved base (6-44 s), splits the curved base and sets the free half in the basket (45-55 s), and unscrews the second lower side rail pair from the remaining curved halves and sets them in the basket (57-81 s). f: Removes bracket and basket (0-23 s), repositions base frame and picks up screwdriver (24.6-28 s), unscrews and removes the left side rail pair (29-59 s), and turns the frame to unscrew the right side rail pair through the end of the clip (59-79.3 s).",
+    "why": "Several base-frame disassemblies were split into two separate events for the left and right side rails, started late after unscrewing the base joints had already begun, or ended before the curved base pieces were separated and set down. Each disassembly is merged into one event covering the full time from unscrewing the base joints until the separated pieces are set down.",
+    "change": {
+     "moments": [
+      {
+       "event": 3,
+       "clip": "2e01d5cc03-a",
+       "start": 22.4,
+       "end": 74.5
+      },
+      {
+       "event": 4,
+       "clip": "2e01d5cc03-b",
+       "start": 0.0,
+       "end": 63.4
+      },
+      {
+       "event": 13,
+       "clip": "2e01d5cc03-c",
+       "start": 35.0,
+       "end": 95.0
+      },
+      {
+       "event": 30,
+       "clip": "2e01d5cc03-d",
+       "start": 0.0,
+       "end": 66.5
+      },
+      {
+       "event": 39,
+       "clip": "2e01d5cc03-e",
+       "start": 6.0,
+       "end": 81.0
+      },
+      {
+       "event": 40,
+       "clip": "2e01d5cc03-f",
+       "start": 24.6,
+       "end": 79.3
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "8f000b0ae6",
+   "question": "holoassist-every-looks-over-the-computer",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r128-02",
+     124.835,
+     182.3
+    ],
+    [
+     "holo-r161-01",
+     51.040000000000006,
+     131.84
+    ],
+    [
+     "holo-r180-02",
+     10.016,
+     58.1
+    ],
+    [
+     "holo-r195-01",
+     0.0,
+     99.71
+    ],
+    [
+     "holo-r197-01",
+     0.0,
+     66.1
+    ],
+    [
+     "holo-r199-01",
+     0.0,
+     70.2
+    ]
+   ],
+   "reply": {
+    "packet": "8f000b0ae6",
+    "outcome": "unclear",
+    "seen": "a: headset r128; open PC case in front of wearer while listening to grounding instructions (0-22 s), leans in and grounds hand on unpainted metal frame (25-29 s), then locates the four RAM modules in the center (30-52 s) before starting to unclip them at 53-57 s. b: headset r161; positions tower and opens side panel (0-15 s), looks inside and locates the two graphics cards (16-36 s), moves a loose RAM stick aside (42-44 s), locates and opens the green rear retaining latch (46-73 s), then begins pulling out a card at 78-80 s. c: headset r180; moves tower out and opens side panel (0-19 s), grounds hand on metal edge (21-23 s), locates the four RAM sticks and white clips (24-31 s), then removes two RAM sticks (32-48 s). d: headset r195; unplugs cables, moves tower and opens side panel (0-18 s), grounds hands on metal case (19-23 s), locates the two graphics cards (26-34 s) and rear latches while briefly clearing HoloLens overlays, releases rear latch (75-79 s), then pulls card (84-99 s). e: headset r197; unplugs, moves and opens tower (0-16 s), looks inside and locates the two graphics cards (17-27 s) and outside rear latches (28-46 s), releases both latches (47-53 s), then begins removing a card (57-66 s). f: headset r199; unplugs, moves and opens tower (0-16 s), grounds hands on metal PSU (21-26 s), locates the two graphics cards and rear latches (27-50 s), opens both latches (51-59 s), then begins removing a card (61-70 s).",
+    "why": "The reported unmarked inspection in holo-r129-01 (209 to 273 s) is not included in the available footage, so it cannot be verified or added. In addition, several marked intervals in the shown recordings start while the PC case is still closed or end before the wearer finishes locating components and releasing the latches.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "4b6fe62c82",
+   "question": "kabr-every-feed-giraffe",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0001-23",
+     0.0,
+     15.08
+    ],
+    [
+     "kabr-120123-0007-17",
+     50.05,
+     108.52
+    ],
+    [
+     "kabr-120123-0007-8",
+     100.1,
+     144.66
+    ],
+    [
+     "kabr-120123-0008-10",
+     0.0,
+     53.6
+    ],
+    [
+     "kabr-120123-0008-3",
+     35.035,
+     86.29
+    ],
+    [
+     "kabr-120123-0008-6",
+     0.0,
+     30.0
+    ]
+   ],
+   "reply": {
+    "packet": "4b6fe62c82",
+    "outcome": "unclear",
+    "seen": "a: silent drone footage; middle giraffe feeds on a thorny bush from 0 to 7 s, then raises its head and stands still (8-15 s). b: silent; middle giraffe stands looking right (0-7 s), feeds on top twigs of green bush (8-11 s), stands (12-23 s), then stretches into the green bush to feed while another giraffe walks past (24-36 s), then stands and begins walking right (39-58 s). c: silent; middle giraffe stands beside a green bush (0-19 s), leans in to feed (20-24 s), pauses with head raised (25-32 s), and feeds on the green bush again (33-44 s). d: silent; middle giraffe feeds on a leafy green acacia tree from 4 to 33 s, pauses briefly for about 3 s (34-36 s), then feeds on the same tree again from 37 to 53 s. e: silent; middle giraffe feeds on a small green tree (0-9 s), walks right (10-20 s), feeds on a leafy acacia tree (21-35 s), pauses about 3 s (36-38 s), and feeds on the same tree again (39-47 s). f: silent; middle giraffe feeds on a bush top (0-3 s), walks up-right (4-14 s), feeds on a leafy green tree (15-21 s), and walks away (22-29 s).",
+    "why": "The three reported non-feeding moments in kabr-120123-0007-3 (275 to 286 s) and kabr-120123-0006-11 (23 to 33 s and 50 to 80 s) are not in the provided footage, so they cannot be checked or removed. All marked moments in the shown footage do show the middle giraffe feeding on leaves, though two pairs are separated only by brief three-second pauses.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "a5b107d8cd",
+   "question": "kabr-flight-feed-0007",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-120123-0007-17",
+     35.035,
+     81.82
+    ],
+    [
+     "kabr-120123-0007-2",
+     10.01,
+     54.13
+    ],
+    [
+     "kabr-120123-0007-3",
+     45.045,
+     111.44
+    ],
+    [
+     "kabr-120123-0007-3",
+     135.135,
+     185.87
+    ],
+    [
+     "kabr-120123-0007-4",
+     15.015,
+     63.51
+    ],
+    [
+     "kabr-120123-0007-8",
+     145.145,
+     195.75
+    ]
+   ],
+   "reply": {
+    "packet": "a5b107d8cd",
+    "outcome": "fix",
+    "seen": "a: silent (kabr-120123-0007-17); middle giraffe leans forward to feed on green bush twigs (8.5-12.5 s), stands still (13-22 s), feeds on the bush again (23-26.8 s), stands still (27-38 s), then stretches its head into the green bush and clearly feeds on leaves from 39.7 to 46.8 s while a second giraffe walks in front and also feeds. b: silent; middle giraffe feeds on a green bush (0-6.8 s), stands (7-19 s), feeds again (20.5-24.1 s), stands (25-42 s), and reaches in to feed at 43.4-44.1 s. c: silent (kabr-120123-0007-3); middle giraffe stands (0-21 s), bends down to feed on a low green bush (23-46 s), then walks steadily right from 47 to 66 s, only briefly touching/brushing the top sprig of a bush around 52-53 s as it walks past without stopping for a real feeding spell. d: silent (kabr-120123-0007-3); middle giraffe stands (0-12 s), walks to a green bush (13-21 s), feeds on its leaves (22.3-30.7 s), then stands looking toward camera (31-50 s). e: silent; middle giraffe bends head down into a green acacia canopy and feeds (6.5-14 s), stands (15-21 s), feeds on the green bush again (23.5-28.5 s), then walks right and stops near dry brush (29-48 s). f: silent; middle giraffe feeds on a green bush (0-4.1 s), stands (5-17 s), feeds on the left side of the bush (18.5-22.9 s), shifts its head for 1.6 s to the right side of the same bush and feeds (24.5-30.6 s), stands (31-40 s), and feeds again (41.8-50.6 s).",
+    "why": "One marked moment in kabr-120123-0007-3 only shows the giraffe walking past a bush and briefly brushing the top twigs without stopping to feed, so it is removed. The flagged moment in kabr-120123-0007-17 clearly shows the middle giraffe feeding on leaves and is kept; two unmarked feeding spells are added and two consecutive spells at the same bush separated by a 1.6-second pause are merged.",
+    "change": {
+     "moments": [
+      {
+       "event": 1001,
+       "clip": "a5b107d8cd-a",
+       "start": 8.5,
+       "end": 12.5
+      },
+      {
+       "event": 1,
+       "clip": "a5b107d8cd-a",
+       "start": 23.3,
+       "end": 26.8
+      },
+      {
+       "event": 2,
+       "clip": "a5b107d8cd-a",
+       "start": 39.7,
+       "end": 46.8
+      },
+      {
+       "event": 3,
+       "clip": "a5b107d8cd-b",
+       "start": 0,
+       "end": 6.8
+      },
+      {
+       "event": 4,
+       "clip": "a5b107d8cd-b",
+       "start": 20.5,
+       "end": 24.1
+      },
+      {
+       "event": 5,
+       "clip": "a5b107d8cd-b",
+       "start": 43.4,
+       "end": 44.1
+      },
+      {
+       "event": 6,
+       "clip": "a5b107d8cd-c",
+       "start": 24.8,
+       "end": 46.4
+      },
+      {
+       "event": 8,
+       "clip": "a5b107d8cd-d",
+       "start": 22.3,
+       "end": 30.7
+      },
+      {
+       "event": 1002,
+       "clip": "a5b107d8cd-e",
+       "start": 6.5,
+       "end": 14.0
+      },
+      {
+       "event": 12,
+       "clip": "a5b107d8cd-e",
+       "start": 23.5,
+       "end": 28.5
+      },
+      {
+       "event": 14,
+       "clip": "a5b107d8cd-f",
+       "start": 0,
+       "end": 4.1
+      },
+      {
+       "event": 15,
+       "clip": "a5b107d8cd-f",
+       "start": 18.5,
+       "end": 30.6
+      },
+      {
+       "event": 17,
+       "clip": "a5b107d8cd-f",
+       "start": 41.8,
+       "end": 50.6
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "b2b0c785e9",
+   "question": "kabr-next-130123-0020-2",
+   "version": 4,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0020-2",
+     0.0,
+     223.82
+    ]
+   ],
+   "reply": {
+    "packet": "b2b0c785e9",
+    "outcome": "fix",
+    "seen": "a: silent drone footage of five zebras on bare red dirt; the middle zebra (nearer the top of the frame than the adult with a foal) feeds on a small scrub bush at 0-10 s, stands still with its head up at 12-42 s, feeds on the same small bush again at 44-54 s (its last feeding spell), then raises its head and stands still with its head up for nearly 100 seconds from 55 to 155.5 s. At 155.5-160.5 s it lowers its head slightly above bare red dirt (no grass or bush) while walking a few steps to the left, then stops and stands still with its head up from 161 s until the end at 223.8 s.",
+    "why": "The middle zebra's last feeding spell ends around 54 s, not 159.5 s; straight afterwards it stands still with its head up for about 100 seconds (55 to 155.5 s) and then walks a few steps to the left across bare dirt (155.5 to 160.5 s) without feeding. Option H is therefore the right answer instead of G.",
+    "change": {
+     "answer": "H",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "b2b0c785e9-a",
+       "start": 44.0,
+       "end": 54.0
+      },
+      {
+       "event": 2,
+       "clip": "b2b0c785e9-a",
+       "start": 55.0,
+       "end": 155.5
+      },
+      {
+       "event": 1001,
+       "clip": "b2b0c785e9-a",
+       "start": 155.5,
+       "end": 160.5
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "c5df6093b7",
+   "question": "kabr-any-groom-160123flight1-0004-4",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-160123flight1-0004-4",
+     0.0,
+     169.84
+    ]
+   ],
+   "reply": {
+    "packet": "c5df6093b7",
+    "outcome": "fine",
+    "seen": "a: silent drone footage following a zebra in the center of the frame for 169.8 s as it grazes and walks among bushes alongside other zebras. At 54.5 s it stops, bends its neck sharply back to its right side, and clearly grooms itself by pressing and rubbing its muzzle against its right shoulder and flank from 55 to 59.5 s before straightening its head at 60 s.",
+    "why": "The zebra in the middle clearly stops and bends its neck back to rub and nibble its right flank from 55 to 59.5 s, which is clear self-grooming; the question and answer are right as they are.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "07931b2890",
+   "question": "meva-count-person_embraces_person-clip-2018-03-11-11-30-00-11-35-00-school-G330",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-11-30-00-11-35-00-school-G330",
+     0.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "07931b2890",
+    "outcome": "fine",
+    "seen": "a: silent 300 s wide-angle gym recording on camera G330 showing people mingling, sitting in rows of chairs on the left, talking near center court, and visiting a refreshment table on the right. At 81-82.5 s two men near the refreshment table on the right spread their arms wide as they approach each other, and from 83 to 85 s they embrace in a full hug with arms wrapped around each other's backs before separating at 85.5 s. No other hug occurs anywhere else in the 300 s recording.",
+    "why": "Two men near the refreshment table on the right clearly embrace in a full hug from 83 to 85 s, and no other hug occurs in the recording, so the count of 1 is right as it is.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "1cc97cdeb6",
+   "question": "meva-earliest-person_picks_up_object-cam-G339-2018-03-11",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-school-G339",
+     55.066,
+     112.83
+    ],
+    [
+     "meva-2018-03-11-17-10-01-17-15-01-school-G339",
+     175.066,
+     234.47
+    ]
+   ],
+   "reply": {
+    "packet": "1cc97cdeb6",
+    "outcome": "fine",
+    "seen": "a: from 18 to 30 s four people exit a black SUV behind an orange lift carrying personal bags and shut the side doors; from 31.3 to 33.8 s the blonde woman walks behind the black SUV and lifts its rear cargo hatch wide open right before the camera pans away at 34 s (around 20:26:27 UTC). b: about 47 minutes later, the camera pans onto the lot at 29.7 s where a silver SUV at bottom-left already has its rear hatch open; at 30.0 to 30.6 s someone at the open trunk lifts and removes a dark bag from inside it, and from 33.0 to 34.8 s the silver SUV's rear cargo door closes completely.",
+    "why": "The report missed both rear hatch movements: the black SUV's rear cargo door clearly opens around 20:26:27 UTC, about 47 minutes before a bag is picked up and unloaded from the silver SUV's open trunk and its rear cargo door closes around 21:13:26-31 UTC, so B is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "be24531de8",
+   "question": "meva-look-canvas-bag-court",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-15-01-10-20-01-school-G638",
+     60.066,
+     118.0
+    ]
+   ],
+   "reply": {
+    "packet": "be24531de8",
+    "outcome": "unclear",
+    "seen": "a: starts at 15:16:01.1 UTC; courtyard is empty until 24 s, when a person in a blue jacket and white cap enters from bottom-right alongside a person in dark clothes with a cream canvas bag over one shoulder (visible 25 to 37 s) walking diagonally across the courtyard and through the left doors by 37.9 s. At 57 s two people in dark clothes walk in from the right. The clip does not include 15:15:04 to 15:15:14 UTC.",
+    "why": "The marked pair matches the description around 15:16:25 to 15:16:39 UTC, but the provided footage starts at 15:16:01 UTC and does not cover 15:15:04 to 15:15:14 UTC, so it cannot be verified whether another person there also fits.",
+    "not_seen": []
+   },
+   "result": "unclear"
+  },
+  {
+   "packet": "29ea76d45a",
+   "question": "meva-asked-mcc-s04-t2",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     100.066,
+     179.0
+    ]
+   ],
+   "reply": {
+    "packet": "29ea76d45a",
+    "outcome": "fine",
+    "seen": "a: the woman in a dark top sitting on the left side of the center-right round table facing right toward the open silver laptop picks up her phone with her left hand at 35.0 to 35.5 s and holds it to her left ear (viewer's right side of her face, near the laptop screen) until 50.0 s, when she lowers it with her left hand back to the table by 51.0 s. Throughout the call her right arm (viewer's left side of her body) stays down near the table and lifts a white cup to take a sip at 41.0 to 43.0 s; she never switches hands.",
+    "why": "The report confused left and right: the woman faces right toward the laptop, so the hand she raises on the viewer's right side of her face is her left hand at her left ear, while her right hand stays by the table and lifts a cup, making B right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "50ed07668c",
+   "question": "minerva-1QiiEPNv9wM-1570cd493aa5",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-1QiiEPNv9wM",
+     0.0,
+     171.3975
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     171.3975,
+     342.795
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     342.795,
+     514.1925
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     514.1925,
+     685.59
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     685.59,
+     856.9875000000001
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     856.9875000000001,
+     1028.385
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     1028.385,
+     1199.7825
+    ],
+    [
+     "minerva-1QiiEPNv9wM",
+     1199.7825,
+     1371.18
+    ]
+   ],
+   "reply": {
+    "packet": "50ed07668c",
+    "outcome": "fine",
+    "seen": "a: four players sit at the table; only the man in the olive/grey playing-card t-shirt wears glasses, while the men in the light tan plaid shirt, darker plaid shirt, and black Surplus of Popes t-shirt do not. b: the man in the olive/grey t-shirt wears glasses throughout; the man in the tan plaid shirt has no glasses until 1:40, when he puts dark-rimmed glasses on; the other two have none. c to h: both the man in the olive/grey t-shirt and the man in the tan plaid shirt keep their glasses on through the sign-off at 2:22 of h (the man in the darker plaid shirt is replaced at 2:13 of d by another man in a black Surplus of Popes t-shirt; neither they nor the first man in black ever wear glasses).",
+    "why": "Only one card player (in the olive/grey playing-card t-shirt) wears glasses throughout the entire video, whereas the player in the tan plaid shirt only puts glasses on about 4:31 into the video, so the report based on the later part alone is wrong and E is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "468d1610d4",
+   "question": "minerva-s-r38R6jtgk-b287d3882e0b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-s-r38R6jtgk",
+     0.0,
+     768.12
+    ]
+   ],
+   "reply": {
+    "packet": "468d1610d4",
+    "outcome": "fix",
+    "seen": "a: at 10:05 text next to the Marvin Gardens card reads '$360 is dangerous'. From 10:26 to 10:33 Atlantic Avenue has two houses with $330 rent (stated at 10:38-10:39) and the dog token passes the yellow properties and Go three times. At 10:42 to 10:44 the narrator says 'So on the fourth pass, dog finally lands on yellow' and the dog lands and stops on Atlantic Avenue until 10:54, giving 4 x $330 + $360 = $1680 (A) if the fourth pass counts or 3 x $330 + $360 = $1350 (E) if only the three full missed laps count.",
+    "why": "Because the dog completes three full laps past Atlantic Avenue and then actually lands and stops there on the fourth pass, the counterfactual wording left it open whether to count three passes ($1350) or four ($1680); adding a short parenthetical settles this without giving away the count.",
+    "change": {
+     "question": "If the dog had landed on Atlantic Avenue each time it went around the board in the timespan 10:26-10:54 (including the final pass where it actually lands there), and also owed the amount of money shown in a previous section next to the words \"is dangerous\", how much money would it owe the owner of Atlantic Avenue?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "abe9688bbf",
+   "question": "minerva-E7cAz-bnsqM-5dfa9422bffe",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-E7cAz-bnsqM",
+     0.0,
+     655.88
+    ]
+   ],
+   "reply": {
+    "packet": "abe9688bbf",
+    "outcome": "fine",
+    "seen": "a: blitz chess game between an adult in a white shirt (White, left, top of the digital board with h1 at top-left) and a child in a black shirt (Black, right, bottom of the digital board). At 8:47.75 to 8:48.25 the child plays b3, and at 8:48.75 to 8:49.25 the adult captures with axb3, placing a White pawn on b3. At 8:49.50 to 8:50.00 the child takes that pawn on b3 with his rook (Rxb3) and presses his clock at 8:50.00 to 8:50.25; the child's clock on the right clearly reads 0:19 from 8:50.25 through 8:52.25 while the adult's clock on the left ticks from 0:19 to 0:18. Later at 9:27 the child takes a pawn on e5 with 0:13 left.",
+    "why": "Both reports missed the brief exchange around 8:48 to 8:50 in which the adult captures on b3 and the child immediately takes the adult's pawn on b3 with his rook and stops his clock at 0:19, so the question and answer D are right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "486603a613",
+   "question": "minerva-02HpVRfxSF4-c1efc08cd111",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-02HpVRfxSF4",
+     0.0,
+     545.48
+    ]
+   ],
+   "reply": {
+    "packet": "486603a613",
+    "outcome": "fine",
+    "seen": "a: In the indoor gorilla enclosure, the stepped seating area along the viewing/mesh window (clearly shown at 170-200 s and 424-465 s) has two distinct raised terracotta levels: a lower step holding vegetables where the gorilla's feet rest and an upper ledge where it sits. At 467-487 s, two terracotta staircases are also visible: a 2-step staircase leading to the bright outdoor doorway on the left and a 2-step staircase leading to the flat top platform in the center. That totals 2 + 2 + 2 = 6 distinct raised terracotta step or ledge levels.",
+    "why": "The indoor enclosure contains 6 distinct raised terracotta step or ledge levels: two steps on the doorway staircase, two steps on the platform staircase, and two stepped terracotta levels along the viewing-window seating area. Because the rule already says to count every distinct raised terracotta step or ledge level and 5 is not among the options, the question and answer D (6) are clear as written.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "a9f812df8b",
+   "question": "minerva--ODflyuHFr0-c9b8a25a01ff",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--ODflyuHFr0",
+     0.0,
+     224.56
+    ]
+   ],
+   "reply": {
+    "packet": "a9f812df8b",
+    "outcome": "fine",
+    "seen": "a: In the street-food vegetable sandwich video, from 86 to 102 s the cook places 9 cucumber slices in a 3x3 grid on the left sandwich and 9 cucumber slices in a 3x3 grid on the right sandwich (18 cucumber slices total). After adding potatoes and onions, from 141 to 150 s the cook places 4 tomato slices in a 2x2 grid on the left sandwich, and 6 tomato slices on the right sandwich (top-left at 145.5 s, top-right at 146 s, upper-middle at 147.3 s, bottom-left at 148 s, bottom-right at 148.5 s, and a sixth overlapping slice at bottom-center-right at 149.5 s), making 10 tomato slices total. No other cucumbers or tomatoes are added before the sandwiches are closed and cut, leaving 18 - 10 = 8 more cucumber slices than tomato slices.",
+    "why": "Across both sandwiches there are 18 cucumber slices (9 on each) and 10 tomato slices (4 on the left sandwich and 6 on the right sandwich, including two smaller extra slices placed at the upper-middle and bottom-right). That gives 8 more cucumber slices than tomato slices, so option D is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "89ae0c7f8a",
+   "question": "minerva-0wbPOJ7gG4Q-37f54bb9053e",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0wbPOJ7gG4Q",
+     0.0,
+     169.818
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     165.559,
+     339.636
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     336.136,
+     509.454
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     506.712,
+     679.272
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     677.288,
+     849.0899999999999
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     847.864,
+     1018.908
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1018.441,
+     1188.726
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1184.0,
+     1358.544
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1354.576,
+     1528.362
+    ],
+    [
+     "minerva-0wbPOJ7gG4Q",
+     1525.153,
+     1698.18
+    ]
+   ],
+   "reply": {
+    "packet": "89ae0c7f8a",
+    "outcome": "fine",
+    "seen": "a-c: SwingVision tennis match between Tom N (white shirt, dark cap, black left-calf sleeve) and Opponent (blue shirt, white cap, blue shorts); Set 1 progresses to 4-4, 30-30 in game 9. d: At 10-13 s Opponent (blue) wins a point to reach 30-40 (Break Point) on Tom N's serve. At 15.3 s (08:42 in the recording), the scoreboard shows Tom N • 4-30, Opponent 4-40 (Break Point); Tom N (white, far side) serves at 58 MPH, the man in blue (Opponent, near side) returns, and at 20 s the man in blue nets a forehand so Tom N saves break point to reach 40-40 Deuce and holds to 5-4. Had the man in blue won that point, he would have broken Tom N's serve. Set 1 later reaches a tiebreak (3-1). e: Tom N wins the Set 1 tiebreak 7-6(6) and leads 1-0, 15-30 in Set 2. f-h: Set 2 goes from 1-0 through 1-3, 2-3, 2-4, and 3-4 to 4-4 (30-30). i-j: Opponent wins Set 2 at 6-4, and Tom N wins the match tiebreak 11-9 (with Opponent in blue clearly serving on the final points with the serving dot on Opponent).",
+    "why": "Throughout the match, Tom N is the player in the white shirt and dark cap, and his opponent is the man in the blue shirt and white cap. At 08:42, Tom N is serving at 4-4, 30-40 (Break Point), and the man in blue returns before netting a forehand so the score becomes 40-40 Deuce; had the man in blue won that point, he would have converted the break point and broken Tom N's serve, so option D is right.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "e800c696d8",
+   "question": "minerva-NaXqGa0YLwE-6304a3ce3a32",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-NaXqGa0YLwE",
+     0.0,
+     291.22
+    ]
+   ],
+   "reply": {
+    "packet": "e800c696d8",
+    "outcome": "fix",
+    "seen": "a: Interview of a man in a black denim jacket talking about fame, depression, and therapy, ending on an Aleteia logo. Throughout 0-291.2 s, the camera-right side of his face (his left cheek, left forehead, and left side of his nose) is brightly lit while the camera-left side (his right cheek, ear, and neck) is in shadow; catchlights sit on the right side of his eyes, and shadows from his nose and raised hands (e.g., at 55-60 s and 235 s) fall toward the left. From the camera's viewpoint, the primary light comes from the right.",
+    "why": "From the camera's viewpoint, the right side of the interviewee's face is brightly lit while the left side is in shadow, and shadows from his nose and raised hands fall toward the left, showing that the primary light source comes from the right (option B) rather than the left.",
+    "change": {
+     "answer": "B"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "bbe3d71864",
+   "question": "minerva-ZAqIoDhornk-f7c10cd2268d",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-ZAqIoDhornk",
+     0.0,
+     859.52
+    ]
+   ],
+   "reply": {
+    "packet": "bbe3d71864",
+    "outcome": "fine",
+    "seen": "a: Animated physics overview video covering mechanics, gravity, energy, thermodynamics, electromagnetism, particle physics, relativity, and quantum mechanics. From 529 to 534 s (08:49-08:54), the video displays the 17 Standard Model elementary particles (up, down, charm, strange, top, bottom quarks; electron, muon, tau and their neutrinos; gluon, photon, Z-Boson, W-Boson, Higgs Boson) while the narrator says 'All of this, together, makes up the standard model, which we believe to be the smallest things in the universe.' The video does not list particle masses, so answering combines identifying the Standard Model particles from the video with standard physics facts: top quark (~173 GeV/c^2) minus Higgs boson (~125 GeV/c^2) equals 48 GeV/c^2 (option E).",
+    "why": "The video clearly identifies the Standard Model elementary particles (including the top quark and Higgs boson) as what we believe to be the smallest things in the universe at 08:49-08:54. Combining that video identification with standard particle masses gives a difference of 48 GeV/c^2 between the two heaviest (top quark minus Higgs boson), making option E right as written.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "9577fc8b18",
+   "question": "minerva-TfI9nEKdGfg-231a666011b3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-TfI9nEKdGfg",
+     0.0,
+     687.9
+    ]
+   ],
+   "reply": {
+    "packet": "9577fc8b18",
+    "outcome": "fine",
+    "seen": "a: Paris travel guide vlog (0-687.9 s). Six full-screen Google Maps graphics appear throughout the video: at 126 s (Southern France with Toulouse circled), 560-563 s (Batignolles / 17th arr.), 572-575 s (Belleville / Pere-Lachaise), 587 s (Le Marais / 3rd arr.), 596-598 s (walking route from Le Carreau du Temple to Belleville), and 601-603 s (walking route from Le Carreau du Temple to Notre-Dame, after cutting back to the speaker at 599-600 s). At 581.5-584 s, a screenshot of the Archik real-estate website also shows a small embedded grayscale street map inside the webpage layout.",
+    "why": "Six full-screen Google Maps cutaways appear in the video, while the small grayscale map at 09:42 is merely an embedded widget inside a real-estate website screenshot and 7 is not among the options, so a sensible viewer clearly chooses option B (6 times).",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "74e77540e7",
+   "question": "minerva-0e9Q7n11tvg-64268445e1e0",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-0e9Q7n11tvg",
+     0.0,
+     360.86
+    ]
+   ],
+   "reply": {
+    "packet": "74e77540e7",
+    "outcome": "fix",
+    "seen": "a: Singapore travel vlog. From 223 to 249 s the narrator is inside ION Orchard mall and rides an escalator under its glass dome, then walks past Audemars Piguet and a tall green building (250-256 s). At 256.5-258.5 s a woman views paintings and polka-dot sculptures in an art gallery; at 259.0-260.5 s there is a shot of a shopping mall corridor with clothing boutiques, mannequins, a multi-level railing, and a purple sheep sculpture; at 261 s the Singapore Botanic Gardens entrance gate appears. A temple appears much earlier at 156-160 s.",
+    "why": "Both an art gallery and a shopping mall corridor displaying sculptures appear in the seconds immediately before the Singapore Botanic Gardens gate, making options A and C both defensible. Replacing option A with a temple, which appears much earlier in the video, leaves the shopping mall as the only right option.",
+    "change": {
+     "options": {
+      "A": "At a temple.",
+      "B": "On his hotel balcony.",
+      "C": "At a shopping mall.",
+      "D": "At a coffee shop.",
+      "E": "At a street market."
+     }
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "8470b68b28",
+   "question": "minerva-u62j1So3Zwo-613db4bad680",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-u62j1So3Zwo",
+     0.0,
+     751.4
+    ]
+   ],
+   "reply": {
+    "packet": "8470b68b28",
+    "outcome": "drop",
+    "seen": "a: 12.5-minute zoo video of gorillas (with a brief cut of chimpanzees around 5:30). At 8:16-8:22 the silverback male climbs onto a high beige climbing platform and stands facing left. At 9:17.3 (557.3 s) the camera whip-pans left and tilts up across blank white sky (green leaves briefly flash at bottom-right at 9:18.2), then tilts down as a smaller gorilla sitting on a separate high metal-grated platform enters from the bottom-left at 9:18.7-9:19.2 (558.7-559.2 s), viewed from underneath against white sky. At 9:25 it cuts back to the silverback. The two high platforms are never shown together in the same frame anywhere in the video.",
+    "why": "The two gorillas are on separate platforms that are never shown in the same frame, and the camera whip-pans across blank white sky with both upward and downward motion between them. The footage cannot settle their relative height or 3D position at 09:19.",
+    "not_seen": []
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "eb4014da78",
+   "question": "minerva--ODflyuHFr0-2e84379a00c6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva--ODflyuHFr0",
+     0.0,
+     224.56
+    ]
+   ],
+   "reply": {
+    "packet": "eb4014da78",
+    "outcome": "fine",
+    "seen": "a: cooking video making veg sandwiches. At 2:48-3:01 (168-181 s), under the on-screen title 'CUT THE SANDWICH DIAGONALLY', the man cuts the first sandwich diagonally into four triangles while 4 silver bowls are visible along the top (cucumber, onion, potato, masala). At 3:06 (186 s) there is a cut to a slightly wider left-shifted angle showing 5 silver bowls (tomato bowl now fully in frame at bottom-left, plus cucumber, onion, potato, masala), and from 3:10-3:21 (190-201 s) he cuts the second sandwich diagonally. The diagonal-cutting step ends at 3:23 before the plated sandwich at 3:24, so the silver bowl count changes by 1 (from 4 to 5).",
+    "why": "The video itself titles the entire diagonal-cutting step 'CUT THE SANDWICH DIAGONALLY', across which the visible silver bowl count changes from 4 to 5 (a difference of 1). A sensible viewer understands the question covers that full cutting step and selects 1.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "5eff2dedd7",
+   "question": "minerva-q4GkZRdGGEI-5a6cabc51872",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-q4GkZRdGGEI",
+     0.0,
+     736.3
+    ]
+   ],
+   "reply": {
+    "packet": "5eff2dedd7",
+    "outcome": "fix",
+    "seen": "a: commentary video over a 5-player Monopoly tournament game. At 0:08-0:14 the top-right player wearing a grey-and-white plaid long-sleeve button-up shirt has a visible 'MATT' name badge on his chest. The other four players wear a black long-sleeve shirt (top-left), a black short-sleeve shirt (top-middle), a light blue patterned short-sleeve button-up shirt with printed graphic designs (bottom-right), and a solid white long-sleeve shirt/sweatshirt (bottom-left, clearly visible at 1:06-2:51). No player wears a blue shirt with a single white stripe on the sleeve. Relative to the bottom-left player in the solid white long-sleeve shirt, Matt at top-right is above and diagonally across from him.",
+    "why": "No player in the video wears a blue shirt with a single white stripe on the sleeve. Describing the bottom-left player as wearing a solid white long-sleeve shirt matches the visible footage and makes option A clearly right.",
+    "change": {
+     "question": "From the camera's viewpoint, where is Matt in relation to the player wearing a solid white long-sleeve shirt?"
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "8531a73b32",
+   "question": "minerva-wWWY6nsYNnA-77b163b1fd02",
+   "version": 4,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-wWWY6nsYNnA",
+     15.0,
+     75
+    ]
+   ],
+   "reply": {
+    "packet": "8531a73b32",
+    "outcome": "fix",
+    "seen": "a: tennis doubles recording starting at 0:15. During the warm-up (0-24 s), labels identify Sean (olive-green shirt, light shorts, team S/J), Vincent (blue shirt, white cap, team T/V), and Tim (gray shirt, dark shorts, team T/V), with J in a black shirt on S/J. Match play starts at 25 s with T/V serving from the near side (tennis ball icon next to T/V) at 0-0. First point (25-30 s): Vincent hits Out, S/J leads 15-0. Second point (31-35 s): Vincent (blue shirt, T/V) serves at 31.8 s; Sean (S/J, far-right) hits the return of serve (topspin backhand 57 mph) at 32.8 s; Tim (gray shirt, T/V, near-right net) hits a backhand volley (24 mph) at 33.4 s that wins the point, updating the score to T/V 15-0, S/J 15-0 at 35.0 s.",
+    "why": "During the second point, the scoring team (T/V) is serving; the opposing receiver hits the return of serve, while the scoring team player in the gray shirt hits a backhand volley to win the point. Changing 'return' to 'volley' fixes the tennis terminology, and adjusting the marked moment captures the full second point including the volley.",
+    "change": {
+     "question": "What color shirt is worn by the player on the scoring team who hits the volley during the second point of the match?",
+     "moments": [
+      {
+       "event": 1,
+       "clip": "8531a73b32-a",
+       "start": 31.0,
+       "end": 35.5
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "440a12d1a2",
+   "question": "minerva-k-mXsUHDqwA-73b4c828cc77",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-k-mXsUHDqwA",
+     0.0,
+     249.02
+    ]
+   ],
+   "reply": {
+    "packet": "440a12d1a2",
+    "outcome": "fine",
+    "seen": "a: comedy sketch set in an office meeting room. Three different people clearly say the exact word 'women': (1) at 0:09-0:10 the woman in a black V-neck T-shirt with her hair in a bun (sitting at the head of the table) says 'Strong, positive women'; (2) at 1:24-1:25 the presenter in the black sleeveless jumpsuit standing by the flip-chart board says 'women deserve the same amount of opportunities as men' (after saying 'women's' at 0:23); (3) at 2:50 the bearded man in the white button-up shirt says 'I love women.' In the wide shots (e.g., 0:14, 2:46-2:49), the presenter's flip-chart board is at the back-left facing the table, and the bearded man in the white shirt sits closer to the camera and further toward the left edge of the frame, which is in front and on the right from the perspective of someone standing at the front of the board facing the room.",
+    "why": "The report is wrong: three different people say the exact word 'women' in the video (the woman in the black V-neck T-shirt at 0:09, the presenter in the black jumpsuit at 1:24, and the bearded man in the white shirt at 2:50). From the perspective of someone standing at the front of the board facing the room, the third speaker sits in front and on the right, so option D is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "959e46df96",
+   "question": "minerva-TfI9nEKdGfg-e3604e7999fa",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-TfI9nEKdGfg",
+     0.0,
+     687.9
+    ]
+   ],
+   "reply": {
+    "packet": "959e46df96",
+    "outcome": "fix",
+    "seen": "a: Full 687.9 s Paris food video with audio. Host's bites: 1st at 0:00.0-0:00.5 (buckwheat galette, repeated shot), 2nd at 0:03.75-0:04.75 (pork roast in sauce, repeated shot), 3rd at 0:33-0:34 (croissant), 4th at 1:48.5-1:49.5 (pork roast in sauce), 5th at 1:57.5-2:00 (galette), 6th at 3:44.0-3:45.75 (fork holds both a bright yellow diced garlic potato at the tip and a piece of pork roast coated in creamy sauce right behind it, just after her voiceover says 'pork roast with garlic potatoes and a bunch of sauce on top'), and 7th at 7:08-7:09 (baguette sandwich); she only sips coffee at 8:15-8:17. Raclette is shown being scraped at 0:03.",
+    "why": "On the 6th time the host puts food into her mouth, her fork holds both a yellow garlic potato and a piece of pork roast in creamy sauce at the same time, so both previous options fit; combining them into one option and replacing the duplicate with raclette leaves one unambiguously right answer.",
+    "not_seen": [],
+    "change": {
+     "options": {
+      "A": "Steak frites.",
+      "B": "Croissant.",
+      "C": "Pork roast and garlic potatoes.",
+      "D": "Snails.",
+      "E": "Raclette."
+     }
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "c5203eb915",
+   "question": "minerva-3zrHa2Qh0I0-eb488850c155",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-3zrHa2Qh0I0",
+     0.0,
+     442.36
+    ]
+   ],
+   "reply": {
+    "packet": "c5203eb915",
+    "outcome": "drop",
+    "seen": "a: Full 442.4 s making-of video with audio. At 1:14-1:21 three actors stand outdoors and the man in the maroon coat forgets his line and apologizes ('Ah, damn. Sorry.'). At 1:22 it cuts to a wide shot of four actors outdoors; at 1:23 an off-camera voice calls 'One, action!', and all four stand silently for about 9 seconds (1:24-1:32) glancing at each other before suddenly breaking into a playful haka (1:33-1:38), laughing, and asking to use it as an outtake (1:39-1:47). Nowhere in the rest of the video is any reason given for why they perform the haka.",
+    "why": "The footage never states why the four actors begin performing the haka, and the dropped line occurs in a separate preceding take before a cut and a silent pause; inferring that they did it to distract from embarrassment is unsupported speculation that cannot be settled from the video.",
+    "not_seen": []
+   },
+   "result": "drop"
+  },
+  {
+   "packet": "0faf29d0d6",
+   "question": "minerva-6jvaV9NJrTo-3cdd245c3885",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-6jvaV9NJrTo",
+     0.0,
+     159.88857142857142
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     159.88857142857142,
+     319.77714285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     319.77714285714285,
+     479.6657142857143
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     479.6657142857143,
+     639.5542857142857
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     639.5542857142857,
+     799.4428571428572
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     799.4428571428572,
+     959.3314285714285
+    ],
+    [
+     "minerva-6jvaV9NJrTo",
+     959.3314285714285,
+     1119.22
+    ]
+   ],
+   "reply": {
+    "packet": "0faf29d0d6",
+    "outcome": "fine",
+    "seen": "a-b: Woman in light blue shirt feeds chickens, cages them, collects eggs, and walks from the farm. c-d: She packs chickens and eggs, rides her motorbike to the market, sets up her stall, and sells to customers. e: She sells until 1:36, buys a snack (1:37-1:42), and eats while crouching and waiting for customers from 1:43.5 to 2:02.5. During 1:43.5-1:51.5, two motorcycles have people on them: a white/silver scooter under the green umbrella with a rider in a grey jacket, dark helmet, and mask, and a white scooter on the right with two people on it (blue jacket/red helmet driver and light brown jacket passenger); other parked bikes are empty. After a snack close-up (1:52-1:56), during 1:56.5-2:02.5 the parked silver motorbike is empty, and a third motorbike (silver/black) with a rider in a white long-sleeved shirt and dark pants rides clearly from left to right across the background behind the red-and-white poles from 1:59.25 to 2:01.5. f-g: She rides home, builds a bamboo fence with a man, and plants bulbs. Three visible motorcycles with people on them plus 5 equals 8 (A).",
+    "why": "During the market eating scene, three distinct motorcycles with people on them are clearly visible: a parked scooter with one seated rider under the green umbrella, a scooter on the right with two people on it, and a third motorbike ridden from left to right across the background behind the red-and-white poles; adding 5 gives 8.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "a57732309f",
+   "question": "minerva-SKnkzv8GFeg-51754b3c65a5",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "minerva-SKnkzv8GFeg",
+     0.0,
+     209.12
+    ]
+   ],
+   "reply": {
+    "packet": "a57732309f",
+    "outcome": "fix",
+    "seen": "a: Full 209.1 s Filmfest Munchen 2017 clip with audio. On the red carpet, Bryan Cranston jokes about beer (1:14-1:33, interviewers laugh). At the awards ceremony, Sir Peter Jonas reveals a Heisenberg shirt (1:44-1:55). Cranston accepts the trophy (1:57-1:59), says 'Sure, I'll say something' while walking toward the podium (2:00-2:02, brief audience laugh at 2:01-2:03), steps up to the podium and jokes 'I'm not necessarily shy' (2:03-2:05, clear audience laugh at 2:05-2:06), gets light laughs when saying he didn't know if he would qualify and is 'certainly old enough' (2:17-2:23), speaks seriously about celebrity (2:25-2:38), gets a light laugh mentioning the striptease (2:55-2:59), and finishes with a big laugh joking about seeing his image as a tattoo on someone's behind (3:00-3:12).",
+    "why": "Counting 'second total' rounds of laughter is ambiguous because of the earlier red-carpet laughter, a brief chuckle as Cranston walks to the podium saying he will say something, and several lighter laughs during the speech; specifying his first round of audience laughter after stepping up to the podium unambiguously identifies his shyness joke.",
+    "not_seen": [],
+    "change": {
+     "question": "What joke does Bryan Cranston make that causes him to receive his first round of audience laughter after stepping up to the podium at the awards ceremony?"
+    }
+   },
+   "result": "fix"
+  },
+  {
+   "packet": "2745264eb3",
+   "question": "multisensor_home-next-home1-07-232-part1",
+   "version": 4,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-07-232-part1-cam1",
+     0.0,
+     67.77
+    ],
+    [
+     "home1-07-232-part1-cam2",
+     0.0,
+     67.77
+    ],
+    [
+     "home1-07-232-part1-cam3",
+     0.0,
+     67.77
+    ],
+    [
+     "home1-07-232-part1-cam4",
+     0.0,
+     67.77
+    ],
+    [
+     "home1-07-232-part1-cam5",
+     0.0,
+     67.77
+    ]
+   ],
+   "reply": {
+    "packet": "2745264eb3",
+    "outcome": "fine",
+    "seen": "a-e: Five synchronized 67.8 s cameras of a living/dining room (d and e show only the empty dining area with an untouched laptop, except the man standing up in the background at 0:00-0:03 in d). In a, b, and c (clearest in b and c): a man in a white t-shirt and dark pants rises from the brown sectional sofa at 0:01, walks around the coffee table, sits at 0:08, opens a clear water bottle and pours water into a glass (0:09-0:15), drinks from the glass (0:16-0:21), and sets it down at 0:22. At 0:23-0:24 he picks up a dark blue/purple snack pouch from the far end of the coffee table, loudly crinkles and tears open its plastic wrapper with both hands (0:25.4-0:29.5), sets the wrapper down on the table behind the water bottle at 0:30.0, brings a piece of food to his mouth with his right hand at 0:32.5-0:33.0, and rests his chin on his right hand while chewing through 1:07.7 with his left hand empty on his lap. No phone is used, the TV stays off, and nobody enters, leaves, closes curtains, or turns on a light.",
+    "why": "Immediately after drinking water, the man picks up a snack packet from the coffee table, loudly crinkles and tears open its plastic wrapper, sets the wrapper back on the table, and puts food into his mouth; he never holds or uses a phone, so the answer that someone eats is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "aee9aa95b0",
+   "question": "notsofar-count-proper-mtg-32009",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32009",
+     0.0,
+     354.95
+    ]
+   ],
+   "reply": {
+    "packet": "aee9aa95b0",
+    "outcome": "fine",
+    "seen": "a (0 to 354.9 s, audio only): school meeting discussing making the cafeteria vegetarian one day a week. At 176-177 s (2:56-2:57) a woman says 'Yeah, but as a parent I want my kid to have proper protein every day.' At 180-181 s (3:00-3:01) another woman replies 'There is proper...' (completing both syllables of 'proper' while a man overlaps with 'There's protein' and the first woman interrupts with 'No, but I want it from chicken'). No other mention of 'proper' occurs in the recording. Total: 2.",
+    "why": "The exact word 'proper' is clearly spoken twice in the meeting: once at 2:56 ('proper protein every day') and again at 3:00 ('There is proper...'), so the answer 2 is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "758e9c7bb3",
+   "question": "notsofar-people-mtg-31055",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-31055",
+     0.0,
+     365.75
+    ]
+   ],
+   "reply": {
+    "packet": "758e9c7bb3",
+    "outcome": "fine",
+    "seen": "a: listened to the full 0.0-365.8 s meeting about marketing a coding-for-kids program. Four distinct people speak: (1) Woman 1, South African host (0:06, 1:01, 1:35, 2:02, 2:21, 3:14, 4:00, 5:06, 5:59); (2) Man 1, Jim, slightly accented male voice who says 'Definitely' repeatedly (0:43, 1:33, 2:38, 3:00, 4:19 after being called Jim, 4:44 asking 'What do you say, Bert?', and 5:57 wrapping up); (3) Woman 2, younger lighter female voice (1:18, 1:59, 2:45, 2:58, 3:59, 4:18, 5:04, 5:41, 5:55); (4) Man 2, Bert, American male voice (2:29 after being called Bert, 4:45, 6:01). Jim at 4:19 is the same speaker as Man 1 at 0:43 and 3:00.",
+    "why": "Exactly 4 distinct people speak in the meeting: two women and two men (Jim and Bert). The speaker called Jim at 4:19 is the same man who spoke at 0:43 and 3:00 and wraps up at 5:57.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "633ed006f4",
+   "question": "notsofar-people-mtg-32252",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32252",
+     0.0,
+     358.23
+    ]
+   ],
+   "reply": {
+    "packet": "633ed006f4",
+    "outcome": "fine",
+    "seen": "a: listened to the full 0.0-358.2 s meeting about TV show names and logos, and re-listened to 0:49-1:06 and 2:26-2:44 side by side. Exactly 4 distinct speakers talk: (1) Tom, American male presenter (0:05 and throughout); (2) Brad, slightly raspy subtly accented male voice (0:12, 0:51 asking if the logo is next to the names, 2:14 agreeing with Beth, 2:30 reading 'Ice Cold' when called Brad, 3:26 asking about serious vs comedic tone, 5:10, 5:33 preferring 'The Badge'); (3) Beth, South African/Commonwealth-accented female (0:08, 1:23 retro elements, 2:09 seriousness, 2:19, 2:44, 3:02, 4:19, 5:01, 5:22, 5:46 70s airbrush disco); (4) older French-accented woman (1:30 asking why they need a logo, 1:55, 2:04, 2:51 musical ambiance, 3:18 family show, 4:09, 4:31, 5:04, 5:16, 5:36). The male voice at 0:51 and 3:26 is the same person as Brad at 2:30 and 5:33.",
+    "why": "Exactly 4 distinct people speak in the meeting: two men (Tom and Brad) and two women (Beth and an older French-accented woman). The man asking about the logos and tone is the same speaker as Brad.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "b0e9514c24",
+   "question": "notsofar-people-mtg-31046",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-31046",
+     0.0,
+     362.05
+    ]
+   ],
+   "reply": {
+    "packet": "b0e9514c24",
+    "outcome": "fine",
+    "seen": "a: listened to the full 0.0-362.1 s meeting about turning an old industrial area into a sports complex. Six distinct people speak (3 men and 3 women): (1) Male 1, host (0:05, 1:24, 1:51, 2:05, 3:50 calling on Bert, 4:42, 5:54); (2) Male 2, lighter/higher American male voice (0:21, 0:54, 1:06 asking about renovating, 2:01 asking about equipment, 3:29 suggesting multiple vending machines, 3:47); (3) Male 3, Bert, deeper flatter American male voice (3:58-5:57 discussing social media posts, American football gear, community games, and his brother's baseball league); (4) Woman 1, South African accent (0:32 multi-sport complex and golfing range, 1:42, 2:58 youth leagues and snacks, 3:16, 3:38, 5:01 coaches and sponsorships); (5) Woman 2, Olivia, deeper female voice (0:10, 0:43 rooftop, 1:37, 2:15 asking for Sophia's take on food); (6) Woman 3, Sophia, younger female voice (0:18, 2:22 thanking Olivia and proposing healthy food, 3:12-3:35).",
+    "why": "Exactly 6 distinct people speak in the meeting: three men (the host, a lighter-voiced man who asks about renovation, equipment, and vending machines, and Bert, a deeper-voiced man who speaks about social media and community leagues) and three women (Olivia, Sophia, and a South African-accented woman).",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "ec4767fe6d",
+   "question": "notsofar-people-mtg-30998",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-30998",
+     0.0,
+     364.18
+    ]
+   ],
+   "reply": {
+    "packet": "ec4767fe6d",
+    "outcome": "fine",
+    "seen": "a: listened to the full 0.0-364.2 s meeting about adopting a 3-day weekend, and re-listened to 0:56-1:06 and 2:20-2:43 side by side. Eight distinct people speak (4 men and 4 women): (1) Male 1, moderator/chair (0:06, 2:05 calling on Carly, 2:22 calling on Bert, 4:25 weekend incentives); (2) Male 2, deeper resonant American male (0:57 missing deals on Fridays, 3:05 burnout from 9-10 hour days, 5:45 company fun day); (3) Male 3, lighter faster American male (1:02 lost hours, 2:35 overtime pay, 3:15 one-month trial period, 5:31 work-based time off); (4) Male 4, Bert, flat baritone American male (1:30 same weekly hours, 2:23 monthly salaried pay when called Bert, 3:44 agreeing to send email, 4:59 deadlines); (5) Woman 1, expressive young North American female (0:20, 0:49, 1:46, 3:25, 4:52, 6:00); (6) Woman 2, older South African female (0:25, 1:06, 1:51, 2:52, 3:41, 4:08, 5:02, 5:56); (7) Woman 3, younger soft-voiced South African female (1:25, 2:42, 3:00, 5:25, 5:54); (8) Woman 4, Carly, quiet young American female (2:08 hourly wages, 3:51 summer Fridays, 4:42).",
+    "why": "Exactly 8 distinct people speak in the meeting: four men (the moderator, a deeper-voiced man who raises missed deals and burnout, a lighter faster-voiced man who raises lost hours, overtime, and a trial period, and Bert) and four women (two South African-accented women, an expressive North American woman, and Carly).",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "3c33246be0",
+   "question": "okutama-any-lie-1.2.2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-2",
+     0.0,
+     36.64
+    ]
+   ],
+   "reply": {
+    "packet": "3c33246be0",
+    "outcome": "fine",
+    "seen": "a (0.0-36.6 s, silent): drone footage of a baseball field. A person in a white top and dark pants walks along the left foul line toward a white tarp near the left dugout (0-9 s), kneels at 10 s, and lies down flat on the white tarp from about 11 s to 21 s (dark legs stretched left, white torso right). Around 16-17 s a second person in a dark jacket and light pants walks over and kneels next to them, and around 21 s the person on the tarp sits up.",
+    "why": "A person in a white top and dark pants clearly lies down flat on the white tarp near the left dugout from about 11 to 21 seconds, so the answer yes and the marked moment are correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "1f9c96a211",
+   "question": "police-asked-air-u10-t1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     0.0,
+     161.905
+    ],
+    [
+     "police-airport",
+     161.905,
+     323.81
+    ],
+    [
+     "police-airport",
+     323.81,
+     485.715
+    ],
+    [
+     "police-airport",
+     485.715,
+     647.62
+    ],
+    [
+     "police-airport",
+     647.62,
+     809.525
+    ],
+    [
+     "police-airport",
+     809.525,
+     971.43
+    ]
+   ],
+   "reply": {
+    "packet": "1f9c96a211",
+    "outcome": "fine",
+    "seen": "a (0.0-161.9 s): narration and text at 0:08 give the date September 21st, 2023, and the bodycam overlay reads 09/21/2023 throughout; at 1:34-1:47 and 2:08-2:41 a woman in a tan hooded top and black cap holds up her phone to show officers her assault video, with 'Today' in the Photos app header. b (0.0-161.9 s): at 0:00-0:43 she holds the phone close to the bodycam, showing 'Today' above a time in the Photos header; later officers locate and start arresting the suspect in a denim jacket. c (0.0-161.9 s): officers handcuff and seat the suspect at the gate. d (0.0-161.9 s): officers strap her into a restraint chair and wheel her to a service elevator. e (0.0-161.9 s): officers take her onto the tarmac, load her into a police SUV, and drive off. f (0.0-161.9 s): officers stop to re-cuff and hobble her, then bring her into an indoor garage.",
+    "why": "The phone's Photos header displays 'Today' for the video, and both the opening narration and the bodycam timestamp establish that the day is 21 September 2023, so a viewer can readily determine that the date shown for the video is 21 September (C). Rewording to mention a label would unnecessarily hint at the relative wording.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "079580720d",
+   "question": "police-asked-air-u12-t1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "police-airport",
+     0.0,
+     161.905
+    ],
+    [
+     "police-airport",
+     161.905,
+     323.81
+    ],
+    [
+     "police-airport",
+     323.81,
+     485.715
+    ],
+    [
+     "police-airport",
+     485.715,
+     647.62
+    ],
+    [
+     "police-airport",
+     647.62,
+     809.525
+    ],
+    [
+     "police-airport",
+     809.525,
+     971.43
+    ]
+   ],
+   "reply": {
+    "packet": "079580720d",
+    "outcome": "fine",
+    "seen": "a-d (each 0.0-161.9 s): indoor airport terminal bodycam footage of witness interviews, arrest at the gate, restraint chair, and elevator ride; no police SUV with a utility truck behind it on the tarmac. e (0.0-161.9 s): officers exit onto the tarmac and load the suspect into a white police SUV; distant white utility trucks on the tarmac around 0:58-1:02 and 2:28-2:33 are far too small and pixelated to read any plates. f (0.0-161.9 s): during the tarmac stop at 0:07-0:08 and 0:21-0:23, a white utility truck is parked far behind the police SUV under the jet bridge, much too distant and low-resolution to read any characters on its number plate.",
+    "why": "The white utility truck parked far behind the police SUV on the tarmac is genuinely present in the footage, and its number plate is too distant and low-resolution to read, so the answer 'can't tell' is correct under the rule.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "d3d2c2b15c",
+   "question": "roundabout-kind-red-SUV-all",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     330.0,
+     386.27
+    ],
+    [
+     "roundabout-cam1",
+     445.0,
+     501.93
+    ],
+    [
+     "roundabout-cam2",
+     155.0,
+     214.73
+    ],
+    [
+     "roundabout-cam3",
+     535.0,
+     591.07
+    ],
+    [
+     "roundabout-cam4",
+     290.0,
+     349.93
+    ],
+    [
+     "roundabout-cam4",
+     515.0,
+     570.53
+    ]
+   ],
+   "reply": {
+    "packet": "d3d2c2b15c",
+    "outcome": "fix",
+    "seen": "a (cam1, 0.0-56.3 s, silent): maroon Nissan SUV approaches top-right and exits bottom-left from 20.8 to 36.3 s (event 4); maroon Jeep SUV approaches top-right and exits bottom-left from 34.4 to 49.0 s (event 5). b (cam1, 0.0-56.9 s, silent): unmarked red SUV approaches down top-right road ahead of a dump truck from 0 to 15.5 s and exits bottom-left; maroon pickups at 15-22 s and 20-25 s (excluded); maroon crossover SUV enters bottom-left at 20.1 s, circles the entire roundabout, and exits bottom-left at 36.9 s (event 8); maroon full-size GMC SUV approaches top-right from 20.1 s, rounds left side, and exits bottom-left at 42.6 s (event 7). c (cam2, 0.0-59.7 s, silent): bright red sedan at 16-25 s (excluded); maroon Kia Telluride SUV enters bottom-left and climbs top-right road from 20.0 to 34.3 s (event 12); maroon crossover SUV approaches top-right and exits bottom-left from 23.7 to 39.7 s (event 13); maroon Dodge minivan with sliding door track at 42-54 s (excluded). d (cam3, 0.0-56.1 s, silent): unmarked bright red compact SUV emerges behind central statue at 1.0 s behind a silver sedan and exits upper-left at 5.0 s; red/maroon SUV approaches upper-left and exits right from 22.6 to 36.1 s (event 22); maroon sedan exits bottom-left at 35-37 s (excluded); unmarked maroon Jeep Grand Cherokee L SUV approaches upper-left from 35.5 s, crosses front of roundabout at 42-45 s, and exits right at 46.5 s. e (cam4, 0.0-59.9 s, silent): maroon compact SUV rounds left side and exits bottom-left from 0 to 5.5 s (event 25); red sedan at 4-15 s (excluded); maroon Chevy crossover SUV enters bottom-left and climbs top-right hill from 22.5 to 39.9 s (event 26); unmarked maroon Honda CR-V SUV with rear-mounted spare tire approaches upper-left at 35.0 s, crosses front at 38-42 s, and crests top-right hill at 52.0 s; maroon truck at 50-55 s (excluded). f (cam4, 0.0-55.5 s, silent): dark maroon sedan exits left edge at 10-11 s (excluded); maroon Jeep Grand Cherokee SUV enters bottom-left and climbs top-right hill from 22.2 to 35.5 s (event 28).",
+    "why": "All ten currently marked vehicles are genuine red or maroon SUVs or crossovers, but four additional red or maroon SUVs driving past were missed: one approaching ahead of a dump truck on camera 1, two on camera 3 (a bright red compact SUV exiting upper-left and a maroon Jeep Grand Cherokee L crossing the roundabout), and a maroon Honda CR-V with a rear spare tire on camera 4.",
+    "change": {
+     "moments": [
+      {
+       "event": 4,
+       "clip": "d3d2c2b15c-a",
+       "start": 20.8,
+       "end": 36.3
+      },
+      {
+       "event": 5,
+       "clip": "d3d2c2b15c-a",
+       "start": 34.4,
+       "end": 49.0
+      },
+      {
+       "event": 1001,
+       "clip": "d3d2c2b15c-b",
+       "start": 0.0,
+       "end": 15.5
+      },
+      {
+       "event": 7,
+       "clip": "d3d2c2b15c-b",
+       "start": 20.1,
+       "end": 42.6
+      },
+      {
+       "event": 8,
+       "clip": "d3d2c2b15c-b",
+       "start": 20.1,
+       "end": 36.9
+      },
+      {
+       "event": 12,
+       "clip": "d3d2c2b15c-c",
+       "start": 20.0,
+       "end": 34.3
+      },
+      {
+       "event": 13,
+       "clip": "d3d2c2b15c-c",
+       "start": 23.7,
+       "end": 39.7
+      },
+      {
+       "event": 1002,
+       "clip": "d3d2c2b15c-d",
+       "start": 1.0,
+       "end": 5.0
+      },
+      {
+       "event": 22,
+       "clip": "d3d2c2b15c-d",
+       "start": 22.6,
+       "end": 36.1
+      },
+      {
+       "event": 1003,
+       "clip": "d3d2c2b15c-d",
+       "start": 35.5,
+       "end": 46.5
+      },
+      {
+       "event": 25,
+       "clip": "d3d2c2b15c-e",
+       "start": 0.0,
+       "end": 5.5
+      },
+      {
+       "event": 26,
+       "clip": "d3d2c2b15c-e",
+       "start": 22.5,
+       "end": 39.9
+      },
+      {
+       "event": 1004,
+       "clip": "d3d2c2b15c-e",
+       "start": 35.0,
+       "end": 52.0
+      },
+      {
+       "event": 28,
+       "clip": "d3d2c2b15c-f",
+       "start": 22.2,
+       "end": 35.5
+      }
+     ]
+    },
+    "not_seen": []
+   },
+   "result": "fix that doesn't work"
+  },
+  {
+   "packet": "5298d435ea",
+   "question": "roundabout-next-353-cam4",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "roundabout-cam1",
+     515.0,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     515.0,
+     600.0
+    ],
+    [
+     "roundabout-cam3",
+     515.0,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     515.0,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "5298d435ea",
+    "outcome": "fine",
+    "seen": "a (camera 1, 0.0-85.0 s, silent): only plain white vans pass at 1:08-1:15 and 1:18-1:21, along with pickups, SUVs, and dump trucks; no van with a blue wrap and red ladder. b (camera 2, 0.0-85.0 s, silent): white box truck with side decals at 0:32-0:41, dump trucks, pickups, and cars; no matching van. c (camera 3, 0.0-85.0 s, silent): plain white work van with lettering at 0:36-0:55, pickup with trailer at 0:58-1:12, dark pickup with silver ladder at 1:18-1:24; at 82.5-85.0 s (9:57.5-10:00.0) the exact same white Ford Transit van with bright blue side wrap and a red roof ladder enters on the upper-left approach road and drives up to the roundabout yield line. d (camera 4, 0.0-85.0 s, silent): from 34 to 41 s (9:09-9:16), the white van with the blue side wrap and red ladder on the roof rounds the roundabout behind the sculpture and exits bottom-left.",
+    "why": "After passing camera 4 around 9:09 to 9:16, the white van with the blue wrap and red roof ladder does not appear on cameras 1 or 2, and then clearly enters camera 3's view on the upper-left approach road from 9:57.5 to 10:00.0, so Camera 3 (C) is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  },
+  {
+   "packet": "35c2b53b18",
+   "question": "starss23-same-instrument-room15-mix009-laugh",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room15-mix009",
+     0.0,
+     223.69
+    ]
+   ],
+   "reply": {
+    "packet": "35c2b53b18",
+    "outcome": "fine",
+    "seen": "a (0.0-223.7 s, 360-degree room camera with audio): the man in the white cap and white sweater sits at the yellow table and plucks a wooden kantele (zither) at 38.8-57.0 s and 94.0-101.0 s. At 1:44 he says he does not have the skills to play the ukulele, and after a woman suggests trying the strings he says 'Sure, I can try' at 1:54, walks over to the far edge of the table at 1:58, picks up the ukulele, and plucks its strings at 122.5-128.8 s, 131.5-133.1 s, and 151.0-154.1 s before setting it down at 2:36-2:38 and returning to his seat. Only the women laugh (e.g. around 1:41 and 1:50); the man in the white cap never laughs anywhere in the recording.",
+    "why": "The premise is true: the man in the white cap plays both a wooden kantele on the table and later picks up and plucks the ukulele, and he never laughs anywhere in the recording, so the answer no is correct.",
+    "not_seen": []
+   },
+   "result": "fine"
+  }
+ ],
+ "date": "2026-12-30"
+}

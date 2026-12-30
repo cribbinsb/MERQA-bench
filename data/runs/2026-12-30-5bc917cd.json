@@ -1,0 +1,720 @@
+{
+ "verifier": "gemini-neon-high-dbb37969",
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  },
+  "seen": {
+   "traps": 26,
+   "traps_right": 24,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check9",
+ "code": "b29cbcc955a2",
+ "checks": [
+  {
+   "packet": "157ee75c09",
+   "question": "astoria-seq-own-jan13-3-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "astoria-jan13",
+     2483,
+     2526
+    ]
+   ],
+   "reply": {
+    "packet": "157ee75c09",
+    "answer": "D",
+    "seen": "a: at 7 to 10 s the white M&D Industrial cargo van drives left and stops at the far-left crossing. At 14 to 17 s a grey minivan drives up and stops behind it, and at 39 to 42 s a dark red minivan stops behind the grey minivan before traffic moves on at 43 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2b09d8f19c",
+   "question": "chicago-s003",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-146",
+     20,
+     53
+    ]
+   ],
+   "reply": {
+    "packet": "2b09d8f19c",
+    "answer": "not_shown",
+    "seen": "a: bodycam looking up at an open car tailgate at night. Radio traffic mentions shell casings at 3656 Grand (3-11 s) and a recovered weapon at 1156 Lawndale (15-37 s). Neither Unit 1024 nor any traffic accident is mentioned.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "3b8bb769be",
+   "question": "comind-seq-own-4fbe9724-4-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-4fbe9724-back",
+     1347.5,
+     1363.5
+    ],
+    [
+     "comind-4fbe9724-front",
+     1346,
+     1363.5
+    ]
+   ],
+   "reply": {
+    "packet": "3b8bb769be",
+    "answer": "C",
+    "seen": "a and b: from 11.2 to 12.5 s the person in the striped shirt grasps and moves a shallow white bowl of steaming hot water on the counter beside the sink; at 12.5 s hot water spills out of the bowl onto her hand and down the cabinet door and she jumps back crying out at 13 s. The person in the grey knit sweater is only rinsing a cutting board in the sink, and the pot, kettle, and faucet do not cause the splash.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3d05537e0d",
+   "question": "meva-more-camouflage-driver",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G300",
+     85,
+     108
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G300",
+     234,
+     260
+    ]
+   ],
+   "reply": {
+    "packet": "3d05537e0d",
+    "answer": "E",
+    "seen": "a: starting at 1:20.1, the white people carrier stops at 10 to 13 s and a person in a camouflage jacket and cap gets out of the driver's side at 18 to 20 s (around 1:39), walks briefly toward the front and opens the door again at 27 s. b: starting at 3:50.1, at 14 to 22 s (around 4:08, about two and a half minutes later) the person in camouflage walks back to the white people carrier with two other people (one in a black-and-white jacket, one in a blue jacket) and all three get into the vehicle.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3e163e72af",
+   "question": "meva-more-red-jacket-gap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+     193,
+     214
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+     174,
+     198
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     25,
+     46
+    ]
+   ],
+   "reply": {
+    "packet": "3e163e72af",
+    "answer": "C",
+    "seen": "a: at 13 to 17 s (about 20:13:25 UTC), someone with curly hair, a red hooded jacket, and a tan shoulder bag enters through the red door with glass panes. b: at 18 to 19 s (about 20:18:10 UTC), the same person goes back out through that door. c: at 18 to 20 s (about 20:40:40 UTC), the same person comes back in through that door, about 22 minutes 30 seconds after going out.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3f3e276445",
+   "question": "meva-more-flat-cap-coat",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+     27,
+     46
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+     216,
+     242
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     197,
+     216
+    ]
+   ],
+   "reply": {
+    "packet": "3f3e276445",
+    "answer": "D",
+    "seen": "a: at 13 to 16 s the person in a checked flat cap enters through the red door wearing a black leather jacket over a tan top. b: at 11 to 14 s they go out through the red door still wearing the black jacket. c: at 13 to 16 s they come back in wearing the same checked flat cap and tan hoodie, now carrying their dark leather jacket over their left arm.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4615b8fe68",
+   "question": "hdepic-more-salmon-time",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-06",
+     121,
+     260.66666666666663
+    ],
+    [
+     "hdepic-p08-06",
+     260.66666666666663,
+     400.3333333333333
+    ],
+    [
+     "hdepic-p08-06",
+     400.3333333333333,
+     540
+    ],
+    [
+     "hdepic-p08-06",
+     556,
+     664.5
+    ],
+    [
+     "hdepic-p08-06",
+     664.5,
+     773
+    ],
+    [
+     "hdepic-p08-06",
+     798,
+     899
+    ]
+   ],
+   "reply": {
+    "packet": "4615b8fe68",
+    "answer": "C",
+    "seen": "a-c: foil-lined tray of salmon skewers goes into the oven at 11 s of a (2:12) and comes out at 132 s of c (8:52), about 6 m 40 s. d-e: goes back in at 11 s of d (9:27) and comes out at 102 s of e (12:46), about 3 m 19 s. f: goes back in at 10 s (13:28) and comes out at 92 s (14:50), about 1 m 22 s. Total time in the oven is about 11 minutes 22 seconds.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "55650b7ce8",
+   "question": "comind-seq-own-a5081f80-2-3",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-a5081f80-front",
+     1251,
+     1280
+    ]
+   ],
+   "reply": {
+    "packet": "55650b7ce8",
+    "answer": "B",
+    "seen": "At 6.5 s the person in the black zip-up jacket picks up an empty small white bowl from the counter, sets it behind the foreground dark wok at 8.5 s, and from 12 to 22 s scrapes the cooked diced chicken from the back-right frying pan into that small white bowl.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5759922cec",
+   "question": "meva-more-striped-jumper-gap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+     60,
+     83
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+     193,
+     216
+    ]
+   ],
+   "reply": {
+    "packet": "5759922cec",
+    "answer": "E",
+    "seen": "a: from 8 to 22 s (exiting around 1:17 into the recording), someone in a black and white striped jumper walks across the sports hall and exits at the bottom right. b: at 15 s (about 3:25 into the recording), the same person walks back in from the bottom right, about 2 minutes later.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "58eebe5f84",
+   "question": "hdepic-more-cookies-time",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p07-06",
+     2040,
+     2065
+    ],
+    [
+     "hdepic-p07-07",
+     0.0,
+     32
+    ]
+   ],
+   "reply": {
+    "packet": "58eebe5f84",
+    "answer": "A",
+    "seen": "a: two trays of cookies go into the oven at 11-20 s (10:59:54-11:00:03 UTC, oven clock 5:01-5:02). b: both trays are taken out of the oven at 11-25 s (11:13:55-11:14:09 UTC, oven clock 5:15-5:16), about 14 minutes later.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5d8c342b61",
+   "question": "comind-seq-own-9a667685-2-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-9a667685-back",
+     697.0,
+     723.0
+    ]
+   ],
+   "reply": {
+    "packet": "5d8c342b61",
+    "answer": "D",
+    "seen": "a: the person in the orange jumper opens the top drawer to the right of the stove around 4-5 s, rummages in it, pulls out the red spatula from that drawer at 25.5-27.5 s while saying 'oh here I have one', pushes the drawer shut, and turns left holding the red spatula.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "5f56c99de0",
+   "question": "meva-more-black-suitcase",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     282,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "5f56c99de0",
+    "answer": "A",
+    "seen": "a: at 8 to 15 s a person in all black pulling a black wheeled suitcase enters from the right and sits on the front black bench. b: from 0 to 150 s they remain seated on the front bench, eating briefly and keeping their suitcase beside them. c: from 5 to 155 s they stay seated on the front bench with their hand on the suitcase until the footage ends at 20:00 UTC.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "6501ffff90",
+   "question": "hdepic-more-cling-film",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p08-07",
+     1447,
+     1484
+    ]
+   ],
+   "reply": {
+    "packet": "6501ffff90",
+    "answer": "B",
+    "seen": "a: at 4-6 s the person takes cling film from a cupboard, tears off a sheet at 15-24 s, covers an opened metal tin on the cutting board with it at 26-29 s, and puts the tin into the fridge at 33 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7ac7334686",
+   "question": "hdepic-next-0d66a8f412",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "hdepic-p03-03",
+     1940.0,
+     1983.99
+    ]
+   ],
+   "reply": {
+    "packet": "7ac7334686",
+    "answer": "not_shown",
+    "seen": "From 0 to 3 s the person cuts open a brown paper bag with orange-handled scissors, pours white powder (flour) into a bowl on a digital scale from 10 to 31 s, returns a pinch to the bag at 34 to 38 s, and folds the bag closed at 41 to 43 s while diced potatoes sizzle untouched in a pan. Neither cumin nor any listed ingredient is added.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "87b8db270e",
+   "question": "holoassist-deep-r214-01-16",
+   "version": 3,
+   "trap": true,
+   "cuts": [
+    [
+     "holo-z157-13",
+     183.1,
+     204.19
+    ]
+   ],
+   "reply": {
+    "packet": "87b8db270e",
+    "answer": "not_shown",
+    "seen": "a: a person holds a Nintendo Switch at a desk while an instructor tells them to turn it on (0-16 s) and then turn it off again (17-23 s). There is no computer, memory stick, graphics card, or instruction about aligning teeth with a notch key.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "a51cf2cb6e",
+   "question": "police-cha-11",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-airport",
+     237.0,
+     258.0
+    ]
+   ],
+   "reply": {
+    "packet": "a51cf2cb6e",
+    "answer": "not_shown",
+    "seen": "Airport bodycam footage shows an officer finishing with a witness (2 to 4 s) and taking a phone from another officer (8 to 11 s), then cuts to officers asking bystanders which direction someone went (12 to 19 s) and checking an airport shop (20 to 22.8 s). No handcuffed man is shown or heard.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "b1ba187420",
+   "question": "meva-more-tan-jacket-gap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+     16,
+     36
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+     237,
+     256
+    ]
+   ],
+   "reply": {
+    "packet": "b1ba187420",
+    "answer": "C",
+    "seen": "a: from 11 to 17 s (about 20:20:30 UTC), a person in a tan-brown jacket, jeans, and dark cap walks up the red staircase. b: from 11 to 16 s (about 20:39:09 UTC), the same person walks back down the staircase, about 18 minutes 40 seconds (19 minutes) later.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "b2e2b6815d",
+   "question": "meva-more-white-seats",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-00-14-55-00-bus-G508",
+     39,
+     58
+    ],
+    [
+     "meva-2018-03-15-14-50-00-14-55-00-bus-G508",
+     149,
+     170
+    ]
+   ],
+   "reply": {
+    "packet": "b2e2b6815d",
+    "answer": "A",
+    "seen": "a: at 8 to 9 s the person in a dark coat and cap sits on the white seats, and at 17 s the person in a red jacket sits down beside them. b: at 14 to 24 s the person in the dark coat stands up and walks away toward the stairs while the person in the red jacket stays seated.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "bf67ec510e",
+   "question": "chirla-next-000-cam5-14",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chirla-024-cam1",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam2",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam3",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam4",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam5",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam6",
+     0.0,
+     17.77
+    ],
+    [
+     "chirla-024-cam7",
+     0.0,
+     17.77
+    ]
+   ],
+   "reply": {
+    "packet": "bf67ec510e",
+    "answer": "not_shown",
+    "seen": "a, b, c: people in dark long-sleeve tops, sweaters, and long trousers sit and talk in the offices. d: empty office. e (camera 5): hallway is completely empty through 16 s, with nobody leaving view around 10 s (0:14), then two men in a black sweater and grey hoodie with jeans enter at 17 s. f and g: those same two men leave the room in g at 12 to 13 s and walk down the corridor in f at 12 to 15 s, while a third man in an olive long-sleeve shirt and black trousers stays in g. Nobody in a pale T-shirt and grey shorts appears on any camera.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c1a1af980f",
+   "question": "meva-more-scarf-and-hat-gap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+     229,
+     250
+    ],
+    [
+     "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+     262,
+     282
+    ]
+   ],
+   "reply": {
+    "packet": "c1a1af980f",
+    "answer": "D",
+    "seen": "a: the two people (one with grey hair and a light grey scarf, one in a white jumper and grey hat) go out together through the red door at 17-20 s (15:14:03-15:14:06 UTC). b: the same two people come back in together through the red door at 10-15 s (15:44:31-15:44:36 UTC), about 30.5 minutes (31 minutes) later.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d8057a7fbf",
+   "question": "meva-more-bald-hand",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+     71,
+     91
+    ],
+    [
+     "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+     265,
+     284
+    ]
+   ],
+   "reply": {
+    "packet": "d8057a7fbf",
+    "answer": "D",
+    "seen": "a: at 10 to 16 s someone in a light cap followed by a bald person in a dark jacket goes out through the red door with glass panes. b: at 16 to 18 s the bald person in a dark jacket comes back in through the red door holding a blue folder in their right hand and heads down the stairs.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e59dd21850",
+   "question": "hdepic-more-garage-cheese",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "hdepic-p02-01",
+     1252,
+     1291
+    ],
+    [
+     "hdepic-p02-01",
+     1520,
+     1551
+    ]
+   ],
+   "reply": {
+    "packet": "e59dd21850",
+    "answer": "A",
+    "seen": "a: at 13 to 34 s the cook goes into the dim room with the red floor, takes a bag of grated cheddar cheese from the freezer, and brings it to the kitchen counter. b: at 8 to 24 s the cook picks up that clipped bag of grated cheese, takes it back into the dim room with the red floor, and puts it back into the freezer drawer.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f1837d1fb3",
+   "question": "police-cha-12",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "police-house",
+     114.0,
+     138.0
+    ]
+   ],
+   "reply": {
+    "packet": "f1837d1fb3",
+    "answer": "not_shown",
+    "seen": "Bodycam footage inside a house shows an officer on the floor holding a tourniquet from 4 to 27.9 s while another officer drags a handcuffed suspect across the floor from 21 to 27 s. No car park or police SUV is shown.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f4b3102b96",
+   "question": "comind-own-9fcdca26-19",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-9fcdca26-front",
+     0.0,
+     35
+    ],
+    [
+     "comind-9fcdca26-front",
+     1306,
+     1349
+    ]
+   ],
+   "reply": {
+    "packet": "f4b3102b96",
+    "answer": "UNIVERSITÄT HEIDELBERG",
+    "seen": "a: from 10 to 32 s the person on the right wears a maroon sweatshirt with UNIVERSITÄT curved above 13 86 and HEIDELBERG below while preparing tomatoes. b: from 1 to 43 s the full front of the maroon sweatshirt is clearly visible, reading UNIVERSITÄT above 13 86 and HEIDELBERG below.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "f6f410d66c",
+   "question": "comind-seq-own-5f8dc440-2-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "comind-5f8dc440-back",
+     747.5,
+     763.5
+    ]
+   ],
+   "reply": {
+    "packet": "f6f410d66c",
+    "answer": "A",
+    "seen": "At 12 to 14 s, the person wearing a dark teal shirt, dark trousers, and green slippers bends down and picks the red-and-white patterned towel up off the floor, then carries it toward the counter on the left.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "fa4eb66da5",
+   "question": "astoria-seq-own-jan13-4-2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "astoria-jan13",
+     2739.5,
+     2775
+    ]
+   ],
+   "reply": {
+    "packet": "fa4eb66da5",
+    "answer": "C",
+    "seen": "While the unmarked white cargo van is stopped on the left, a black pickup truck stops behind it around 17 s, followed by a black SUV with a roof box around 25 s and a silver sedan around 28 s before they drive on.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-30"
+}

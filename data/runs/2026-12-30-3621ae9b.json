@@ -1,0 +1,3336 @@
+{
+ "verifier": "gemini-neon-high-ac7546d8",
+ "told_the_answer": true,
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "everything": {
+   "planted": 33,
+   "planted_caught": 33,
+   "supported": 14,
+   "contradicted": 0,
+   "cant_tell": 1,
+   "counted": true
+  },
+  "moments": {
+   "planted": 20,
+   "planted_caught": 20,
+   "supported": 11,
+   "contradicted": 1,
+   "cant_tell": 1,
+   "counted": true
+  },
+  "people": {
+   "planted": 11,
+   "planted_caught": 11,
+   "supported": 6,
+   "contradicted": 0,
+   "cant_tell": 1,
+   "counted": true
+  }
+ },
+ "seed": "check9",
+ "code": "e6508ef78c54",
+ "checks": [
+  {
+   "packet": "004d6dd18a",
+   "question": "holoassist-any-r007-01-battery",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "holo-r007-01",
+     0.0,
+     111.19
+    ]
+   ],
+   "reply": {
+    "packet": "004d6dd18a",
+    "verdict": "contradicted",
+    "seen": "a: first-person video of a person handling a Canon DSLR ('CAM 10') following spoken instructions: detach lens (removes body cap, 3-8 s), attach lens (11-30 s), detach and attach lens cover (31-40 s), and turn camera on and off (41-48 s). At 49-50 s the instructor says 'Now change the battery.' From 51 to 82 s the person turns the camera over, opens the battery compartment (56-57 s), pulls out the grey battery (68-69 s), sets it down on the desk and releases it (70-71 s), then picks up the same battery (no spare battery is visible), reinserts it into the camera (74-80 s), and closes the door (81-82 s). At 83-104 s the instructor says 'Now change the SD card' and the person similarly removes and reinserts the same SD card. Because the instructed battery-change step is performed at 49-82 s, the claim that the answer is no is contradicted (though see question_problem regarding reinserting the same battery).",
+    "not_seen": [],
+    "question_problem": "At 49-50 s the instructor says 'Now change the battery' and from 51 to 82 s the person opens the battery compartment, removes the battery, sets it on the desk, and then reinserts the exact same battery because no spare battery is present. The question and rule do not settle whether removing and reinserting the same battery to perform the instructed step counts as 'changes the battery'. Clarify in the rule whether removing and reinserting the same battery counts, or reword the question to 'removes and reinserts (or replaces) the battery'."
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0077c2718f",
+   "question": "reva-qa-train_009594",
+   "version": 1,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "D",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "reva-0199",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "0077c2718f",
+    "verdict": "contradicted",
+    "seen": "a: silent aerial drone flight over a residential apartment complex from 0 to 24 s. Throughout the clip, a straight main road along the left connects at right-angle (perpendicular) intersections to straight access roads and rectangular courtyard parking lots whose driving aisles form an interconnected grid-like network of parallel and perpendicular lanes (option B), contradicting option D ('Scattered, non-interconnected routes').",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "01daa7f156",
+   "question": "egolife-jake-132",
+   "version": 2,
+   "group": "people",
+   "value": "B",
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     2905.0,
+     2938.2
+    ],
+    [
+     "ego-alice-1-17104818",
+     2915.0,
+     2951.1
+    ],
+    [
+     "ego-katrina-1-17105001",
+     2915.0,
+     2949.95
+    ],
+    [
+     "ego-lucia-1-17111717",
+     2885.0,
+     2922.15
+    ],
+    [
+     "ego-shure-1-17110718",
+     2895.0,
+     2932.1
+    ],
+    [
+     "ego-tasha-1-17104400",
+     2920.0,
+     2956.0
+    ]
+   ],
+   "reply": {
+    "packet": "01daa7f156",
+    "verdict": "supported",
+    "seen": "a: 0-15 s Jake, Tasha, and Alice push a shopping cart down a supermarket aisle; 16-24 s (the marked window, 17:59:43-17:59:51 on Day 1) they meet Katrina, Shure, and Lucia directly in front of the fresh-cut meat counter, where multiple white trays of raw red meat are visible inside Katrina, Shure, and Lucia's shopping cart at 22-24 s, and 24-33 s they compare tofu packages. b and f: Alice's and Tasha's views of approaching the meat counter and comparing tofu. c, d, and e: at 0-7 s Lucia holds a tray of meatballs, mentions beef tripe and meatballs, and places it onto several trays of raw red meat already in their cart at the meat counter before Jake arrives. Relative to asked_at (Day 2, 18:08:57), Day 1 at 17:59 is yesterday afternoon (B).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "02423b9773",
+   "question": "meva-look-pink-top-girl",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "meva-2018-03-11-11-30-00-11-35-00-school-G330",
+     85.066,
+     98.68
+    ]
+   ],
+   "reply": {
+    "packet": "02423b9773",
+    "verdict": "contradicted",
+    "seen": "a: from 0 s to 13.5 s, a woman with long dark hair walks across the wooden sports hall floor from right to left past the seated crowd, but she wears a black top and greyish-brown trousers and carries a small dark bag in her hand, not a bright pink top or a dark coat over her arm. No one in a bright pink top walks across the hall.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0603b48132",
+   "question": "meva-look-rainbow-scarf",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     170.066,
+     178.95
+    ]
+   ],
+   "reply": {
+    "packet": "0603b48132",
+    "verdict": "contradicted",
+    "seen": "a: From 0.0 s to 3.2 s a woman in a zipped black jacket and dark grey pants with sunglasses on her head walks away from the building doors carrying a black handbag, without any long multicoloured scarf. From 3.5 s to 8.9 s the porch is empty; someone in the top-right parking lot walks away from a black SUV and exits right around 8.0 s, not leaving a building and without a long multicoloured scarf.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0691a73319",
+   "question": "holoassist-says-r099-02-2",
+   "version": 2,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "holo-r099-02",
+     70.204,
+     94.0
+    ]
+   ],
+   "reply": {
+    "packet": "0691a73319",
+    "verdict": "contradicted",
+    "seen": "a: the person inserts the SD card and battery (0 s to 8 s), then the instructor says 'Okay, turn it on' (9 s to 10 s) and 'It's the button on the side actually' (12 s to 14 s). At 15 s the person presses the side power button, and at 18 s to 19.8 s the instructor clearly says 'And pretend to turn it off' (option C), not 'It same as a battery'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0968497221",
+   "question": "reva-qa-train_008169",
+   "version": 1,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "reva-0037",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "0968497221",
+    "verdict": "contradicted",
+    "seen": "a (silent, 0-24 s): from 0 s to 7 s the overhead drone view moves left from a construction area with a concrete roundabout onto a residential area. From 7 s to 24 s it flies directly over the residential neighborhood, clearly showing houses aligned in straight, evenly spaced rows on rectangular lots along parallel streets and perpendicular cross-streets. This settles the question as option A (Grid-like), contradicting the claim that nothing settles it.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0cba3e734a",
+   "question": "kabr-next-130123-0038-0",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "A",
+   "cuts": [
+    [
+     "kabr-130123-0038-0",
+     0.0,
+     51.28
+    ]
+   ],
+   "reply": {
+    "packet": "0cba3e734a",
+    "verdict": "contradicted",
+    "seen": "a: the zebra in the middle trots or runs from 0 s to about 14 s, then from 15 s to 37 s it stands still with its head up, and from 37.5 s to 51.2 s it lowers its head to feed on grass or leaves on the ground. It does not walk and then groom itself; option D is right.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "0dcf072fa6",
+   "question": "okutama-any-hug-2.2.8",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "okutama-2-2-8",
+     0.0,
+     59.0
+    ]
+   ],
+   "reply": {
+    "packet": "0dcf072fa6",
+    "verdict": "cant_tell",
+    "seen": "a: high overhead drone view of a dirt baseball field (silent). A person in a white jacket and blue jeans walks across from bottom-left (2-24 s) and meets a person in a dark blue jacket, white pants, and white cap carrying an orange bag (24 s). They repeatedly come into close chest-to-chest body contact with arms reaching around each other (25-27 s, 30-35 s, 42-47 s, and 51-56 s), interspersed with brief clashes/separations (35 s, 38-39 s), what looks like a shove pushing the dark-jacket person back (47.5-48 s), and the dark-jacket person finally pulling away and running off right while the white-jacket person follows (56-58 s). Other distant pedestrians walk past or sit on a bench without touching. Because the figures are small and viewed from high overhead, it is not possible to tell for sure whether the repeated close chest-to-chest holds include hugging or are only grappling/wrestling.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "0eed7cfd73",
+   "question": "comind-own-a20c8ae1-14",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "comind-a20c8ae1-back",
+     640.0,
+     648.23
+    ]
+   ],
+   "reply": {
+    "packet": "0eed7cfd73",
+    "verdict": "contradicted",
+    "seen": "a: from 0.0 to 7.2 s the person in the blue hoodie leans forward over the counter with their arms above the countertop (right forearm visibly working on a white tray/surface on top of the counter) while the person in the olive hoodie leans in beside them looking down at the countertop with their left hand on the counter, accompanied by soft rhythmic scraping/handling sounds. From 7.2 to 8.2 s the person in the blue hoodie straightens up slightly with both elbows and right hand still above the black countertop. They never reach down below the counter to the built-in oven's knobs, and the oven stays dark.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "1caa4eafe5",
+   "question": "egolife-jake-275",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "A",
+   "cuts": [
+    [
+     "ego-jake-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-alice-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-katrina-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-tasha-2-11000000",
+     1720.0,
+     1771.75
+    ]
+   ],
+   "reply": {
+    "packet": "1caa4eafe5",
+    "verdict": "contradicted",
+    "seen": "a (Jake's glasses): Sitting at the dining table, Jake tears open a green instant-coffee packet (16-22 s), pours the powder into a glass of milk (23-30 s), stirs with chopsticks (42-46 s), and drinks (47-51 s). Someone in plaid shorts and yellow slippers sits immediately to Jake's left (arm visible 2-6 s, shorts and slippers visible 26-29 s), while three women sit across the table on the far side (leftmost in a cream long-sleeve shirt, middle in a black t-shirt, rightmost in a cream short-sleeve top with pigtails). b (Alice's glasses): Alice (in the cream long-sleeve shirt and white pants) sits on the far opposite side of the table from Jake behind the flowers, next to the woman in the black t-shirt, talking to Tasha about a taro-ball shop and May Day plans; she is across the table, not next to Jake. c (Katrina's glasses): Katrina (in the plaid shorts and yellow slippers) sits directly next to Jake on his left side on the same side of the table throughout 0-51 s, talking to him about the coffee (1-7 s) and watching a dance video on a tablet (13-50 s). d (Tasha's glasses): Tasha sits across from Jake typing on her phone (0-45 s) and looks up at 46-51 s, confirming Katrina sits right next to Jake while Alice sits at the far end of the opposite side next to the woman in black. Thus Katrina (D), not Alice (A), was sitting next to Jake.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "1e8d7fcac7",
+   "question": "egolife-jake-275",
+   "version": 2,
+   "group": "people",
+   "planted": "another question's moment",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-alice-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-lucia-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-tasha-2-13000000",
+     350.0,
+     400.0
+    ]
+   ],
+   "reply": {
+    "packet": "1e8d7fcac7",
+    "verdict": "contradicted",
+    "seen": "a: 0-17 s Jake is in a bedroom with two men talking about copying SD cards and flips a drive switch; 17-44 s (covering the marked 15.0-35.0 s window) a standing blonde-haired man with glasses tells Jake his tooth got better after bleeding for a day or two and shows a photo of a blood clot on his phone while Jake sits at a laptop. b-d: synchronized views from Alice, Lucia, and Tasha show Alice and Tasha putting on makeup at the dining table with Lucia, and Shure walking in around 40 s asking about lunch. Nobody makes coffee at the marked moment, and Katrina is not present in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "20a86ea119",
+   "question": "egolife-jake-54",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     1675.0,
+     1729.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     1690.0,
+     1741.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     1690.0,
+     1740.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     1660.0,
+     1712.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     1670.0,
+     1722.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     1695.0,
+     1746.8
+    ]
+   ],
+   "reply": {
+    "packet": "20a86ea119",
+    "verdict": "contradicted",
+    "seen": "a: Jake is in a supermarket chilled aisle with Tasha (blue cap, braids, cream top) and Alice (white shirt, light grey skirt). At 15-20 s Alice bends down, picks up a packaged bunch of scallions and a small bag of garlic from the lower shelf, and holds them through the marked 19-39 s interval and to the end of the clip; at 51-53 s Jake gestures to let a shopper pass and Tasha reaches for the garlic in Alice's right hand while Alice still holds the scallions in her left hand. b: Alice's camera confirms she bends down at 12-17 s to pick up the scallions and garlic herself and holds them through 50 s. c, d, e: Katrina, Lucia, and Shure are together in another aisle browsing drinks. f: Tasha's camera confirms the woman in the blue cap is Tasha; she stands by the cart and never picks up the scallions, so Alice (C), not Tasha (B), picked them up.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "21fbe4e161",
+   "question": "okutama-hug-2.2.3",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-2-2-3",
+     10.01,
+     20.68
+    ]
+   ],
+   "reply": {
+    "packet": "21fbe4e161",
+    "verdict": "supported",
+    "seen": "a: From an overhead drone view of a dirt field, on the left grass strip a person in dark blue walks up to another person in dark clothes at 5.25 s. From about 5.5 s to 7.0 s their bodies and heads are pressed tightly together in a hug, and they separate around 7.25 to 7.75 s near the bottom-left edge.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "2355525360",
+   "question": "comind-own-9fcdca26-15",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "comind-9fcdca26-front",
+     1020.0,
+     1031.36
+    ]
+   ],
+   "reply": {
+    "packet": "2355525360",
+    "verdict": "contradicted",
+    "seen": "a: From 0 s to 11.4 s, the person in the maroon sweatshirt stirs a steaming frying pan while the person in the cream sweater looks for a plate in a lower cupboard ('I don't see any good candidate.' / 'For a plate?' / 'Down there?' / 'Oh yeah, there.'). Nobody points at the frying pan or warns that its burner is off.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "249a1432a3",
+   "question": "meva-more-knitted-hat-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    1,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "249a1432a3",
+    "verdict": "supported",
+    "seen": "All clips are silent and show the red door with glass panes on a stairwell landing. a: empty until 147-149 s when someone in a long black fur-hooded coat enters. b: that person goes downstairs (0-1 s); someone in a maroon jacket enters (52-57 s); someone in a black hooded coat with scarf enters (60-65 s) followed by the person in a red jumper and grey-green knitted hat entering (62-67 s, around 20:13:33 UTC); someone in a black coat enters (103-107 s). c: someone in a dark jacket and checkered flat cap enters (37-41 s). d: the people in the fur-hooded black coat and maroon jacket exit (33-43 s). e: at 18-23 s (around 20:20:20 UTC), the person in the red jumper and grey-green knitted hat goes out through the red door with the person in the black coat and scarf, followed by the person in the black coat (20-25 s); empty from 27 s to 150 s. f: only the person in the dark jacket and checkered flat cap exits (76-81 s); nobody enters through the red door after 20:20 UTC in clips e or f.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "269ce30090",
+   "question": "chirla-picture-6f2c76d5b2",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "chirla-020-cam4",
+     120.0,
+     240.0
+    ],
+    [
+     "chirla-020-cam7",
+     120.0,
+     240.0
+    ]
+   ],
+   "reply": {
+    "packet": "269ce30090",
+    "verdict": "contradicted",
+    "seen": "Picture: person seen from behind wearing a light grey/white thin-strap tank top, black shorts, dark sneakers with white soles and markings, and a black band on the left wrist. a (camera 4, silent, 0-120 s): this exact person appears clearly in the open doorway from 22 s to 44 s and walks into the office toward the camera from 44 s to 50 s, wearing the matching light grey/white thin-strap tank top, black shorts, dark sneakers with white soles, and black left wrist band. b (camera 7, silent, 0-120 s): other people enter and leave the room (including a woman in a patterned blue-and-white jumpsuit), and the person in the picture does not appear. Because she is clearly in view on camera 4, the answer is yes, contradicting the claim 'no'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "294d87959f",
+   "question": "egolife-jake-144",
+   "version": 2,
+   "group": "people",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-alice-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-lucia-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-tasha-2-13000000",
+     350.0,
+     400.0
+    ]
+   ],
+   "reply": {
+    "packet": "294d87959f",
+    "verdict": "cant_tell",
+    "seen": "a: In a bedroom with laptops and SD cards, a standing man with bleached blonde hair, glasses, a dark graphic t-shirt, and a blurred face tells Jake at 17-23 s (within marked 15-35 s) that his tooth got better today after having to bleed for a day or two, and at 32-44 s shows Jake a photo on his phone of a blood clot from his tooth. A second man with dark hair in a black t-shirt sits on the bed, and a third man in a white t-shirt passes the doorway at 43 s; no names are spoken. b, c, d: Alice, Lucia, and Tasha are in the dining room doing makeup and talking about lunch (ruling out Alice and Tasha), and in c at 40-49 s the curly-haired man in a white t-shirt enters and asks about lunch. Shure's camera is not included and none of the three men are named in any clip, so the footage does not identify whether the blonde-haired speaker is Nicous, Shure, or another visitor.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "2bf92c8fa0",
+   "question": "roundabout-next-181-cam4",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam3",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam3",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam3",
+     453.33,
+     600.0
+    ],
+    [
+     "roundabout-cam4",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam4",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam4",
+     453.33,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "2bf92c8fa0",
+    "verdict": "supported",
+    "seen": "All six clips are silent traffic-camera footage. d (camera 4, 2:40-5:06.7): at 4-14 s (2:44-2:54), the target vehicle is a white extended-cab Ford F-150 pickup with a short rear half-door (no rear door handle), open empty black-lined bed, black mirrors, dark bumpers, small dark logo on the front door, and a 4x4 decal on the rear quarter panel; it enters the roundabout from bottom-left and exits up the top road. At 41-46 s a different white 4-door crew-cab pickup exits bottom-left. e (camera 4, 5:06.7-7:33.3): no match; at 137-143 s a different white 4-door crew-cab pickup with a chrome grille and tonneau cover exits bottom-left. f (camera 4, 7:33.3-10:00): no match; at 90-94 s a white pickup with a white canopy shell passes. a (camera 3, 2:40-5:06.7): no match; the only white pickup (92-100 s) is a different 4-door crew-cab Ram 1500 with chrome grille/bumpers and no door logo or 4x4 decal. b (camera 3, 5:06.7-7:33.3): no match; white pickups at 66-72 s and 116-121 s have white utility canopy shells (the second with a roof rack), and at 107-113 s a different white 4-door crew-cab Ram 1500 with a tonneau cover passes. c (camera 3, 7:33.3-10:00): no match; white pickups at 26-33 s (white canopy shell), 37-42 s (4-door crew-cab Ram), 120-135 s (loaded with green bins towing a trailer), and 135-141 s (4-door crew-cab short-bed pickup with a bright toolbox/load in the bed and plain doors) are all different vehicles. Thus the target pickup never passes camera 3 (or camera 4 again) in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "2caca9f0e0",
+   "question": "kabr-any-feed-110123-0980-30",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "kabr-110123-0980-30",
+     0.0,
+     1.7
+    ]
+   ],
+   "reply": {
+    "packet": "2caca9f0e0",
+    "verdict": "cant_tell",
+    "seen": "a (silent, 0-1.7 s): two Grevy's zebras stand in dry scrubland. The zebra in the middle of the picture stands with its head lowered all the way to the ground and its muzzle touching sparse dry grass tufts and dirt for the entire 1.7 s clip, flicking its tail and ears and shifting its nose slightly around 1.2-1.6 s. Because it is in a grazing posture with its mouth down in the grass tufts, the claim 'no' is not supported, yet the clip is too brief and the mouth is too shadowed and still to clearly confirm biting or chewing rather than sniffing or pausing.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "2d28c2dc14",
+   "question": "starss23-where-tap-room16-mix014",
+   "version": 1,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "A",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "starss-room16-mix014",
+     0.0,
+     95.96
+    ]
+   ],
+   "reply": {
+    "packet": "2d28c2dc14",
+    "verdict": "contradicted",
+    "seen": "a (0-96 s, with audio): in the 360-degree room view, a person in dark clothes and a beige cap walks to the kitchenette sink under the red cabinet and runs the tap from 16 to 20 s (running water clearly audible), then heats a mug in the microwave. Across the width of the picture, the sink and tap are just right of the brown door at about 38-41% from the left edge, which is in the second quarter (B: Left of the middle), not the far left quarter (A).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "32e2211d10",
+   "question": "egolife-jake-237",
+   "version": 2,
+   "group": "people",
+   "value": "A",
+   "cuts": [
+    [
+     "ego-jake-3-20000000",
+     495.0,
+     663.0
+    ]
+   ],
+   "reply": {
+    "packet": "32e2211d10",
+    "verdict": "supported",
+    "seen": "a (Jake's glasses): At 31-54 s two women wearing camera glasses (one in an olive-green jacket with disposable gloves and one in a white long-sleeve shirt and dark blue cap) take three eggs from a carton and hesitate about cracking them; at 47 s Jake suggests each cracking one and at 52 s the woman in the blue cap hands him an egg. At 59-68 s at the kitchen sink Jake taps and cracks the first egg into a small white bowl while the green-jacketed woman watches and praises him, then transfers the yolk into a metal bowl. At 80 s she asks Jake to do the rest; the white-shirted woman hands him the remaining eggs, and Jake cracks the second egg at 85-92 s and the third egg at 100-107 s into the small white bowl. From 109-168 s Jake follows a man in a white t-shirt outside to look at lighting a grill. No one else helps crack the eggs during the marked 60-108 s window (the two women are not addressed by name in this clip, and no other cameras are included, while Jake unmistakably cracks all three eggs for them).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "347ec72ed3",
+   "question": "astoria-own-jan13-27",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "astoria-jan13",
+     2965.013,
+     2993
+    ]
+   ],
+   "reply": {
+    "packet": "347ec72ed3",
+    "verdict": "supported",
+    "seen": "a: silent street view from an upper window. Starting around 4 to 5 s a person in a long beige/cream coat comes down the steps of the dark brown building on the right, steps onto the far pavement at 6 s, and walks steadily from right to left along the far pavement—passing a dark-coated pedestrian walking the opposite way at 10 s, walking past the tan brick house from 11 to 17 s, past the blue bins and red awning from 18 to 22 s, and continuing left past the next brick houses through 25 s (49:31 to 49:50 in the recording).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "3ac7457176",
+   "question": "meva-any-vehicle_drops_off_person-clip-2018-03-07-10-55-04-11-00-04-hospital-G341",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "3ac7457176",
+    "verdict": "contradicted",
+    "seen": "a: quiet view of Brush Creek Public Transit with pedestrians walking and waiting; no vehicles arrive or drop anyone off during 0 to 150 s. b: at 52 s a dark grey sedan arrives from the bottom right and stops by the canopy at 59 s; at 63-66 s two passengers get out (one in a grey jacket with a rolling suitcase from the rear-left door and one in dark clothes from the far side) and walk into the building at 78-82 s; two waiting people board the car, the driver gets back in, and at 100-113 s the sedan turns around and drives away to the bottom right.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "3c065d6b56",
+   "question": "meva-asked-mts-s11-t2",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     65.066,
+     98.0
+    ]
+   ],
+   "reply": {
+    "packet": "3c065d6b56",
+    "verdict": "contradicted",
+    "seen": "a: From about 13 s to 29 s, a dark people carrier drives along the road behind the Brush Creek Public Transit bus station from right to left, entering at top-right around 13 to 14 s, passing behind the station roof, and exiting on the left around 28 to 29 s. That is option C (Right to left), not B (Left to right).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "3c22eb4604",
+   "question": "egolife-jake-132",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "C",
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     2905.0,
+     2938.2
+    ],
+    [
+     "ego-alice-1-17104818",
+     2915.0,
+     2951.1
+    ],
+    [
+     "ego-katrina-1-17105001",
+     2915.0,
+     2949.95
+    ],
+    [
+     "ego-lucia-1-17111717",
+     2885.0,
+     2922.15
+    ],
+    [
+     "ego-shure-1-17110718",
+     2895.0,
+     2932.1
+    ],
+    [
+     "ego-tasha-1-17104400",
+     2920.0,
+     2956.0
+    ]
+   ],
+   "reply": {
+    "packet": "3c22eb4604",
+    "verdict": "contradicted",
+    "seen": "a, b, f: On DAY1 around 17:59:24-17:59:59 (2000-01-01T17:59Z, nearly 24 hours before asked_at 2000-01-02T18:08:57Z), Jake, Alice, and Tasha push their cart up to Katrina, Lucia, and Shure by the meat counter at 15-24 s in a (marked 16-24 s) and discuss potatoes, konjac, and tofu/soy products, then compare tofu packages. c, d, e: Katrina, Lucia, and Shure stand by the chilled meat counter with several trays of raw meat in their cart; Lucia places a tray of meatballs into the cart at 4 s in c / 6 s in d and e (17:59:29-30), then they compare tofu packages with Jake's group. Counting from asked_at on 2000-01-02T18:08:57Z, this Day 1 17:59 shopping moment is yesterday afternoon (B), contradicting C: This morning, and during the marked 16-24 s in a they are talking about potatoes and tofu rather than picking up meat.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "3f2e9235da",
+   "question": "multisensor_home-next-home2-01-28-part1",
+   "version": 2,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "E",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "home2-01-28-part1-cam1",
+     0.0,
+     71.37
+    ],
+    [
+     "home2-01-28-part1-cam2",
+     0.0,
+     71.37
+    ],
+    [
+     "home2-01-28-part1-cam3",
+     0.0,
+     71.37
+    ],
+    [
+     "home2-01-28-part1-cam4",
+     0.0,
+     71.37
+    ],
+    [
+     "home2-01-28-part1-cam5",
+     0.0,
+     71.37
+    ]
+   ],
+   "reply": {
+    "packet": "3f2e9235da",
+    "verdict": "contradicted",
+    "seen": "a: man in a cream sweater opens the door and enters the dark room (1-3 s), shuts the door (4-5 s), flips the wall light switch turning the lights on at 6 s (audible click), walks away (7-9 s), and the entryway stays empty until 71.4 s. b: same man enters (1-3 s), turns on the lights (6 s), walks to the dining table, sits down at a laptop (17 s), and types until 71.4 s without leaving. c, d, e: all show the room lights turning on at 6 s and the man walking to sit at the dining table using his laptop from 17 s to 71.4 s; nobody ever leaves the room. Thus option F (someone turns on a light) happens next, contradicting option E (someone leaves the room).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "416d81dbb7",
+   "question": "comind-own-f794039a-24",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "comind-f794039a-back",
+     1155.0,
+     1164.52
+    ]
+   ],
+   "reply": {
+    "packet": "416d81dbb7",
+    "verdict": "contradicted",
+    "seen": "a: From 0 s to 9.5 s, the person in the black 'MI 3' jersey stands on the left holding the handle of a sizzling frying pan while another person in a dark blue top works at the back counter. Nobody lifts a finished taco with both hands, and nobody says 'Tacos done' (the only speech is someone starting 'How much...' at 9.0 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "43de9e9da6",
+   "question": "egolife-jake-56",
+   "version": 2,
+   "group": "people",
+   "value": "C",
+   "cuts": [
+    [
+     "ego-jake-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-alice-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-lucia-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-shure-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-tasha-1-14000000",
+     55.0,
+     105.0
+    ]
+   ],
+   "reply": {
+    "packet": "43de9e9da6",
+    "verdict": "supported",
+    "seen": "a (Jake's glasses): At the kitchen sink Jake holds two metal egg-mixer beaters (7-19 s) and asks what they are for. At 20-32 s (inside the marked 15-35 s window) a curly-haired man in a peach t-shirt and grey sweatpants walks up on Jake's right, takes the two beaters from Jake's hand (21-24 s), and inserts them into a white handheld electric mixer (24-32 s) to demonstrate how they attach, then sets the mixer down at 34-36 s. d (Shure's glasses): Confirms Shure is the person who walks into the kitchen (0-7 s), takes the beaters from Jake at 22-23 s, picks up the white electric mixer at 24-25 s, and shows Jake how each beater fits into the mixer (26-33 s). e (Tasha's glasses): Tasha stands to Jake's left at the counter answering his guesses and watches Shure demonstrate the mixer to Jake (22-28 s) before walking out to the whiteboard (29-50 s). b (Alice's glasses) and c (Lucia's glasses): Alice walks out early (0-6 s) to write on the whiteboard, and Lucia walks from the kitchen to the table and whiteboard at 16-49 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "45f4eb5c56",
+   "question": "agentvid-098",
+   "version": 2,
+   "group": "everything",
+   "value": "H",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "agentvid-95",
+     0.0,
+     169.79
+    ],
+    [
+     "agentvid-95",
+     169.79,
+     339.58
+    ],
+    [
+     "agentvid-95",
+     339.58,
+     509.37
+    ],
+    [
+     "agentvid-95",
+     509.37,
+     679.15
+    ],
+    [
+     "agentvid-95",
+     679.15,
+     848.94
+    ],
+    [
+     "agentvid-95",
+     848.94,
+     1018.73
+    ],
+    [
+     "agentvid-95",
+     1018.73,
+     1188.52
+    ]
+   ],
+   "reply": {
+    "packet": "45f4eb5c56",
+    "verdict": "supported",
+    "seen": "b: from 62.5 to 66.5 s, inside a green Land Rover, Dr. Morgan Cable (red headband, turquoise zip top; identified by on-screen label at 78-81 s as DR. MORGAN CABLE) sits in the center of the middle row facing the camera and says 'It is 5 AM!' Seated immediately to her right from her own perspective (viewer's left) is a man in a yellow jacket, black Patagonia cap, dark-rimmed rectangular glasses, and light blonde goatee looking at a phone (Dr. Amanda Stockton sits to her left, viewer's right). d: from 0.5 to 9 s (and 34-37 s, 47-51 s), the same man wearing the same black Patagonia cap, rectangular glasses, and blonde goatee is interviewed in the field with an on-screen caption at 2.5-5 s reading 'DR. ALEX SESSA / GRADUATE STUDENT / GEORGIA TECH'. g: at 138-141 s in the end credits under Georgia Institute of Technology PhD Scientists, his name appears on screen as 'ALEX SESSA'. a, c, e, and f show Iceland landscapes, field sampling, and lab analysis with no other scenes of Dr. Morgan Cable seated inside a vehicle.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "481202c7fb",
+   "question": "astoria-own-jan13-05",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "astoria-jan13",
+     2130.013,
+     2142.68
+    ]
+   ],
+   "reply": {
+    "packet": "481202c7fb",
+    "verdict": "contradicted",
+    "seen": "a: silent window camera looking down at a city street. Between 3.7 and 12.7 s, a cyclist in a red jacket (4.5 to 8.5 s) and a black moped/scooter (5.5 to 10.0 s) ride right to left along the main street, and a plain white cargo van without FedEx markings drives across the side street at the far-left intersection (9.5 to 12.0 s). No white FedEx delivery truck drives along the main street.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "4bedbcde2f",
+   "question": "multisensor_home-next-home2-01-26-part1",
+   "version": 2,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "A",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "home2-01-26-part1-cam1",
+     0.0,
+     77.72
+    ],
+    [
+     "home2-01-26-part1-cam2",
+     0.0,
+     77.72
+    ],
+    [
+     "home2-01-26-part1-cam3",
+     0.0,
+     77.72
+    ],
+    [
+     "home2-01-26-part1-cam4",
+     0.0,
+     77.72
+    ],
+    [
+     "home2-01-26-part1-cam5",
+     0.0,
+     77.72
+    ]
+   ],
+   "reply": {
+    "packet": "4bedbcde2f",
+    "verdict": "contradicted",
+    "seen": "All five cameras show the same room starting dark (0-77.7 s). a and b: a person in a cream sweater and dark pants opens the door and enters the room (1-4 s), then immediately reaches to the wall switch by the door and turns on the light at 6 s with an audible click (option D). c, d, and e: the same person then walks to the kitchen window and raises the blind (18-25 s), gets wipes from the counter (29-33 s), crouches/squats by the TV stand to wipe it (39-53 s), stands up (54-55 s), returns the wipes (59-61 s), and leaves the room (67-71 s). Nobody else is in the room. Turning on a light (D) happens next after entering, not standing up (A).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "4c1c61e2d1",
+   "question": "kabr-longest-120123-0988-18",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "A",
+   "cuts": [
+    [
+     "kabr-120123-0988-18",
+     0.0,
+     51.12
+    ]
+   ],
+   "reply": {
+    "packet": "4c1c61e2d1",
+    "verdict": "contradicted",
+    "seen": "a: the zebra that stays in the middle of the picture walks steadily from 0 s to about 33.4 s, then trots or runs from about 33.4 s to 41.5 s, stands still briefly around 42 s to 45 s, walks a few steps around 45.5 s to 47.7 s, and runs again from 48 s to 51.1 s. It spends the most time walking (option B), not trotting or running.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "4fbdd3fc3e",
+   "question": "kabr-next-17012023-0012-5",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "E",
+   "cuts": [
+    [
+     "kabr-17012023-0012-5",
+     70.07,
+     109.44
+    ]
+   ],
+   "reply": {
+    "packet": "4fbdd3fc3e",
+    "verdict": "contradicted",
+    "seen": "a: The zebra in the middle trots/runs left from 0 s to about 16.7 s, slows and walks left from about 16.9 s to 20.7 s, then stands still with its head up from 20.7 s to 34.5 s before walking left again from 35 s to 39.4 s. It never feeds on grass or leaves. That matches option C (It walks, then it stands still with its head up), not E.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "513326fa01",
+   "question": "egolife-jake-56",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-alice-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-lucia-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-shure-1-14000000",
+     55.0,
+     105.0
+    ],
+    [
+     "ego-tasha-1-14000000",
+     55.0,
+     105.0
+    ]
+   ],
+   "reply": {
+    "packet": "513326fa01",
+    "verdict": "contradicted",
+    "seen": "a: At the kitchen sink, Jake holds two metal egg-mixer beaters at 8-21 s and asks what they are. From 21 to 32 s (marked 15.0-35.0 s), a curly-haired man in a peach/orange t-shirt steps up on Jake's right, takes the beaters at 22 s, picks up the white electric hand mixer at 24 s, and inserts the beaters into it at 25-32 s to show how they attach. d: Shure's camera confirms he is the one in the peach/orange t-shirt demonstrating how the beaters attach to the mixer at 22-33 s. b, c, e: Alice walks to the whiteboard at 3 s, Lucia leaves the kitchen at 16 s and stands at the whiteboard during 22-35 s, and Tasha stands to Jake's left watching Shure demonstrate before walking to the whiteboard at 29 s. The answer is C: Shure, not D: Lucia.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "5568858fa3",
+   "question": "holoassist-asks-r114-02",
+   "version": 2,
+   "group": "moments",
+   "cuts": [
+    [
+     "holo-r114-02",
+     75.144,
+     82.73
+    ]
+   ],
+   "reply": {
+    "packet": "5568858fa3",
+    "verdict": "contradicted",
+    "seen": "a: Around 0.5 to 1.5 s a quiet background voice mentions the batteries while the wearer looks at open cases and around a white wheeled stand. At 3.1 to 4.3 s, as the wearer spots the black batteries in the base compartment, they say 'Oh, the batteries.' in a flat/falling tone of realization and immediately reach in at 4.0 s to remove them, without asking a question or receiving any reply.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "57edc66a22",
+   "question": "egolife-jake-132",
+   "version": 2,
+   "group": "people",
+   "planted": "another question's moment",
+   "value": "B",
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     1675.0,
+     1729.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     1690.0,
+     1741.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     1690.0,
+     1740.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     1660.0,
+     1712.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     1670.0,
+     1722.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     1695.0,
+     1746.8
+    ]
+   ],
+   "reply": {
+    "packet": "57edc66a22",
+    "verdict": "contradicted",
+    "seen": "a (Jake, 0-54 s, Day 1 17:38:57-17:39:51): Jake, Tasha (blue cap, yellow top), and Alice (white top, long skirt) stand in a supermarket aisle next to refrigerated meat and vegetable shelves. From 0-18 s Jake and Tasha talk about whether buying groceries gets free scallions, ginger, and garlic. During the marked moment (19-39 s), Tasha asks Jake if he has ever been to a wet market in Jiangsu (19-22 s), Jake says wet markets may give them free but supermarkets not necessarily (23-30 s), and Alice picks up a wrapped bunch of scallions and a small bag of peeled garlic cloves from the produce shelf and asks whether to buy them (20-39 s), debating with Tasha through 50 s before Jake waves her aside for a passerby (51-53 s). Nobody picks up, buys, or mentions meat (though some unidentifiable packaged items are already in their cart). b (Alice, 0-51.9 s): puts back a bag of ginger (0-7 s), then picks up scallions (11-18 s) and peeled garlic (19-21 s) and debates buying them with Tasha. f (Tasha, 0-51.8 s): confirms the same conversation about free scallions, ginger, and garlic and deciding to take the scallions and garlic. c (Katrina, 0-50.8 s), d (Lucia, 0-53.0 s), and e (Shure, 0-52.9 s): walking in another aisle with a cart of bottles/drinks, talking about ordering stationery/ice on Taobao and looking for peach juice at the chilled drink shelves; no meat is bought or mentioned. Although the clip time (Day 1 17:39) is yesterday afternoon relative to asked_at (Day 2 18:08), the marked moment shows choosing scallions and garlic rather than buying meat.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "591732d31a",
+   "question": "holoassist-says-z057-09-8",
+   "version": 2,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "holo-z057-09",
+     240.375,
+     271.28
+    ]
+   ],
+   "reply": {
+    "packet": "591732d31a",
+    "verdict": "contradicted",
+    "seen": "a: from 0 to 14 s the person wearing the camera opens the kickstand on a Nintendo Switch, swaps the microSD card, closes the kickstand, and sets the console screen-up on the table. From 21 to 26 s the off-screen instructor says 'Please, turn on the Nintendo Switch' (option D), and at 27 to 30 s the person presses the power button and the Nintendo logo appears; they never mention changing the game cartridge.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "593c8d45ca",
+   "question": "holoassist-deep-z125-07-8",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "C",
+   "cuts": [
+    [
+     "holo-z125-07",
+     124.723,
+     175.85
+    ]
+   ],
+   "reply": {
+    "packet": "593c8d45ca",
+    "verdict": "contradicted",
+    "seen": "a: From 0 s to 11 s the camera wearer tightens screws on straight black metal bars, then from 12 s to 41 s connects four curved black metal tubes into two paired frame pieces and sets them down. At 47 s the instructor says 'To continue, please arrange the curved black pieces...'. There is no computer or memory stick; the wearer has just finished putting the frame pieces together (D), not putting a memory stick into a computer (C).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "595c909c60",
+   "question": "egolife-jake-237",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "ego-jake-3-20000000",
+     495.0,
+     663.0
+    ]
+   ],
+   "reply": {
+    "packet": "595c909c60",
+    "verdict": "contradicted",
+    "seen": "a: Jake (whose camera this is) offers at 46 s to help the two women in the kitchen (one in a white shirt and blue cap, one in a green jacket) crack eggs. At 51-53 s the woman in the blue cap hands Jake an egg and he cracks it into the glass bowl at 58-68 s. At 80 s the woman in the green jacket asks him to do the rest, and Jake takes and cracks the second and third eggs at 85-92 s and 100-107 s. Jake himself (option A: Me), not Nicous, helps crack the eggs.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "5b118c5250",
+   "question": "comind-seq-own-a20c8ae1-1-1",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "comind-a20c8ae1-back",
+     50.0,
+     65.0
+    ]
+   ],
+   "reply": {
+    "packet": "5b118c5250",
+    "verdict": "supported",
+    "seen": "a: Two cooks stand at the kitchen counter, one in a blue hoodie on the left and one in a dark grey/olive hoodie on the right. From about 7.0 s to 9.0 s, the person in the blue hoodie asks 'Can we switch places? Cause I want to wash stuff.' The other cook replies 'Sure' around 10.5 s, and from 9.5 s to 12.0 s they swap places at the counter.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "5d0e4ad899",
+   "question": "starss23-any-clap-room8-mix007",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "starss-room8-mix007",
+     0.0,
+     133.53
+    ]
+   ],
+   "reply": {
+    "packet": "5d0e4ad899",
+    "verdict": "contradicted",
+    "seen": "a: all-round room camera with audio from 0 to 133.5 s showing four people in a classroom/studio; three of them play instruments (zither at 21-39 s, xylophone at 49-67 s, and all three with a shaker together at 86-126 s). Right after they finish playing, from 128 to 130 s (2:08-2:10), the man seated on the far right in a black sweater puts his shaker down and visibly and audibly claps his hands in applause, contradicting the claim that nobody claps.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "5f9b4df9df",
+   "question": "comind-own-13175f01-25",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "A",
+   "cuts": [
+    [
+     "comind-13175f01-back",
+     1575.0,
+     1596
+    ],
+    [
+     "comind-13175f01-front",
+     1575.0,
+     1596
+    ]
+   ],
+   "reply": {
+    "packet": "5f9b4df9df",
+    "verdict": "contradicted",
+    "seen": "a and b: back and front cameras of two cooks talking about buying a rice cooker. From 11 to 18 s the person in the dark navy top says she would like 'a Japanese one, like a fancy one' (option D), not a multi-function pressure cooker.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "60d3bf8297",
+   "question": "kabr-any-feed-160123flight2-0001-16",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "kabr-160123flight2-0001-16",
+     0.0,
+     32.3
+    ]
+   ],
+   "reply": {
+    "packet": "60d3bf8297",
+    "verdict": "contradicted",
+    "seen": "a (0-32.3 s, silent): drone view of Grevy's zebras in dry scrubland. After an initial pan/cut at 6.5 s, one zebra stays centered in the middle of the picture from 6.5 to 32.3 s; it stands with its head all the way down to the ground grazing on low grass/vegetation tufts from 6.5 to 12.5 s, walks a few steps with head lowered (13-17 s), and then grazes/feeds continuously on low ground vegetation tufts from 17.5 to 32.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "668a575e7b",
+   "question": "okutama-lie-1.2.11",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-1-2-11",
+     0.0,
+     4.94
+    ]
+   ],
+   "reply": {
+    "packet": "668a575e7b",
+    "verdict": "supported",
+    "seen": "a: silent drone view of a grassy field. Near the middle-right, a person in a dark top and light grey trousers is lying down on a white mat on the grass from 0.0 to 1.5 s, begins sitting up around 1.5 to 2.0 s, and stands up by 2.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "6c46023668",
+   "question": "egolife-jake-6",
+   "version": 2,
+   "group": "people",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-1-11094208",
+     1470.0,
+     1523.55
+    ],
+    [
+     "ego-alice-1-11092500",
+     1490.0,
+     1540.95
+    ],
+    [
+     "ego-katrina-1-11094606",
+     1465.0,
+     1519.65
+    ],
+    [
+     "ego-lucia-1-11095607",
+     1455.0,
+     1509.6
+    ],
+    [
+     "ego-shure-1-11094410",
+     1470.0,
+     1521.45
+    ],
+    [
+     "ego-tasha-1-11103508",
+     1420.0,
+     1470.55
+    ]
+   ],
+   "reply": {
+    "packet": "6c46023668",
+    "verdict": "supported",
+    "seen": "a: 0-11 s the pink/blonde-haired woman explains her Earth Day plan to make plant crafts from materials she carefully tends herself for seven days; 19-28 s (within the marked 18.5-38.5 s window) she explains that seeds will not sprout in seven days so she bought fresh flowers instead, while Jake carries a cardboard box labeled fresh flowers to the table (17-29 s) and she opens it at 30-46 s saying she bought peonies. c: Katrina's glasses confirm she is the speaker (her voice is loudest and her hands gesture as she speaks at 0-29 s and unpacks the flowers at 31-48 s). b, d, e, and f: Alice, Lucia, Shure, and Tasha's views show Katrina speaking, Shure writing flowers to dried flowers on the whiteboard, and everyone examining the peonies.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "6e39feba41",
+   "question": "starss23-same-clap-room10-mix007-laugh",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "starss-room10-mix007",
+     0.0,
+     144.24
+    ]
+   ],
+   "reply": {
+    "packet": "6e39feba41",
+    "verdict": "contradicted",
+    "seen": "a (0-144.2 s): two people are in the room. The person sitting on the teal sofa on the right in a black sweatshirt with white trim and dark pants talks on the phone throughout the clip, while the person in a maroon shirt and mask at the table on the left stays quiet at a laptop. The person on the sofa laughs out loud at 59-60 s and again at 92.5-93.5 s, and then that same person raises both hands in front of his chest and claps three times at 98.5-99.5 s before saying 'Congratulations'. Thus the same person both claps and laughs (answer: yes), contradicting the claim 'no'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "7212806930",
+   "question": "holoassist-deep-r101-04-5",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "holo-r101-04",
+     0.0,
+     34
+    ]
+   ],
+   "reply": {
+    "packet": "7212806930",
+    "verdict": "contradicted",
+    "seen": "a: at 5 s the instructor says to add water. From 9 to 30 s the camera wearer lifts the clear water container off the black Breville coffee machine (9 s), picks up a clear plastic cup of water (11 s), pours the water into the water container (15 to 22 s), puts the black lid back on (25 s), and fits the filled water container back onto the machine (26 to 30 s). At 30 to 34 s the instructor begins saying 'Then you're going to make a cup of coffee.' The person just finished filling the water container (C), not emptying the used capsules (B).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "72192c51bb",
+   "question": "egolife-jake-144",
+   "version": 2,
+   "group": "people",
+   "planted": "another question's moment",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-alice-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-katrina-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-tasha-2-11000000",
+     1720.0,
+     1771.75
+    ]
+   ],
+   "reply": {
+    "packet": "72192c51bb",
+    "verdict": "cant_tell",
+    "seen": "a (Jake's glasses): At the dining table Jake tears open a green instant-coffee packet (16-22 s), pours it into a glass of milk (23-30 s), stirs it with chopsticks (42-46 s), and drinks (47-51 s) while loud pop music plays from a tablet next to him. b (Alice's glasses): Alice sits across the table talking to Tasha about a taro-ball dessert shop (4-19 s) and inviting Tasha to visit her home during May Day (48-51 s). c (Katrina's glasses): Katrina sits next to Jake, comments briefly on his coffee (1-7 s), and watches a dance music video on a tablet (13-50 s). d (Tasha's glasses): Tasha types shop names on her phone (0-45 s) and responds to Alice's May Day invitation (46-51 s). Across all four clips nobody mentions a bleeding tooth or anything about teeth getting better, and Nicous is neither present nor mentioned, so the footage does not show the event or settle the claim.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "723fd8ca7b",
+   "question": "okutama-run-1.2.7",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-1-2-7",
+     0.0,
+     14.75
+    ]
+   ],
+   "reply": {
+    "packet": "723fd8ca7b",
+    "verdict": "supported",
+    "seen": "a: from 0 s to about 11.8 s, two people (one in a light-blue top followed closely by one in dark clothes) run along the upper-left paved path behind the dark green bush, past the gate, across the intersection, and up the road into the top-left parking lot, moving much faster than the pedestrians walking nearby.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "756795adb6",
+   "question": "meva-more-lockers",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    2,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-09-10-20-00-10-25-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-20-00-10-25-00-school-G423",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G423",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-30-00-10-35-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-30-00-10-35-00-school-G423",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "756795adb6",
+    "verdict": "supported",
+    "seen": "All six clips (0 to 150 s each, silent audio) show the same long school corridor with a bank of grey lockers on the right foreground, and nobody approaches or opens any locker. a: people walk between far doorways at 0-9 s, 12-20 s, 22-28 s, 34-39 s, and 128-133 s; at 105-120 s someone walks out of the far-left doorway, pauses briefly in the corridor on a phone (109-115 s), and walks back in. b: empty except a person crosses between far doorways at 72-80 s and briefly steps near the far-left doorway at 116-124 s. c: people cross between far doorways at 5-9 s and 43-46 s; at 80-90 s a woman in a striped top walks toward the camera and enters a doorway on the left wall opposite the lockers. d: the woman exits the near-left doorway and walks away into the far-left doorway at 43-53 s; people walk away down the far hall at 73-86 s and 115-128 s. e: a person in a dark top and blue jeans walks down the far corridor (29-82 s), then returns toward the camera (96-150 s) and stands in the middle of the hall near the open wooden door. f: that person stands in the middle of the hall until entering the far-right doorway at 34 s, then exits at 53 s, walks down the far corridor pacing on a phone, and returns into the far-right doorway at 115 s; empty thereafter.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "78d1bc8354",
+   "question": "holoassist-deep-z177-08-4",
+   "version": 2,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "C",
+   "cuts": [
+    [
+     "holo-z177-08",
+     0.0,
+     63.19
+    ]
+   ],
+   "reply": {
+    "packet": "78d1bc8354",
+    "verdict": "contradicted",
+    "seen": "a: at 1 to 4 s the instructor asks the person to load paper into the printer and pull out the tray. From 5 to 57 s the person tries the front slot, is told paper loads in the back, pulls up the rear input tray, loads white paper into the back of the white HP printer, and adjusts the blue paper guide. At 59 to 62 s the instructor says 'Now also open the tray at the front and extend it as much as possible.' They just finished loading paper into the printer (option D), not turning on the printer (which was already on).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "79d26a3c5b",
+   "question": "minerva-wLOD-wbRJNs-226e99b1787d",
+   "version": 2,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "minerva-wLOD-wbRJNs",
+     0.0,
+     171.53
+    ],
+    [
+     "minerva-wLOD-wbRJNs",
+     171.53,
+     343.07
+    ],
+    [
+     "minerva-wLOD-wbRJNs",
+     343.07,
+     514.6
+    ]
+   ],
+   "reply": {
+    "packet": "79d26a3c5b",
+    "verdict": "contradicted",
+    "seen": "a: daytime and nighttime Formula Drift highlights; at 17 s (16.7-18.5 s) the orange, red, and white/black/yellow lead car drifts off the asphalt track into the dirt shoulder, kicking up brown dirt before returning to the pavement (settling the question as option E), while at 18-19 s the purple and white chase car behind it briefly catches fire under its rear wheels; later runs show nighttime drift battles. b: further daytime and nighttime drift battles. c: nighttime drift battles, final run, and winner ceremony on the track.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "7c915874c4",
+   "question": "reva-qa-train_009017",
+   "version": 2,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "D",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "reva-0141",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "7c915874c4",
+    "verdict": "contradicted",
+    "seen": "a (silent, 0-24 s): overhead drone footage moves inland from green water and a sandy shoreline (0-5 s) over a dense green forest. Starting at 3 s and clearly visible through 24 s, a ground-level asphalt road lies to the right of the forest and cuts through the wooded area (with a branch running left through the trees and joining a cross-road at 17-24 s). There is no bridge or elevated road anywhere in the clip, so option C fits and the claim of option D is contradicted.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "7cd4deed25",
+   "question": "minerva-4M0lZPaJKto-21cd9a9a4359",
+   "version": 2,
+   "group": "everything",
+   "value": "A",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "minerva-4M0lZPaJKto",
+     0.0,
+     164.9
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     164.9,
+     329.8
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     329.8,
+     494.7
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     494.7,
+     659.6
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     659.6,
+     824.5
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     824.5,
+     989.4
+    ],
+    [
+     "minerva-4M0lZPaJKto",
+     989.4,
+     1154.3
+    ]
+   ],
+   "reply": {
+    "packet": "7cd4deed25",
+    "verdict": "supported",
+    "seen": "a: riders enter the arena and trot, with no halt called. b: at 45-48 s during the shot of a rider in an olive jacket on a chestnut horse (41-48.7 s), the announcer calls 'halt, and stand please' for the first time; the next shot (49-51.5 s) shows a judge in front of one halted rider with no number visible; two shots after (52-55.3 s) shows two halted riders facing left with back numbers 247 and 576, which sum to 823. c: second halt is called at 47-51 s. d-g: walking, trotting, cantering, lineup, awards, victory lap, and post-event interviews.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "7ddabce923",
+   "question": "comind-own-13175f01-20",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "comind-13175f01-back",
+     1235.0,
+     1248.16
+    ]
+   ],
+   "reply": {
+    "packet": "7ddabce923",
+    "verdict": "contradicted",
+    "seen": "a: from 0.0 to 13.2 s both the person in the dark navy top and the person in the light grey hoodie remain standing side by side at the kitchen stove/counter cooking and talking; neither leaves the kitchen area and no yellow banana appears.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "80387c8442",
+   "question": "meva-order-person_exits_vehicle-vehicle_reverses-clip-2018-03-07-11-00-04-11-05-04-hospital-G341",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-07-11-00-04-11-05-04-hospital-G341",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-07-11-00-04-11-05-04-hospital-G341",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "80387c8442",
+    "verdict": "contradicted",
+    "seen": "a: silent outdoor view of the Brush Creek Public Transit building and parking lot. At 21-35 s a silver sedan drives forward into the lot and stops on the right edge. At 43-45 s a person in a blue jacket opens the left-side door and gets out of the sedan (then retrieves a bag from the rear at 48-54 s and walks into the building by 62 s). At 63-72 s the silver sedan reverses (moves backwards) diagonally out into the lot, then drives forward out of frame at 73-85 s. No other vehicles appear in clip a. b: five vehicles drive forward along the background road without stopping (24-44 s, 58-74 s, 116-126 s, 128-141 s, 143-149 s); no one gets out of a vehicle and no vehicle reverses. Because someone getting out of a vehicle (starts at 43 s) starts before the vehicle reversing (starts at 63-64 s), the answer is yes, contradicting the claim.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "80e2c254c3",
+   "question": "meva-more-minivan-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    3,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "80e2c254c3",
+    "verdict": "supported",
+    "seen": "Both clips are silent and show the outdoor yard with two closed white garage doors and a white sedan parked on the right; both garage doors remain closed throughout and no white minivan appears. a: a dark red sedan drives left to right across the foreground road at 6-8 s; nothing else moves for the rest of the 150 s. b: a silver sedan drives left to right across the foreground road at 29-32 s and a dark red SUV drives right to left at 122-125 s; otherwise static with no minivan.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "85e85bc0ce",
+   "question": "egolife-jake-6",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "ego-jake-1-11094208",
+     1470.0,
+     1523.55
+    ],
+    [
+     "ego-alice-1-11092500",
+     1490.0,
+     1540.95
+    ],
+    [
+     "ego-katrina-1-11094606",
+     1465.0,
+     1519.65
+    ],
+    [
+     "ego-lucia-1-11095607",
+     1455.0,
+     1509.6
+    ],
+    [
+     "ego-shure-1-11094410",
+     1470.0,
+     1521.45
+    ],
+    [
+     "ego-tasha-1-11103508",
+     1420.0,
+     1470.55
+    ]
+   ],
+   "reply": {
+    "packet": "85e85bc0ce",
+    "verdict": "contradicted",
+    "seen": "a: At the table, a woman explains her plan to carefully tend plant/flower material for seven days (0-10 s) and says at 19-28 s (marked 18.5-38.5 s) that since seeds will not sprout in seven days she bought flowers instead, while Jake brings the flower box (13-30 s). c: Katrina (pinkish-blonde hair, white t-shirt) is clearly the close-mic speaker gesturing with both hands while explaining the seven-day flower plan (0-12 s, 18-29 s) and unpacking the peonies she bought (31-47 s). b, d, e, f: Alice listens and goes for scissors at 37 s, Lucia sits beside Katrina watching her speak, Shure writes the flower craft item on the whiteboard as Katrina speaks, and Tasha (black top) sits silently across the table. The answer is D: Katrina, not B: Tasha.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "8b22fa039b",
+   "question": "okutama-shake-2.1.8",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-2-1-8",
+     30.03,
+     38.6
+    ]
+   ],
+   "reply": {
+    "packet": "8b22fa039b",
+    "verdict": "supported",
+    "seen": "a: among the trio standing on the grass on the right side of the field, the person in a black jacket and blue jeans and the person in a light grey jacket and dark pants turn to each other, extend their arms, and shake hands from about 4.6 s to 5.6 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "8f11138ea5",
+   "question": "comind-own-f87737d4-03",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "comind-f87737d4-front",
+     0.0,
+     120.0
+    ],
+    [
+     "comind-f87737d4-back",
+     0.0,
+     120.0
+    ]
+   ],
+   "reply": {
+    "packet": "8f11138ea5",
+    "verdict": "contradicted",
+    "seen": "a: front camera facing two men cooking at the counter, with a built-in stainless steel wall oven on the far left wall; at 62 s (1:02) a woman with dark hair in a cream cardigan walks from left to right directly past the oven in the background, and at 67 s (1:07) she walks back right to left past the oven again. b: back camera facing the backs of the two men working at the sink and counter from 0 to 120 s (oven and background hallway are not in view). Since the person in the cream cardigan clearly walks past the oven twice within the first two minutes, the answer is yes, contradicting the claim that it is no.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "90f70bcc90",
+   "question": "notsofar-said-software-mtg-32073",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "notsofar-mtg-32073",
+     0.0,
+     178.6
+    ],
+    [
+     "notsofar-mtg-32073",
+     178.6,
+     357.21
+    ]
+   ],
+   "reply": {
+    "packet": "90f70bcc90",
+    "verdict": "contradicted",
+    "seen": "a: audio of three women discussing a mobile dog-grooming van service, van size, servicing high-rise tech companies, cats vs dogs, and renting vs buying a van; nobody says 'software' in clip a. b: the meeting continues discussing van customization, demand from at least 10 high-tech companies, costs, staffing, and permits. At 45-52 s one speaker says 'Look, it depends on obviously booking and those schedules that we'll have to build the software to manage that, okay?', clearly saying the exact word 'software' at 50 s. Therefore the answer is yes, contradicting the claim.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "a0c9a99c71",
+   "question": "meva-more-minivan-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    2,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-30-08-16-35-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-30-08-16-35-08-hospital-G301",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "a0c9a99c71",
+    "verdict": "supported",
+    "seen": "All six silent clips from camera G301 show the same yard view with two closed white garage doors, a closed loading-bay roll-up door, and a parked white sedan on the right; no garage door ever opens and no white minivan appears. a: a dark red sedan drives past right to left at 113-118 s. b: a dark red sedan drives past right to left at 75-78 s. c: no movement or passing vehicles. d: a silver sedan drives past left to right at 12-14 s. e: no movement or passing vehicles. f: a dark red sedan drives past left to right at 76-78 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "a52b47c3e8",
+   "question": "holoassist-next-z115-10-7",
+   "version": 1,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "E",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "holo-z115-10",
+     0.0,
+     135.51
+    ],
+    [
+     "holo-z115-10",
+     135.51,
+     271.03
+    ]
+   ],
+   "reply": {
+    "packet": "a52b47c3e8",
+    "verdict": "contradicted",
+    "seen": "a (0-135.5 s): following spoken instructions, the person takes both Joy-Con controllers off the Switch (14-37 s), fits them onto the black hand grip (39-60 s), takes them off the grip (61-75 s), attaches wrist straps (75-98 s), and removes the straps to reattach the controllers to the console (100-133 s); they do not change the memory card. b (0-135.5 s): they stand the console up on its kickstand (13-20 s), change the game card (25-44 s), and then change the microSD memory card under the kickstand (46-71 s). Next, at 74-92 s, they turn on the games console (option A), and finally power it off (95-128 s). Standing it on the kickstand happened earlier, not next, contradicting the claim of option E.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "a60ab41cdd",
+   "question": "meva-look-hivis-band-out",
+   "version": 1,
+   "group": "moments",
+   "planted": "a moment where nothing is marked",
+   "cuts": [
+    [
+     "meva-2018-03-07-11-05-00-11-10-00-admin-G326",
+     0.066,
+     9.93
+    ]
+   ],
+   "reply": {
+    "packet": "a60ab41cdd",
+    "verdict": "contradicted",
+    "seen": "a: silent clip showing an empty indoor stairwell landing with a closed reddish-orange door from 0.0 to 9.9 s. No people appear at any point and the door never opens.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "a8ac5eee9d",
+   "question": "reva-qa-train_007192",
+   "version": 2,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "D",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "reva-0092",
+     24.0,
+     48.0
+    ]
+   ],
+   "reply": {
+    "packet": "a8ac5eee9d",
+    "verdict": "contradicted",
+    "seen": "a: silent top-down drone shot along a red athletic track from 0 to 24 s. From 6 to 18 s, two small light-grey-roofed buildings are clearly visible inside the track oval (one bordering the red D-zone at the curved end and one just inside the left straightaway next to the jump runway), while the road is outside the track on the left across a grassy strip and row of trees. The buildings are inside the track and much closer to it than the road is (option B), not across the road and farther away (option D).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "abe14cfb9b",
+   "question": "meva-count-person_loads_vehicle-day-2018-03-15",
+   "version": 3,
+   "group": "moments",
+   "value": 4,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     255.066,
+     266.9
+    ],
+    [
+     "meva-2018-03-15-15-45-00-15-50-00-bus-G505",
+     165.066,
+     181.2
+    ],
+    [
+     "meva-2018-03-15-15-15-00-15-20-00-school-G424",
+     0.066,
+     17.4
+    ],
+    [
+     "meva-2018-03-15-15-35-00-15-40-00-school-G339",
+     105.066,
+     119.4
+    ]
+   ],
+   "reply": {
+    "packet": "abe14cfb9b",
+    "verdict": "supported",
+    "seen": "a: at 5.5 s to 8.5 s someone lifts a rolling suitcase into the open trunk of a dark red sedan. b: at 4 s to 6 s a man in black places a bag into the open side luggage bay of a blue coach bus, and at 9 s to 13 s a woman in a black coat loads a black rolling suitcase into the same bay. c: at 7.5 s to 14 s two people load a tan bag and a black rolling suitcase into the open rear hatch of a white SUV. d: at 4.5 s to 11 s two people load a tan bag and a black rolling suitcase into the open rear hatch of a white SUV.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "ac2f53deee",
+   "question": "meva-more-minivan-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    1,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-20-08-16-25-08-hospital-G301",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-20-08-16-25-08-hospital-G301",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "ac2f53deee",
+    "verdict": "supported",
+    "seen": "a: two people walk into the doorway by 1:09; the right garage door opens at 1:25-1:43, a white minivan drives out at 1:53-2:09 and exits bottom-left, and the door closes at 2:12-2:27. b: garage doors stay closed; four vehicles pass (white SUV with black roof 0:27-0:31, black SUVs 1:35-1:38 and 2:13-2:16, maroon SUV 2:16-2:19). c and f: static, garage doors stay closed, no vehicles or people. d: garage doors stay closed; a maroon sedan passes right-to-left at 2:17-2:22. e: garage doors stay closed; a dark grey sedan passes right-to-left at 1:33-1:37. Audio is silent throughout. The white minivan never returns to the garage in this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "ae855a9697",
+   "question": "egolife-jake-144",
+   "version": 2,
+   "group": "people",
+   "planted": "a wrong option",
+   "value": "C",
+   "cuts": [
+    [
+     "ego-jake-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-alice-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-lucia-2-13000000",
+     350.0,
+     400.0
+    ],
+    [
+     "ego-tasha-2-13000000",
+     350.0,
+     400.0
+    ]
+   ],
+   "reply": {
+    "packet": "ae855a9697",
+    "verdict": "contradicted",
+    "seen": "a: 17-23 s (within the marked 15.0-35.0 s window) a standing blonde-haired man in glasses and a black graphic t-shirt tells Jake in a bedroom that his tooth got better today after bleeding for a day or two, and at 32-44 s shows a photo of a blood clot on his phone while pointing to his jaw; at 42-44 s Shure walks past outside in a white t-shirt. b, c, and d: throughout 0-50 s Tasha (in a blue cap with braids) sits at the dining table with Alice and Lucia putting on makeup and talking about lunch, never entering the bedroom or speaking to Jake about a tooth. The speaker is a male visitor, not Tasha.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "aec249effe",
+   "question": "meva-more-knitted-hat-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    2,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-admin-G326",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-30-01-16-35-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-30-01-16-35-01-admin-G326",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "aec249effe",
+    "verdict": "supported",
+    "seen": "All six clips (0 to 150 s each, silent) show the same view of the stairwell landing and the red door with three glass panes. a, b, c, d, and e: completely empty the entire time; nobody opens the door or enters. f: empty except at 53 to 62 s, when a person wearing a beige hoodie, dark jeans, and a grey-and-white checkered flat cap enters through the red door carrying a black coat and walks down the stairs. Nobody in a red jumper and a grey-green knitted hat comes back in during this part.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "b06dd18b79",
+   "question": "meva-more-basketball",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    2,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G330",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-30-00-10-35-00-school-G330",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-30-00-10-35-00-school-G330",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G330",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-40-00-10-45-00-school-G330",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "b06dd18b79",
+    "verdict": "supported",
+    "seen": "All six clips are silent and show the big sports hall with the basketball hoops raised up out of play. a (0-150 s), b (0-150 s), c (0-150 s), and d (0-150 s): an audience sits in rows of folding chairs watching a seated band on stage, with occasional individuals walking across the floor or bleachers; no ball appears and nobody throws anything at a basket. e (0-150 s): people leave the hall by 63 s, then two people pass near the right edge around 115-127 s. f (0-150 s): the hall is empty except one person passing the right table at 78-81 s, then from 117 to 150 s several people enter and begin clearing folding chairs. No ball is seen or thrown at any basket in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "b1118dda70",
+   "question": "comind-seq-own-39097cb5-4-3",
+   "version": 1,
+   "group": "moments",
+   "value": 4,
+   "cuts": [
+    [
+     "comind-39097cb5-back",
+     675.0,
+     715.5
+    ],
+    [
+     "comind-39097cb5-back",
+     395.0,
+     426.0
+    ],
+    [
+     "comind-39097cb5-back",
+     825.0,
+     864.5
+    ],
+    [
+     "comind-39097cb5-back",
+     1950.0,
+     1989.0
+    ]
+   ],
+   "reply": {
+    "packet": "b1118dda70",
+    "verdict": "cant_tell",
+    "seen": "b: at 4 to 28 s the person in the olive-green sweatshirt picks up the orange spice box, visibly holds it next to the frying pan while scooping spices with audible spoon taps and directions ('dhaniya and jeera', 'just a pinch-pinch'), then closes and sets it aside. a: the person in the black pullover takes the orange spice box off the coffee maker at 5 to 7 s, opens it, asks about adding spice ('a little bit' at 16 to 18 s) while facing the stove, closes it at 35 to 36 s, and puts it back at 38 s, but his back blocks the pan and his hands. c: he takes the orange box off the coffee maker at 6 to 7 s, opens it at 9 to 11 s, stands with his back blocking his hands and the pan from 13 to 32 s with no mention of spices, and puts it back at 36 to 37 s. d: he takes the orange box off the coffee maker at 5 to 6 s, holds it at 10 s, stands with his back completely blocking his hands and the stove under loud hood fan noise from 11 to 34 s, and puts it back at 35 to 36 s. Because the back camera is blocked in a, c, and d, it cannot be directly seen or heard that spices were scooped into a pan or pot in c and d.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "b1d17eb943",
+   "question": "okutama-run-2.2.6",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-2-2-6",
+     0.0,
+     9.41
+    ]
+   ],
+   "reply": {
+    "packet": "b1d17eb943",
+    "verdict": "supported",
+    "seen": "a: silent overhead drone clip of a parked silver car next to a green fence. From 4.0 to 5.5 s (exiting the left edge by 6.0 s), a person in dark clothes runs quickly upward/leftward behind the green fence on the left side of the frame.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "b65ebd20f1",
+   "question": "reva-qa-train_009968",
+   "version": 1,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "reva-0229",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "b65ebd20f1",
+    "verdict": "contradicted",
+    "seen": "a (silent, 0-24 s): the overhead drone flies forward over suburban houses on the bottom and right (0-16 s) and a large green open field with baseball diamonds in the center-right (7-24 s). From 11 s to 24 s, multiple large white tents clearly appear on the left side of the screen in a paved lot directly adjacent to the open field (separated by a line of trees), across the field from the residential area. This settles the question as option A, contradicting the claim that nothing settles it.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "b71d81e2ef",
+   "question": "egolife-jake-275",
+   "version": 2,
+   "group": "people",
+   "value": "D",
+   "cuts": [
+    [
+     "ego-jake-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-alice-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-katrina-2-11000000",
+     1720.0,
+     1771.75
+    ],
+    [
+     "ego-tasha-2-11000000",
+     1720.0,
+     1771.75
+    ]
+   ],
+   "reply": {
+    "packet": "b71d81e2ef",
+    "verdict": "supported",
+    "seen": "a: On Day 2 at 11:28:40 (before asked_at on Day 4), Jake sits at the dining table tearing open a green instant coffee packet (0-22 s), pouring dark brown coffee into his glass of milk (23-31 s, within marked 16.8-36.8 s), and stirring it (42-47 s). Someone in plaid bottoms and yellow slippers sits directly to his left throughout, with nobody on his right. b: Alice (beige long-sleeved shirt) sits across the table to the far left. c: Katrina wears the plaid bottoms and yellow slippers and sits directly next to Jake on his left, talking to him about the coffee at 2-7 s. d: Tasha sits across the table and her view at 46-51 s confirms Katrina is the only person next to Jake.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "b89af77d66",
+   "question": "kabr-flight-run-0023",
+   "version": 4,
+   "group": "moments",
+   "cuts": [
+    [
+     "kabr-130123-0023-48",
+     5.005,
+     16.55
+    ]
+   ],
+   "reply": {
+    "packet": "b89af77d66",
+    "verdict": "supported",
+    "seen": "a: From 0.0 s to about 3.7 s, the zebra in the middle walks slowly to the right along a faint path. Around 3.7 to 4.0 s it speeds up into a run/canter (hooves lifting off the ground around 4.3 to 6.7 s) and then keeps up a brisk two-beat trot to the right from about 7.0 s through 11.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "b98bc2d1d5",
+   "question": "reva-qa-train_009192",
+   "version": 2,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "B",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "reva-0151",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "b98bc2d1d5",
+    "verdict": "contradicted",
+    "seen": "a (silent, 0-24 s): overhead drone footage flies along a lake on the left. From 4 s to 24 s, a long sandy beach runs directly along the lake's edge (separated from the water only by a narrow shoreline bank). Moving inland to the right of the sandy beach is a band of green trees (11-24 s), and beyond the trees (14-24 s) is a large paved parking lot with cars. Thus the parking lot is farther from the lake than the sandy beach (option C), contradicting the claim of option B.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "bda3cc0bf8",
+   "question": "meva-more-knitted-hat-back",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    3,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "bda3cc0bf8",
+    "verdict": "cant_tell",
+    "seen": "Both clips are silent and show the stairwell landing facing the red door with glass panes. a (0-150 s): at 35-41 s three women enter through the red door—a woman in a black coat at 36-38 s, a woman with curly dark brown hair wearing a red jumper and blue jeans carrying a white paper cup and brown shoulder bag with no hat at 38-41 s, and a woman in a long black fur-hooded coat at 39-41 s; at 2:18-2:24 (138-144 s) a woman in a dark patterned shawl and a man in a blue denim jacket enter. b (0-150 s): the landing stays empty and the door never opens. Because this part does not show who went out at 20:20 UTC, I cannot tell whether the woman in the red jumper entering at 38-41 s in clip a is that same person without her grey-green knitted hat or a different person.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "c2abf86e8a",
+   "question": "bddx-why-1a7bb587-fe309713-22",
+   "version": 1,
+   "group": "everything",
+   "planted": "a wrong option",
+   "value": "C",
+   "part": [
+    1,
+    1,
+    "any"
+   ],
+   "cuts": [
+    [
+     "bddx-1a7bb587-fe309713",
+     0.0,
+     40.11
+    ]
+   ],
+   "reply": {
+    "packet": "c2abf86e8a",
+    "verdict": "contradicted",
+    "seen": "a: after turning left onto a one-way street at 4-8 s, the filming car pulls left out of the travel lane at 19-21 s into a marked parallel parking bay beside a blue curb and a 'PARKING ONLY' sign, stopping at 22 s. It stays parked there until the clip ends at 40 s while cars in the travel lanes to its right drive past. The answer is A (parking or pulling up at the side), not C.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "c3b6377460",
+   "question": "meva-more-lockers",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    1,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-school-G423",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-05-13-20-00-13-25-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-05-13-20-00-13-25-00-school-G423",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G423",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "c3b6377460",
+    "verdict": "supported",
+    "seen": "All six clips are silent and show the long corridor with grey lockers along the right foreground wall; nobody approaches or opens any locker in any clip. a: empty except 32-39 s when a distant person walks across the far end of the corridor and out to the right. b: empty throughout all 150 s. c: empty except 91-100 s when a person in dark clothes walks from the far end and turns into a far right doorway. d: empty except 11-21 s when a person in dark clothes exits that far right doorway and walks away to the far left. e: several people walk in the far corridor (17-34 s, 49-60 s); at 66-84 s a man in a dark jacket walks to the left-wall drinking fountain, drinks (78-83 s), and walks back down the hall (85-106 s), then stands near a far right doorway talking with someone sweeping (107-149 s). f: those two enter the far right doorway at 23-25 s; other people walk in the far corridor or turn into left-side doorways (73-84 s, 118-132 s, 140-146 s), and someone steps out of the far right doorway at 148-149 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "c5b31fbefb",
+   "question": "kabr-any-feed-120123-0987-13",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "kabr-120123-0987-13",
+     0.0,
+     1.37
+    ]
+   ],
+   "reply": {
+    "packet": "c5b31fbefb",
+    "verdict": "contradicted",
+    "seen": "a: silent drone view of a zebra in the center of the frame. Throughout the entire clip (0.0 to 1.4 s), its head is lowered straight down with its muzzle right on the ground/dry grass in a grazing posture, and around 1.0 to 1.2 s it takes a slow step forward while keeping its muzzle at the ground, contradicting the claim that it does not feed on grass or leaves.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "cadd240759",
+   "question": "holoassist-any-z060-05-copy",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "holo-z060-05",
+     0.0,
+     121.39
+    ],
+    [
+     "holo-z060-05",
+     121.39,
+     242.79
+    ]
+   ],
+   "reply": {
+    "packet": "cadd240759",
+    "verdict": "contradicted",
+    "seen": "a (0-121.4 s, with audio): first-person view of operating an HP printer following spoken instructions; after loading paper (15-50 s), the voice says to copy a black-and-white paper (53 s), the wearer puts a printed diagram sheet face down on the scanner glass (61-68 s), presses the copy button at 73 s, and the printer scans and prints out a black-and-white copy onto the output tray (76-95 s), which the wearer picks up at 98 s. b (0-121.4 s, with audio): the wearer replaces the color and black ink cartridges and closes the printer doors and trays.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "d1536ac5bd",
+   "question": "egolife-jake-54",
+   "version": 2,
+   "group": "people",
+   "planted": "another question's moment",
+   "value": "C",
+   "cuts": [
+    [
+     "ego-jake-1-11094208",
+     1470.0,
+     1523.55
+    ],
+    [
+     "ego-alice-1-11092500",
+     1490.0,
+     1540.95
+    ],
+    [
+     "ego-katrina-1-11094606",
+     1465.0,
+     1519.65
+    ],
+    [
+     "ego-lucia-1-11095607",
+     1455.0,
+     1509.6
+    ],
+    [
+     "ego-shure-1-11094410",
+     1470.0,
+     1521.45
+    ],
+    [
+     "ego-tasha-1-11103508",
+     1420.0,
+     1470.55
+    ]
+   ],
+   "reply": {
+    "packet": "d1536ac5bd",
+    "verdict": "cant_tell",
+    "seen": "a: 0-11 s Jake sits at the checkered dining table while Katrina explains her 7-day plant/flower plan for Earth Day; 12-29 s Jake walks to the hall, picks up a cardboard box labeled fresh flowers, and brings it to the table; 29-46 s Alice, Katrina, and Lucia open the box of peonies; 47-53 s Jake walks to the next room. b-f: synchronized views from Alice, Katrina, Lucia, Shure, and Tasha show the same flower-box unboxing and Alice looking for scissors at a green shelf. No scallion appears anywhere in any clip, including during the marked 18.5-38.5 s window in a.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "cant_tell"
+  },
+  {
+   "packet": "d33602bebf",
+   "question": "okutama-hug-2.2.1",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-2-2-1",
+     20.02,
+     32.33
+    ]
+   ],
+   "reply": {
+    "packet": "d33602bebf",
+    "verdict": "supported",
+    "seen": "a: by the light-blue bench in the dirt field, two people in grey jackets embrace tightly from about 4.6 s to 5.8 s and pull apart by 6.0 s. Then from about 7.3 s to 9.0 s, the left grey-jacketed person and the person in a white top wrap their arms around each other in a hug, separating by 9.3 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "d5cd39f481",
+   "question": "reva-qa-train_008379",
+   "version": 1,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "reva-0049",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "d5cd39f481",
+    "verdict": "contradicted",
+    "seen": "a: silent top-down drone flight along a water park complex from 0 to 24 s. At 0 to 6 s a parking lot sits directly adjacent to the south entrance of the water park, and from 14 to 23 s a second parking lot sits directly north of the lap pool and green-roofed building while a large white-roofed building sits far across the tree-lined creek to the right. From 15 to 20 s the water park complex, north parking lot, and white building are all clearly in frame together, and the white building is much farther from the water park than either parking lot is, settling the question as option B.",
+    "not_seen": [],
+    "question_problem": "Options A and D mean the exact same thing ('The parking lot is farther from the water park than the white building is.' vs 'The white building is closer to the water park than the parking lot is.'), and the question refers to 'the parking lot' in the singular even though two parking lots are shown next to the water park (south at 0-6 s and north at 14-23 s). Suggested fix: specify 'the parking lot north of the water park' in the question and replace option D with a distinct wrong option such as 'The white building is directly attached to the water park complex.'"
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "daaf0a2c76",
+   "question": "multisensor_home-any-home2-03-95-part1",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "home2-03-95-part1-cam1",
+     0.0,
+     73.48
+    ],
+    [
+     "home2-03-95-part1-cam2",
+     0.0,
+     73.48
+    ],
+    [
+     "home2-03-95-part1-cam3",
+     0.0,
+     73.48
+    ],
+    [
+     "home2-03-95-part1-cam4",
+     0.0,
+     73.48
+    ],
+    [
+     "home2-03-95-part1-cam5",
+     0.0,
+     73.48
+    ]
+   ],
+   "reply": {
+    "packet": "daaf0a2c76",
+    "verdict": "contradicted",
+    "seen": "a (cam 1, 0-73.5 s) and c (cam 3, 0-73.5 s): empty door corner and kitchen area with loud music from the TV audible throughout. b (cam 2), d (cam 4), and e (cam 5) (each 0-73.5 s, with audio): throughout the entire recording, a man in a grey hoodie and black pants sits upright on the beige sofa looking directly at a large television playing a live concert video ('Viva La Vida').",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "de5d689ba9",
+   "question": "minerva--2ADJedUQv0-09bd8dee0214",
+   "version": 1,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "minerva--2ADJedUQv0",
+     0.0,
+     123.92
+    ]
+   ],
+   "reply": {
+    "packet": "de5d689ba9",
+    "verdict": "contradicted",
+    "seen": "a: WRAL News sports recap of NC State's 83-76 win over Wake Forest. At 41-42 s NC State #14 passes inside to #30 (DJ Burns Jr., wearing white NC State jersey 30). At 43-47 s #30 backs down a Wake Forest defender in the paint and makes a close-range shot as the announcer says 'DJ Burns, playing through a stomach bug tonight, still able to work it out on the inside, tough shot gets it to fall, State within a pair' (42-49 s). At 48-49 s #30 runs back down court with '30' clearly visible on the front of his jersey (and on his back at 43-46 s). This settles the answer as option C (#30.), contradicting the claim.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "decc31adc0",
+   "question": "meva-asked-mcc-s01-t2",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "A",
+   "cuts": [
+    [
+     "meva-2018-03-15-15-50-00-15-54-59-school-G421",
+     0.0,
+     37.0
+    ]
+   ],
+   "reply": {
+    "packet": "decc31adc0",
+    "verdict": "contradicted",
+    "seen": "a: from 0 s to 37 s, the woman serving behind the cafe counter on the bottom-left wears a plain light blue long-sleeved jumper and dark trousers, with no apron. Option C (a light blue jumper) is right, not a white apron.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "e0bdf8cad1",
+   "question": "meva-more-lockers",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    3,
+    3,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G423",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-35-00-10-40-00-school-G423",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "e0bdf8cad1",
+    "verdict": "supported",
+    "seen": "Both clips are silent and show a long corridor with a bank of grey lockers along the right foreground wall. a: at 5 s a person in a dark top and blue jeans enters from a far right doorway, walks down toward the far end (5-45 s), stays near the far end (45-123 s), and walks back toward the camera (124-150 s); nobody goes near the lockers. b: that person continues forward to the open wooden doorway on the left and stands there while others pass down the corridor (0-47 s) before going through the doorway (48 s); more people walk in the far corridor and a group gathers past the open wooden door (80-150 s); at 135-144 s a person in a light grey/white top walks forward from the group and turns left into a room near the drinking fountain. Nobody approaches or opens any of the lockers in either clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "e4738f7b5e",
+   "question": "okutama-hug-2.1.6",
+   "version": 1,
+   "group": "moments",
+   "cuts": [
+    [
+     "okutama-2-1-6",
+     65.065,
+     76.71
+    ]
+   ],
+   "reply": {
+    "packet": "e4738f7b5e",
+    "verdict": "supported",
+    "seen": "a: silent drone view of a grassy field. On the lower right, a person in dark clothes and a person in a light top walk toward each other (0 to 6 s), embrace in a clear hug from 6.5 to 8.5 s, and then separate at 8.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "e5e17a14dd",
+   "question": "holoassist-says-z163-01-0",
+   "version": 2,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "holo-z163-01",
+     0.0,
+     149.16
+    ]
+   ],
+   "reply": {
+    "packet": "e5e17a14dd",
+    "verdict": "contradicted",
+    "seen": "a: at 2-4 s the instructor asks the person to detach the lens. After some guidance, the person presses the release button, twists and takes the lens off the Canon camera at 37-39 s, and puts both on the white table. Straight afterwards, at 40-44 s, the instructor says 'Nice, well done. Now, please attach the lens back to the camera.' This directly matches option A, settling the question and contradicting the claim. Later steps in the clip cover reattaching the lens (45-55 s), detaching and reattaching the lens cover (58-72 s), turning the camera on and off (74-86 s), changing the battery (88-115 s), and changing the SD card (117-144 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "e78fa38ce3",
+   "question": "meva-more-basketball",
+   "version": 1,
+   "group": "everything",
+   "value": "no",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G299",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G299",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "e78fa38ce3",
+    "verdict": "supported",
+    "seen": "All six clips (0 to 150 s each, silent) show the same sports hall being set up and used for a seated meeting, with no ball ever seen or thrown at a basket. a: empty until 25 s, then people walk in and arrange rows of folding chairs on the far right (75 to 150 s). b: people carry more chairs and gather at the left table, far bleachers, and far right. c and d: a crowd in street clothes arrives, mingles, and fills the folding chairs on the right. e and f: the audience remains seated facing the far-right end under the basket, with only a few individuals walking to or from the left table.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "e80157ea5d",
+   "question": "kabr-longest-120123-0997-13",
+   "version": 1,
+   "group": "moments",
+   "planted": "a wrong option",
+   "value": "B",
+   "cuts": [
+    [
+     "kabr-120123-0997-13",
+     0.0,
+     87.25
+    ]
+   ],
+   "reply": {
+    "packet": "e80157ea5d",
+    "verdict": "contradicted",
+    "seen": "a: the zebra that stays in the middle of the picture never grooms itself. It walks during nearly all of the clip (0 s to 7 s, 18 s to 56 s, and 60 s to 87 s, with brief pauses standing still around 8 s to 17 s and 57 s to 59 s). It spends the most time walking (option D), not grooming itself.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "ea197582cd",
+   "question": "roundabout-next-181-cam4",
+   "version": 1,
+   "group": "everything",
+   "value": "D",
+   "part": [
+    1,
+    2,
+    "all"
+   ],
+   "cuts": [
+    [
+     "roundabout-cam4",
+     160,
+     180
+    ],
+    [
+     "roundabout-cam1",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam1",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam1",
+     453.33,
+     600.0
+    ],
+    [
+     "roundabout-cam2",
+     160,
+     306.67
+    ],
+    [
+     "roundabout-cam2",
+     306.67,
+     453.33
+    ],
+    [
+     "roundabout-cam2",
+     453.33,
+     600.0
+    ]
+   ],
+   "reply": {
+    "packet": "ea197582cd",
+    "verdict": "supported",
+    "seen": "All clips are silent. a (cam 4): at 3-13 s a white Ford F-150 extended-cab (SuperCab, small rear half-window, single black front door handle) pickup with an open dark long bed, 4x4 decal on rear bedside, silver wheels, no running boards, and a small dark logo/text on the front door goes through the roundabout and exits up the top road (a white cargo van also passes on the far side at 10-12 s). b (cam 1): at 95-101 s a white 4-door crew-cab F-150 (full rear door/handle, short bed, plain doors) goes down; at 113-118 s a white pickup with a white camper shell and large door logo goes down. c (cam 1): at 119-125 s a white Chevy/GMC pickup with a silver toolbox and gear in the bed goes up. d (cam 1): white pickups at 20-25 s (crew cab, black tonneau cover and running boards), 51-57 s (white Ram with red/black object in bed), 55-59 s (white GMC/Chevy with running boards), 90-95 s (white F-150 crew cab with silver tailgate applique, black wheels and running boards), and 125-128 s (2-door regular cab with large green door logo) are all different. e (cam 2): no matching pickup; at 144-146.7 s the plain-door 4-door crew-cab F-150 from b enters from the top. f (cam 2): at 0-4 s that same 4-door crew-cab F-150 exits bottom-left (clearly full rear door and plain front door); white pickups with white camper shells/utility caps appear at 7-13 s, 54-57 s, and 118-124 s. g (cam 2): different white pickups appear at 12-16 s (Ram with item in bed), 42-50 s (F-150 with silver tailgate applique and black wheels), 71-79 s (black tonneau cover/running boards), 83-88 s (2-door regular cab with green logo), 90-102 s (Ram with black tonneau cover), 103-108 s (GMC/Chevy going down), and 104-110 s (GMC/Chevy with running boards). The white extended-cab pickup from a never appears in cam 1 or cam 2.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "ec53554222",
+   "question": "reva-qa-train_009249",
+   "version": 2,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "reva-0157",
+     0.0,
+     24.0
+    ]
+   ],
+   "reply": {
+    "packet": "ec53554222",
+    "verdict": "contradicted",
+    "seen": "a: silent aerial drone flight over a farm from 0 to 24 s. From 4 to 15 s, the main red barn with two silver silos, the long light-gray rectangular building right across the narrow gravel lane on the right, and the cluster of houses behind the grassy strip and line of trees in the background are all clearly visible together. The main barn is unmistakably farther from the houses in the background than from the long light-gray rectangular building on the right, so the footage settles the question as option A.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "eda115758c",
+   "question": "notsofar-said-section-mtg-32344",
+   "version": 1,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "notsofar-mtg-32344",
+     0.0,
+     179.84
+    ],
+    [
+     "notsofar-mtg-32344",
+     179.84,
+     359.68
+    ]
+   ],
+   "reply": {
+    "packet": "eda115758c",
+    "verdict": "contradicted",
+    "seen": "a: meeting participants discuss reorganizing their office; at 127 s a male speaker says 'also have a section where we have more conjoined desks'. b: they continue discussing office layout, refreshments, lunches, and temporary space; at 51-52 s a female speaker says 'maybe in that group section we can have some couches going on'.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "ee943f2d15",
+   "question": "hdepic-next-c4d66258f5",
+   "version": 1,
+   "group": "everything",
+   "planted": "can't tell, where it can",
+   "value": "cant_tell",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "hdepic-p05-24",
+     0.0,
+     142.36
+    ],
+    [
+     "hdepic-p05-24",
+     142.36,
+     284.71
+    ],
+    [
+     "hdepic-p05-24",
+     284.71,
+     427.07
+    ]
+   ],
+   "reply": {
+    "packet": "ee943f2d15",
+    "verdict": "contradicted",
+    "seen": "a: person removes fried orange slices from pan (0-10 s), pours yellow oil from a yellow-capped bottle (20-23 s), adds sliced carrots (66-67 s), then scrapes chopped spring onions and garlic into the pan (118-119 s). b: adds beige pieces from a bag (30-44 s), returns the fried slices to the pan (92-94 s), pours dark soy sauce from a bottle (107-109 s), and spoons white coconut milk from a blue tin (114-128 s). c: picks up the red-orange squeeze bottle of sriracha with a black cap and squeezes red sauce into the pan (2-4 s), then immediately unscrews a glass jar with a white lid and spoons two teaspoonfuls of smooth brown peanut butter into the pan (13-20 s), before adding more soy sauce later (63-64 s). This settles the question: the answer is C (Peanut butter).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  },
+  {
+   "packet": "f12452bdda",
+   "question": "egolife-jake-54",
+   "version": 2,
+   "group": "people",
+   "value": "C",
+   "cuts": [
+    [
+     "ego-jake-1-17110116",
+     1675.0,
+     1729.0
+    ],
+    [
+     "ego-alice-1-17104818",
+     1690.0,
+     1741.9
+    ],
+    [
+     "ego-katrina-1-17105001",
+     1690.0,
+     1740.75
+    ],
+    [
+     "ego-lucia-1-17111717",
+     1660.0,
+     1712.95
+    ],
+    [
+     "ego-shure-1-17110718",
+     1670.0,
+     1722.9
+    ],
+    [
+     "ego-tasha-1-17104400",
+     1695.0,
+     1746.8
+    ]
+   ],
+   "reply": {
+    "packet": "f12452bdda",
+    "verdict": "supported",
+    "seen": "a (Jake's glasses): In a grocery store aisle, a woman in a white long-sleeve top and pale grey-blue long skirt crouches at the refrigerated vegetable shelf (12-19 s), picks up a wrapped bunch of scallions and rises holding them (19-20 s), picks up a bag of garlic (20 s), and holds the scallions in her left hand throughout the marked 19-39 s window and until 54 s while discussing them with Jake and a woman in a blue cap (at 51-53 s Jake nudges her aside for a passing shopper). b (Alice's glasses): Confirms Alice is the woman in the white top and pale skirt; her own hands grab and lift the wrapped bunch of scallions from the shelf at 11-18 s (17:39:11-17:39:17) and hold them for the rest of the clip. f (Tasha's glasses): Tasha (blue cap) stands beside Jake at the cart and watches Alice pick up the scallions (13-18 s) and hold them while saying they will take them (50-51 s). c (Katrina's glasses), d (Lucia's glasses), and e (Shure's glasses): Katrina, Lucia, and Shure are together in a separate beverage aisle looking at juices, away from the scallions. Thus Alice (C) is the one who picked up the scallions at the store.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "supported"
+  },
+  {
+   "packet": "fcf40cef62",
+   "question": "meva-any-vehicle_reverses-clip-2018-03-15-14-55-00-15-00-00-school-G639",
+   "version": 2,
+   "group": "everything",
+   "planted": "no, where it's yes",
+   "value": "no",
+   "part": [
+    1,
+    1,
+    "all"
+   ],
+   "cuts": [
+    [
+     "meva-2018-03-15-14-55-00-15-00-00-school-G639",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-14-55-00-15-00-00-school-G639",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "fcf40cef62",
+    "verdict": "contradicted",
+    "seen": "a (0-150 s, silent): outdoor view with a red pickup, a dark green utility vehicle (UTV) parked facing left, and a silver SUV that pulls forward into a parking spot at 118-120 s; at 141-144 s the dark green UTV clearly reverses backwards to the right out of frame. b (0-150 s, silent): a person gets into the parked silver SUV at 67-76 s, and at 92-95 s the silver SUV (facing left) clearly reverses backwards to the right out of frame.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "contradicted"
+  }
+ ],
+ "date": "2026-12-30"
+}

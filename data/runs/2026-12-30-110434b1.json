@@ -1,0 +1,3791 @@
+{
+ "verifier": "gemini-neon-high-d7bc3f6c",
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "meva, seen": {
+   "empty right": 21,
+   "unclear": 7,
+   "empty wrong": 1,
+   "yes": 53,
+   "no": 15,
+   "counted": true
+  },
+  "l2d, seen": {
+   "empty right": 7,
+   "no": 1,
+   "counted": false
+  },
+  "hdepic, seen": {
+   "empty wrong": 0,
+   "yes": 15,
+   "empty right": 16,
+   "no": 0,
+   "counted": true
+  },
+  "comind, seen": {
+   "empty wrong": 1,
+   "yes": 30,
+   "empty right": 17,
+   "no": 1,
+   "unclear": 14,
+   "counted": true
+  },
+  "comind, heard": {
+   "empty right": 18,
+   "no": 0,
+   "empty wrong": 0,
+   "yes": 1,
+   "counted": true
+  },
+  "chicago, heard": {
+   "empty right": 7,
+   "no": 0,
+   "empty wrong": 2,
+   "yes": 7,
+   "counted": false
+  }
+ },
+ "seed": "check9",
+ "code": "b29cbcc955a2",
+ "checks": [
+  {
+   "packet": "00d9b2a61a",
+   "versions": {
+    "comind-own-b1ade277-04": 1
+   },
+   "cuts": [
+    [
+     "comind-b1ade277-front",
+     1704.48,
+     1719.48
+    ],
+    [
+     "comind-b1ade277-front",
+     1748.5,
+     1758.0
+    ],
+    [
+     "comind-b1ade277-front",
+     1279.25,
+     1287.25
+    ],
+    [
+     "comind-b1ade277-front",
+     357.0,
+     372.0
+    ],
+    [
+     "comind-b1ade277-front",
+     1311.5,
+     1320.0
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-b1ade277-04",
+      3,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-b1ade277-04",
+      1,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-b1ade277-04",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-b1ade277-04",
+      2,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "00d9b2a61a",
+    "clips": {
+     "00d9b2a61a-a": "unclear",
+     "00d9b2a61a-b": "unclear",
+     "00d9b2a61a-c": "unclear",
+     "00d9b2a61a-d": "unclear",
+     "00d9b2a61a-e": "unclear"
+    },
+    "seen": "All five clips are from an upward-angled counter camera where the sink and cupboard beneath it are completely below frame and out of view. a: loud hood fan; man bends down near the sink on the right at 12.5-14.5 s, out of view below the counter. b: man bends down near the sink on the right at 2.0-4.0 s (sliding sounds at 2.5 s and 5.5 s) and 7.5-9.0 s (clattering at 8.5 s), but we cannot see which cupboard or drawer is opened. c: woman walks to the right near the sink at 1.5 s and bends down out of view (2.5-4.5 s) before reaching up at 5.5 s. d: woman bends down near the sink from 1.5-12.0 s with sliding open and close sounds at 3.0 s and 12.0 s, but the under-sink cupboard is out of view. e: man carries a cutting board to the right and bends down from 2.5-6.0 s with drawer open and close sounds at 2.5 s and 6.0 s, but the under-sink cupboard is completely out of view.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "05b9d80d88",
+   "versions": {
+    "hdepic-more-last-wine": 1
+   },
+   "cuts": [
+    [
+     "hdepic-p07-05",
+     145,
+     161
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-more-last-wine",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "05b9d80d88",
+    "clips": {
+     "05b9d80d88-a": "yes"
+    },
+    "seen": "a: the camera wearer unscrews a green bottle of white wine (0-2 s), pours wine from the bottle into a glass measuring jug from 3.5 s to 9.5 s, checks the level, and pours a little more from the bottle from 13.0 s to 14.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "0726f70983",
+   "versions": {
+    "meva-all-person_talks_on_phone-site-bus": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-00-11-00-00-bus-G508",
+     47.4,
+     74.2
+    ],
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G506",
+     200.07,
+     264.07
+    ],
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     113.54,
+     140.34
+    ],
+    [
+     "meva-2018-03-07-16-50-00-16-55-00-bus-G506",
+     0.72,
+     27.52
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      7,
+      true
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "0726f70983",
+    "clips": {
+     "0726f70983-a": "yes",
+     "0726f70983-b": "yes",
+     "0726f70983-c": "no",
+     "0726f70983-d": "no"
+    },
+    "seen": "a: a man in a light cap and dark green jacket holds a phone to his right ear from 3 s to 22 s while leaning by the wall and bench. b: a person in a dark coat standing by the left white bench holds a phone to the side of their head almost continuously from 2 s to 63 s. c: several people exit the building and walk past or sit on the benches; one looks down at a phone in front of them, none hold a phone to their head. d: empty building entrance; a dark car pulls in at the right edge at 25 s with no pedestrians visible.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "0b5bf942fd",
+   "versions": {
+    "chicago-s111": 3
+   },
+   "cuts": [
+    [
+     "chicago-157",
+     0,
+     8.0
+    ],
+    [
+     "chicago-116",
+     11.46,
+     19.46
+    ],
+    [
+     "chicago-157",
+     50.19,
+     58.19
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "chicago-s111",
+      3,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "0b5bf942fd",
+    "clips": {
+     "0b5bf942fd-a": "yes",
+     "0b5bf942fd-b": "no",
+     "0b5bf942fd-c": "no"
+    },
+    "seen": "a: at 2.5-5.0 s the radio dispatcher asks 'and nobody's injured, correct? No officers were injured?'. b: patrol car driving at night with sirens; radio traffic at 3.5-5.5 s mentions notifying a unit and never asks if anyone is hurt or all right. c: a sergeant walks up near two officers while overlapping radio chatter discusses a 10-1/fight at Madison and Springfield and requests an 11th district car; no one asks if a colleague is hurt or all right.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "0e7594d0ae",
+   "versions": {
+    "meva-all-person_purchases-hour-2018-03-07-22": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-school-G421",
+     167.83,
+     176.27
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-school-G421",
+     88.5,
+     130.63
+    ],
+    [
+     "meva-2018-03-07-17-35-00-17-40-00-school-G421",
+     200.5,
+     221.6
+    ],
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G331",
+     125.99,
+     147.09
+    ],
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G331",
+     283.05,
+     291.05
+    ],
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G331",
+     213.67,
+     234.77
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      6,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "0e7594d0ae",
+    "clips": {
+     "0e7594d0ae-a": "yes",
+     "0e7594d0ae-b": "yes",
+     "0e7594d0ae-c": "yes",
+     "0e7594d0ae-d": "unclear",
+     "0e7594d0ae-e": "unclear",
+     "0e7594d0ae-f": "unclear"
+    },
+    "seen": "a: at the snack counter, a man in a beret puts money on the counter at 3-3.5 s, the cashier collects it at 4-5.5 s, and he leaves with two cups of coffee. b: two purchases at the snack counter—a woman pays and takes a snack from the green basket at 0-12 s, and a man pays using the card reader at 33-38 s and receives his card/item back. c: a man with a red coffee cup hands a card/phone to the cashier at 0-3 s, she processes it on the counter reader at 8-13 s and returns it at 17 s. d, e, f: in a waiting room, people stand facing away from the camera at a distant service window next to an ATM (d: two people in turn across 0-20 s; e: one at the window 0-7.5 s while another approaches the ATM/window; f: one walks up and stands at the window 4-20 s); their backs and distance block any view of payment or goods, so it is unclear whether anyone buys anything.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "0ea45564a7",
+   "versions": {},
+   "cuts": [
+    [
+     "l2d-1-410",
+     23.14,
+     33.14
+    ]
+   ],
+   "claims": [
+    null
+   ],
+   "reply": {
+    "packet": "0ea45564a7",
+    "clips": {
+     "0ea45564a7-a": "no"
+    },
+    "seen": "a: the filming car stays completely parked on the right side of a tree-lined road for the entire 10 s while two red cars drive past on the left at 0-6 s; it never rolls backwards.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "117027d8a5",
+   "versions": {
+    "comind-own-a20c8ae1-03": 1
+   },
+   "cuts": [
+    [
+     "comind-a20c8ae1-front",
+     977.0,
+     990.5
+    ],
+    [
+     "comind-a20c8ae1-front",
+     597.0,
+     607.0
+    ],
+    [
+     "comind-a20c8ae1-back",
+     1463.56,
+     1477.06
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-a20c8ae1-03",
+      1,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-a20c8ae1-03",
+      0,
+      true
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "117027d8a5",
+    "clips": {
+     "117027d8a5-a": "unclear",
+     "117027d8a5-b": "unclear",
+     "117027d8a5-c": "no"
+    },
+    "seen": "a: counter-level camera blocks the lower cabinets and dishwasher below frame; woman in blue hoodie walks left, a clunk sounds at 2 s, she runs water at 4-7 s, leans down out of frame at 8-9 s, and a closing thud sounds at 10-11 s, so whether the dishwasher door opens is not visible. b: same counter-level camera blocks the dishwasher; woman carries a white bowl left and leans down below counter at 2-7 s with rattling at 6-7 s and a latch thud at 8 s, but the dishwasher door is out of frame. c: low-angle floor camera clearly shows the dishwasher door under the counter right of the drawers; man runs a loud appliance while woman drinks from a pink bottle, and the dishwasher door stays closed throughout 0-13.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "1728bb9c3e",
+   "versions": {
+    "meva-all-person_talks_on_phone-site-bus": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G331",
+     0,
+     62
+    ],
+    [
+     "meva-2018-03-07-11-10-01-11-15-01-bus-G506",
+     186.01,
+     248.01
+    ],
+    [
+     "meva-2018-03-07-11-10-01-11-15-01-bus-G506",
+     0,
+     62
+    ],
+    [
+     "meva-2018-03-07-11-10-01-11-15-01-bus-G506",
+     129.57,
+     162.4
+    ],
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     8.43,
+     22.93
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      10,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      14,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "1728bb9c3e",
+    "clips": {
+     "1728bb9c3e-a": "no",
+     "1728bb9c3e-b": "no",
+     "1728bb9c3e-c": "yes",
+     "1728bb9c3e-d": "no",
+     "1728bb9c3e-e": "yes"
+    },
+    "seen": "a: indoor waiting room for 62 s; people look down at phones in their hands or prop their head on a hand while resting on the back bench, none hold a phone to the side of their head. b: a man in a grey blazer pacing under the canopy raises a cigarette to his mouth at 7-8 s, 22-23 s, 35-36 s, and 46-48 s and exhales smoke; nobody holds a phone to their head. c: a woman in a brown hooded coat and white beanie holds a phone to her right ear on the right sidewalk from 56.5 s to 61.5 s. d: the man in the grey blazer lights and smokes a cigarette (0-2 s, 10 s, 19 s, 32 s) and waves his left hand (23-26 s), while a woman on the right looks down at a phone in front of her chest; nobody holds a phone to their head. e: a person in dark clothes walking in the upper-right parking lot near the silver SUV holds their right hand to the right side of their head from 0 s to 6 s before lowering it at 7 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "19a95c3a33",
+   "versions": {
+    "comind-own-63a789f1-01": 1
+   },
+   "cuts": [
+    [
+     "comind-63a789f1-back",
+     234.5,
+     242.5
+    ],
+    [
+     "comind-63a789f1-back",
+     866.53,
+     874.53
+    ],
+    [
+     "comind-63a789f1-back",
+     4.25,
+     12.25
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-63a789f1-01",
+      2,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-63a789f1-01",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "19a95c3a33",
+    "clips": {
+     "19a95c3a33-a": "yes",
+     "19a95c3a33-b": "no",
+     "19a95c3a33-c": "yes"
+    },
+    "seen": "a: the person in the black t-shirt opens the under-sink cabinet door at 3.5-4.5 s, drops something inside, and closes it at 5.0-5.5 s. b: both people stay at the kitchen counter throughout (0-8 s) and the under-sink cabinet door stays closed. c: the person in the black t-shirt opens the under-sink cabinet door at 2.5-3.5 s, crouches to reach inside, and closes it at 6.0-6.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "1acac1d0cd",
+   "versions": {
+    "comind-own-f6968635-13": 1
+   },
+   "cuts": [
+    [
+     "comind-f6968635-front",
+     620,
+     632
+    ],
+    [
+     "comind-f6968635-back",
+     177.22,
+     189.22
+    ],
+    [
+     "comind-f6968635-front",
+     660,
+     671
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-f6968635-13",
+      0,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-f6968635-13",
+      1,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "1acac1d0cd",
+    "clips": {
+     "1acac1d0cd-a": "yes",
+     "1acac1d0cd-b": "no",
+     "1acac1d0cd-c": "yes"
+    },
+    "seen": "a: at 2.5-4.5 s the person in the grey T-shirt picks up the red paste container and carries it away to the sink area by the window to add water, then brings it back at 8-9.5 s. b: the person in the grey T-shirt chops at the counter and hands a bottle of oil to the other person at 9.5 s; no red paste container is carried. c: at 2.5-4.5 s the person in the grey T-shirt picks up the red paste container and carries it away to the sink area to rinse and leave it.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "251e0609d5",
+   "versions": {
+    "hdepic-more-salad-notes": 1
+   },
+   "cuts": [
+    [
+     "hdepic-p07-03",
+     64,
+     73
+    ],
+    [
+     "hdepic-p07-03",
+     703.18,
+     712.18
+    ],
+    [
+     "hdepic-p07-03",
+     27.06,
+     36.06
+    ],
+    [
+     "hdepic-p07-03",
+     483,
+     496
+    ],
+    [
+     "hdepic-p07-03",
+     292,
+     301
+    ],
+    [
+     "hdepic-p07-03",
+     549,
+     561
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-more-salad-notes",
+      0,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "hdepic-more-salad-notes",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "hdepic-more-salad-notes",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "hdepic-more-salad-notes",
+      5,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "251e0609d5",
+    "clips": {
+     "251e0609d5-a": "yes",
+     "251e0609d5-b": "no",
+     "251e0609d5-c": "no",
+     "251e0609d5-d": "yes",
+     "251e0609d5-e": "yes",
+     "251e0609d5-f": "yes"
+    },
+    "seen": "a: walks to the counter by the window and writes on the sheet of paper with a black pen from 3 to 6.5 s. b: places a plate by the stove and unwraps a cucumber on the chopping board (0-8.5 s); never writes on paper. c: stirs a tray in the oven, closes the oven door, and turns toward the counter with a wooden spoon (0-8.5 s); never writes on paper. d: picks up the pen and writes on the paper by the window from 3 to 12 s (with a brief 1.5 s pause around 7-8.5 s). e: picks up the pen and writes on the paper by the window from 2.5 to 6.5 s. f: weighs cheese then writes on the paper by the window from 5 to 8.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "2f0a319989",
+   "versions": {
+    "hdepic-more-last-eggs": 1
+   },
+   "cuts": [
+    [
+     "hdepic-p08-03",
+     312,
+     322
+    ],
+    [
+     "hdepic-p08-03",
+     323,
+     332
+    ],
+    [
+     "hdepic-p08-03",
+     70.64,
+     80.64
+    ],
+    [
+     "hdepic-p08-03",
+     223.62,
+     232.62
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-more-last-eggs",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "hdepic-more-last-eggs",
+      1,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "2f0a319989",
+    "clips": {
+     "2f0a319989-a": "yes",
+     "2f0a319989-b": "yes",
+     "2f0a319989-c": "no",
+     "2f0a319989-d": "no"
+    },
+    "seen": "a: egocentric kitchen view; person opens an egg carton and cracks an egg into a white bowl at 2-4 s, then picks out a shell piece. b: person takes another egg from the carton and cracks it into the white bowl at 2-4 s. c: person halves a red onion on a chopping board and puts half on a digital scale 0-10 s. d: person scans the barcode on a yellow bottle with a phone 0-9 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "2fc5417aad",
+   "versions": {
+    "meva-all-person_loads_vehicle-site-school": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-17-25-02-17-30-02-school-G424",
+     229.56,
+     237.56
+    ],
+    [
+     "meva-2018-03-11-17-10-02-17-15-02-school-G424",
+     187.33,
+     195.33
+    ],
+    [
+     "meva-2018-03-15-15-15-00-15-20-00-school-G424",
+     5.47,
+     16.43
+    ],
+    [
+     "meva-2018-03-11-16-35-02-16-40-02-school-G424",
+     227.5,
+     235.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      6,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      8,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      3,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "2fc5417aad",
+    "clips": {
+     "2fc5417aad-a": "unclear",
+     "2fc5417aad-b": "unclear",
+     "2fc5417aad-c": "yes",
+     "2fc5417aad-d": "unclear"
+    },
+    "seen": "a: a person in a long black coat opens the rear hatch of a silver SUV at 1 s, leans into the trunk at 3-5 s, and reaches to close it at 7 s; their back blocks their hands so no object is seen going in. b: the same person opens the silver SUV's rear hatch at 1 s and leans into the trunk at 3-6 s; their back blocks any object from view. c: a person lifts a dark wheeled suitcase from the ground next to a white SUV at 4.5-6 s, loads it into the open rear hatch, and closes it at 10 s. d: a person in dark clothes opens the rear hatch of a black SUV at 2 s, leans in at 4 s, and closes it at 5-6 s; dark clothing against the black vehicle and their back to the camera hide whether an object goes in.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "39a10a87c0",
+   "versions": {
+    "meva-more-dark-red-hood": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+     85.52,
+     95.02
+    ],
+    [
+     "meva-2018-03-09-10-20-00-10-25-00-school-G419",
+     228.5,
+     236.5
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G419",
+     31.5,
+     41
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+     273.5,
+     286
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-more-dark-red-hood",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-dark-red-hood",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-dark-red-hood",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "39a10a87c0",
+    "clips": {
+     "39a10a87c0-a": "no",
+     "39a10a87c0-b": "yes",
+     "39a10a87c0-c": "yes",
+     "39a10a87c0-d": "yes"
+    },
+    "seen": "a: pale stairwell stays completely empty from 0 to 9.5 s. b: man in a dark red hooded jacket and light cap walks down the stairs from 1.5 to 5.0 s. c: man in a dark red hooded jacket and light cap walks up the stairs from 2.0 to 7.0 s. d: man in a dark red hooded jacket and light cap walks up the stairs from 1.5 to 10.0 s, followed by a woman in a beige cardigan.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "39d6df3b59",
+   "versions": {},
+   "cuts": [
+    [
+     "l2d-1-410",
+     77.24,
+     87.24
+    ],
+    [
+     "l2d-1-410",
+     33.25,
+     43.25
+    ],
+    [
+     "l2d-1-410",
+     8.45,
+     18.45
+    ],
+    [
+     "l2d-1-410",
+     63.61,
+     73.61
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "39d6df3b59",
+    "clips": {
+     "39d6df3b59-a": "no",
+     "39d6df3b59-b": "no",
+     "39d6df3b59-c": "no",
+     "39d6df3b59-d": "no"
+    },
+    "seen": "a: the filming car stays completely parked on the right shoulder for all 10 s while cars, a bus (6.5-9.5 s), and a cyclist pass. b: the filming car stays completely parked while a dark car (5.5 s) and dump truck (7.5-9.5 s) pass. c: the filming car stays completely parked while cyclists (0-1.5 s) and a green car (6-9 s) pass. d: the filming car stays completely parked while a dark van (2.5-5 s) and a white car (5.5-8.5 s) pass.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "3e359e2a81",
+   "versions": {
+    "comind-own-f794039a-14": 1
+   },
+   "cuts": [
+    [
+     "comind-f794039a-front",
+     1177.0,
+     1190.0
+    ],
+    [
+     "comind-f794039a-front",
+     263.38,
+     276.38
+    ],
+    [
+     "comind-f794039a-back",
+     543.51,
+     556.51
+    ],
+    [
+     "comind-f794039a-front",
+     344.0,
+     358.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-f794039a-14",
+      1,
+      true
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "comind-own-f794039a-14",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "3e359e2a81",
+    "clips": {
+     "3e359e2a81-a": "unclear",
+     "3e359e2a81-b": "no",
+     "3e359e2a81-c": "no",
+     "3e359e2a81-d": "unclear"
+    },
+    "seen": "a: upward-angled counter camera; man squeezes lemon while woman walks to the stove/window area on the right at 1.5 s, bends down out of view below the counter (2.5-11.0 s with sliding/rummaging sounds), and stands up holding olive oil at 11.5 s; lower drawers beside the stove are out of view so we cannot tell if the narrow white vertical pull-out drawer was opened. b: upward-angled counter camera; both stand at the front counter chopping garlic and onion for the entire clip. c: back camera; both stand at the prep counter beside the fridge chopping food for the entire clip. d: upward-angled counter camera; woman chops in foreground while man bends down out of view below the counter near the stove (3.5-12.0 s, drawer sliding open at 3.0 s and closing at 12.0 s) and rises with oil at 13.5 s; lower drawers beside the stove are out of view.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "478815f26f",
+   "versions": {
+    "meva-all-person_talks_on_phone-site-bus": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-16-55-00-17-00-00-bus-G506",
+     10.9,
+     33.03
+    ],
+    [
+     "meva-2018-03-07-17-00-00-17-05-00-bus-G506",
+     84.07,
+     148.07
+    ],
+    [
+     "meva-2018-03-07-16-50-00-16-55-00-bus-G331",
+     206.33,
+     270.33
+    ],
+    [
+     "meva-2018-03-07-17-05-00-17-10-00-bus-G508",
+     212.4,
+     253.0
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      6,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      8,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      5,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      9,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "478815f26f",
+    "clips": {
+     "478815f26f-a": "no",
+     "478815f26f-b": "yes",
+     "478815f26f-c": "yes",
+     "478815f26f-d": "yes"
+    },
+    "seen": "a: a person in a red jacket walks to the parked cars without holding a phone to their head, and a man in a black jacket and tan pants walks around the corner at 19-22 s with hands down/in front. b: a man in a grey jacket and beanie walks past the entrance holding a phone in his left hand to his left ear at 49-52 s, and a woman by the trash can also raises her hand to her head around 58-63 s. c: a person sitting in the far-left corner under the scales painting raises a phone to their right ear at 1 s and holds it there until 57 s before lowering it; a man in a grey jacket also enters from the right at 59 s with his hand held to his ear. d: a woman in a dark coat paces near the eye painting holding a phone to her right ear from 2 to 36 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "47fa6a871a",
+   "versions": {
+    "comind-own-845323e6-03": 1
+   },
+   "cuts": [
+    [
+     "comind-845323e6-back",
+     77.22,
+     96.22
+    ],
+    [
+     "comind-845323e6-back",
+     1135.5,
+     1143.5
+    ],
+    [
+     "comind-845323e6-back",
+     251.5,
+     259.5
+    ],
+    [
+     "comind-845323e6-back",
+     107,
+     134
+    ],
+    [
+     "comind-845323e6-back",
+     1176,
+     1195
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-845323e6-03",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "comind-own-845323e6-03",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "comind-own-845323e6-03",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "comind-own-845323e6-03",
+      3,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "47fa6a871a",
+    "clips": {
+     "47fa6a871a-a": "no",
+     "47fa6a871a-b": "yes",
+     "47fa6a871a-c": "yes",
+     "47fa6a871a-d": "yes",
+     "47fa6a871a-e": "yes"
+    },
+    "seen": "a: the wide pull-out drawer beneath the sink stays closed the whole clip; the woman in grey opens only an upper cabinet door at 17.5-18.5 s. b: the woman in the white T-shirt pulls open the wide pull-out drawer directly beneath the sink at 3.5-4.5 s and pushes it closed at 6.5 s. c: the woman in grey pulls open the wide pull-out drawer beneath the sink at 3.0-3.5 s and pushes it closed at 5.0-5.5 s. d: the woman in grey pulls open the wide pull-out drawer beneath the sink at 2.5-3.5 s and pushes it closed at 25.5-26.5 s. e: the woman in the white T-shirt pulls open the wide pull-out drawer beneath the sink at 5.0-6.0 s and pushes it closed at 16.5-17.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "49fb8c2598",
+   "versions": {
+    "meva-all-person_talks_on_phone-site-bus": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-35-00-17-40-00-bus-G331",
+     142.6,
+     206.6
+    ],
+    [
+     "meva-2018-03-07-11-05-06-11-10-06-bus-G340",
+     197.33,
+     215.17
+    ],
+    [
+     "meva-2018-03-11-14-20-01-14-25-01-bus-G506",
+     264.33,
+     293.03
+    ],
+    [
+     "meva-2018-03-07-10-55-00-11-00-00-bus-G508",
+     200.93,
+     236.7
+    ],
+    [
+     "meva-2018-03-11-14-20-01-14-25-01-bus-G506",
+     47.43,
+     76.13
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      11,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      12,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "49fb8c2598",
+    "clips": {
+     "49fb8c2598-a": "yes",
+     "49fb8c2598-b": "yes",
+     "49fb8c2598-c": "yes",
+     "49fb8c2598-d": "yes",
+     "49fb8c2598-e": "no"
+    },
+    "seen": "a: a man in a red beanie on the right bench raises a phone to his right ear at 2.5 s and holds it while standing and walking toward the right door until 6 s. b: a person in a black hooded coat walks left along the road holding their right hand up to the side of their head from 5 to 15 s. c: a woman in a grey hoodie walks from the left corner across the entrance to the right from 2 to 26 s holding a phone to her left ear. d: a man in a black jacket, beanie, and red-and-black backpack raises a phone to his right ear at 2-3 s and paces the corridor holding it there through 35 s. e: empty bus station entrance throughout (0-28.7 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "4ed0a07719",
+   "versions": {
+    "meva-more-last-suitcase": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     256,
+     266
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-last-suitcase",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "4ed0a07719",
+    "clips": {
+     "4ed0a07719-a": "yes"
+    },
+    "seen": "a: two people walk to the open boot of a parked red sedan; one lifts a dark rolling suitcase into the boot between 2.5 s and 6.5 s and closes the boot lid at 7.5-8.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "509bb0d45e",
+   "versions": {
+    "meva-all-person_loads_vehicle-site-school": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-11-15-01-11-20-01-school-G424",
+     139.33,
+     148.13
+    ],
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G336",
+     162.55,
+     170.55
+    ],
+    [
+     "meva-2018-03-15-15-35-00-15-40-00-school-G339",
+     107.4,
+     118.4
+    ],
+    [
+     "meva-2018-03-12-10-25-01-10-30-01-school-G328",
+     243.72,
+     251.72
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      9,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      7,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "509bb0d45e",
+    "clips": {
+     "509bb0d45e-a": "no",
+     "509bb0d45e-b": "unclear",
+     "509bb0d45e-c": "yes",
+     "509bb0d45e-d": "no"
+    },
+    "seen": "a: a woman standing between the red pickup and silver sedan opens the silver sedan's passenger door at 4.5-5.5 s and leans into the doorway at 8.0-8.5 s with no object visible, while a man walks empty-handed between silver sedans and opens a driver door at 6.5 s. b: at the far left edge, a person opens the trunk of a silver car at 1.0-1.5 s, leans into the open trunk from 3.5 to 5.5 s, closes it at 6.0-6.5 s, and walks away; too small and far at the edge of frame to see whether any object is loaded into the trunk. c: two people open the rear hatch of a white SUV and lift a large black suitcase into the back from 4.5 to 7.5 s. d: people walk up to and open doors of a silver SUV and red pickup truck at bottom left without loading any objects (0-8 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "50cdcc9628",
+   "versions": {
+    "meva-all-person_purchases-hour-2018-03-07-22": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-20-00-17-25-00-bus-G331",
+     83.7,
+     113.57
+    ],
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-school-G421",
+     255.7,
+     288.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      4,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "50cdcc9628",
+    "clips": {
+     "50cdcc9628-a": "unclear",
+     "50cdcc9628-b": "yes"
+    },
+    "seen": "a: in the waiting room, a man stands facing away at the distant service window next to the ATM from 0 to 11 s before walking to his suitcase, then a woman in a long black coat stands facing away at the window from 12 to 29 s; their backs and distance hide whether any payment or purchase occurs. b: at the snack counter on the left, a man in a camouflage cap offers payment at 4-5 s, takes a snack from the green basket at 8-9 s, and the cashier processes his payment on the tablet/reader and returns his card/change at 28-30 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "52cecb3a24",
+   "versions": {
+    "hdepic-more-salmon-out": 1
+   },
+   "cuts": [
+    [
+     "hdepic-p08-06",
+     887.5,
+     897
+    ],
+    [
+     "hdepic-p08-06",
+     612.29,
+     620.29
+    ],
+    [
+     "hdepic-p08-06",
+     435.48,
+     444.98
+    ],
+    [
+     "hdepic-p08-06",
+     530.5,
+     538.5
+    ],
+    [
+     "hdepic-p08-06",
+     763.5,
+     771.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-more-salmon-out",
+      2,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "hdepic-more-salmon-out",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "hdepic-more-salmon-out",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "52cecb3a24",
+    "clips": {
+     "52cecb3a24-a": "yes",
+     "52cecb3a24-b": "no",
+     "52cecb3a24-c": "no",
+     "52cecb3a24-d": "yes",
+     "52cecb3a24-e": "yes"
+    },
+    "seen": "a: egocentric view, opens oven at 1.0 s, reaches in with red oven mitt at 4.0-4.5 s, pulls out the foil-lined black tray with salmon skewers, and sets it on the hob at 6.5-7.0 s. b: empties a raw meat tray at the sink and puts packaging in the bin; never opens oven. c: throws packaging in the bin and puts a box of kitchen foil from the hob into a lower cupboard; never opens oven. d: opens oven at 2.0 s, reaches in with red oven mitt at 3.0 s, pulls out the foil-lined tray with salmon skewers, and puts it on the hob at 5.0-5.5 s. e: opens oven at 2.5 s, reaches in with red oven mitt at 3.0-3.5 s, pulls out the foil-lined tray with salmon skewers, and puts it on the hob at 5.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5638e83146",
+   "versions": {
+    "comind-own-63a789f1-01": 1
+   },
+   "cuts": [
+    [
+     "comind-63a789f1-front",
+     1080.0,
+     1088.0
+    ],
+    [
+     "comind-63a789f1-back",
+     1049.5,
+     1060.0
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-63a789f1-01",
+      5,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-63a789f1-01",
+      4,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "5638e83146",
+    "clips": {
+     "5638e83146-a": "yes",
+     "5638e83146-b": "yes"
+    },
+    "seen": "a: the person in the black T-shirt crumples parchment paper, opens the cabinet door under the sink on the right at 3.5-4.5 s, drops the paper into the under-sink bin, and closes the door at 7-7.5 s. b: from a lower camera angle, the person in the black T-shirt opens the under-sink cabinet door at 2-3 s, scrapes food from a plate into the bin inside, and closes the door at 8.5-9.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "56a68ee9ba",
+   "versions": {
+    "meva-nest-vehicle_drops_off_person-site-hospital": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-35-01-17-40-01-hospital-G436",
+     83.1,
+     117.23
+    ],
+    [
+     "meva-2018-03-13-16-00-02-16-05-02-hospital-G436",
+     210.62,
+     240.72
+    ],
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     50.86,
+     80.96
+    ],
+    [
+     "meva-2018-03-15-15-50-06-15-55-06-hospital-G341",
+     112.4,
+     142.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      3,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      8,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "56a68ee9ba",
+    "clips": {
+     "56a68ee9ba-a": "no",
+     "56a68ee9ba-b": "no",
+     "56a68ee9ba-c": "no",
+     "56a68ee9ba-d": "no"
+    },
+    "seen": "a: a silver sedan stays parked as someone gets out at 6-8 s, a dark minivan arrives and parks at 18 s with someone exiting at 21-25 s but stays parked, and a white SUV drives out from behind a tree at 5 s and leaves without showing anyone getting out. b: a group of people stands and walks on the left while one white car stays parked on the right; no drop-off. c: no vehicles appear in the entire 30 s, only pedestrians by the transit building. d: a dark minivan arrives and parks at 0-2 s and someone gets out at 17-21 s, but the minivan remains parked through 29 s and never leaves; a white SUV in the background drives past without stopping.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "582876cec4",
+   "versions": {
+    "meva-all-person_talks_on_phone-site-bus": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     192.87,
+     255.7
+    ],
+    [
+     "meva-2018-03-11-16-40-00-16-45-00-bus-G331",
+     59.97,
+     122.8
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-person_talks_on_phone-site-bus",
+      13,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "582876cec4",
+    "clips": {
+     "582876cec4-a": "yes",
+     "582876cec4-b": "no"
+    },
+    "seen": "a: a person with a blue backpack by the parked SUVs in the upper right holds their right hand up to the side of their head from 0 to 9 s, and raises their left hand to the side of their head at 52-55 s. b: five people are in the waiting room (0-62.8 s); the blonde woman looks at her phone at chest height, the woman in blue briefly touches her mouth/chin at 28-29 s, the bald man briefly touches his glasses at 30 s, and no one holds a phone or hand to the side of their head as if on a call.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5ac47b22af",
+   "versions": {
+    "chicago-s111": 3
+   },
+   "cuts": [
+    [
+     "chicago-134",
+     42.6,
+     51.0
+    ],
+    [
+     "chicago-193",
+     50.38,
+     58.38
+    ],
+    [
+     "chicago-116",
+     2.98,
+     10.98
+    ],
+    [
+     "chicago-134",
+     17.0,
+     25.0
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "chicago-s111",
+      2,
+      false
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "chicago-s111",
+      6,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "5ac47b22af",
+    "clips": {
+     "5ac47b22af-a": "yes",
+     "5ac47b22af-b": "yes",
+     "5ac47b22af-c": "yes",
+     "5ac47b22af-d": "yes"
+    },
+    "seen": "a: at 2-4 s the camera officer runs up to a colleague with a yellow taser on his hip by an SUV and asks 'You good? You good? Sit down.' b: at 1.5-4 s while climbing a fence, an officer asks his colleague 'Make sure you're good. You good? Okay?' after the colleague says 'He shot at me.' c: at 2-4 s a voice over the radio asks '1799, is there someone shot, or are you shot?' and the officer replies 'Negative, no one's shot.' d: at 2-5 s a radio dispatcher asks 'Can you verify if any officers are injured on scene?'",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "5af556f08a",
+   "versions": {},
+   "cuts": [
+    [
+     "comind-3ef7356e-back",
+     912.27,
+     922.27
+    ],
+    [
+     "comind-3ef7356e-back",
+     1463.14,
+     1473.14
+    ],
+    [
+     "comind-3ef7356e-front",
+     1319.47,
+     1329.47
+    ],
+    [
+     "comind-3ef7356e-back",
+     209.05,
+     219.05
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "5af556f08a",
+    "clips": {
+     "5af556f08a-a": "no",
+     "5af556f08a-b": "no",
+     "5af556f08a-c": "no",
+     "5af556f08a-d": "no"
+    },
+    "seen": "a: back camera, person in black T-shirt stays at the stove on the right cooking the entire clip while grey sweatshirt chops potatoes; nobody uses the sink on the left. b: back camera, black T-shirt stays at the stove on the right while grey sweatshirt reaches into a lower drawer; nobody uses the sink. c: front camera, black T-shirt cooks at the stove on the left with chopsticks while grey sweatshirt handles cabbage; nobody uses the sink. d: back camera, both stand at the middle cutting boards peeling potatoes and cutting raw chicken; nobody uses the sink on the left.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "69bae99a12",
+   "versions": {
+    "meva-more-red-stairs": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+     245,
+     254
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-red-stairs",
+      2,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "69bae99a12",
+    "clips": {
+     "69bae99a12-a": "yes"
+    },
+    "seen": "a: a man in a brown jacket, blue jeans, and dark cap walks down the big red staircase on the right from 1.0 s until he exits view at the bottom right at 6.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6a39410d69",
+   "versions": {
+    "comind-own-3ef7356e-18": 1
+   },
+   "cuts": [
+    [
+     "comind-3ef7356e-back",
+     1493.58,
+     1501.58
+    ],
+    [
+     "comind-3ef7356e-back",
+     1071.92,
+     1079.92
+    ],
+    [
+     "comind-3ef7356e-front",
+     1229.0,
+     1237.0
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "comind-own-3ef7356e-18",
+      5,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "6a39410d69",
+    "clips": {
+     "6a39410d69-a": "no",
+     "6a39410d69-b": "no",
+     "6a39410d69-c": "yes"
+    },
+    "seen": "a: the person in the black T-shirt stays at the stove on the right cooking in a pan for all 8 s and never uses the sink. b: the person in the black T-shirt empties something into the trash drawer (0-2 s) and stands at his cutting board; never uses the sink. c: the person in the black T-shirt walks to the sink on the right at 1-2.5 s, runs the tap audibly from 3.0 s to 4.5 s to wash his hands, and walks back at 5.5-7.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6d9d79d030",
+   "versions": {
+    "comind-own-a20c8ae1-04": 1
+   },
+   "cuts": [
+    [
+     "comind-a20c8ae1-front",
+     1379.0,
+     1394.5
+    ],
+    [
+     "comind-a20c8ae1-front",
+     715.5,
+     763.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      4,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      1,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "6d9d79d030",
+    "clips": {
+     "6d9d79d030-a": "yes",
+     "6d9d79d030-b": "yes"
+    },
+    "seen": "a: at 5.5 s the woman in the blue hoodie pulls open the upper door of the tall built-in fridge on the far right (white interior door shelves visible), takes out a bag of salad at 8.0 s, and closes it at 12.0 s. b: the woman in the blue hoodie opens and closes the upper door of the tall built-in fridge on the far right three times, at 4-6 s (takes out mayo), 23-25 s (takes out a package), and 39-45 s (puts it back).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "6ede76ae43",
+   "versions": {
+    "comind-own-3ef7356e-09": 1
+   },
+   "cuts": [
+    [
+     "comind-3ef7356e-front",
+     866.5,
+     874.5
+    ],
+    [
+     "comind-3ef7356e-front",
+     807.0,
+     815.0
+    ],
+    [
+     "comind-3ef7356e-front",
+     802.5,
+     810.5
+    ],
+    [
+     "comind-3ef7356e-front",
+     3.16,
+     13.16
+    ],
+    [
+     "comind-3ef7356e-front",
+     620,
+     630
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-3ef7356e-09",
+      3,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-3ef7356e-09",
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-3ef7356e-09",
+      1,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-3ef7356e-09",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "6ede76ae43",
+    "clips": {
+     "6ede76ae43-a": "yes",
+     "6ede76ae43-b": "unclear",
+     "6ede76ae43-c": "unclear",
+     "6ede76ae43-d": "no",
+     "6ede76ae43-e": "yes"
+    },
+    "seen": "a: front camera, grey sweatshirt walks to the sink at 1.5 s, visibly pulls open the white cabinet door directly under the sink at 3.5-4.0 s, and closes it at 4.5 s (thud heard) before running the tap at 5.0 s. b: front camera, black T-shirt stands at the sink on the far right and leans down around 2.5-4.0 s before running water at 5.0 s, but the under-sink cabinet is blocked by the grey sweatshirt person, cutting board, and frame edge. c: front camera, black T-shirt brings a white bowl to the sink (0-3 s) and leans down at 3.5-4.5 s and 7.5 s, but the under-sink cabinet is blocked by the other person and cutting board. d: front camera, both stay at the cutting boards handling chicken and potatoes and never go near the sink. e: front camera, grey sweatshirt walks to the sink with a cutting board, visibly pulls open the white cabinet door under the sink at 2.5-3.0 s, scrapes peels in, and closes it at 7.0-7.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "7405137b93",
+   "versions": {
+    "meva-all-person_opens_facility_door-site-admin-2018-03-11": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+     183.3,
+     191.97
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+     192.29,
+     200.29
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G329",
+     34.5,
+     42.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      7,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      6,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "7405137b93",
+    "clips": {
+     "7405137b93-a": "yes",
+     "7405137b93-b": "no",
+     "7405137b93-c": "yes"
+    },
+    "seen": "a: a person in a black fur-hooded coat pushes open the exterior glass building door at 2.5-4.5 s and holds it for a person in a red hoodie. b: empty corridor and red staircase throughout the 8 s clip; no door moves. c: a man in a dark jacket and light cap opens the exterior door at the back right of the corridor from outside at 3.5-4.5 s and walks inside.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "7598529306",
+   "versions": {
+    "comind-own-63a789f1-01": 1
+   },
+   "cuts": [
+    [
+     "comind-63a789f1-front",
+     1292.5,
+     1300.5
+    ],
+    [
+     "comind-63a789f1-back",
+     58.0,
+     73.0
+    ],
+    [
+     "comind-63a789f1-back",
+     941.75,
+     949.75
+    ],
+    [
+     "comind-63a789f1-front",
+     697.75,
+     705.75
+    ],
+    [
+     "comind-63a789f1-front",
+     1180.75,
+     1188.75
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-63a789f1-01",
+      7,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-63a789f1-01",
+      1,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-63a789f1-01",
+      3,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-63a789f1-01",
+      6,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "7598529306",
+    "clips": {
+     "7598529306-a": "yes",
+     "7598529306-b": "yes",
+     "7598529306-c": "yes",
+     "7598529306-d": "no",
+     "7598529306-e": "yes"
+    },
+    "seen": "a: front counter view; man in black shirt opens the white under-sink cabinet door on the right at 3.5-4.0 s, throws a plastic bag in, and closes it at 5.5-6.0 s. b: low-angle rear view; man in black shirt opens the under-sink cabinet door on the left at 2-3 s and closes it at 12-13 s. c: low-angle rear view; man in black shirt opens the under-sink cabinet door at 2.5-3.5 s, drops a plastic bag in the bin, and closes it at 5.0-5.5 s. d: front counter view; man in black opens a plastic packet of herbs handed over by the man in beige, never opens the under-sink cabinet door. e: front counter view; man in black opens the under-sink cabinet door on the right at 3.5-4.0 s, drops something inside, and closes it at 5.0-5.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "792efa4220",
+   "versions": {},
+   "cuts": [
+    [
+     "comind-3ef7356e-front",
+     1.25,
+     11.25
+    ],
+    [
+     "comind-3ef7356e-front",
+     596.73,
+     606.73
+    ],
+    [
+     "comind-3ef7356e-front",
+     939.19,
+     949.19
+    ],
+    [
+     "comind-3ef7356e-back",
+     188.42,
+     198.42
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "792efa4220",
+    "clips": {
+     "792efa4220-a": "no",
+     "792efa4220-b": "no",
+     "792efa4220-c": "no",
+     "792efa4220-d": "no"
+    },
+    "seen": "a: front camera, person in black T-shirt stands at cutting board, talks, and puts raw chicken tray on board; never uses sink. b: front camera, black T-shirt stands at the stove on the left while grey sweatshirt peels potatoes; nobody uses sink. c: front camera, black T-shirt cooks at the stove on the left with chopsticks while grey sweatshirt puts potatoes in a bowl; nobody uses sink. d: back camera, both stand at middle cutting boards peeling potatoes and cutting chicken; nobody goes to the sink on the left.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "797527476f",
+   "versions": {
+    "comind-own-845323e6-21": 1
+   },
+   "cuts": [
+    [
+     "comind-845323e6-front",
+     322.5,
+     330.5
+    ],
+    [
+     "comind-845323e6-back",
+     1283.37,
+     1300.37
+    ],
+    [
+     "comind-845323e6-front",
+     1407,
+     1424
+    ],
+    [
+     "comind-845323e6-back",
+     157,
+     168.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-845323e6-21",
+      1,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-845323e6-21",
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-845323e6-21",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "797527476f",
+    "clips": {
+     "797527476f-a": "yes",
+     "797527476f-b": "no",
+     "797527476f-c": "yes",
+     "797527476f-d": "yes"
+    },
+    "seen": "a: front counter view; woman in grey sweatshirt pulls open the top drawer under the green chopping board at 2.5 s, takes out a utensil, and closes it at 5.5 s. b: rear view; both women stay at the stove on the left for all 17 s and never open the top drawer next to the fridge. c: front counter view; woman in white shirt pulls open the top drawer under the green chopping board at 2-3 s, picks out a wooden spatula, and closes it at 13-14 s. d: rear view; woman in grey sweatshirt walks to the chopping-board counter next to the fridge, opens the top drawer at 4-5 s, takes something out, and closes it at 8-9 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "81c1216a78",
+   "versions": {
+    "chicago-s111": 3
+   },
+   "cuts": [
+    [
+     "chicago-157",
+     23.77,
+     37.77
+    ],
+    [
+     "chicago-116",
+     45.0,
+     53.5
+    ],
+    [
+     "chicago-193",
+     3.0,
+     17.0
+    ],
+    [
+     "chicago-193",
+     32.0,
+     47.0
+    ],
+    [
+     "chicago-134",
+     2.0,
+     10.5
+    ],
+    [
+     "chicago-116",
+     29.53,
+     37.53
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "chicago-s111",
+      5,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s111",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s111",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "chicago-s111",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "81c1216a78",
+    "clips": {
+     "81c1216a78-a": "no",
+     "81c1216a78-b": "no",
+     "81c1216a78-c": "yes",
+     "81c1216a78-d": "yes",
+     "81c1216a78-e": "yes",
+     "81c1216a78-f": "yes"
+    },
+    "seen": "a: wet street with police cars; radio asks if offender fired shots and asks 1063 David to call CPIC, officer says he will take care of it, nobody asks if anyone is hurt or all right. b: inside moving police car at night; male says he hit him/me with the car and female says yeah I know, nobody asks if a colleague is hurt or all right. c: officers climbing chain-link fence; camera officer shouts 'Hey, you guys good?' at 3 s and 'You good?' at 11 s. d: officer walks across grass toward colleagues and asks 'You okay?' at 3 s, 'Hey, are you okay?' at 5 s, and 'just making sure you're okay' at 8 s. e: dusk alley by blue SUV; officer asks colleague 'You're alright, you're alright, right?' at 2 s and 'You good, right?' at 5 s. f: inside police car at night; male officer asks 'You okay?' at 3 s and female officer asks 'Are you?' at 5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8930f5711b",
+   "versions": {
+    "comind-own-39097cb5-11": 1
+   },
+   "cuts": [
+    [
+     "comind-39097cb5-front",
+     1024.0,
+     1039.0
+    ],
+    [
+     "comind-39097cb5-front",
+     309.5,
+     319.5
+    ],
+    [
+     "comind-39097cb5-front",
+     883.5,
+     891.5
+    ],
+    [
+     "comind-39097cb5-front",
+     2073.25,
+     2081.25
+    ],
+    [
+     "comind-39097cb5-back",
+     1007.48,
+     1015.48
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-39097cb5-11",
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-39097cb5-11",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-39097cb5-11",
+      1,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-39097cb5-11",
+      3,
+      true
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "8930f5711b",
+    "clips": {
+     "8930f5711b-a": "unclear",
+     "8930f5711b-b": "unclear",
+     "8930f5711b-c": "unclear",
+     "8930f5711b-d": "unclear",
+     "8930f5711b-e": "no"
+    },
+    "seen": "a-d are from an upward-angled counter camera where the tall built-in fridge beside the window is off-camera to the right. a: man in black pours sauce while man in olive sweater stands and reaches off-camera right (2.0-10.5 s) with loud hood fan; fridge door not visible. b: man in black chops onion while man in olive sweater turns and reaches off-camera right (2.5-5.5 s) and returns with a blue-capped container at 6.5 s; fridge door not visible. c: man in black stirs pot while man in olive sweater turns and reaches off-camera right (1.5-5.5 s) with loud hood fan; fridge door not visible. d: man in black stirs pot while man in olive sweater takes a glass bottle off-camera right (2.5-4.5 s) and returns with a mug at 5.5 s with loud hood fan; fridge door not visible. e: back camera showing the full kitchen row and both tall black built-in units; both men stand at the stove/counter the entire 8 s and neither tall built-in door is opened.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8b3e35619c",
+   "versions": {
+    "l2d-reverse-1-410": 2
+   },
+   "cuts": [
+    [
+     "l2d-1-410",
+     43.27,
+     51.77
+    ],
+    [
+     "l2d-1-410",
+     96.5,
+     105.0
+    ],
+    [
+     "l2d-1-410",
+     54.4,
+     62.9
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "l2d-reverse-1-410",
+      0,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "8b3e35619c",
+    "clips": {
+     "8b3e35619c-a": "no",
+     "8b3e35619c-b": "no",
+     "8b3e35619c-c": "no"
+    },
+    "seen": "a: dashcam of blue car parked on a tree-lined street; filming car stays completely stationary 0-8.5 s while a truck drives away ahead and a red car and cyclist pass on the left. b: filming car stays completely stationary in the same parked position 0-8.5 s while a cyclist passes on the left and a bird hops on the right path. c: filming car stays completely stationary in the same parked position 0-8.5 s while cars pass on the left.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8caae22fe1",
+   "versions": {
+    "meva-nest-vehicle_drops_off_person-site-hospital": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-13-16-00-02-16-05-02-hospital-G436",
+     148.56,
+     177.63
+    ],
+    [
+     "meva-2018-03-07-17-35-01-17-40-01-hospital-G436",
+     172.41,
+     198.95
+    ],
+    [
+     "meva-2018-03-13-16-00-02-16-05-02-hospital-G436",
+     258.43,
+     284.97
+    ],
+    [
+     "meva-2018-03-15-15-30-06-15-35-06-hospital-G341",
+     114.33,
+     143.4
+    ],
+    [
+     "meva-2018-03-07-17-25-01-17-30-01-hospital-G436",
+     94.03,
+     158.03
+    ],
+    [
+     "meva-2018-03-15-15-45-07-15-50-07-hospital-G436",
+     0,
+     62
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      6,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      2,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      7,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "8caae22fe1",
+    "clips": {
+     "8caae22fe1-a": "no",
+     "8caae22fe1-b": "no",
+     "8caae22fe1-c": "no",
+     "8caae22fe1-d": "no",
+     "8caae22fe1-e": "no",
+     "8caae22fe1-f": "no"
+    },
+    "seen": "a: a white car stays parked while pedestrians stand on the island and walk along the road (0-29.1 s). b: a white pickup with cones stays parked, a red car drives through without stopping, and an already-parked silver minivan starts pulling out at 23-26 s with nobody getting out. c: two white cars stay parked throughout while pedestrians walk nearby (0-26.5 s). d: two silver vehicles stay parked outside the transit building throughout (0-29.1 s). e: a white pickup and silver car remain parked while a white SUV, red car, and dark sedan drive through without stopping to drop anyone off (0-64 s). f: a white bus on the left is already stopped at 0 s, lets people off, and remains stopped with its door open through 62 s without arriving or leaving; a red car arrives at the far entrance at 44 s and people get out at 47-55 s, but it remains parked through 62 s without leaving.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "8eefdaeaa8",
+   "versions": {},
+   "cuts": [
+    [
+     "comind-3ef7356e-back",
+     786.94,
+     796.94
+    ],
+    [
+     "comind-3ef7356e-front",
+     51.53,
+     61.53
+    ],
+    [
+     "comind-3ef7356e-back",
+     60.18,
+     70.18
+    ],
+    [
+     "comind-3ef7356e-back",
+     234.41,
+     244.41
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "8eefdaeaa8",
+    "clips": {
+     "8eefdaeaa8-a": "no",
+     "8eefdaeaa8-b": "no",
+     "8eefdaeaa8-c": "no",
+     "8eefdaeaa8-d": "no"
+    },
+    "seen": "a: both cooks stay at their cutting boards; the person in the black T-shirt chops food and never uses the sink. b: the person in the black T-shirt brings a white bowl to the counter at 0-2 s and cuts chicken from 3.5-9.5 s without using the sink. c: the person in the black T-shirt stays at his cutting board cutting chicken the whole clip. d: the person in the white sweatshirt runs the tap at the sink at 0-4.5 s while the person in the black T-shirt stays at his cutting board cutting chicken the whole time.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "9567daeb88",
+   "versions": {
+    "comind-own-a20c8ae1-04": 1
+   },
+   "cuts": [
+    [
+     "comind-a20c8ae1-front",
+     1428.0,
+     1436.0
+    ],
+    [
+     "comind-a20c8ae1-front",
+     766.25,
+     774.25
+    ],
+    [
+     "comind-a20c8ae1-front",
+     887.5,
+     904.0
+    ],
+    [
+     "comind-a20c8ae1-front",
+     990.57,
+     998.57
+    ],
+    [
+     "comind-a20c8ae1-front",
+     368.5,
+     376.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      5,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      3,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "comind-own-a20c8ae1-04",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "9567daeb88",
+    "clips": {
+     "9567daeb88-a": "yes",
+     "9567daeb88-b": "yes",
+     "9567daeb88-c": "yes",
+     "9567daeb88-d": "no",
+     "9567daeb88-e": "yes"
+    },
+    "seen": "a: at 2.5-5 s the woman in the blue hoodie opens the upper door of the tall built-in fridge on the far right (white door shelves visible top right), puts a green item inside, and closes it. b: at 2.5-5 s she opens the same upper fridge door (shelves visible top right), reaches in, and closes it. c: she opens and closes the upper fridge door twice, at 1.5-4 s and 12.5-15 s (white door bins clearly visible top right). d: both people stay at the foreground counter placing onions and bacon on the baking tray (0-8 s); the fridge is not opened. e: at 2-6 s she opens the upper fridge door (shelves visible top right), puts something away, and closes it.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "9d785ed472",
+   "versions": {
+    "meva-all-person_opens_facility_door-site-admin-2018-03-11": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+     207.45,
+     215.45
+    ],
+    [
+     "meva-2018-03-11-11-30-00-11-35-00-admin-G329",
+     3.78,
+     11.78
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     31.7,
+     39.7
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+     104.19,
+     112.19
+    ],
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+     239.42,
+     247.42
+    ],
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+     250.1,
+     258.1
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      4,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      11,
+      true
+     ]
+    ],
+    null,
+    null,
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      5,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "9d785ed472",
+    "clips": {
+     "9d785ed472-a": "yes",
+     "9d785ed472-b": "yes",
+     "9d785ed472-c": "yes",
+     "9d785ed472-d": "no",
+     "9d785ed472-e": "no",
+     "9d785ed472-f": "yes"
+    },
+    "seen": "a: hallway/stairwell camera; woman walks past and up stairs 0-4 s, then at 5-6 s someone in black opens the exterior glass door on the far right from outside and enters followed by someone in red. b: same hallway; two people walk to the exterior door on the right and at 3.5-4.5 s the person in black pushes it open and both exit. c: stairwell facing orange-brown exterior door; at 2.5-4.5 s someone pulls the door open from outside and three people walk in. d: empty hallway/stairwell 0-8 s, nobody appears and no door opens. e: empty stairwell facing the closed orange-brown door 0-8 s, door never opens. f: hallway/stairwell camera; at 3.5-5 s a woman in a dark coat pulls open the exterior door on the right from outside and walks into the hallway.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "9e367e7fbb",
+   "versions": {
+    "meva-all-person_closes_vehicle_door-clip-2018-03-13-16-15-02-16-20-02-hospital-G436": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-13-16-15-02-16-20-02-hospital-G436",
+     284.5,
+     292.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_closes_vehicle_door-clip-2018-03-13-16-15-02-16-20-02-hospital-G436",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "9e367e7fbb",
+    "clips": {
+     "9e367e7fbb-a": "yes"
+    },
+    "seen": "a: a person in dark clothes walks up to the parked white car on the right, opens its driver's-side door at 1.5-2.0 s, gets inside, and shuts the side door completely at 5.0-5.5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a1072fbe51",
+   "versions": {
+    "meva-all-person_opens_facility_door-site-admin-2018-03-11": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     179.8,
+     187.8
+    ],
+    [
+     "meva-2018-03-11-11-30-00-11-35-00-admin-G329",
+     18.98,
+     26.98
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+     223.8,
+     231.8
+    ],
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+     144.6,
+     152.6
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      9,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      2,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "a1072fbe51",
+    "clips": {
+     "a1072fbe51-a": "no",
+     "a1072fbe51-b": "yes",
+     "a1072fbe51-c": "yes",
+     "a1072fbe51-d": "yes"
+    },
+    "seen": "a: empty stairwell landing, the orange exterior door stays shut throughout (0-8 s). b: a person in dark clothes walks down the corridor and pushes open the exterior glass door at 3.5-5.5 s to exit. c: a man in a black jacket and cap comes up the stairs and pushes open the orange exterior door at 3.5-5.0 s to exit. d: a woman in a black coat pulls open the exterior glass door at 4.0-5.0 s and enters the hallway.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a4fcec6b49",
+   "versions": {
+    "hdepic-more-salad-notes": 1
+   },
+   "cuts": [
+    [
+     "hdepic-p07-03",
+     395,
+     404
+    ],
+    [
+     "hdepic-p07-03",
+     1024.14,
+     1033.14
+    ],
+    [
+     "hdepic-p07-03",
+     141,
+     152
+    ],
+    [
+     "hdepic-p07-03",
+     582.56,
+     591.56
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-more-salad-notes",
+      3,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "hdepic-more-salad-notes",
+      1,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "a4fcec6b49",
+    "clips": {
+     "a4fcec6b49-a": "yes",
+     "a4fcec6b49-b": "no",
+     "a4fcec6b49-c": "yes",
+     "a4fcec6b49-d": "no"
+    },
+    "seen": "a: egocentric view, person picks up the pen and writes on the sheet of paper by the window from 2.5 s to 6.5 s, then puts the pen down. b: egocentric view, person only scoops salad from a large bowl into a smaller bowl throughout (0-9 s). c: egocentric view, person picks up the pen and writes on the sheet of paper by the window from 4.0 s to 8.0 s, then turns away. d: egocentric view, person only crumbles food into a salad bowl throughout (0-9 s) without touching the pen or paper.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a556d847e3",
+   "versions": {
+    "meva-nest-vehicle_drops_off_person-site-hospital": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-10-55-04-11-00-04-hospital-G341",
+     207.0,
+     252.4
+    ],
+    [
+     "meva-2018-03-07-17-25-01-17-30-01-hospital-G436",
+     36.6,
+     70.0
+    ],
+    [
+     "meva-2018-03-15-15-50-06-15-55-06-hospital-G341",
+     185.9,
+     227.1
+    ],
+    [
+     "meva-2018-03-15-15-00-06-15-05-06-hospital-G341",
+     202.0,
+     229.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      9,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-nest-vehicle_drops_off_person-site-hospital",
+      5,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "a556d847e3",
+    "clips": {
+     "a556d847e3-a": "yes",
+     "a556d847e3-b": "no",
+     "a556d847e3-c": "yes",
+     "a556d847e3-d": "no"
+    },
+    "seen": "a: a grey sedan arrives under the canopy at 0-3 s, drops off a passenger with a rolling suitcase who walks inside (8-24 s), a front-seat helper gets back in (26-30 s), and the sedan drives off at 41-45 s. b: a white sedan drives up the road and turns right to park (0-25 s), while a white pickup and white SUV remain parked; no vehicle drops someone off and leaves. c: a black SUV arrives at 0-3 s, the driver opens the rear hatch at 14 s, a passenger takes a rolling suitcase and walks away (21-40 s), the driver gets back in (25-28 s), and the SUV starts driving away at 37-40 s. d: a silver SUV pulls up at 0-3 s, the driver exits the front left door at 12-16 s, shuts it at 17-18 s, and walks into the building (20-26 s); the SUV stays parked and never leaves.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "a81b511eb3",
+   "versions": {},
+   "cuts": [
+    [
+     "chicago-157",
+     12.7,
+     22.7
+    ],
+    [
+     "chicago-134",
+     29.17,
+     39.17
+    ],
+    [
+     "chicago-157",
+     39.57,
+     49.57
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "a81b511eb3",
+    "clips": {
+     "a81b511eb3-a": "no",
+     "a81b511eb3-b": "no",
+     "a81b511eb3-c": "no"
+    },
+    "seen": "a: wet street bodycam; radio asks whether the officer who fired shots was fired at as well and camera officer replies unaware, he pointed directly at me; nobody asks if anyone is hurt or all right. b: dusk alley bodycam; camera officer requests EMS over radio because his partner has chest pain and dispatcher asks for their location; nobody asks if a colleague is hurt or all right. c: street bodycam; sergeant asks how many times officer fired and to see his magazine, officer says he reloaded, radio calls 44-33 on zone 10; nobody asks if anyone is hurt or all right.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "abb102cc25",
+   "versions": {
+    "comind-own-806c599c-20": 1
+   },
+   "cuts": [
+    [
+     "comind-806c599c-front",
+     972.26,
+     982.26
+    ],
+    [
+     "comind-806c599c-front",
+     792.0,
+     800.0
+    ],
+    [
+     "comind-806c599c-back",
+     827.0,
+     837.0
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-806c599c-20",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-806c599c-20",
+      1,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "abb102cc25",
+    "clips": {
+     "abb102cc25-a": "no",
+     "abb102cc25-b": "yes",
+     "abb102cc25-c": "yes"
+    },
+    "seen": "a: both cooks stay at the front counter for all 10 s; no drawer in the light-grey kitchen island behind them is opened. b: the man in the dark pullover and white pants walks to the light-grey kitchen island behind the cooks, pulls open a bottom drawer at 3.5-5.0 s to get a frying pan, and closes it at 5.5 s. c: the man in the dark pullover and white pants turns to the light-grey kitchen island behind the cooks, pulls open a top drawer at 2.5-3.0 s to take an egg, and pushes it closed at 8.0-9.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "b7fcf24daa",
+   "versions": {
+    "meva-all-person_purchases-hour-2018-03-07-22": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-00-17-35-00-school-G421",
+     210.15,
+     234.15
+    ],
+    [
+     "meva-2018-03-07-17-35-00-17-40-00-school-G421",
+     26.9,
+     50.9
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-person_purchases-hour-2018-03-07-22",
+      5,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "b7fcf24daa",
+    "clips": {
+     "b7fcf24daa-a": "no",
+     "b7fcf24daa-b": "yes"
+    },
+    "seen": "a: an older woman leaves the coffee counter at 9 s and arranges cups on a round table at the bottom right; no one buys anything (0-24 s). b: a man in a grey coat and scarf at the coffee counter pays the cashier around 4-13 s, receives change, picks up his coffee and snack, and walks away at 22 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "cc98fc3920",
+   "versions": {
+    "comind-own-833eac29-08": 1
+   },
+   "cuts": [
+    [
+     "comind-833eac29-back",
+     150.65,
+     167.65
+    ],
+    [
+     "comind-833eac29-front",
+     340,
+     357
+    ],
+    [
+     "comind-833eac29-front",
+     490.47,
+     507.47
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-833eac29-08",
+      0,
+      true
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "cc98fc3920",
+    "clips": {
+     "cc98fc3920-a": "no",
+     "cc98fc3920-b": "yes",
+     "cc98fc3920-c": "no"
+    },
+    "seen": "a: rear kitchen view; two women in pink and black stand prepping food at the counter for 0-17 s and neither pours oil from a dark green bottle. b: front counter view; woman in black holds the dark green glass olive oil bottle and drizzles oil onto zucchini halves on a baking tray from 3 to 15 s. c: front counter view; dark green olive oil bottle stays untouched on the right while the women trade a knife, chop zucchini, and wash hands 0-17 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "cf6843d346",
+   "versions": {},
+   "cuts": [
+    [
+     "comind-3ef7356e-back",
+     1437.04,
+     1447.04
+    ],
+    [
+     "comind-3ef7356e-front",
+     901.19,
+     911.19
+    ],
+    [
+     "comind-3ef7356e-front",
+     959.91,
+     969.91
+    ],
+    [
+     "comind-3ef7356e-front",
+     493.96,
+     503.96
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "cf6843d346",
+    "clips": {
+     "cf6843d346-a": "no",
+     "cf6843d346-b": "no",
+     "cf6843d346-c": "no",
+     "cf6843d346-d": "no"
+    },
+    "seen": "a: the person in the black T-shirt cooks at the stove on the right and tastes food at 8-9.5 s; only the person in the beige sweatshirt is near the sink. b: the person in the black T-shirt cooks at the stove on the left while the other chops potatoes (0-10 s). c: the person in the black T-shirt picks up chopsticks at 2 s and cooks at the stove on the left while the other prepares lettuce (0-10 s). d: both peel potatoes at the cutting boards for the full 10 s; neither uses the sink.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "cfc91757b6",
+   "versions": {
+    "meva-all-vehicle_reverses-day-2018-03-05": 4
+   },
+   "cuts": [
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G506",
+     104.32,
+     118.72
+    ],
+    [
+     "meva-2018-03-05-14-10-00-14-15-00-school-G424",
+     68.2,
+     82.6
+    ],
+    [
+     "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+     134.3,
+     159.8
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-all-vehicle_reverses-day-2018-03-05",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-vehicle_reverses-day-2018-03-05",
+      0,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "cfc91757b6",
+    "clips": {
+     "cfc91757b6-a": "no",
+     "cfc91757b6-b": "yes",
+     "cfc91757b6-c": "yes"
+    },
+    "seen": "a: a white SUV parked at top right with doors open and people beside it stays completely stationary for all 14.4 s. b: a maroon Jeep SUV parked behind the black pickup truck reverses backwards out of its space from 3.5 s to 12.0 s. c: a white Hyundai SUV at bottom left reverses backwards across the foreground to the right from 3 s to 23 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "d0416ebc10",
+   "versions": {
+    "meva-more-last-bicycle": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-15-15-45-01-15-50-01-bus-G506",
+     184.6,
+     198
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-last-bicycle",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "d0416ebc10",
+    "clips": {
+     "d0416ebc10-a": "yes"
+    },
+    "seen": "a: in the upper right background, a person rides a bicycle from left to right from 2 s to 12 s, emerging past the building corner next to the burgundy minivan at 2-3 s and riding past the front of the minivan and behind the parked silver and black SUVs at 4-12 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "dde63dc04c",
+   "versions": {
+    "comind-own-5f8dc440-06": 1
+   },
+   "cuts": [
+    [
+     "comind-5f8dc440-back",
+     1573.16,
+     1581.16
+    ],
+    [
+     "comind-5f8dc440-front",
+     1601.75,
+     1609.75
+    ],
+    [
+     "comind-5f8dc440-front",
+     1637.75,
+     1645.75
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-5f8dc440-06",
+      0,
+      true
+     ]
+    ],
+    [
+     [
+      "comind-own-5f8dc440-06",
+      1,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "dde63dc04c",
+    "clips": {
+     "dde63dc04c-a": "yes",
+     "dde63dc04c-b": "yes",
+     "dde63dc04c-c": "no"
+    },
+    "seen": "a: a fluffy tabby cat walks across the kitchen floor right in front of the low camera from 2.0 s to 7.5 s (one cat visible). b: the woman in the teal shirt lifts and sets down a fluffy tabby cat behind the kitchen counter from 2.0 s to 3.5 s (one cat visible). c: two women are at the kitchen counter; the woman in teal bends down behind the counter at 4.0-5.0 s and stands up at 6.0 s, with no cat visible in any frame.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "e7088399c5",
+   "versions": {
+    "hdepic-addall-12a8506603": 2
+   },
+   "cuts": [
+    [
+     "hdepic-p03-13",
+     1937.63,
+     1948.13
+    ],
+    [
+     "hdepic-p03-13",
+     1984.0,
+     1994.5
+    ],
+    [
+     "hdepic-p03-13",
+     860.08,
+     870.58
+    ],
+    [
+     "hdepic-p03-13",
+     2105.4,
+     2113.4
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "hdepic-addall-12a8506603",
+      0,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "hdepic-addall-12a8506603",
+      1,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "e7088399c5",
+    "clips": {
+     "e7088399c5-a": "no",
+     "e7088399c5-b": "yes",
+     "e7088399c5-c": "no",
+     "e7088399c5-d": "yes"
+    },
+    "seen": "a: takes a plastic tub with two dough balls from the fridge, sets it on the counter, and dries hands on a towel (0-10 s); no semolina poured. b: pours semolina flour from the Natco Semolina bag onto the wooden worktop from 2.5 to 8 s while both dough balls are still in the tub before any sauce. c: stirs chopped aubergine in a frying pan on the hob with a wooden spoon (0-10 s). d: with the first dough shaped and no sauce on it yet, picks up the Natco Semolina bag at 2 s and pours semolina flour onto the wooden pizza board at 3.5-5 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "e940052950",
+   "versions": {
+    "meva-all-person_loads_vehicle-site-school": 3
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-17-20-00-17-25-00-school-G328",
+     295.06,
+     300.0
+    ],
+    [
+     "meva-2018-03-11-11-15-04-11-20-04-school-G300",
+     164.53,
+     172.53
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      5,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-all-person_loads_vehicle-site-school",
+      2,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "e940052950",
+    "clips": {
+     "e940052950-a": "no",
+     "e940052950-b": "unclear"
+    },
+    "seen": "a: a person walks empty-handed past the open driver door to the back of a maroon pickup truck (0-4.5 s) while others stand talking in front of the truck and nearby SUV; no object is loaded into any vehicle. b: a person in khaki pants walks up to a white SUV keeping their dark shoulder bag on their hip and walks around the far side at 6 s; a white-haired person in black already at the rear opens the hatch at 3.5 s, leans into the trunk at 4.25-5.5 s with their back blocking their hands, and closes it at 6 s, so it is unclear whether they loaded an object.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ea2264a367",
+   "versions": {
+    "meva-more-red-vehicles": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-08-16-15-08-hospital-G301",
+     284,
+     292
+    ],
+    [
+     "meva-2018-03-11-16-35-08-16-40-08-hospital-G301",
+     223.25,
+     231.25
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-red-vehicles",
+      0,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-vehicles",
+      4,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "ea2264a367",
+    "clips": {
+     "ea2264a367-a": "yes",
+     "ea2264a367-b": "yes"
+    },
+    "seen": "a: overhead view of yard in front of two closed garage doors; after a black SUV passes 0-2.5 s, a dark red SUV drives left to right through the yard from 2.5 to 6.0 s. b: same camera; a dark red sedan drives left to right through the yard in front of the two garage doors from 2.5 to 6.0 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ed0def0254",
+   "versions": {
+    "meva-more-red-vehicles": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     150.94,
+     158.94
+    ],
+    [
+     "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+     269.75,
+     277.75
+    ],
+    [
+     "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+     191.37,
+     199.37
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "meva-more-red-vehicles",
+      6,
+      false
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "ed0def0254",
+    "clips": {
+     "ed0def0254-a": "no",
+     "ed0def0254-b": "yes",
+     "ed0def0254-c": "no"
+    },
+    "seen": "a: empty yard in front of the two garage doors with only a parked white sedan (0-8 s). b: a dark red SUV drives from right to left across the yard in front of the two garage doors from 2.5 to 5.5 s. c: empty yard with only the parked white sedan throughout (0-8 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f59736ec39",
+   "versions": {
+    "meva-more-red-stairs": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G329",
+     108,
+     118
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G329",
+     278,
+     287
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+     62,
+     71
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G329",
+     24,
+     34.5
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-red-stairs",
+      4,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-stairs",
+      3,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-stairs",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-stairs",
+      0,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "f59736ec39",
+    "clips": {
+     "f59736ec39-a": "yes",
+     "f59736ec39-b": "yes",
+     "f59736ec39-c": "yes",
+     "f59736ec39-d": "yes"
+    },
+    "seen": "a: person in camouflage uniform walks up the big red staircase on the right from 2.5 s until out of view at 7.0 s (silent). b: person in camouflage uniform walks down the big red staircase on the right from 2.5 s until out of view at 6.5 s (silent). c: person in camouflage uniform walks down the big red staircase on the right from 2.5 s until out of view at 6.5 s (silent). d: person in brown hooded jacket and jeans walks up the big red staircase on the right from 2.5 s until out of view at 9.0 s (silent).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f61c0565bb",
+   "versions": {
+    "meva-all-person_opens_facility_door-site-admin-2018-03-11": 2
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G329",
+     200.0,
+     208.0
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326",
+     204.0,
+     212.0
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     44.82,
+     52.82
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+     17.7,
+     25.7
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+     134.9,
+     142.9
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      3,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      10,
+      true
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      8,
+      true
+     ]
+    ],
+    [
+     [
+      "meva-all-person_opens_facility_door-site-admin-2018-03-11",
+      12,
+      true
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "f61c0565bb",
+    "clips": {
+     "f61c0565bb-a": "yes",
+     "f61c0565bb-b": "yes",
+     "f61c0565bb-c": "no",
+     "f61c0565bb-d": "yes",
+     "f61c0565bb-e": "yes"
+    },
+    "seen": "a: a woman in a maroon top opens the exterior glass door at 3.0-5.5 s and enters the hallway. b: a man in a beige top and flat cap pulls open the orange exterior door at 3.5-5.0 s and enters. c: empty stairwell landing, the orange door stays shut throughout (0-8 s). d: a man in a red top and beanie pushes open the orange exterior door at 3.5-5.5 s and exits with two others. e: a woman in a shawl and a man in a denim jacket pull open the orange exterior door at 3.0-5.0 s and enter.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "f72bda166a",
+   "versions": {
+    "meva-more-red-vehicles": 1
+   },
+   "cuts": [
+    [
+     "meva-2018-03-11-16-40-08-16-45-08-hospital-G301",
+     3.5,
+     11.5
+    ],
+    [
+     "meva-2018-03-11-16-15-08-16-20-08-hospital-G301",
+     286,
+     294
+    ],
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     111,
+     120
+    ],
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     141.91,
+     149.91
+    ],
+    [
+     "meva-2018-03-11-16-25-08-16-30-08-hospital-G301",
+     223,
+     231
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "meva-more-red-vehicles",
+      5,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-vehicles",
+      1,
+      false
+     ]
+    ],
+    [
+     [
+      "meva-more-red-vehicles",
+      2,
+      false
+     ]
+    ],
+    null,
+    [
+     [
+      "meva-more-red-vehicles",
+      3,
+      false
+     ]
+    ]
+   ],
+   "reply": {
+    "packet": "f72bda166a",
+    "clips": {
+     "f72bda166a-a": "yes",
+     "f72bda166a-b": "yes",
+     "f72bda166a-c": "yes",
+     "f72bda166a-d": "no",
+     "f72bda166a-e": "yes"
+    },
+    "seen": "a: dark red sedan drives left to right across the yard in front of the two garage doors from 2.5 s to 5.5 s (silent). b: dark red sedan drives right to left across the yard from 1.5 s to 6.5 s (silent). c: red sedan drives right to left across the yard from 1.5 s to 8.0 s (silent). d: empty yard with only a parked white car on the right; no vehicle drives through (silent). e: dark red sedan drives right to left across the yard from 1.5 s to 6.5 s (silent).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "fc4122d389",
+   "versions": {},
+   "cuts": [
+    [
+     "hdepic-p08-06",
+     651.9,
+     661.9
+    ],
+    [
+     "hdepic-p08-06",
+     912.31,
+     922.31
+    ],
+    [
+     "hdepic-p08-06",
+     289.0,
+     299.0
+    ],
+    [
+     "hdepic-p08-06",
+     664.06,
+     674.06
+    ]
+   ],
+   "claims": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "fc4122d389",
+    "clips": {
+     "fc4122d389-a": "no",
+     "fc4122d389-b": "no",
+     "fc4122d389-c": "no",
+     "fc4122d389-d": "no"
+    },
+    "seen": "a: egocentric kitchen view; person pulls out an air fryer basket with broccoli and forks broccoli onto a plate 0-10 s, never opens the oven. b: foil-lined tray with salmon skewers is already sitting on the hob; person uses tongs to move skewers onto a plate 0-10 s, tray never comes out of the oven. c: person uses a smartphone to scan the barcode on a pouch of grains/seeds 0-10 s. d: person wipes the counter beside the sink with a paper towel and returns to the phone 0-10 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "fcaf05532a",
+   "versions": {
+    "comind-own-222861ac-14": 1
+   },
+   "cuts": [
+    [
+     "comind-222861ac-back",
+     967.85,
+     1031.85
+    ],
+    [
+     "comind-222861ac-front",
+     1310.0,
+     1374.0
+    ],
+    [
+     "comind-222861ac-front",
+     1026.34,
+     1090.34
+    ]
+   ],
+   "claims": [
+    null,
+    [
+     [
+      "comind-own-222861ac-14",
+      4,
+      true
+     ]
+    ],
+    null
+   ],
+   "reply": {
+    "packet": "fcaf05532a",
+    "clips": {
+     "fcaf05532a-a": "no",
+     "fcaf05532a-b": "yes",
+     "fcaf05532a-c": "no"
+    },
+    "seen": "a: back camera (0-64 s), woman in green tank top chops green vegetables with a knife throughout while woman in grey hoodie cooks at the stove with a brown wooden utensil; nobody picks up or uses red chopsticks. b: front camera (0-64 s), woman in green tank top picks up bright red chopsticks from the cutting board at 2-4 s and uses them until 64 s to transfer food from the pot into her bowl. c: front camera (0-64 s), woman in green tank top chops and gathers greens with a knife (0-57 s) and picks up a bowl (62 s) while woman in grey cardigan tends the pot on the left; nobody picks up or uses red chopsticks.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  },
+  {
+   "packet": "ff1555d31f",
+   "versions": {
+    "hdepic-addall-c7567b9be6": 4
+   },
+   "cuts": [
+    [
+     "hdepic-p06-04",
+     1371.15,
+     1379.15
+    ],
+    [
+     "hdepic-p06-04",
+     732.02,
+     740.02
+    ],
+    [
+     "hdepic-p06-04",
+     2914.66,
+     2922.66
+    ]
+   ],
+   "claims": [
+    [
+     [
+      "hdepic-addall-c7567b9be6",
+      0,
+      false
+     ]
+    ],
+    null,
+    null
+   ],
+   "reply": {
+    "packet": "ff1555d31f",
+    "clips": {
+     "ff1555d31f-a": "yes",
+     "ff1555d31f-b": "no",
+     "ff1555d31f-c": "no"
+    },
+    "seen": "a: opens a glass jar of red chilli powder and spoons it into the small white spice-mix bowl on the counter at 3.5-4.5 s. b: transfers chopped tomatoes from a cutting board into a blender cup (0-7.5 s). c: scrapes cooked curry from a frying pan into a green serving dish with a wooden spoon (0-7.5 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "see reply"
+  }
+ ],
+ "date": "2026-12-30"
+}

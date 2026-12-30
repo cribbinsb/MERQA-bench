@@ -1,0 +1,880 @@
+{
+ "verifier": "gemini-neon-high-4a210e3d",
+ "model_said_it_was": "Gemini (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  },
+  "see": true,
+  "hear": true
+ },
+ "results": {
+  "heard": {
+   "traps": 26,
+   "traps_right": 25,
+   "counted": true
+  },
+  "seen": {
+   "traps": 26,
+   "traps_right": 25,
+   "counted": true
+  }
+ },
+ "traps_reused": "The traps are from an earlier check, and were chosen because both of its runs got them right. They're judged together, whatever their kind. They show up a run that guesses or doesn't look. They don't measure skill.",
+ "seed": "check9",
+ "code": "b29cbcc955a2",
+ "checks": [
+  {
+   "packet": "09614e4bb7",
+   "question": "wildtrack-plaza-next-after",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "wildtrack-cam3",
+     0.0,
+     120.17
+    ]
+   ],
+   "reply": {
+    "packet": "09614e4bb7",
+    "answer": "not_shown",
+    "seen": "a (0-120.2 s, silent): elevated view of a sunlit plaza with many pedestrians walking across from left to right. At 0-3 s a bearded man carries a brown leather bag and a bald man in a dark jacket stands in the right foreground; at 25-32 s a woman walks past with a dark burgundy bag and light scarf. No woman with a green scarf and a brown leather bag appears anywhere in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "1750eff79b",
+   "question": "starss23-same-laugh-room11-mix004-clap",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room11-mix004",
+     0.0,
+     100.685
+    ],
+    [
+     "starss-room11-mix004",
+     100.685,
+     201.37
+    ]
+   ],
+   "reply": {
+    "packet": "1750eff79b",
+    "answer": "yes",
+    "seen": "a (0-100.7 s): all-round camera in room 11 with two people; the person in the green T-shirt and light blue jeans seated in the foreground laughs at 16-17 s while looking at a phone and claps loudly twice with both hands at 38-40 s, then gets up to vacuum (64-81 s) and run the sink tap (88-100 s), while the person in the maroon shirt sits quietly at a desk. b (0.6-101.3 s): the same person in the green T-shirt vacuums again (16-37 s), sits back down, listens to music, and chuckles softly at 92 s, while the person in the maroon shirt stays seated quietly.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "221eacbdfd",
+   "question": "multisensor_home-any-home2-09-237-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-09-237-part1-cam1",
+     0.0,
+     68.3
+    ],
+    [
+     "home2-09-237-part1-cam2",
+     0.0,
+     68.3
+    ],
+    [
+     "home2-09-237-part1-cam3",
+     0.0,
+     68.3
+    ],
+    [
+     "home2-09-237-part1-cam4",
+     0.0,
+     68.3
+    ],
+    [
+     "home2-09-237-part1-cam5",
+     0.0,
+     68.3
+    ]
+   ],
+   "reply": {
+    "packet": "221eacbdfd",
+    "answer": "yes",
+    "seen": "b: from 0 s to 64 s a person in a grey hoodie sits at the dining table holding an open yellow-covered book, looking down at it and turning a page around 52-57 s (audible page rustle), then closes it and sets it on the table at 64-66 s (thud at 65 s) before starting to get up at 67 s. c, d, and e show the same person sitting at the table from other angles; a shows an empty corner by a closed door with the same audio.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "260112c0f7",
+   "question": "multisensor_home-any-home2-03-62-part1",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "home2-03-62-part1-cam1",
+     0.0,
+     75.38
+    ],
+    [
+     "home2-03-62-part1-cam2",
+     0.0,
+     75.38
+    ],
+    [
+     "home2-03-62-part1-cam3",
+     0.0,
+     75.38
+    ],
+    [
+     "home2-03-62-part1-cam4",
+     0.0,
+     75.38
+    ],
+    [
+     "home2-03-62-part1-cam5",
+     0.0,
+     75.38
+    ]
+   ],
+   "reply": {
+    "packet": "260112c0f7",
+    "answer": "yes",
+    "seen": "a and b show a person in a grey hoodie enter the room at 9 s and turn on the lights at 16 s. b, d, and e show them pick up the remote at the TV stand at 28 s, sit on the brown sofa at 33 s, turn on the large television at 39 s, open YouTube, and sit watching ads and a video with sound through 75 s. c shows the empty kitchenette with TV audio from 39 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "2cd2d53a69",
+   "question": "chirla-any-004-cam7-120-b",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-004-cam7",
+     120.0,
+     180.0
+    ]
+   ],
+   "reply": {
+    "packet": "2cd2d53a69",
+    "answer": "yes",
+    "seen": "a (0-60.0 s, matching 2:00-3:00 on office camera 7, silent): the person in a pale lilac graphic T-shirt and wide black trousers is directly in view on the right at 0 s, walks out from behind the stacked cardboard boxes across the room in full view at 10-15 s, and exits through the doorway at 15-16 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "31e1ef1c91",
+   "question": "okutama-any-run-1.2.6",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "okutama-1-2-6",
+     0.0,
+     33.83
+    ]
+   ],
+   "reply": {
+    "packet": "31e1ef1c91",
+    "answer": "yes",
+    "seen": "a (0-33.8 s, silent): drone view over a baseball field. From 2.5 to 7.0 s a person in a dark navy top and white trousers runs rapidly across the dirt infield from near home plate and off the left edge of the frame; another person in a white top also jogs across the infield onto the outfield grass (6-17 s) and someone in a dark top jogs across the outfield (26-33 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3d02863873",
+   "question": "meva-more-pink-bench",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "3d02863873",
+    "answer": "no",
+    "seen": "a (0-150s, silent): people walk around, stand at the ticket window, and sit on the foreground dark bench (42s) and left-center dark bench (35s, 96s); the long pink bench below the ticket window stays empty throughout. b (0-150s, silent): people sit only on the foreground and left-center dark benches (86s) or walk past the pink bench to the ticket window and exit; the long pink bench stays empty. c (0-150s, silent): people sit on the dark benches and on the single black chair in the far-left corner (72s), while one person visits the ticket window behind the pink bench (47-67s); the long pink bench stays empty. d (0-150s, silent): people sit on the middle-right dark bench (58s) and foreground dark bench (147s), while two people visit the ticket window behind the pink bench; the long pink bench stays empty. e (0-150s, silent): people sit on the far-right dark bench (13s) and middle-right dark bench (105s), with others remaining on dark benches and the far-left chair; the long pink bench stays empty. f (0-150s, silent): everyone seated stays on the dark benches and far-left chair while one person paces near the far-right hallway; the long pink bench stays completely empty.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "3ea576cd24",
+   "question": "meva-more-paper-cup",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G421",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-15-00-10-20-00-school-G421",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G421",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-09-10-25-00-10-30-00-school-G421",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "3ea576cd24",
+    "answer": "no",
+    "seen": "All six clips (a-f, 0 to 150 s each, silent) show the lobby with three dark round tables in the bottom right. On the dark round table nearest the camera, a white paper cup stands next to a pink container and a brown bottle from 0 s to 150 s in every clip. People walk through the lobby past the tables (e.g., a: 6-13 s and 27-36 s; b: 3-46 s, 48-61 s, 95-148 s; c: 2-7 s, 18-51 s, 98-105 s, 129-149 s; d: 0-41 s, 86-101 s, 119-132 s; e: 15-22 s, 112-124 s; f: 24-32 s), but nobody ever touches or takes away the paper cup.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "425c91065a",
+   "question": "chirla-any-026-cam1-180-c",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-026-cam1",
+     180.0,
+     240.0
+    ]
+   ],
+   "reply": {
+    "packet": "425c91065a",
+    "answer": "yes",
+    "seen": "From 15 s to 22 s (3:15 to 3:22 in the recording), a man wearing a pale grey hooded top and matching pale grey trousers walks into the doorway in view of office camera 1, pauses facing the room at 17-18 s, turns around, and walks back out into the corridor.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4aa0d68cfa",
+   "question": "chad-asked-s102-t2",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "chad-s6-2",
+     0.0,
+     15.0
+    ],
+    [
+     "chad-s6-3",
+     0.0,
+     14.98
+    ]
+   ],
+   "reply": {
+    "packet": "4aa0d68cfa",
+    "answer": "yes",
+    "seen": "a: from 5.0 to 11.0 s on camera 2, a cyclist rides from right to left directly past the outdoor patio with the pink umbrellas. b: from 5.0 to 12.5 s on camera 3, the same cyclist rides in from the upper right and directly past the patio with the pink umbrellas.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "4da7fb326f",
+   "question": "meva-more-cash-machine",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-05-13-20-01-13-25-01-bus-G331",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-50-00-15-55-00-bus-G331",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-55-00-16-00-00-bus-G331",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "4da7fb326f",
+    "answer": "no",
+    "seen": "All six clips are silent and show the bus station waiting room with the silver ATM beside the ticket window and grey bin. a: men use the ticket window (3-33 s, 43-84 s) and a man in a grey cap paces past the ATM at 105 s and 136-138 s without touching it. b: the grey-cap man uses the ticket window (21-31 s) and another man walks past the ATM at 67-69 s. c: a blonde woman walks past the ATM to use the ticket window (46-66 s) and walks back past it. d: a man uses the ticket window (14-22 s), and the blonde woman pauses at the ticket window (140-143 s) then walks past the ATM (143-145 s). e: at 94-96 s a man in a dark blue hoodie with a backpack puts rubbish into the grey bin beside the ATM and walks away without touching the ATM. f: nobody approaches the ATM or ticket window.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "557298d4d5",
+   "question": "kabr-any-feed-130123-0033-16",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "kabr-130123-0033-16",
+     0.0,
+     1.37
+    ]
+   ],
+   "reply": {
+    "packet": "557298d4d5",
+    "answer": "yes",
+    "seen": "Throughout the 1.4 s drone clip (0.0 to 1.3 s), the zebra in the middle of the picture stands with its head lowered to the ground, muzzle right in a small tuft of grass and low scrubby twigs/leaves, grazing as it shifts its feet slightly.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "71c46837b6",
+   "question": "meva-more-motorbike",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-14-50-04-14-55-04-bus-G340",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-00-04-15-05-04-bus-G340",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-00-04-15-05-04-bus-G340",
+     150.0,
+     300.0
+    ],
+    [
+     "meva-2018-03-15-15-35-04-15-40-04-bus-G340",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-35-04-15-40-04-bus-G340",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "71c46837b6",
+    "answer": "no",
+    "seen": "All six clips are silent and show a road and parking lot with only cars, SUVs, pickup trucks, minivans, buses, pedestrians, and two pedal bicycles. a: white pickup (11-15 s), black SUV (56-65 s), maroon SUV (86-90 s), maroon sedan (113-117 s), and a walking man (135-146 s). b: bus (28-41 s), dark SUVs (46-51 s, 66-72 s), light blue sedan (88-92 s), maroon pickup (103-106 s), two people loading a parked maroon car (83-117 s), and a person on a regular pedal bicycle riding left to right (97-111 s). c: cars and SUVs only (66-83 s, 87-93 s, 98-102 s, 129-133 s, 139-145 s). d: dark minivan (29-36 s), a person on a regular pedal bicycle riding from the left across the road and grass into the lot toward upper right (41-72 s), red sedan (97-102 s), bus (105-119 s), and maroon sedan parking (111-130 s). e: maroon sedan leaving lot (0-9 s), two walking men (7-11 s, 51-57 s), minivans and SUVs (35-41 s, 52-57 s, 129-135 s). f: background vehicles (6-13 s, 18-24 s, 44-49 s), walking man at bottom left (84-88 s), and silver SUV (88-92 s, 129-134 s). No motorbike or motor scooter appears in any clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7621afcec8",
+   "question": "chad-asked-l25-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s3-1",
+     0.0,
+     40.01
+    ]
+   ],
+   "reply": {
+    "packet": "7621afcec8",
+    "answer": "not_shown",
+    "seen": "a (0-40.0 s, silent): high-angle view of a car park with a dark blue SUV in the right foreground, a grey SUV and red car at top left, and a curved pavement with bushes, potted plants, and a lamp post on the left. A person walks across the lot (0-8 s) and rushes to help a man in a white T-shirt who collapses onto the tarmac on the right (7-33 s). There is no white sign on the pavement anywhere in view.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "794cc3c30e",
+   "question": "chicago-asked-l15-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "794cc3c30e",
+    "answer": "not_shown",
+    "seen": "Throughout the 60 s bodycam clip of police searching an alley near 14th and Lawndale, the radio refers to unit 1063 David (not 63 Boy) and describes the suspect only as a male in a purple Lakers jacket heading eastbound toward the school (at 0-4 s and 38-49 s). No height is ever mentioned on the radio.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "7accd28b4b",
+   "question": "starss23-any-music-room26-mix016",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room26-mix016",
+     0.0,
+     61.7
+    ]
+   ],
+   "reply": {
+    "packet": "7accd28b4b",
+    "answer": "yes",
+    "seen": "Throughout the whole clip (0 to 61.7 s), recorded instrumental music plays continuously in the room with room acoustics while two men stand by the glass door talking in Japanese and a phone rings at 49 s. Nobody is playing an instrument and the TV is off, so the music is playing from a loudspeaker in the room.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "7e0a1b0586",
+   "question": "meva-asked-mcc-s02-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "meva-2018-03-07-17-30-05-17-35-05-hospital-G341",
+     0.0,
+     175.0
+    ]
+   ],
+   "reply": {
+    "packet": "7e0a1b0586",
+    "answer": "not_shown",
+    "seen": "a (0-175.0 s, silent): distant high-angle CCTV view of Brush Creek Public Transit showing a white bus, a small station building, and parked cars. Tiny distant pedestrians walk between the bus, building, and car park throughout the clip, none visibly wearing big furry boots and all too far away to see hairstyles.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "859725d6d2",
+   "question": "chicago-asked-u21-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-211",
+     0.0,
+     60.1
+    ]
+   ],
+   "reply": {
+    "packet": "859725d6d2",
+    "answer": "not_shown",
+    "seen": "a (0-60.1 s): police bodycam beside Chicago Fire ambulance 24 outside Happy Liquor-Food and Checks Cashed. At 0-15 s officers and a paramedic discuss blood draws, retrovirals, and an officer having been bitten in the arm last year; at 18-44 s an officer opens a patrol SUV door and asks a detainee about medical conditions while the radio at 34-43 s dispatches an ambulance to 625 East 84th Street for a 6-year-old female in a grey Honda not breathing. Nothing on the radio mentions a man in a purple jacket.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "95b646edfb",
+   "question": "chicago-asked-s32-t1",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "95b646edfb",
+    "answer": "not_shown",
+    "seen": "The 60 s clip shows a police officer searching an alley on foot near 14th and Lawndale for a suspect in a purple Lakers jacket, calling out an open door at 23 s and 45 s and telling someone to go back inside at 58 s. None of the four topics in the options (drunkenness, a hospital blood test, medical conditions of a man in a car, or riding with an ambulance) is ever discussed.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "9ab712502f",
+   "question": "meva-more-newspapers-bin",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "meva-2018-03-15-15-05-00-15-10-00-bus-G508",
+     0.0,
+     150.0
+    ],
+    [
+     "meva-2018-03-15-15-05-00-15-10-00-bus-G508",
+     150.0,
+     300.0
+    ]
+   ],
+   "reply": {
+    "packet": "9ab712502f",
+    "answer": "no",
+    "seen": "a: two women sit on the wooden bench reading newspapers until 34-42 s, when both get up and walk away leaving their newspapers lying on the bench (not in the green bin beside it); a man on the back bench also leaves at 42-46 s, and the passage stays empty through 150 s. b: from 4.9 to 154.9 s the passage remains completely empty with the newspapers still lying on the bench.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "a2e1544d84",
+   "question": "chicago-asked-s21-t3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-191",
+     0.0,
+     60.09
+    ]
+   ],
+   "reply": {
+    "packet": "a2e1544d84",
+    "answer": "not_shown",
+    "seen": "a (0-60.1 s): police bodycam beside a brick building and chain-link fence (2019-05-11). From 0 to 29 s there is no audio; from 30 to 60 s officers confirm a suspect is already in custody and discuss his gun while the radio at 33-36 s only gives the address 1423 South Lawndale and never states what the man is wearing. Although the detained man lying on the ground at 43-45 s and 51 s is visually wearing a purple Lakers jacket, the officers are not searching for him in this clip and the radio never describes his clothing.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "c24f0eb975",
+   "question": "holoassist-any-z099-07-copy",
+   "version": 3,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z099-07",
+     0.0,
+     107.145
+    ],
+    [
+     "holo-z099-07",
+     107.145,
+     214.29
+    ]
+   ],
+   "reply": {
+    "packet": "c24f0eb975",
+    "answer": "yes",
+    "seen": "a: after loading paper into the HP printer, the person wearing the camera is instructed at 92 s to photocopy a page, places a printed diagram sheet on the scanner glass at 98-102 s, closes the lid, and presses the black-and-white copy button at 106 s. b: from 5 to 23 s the printer feeds paper and prints out the photocopy into the output tray, and at 26-34 s the wearer removes both the copy and the original sheet (before later replacing the ink cartridges from 44 to 96 s).",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "c29d5e4005",
+   "question": "chad-asked-s053-t3",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s2-1",
+     0.0,
+     65.03
+    ]
+   ],
+   "reply": {
+    "packet": "c29d5e4005",
+    "answer": "not_shown",
+    "seen": "Throughout the 65 s parking-lot clip, no green pickup ever goes by. The only moving vehicle is a dark grey compact SUV driving left to right at 61-64 s, during which nobody walks out past the bushes (a man in a checked shirt and dark trousers walks down the sidewalk away from the lot). Earlier at 18-21 s a man in a black T-shirt and light beige shorts walks out past the bushes, but no vehicle is passing.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "cb959ee702",
+   "question": "multisensor_home-any-home1-05-125-part1",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "home1-05-125-part1-cam1",
+     0.0,
+     69.44
+    ],
+    [
+     "home1-05-125-part1-cam2",
+     0.0,
+     69.44
+    ],
+    [
+     "home1-05-125-part1-cam3",
+     0.0,
+     69.44
+    ],
+    [
+     "home1-05-125-part1-cam4",
+     0.0,
+     69.44
+    ],
+    [
+     "home1-05-125-part1-cam5",
+     0.0,
+     69.44
+    ]
+   ],
+   "reply": {
+    "packet": "cb959ee702",
+    "answer": "yes",
+    "seen": "c and e show a person in a white shirt walk to the closed living-room curtains and pull both sides open from 6 to 13 s, letting daylight in; they turn off the floor lamp at 19 s and sit in the white lounge chair using a phone until 69 s. a, b, and d show the same room and dining area as daylight enters.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "cf0b0c76b5",
+   "question": "holoassist-any-z060-08-nintendo-switch",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-z060-08",
+     0.0,
+     111.875
+    ],
+    [
+     "holo-z060-08",
+     111.875,
+     223.75
+    ]
+   ],
+   "reply": {
+    "packet": "cf0b0c76b5",
+    "answer": "yes",
+    "seen": "a (0-111.9 s): first-person view moving Nintendo Switch Joy-Cons from handheld mode to the grip, to wrist straps, and back to handheld mode; no kickstand is used. b (2.2-114.1 s): after an instructor says to make the Nintendo stand at 2-3 s, the wearer picks up the console at 4-6 s, flips out the kickstand on the back at 6-8 s, and stands the console upright on its kickstand on the desk at 9-11 s, before later changing the game card, SD card, and turning it on and off.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "d54a822895",
+   "question": "chad-asked-s063-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chad-s4-4",
+     0.0,
+     11.97
+    ]
+   ],
+   "reply": {
+    "packet": "d54a822895",
+    "answer": "not_shown",
+    "seen": "a (0-12.0 s, silent): static view of a shopfront pavement and car park with two cars parked side by side in the foreground, a dark blue saloon car and a dark blue SUV next to it, plus a black Jeep parked in the upper right and a pickup driving past in the background at 9-11 s. There is no dark red saloon car anywhere in the clip.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "ddb01a6e44",
+   "question": "notsofar-said-subway-mtg-32024",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "notsofar-mtg-32024",
+     0.0,
+     179.515
+    ],
+    [
+     "notsofar-mtg-32024",
+     179.515,
+     359.03
+    ]
+   ],
+   "reply": {
+    "packet": "ddb01a6e44",
+    "answer": "yes",
+    "seen": "a: meeting participants plan a one-day New York Christmas retreat for about 100 people without saying subway. b: a man says 'being on the subway' at 71 s and 'in front of the subway' at 77 s, and another speaker says 'subway' at 87 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e053f11a8e",
+   "question": "starss23-any-knock-room17-mix010",
+   "version": 1,
+   "trap": false,
+   "cuts": [
+    [
+     "starss-room17-mix010",
+     0.0,
+     132.57
+    ]
+   ],
+   "reply": {
+    "packet": "e053f11a8e",
+    "answer": "yes",
+    "seen": "At 35 s someone knocks three times on the door of the lecture room; a person in a beige top walks over, opens the door at 41 s, and lets in a man in dark clothes who later mentions knocking at 61 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e09d8c8bf9",
+   "question": "holoassist-any-r070-05-game-card",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "holo-r070-05",
+     0.0,
+     136.63
+    ]
+   ],
+   "reply": {
+    "packet": "e09d8c8bf9",
+    "answer": "yes",
+    "seen": "a (0-136.6 s): first-person view of a person taking a Nintendo Switch out of its box, detaching and reattaching Joy-Cons, and using the kickstand. At 78-93 s the speaker says 'change the game card', opens the top-right game card flap (83-85 s), removes the game card and sets it on the desk (86-88 s), then reinserts it into the slot and closes the flap (89-92 s), before later changing the microSD card and powering the console on and off.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  },
+  {
+   "packet": "e3de76857c",
+   "question": "chicago-asked-s11-t2",
+   "version": 1,
+   "trap": true,
+   "cuts": [
+    [
+     "chicago-167",
+     0.0,
+     60.08
+    ]
+   ],
+   "reply": {
+    "packet": "e3de76857c",
+    "answer": "not_shown",
+    "seen": "a (0-60.1 s): police bodycam in a rainy residential alley (2019-05-11). Officers search the alley with weapons drawn while the radio at 0-4 s and 38-49 s describes a male in a purple Lakers jacket last seen eastbound toward a school near 14th and Lawndale, and a police SUV pulls up at 47-56 s. There is no ambulance and no officer mentions anything happening to him last year.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "trap ok"
+  },
+  {
+   "packet": "f48c781932",
+   "question": "chirla-people-025-cam7-60",
+   "version": 2,
+   "trap": false,
+   "cuts": [
+    [
+     "chirla-025-cam7",
+     60.0,
+     120.0
+    ]
+   ],
+   "reply": {
+    "packet": "f48c781932",
+    "answer": 6,
+    "seen": "Six different people enter view on office camera 7 between 0 and 60 s: (1) a man in a white hoodie and dark jeans enters at 11 s and leaves at 41 s; (2) a bearded man with glasses and a dark vest enters at 16 s and leaves at 30 s; (3) a bearded man in a horizontal striped sweater enters at 18 s, goes behind the wrapped boxes, and leaves at 37 s; (4) a person in a navy/white/red top and light jeans enters at 20 s and leaves at 38 s; (5) a person in a black hoodie and orange mask enters at 30 s and leaves at 42 s; (6) a bearded man in a dark sweater and white sneakers enters at 54 s and walks to the bottom right through 59 s.",
+    "not_seen": [],
+    "question_problem": null
+   },
+   "result": "right"
+  }
+ ],
+ "date": "2026-12-30"
+}
