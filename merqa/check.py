@@ -2,17 +2,19 @@
 import re
 from collections import defaultdict
 
-from . import picture, sequence
-from .score import CANT_TELL, clean_reply, length, overlap, tiling_score, views
-from .taxonomy import CATEGORIES, FIND_TYPES, MAX_HOURS, NEEDS, STEPS, TYPES, place
+from . import picture, sequence, words
+from .score import CANT_TELL, DIDNT_HAPPEN, clean_reply, length, overlap, tiling_score, views
+from .taxonomy import CATEGORIES, FIND_TYPES, LEVELS, MAX_HOURS, NEEDS, STEPS, TYPES, UNITS, place
 
 LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
 CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
              "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
 QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
-                 "taxonomy", "time_limit", "nest", "sequence"}
-ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words"}
+                 "taxonomy", "time_limit", "nest", "sequence", "unit", "level"}
+ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",
+               "accept", "reject", "within", "ordered"}
+MARKING = {"find_one": {"within"}, "duration": {"within"}, "short_answer": {"accept", "reject"}, "list": {"accept", "reject", "ordered"}}  # what only these types have
 NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
@@ -66,6 +68,10 @@ def check_question(ds, q):
             e.append("options repeat")
     elif q.get("options"):
         e.append("only choice questions have options")
+    if (q.get("unit") in UNITS) != (q["type"] == "duration") or q.get("unit") and q["unit"] not in q["rule"]:
+        e.append("a duration, and nothing else, needs a unit, and its rule must name it")
+    if "level" in q and q["level"] not in LEVELS:
+        e.append(f"bad level {q['level']}")
     use = q.get("use") or []
     if not use or set(use) - {"video", "audio"}:
         e.append("use must list video, audio or both")
@@ -136,23 +142,25 @@ def check_answer(ds, q, a, tiling=True):
     if kind in FIND_TYPES:
         if value is not None:
             e.append("find questions have no value")
-        if kind == "find_one" and not events:
-            e.append("find_one needs an event")
+        e += check_marking(kind, a)
+        if kind == "find_one" and not events and a.get("provenance", {}).get("complete") not in COMPLETE:
+            e.append("find_one needs an event, or complete labels that show it never happens")
     elif value is None:
         e.append("missing value")
-    elif value != CANT_TELL:
+    elif value not in (CANT_TELL, DIDNT_HAPPEN):
+        e += check_marking(kind, a)
         if kind == "yes_no" and value not in ("yes", "no"):
             e.append("value must be yes, no or cant_tell")
         if kind == "choice" and value not in q["options"]:
             e.append("value must be the letter of an option, or cant_tell")
         if kind == "count" and (not isinstance(value, int) or isinstance(value, bool) or value < 0):
             e.append("value must be a whole number")
-        if kind == "count" and events and value != len(events):
+        if kind == "count" and events and value != len(events) and a.get("evidence") != "any":  # with "any", they only say where to look
             e.append(f"count is {value}, but {len(events)} events are listed")
         if kind == "read_text" and not any(c.isalnum() for c in str(value)):
             e.append("value must be text")
     complete = a.get("provenance", {}).get("complete")
-    if (kind in NEEDS_COMPLETE or value in ("no", CANT_TELL)) and complete not in COMPLETE:
+    if (kind in NEEDS_COMPLETE or value in ("no", CANT_TELL, DIDNT_HAPPEN)) and complete not in COMPLETE:
         e.append("needs complete labels")
     if kind in ("find_first", "find_last") and events and not e:
         e += check_order(ds, kind, events, ignore)
@@ -160,6 +168,27 @@ def check_answer(ds, q, a, tiling=True):
         t = tiling_score(scope, events, ignore)
         if t > MAX_TILING:
             e.append(f"tiling scores {t:.2f}, over {MAX_TILING}")
+    return e
+
+
+def check_marking(kind, a):
+    """What a type marked against a margin or a list of wordings needs. The answer we show must itself be marked right."""
+    e = [f"{k} is not for {kind} questions" for k in sorted(set().union(*MARKING.values()) - MARKING.get(kind, set())) if k in a]
+    value, text = a.get("value"), lambda x: isinstance(x, list) and x and all(isinstance(s, str) and s.strip() for s in x)
+    if kind == "find_one" and "within" in a and (not isinstance(a["within"], (int, float)) or not 0 < a["within"] <= 30):
+        e.append("the margin for a moment must be up to 30 seconds")
+    if kind == "duration":
+        if any(not isinstance(x, (int, float)) or isinstance(x, bool) or x <= 0 for x in (value, a.get("within"))) or a["within"] > value / 2:
+            e.append("a duration needs a number, and a margin of at most half of it")
+    elif kind in ("short_answer", "list"):
+        if not all(map(text, a.get("accept") or [None])) if kind == "list" else not text(a.get("accept")):
+            e.append("needs its accepted wordings")
+        elif "reject" in a and not text(a["reject"]):
+            e.append("rejected wordings must be a list of text")
+        elif kind == "short_answer" and not words.matches(value, a["accept"], a.get("reject", ())):
+            e.append("its own answer isn't one of the accepted wordings")
+        elif kind == "list" and (not text(value) or not isinstance(a.get("ordered"), bool) or not words.list_matches(value, a["accept"], a["ordered"], a.get("reject", ()))):
+            e.append("needs a list of items that its own accepted wordings match, and ordered as true or false")
     return e
 
 

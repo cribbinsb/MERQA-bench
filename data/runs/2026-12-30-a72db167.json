@@ -1,0 +1,881 @@
+{
+ "verifier": "gemini-neon-high-38acf4ef",
+ "model_said_it_was": "Gemini Neon (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Neon (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.2,
+    2.7,
+    6.2,
+    7.3,
+    8.6
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  }
+ },
+ "results": {
+  "agree": 76,
+  "differ": 8
+ },
+ "difficulty": {
+  "ego-sesame": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-blue-shirt-underpass": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-puppy": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-grapes": {
+   "hardness": 5,
+   "one_clip_is_enough": false
+  },
+  "meva-suitcase-driver": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-presents": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-red-coat-walk": {
+   "hardness": 5,
+   "one_clip_is_enough": false
+  },
+  "meva-silver-car-driver": {
+   "hardness": 3,
+   "one_clip_is_enough": false
+  },
+  "ego-grape-juice": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-trolley-bins": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-guitar": {
+   "hardness": 5,
+   "one_clip_is_enough": false
+  },
+  "meva-orange-jacket": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-striped-hat": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-fake-flower": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-ride-home": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "ego-vases": {
+   "hardness": 3,
+   "one_clip_is_enough": false
+  },
+  "meva-denim-couple": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-pink-coat-luggage": {
+   "hardness": 4,
+   "one_clip_is_enough": false
+  },
+  "meva-red-jumper-three": {
+   "hardness": 5,
+   "one_clip_is_enough": false
+  }
+ },
+ "checks": [
+  {
+   "packet": "c01-1",
+   "question": "hard-seq-ego-sesame-1",
+   "version": 1,
+   "result": "agree",
+   "reply": 3,
+   "sure": "high"
+  },
+  {
+   "packet": "c01-2",
+   "question": "hard-seq-ego-sesame-2",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "home2-shure-1700-6",
+    75.0,
+    92.0
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c01-3",
+   "question": "hard-seq-ego-sesame-3",
+   "version": 1,
+   "result": "agree",
+   "reply": 493,
+   "sure": "high"
+  },
+  {
+   "packet": "c01-4",
+   "question": "hard-seq-ego-sesame-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "Salt",
+   "sure": "high"
+  },
+  {
+   "packet": "c01-5",
+   "question": "hard-seq-ego-sesame-5",
+   "version": 1,
+   "result": "agree",
+   "reply": "Lucia",
+   "sure": "high"
+  },
+  {
+   "packet": "c02-1",
+   "question": "hard-seq-meva-blue-shirt-underpass-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G509-1610-2",
+    85.5,
+    97.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c02-2",
+   "question": "hard-seq-meva-blue-shirt-underpass-2",
+   "version": 0,
+   "result": "differ",
+   "reply": 4,
+   "sure": "high"
+  },
+  {
+   "packet": "c02-3",
+   "question": "hard-seq-meva-blue-shirt-underpass-3",
+   "version": 0,
+   "result": "agree",
+   "reply": 924,
+   "sure": "high"
+  },
+  {
+   "packet": "c02-4",
+   "question": "hard-seq-meva-blue-shirt-underpass-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  },
+  {
+   "packet": "c03-1",
+   "question": "hard-seq-ego-puppy-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "Shure",
+    "Katrina"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c03-2",
+   "question": "hard-seq-ego-puppy-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "didnt_happen",
+   "sure": "high"
+  },
+  {
+   "packet": "c03-3",
+   "question": "hard-seq-ego-puppy-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "Shure",
+   "sure": "high"
+  },
+  {
+   "packet": "c03-4",
+   "question": "hard-seq-ego-puppy-4",
+   "version": 0,
+   "result": "agree",
+   "reply": 74,
+   "sure": "high"
+  },
+  {
+   "packet": "c03-5",
+   "question": "hard-seq-ego-puppy-5",
+   "version": 0,
+   "result": "agree",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c04-1",
+   "question": "hard-seq-ego-grapes-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "Katrina",
+   "sure": "high"
+  },
+  {
+   "packet": "c04-2",
+   "question": "hard-seq-ego-grapes-2",
+   "version": 0,
+   "result": "agree",
+   "reply": "Top shelf of the red fridge in the downstairs kitchen/dining area",
+   "sure": "high"
+  },
+  {
+   "packet": "c04-3",
+   "question": "hard-seq-ego-grapes-3",
+   "version": 0,
+   "result": "agree",
+   "reply": [
+    "home1-alice-1902-7",
+    76.5,
+    114
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c04-4",
+   "question": "hard-seq-ego-grapes-4",
+   "version": 1,
+   "result": "agree",
+   "reply": 6729,
+   "sure": "high"
+  },
+  {
+   "packet": "c04-5",
+   "question": "hard-seq-ego-grapes-5",
+   "version": 0,
+   "result": "differ",
+   "reply": "no",
+   "sure": "medium"
+  },
+  {
+   "packet": "c05-1",
+   "question": "hard-seq-meva-suitcase-driver-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "Circular driveway outside the school entrance",
+   "sure": "high"
+  },
+  {
+   "packet": "c05-2",
+   "question": "hard-seq-meva-suitcase-driver-2",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar05-G336-1320-1",
+    11.5,
+    14.0
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c05-3",
+   "question": "hard-seq-meva-suitcase-driver-3",
+   "version": 0,
+   "result": "agree",
+   "reply": 211,
+   "sure": "medium"
+  },
+  {
+   "packet": "c05-4",
+   "question": "hard-seq-meva-suitcase-driver-4",
+   "version": 0,
+   "result": "differ",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-1",
+   "question": "hard-seq-ego-presents-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "home2-shure-2200-14",
+    0.5,
+    4.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c06-2",
+   "question": "hard-seq-ego-presents-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 50763,
+   "sure": "high"
+  },
+  {
+   "packet": "c06-3",
+   "question": "hard-seq-ego-presents-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "A small choker (with handmade stud earrings)",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-4",
+   "question": "hard-seq-ego-presents-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "Tasha",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-5",
+   "question": "hard-seq-ego-presents-5",
+   "version": 0,
+   "result": "differ",
+   "reply": "Katrina",
+   "sure": "high"
+  },
+  {
+   "packet": "c07-1",
+   "question": "hard-seq-meva-red-coat-walk-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar09-G328-1010-2",
+    61,
+    66
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c07-2",
+   "question": "hard-seq-meva-red-coat-walk-2",
+   "version": 0,
+   "result": "differ",
+   "reply": "The gymnasium in the school building",
+   "sure": "medium"
+  },
+  {
+   "packet": "c07-3",
+   "question": "hard-seq-meva-red-coat-walk-3",
+   "version": 0,
+   "result": "differ",
+   "reply": 320,
+   "sure": "medium"
+  },
+  {
+   "packet": "c08-1",
+   "question": "hard-seq-meva-silver-car-driver-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G420-1135-2",
+    53.5,
+    55.0
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c08-2",
+   "question": "hard-seq-meva-silver-car-driver-2",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G420-1150-3",
+    18.5,
+    20.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c08-3",
+   "question": "hard-seq-meva-silver-car-driver-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "The man in the brownish-grey coat and black baseball cap",
+   "sure": "high"
+  },
+  {
+   "packet": "c08-4",
+   "question": "hard-seq-meva-silver-car-driver-4",
+   "version": 1,
+   "result": "agree",
+   "reply": 1,
+   "sure": "high"
+  },
+  {
+   "packet": "c09-1",
+   "question": "hard-seq-ego-grape-juice-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "home1-katrina-1710-15",
+    116.0,
+    117.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c09-2",
+   "question": "hard-seq-ego-grape-juice-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 46,
+   "sure": "high"
+  },
+  {
+   "packet": "c09-3",
+   "question": "hard-seq-ego-grape-juice-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "Shure",
+   "sure": "high"
+  },
+  {
+   "packet": "c09-4",
+   "question": "hard-seq-ego-grape-juice-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "green onions (scallions) and peeled garlic",
+   "sure": "high"
+  },
+  {
+   "packet": "c09-5",
+   "question": "hard-seq-ego-grape-juice-5",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "Alice",
+    "Jake"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c10-1",
+   "question": "hard-seq-meva-trolley-bins-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar15-G421-1530-3",
+    25.5,
+    73
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c10-2",
+   "question": "hard-seq-meva-trolley-bins-2",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "food",
+    "bottles",
+    "cans"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c10-3",
+   "question": "hard-seq-meva-trolley-bins-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "Bus station pedestrian tunnel, against the right wall beside the murals opposite the white bench",
+   "sure": "high"
+  },
+  {
+   "packet": "c10-4",
+   "question": "hard-seq-meva-trolley-bins-4",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar15-G508-1550-3",
+    27,
+    51.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c11-1",
+   "question": "hard-seq-ego-guitar-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "On the bed in Shure's bedroom (ground floor)",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-2",
+   "question": "hard-seq-ego-guitar-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "Shure",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-3",
+   "question": "hard-seq-ego-guitar-3",
+   "version": 0,
+   "result": "agree",
+   "reply": [
+    "home2-shure-1700-12",
+    35,
+    37
+   ],
+   "sure": "medium"
+  },
+  {
+   "packet": "c11-4",
+   "question": "hard-seq-ego-guitar-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "Jake's bedroom (ground floor)",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-5",
+   "question": "hard-seq-ego-guitar-5",
+   "version": 1,
+   "result": "agree",
+   "reply": 3156,
+   "sure": "high"
+  },
+  {
+   "packet": "c12-1",
+   "question": "hard-seq-meva-orange-jacket-1",
+   "version": 0,
+   "result": "agree",
+   "reply": [
+    "mar12-G424-1030-2",
+    0,
+    10
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c12-2",
+   "question": "hard-seq-meva-orange-jacket-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 4,
+   "sure": "high"
+  },
+  {
+   "packet": "c12-3",
+   "question": "hard-seq-meva-orange-jacket-3",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar12-G299-1050-3",
+    3.5,
+    18
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c12-4",
+   "question": "hard-seq-meva-orange-jacket-4",
+   "version": 1,
+   "result": "agree",
+   "reply": 265,
+   "sure": "high"
+  },
+  {
+   "packet": "c13-1",
+   "question": "hard-seq-meva-striped-hat-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar07-G508-1720-2",
+    96.5,
+    99.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c13-2",
+   "question": "hard-seq-meva-striped-hat-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "Bus station waiting room, on the front black bench",
+   "sure": "high"
+  },
+  {
+   "packet": "c13-3",
+   "question": "hard-seq-meva-striped-hat-3",
+   "version": 1,
+   "result": "agree",
+   "reply": 585,
+   "sure": "high"
+  },
+  {
+   "packet": "c13-4",
+   "question": "hard-seq-meva-striped-hat-4",
+   "version": 0,
+   "result": "agree",
+   "reply": [
+    "mar07-G331-1700-3",
+    33.5,
+    36
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c14-1",
+   "question": "hard-seq-ego-fake-flower-1",
+   "version": 0,
+   "result": "agree",
+   "reply": "Facial tissue paper",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-2",
+   "question": "hard-seq-ego-fake-flower-2",
+   "version": 0,
+   "result": "agree",
+   "reply": "Pink eyeshadow",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-3",
+   "question": "hard-seq-ego-fake-flower-3",
+   "version": 0,
+   "result": "agree",
+   "reply": "Outside to the backyard courtyard, by the small tree",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-4",
+   "question": "hard-seq-ego-fake-flower-4",
+   "version": 0,
+   "result": "agree",
+   "reply": "Tasha",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-5",
+   "question": "hard-seq-ego-fake-flower-5",
+   "version": 0,
+   "result": "differ",
+   "reply": 491,
+   "sure": "high"
+  },
+  {
+   "packet": "c15-1",
+   "question": "hard-seq-ego-ride-home-1",
+   "version": 1,
+   "result": "agree",
+   "reply": 5,
+   "sure": "high"
+  },
+  {
+   "packet": "c15-2",
+   "question": "hard-seq-ego-ride-home-2",
+   "version": 0,
+   "result": "agree",
+   "reply": "Jiukeshu subway station, on the stairs and platform",
+   "sure": "high"
+  },
+  {
+   "packet": "c15-3",
+   "question": "hard-seq-ego-ride-home-3",
+   "version": 1,
+   "result": "agree",
+   "reply": 1220,
+   "sure": "high"
+  },
+  {
+   "packet": "c15-4",
+   "question": "hard-seq-ego-ride-home-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  },
+  {
+   "packet": "c15-5",
+   "question": "hard-seq-ego-ride-home-5",
+   "version": 0,
+   "result": "differ",
+   "reply": 55,
+   "sure": "medium"
+  },
+  {
+   "packet": "c16-1",
+   "question": "hard-seq-ego-vases-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "On the windowsill behind the bed in Shure's bedroom",
+   "sure": "high"
+  },
+  {
+   "packet": "c16-2",
+   "question": "hard-seq-ego-vases-2",
+   "version": 0,
+   "result": "agree",
+   "reply": 560,
+   "sure": "high"
+  },
+  {
+   "packet": "c16-3",
+   "question": "hard-seq-ego-vases-3",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "Shure",
+    "Lucia",
+    "Alice"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c16-4",
+   "question": "hard-seq-ego-vases-4",
+   "version": 0,
+   "result": "agree",
+   "reply": [
+    "On top of the microwave in the kitchen",
+    "On the small low table under the projector screen in the living room"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c17-1",
+   "question": "hard-seq-meva-denim-couple-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "The administration building",
+   "sure": "high"
+  },
+  {
+   "packet": "c17-2",
+   "question": "hard-seq-meva-denim-couple-2",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G326-1640-2",
+    38.5,
+    43.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c17-3",
+   "question": "hard-seq-meva-denim-couple-3",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G420-1620-1",
+    0,
+    13.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c17-4",
+   "question": "hard-seq-meva-denim-couple-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "Yellow",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-1",
+   "question": "hard-seq-meva-pink-coat-luggage-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar07-G340-1730-2",
+    90.0,
+    92.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c18-2",
+   "question": "hard-seq-meva-pink-coat-luggage-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 4,
+   "sure": "high"
+  },
+  {
+   "packet": "c18-3",
+   "question": "hard-seq-meva-pink-coat-luggage-3",
+   "version": 1,
+   "result": "agree",
+   "reply": 2,
+   "sure": "high"
+  },
+  {
+   "packet": "c18-4",
+   "question": "hard-seq-meva-pink-coat-luggage-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "Bus station waiting room, on the floor beside a black bench",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-5",
+   "question": "hard-seq-meva-pink-coat-luggage-5",
+   "version": 1,
+   "result": "agree",
+   "reply": 261,
+   "sure": "medium"
+  },
+  {
+   "packet": "c19-1",
+   "question": "hard-seq-meva-red-jumper-three-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G328-1620-1",
+    69.5,
+    74
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c19-2",
+   "question": "hard-seq-meva-red-jumper-three-2",
+   "version": 0,
+   "result": "agree",
+   "reply": 70,
+   "sure": "high"
+  },
+  {
+   "packet": "c19-3",
+   "question": "hard-seq-meva-red-jumper-three-3",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G420-1625-2",
+    27,
+    30
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c19-4",
+   "question": "hard-seq-meva-red-jumper-three-4",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "mar11-G328-1620-3",
+    21,
+    24.5
+   ],
+   "sure": "high"
+  }
+ ],
+ "date": "2026-12-30"
+}

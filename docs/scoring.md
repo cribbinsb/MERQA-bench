@@ -11,6 +11,26 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 | `find_one` | 1 if the most confident range finds the event |
 | `count`, `yes_no`, `choice` | 1 if exactly right |
 | `read_text` | Partly right counts: 1 minus the edits needed, divided by the longer length. Case, spaces and punctuation are ignored. Below 0.5 scores 0. Characters nobody can read match anything |
+| `duration` | 1 if the number is within a set margin of ours, otherwise 0 |
+| `short_answer` | 1 if it matches the question's fixed list of accepted wordings, otherwise 0 |
+| `list` | 1 if every item is there once and nothing else is, and in the right order if the question asks for one. Otherwise 0 |
+
+**`didnt_happen` can be said of any question**, and `cant_tell` of any that isn't a `find` question. Each is right only where it's our answer. On a `find` question, `didnt_happen` means the same as an empty list.
+
+### Durations
+
+Each has its own margin, set by how exactly the start and end can be seen: from about 3% to 30% of the answer, and under 9% for half of them. The margin is kept with the answer (`within`) and isn't shown to a system.
+
+### Short answers and lists
+
+A place, person or thing is matched against wordings written beforehand, never by a model. The same reply always gets the same mark. The code is [merqa/words.py](../merqa/words.py).
+
+1. Case, accents, punctuation, "'s" and plural endings are ignored.
+2. The reply is right if it has all the words of any one accepted wording, in any order. Extra detail is fine: "top shelf of the red fridge downstairs" matches "fridge".
+3. It's wrong if it has a rejected wording, such as another person's name or another place that would be a wrong answer.
+4. It's wrong if it hedges, with a word such as "or", "maybe" or "not", or is over 25 words. Give one answer.
+
+The items of a list are matched the same way, each to a different item of ours. Accepted wordings were tested on a blind checker's own replies and on likely wrong answers; [tests/test_hard.py](../tests/test_hard.py) has them. A fair answer can still be missing from a list. If you find one, please open an issue.
 
 ## When a range finds an event
 
@@ -20,6 +40,8 @@ Both must be true:
 2. It isn't too long. Its overlap divided by the total length of the two together (IoU) is above 0.5, **or** it's no longer than 10 seconds or three times the event, whichever is greater, and no longer than half of that clip's scope.
 
 So a rough 10-second range around a 2-second event is fine, but one range over the whole clip isn't.
+
+**Some `find_one` questions ask only when something happened**, and have a margin of 5 or 10 seconds (`within`). For these, rule 1 is that the range touches the moment or comes within the margin of it. Rule 2 stays. Any recording from the same place that was running then will do, because the time is what's asked.
 
 An event filmed by several cameras has a time on each. Finding it on any one of them is enough, and it counts once.
 
@@ -70,10 +92,19 @@ Each part is scored by the same rules as any other question. Then three numbers 
 | Every part right | The share of sequences in which every part scored 1, with its 95% range and how many there were |
 | First parts | The average score of the opening parts, which need no context |
 | Later parts | The average score of all the others |
+| All parts | The average score of every part |
 
 - A part has to be fully right to count towards its sequence, so a `find_all` part needs every event and nothing wrong.
 - These cover only the sequences that the system's profile covers. If it can't do one part, the whole sequence is left out and isn't exported. The number left out is shown.
 - Later parts scoring well below first parts can mean that a system loses the thread. It isn't proof, because the parts ask different things.
+
+## The hard set
+
+19 conversations of three to five linked questions, 84 parts in all. Most need several cameras, and a later part usually needs the earlier answers. **They're scored by themselves**, with the same numbers as the multi-part questions above, and aren't in those or in any other number. `scores.json` has them under `hard`.
+
+- Each is asked over a mix of 20 datasets and about 600 hours. That's what a normal run is given.
+- `--every-copy` adds a second copy of each, over its own source's footage only (2 to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
+- With 19 conversations, the 95% range is wide. Read "all parts" beside "every part right".
 
 ## Guessing without the footage
 

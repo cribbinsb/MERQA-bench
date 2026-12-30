@@ -75,7 +75,7 @@ How much footage has to be searched: the scope's length added up over all its de
 | `small` | 5 minutes to 1 hour |
 | `medium` | 1 to 10 hours |
 | `large` | 10 to 100 hours |
-| `huge` | 100 to 400 hours, the maximum |
+| `huge` | Over 100 hours. The largest is 665, and the limit is 1,000 |
 
 This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are recorded beside it as `similar_hours`, because unrelated footage is easier to rule out.
 
@@ -96,8 +96,9 @@ A sound or a video clip as part of a question would become new values here.
 |---|---|
 | `single` | On its own |
 | `multi` | One part of a [multi-part question](docs/format.md#multi-part-questions), which can mean something from an earlier part |
+| `hard` | The same, in the [hard set](docs/scoring.md#the-hard-set) |
 
-This is a filter in the explorer. In a score, multi-part questions are reported apart instead of as one more breakdown.
+This is a filter in the explorer. In a score, multi-part questions and the hard set are each reported apart instead of as one more breakdown.
 
 **Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
 

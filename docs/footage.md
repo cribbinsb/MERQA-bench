@@ -50,7 +50,16 @@ merqa fetch --questions data/candidates/kabr --media media
 
 All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC has them so far.
 
-About a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources.
+About a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources. The hard set's mix needs nearly every source.
+
+### The hard set's mix
+
+Each hard conversation searches 573 to 665 hours: about 9,900 recordings from 20 datasets. MEVA and EgoLife hold the answers. The other 18 are there to be searched and ruled out. Footage from after the moment the question is asked is left out.
+
+- **Left out because we can't share the footage:** AgentVidBench, AGH, CHAD, the Chicago recordings, MINERVA, the police videos and WILDTRACK.
+- **Left out because it could hold another right answer:** MEVA's drones, which filmed the same place on some of the same days.
+- **Checked for other right answers:** for each conversation, we searched the added datasets' labels, captions, transcripts and narrations, and our own questions about them, for its people, clothes, objects and places (suitcases, coaches, ski jackets, shawls, grapes, guitars, vases and so on). The closest were a denim jacket and a striped shawl in CHIRLA, suitcases and silver cars in Out the Window, and grapes in HD-EPIC. None fits a whole question. Things that nobody labelled could have been missed, as we didn't watch all of it.
+- **Dates:** each question gives its date or day number, and only MEVA has footage from those dates in 2018. EgoLife's clock is nominal: day 1 is 1 January 2000. Most of the other footage has no date. A system that reads dates from `clips.json` can rule much of the mix out that way, so say so if yours does.
 
 ## Watching part of a recording
 

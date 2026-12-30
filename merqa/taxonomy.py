@@ -5,7 +5,7 @@ STEPS = ("find", "describe", "count", "order", "compare", "follow")
 SEEN, HEARD = {"image", "motion", "text"}, {"speech", "sound"}
 CATEGORIES = ("cctv", "indoor", "body_worn", "vehicle", "drone", "general", "film", "audio_only")
 APART = ("audio_only",)  # shown on its own, and left out of the MERQA score
-TYPES = ("find_all", "find_first", "find_last", "find_one", "count", "yes_no", "choice", "read_text")
+TYPES = ("find_all", "find_first", "find_last", "find_one", "count", "yes_no", "choice", "read_text", "duration", "short_answer", "list")
 FIND_TYPES = TYPES[:4]
 ASKED_WITH = ("text", "text_and_picture")  # what the question itself is made of, not what the footage has to show. A sound or a video clip would be added here
 AXES = {
@@ -17,7 +17,9 @@ AXES = {
 }
 VERIFICATION = ("passed", "passed_model", "evidence_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
 AXES["verification"] = VERIFICATION
-MAX_HOURS = 400
+UNITS = ("seconds", "minutes", "hours")  # what a duration is given in
+LEVELS = ("hard",)  # a set that's scored and reported by itself. Everything else has no level
+MAX_HOURS = 1000
 
 
 def understanding(needs):

@@ -326,8 +326,10 @@ def show_score(res, title):
         print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
     if k["n"]:
         print(f"  Find-all lists: average precision {f(k['ap'])}; events found in the first 5, 12, 50: {f(k['found5'])}, {f(k['found12'])}, {f(k['found50'])}")
-    if (m := res["sequences"])["n"]:
-        print(f"  Multi-part, scored apart: every part right in {f(m['score'])}% of the {m['n_in_range']} sequences in range (of {m['n']}). First parts {f(m['first_parts'])}, later parts {f(m['later_parts'])}")
+    for name, m in (("Hard set", res["hard"]), ("Multi-part", res["sequences"])):
+        if not m["n"]:
+            continue
+        print(f"  {name}, scored apart: every part right in {f(m['score'])}% of the {m['n_in_range']} sequences in range (of {m['n']}). First parts {f(m['first_parts'])}, later parts {f(m['later_parts'])}")
     if res["profile"].get("camera_layout"):
         print("  The system used the camera layouts.")
     if res["profile"].get("trained_on"):

@@ -10,15 +10,15 @@ export const AXES = {
   reasoning: { name: 'Reasoning', about: 'How many steps the answer takes', values: {
     search: ['Search', 'Find one thing'], detail: ['Detail', 'Find it, then describe something about it'], combine_facts: ['Combine facts', 'Count, order or compare several findings'], multi_step: ['Multi-step', 'Follow something across a gap or between cameras, or three or more finds'] } },
   haystack: { name: 'Haystack', about: 'How much footage has to be searched, added up over every camera', values: {
-    tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 400 hours'] } },
+    tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 700 hours'] } },
   asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
     text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'] } },
   asked_as: { name: 'Asked as', about: 'Whether it stands alone or is one part of a conversation', values: {
-    single: ['On its own', ''], multi: ['Multi-part', 'One of two or more parts, asked one at a time. A later part can only be understood from the earlier ones. Scored apart from the rest'] } },
+    single: ['On its own', ''], multi: ['Multi-part', 'One of two or more parts, asked one at a time. A later part can only be understood from the earlier ones. Scored apart from the rest'], hard: ['Hard conversation', 'Three to five linked questions, most needing several cameras. Each is asked over its own footage and over a mix of 20 datasets. Scored as a set of its own'] } },
   devices: { name: 'Cameras', about: 'How many cameras or recorders, and whether they must be used together', values: {
     single: ['One', 'One camera or recorder'], search_many: ['Search several', 'Several to look through, but any one is enough to answer'], combine: ['Combine several', 'Two or more must be used together'] } },
   type: { name: 'Question type', about: 'The kind of answer asked for', values: {
-    find_all: ['Find every time', ''], find_one: ['Find one moment', ''], find_first: ['Find the first', ''], find_last: ['Find the last', ''], count: ['Count', ''], yes_no: ['Yes or no', ''], choice: ['Multiple choice', ''], read_text: ['Read text', ''] } },
+    find_all: ['Find every time', ''], find_one: ['Find one moment', ''], find_first: ['Find the first', ''], find_last: ['Find the last', ''], count: ['Count', ''], yes_no: ['Yes or no', ''], choice: ['Multiple choice', ''], read_text: ['Read text', ''], duration: ['How long', 'A number, right if it’s within a set margin'], short_answer: ['A few words', 'A place, person or thing, marked against a fixed list of accepted wordings'], list: ['A list', 'Every item, and nothing else'] } },
   category: { name: 'Footage', about: 'The kind of camera', values: {
     cctv: ['CCTV and street', ''], indoor: ['Indoor cameras', ''], body_worn: ['Body or head worn', ''], vehicle: ['Vehicle', ''], drone: ['Drone', ''], general: ['General video', ''], film: ['Film', ''], audio_only: ['Sound only', 'Scored apart from the rest'] } },
   needs: { name: 'Needs', about: 'The smallest set of things that’s enough to answer. A question can need several', many: true, values: {
@@ -41,7 +41,7 @@ const load = path => once[path] ??= get(path).catch(e => { delete once[path]; th
 
 export async function start() {
   const d = db.index = await load('data/index.json');
-  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : '']]));
+  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 20 datasets' : '']]));
   d.questions.forEach((q, i) => {
     q.playable = q.play; q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
     q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase() + (q.asked_with === 'text' ? '' : ` asked with ${label('asked_with', q.asked_with).toLowerCase()}`);

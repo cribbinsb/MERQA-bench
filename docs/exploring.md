@@ -6,7 +6,7 @@ The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays the
 
 Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt.
 
-**Multi-part questions** have one card, with their parts in order. If only some parts match your filters, the others are faded. Each part has its own page, which lists them all. *Asked as* → *Multi-part* shows only these.
+**Multi-part questions** have one card, with their parts in order. If only some parts match your filters, the others are faded. Each part has its own page, which lists them all. *Asked as* → *Multi-part* shows only these, and *Hard conversation* the hard set.
 
 **Log a possible issue**, on each question's page, notes something for a later checker. On your own machine it's saved to `data/issues`; `--who` sets the name on it. On the public site it opens a GitHub issue.
 

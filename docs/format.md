@@ -72,11 +72,13 @@ A clip is one continuous recording from one device. The file it sits in is only 
  "taxonomy": {"needs": ["motion"], "combine": false, "steps": ["find"]}}
 ```
 
-- **`scope`** lists clips with `start` and `end` in clip time, or collections, or both. At most 400 hours.
+- **`scope`** lists clips with `start` and `end` in clip time, or collections, or both. At most 1,000 hours.
 - **`taxonomy`** is explained in [taxonomy.md](../taxonomy.md). It's never given to a system.
 - **`picture`** is a picture that's part of the question, such as "the thing outlined in the picture". See below.
 - **`nest`** links copies of a question asked over different amounts of footage.
 - **`sequence`** marks one part of a multi-part question. See below.
+- **`level`** is `hard` for the hard set, which is scored by itself. Other questions don't have it. It isn't exported.
+- **`unit`** is what a `duration` is given in: `seconds`, `minutes` or `hours`. The rule says so too.
 - **`options`, `now`, `time_limit`, `merge_gap`** are used only where they apply; see [running.md](running.md).
 
 ### Picture
@@ -135,10 +137,13 @@ If an earlier part changes, every later part gets a new version too, because wha
 
 - **`events`**: each event is a list of views, one for each camera that recorded it.
 - **`ignore`**: unclear moments. Finding one is neither right nor wrong.
-- **`value`**: the answer, for types other than `find`.
-- **`evidence`**: `all` if every event is needed to support the answer. The default is any one.
+- **`value`**: the answer, for types other than `find`. For a `list`, a list. `cant_tell` and `didnt_happen` are allowed for every type. A `find` question about something that never happened has no events.
+- **`evidence`**: `all` if every event is needed to support the answer. The default is any one. On a `count`, `any` means that the events only say where to look, so there needn't be one for each thing counted.
+- **`within`**: the margin. For a `duration`, in its unit. For a `find_one` that asks when, in seconds. Its event then has a view for every recording from there that was running, and the ones that show it come first.
+- **`accept`**, **`reject`**: the wordings that a `short_answer` or `list` is marked against. All the words of one wording must be in the reply. `a|b` means either word, and `=` at the start means there may be nothing else. For a `list`, `accept` has one list of wordings for each item.
+- **`ordered`**: for a `list`, whether the order counts.
 - **`in_words`**: what the right moment shows, for a part of a [multi-part question](#multi-part-questions).
-- **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last or a count need it, and so do the answers "no" and "can't tell".
+- **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last or a count need it, and so do the answers "no", "can't tell" and "didn't happen", and a `find_one` with no events.
 - **`provenance.route`** says how the question was made: `generated` from labels, `imported`, `converted` from an earlier question, or `written`.
 - **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset. `provenance.split` is the part of that dataset it was in, where that's known.
 - **`provenance.checked`** is how the writer checked the answer. It isn't a review.

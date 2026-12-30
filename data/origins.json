@@ -443,5 +443,12 @@
   "answers": "Written from still frames by an AI model. A second one answered nearly all of them without seeing the answers. Then each was compared with the footage again, and with the dataset's own labels where they say anything about it.",
   "changed": "Given options, a rule, exact times and footage to search. Where the first answer or wording was wrong, it was corrected. source_label is the question's number in the earlier set.",
   "terms": "CC BY-NC 4.0"
+ },
+ "hard": {
+  "name": "The hard set: conversations of our own, about MEVA and EgoLife",
+  "wrote": "Claude (an AI model) wrote it for this benchmark, from still frames and from the datasets' own labels and captions",
+  "answers": "Written from still frames by an AI model. A second one then answered every part from the footage without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected or replaced. The reviews say which parts have changed since.",
+  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 18 other datasets as well.",
+  "terms": "CC BY-NC 4.0"
  }
 }

@@ -1,7 +1,7 @@
 // Every question as a dot: left to right by how much footage it has to search, in rows by any axis.
 import { AXES, SENSES, canvas, css, db, h, hours, label, num, tip } from './data.js';
 
-const BANDS = [['tiny', 10 / 3600, 5 / 60, 1.15], ['small', 5 / 60, 1, 1.45], ['medium', 1, 10, 1.15], ['large', 10, 100, 1.05], ['huge', 100, 400, .8]];
+const BANDS = [['tiny', 10 / 3600, 5 / 60, 1.15], ['small', 5 / 60, 1, 1.45], ['medium', 1, 10, 1.15], ['large', 10, 100, 1.05], ['huge', 100, 700, .8]];
 const TICKS = [[1 / 60, '1 min'], [.25, '15 min'], [3, '3 h'], [30, '30 h'], [200, '200 h']];
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 

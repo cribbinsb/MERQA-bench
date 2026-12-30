@@ -171,7 +171,7 @@ python -m merqa.build.kabr --root KABR_raw --out data
 ```
 
 - Rebuilding without changes gives the same questions, and ids stay the same where possible.
-- Run `cuts` after the other importers, then `haystack`, because they copy other sources' questions.
+- Run `cuts` after the other importers, then `haystack` and `hard`, because they use other sources' questions or clips.
 - `cuts` and `haystack` leave out multi-part questions.
 - Finish with `merqa record`, then `merqa check --questions data/candidates`.
 

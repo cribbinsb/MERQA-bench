@@ -7,7 +7,7 @@ from .taxonomy import AXES, CATEGORIES
 
 MIN_N = 50
 NAMES = {"cctv": "CCTV", "text": "text only", "tiny": "tiny, under 5 min", "small": "small, to 1 h", "medium": "medium, 1–10 h",
-         "large": "large, 10–100 h", "huge": "huge, 100–400 h"}
+         "large": "large, 10–100 h", "huge": "huge, over 100 h"}
 CSS = """
 :root{--s:#fff;--page:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--base:#c2c2c2;--c1:#257de0;--lo:#cce3fd}
 @media(prefers-color-scheme:dark){:root{--s:#191919;--page:#0b0b0b;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--c1:#338ced;--lo:#0e3d7e}}
@@ -102,6 +102,13 @@ def tile(label, value, rng=None, unit=""):
     return f"<div class=tile><span class=n>{label}</span><b>{pct(value)}{unit if value is not None else ''}</b>{r}</div>"
 
 
+def conversations(title, about, sq):
+    if not sq["n"]:
+        return ""
+    return (f"<section><h2>{title}</h2><p>{sq['n']} {about} {sq['n_in_range']} are within the system's limits. They're scored apart, and aren't in any other number here.</p><div class=tiles>"
+            f"{tile('Every part right', sq['score'], sq['range'])}{tile('First parts', sq['first_parts'])}{tile('Later parts', sq['later_parts'])}{tile('All parts', sq.get('all_parts'))}</div></section>")
+
+
 def render(res, title="MERQA-bench run", min_n=MIN_N):
     ct, rows, sq = res["cant_tell"], alone(res["rows"]), res.get("sequences") or {"n": 0}
     more = [("Answer and evidence both right", res["both"]), ("Find questions, with exact boundaries", res["bounded"]),
@@ -117,8 +124,8 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
             "haystack": "Haystack size", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "type": "Question type"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
-    multi = (f"<section><h2>Multi-part questions</h2><p>{sq['n']} sequences of two or more parts, asked one at a time. {sq['n_in_range']} are within the system's limits. They're scored apart, and aren't in any other number here.</p><div class=tiles>"
-             f"{tile('Every part right', sq['score'], sq['range'])}{tile('First parts', sq['first_parts'])}{tile('Later parts', sq['later_parts'])}</div></section>" if sq["n"] else "")
+    multi = (conversations("Hard set", "conversations of three to five linked questions, most needing several cameras.", res.get("hard") or {"n": 0})
+             + conversations("Multi-part questions", "sequences of two or more parts, asked one at a time. The hard set isn't among them.", sq))
     limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on", "camera_layout")}
     seen = (f"<p><b>Declared training footage:</b> {tr['n']} of these questions use footage the system was trained on. In-range score on those: {pct(tr['score'])}. On the rest: {pct(tr['score_without'])}.</p>"
             if res["profile"].get("trained_on") else "")

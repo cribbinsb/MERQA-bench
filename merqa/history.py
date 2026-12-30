@@ -39,8 +39,8 @@ from pathlib import Path
 from .data import Dataset, digest, read_json, write_json
 from .fixes import Fixes
 
-ASKED = ("type", "category", "question", "picture", "rule", "options", "scope", "use", "now", "time_limit", "merge_gap", "taxonomy", "sequence")
-ANSWER = ("value", "events", "ignore", "evidence", "picture_from", "in_words")
+ASKED = ("type", "category", "question", "picture", "rule", "options", "scope", "use", "now", "time_limit", "merge_gap", "taxonomy", "sequence", "unit")
+ANSWER = ("value", "events", "ignore", "evidence", "picture_from", "in_words", "accept", "reject", "within", "ordered")
 CHANGES, VERDICTS, KINDS = ("added", "changed", "retired", "restored"), ("right", "wrong", "unclear", "bad", "differs", "undecided"), ("person", "model", "program")
 DOUBT = ("wrong", "unclear", "bad")
 OUTCOMES = ("confirmed", "dismissed")

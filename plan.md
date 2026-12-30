@@ -33,7 +33,7 @@ Every question is placed on these axes, separate from camera category. The full 
 | Devices | single; search many, where any one is enough; combine, where several are needed together |
 | Understanding | still image; action; reading; speech; sound; sound and picture together |
 | Reasoning | search; detail; combine facts; multi-step |
-| Haystack | tiny (under 5 minutes); small (to 1 hour); medium (1–10 hours); large (10–100 hours); huge (100–400 hours) |
+| Haystack | tiny (under 5 minutes); small (to 1 hour); medium (1–10 hours); large (10–100 hours); huge (over 100 hours) |
 | Asked with | text only; text and a picture |
 
 A person records only what the question needs, whether devices must be combined, and the steps to the answer. A program works out the axis values from those.
@@ -59,7 +59,7 @@ The rest of development won't match this. Most of it is generated from labels, s
 
 ### Haystacks
 
-**No question searches more than 400 hours [decided].** Downloads matter as much as hours: a proposed limit is about 150 GB for any one collection. All of MEVA, at 476 GB, is too much.
+**No question searches more than 1,000 hours [decided].** The limit was 400 until the hard set was added. Downloads matter as much as hours: a proposed limit is about 150 GB for any one collection. All of MEVA, at 476 GB, is too much.
 
 Large scopes are built as **named collections** that many questions share. A system can then load a collection once, and a question's scope can just name it.
 

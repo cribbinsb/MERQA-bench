@@ -1,0 +1,3329 @@
+{
+ "sequences": [
+  {
+   "id": "meva-suitcase-driver",
+   "now": "2018-03-05T19:15:00Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-05"
+   ],
+   "rule": "\"Today\" is 5 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A driver in a grey top got a small black suitcase out of his white car for a passenger at the bus station today. Where was he next seen stopping to let someone out?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The roundabout outside the school",
+     "accept": [
+      "roundabout|rotary|turnaround",
+      "circle|circular|loop|turning|round driveway|drive|road|bush|bushes|school|traffic|area|circle|island",
+      "school entrance|front|door|outside",
+      "=school",
+      "g336"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+        98,
+        123
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-05-13-15-00-13-20-00-hospital-G341",
+        156,
+        176
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-05-13-15-00-13-20-00-school-G424",
+        204,
+        212
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-05-13-20-00-13-25-00-school-G336",
+        0,
+        60
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did he pull up there?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The white car pulls up at the roundabout outside the school",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-05T18:20:10Z",
+      "2018-03-05T18:20:16Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-05-13-20-00-13-25-00-school-G336"
+     ],
+     "within": 10
+    },
+    {
+     "type": "duration",
+     "q": "How long was that after he first handed over the suitcase?",
+     "rule": "Answer in seconds.",
+     "value": 211,
+     "unit": "seconds",
+     "within": 25,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-05-13-15-00-13-20-00-bus-G340",
+        98,
+        123
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-05-13-20-00-13-25-00-school-G336",
+        0,
+        60
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did the passenger with that suitcase come back out of the station?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The passenger comes out of the side door of the station with the case",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-05T18:20:04Z",
+      "2018-03-05T18:20:12Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-05-13-20-01-13-25-01-bus-G331"
+     ],
+     "within": 5
+    }
+   ]
+  },
+  {
+   "id": "meva-pink-coat-luggage",
+   "now": "2018-03-07T22:40:07Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-07"
+   ],
+   "rule": "\"Today\" is 7 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A woman in a bright pink-red coat and a white scarf came off a coach with friends today, and they later took their luggage to a car. When did they reach the car with the first load?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "She and three others reach a white car in the car park over the road, with a wheeled case",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "at_utc": [
+      "2018-03-07T22:33:09Z",
+      "2018-03-07T22:33:20Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-30-00-17-35-00-bus-G340"
+     ],
+     "within": 10
+    },
+    {
+     "type": "count",
+     "q": "How many people walked over with that load, counting her?",
+     "rule": "Give a whole number.",
+     "value": 4,
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G340",
+        163,
+        206
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    },
+    {
+     "type": "count",
+     "q": "How many of them went back for the rest?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G340",
+        205,
+        214
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+        222,
+        236
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    },
+    {
+     "type": "short_answer",
+     "q": "Where did they pick the rest up from?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Inside the station, in the waiting room",
+     "accept": [
+      "station|terminal|depot",
+      "waiting room|area|hall|lounge",
+      "lobby|indoors",
+      "=inside",
+      "g331"
+     ],
+     "reject": [
+      "coach",
+      "pavement|sidewalk|curb|kerb",
+      "=outside station",
+      "car|parking park|lot"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+        222,
+        236
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long was it from the group walking into the station off that coach to the car driving away?",
+     "rule": "If the group arrives by coach more than once, use the arrival just before they take the luggage to the car. Answer in seconds.",
+     "value": 255,
+     "unit": "seconds",
+     "within": 30,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G506",
+        36,
+        50
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-07-17-35-00-17-40-00-bus-G340",
+        0,
+        16
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-silver-car-driver",
+   "now": "2018-03-11T21:30:08Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-11"
+   ],
+   "rule": "\"Today\" is 11 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A woman in a red ski jacket with white panels drove to the school in a silver car this morning. When did she go into the building?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "She comes in with the man from the car and goes up the stairs",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "at_utc": [
+      "2018-03-11T15:37:32Z",
+      "2018-03-11T15:37:45Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-11-35-00-11-40-00-school-G420"
+     ],
+     "within": 5
+    },
+    {
+     "type": "find_one",
+     "q": "When did she come out again?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "She comes down the stairs and goes out",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-11T15:53:26Z",
+      "2018-03-11T15:53:39Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+     ],
+     "within": 5
+    },
+    {
+     "type": "short_answer",
+     "q": "Who drove when they left?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The man in the long grey coat and black cap",
+     "accept": [
+      "grey|gray|greyish|grayish|brownish|taupe coat|overcoat|trenchcoat",
+      "black|dark|baseball man|guy|male|person cap|hat",
+      "man|guy|male|person|one|friend|companion arrived|came|come|drove|brought|got",
+      "=her|woman passenger|companion|friend",
+      "=man passenger|companion",
+      "original|first|earlier passenger"
+     ],
+     "reject": [
+      "fleece",
+      "third|new|other|extra|second",
+      "joined|picked",
+      "=she|woman|herself"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "compare"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-11-35-04-11-40-04-school-G300",
+        112,
+        141
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-11-50-04-11-55-04-school-G300",
+        220,
+        234
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many more people were in the car when it left than when it arrived?",
+     "rule": "Give a whole number.",
+     "value": 1,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-11-35-04-11-40-04-school-G300",
+        112,
+        141
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-11-50-04-11-55-04-school-G300",
+        220,
+        234
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    }
+   ]
+  },
+  {
+   "id": "meva-denim-couple",
+   "now": "2018-03-11T21:30:08Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-11"
+   ],
+   "rule": "\"Today\" is 11 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "This afternoon a woman in a patterned shawl was eating as she went down some indoor stairs with a man in a denim jacket. Which building did they go into next?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The administration building, the one with the red door",
+     "accept": [
+      "administration|administrative|admin",
+      "red door|doorway|entrance",
+      "red stair|stairs|staircase|stairway|steps",
+      "g326",
+      "g329"
+     ],
+     "reject": [
+      "school",
+      "hospital",
+      "bus",
+      "gym|gymnasium"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+        230,
+        244
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-35-01-16-40-01-school-G419",
+        242,
+        251
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-40-01-16-45-00-school-G328",
+        64,
+        112
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+        136,
+        143
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-40-01-16-45-01-admin-G329",
+        141,
+        152
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did they go in?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in by the red door",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-11T20:42:17Z",
+      "2018-03-11T20:42:24Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-40-01-16-45-01-admin-G326"
+     ],
+     "within": 5
+    },
+    {
+     "type": "find_one",
+     "q": "Some time before that, on those first stairs, she had held something up against a notice board while he watched. When?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "She holds something yellow against the notice board on the landing, and he stands beside her",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-11T20:19:58Z",
+      "2018-03-11T20:20:15Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-15-01-16-20-01-school-G420",
+      "meva-2018-03-11-16-20-01-16-25-01-school-G420"
+     ],
+     "within": 5
+    },
+    {
+     "type": "short_answer",
+     "q": "What colour was the thing she held up?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Yellow",
+     "accept": [
+      "yellow|yellowish"
+     ],
+     "reject": [
+      "green|red|blue|orange|pink|purple|black|brown"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-16-15-01-16-20-01-school-G420",
+        297,
+        300
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-20-01-16-25-01-school-G420",
+        0,
+        14
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-trolley-bins",
+   "now": "2018-03-15T20:00:07Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-15"
+   ],
+   "rule": "\"Today\" is 15 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Someone in a cream jacket and red trousers, pushing a trolley covered with a blanket, searched the same indoor bin on two separate visits today. When did they search it the second time?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They search the bin by the café doors for the second time that day",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "at_utc": [
+      "2018-03-15T19:33:45Z",
+      "2018-03-15T19:34:32Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-15-15-30-00-15-35-00-school-G421"
+     ],
+     "within": 5
+    },
+    {
+     "type": "list",
+     "q": "What did the sign on their trolley ask for? List everything.",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "value": [
+      "food",
+      "bottles",
+      "cans"
+     ],
+     "accept": [
+      [
+       "food"
+      ],
+      [
+       "bottle"
+      ],
+      [
+       "can|tin"
+      ]
+     ],
+     "ordered": false,
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-15-15-30-00-15-35-00-school-G421",
+        186,
+        208
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-30-00-15-35-00-school-G421",
+        274,
+        278
+       ]
+      ]
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "short_answer",
+     "q": "Where were they next seen sitting on the floor?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The underpass by the bus station",
+     "accept": [
+      "underpass",
+      "tunnel",
+      "subway",
+      "underground",
+      "pedestrian passage|passageway|walkway",
+      "g508"
+     ],
+     "reject": [
+      "school",
+      "cafe|cafeteria"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-15-15-35-00-15-40-00-school-G421",
+        72,
+        90
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-35-00-15-40-00-school-G638",
+        94,
+        112
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-50-00-15-55-00-bus-G508",
+        0,
+        213
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did they first search a bin there?",
+     "rule": "First on camera counts. Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They search the green bin in the underpass",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ],
+     "at_utc": [
+      "2018-03-15T19:53:43Z",
+      "2018-03-15T19:54:13Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-15-15-50-00-15-55-00-bus-G508"
+     ],
+     "within": 5
+    }
+   ]
+  },
+  {
+   "id": "meva-striped-hat",
+   "now": "2018-03-07T22:40:07Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-07"
+   ],
+   "rule": "\"Today\" is 7 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A man in a red, yellow and green striped bobble hat sat on a wooden bench with a friend this afternoon. When did they get up?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The two men get up from the bench in the underpass",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "at_utc": [
+      "2018-03-07T22:23:17Z",
+      "2018-03-07T22:23:20Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-20-00-17-25-00-bus-G508"
+     ],
+     "within": 5
+    },
+    {
+     "type": "short_answer",
+     "q": "Where were the two of them next seen sitting down?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The waiting room of the bus station",
+     "accept": [
+      "waiting room|area|hall|lounge",
+      "inside|indoors station|terminal",
+      "=bus|coach station|terminal",
+      "station|terminal bench|seat|lobby|hall|building",
+      "g331"
+     ],
+     "reject": [
+      "underpass|tunnel|underground|subway",
+      "school",
+      "hospital"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+        170,
+        300
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long after leaving the bench did they sit down there?",
+     "rule": "Answer in seconds.",
+     "value": 585,
+     "unit": "seconds",
+     "within": 30,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-20-00-17-25-00-bus-G508",
+        197,
+        212
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-07-17-30-00-17-35-00-bus-G331",
+        170,
+        300
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "The man in the striped hat had been there earlier in the afternoon too, before the bench. When did he come in that time?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He comes into the station waiting room by himself, before he sat on the bench",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "at_utc": [
+      "2018-03-07T22:03:50Z",
+      "2018-03-07T22:03:58Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-00-00-17-05-00-bus-G331"
+     ],
+     "within": 10
+    }
+   ]
+  },
+  {
+   "id": "meva-red-coat-walk",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A blonde woman in a bright red padded coat and a man in a navy cap left a building by a red door this morning. They then walked past a row of parked cars. When did they go between two of the cars?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go between the last two parked cars in the row",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "at_utc": [
+      "2018-03-09T15:12:40Z",
+      "2018-03-09T15:12:50Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-10-00-10-15-01-school-G328"
+     ],
+     "within": 5
+    },
+    {
+     "type": "short_answer",
+     "q": "They went into the school and through the café without stopping. Which room did they go into after that?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The sports hall at the school",
+     "accept": [
+      "gym|gymnasium",
+      "sport hall|centre|center|court",
+      "basketball court|hall|room",
+      "g299"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+        259,
+        273
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G423",
+        29,
+        36
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        45,
+        56
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long did it take them to get to that room from the red door?",
+     "rule": "Answer in seconds.",
+     "value": 317,
+     "unit": "seconds",
+     "within": 20,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+        20,
+        28
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        45,
+        56
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-orange-jacket",
+   "now": "2018-03-12T15:15:04Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-12"
+   ],
+   "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A person in a bright orange jacket and a striped scarf got into a silver car this morning. When did the car pull out?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The silver car backs out and drives off",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "at_utc": [
+      "2018-03-12T14:31:41Z",
+      "2018-03-12T14:31:50Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-12-10-30-04-10-35-04-school-G424"
+     ],
+     "within": 5
+    },
+    {
+     "type": "count",
+     "q": "How many people were in it?",
+     "rule": "Give a whole number.",
+     "value": 4,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-12-10-30-04-10-35-04-school-G424",
+        12,
+        62
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    },
+    {
+     "type": "find_one",
+     "q": "When was that person next seen inside the school?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The person in orange is back in the locker corridor",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2018-03-12T14:53:15Z",
+      "2018-03-12T14:53:20Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-12-10-50-01-10-55-01-school-G423"
+     ],
+     "within": 5
+    },
+    {
+     "type": "duration",
+     "q": "They went out again by themselves soon after that. How long was it before they came back in?",
+     "rule": "Answer in seconds.",
+     "value": 265,
+     "unit": "seconds",
+     "within": 20,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-12-10-50-01-10-55-01-school-G639",
+        236,
+        251
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-12-10-55-00-11-00-00-school-G421",
+        202,
+        212
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-blue-shirt-underpass",
+   "now": "2018-03-11T21:30:08Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-11"
+   ],
+   "rule": "\"Today\" is 11 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A man in a light blue shirt and tan trousers, with a dark rucksack, stood talking to a woman underground this afternoon. When was he next seen going back down there?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He goes down the steps to the underpass again",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "at_utc": [
+      "2018-03-11T20:13:04Z",
+      "2018-03-11T20:13:16Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-10-00-16-15-00-bus-G509"
+     ],
+     "within": 5
+    },
+    {
+     "type": "count",
+     "q": "How many times in all was he seen going down there today?",
+     "rule": "Only times when a camera shows him on the way down count. Give a whole number.",
+     "value": 4,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "find",
+      "count",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-14-20-01-14-25-01-bus-G508",
+        171,
+        180
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-10-00-16-15-00-bus-G509",
+        184,
+        196
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-20-00-16-25-00-bus-G509",
+        82,
+        92
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-25-00-16-30-00-bus-G509",
+        289,
+        300
+       ]
+      ]
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "duration",
+     "q": "After the last of those, how long was it before he came back up?",
+     "rule": "Answer in seconds.",
+     "value": 934,
+     "unit": "seconds",
+     "within": 30,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-16-25-00-16-30-00-bus-G509",
+        289,
+        300
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-45-00-16-50-00-bus-G509",
+        23,
+        31
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Was the woman down there with him that time?",
+     "rule": "Answer from this footage only.",
+     "value": "cant_tell",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "complete": "watched"
+    }
+   ]
+  },
+  {
+   "id": "meva-red-jumper-three",
+   "now": "2018-03-11T21:30:08Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-11"
+   ],
+   "rule": "\"Today\" is 11 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Late this afternoon three people left a building by a red door: a man in a red jumper, a man in a flat cap and a woman with a small white bag. When did the first of them split off from the others?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The woman walks off alone from the white shelter",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "at_utc": [
+      "2018-03-11T20:21:13Z",
+      "2018-03-11T20:21:26Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-20-01-16-25-01-school-G328"
+     ],
+     "within": 5
+    },
+    {
+     "type": "duration",
+     "q": "How long after that did the other two walk on?",
+     "rule": "Answer in seconds.",
+     "value": 68,
+     "unit": "seconds",
+     "within": 20,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-11-16-20-01-16-25-01-school-G328",
+        72,
+        85
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-20-01-16-25-01-school-G328",
+        85,
+        142
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-11-16-20-01-16-25-01-school-G328",
+        142,
+        222
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "One of those two later went into the school on his own. When?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The man in the red jumper comes into the school alone",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "at_utc": [
+      "2018-03-11T20:27:08Z",
+      "2018-03-11T20:27:20Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-25-01-16-30-01-school-G420"
+     ],
+     "within": 5
+    },
+    {
+     "type": "find_one",
+     "q": "When had they last been seen together before that?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The two men are still walking across the car park together",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2,
+      3
+     ],
+     "at_utc": [
+      "2018-03-11T20:23:37Z",
+      "2018-03-11T20:23:43Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-11-16-20-01-16-25-01-school-G328"
+     ],
+     "within": 10
+    }
+   ]
+  },
+  {
+   "id": "ego-grapes",
+   "now": "2000-01-02T21:43:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-01",
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Who washed the grapes Jake ate late on day 2?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Katrina",
+     "accept": [
+      "katrina"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "lucia",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "ego-jake-2-21000000",
+        2554.0,
+        2570.0
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-21000000",
+        2186.0,
+        2341.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where did the ones that weren't washed go?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The red fridge",
+     "accept": [
+      "fridge|refrigerator"
+     ],
+     "reject": [
+      "freezer",
+      "upstairs|second",
+      "white|black|silver"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-katrina-2-21000000",
+        2292.0,
+        2304.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When were they first put in there?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "The box of grapes goes into the red fridge",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ],
+     "at_utc": [
+      "2000-01-01T19:15:38Z",
+      "2000-01-01T19:16:16Z"
+     ],
+     "seen_on": [
+      "ego-tasha-1-19024314",
+      "ego-alice-1-19024000"
+     ],
+     "within": 10
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes was that after they went in the shopping trolley?",
+     "rule": "Answer in minutes.",
+     "value": 113,
+     "unit": "minutes",
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-1-19024000",
+        792.0,
+        816.0
+       ]
+      ],
+      [
+       [
+        "ego-alice-1-17104818",
+        758.1,
+        764.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had put them in the trolley?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Alice",
+     "accept": [
+      "alice"
+     ],
+     "reject": [
+      "jake",
+      "tasha",
+      "lucia",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      4
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-1-17104818",
+        758.1,
+        764.1
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-sesame",
+   "now": "2000-01-02T18:38:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-01",
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "How many packets went into the sesame dip for the hot pot on day 2?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        166.0,
+        192.0
+       ]
+      ],
+      [
+       [
+        "ego-shure-2-17000000",
+        208.0,
+        227.0
+       ]
+      ],
+      [
+       [
+        "ego-shure-2-17000000",
+        657.0,
+        678.0
+       ]
+      ]
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "find_one",
+     "q": "When did the last one go in?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Shure squeezes the third and last packet into the bowl",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2000-01-02T17:10:57Z",
+      "2000-01-02T17:11:18Z"
+     ],
+     "seen_on": [
+      "ego-shure-2-17000000"
+     ],
+     "within": 10
+    },
+    {
+     "type": "duration",
+     "q": "How long was that after the first?",
+     "rule": "Answer in seconds.",
+     "value": 491,
+     "unit": "seconds",
+     "within": 40,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        166.0,
+        192.0
+       ]
+      ],
+      [
+       [
+        "ego-shure-2-17000000",
+        657.0,
+        678.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Apart from water, what else was added after that last packet?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Salt",
+     "accept": [
+      "salt"
+     ],
+     "reject": [
+      "sugar",
+      "vinegar",
+      "soy",
+      "garlic",
+      "chilli|chili",
+      "oil",
+      "msg",
+      "pepper",
+      "coriander|cilantro",
+      "scallion|scallions|onion"
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        1222.0,
+        1229.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had found those packets in the shop the day before?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Lucia",
+     "accept": [
+      "lucia"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-lucia-1-17111717",
+        2688.2,
+        2699.2
+       ]
+      ],
+      [
+       [
+        "ego-shure-1-17110718",
+        2770.1,
+        2775.1
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-fake-flower",
+   "now": "2000-01-02T17:16:20Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "On day 2, how many of the pink flowers in the vases were home-made fakes?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "follow"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "ego-alice-2-16000000",
+        3310.0,
+        3320.0
+       ]
+      ],
+      [
+       [
+        "ego-alice-2-17000000",
+        464.0,
+        490.0
+       ]
+      ],
+      [
+       [
+        "ego-tasha-2-17000000",
+        952.0,
+        959.0
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    },
+    {
+     "type": "short_answer",
+     "q": "What gave them their colour?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Eyeshadow",
+     "accept": [
+      "eyeshadow",
+      "eye shadow",
+      "makeup",
+      "make up",
+      "cosmetic|cosmetics"
+     ],
+     "reject": [
+      "paint|paints",
+      "marker|pen|crayon",
+      "dye|ink",
+      "watercolour|watercolor",
+      "lipstick"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-2-16000000",
+        2868.0,
+        3240.0
+       ]
+      ],
+      [
+       [
+        "ego-alice-2-17000000",
+        464.0,
+        490.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The second one was taken somewhere just before it went in its vase. Where?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Outside in the garden",
+     "accept": [
+      "garden",
+      "outside|outdoors",
+      "courtyard|yard|backyard|patio"
+     ],
+     "reject": [
+      "kitchen|bedroom|bathroom|balcony|cafe"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-2-17000000",
+        900.0,
+        931.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who put it in?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Tasha",
+     "accept": [
+      "tasha"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "lucia",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-tasha-2-17000000",
+        952.0,
+        959.0
+       ],
+       [
+        "ego-alice-2-17000000",
+        952.0,
+        959.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes was that after its colouring began?",
+     "rule": "Answer in minutes.",
+     "value": 8,
+     "unit": "minutes",
+     "within": 1,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2,
+      4
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-2-17000000",
+        464.0,
+        490.0
+       ]
+      ],
+      [
+       [
+        "ego-tasha-2-17000000",
+        952.0,
+        959.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-vases",
+   "now": "2000-01-02T16:23:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Everyone chose a vase of flowers to look after on day 2. Where did Shure put his?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "On the window ledge in his bedroom",
+     "accept": [
+      "window|windowsill|windowledge|sill|windowsil"
+     ],
+     "reject": [
+      "kitchen",
+      "living|lounge"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "ego-shure-2-16000000",
+        706.0,
+        718.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes after that did Alice take hers outside?",
+     "rule": "Answer in minutes.",
+     "value": 9,
+     "unit": "minutes",
+     "within": 1,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-16000000",
+        706.0,
+        718.0
+       ]
+      ],
+      [
+       [
+        "ego-alice-2-16000000",
+        1266.0,
+        1272.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "q": "Put those two and Lucia in the order they photographed their own.",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "value": [
+      "Shure",
+      "Lucia",
+      "Alice"
+     ],
+     "accept": [
+      [
+       "shure"
+      ],
+      [
+       "lucia"
+      ],
+      [
+       "alice"
+      ]
+     ],
+     "ordered": true,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-16000000",
+        706.0,
+        718.0
+       ]
+      ],
+      [
+       [
+        "ego-lucia-2-16000000",
+        774.0,
+        808.0
+       ]
+      ],
+      [
+       [
+        "ego-alice-2-16000000",
+        1282.0,
+        1296.0
+       ]
+      ]
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "list",
+     "q": "Where did the second of them stand theirs for the photos? Give every place, in order.",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "value": [
+      "On top of the microwave",
+      "The small table under the projector screen"
+     ],
+     "accept": [
+      [
+       "microwave"
+      ],
+      [
+       "table|stand|stool|desk projector|projection|screen|tv|television",
+       "small|low|little|coffee|side table"
+      ]
+     ],
+     "ordered": true,
+     "reject": [
+      "garden|outside|outdoors",
+      "window|windowsill"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-lucia-2-16000000",
+        774.0,
+        808.0
+       ]
+      ],
+      [
+       [
+        "ego-lucia-2-16000000",
+        818.0,
+        878.0
+       ]
+      ]
+     ],
+     "complete": "watched"
+    }
+   ]
+  },
+  {
+   "id": "ego-guitar",
+   "now": "2000-01-02T21:58:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Where was the guitar last seen on day 2?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "On the bed in Shure's room",
+     "accept": [
+      "shure room|bedroom|bed"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "lucia",
+      "katrina",
+      "living"
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "order",
+      "describe"
+     ],
+     "combine": false,
+     "views": [
+      [
+       [
+        "ego-jake-2-21000000",
+        3338.0,
+        3440.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had been playing it there that evening?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Shure",
+     "accept": [
+      "shure"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "lucia",
+      "katrina",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-katrina-2-21000000",
+        1990.0,
+        1996.0
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-21000000",
+        1898.0,
+        1923.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "A visitor in a black T-shirt had played it in there before dinner. When did he last put it down?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Choiszt, the visitor in the black T-shirt, stops playing and puts the guitar down",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "at_utc": [
+      "2000-01-02T17:22:00Z",
+      "2000-01-02T17:22:07Z"
+     ],
+     "seen_on": [
+      "ego-shure-2-17000000"
+     ],
+     "within": 10
+    },
+    {
+     "type": "short_answer",
+     "q": "Which room did it turn up in next?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Jake's bedroom",
+     "accept": [
+      "jake room|bedroom",
+      "computer|computers room|bedroom"
+     ],
+     "reject": [
+      "shure",
+      "lucia",
+      "alice",
+      "tasha",
+      "katrina"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-2-18000000",
+        883.0,
+        1275.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes after he put it down was that?",
+     "rule": "Answer in minutes.",
+     "value": 53,
+     "unit": "minutes",
+     "within": 3,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3,
+      4
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        1306.0,
+        1326.0
+       ]
+      ],
+      [
+       [
+        "ego-jake-2-18000000",
+        883.0,
+        1275.0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-puppy",
+   "now": "2000-01-02T17:42:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-02"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "list",
+     "q": "Which of the six stopped to stroke a puppy outside a café on day 2?",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "value": [
+      "Katrina",
+      "Shure"
+     ],
+     "accept": [
+      [
+       "katrina"
+      ],
+      [
+       "shure"
+      ]
+     ],
+     "ordered": false,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        1610.0,
+        1980.0
+       ],
+       [
+        "ego-katrina-2-17154808",
+        661.6,
+        1031.6
+       ]
+      ]
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "find_one",
+     "q": "What time did Jake join them?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Jake never joins them. He stays at the house",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "short_answer",
+     "q": "Who got back to the house first?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Shure",
+     "accept": [
+      "shure"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "lucia",
+      "katrina",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        2377.0,
+        2452.0
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-17154808",
+        1491.6,
+        1541.6
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long was that person stuck outside the gate?",
+     "rule": "Answer in seconds.",
+     "value": 74,
+     "unit": "seconds",
+     "within": 15,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        2377.0,
+        2452.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where was the rest of the group from the puppy visit when it opened?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Still outside the café",
+     "accept": [
+      "cafe|coffee",
+      "puppy|dog"
+     ],
+     "reject": [
+      "kitchen|garden|supermarket|bedroom|upstairs"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-17000000",
+        2377.0,
+        2452.0
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-17154808",
+        1491.6,
+        1541.6
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-grape-juice",
+   "now": "2000-01-01T17:42:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-01"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Katrina swapped the grape juice in the trolley for a different one on day 1. When did the new one go in?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Katrina puts the new bottle of grape juice in the trolley",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "at_utc": [
+      "2000-01-01T17:40:00Z",
+      "2000-01-01T17:40:06Z"
+     ],
+     "seen_on": [
+      "ego-katrina-1-17105001",
+      "ego-shure-1-17110718"
+     ],
+     "within": 5
+    },
+    {
+     "type": "duration",
+     "q": "How long after that was the old one back on its shelf?",
+     "rule": "Answer in seconds.",
+     "value": 47,
+     "unit": "seconds",
+     "within": 10,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-katrina-1-17105001",
+        1749.9,
+        1755.9
+       ]
+      ],
+      [
+       [
+        "ego-shure-1-17110718",
+        1778.1,
+        1784.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who took it back?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Shure",
+     "accept": [
+      "shure"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "tasha",
+      "lucia",
+      "katrina",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-1-17110718",
+        1778.1,
+        1784.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What was Tasha putting in another trolley just then?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Garlic",
+     "accept": [
+      "garlic",
+      "scallion|scallions",
+      "spring|green onion",
+      "sprout|sprouts|shoot",
+      "leek|leeks|chive|chives",
+      "green vegetable|vegetables|veg|veggies"
+     ],
+     "reject": [
+      "tomato|tomatoes|potato|potatoes",
+      "lettuce|cabbage|carrot|mushroom",
+      "meat|beef|pork",
+      "fruit|apple|banana|juice|milk"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-1-17110718",
+        1778.1,
+        1784.1
+       ],
+       [
+        "ego-jake-1-17110116",
+        1786.2,
+        1794.2
+       ]
+      ],
+      [
+       [
+        "ego-tasha-1-17104400",
+        1806.0,
+        1811.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "q": "Who else of the six was at that trolley?",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "value": [
+      "Alice",
+      "Jake"
+     ],
+     "accept": [
+      [
+       "alice"
+      ],
+      [
+       "jake"
+      ]
+     ],
+     "ordered": false,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      4
+     ],
+     "views": [
+      [
+       [
+        "ego-tasha-1-17104400",
+        1806.0,
+        1811.0
+       ],
+       [
+        "ego-jake-1-17110116",
+        1786.2,
+        1794.2
+       ],
+       [
+        "ego-alice-1-17104818",
+        1799.1,
+        1804.1
+       ]
+      ]
+     ],
+     "complete": "watched"
+    }
+   ]
+  },
+  {
+   "id": "ego-ride-home",
+   "now": "2000-01-01T19:10:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-01"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "How many of the six went home by car after the big supermarket shop on day 1?",
+     "rule": "Give a whole number.",
+     "value": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "follow"
+     ],
+     "combine": true,
+     "views": [
+      [
+       [
+        "ego-jake-1-18000000",
+        2523.0,
+        2583.0
+       ],
+       [
+        "ego-shure-1-18000000",
+        2475.0,
+        2560.0
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched"
+    },
+    {
+     "type": "short_answer",
+     "q": "Where was the rest of the six when the car set off?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "At the metro station",
+     "accept": [
+      "metro|subway|underground|tube",
+      "train|railway|rail|transit|station platform|station",
+      "=station|platform"
+     ],
+     "reject": [
+      "car|taxi"
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-1-18000000",
+        2475.0,
+        2560.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes was the drive?",
+     "rule": "Answer in minutes.",
+     "value": 20,
+     "unit": "minutes",
+     "within": 2,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-1-18000000",
+        2523.0,
+        2583.0
+       ]
+      ],
+      [
+       [
+        "ego-jake-1-19024118",
+        0.1,
+        33.1
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long had the drive there taken?",
+     "rule": "Answer in minutes.",
+     "unit": "minutes",
+     "value": "cant_tell",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order",
+      "compare"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "complete": "watched"
+    },
+    {
+     "type": "duration",
+     "q": "How long after the car stopped did they get the garden gate open?",
+     "rule": "Answer in seconds.",
+     "value": 343,
+     "unit": "seconds",
+     "within": 30,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-1-19024118",
+        0.1,
+        33.1
+       ]
+      ],
+      [
+       [
+        "ego-lucia-1-19025510",
+        350.5,
+        360.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-presents",
+   "now": "2000-01-03T12:36:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-02",
+    "2000-01-03"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions or labels where the dataset has them.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "The housemates meant to swap presents on the evening of day 2. When was it first put off?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Jake says to swap the presents in the morning instead",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "at_utc": [
+      "2000-01-02T22:25:21Z",
+      "2000-01-02T22:25:25Z"
+     ],
+     "seen_on": [
+      "ego-shure-2-22000000"
+     ],
+     "within": 10
+    },
+    {
+     "type": "duration",
+     "q": "About how many hours later was the first present picked?",
+     "rule": "Answer in hours.",
+     "value": 14,
+     "unit": "hours",
+     "within": 0.5,
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-shure-2-22000000",
+        1521.0,
+        1525.0
+       ]
+      ],
+      [
+       [
+        "ego-jake-3-12000000",
+        1879.0,
+        1894.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What was the one that Lucia had worried was no use to a man?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A choker",
+     "accept": [
+      "choker",
+      "necklace"
+     ],
+     "reject": [
+      "bracelet",
+      "shaker",
+      "kit"
+     ],
+     "needs": [
+      "image",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ],
+     "views": [
+      [
+       [
+        "ego-lucia-2-21080718",
+        1518.1,
+        1526.1
+       ]
+      ],
+      [
+       [
+        "ego-jake-3-12000000",
+        1735.0,
+        1792.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who ended up with it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Tasha",
+     "accept": [
+      "tasha"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "lucia",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-12000000",
+        2012.0,
+        2028.0
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Whose present was that first one?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Alice",
+     "accept": [
+      "alice"
+     ],
+     "reject": [
+      "jake",
+      "tasha",
+      "lucia",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-12000000",
+        1879.0,
+        1894.0
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

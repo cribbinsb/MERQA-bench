@@ -4,6 +4,21 @@ import { FootageMap } from './map.js';
 import { Player, ahead } from './player.js';
 
 const FIND = new Set(['find_all', 'find_one', 'find_first', 'find_last']);
+// How short answers and lists are marked. merqa/words.py is the original, and says what the wordings mean.
+const SMALL = new Set('the a an at in on of to by into from inside outside it was is there their his her'.split(' ')), HEDGES = new Set('or either neither nor not maybe perhaps possibly probably unless'.split(' '));
+const single = w => w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const tokens = s => (String(s).normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/’/g, "'").replace(/'s(?![\p{L}\p{N}_])|(?<=s)'(?=\s|$)/gu, '').match(/[\p{L}\p{N}]+/gu) || []).map(single);
+const has = (said, wording) => {
+  const want = wording.replace(/^=/, '').split(/\s+/).map(x => x.toLowerCase().split('|').map(single));
+  return !(wording[0] === '=' && said.some(w => !SMALL.has(w) && !want.flat().includes(w))) && want.every(w => w.some(x => said.includes(x)));
+};
+const says = (reply, accept, reject = []) => { const said = tokens(reply); return said.length > 0 && said.length <= 25 && !said.some(w => HEDGES.has(w)) && !reject.some(w => has(said, w)) && accept.some(w => has(said, w)); };
+const lists = (reply, { accept, reject, ordered }) => {
+  let said = String(reply).split(/[,;\n>→]|\band\b|\bthen\b/).filter(x => x.trim());
+  if (said.length < accept.length) said = said.flatMap(x => x.split(/[+&]/)).filter(x => x.trim());
+  const fit = (i, left) => i === said.length || left.some(k => says(said[i], accept[k], reject) && fit(i + 1, left.filter(x => x !== k)));
+  return said.length === accept.length && (ordered ? said.every((x, i) => says(x, accept[i], reject)) : fit(0, accept.map((_, i) => i)));
+};
 const plain = s => String(s).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
 export class Detail {
@@ -80,8 +95,13 @@ export class Detail {
 
   right(g) {
     const { d, q } = this, v = d.value;
-    if (FIND.has(q.type)) return this.wanted().some(e => e.some(x => x.clip === g.clip && g.t >= x.start - 1 && g.t <= x.end + 1));
-    return g === 'cant_tell' || v === 'cant_tell' ? g === v : q.type === 'read_text' ? [v].flat().some(x => plain(x) === plain(g)) : String(v) === String(g);
+    if (g === 'didnt_happen') return FIND.has(q.type) ? !d.events?.length : v === g;
+    if (FIND.has(q.type)) return this.wanted().some(e => e.some(x => x.clip === g.clip && g.t >= x.start - (d.within || 1) && g.t <= x.end + (d.within || 1)));
+    if (g === 'cant_tell' || v === 'cant_tell') return g === v;
+    if (q.type === 'duration') return g !== '' && Math.abs(Number(g) - v) <= d.within;
+    if (q.type === 'short_answer') return says(g, d.accept, d.reject);
+    if (q.type === 'list') return lists(g, d);
+    return q.type === 'read_text' ? [v].flat().some(x => plain(x) === plain(g)) : String(v) === String(g);
   }
   // Moments in time order. First and last questions want just one of them.
   wanted() {
@@ -103,9 +123,10 @@ export class Detail {
     const kids = [];
     if (q.type === 'choice') kids.push(...Object.entries(d.options).map(([k, t]) => button(k, t, k)));
     else if (q.type === 'yes_no') kids.push(button('yes', 'Yes'), button('no', 'No'));
-    else if (!find && !done) kids.push(h('form', { class: 'type', onsubmit: e => { e.preventDefault(); const v = e.target.v.value.trim(); if (v) pick(v); } }, h('input', { name: 'v', inputmode: q.type === 'count' ? 'numeric' : 'text', placeholder: q.type === 'count' ? 'How many?' : 'What does it say?', 'aria-label': 'Your answer', autocomplete: 'off' }), h('button', { type: 'submit' }, 'Check')));
-    else if (!find) kids.push(h('p', { class: 'value' }, d.value === 'cant_tell' ? 'Can’t tell' : [d.value].flat().join(' or ')));
+    else if (!find && !done) kids.push(h('form', { class: 'type', onsubmit: e => { e.preventDefault(); const v = e.target.v.value.trim(); if (v) pick(v); } }, h('input', { name: 'v', inputmode: q.type === 'count' ? 'numeric' : q.type === 'duration' ? 'decimal' : 'text', placeholder: q.type === 'count' ? 'How many?' : q.type === 'duration' ? `How many ${d.unit}?` : q.type === 'short_answer' ? 'A few words' : q.type === 'list' ? 'Separate them with commas' : 'What does it say?', 'aria-label': 'Your answer', autocomplete: 'off' }), h('button', { type: 'submit' }, 'Check')));
+    else if (!find) kids.push(h('p', { class: 'value' }, d.value === 'cant_tell' ? 'Can’t tell' : q.type === 'duration' ? `${num(d.value)} ${d.unit}, give or take ${num(d.within)}` : q.type === 'list' ? d.value.join(d.ordered ? ', then ' : ', ') : [d.value].flat().join(' or ')));
     if (!find && (['choice', 'yes_no'].includes(q.type) || !done)) kids.push(button('cant_tell', 'Can’t tell from this footage'));
+    if (q.asked_as === 'hard' && !done) kids.push(button('didnt_happen', 'It didn’t happen'));
     if (find && !done) kids.push(h('button', { type: 'button', class: 'main', onclick: () => pick({ ...this.spot }) }, 'It’s at this moment'), h('p', { class: 'hint' }, 'Find it in the footage, stop there, and choose this to check.'));
     if (!done) kids.push(h('button', { type: 'button', class: 'show', onclick: () => this.reveal(true) }, 'Show the answer'));
     else {

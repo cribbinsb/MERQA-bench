@@ -16,6 +16,7 @@ This writes the files below, and they're all a system may see. Give it nothing e
 | `type` | What kind of reply is wanted, see below |
 | `question`, `rule` | The question, and how to settle borderline cases |
 | `picture` | For some questions, a picture that's part of it. `file` is the JPEG to show your system, with the thing meant outlined in yellow. `clip`, `time` and `box` say where it's from. If it's from a recording that isn't in `scope`, or part of it is blurred, there's only `file`. It's never from the footage in `scope` |
+| `unit` | For `duration`: `seconds`, `minutes` or `hours` |
 | `options` | For `choice`: four to eight, lettered from A |
 | `scope` | The footage the question covers: clips with `start` and `end`, or a named collection |
 | `use` | What may be used: `video`, `audio` or both |
@@ -23,7 +24,7 @@ This writes the files below, and they're all a system may see. Give it nothing e
 | `time_limit` | Seconds allowed, if there's a limit |
 | `merge_gap` | Occurrences closer than this many seconds count as one, if given |
 
-**`sequences.json`** holds the multi-part questions, apart from the others. Each has an `id` and `parts`, in order. A part has a `part` number and the same fields as a question.
+**`sequences.json`** holds the multi-part questions, including the hard set, apart from the others. Each has an `id` and `parts`, in order. A part has a `part` number and the same fields as a question.
 
 **Ask the parts one at a time, in the same conversation:**
 
@@ -63,7 +64,7 @@ for sequence in json.load(open("sequences.json")):
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 
-**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. The choice is fixed, so new checks don't change what a run asks. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
+**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. The choice is fixed, so new checks don't change what a run asks. A hard conversation is the exception: it's the version with the most footage. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
 
 ## 2. Get the times right
 
@@ -89,9 +90,13 @@ One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a mu
 | `yes_no` | `answer`: `yes`, `no` or `cant_tell` |
 | `choice` | `answer`: the option's letter, such as `A`, or `cant_tell` |
 | `read_text` | `answer`: the text or `cant_tell` |
+| `duration` | `answer`: a number in the question's `unit`, such as `210` or `3.5`, or `cant_tell` |
+| `short_answer` | `answer`: a place, person or thing in a few words, or `cant_tell`. One answer only: "the kitchen or the hall" is wrong |
+| `list` | `answer`: a list of text with one entry for each item, such as `["Alice", "Jake"]`, or `cant_tell`. In order, if the question asks for an order |
 
 - Each range needs `clip`, `start` and `end`. `confidence` is optional; without it, all ranges are equal and keep the order you sent.
 - **`cant_tell` means the footage doesn't settle the question for anyone.** It isn't a way to say "I'm not sure". It isn't accepted on `find` questions.
+- **`"answer": "didnt_happen"` is allowed on every question.** It says that what the question describes never happened in this footage, for example if it asks when somebody arrived and they never did. On a `find` question it's the same as an empty list.
 - `ranges` may also be sent with an answer, as evidence. That doesn't change the main score, but it's reported.
 - `seconds` is how long the reply took. It's needed only if the question has a `time_limit`; no question does yet.
 - One bad range makes the whole reply invalid, and an invalid or missing reply scores 0.

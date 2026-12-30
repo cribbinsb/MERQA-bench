@@ -54,6 +54,7 @@ class Dataset:
     layouts: dict = field(default_factory=dict)  # dataset -> where its cameras are, for the few that have it
 
     verification: dict = field(default_factory=dict)  # question id -> its status, version and who checked which version; see History.verified
+    known: dict = field(default_factory=dict, repr=False, compare=False)  # collections already worked out by scope()
 
     @classmethod
     def load(cls, questions_dir, sources_dir, answers=True):
@@ -74,11 +75,17 @@ class Dataset:
         """The question's scope as a list of (clip, start, end), with collections expanded."""
         out = []
         for e in question["scope"]:
-            for x in self.collections[e["collection"]] if "collection" in e else [e]:
-                if isinstance(x, str):
-                    x = {"clip": x}
-                out.append((x["clip"], float(x.get("start", 0)), float(x.get("end", self.duration(x["clip"])))))
+            if "collection" not in e:
+                out += self.spans([e])
+                continue
+            entries, old = self.collections[e["collection"]], self.known.get(e["collection"])
+            if not old or old[0] is not entries or old[1] != len(entries):  # the big ones have 10,000 recordings, and every check asks for them
+                old = self.known[e["collection"]] = entries, len(entries), self.spans(entries)
+            out += old[2]
         return out
+
+    def spans(self, entries):
+        return [(x, 0.0, float(self.duration(x))) if isinstance(x, str) else (x["clip"], float(x.get("start", 0)), float(x.get("end", self.duration(x["clip"])))) for x in entries]
 
     def picture(self, question):
         """Where the question's picture is cut from: {"clip", "time", "box"}, and any "blur". None if it has none, or it's kept with an answer that isn't loaded."""
@@ -101,8 +108,8 @@ class Dataset:
 
     def labels(self):
         """Fingerprint of the questions and answers together. Scores compare only when it matches."""
-        keep = ("events", "ignore", "value", "evidence")
-        return digest(sorted([i, self.asked(q), q["category"], q["taxonomy"], {k: self.answers[i].get(k) for k in keep}] for i, q in self.questions.items()))
+        keep, more = ("events", "ignore", "value", "evidence"), ("accept", "reject", "within", "ordered")
+        return digest(sorted([i, self.asked(q), q["category"], q["taxonomy"], {k: self.answers[i].get(k) for k in keep} | {k: self.answers[i][k] for k in more if k in self.answers[i]}] for i, q in self.questions.items()))
 
     def clock(self, clip):
         """Wall-clock time of the clip's first second, as a number, or None."""

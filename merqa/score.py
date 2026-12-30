@@ -8,9 +8,11 @@ import random
 import unicodedata
 from collections import defaultdict
 
+from . import words
 from .taxonomy import APART, AXES, CATEGORIES, FIND_TYPES, place, supported
 
 CANT_TELL = "cant_tell"
+DIDNT_HAPPEN = "didnt_happen"  # allowed on every question, like cant_tell, so that neither is a clue
 RANKED = ("ap", "found5", "found12", "found50", "reached_half", "wrong_per_hour")
 SURVEILLANCE = ("cctv", "indoor")
 EPS = 1e-6  # seconds; times like 265.91 - 255.91 don't come out as exactly 10
@@ -33,6 +35,13 @@ def is_found(r, view, clip_scope):
     if overlap(r, view) < min(length(view) / 2, 5) - EPS:
         return False
     return iou(r, view) > 0.5 or length(r) <= min(max(10, 3 * length(view)), clip_scope / 2) + EPS
+
+
+def is_near(within):
+    """For "when did it happen" questions: the range touches the event or comes within the margin of it, and is no longer than one that finds it may be."""
+    def rule(r, view, clip_scope):
+        return r[0] == view[0] and r[1] < view[2] + within and r[2] > view[1] - within and (iou(r, view) > 0.5 or length(r) <= min(max(10, 3 * length(view)), clip_scope / 2) + EPS)
+    return rule
 
 
 def is_bounded(r, view, clip_scope):
@@ -191,17 +200,31 @@ def clean_reply(question, reply):
     answer = reply.get("answer")
     if isinstance(answer, str) and answer.strip().casefold() == CANT_TELL:
         answer = CANT_TELL
+    if isinstance(answer, str) and answer.strip().casefold().replace("’", "'") in (DIDNT_HAPPEN, "didn't happen"):
+        answer = DIDNT_HAPPEN
     if question["type"] in FIND_TYPES:
-        if "ranges" not in reply:
+        if "ranges" not in reply and answer != DIDNT_HAPPEN:  # which says the same as an empty list
             return None
     elif answer is None or isinstance(answer, bool):
         return None
-    elif question["type"] == "count" and answer != CANT_TELL:
+    elif answer in (CANT_TELL, DIDNT_HAPPEN):
+        pass
+    elif question["type"] == "count":
         if isinstance(answer, float) and not answer.is_integer():
             return None
         try:
             answer = int(answer)
         except (TypeError, ValueError, OverflowError):
+            return None
+    elif question["type"] == "duration":
+        try:
+            answer = float(answer)
+        except (TypeError, ValueError, OverflowError):
+            return None
+        if not math.isfinite(answer) or answer < 0:
+            return None
+    elif question["type"] == "list" and isinstance(answer, list):
+        if not answer or not all(isinstance(x, str) and x.strip() for x in answer):
             return None
     elif not isinstance(answer, (str, int)):
         return None
@@ -237,15 +260,24 @@ def score_question(ds, question, answer, reply):
         wanted = events if kind == "find_one" else [want]
         one = Matcher(wanted, [], ds.scope(question))
         cut = [one.cut(r) for r in ranges]
-        ok = [bool(r and one.hits(r)) for r in cut]
+        rule = is_near(answer["within"]) if "within" in answer else is_found
+        ok = [bool(r and one.hits(r, rule)) for r in cut]
         out["score"] = float(bool(ok) and ok[0])
         out["bounded"] = float(bool(cut) and bool(cut[0]) and bool(one.hits(cut[0], is_bounded)))
         out["top5"], out["top12"] = float(any(ok[:5])), float(any(ok[:12]))
     else:
         value = answer["value"]
         out["answer"] = given
-        if kind == "read_text" and CANT_TELL not in (value, given):
+        if {CANT_TELL, DIDNT_HAPPEN} & {x for x in (value, given) if isinstance(x, str)}:
+            out["score"] = float(given == value)
+        elif kind == "read_text":
             out["score"] = text_score(str(given), value)
+        elif kind == "duration":
+            out["score"] = float(abs(given - value) <= answer["within"] + EPS)
+        elif kind == "short_answer":
+            out["score"] = float(words.matches(given, answer["accept"], answer.get("reject", ())))
+        elif kind == "list":
+            out["score"] = float(words.list_matches(given, answer["accept"], answer.get("ordered", False), answer.get("reject", ())))
         else:
             out["score"] = float(str(given).strip().casefold() == str(value).casefold())
         if events:
@@ -295,17 +327,17 @@ def resample(rows, stat, n=1000, seed=0):
     return [out[int(0.025 * len(out))], out[min(len(out) - 1, int(0.975 * len(out)))]] if out else None
 
 
-def score_sequences(rows, samples=1000):
-    """The share of sequences with every part right, among those the system's profile covers."""
+def score_sequences(rows, samples=1000, level=None):
+    """The share of sequences of one level with every part right, among those the system's profile covers."""
     g = defaultdict(list)
     for r in rows:
-        if r.get("sequence"):
+        if r.get("sequence") and r.get("level") == level:
             g[r["sequence"]["id"]].append(r)
     whole = [{"group": v[0]["group"], "in_range": v[0]["in_range"], "score": float(all(r["score"] >= 1 - EPS for r in v))} for v in g.values()]
     inside, parts = [w for w in whole if w["in_range"]], [r for v in g.values() for r in v if r["in_range"]]
     all_right = lambda x: mean([w["score"] for w in x])
     return {"n": len(whole), "n_in_range": len(inside), "score": all_right(inside), "range": resample(inside, all_right, samples), "parts": len(parts),
-            "first_parts": mean([r["score"] for r in parts if r["sequence"]["part"] == 1]), "later_parts": mean([r["score"] for r in parts if r["sequence"]["part"] > 1])}
+            "first_parts": mean([r["score"] for r in parts if r["sequence"]["part"] == 1]), "later_parts": mean([r["score"] for r in parts if r["sequence"]["part"] > 1]), "all_parts": mean([r["score"] for r in parts])}
 
 
 def score_all(ds, replies, profile=None, samples=1000):
@@ -324,6 +356,8 @@ def score_all(ds, replies, profile=None, samples=1000):
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
         if s:
             r["sequence"] = {"id": s["id"], "part": s["part"]}
+        if q.get("level"):
+            r["level"] = q["level"]
         every.append(r)
     rows = alone(every)
     inside = [r for r in rows if r["in_range"]]
@@ -356,7 +390,7 @@ def score_all(ds, replies, profile=None, samples=1000):
                       "said_wrongly": mean([float(r["answer"] == CANT_TELL) for r in answered if r["truth"] != CANT_TELL]),
                       "times_said": len(said)},
         "axes": {ax: {v: block([r for r in rows if (r[ax] or "?") == v]) for v in vals} for ax, vals in axes.items()},
-        "sequences": score_sequences(every, samples), "profile": profile, "rows": every,
+        "sequences": score_sequences(every, samples), "hard": score_sequences(every, samples, "hard"), "profile": profile, "rows": every,
     }
 
 

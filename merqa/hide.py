@@ -6,7 +6,7 @@ and merqa score turns the codes back. For held-out questions, set MERQA_SALT to 
 import hashlib
 import os
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 
 def salt():
@@ -57,12 +57,22 @@ BEST = ("passed", "passed_model", "evidence_model", "doubted", "flagged", "outda
 
 
 def one_each(ds, checked=False):
-    """Drop all but one of the questions made from the same original, because one would give away the other. Sequences are left alone.
+    """Drop all but one of the questions made from the same original, because one would give away the other. Of a sequence asked over
+    several amounts of footage, the one with the most is kept, or with checked, the one whose parts' checks went best. Other sequences are left alone.
 
     The pick is fixed, so later checks don't change which questions a run asks. With checked, the copy whose check went best comes first.
     """
     rank = (lambda i: BEST.index(ds.verification[i]["status"])) if checked else lambda i: 0
-    families = defaultdict(list)
+    families, many, worst = defaultdict(list), defaultdict(dict), Counter()
+    for i, q in ds.questions.items():
+        if q.get("sequence"):
+            if q["sequence"]["part"] == 1:
+                many[q.get("nest") or i][q["sequence"]["id"]] = q
+            worst[q["sequence"]["id"]] += rank(i)
+    lost = {s for v in many.values() if len(v) > 1 for s in v if s != min(v, key=lambda s: (worst[s], -sum(e - b for _, b, e in ds.scope(v[s])), s))}
+    for i in [i for i, q in ds.questions.items() if q.get("sequence") and q["sequence"]["id"] in lost]:
+        del ds.questions[i]
+        ds.answers.pop(i, None)
     for i, q in ds.questions.items():
         if q.get("sequence"):  # it needs all its parts, and it's scored apart
             continue

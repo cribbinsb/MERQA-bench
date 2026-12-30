@@ -7,7 +7,7 @@ A part to find something also has "in_words" in its answer. It says what the rig
 """
 from collections import defaultdict
 
-from .score import CANT_TELL
+from .score import CANT_TELL, DIDNT_HAPPEN
 from .taxonomy import FIND_TYPES
 
 KEYS = {"id", "part", "of", "builds_on"}
@@ -51,7 +51,7 @@ def told(ds, q):
     out = []
     for e in ds.before(q):
         a, v = ds.answers[e["id"]], ds.answers[e["id"]].get("value")
-        words = a.get("in_words") or ("It never happens" if v is None and not a.get("events") else "The footage can't settle it" if v == CANT_TELL else (e.get("options") or {}).get(v, v))
+        words = a.get("in_words") or ("It never happens" if v is None and not a.get("events") else "The footage can't settle it" if v == CANT_TELL else "It never happens" if v == DIDNT_HAPPEN else ", ".join(v) if isinstance(v, list) else f"{v} {e['unit']}" if e.get("unit") else (e.get("options") or {}).get(v, v))
         out.append({"part": e["sequence"]["part"], "question": e["question"], **({"rule": e["rule"]} if e.get("rule") else {}), "right_answer": words})
     return out
 
