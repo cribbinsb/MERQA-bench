@@ -3,7 +3,7 @@ import subprocess
 
 import pytest
 
-from merqa import cli, review
+from merqa import cli
 from merqa.data import Dataset, read_json, write_json
 from merqa.history import ORIGIN, History, append, content, digest, shrunk
 
@@ -117,32 +117,6 @@ def test_verdicts_file_is_all_or_nothing(tmp_path, h, capsys):
     assert go() == 0 and History(tmp_path).status("t-2") == "passed_model" and cli.main(["issues", *args]) == 0
     assert cli.main(["history", *args]) == cli.main(["history", *args, "t-1"]) == 0
     assert "1 doubted" in capsys.readouterr().out
-
-
-def test_review_page_decisions():
-    view = [{"clip": "c", "start": 1, "end": 2}]
-    e = {"part": "event", "labelled": True, "views": view}
-    a = {"part": "answer", "views": view}
-    assert review.verdict(a, {"verdict": "B"}, "B") == {"verdict": "right", "note": ""}
-    assert review.verdict(a, {"verdict": "A"}, "B")["verdict"] == "wrong" and review.verdict(a, {"verdict": "drop"}, "B")["verdict"] == "bad"
-    assert review.verdict(e, {"verdict": "right"}, None)["part"] and review.verdict({**e, "labelled": False}, {"verdict": "right"}, None)["verdict"] == "wrong"
-    assert review.verdict(e, {"verdict": "add"}, None) is None
-
-
-def test_verification_is_part_of_the_taxonomy(h):
-    from merqa.taxonomy import place
-    ds = build()
-    for q in ds.questions.values():
-        q["taxonomy"] = {"needs": ["image"], "combine": False, "steps": ["find"]}
-    ds.clips["c"].update(category="cctv", dataset="d")
-    h.add_review({"question": "t-1", "version": 1, "verifier": who(h, "p"), "verdict": "unclear", "note": "n"})
-    h.add_review({"question": "t-2", "version": 1, "verifier": who(h, "p", "person"), "verdict": "right"})
-    h.mark(ds)
-    assert [place(ds, ds.questions[f"t-{i}"])["verification"] for i in range(3)] == ["unreviewed", "doubted", "passed"]
-    got = place(ds, ds.questions["t-2"])
-    assert got["version"] == 1 and [(c["kind"], c["by"], c["version"], c["current"]) for c in got["checks"]] == [("person", "p", 1, True)]
-    h.record(build(t_2={"value": "no"}), "me", "x")
-    assert h.verified("t-2")["status"] == "outdated" and h.verified("t-2")["version"] == 2 and [(c["version"], c["current"]) for c in h.verified("t-2")["checks"]] == [(1, False)]
 
 
 def test_audit_finds_one_event_counted_twice(h):

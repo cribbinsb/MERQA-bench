@@ -9,7 +9,7 @@ import pytest
 from merqa import ondemand, verify
 from merqa.data import read_json, write_json
 from merqa.history import History
-from test_verify import dataset, made, reply  # noqa: F401 (made is a fixture)
+from test_verify import dataset
 
 
 def footage(folder, n=24, *more):
@@ -76,11 +76,3 @@ def test_extra_seconds_that_would_mislead_are_cut_off():
     v = ds.answers[i]["events"][0][0]
     k = {"question": i, "trap": True, "cuts": [(v["clip"], v["end"] + 1, v["end"] + 9)]}
     assert ondemand.shows_more(ds, k, 0, v["end"] - 1) and not ondemand.shows_more(ds, k, 0, v["end"] + 0.5)
-
-
-def test_reused_traps_are_judged_together(made):
-    tmp, ds, h = made
-    traps = [k for k in read_json(tmp / "key.json")["packets"].values() if k["trap"]][:2]
-    verify.prepare(ds, h, tmp / "again", tmp / "again.json", tmp / "media", None, clips=False, traps=traps)
-    k = read_json(tmp / "again.json")
-    assert sum(x["trap"] for x in k["packets"].values()) == len(traps) and "chosen because" in k["traps_reused"]

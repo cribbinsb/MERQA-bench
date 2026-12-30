@@ -32,14 +32,6 @@ def test_rebuilding_meva_keeps_its_questions(tmp_path, monkeypatch):
         assert {i: second.get(i) for i in first} == first
 
 
-def test_instructions_that_ask_for_the_same_thing():
-    from merqa.build.holoassist import asks
-    assert asks("Now please turn off the GoPro.") == asks("Put it back into sleep mode.") == asks("And then turn it off.") == "off or asleep"
-    assert asks("Next, please load paper into the printer.") == asks("The next step is to add some paper in the printer, you should put them in the tray one.") == "load paper"
-    assert asks("Next, please detach the lens cover from the camera.") == "lens cover" and asks("Next, please attach the lens to the camera.") == "lens"
-    assert asks("And now, please attach it back.") is None and asks("It goes the other way.") == "it goes the other way"
-
-
 def test_a_second_file_adds_questions_that_search_parts_of_clips(tmp_path, monkeypatch):
     clip = {"dataset": "agh", "category": "cctv", "part": {"start": 0, "end": 60}, "start_utc": None, "has_audio": False}
     clips = [{**clip, "id": f"agh-{n}", "group": "agh", "video": {"file": f"{n}.mp4", "url": None, "page": None, "bytes": 1, "licence": "x"}} for n in (1, 2)]

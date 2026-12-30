@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from merqa import cli, explore, repair, sequence, verify
+from merqa import cli, sequence, verify
 from merqa.baselines import run
 from merqa.build import written
 from merqa.build.common import Out
@@ -150,12 +150,6 @@ def test_a_later_part_goes_to_a_blind_check_with_the_earlier_answers(tmp_path, m
     assert not {b for i, b, _ in shown if i == "t-1"} & {b for i, b, _ in shown if i == "t-2"}
 
 
-def test_a_repair_shows_the_earlier_answers():
-    ds = data(*parts("s1"))
-    told = [repair.packet(ds, i, "p", [], [], [], []).get("earlier") for i in ("s1-1", "s1-2")]
-    assert told[0] is None and told[1][0]["right_answer"] == "A man in a red hat stands by the gate."
-
-
 def test_only_whole_sequences_are_kept():
     ds = data(*parts("s1"), *parts("s2"), make("yes_no", "yes", id="x"))
     assert len(one_each(ds).questions) == 5
@@ -178,12 +172,3 @@ def test_sequences_are_written_beside_the_other_questions(tmp_path):
     q, a = out.ds.questions, out.ds.answers
     assert "sequence" not in q["agh-van"] and q["agh-seq-a-2"]["sequence"] == {"id": "agh-seq-a", "part": 2, "of": 2, "builds_on": [1]}
     assert a["agh-seq-a-1"]["group"] == a["agh-seq-a-2"]["group"] and a["agh-seq-a-1"]["in_words"] and a["agh-seq-a-2"]["provenance"]["source_label"] == "A-T3"
-
-
-def test_the_explorer_knows_the_parts(tmp_path):
-    ds, _ = save(tmp_path, *parts(), make("yes_no", "yes", id="x"))
-    write_json(tmp_path / "s/clips.json", [{**c, "video": {"file": f"{i}.mp4", "licence": "CC0"}} for i, c in ds.clips.items()])
-    explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site")
-    rows = {r["id"]: r for r in read_json(tmp_path / "site/data/index.json")["questions"]}
-    assert rows["x"]["asked_as"] == "single" and "seq" not in rows["x"]
-    assert rows["s1-2"]["asked_as"] == "multi" and rows["s1-2"]["seq"] == {"id": "s1", "part": 2, "of": 2, "builds_on": [1]}

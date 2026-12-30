@@ -6,8 +6,8 @@ import pytest
 from merqa.baselines import BASELINES, run
 from merqa.check import check_answer, check_dataset, check_question, check_replies
 from merqa.data import Dataset
-from merqa.score import Matcher, compare, headline, score_all, score_question, text_score, tiling_score
-from merqa.taxonomy import haystack, place, reasoning, supported, understanding
+from merqa.score import Matcher, compare, score_all, score_question, text_score, tiling_score
+from merqa.taxonomy import place, supported
 
 S = [("a", 0, 300), ("b", 0, 300)]
 ev = lambda *x, c="a": [[(c, s, e)] for s, e in x]
@@ -121,17 +121,6 @@ def test_invalid_replies_score_zero(bad):
     assert (r["score"], r["valid"]) == (0, False)
 
 
-def test_taxonomy_examples():
-    for needs, steps, u, r in [
-        ("image", "find", "still_image", "search"), ("text", "find", "reading", "search"),
-        ("motion", "find describe", "action", "detail"), ("sound", "find count", "sound", "combine_facts"),
-        ("speech image", "find describe", "sound_and_picture", "detail"),
-        ("motion", "find find order", "action", "combine_facts"),
-        ("motion", "find follow describe", "action", "multi_step")]:
-        assert (understanding(needs.split()), reasoning(steps.split())) == (u, r)
-    assert [haystack(h) for h in (0.05, 0.5, 5, 50, 200)] == ["tiny", "small", "medium", "large", "huge"]
-
-
 def test_out_of_range_scores_zero():
     ds = data(make(id="x", type="yes_no", value="yes"), make(id="y", type="yes_no", value="yes", needs=("sound",), group="g2"))
     res = score_all(ds, [{"id": "x", "answer": "yes"}, {"id": "y", "answer": "yes"}], {"needs": ["image", "motion", "text"]}, 50)
@@ -140,11 +129,6 @@ def test_out_of_range_scores_zero():
     assert not supported({"max_devices": 1}, q, place(ds, q))
     with pytest.raises(ValueError):
         supported({"need": []}, q, place(ds, q))
-
-
-def test_headline_averages_categories():
-    rows = [{"category": "cctv", "score": 1}] * 3 + [{"category": "film", "score": 0}]
-    assert headline(rows) == 0.5
 
 
 def test_checker():

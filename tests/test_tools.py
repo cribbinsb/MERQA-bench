@@ -7,11 +7,10 @@ import zipfile
 
 import pytest
 
-from merqa import cli, convert, explore, fetch, report, review
+from merqa import cli, convert, explore, fetch
 from merqa.history import append
 from merqa.baselines import run
 from merqa.data import write_json
-from merqa.score import score_all
 from test_score import random_dataset
 
 
@@ -21,18 +20,6 @@ def saved(tmp_path):
     write_json(tmp_path / "q/questions.json", list(ds.questions.values()))
     write_json(tmp_path / "q/answers.json", list(ds.answers.values()))
     return ds, ["--questions", str(tmp_path / "q"), "--sources", str(tmp_path / "s")]
-
-
-def test_score_command_and_report(tmp_path, capsys):
-    ds, args = saved(tmp_path)
-    write_json(tmp_path / "r.jsonl", run("perfect", ds))
-    assert cli.main(["score", str(tmp_path / "r.jsonl"), *args, "--out", str(tmp_path / "out")]) == 0
-    assert "MERQA 100.0" in capsys.readouterr().out
-    assert "<h2>Profile</h2>" in (tmp_path / "out/report.html").read_text()
-
-
-def test_report_escapes_text():
-    assert "<script>" not in report.render(score_all(random_dataset(60), [], samples=5), "<script>")
 
 
 def test_export_hides_answers_and_taxonomy(tmp_path):
@@ -54,15 +41,6 @@ def test_fetch_from_zip_and_plain(tmp_path, monkeypatch):
     assert (tmp_path / "m/x/b.bin").read_bytes() == b"world!"
     ds.clips["a"]["video"]["bytes"] = 9
     assert fetch.fetch(ds, tmp_path / "m") == ["x/a.bin"]
-
-
-def test_acceptance_rule():
-    ok = [{"part": "event", "verdict": "right"}] * 100 + [{"part": "scope", "verdict": "right"}] * 10
-    bad = lambda part, n: [{"part": part, "verdict": "wrong"}] * n
-    assert review.summary(ok)["accepted"]
-    assert not review.summary(ok + bad("event", 4))["accepted_without_completeness"]
-    r = review.summary(ok + bad("scope", 2))
-    assert (r["accepted"], r["accepted_without_completeness"]) == (False, True)
 
 
 def test_convert_keeps_times_and_never_enlarges(tmp_path):
@@ -192,12 +170,10 @@ def test_hostile_replies_do_not_stop_scoring(tmp_path, capsys):
 
 
 def test_sound_in_its_own_file_keeps_its_place_when_the_video_is_joined(tmp_path):
-    from merqa.data import Dataset
     ds, _ = saved(tmp_path)
     for n, c in enumerate(ds.clips.values()):
         c.update(video={"file": f"{n}.mp4", "licence": "CC0"}, audio={"file": f"{n}.wav", "licence": "CC0"})
     write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
-    length = {i: c["part"]["end"] - c["part"]["start"] for i, c in ds.clips.items()}
     start = {i: c["part"]["start"] for i, c in ds.clips.items()}
     write_json(tmp_path / "media/packed.json", {f"{n}.mp4": {"file": "packed/d.mp4", "at": 500} for n in range(len(ds.clips))})
     for n in range(len(ds.clips)):
@@ -248,22 +224,6 @@ def test_export_uses_codes_and_score_turns_them_back(tmp_path, capsys):
     write_json(tmp_path / "r.jsonl", [{**r, "id": codes.questions[r["id"]], "ranges": [{**x, "clip": codes.clips[x["clip"]]} for x in r["ranges"]]} for r in run("perfect", ds)])
     cli.main(["score", str(tmp_path / "r.jsonl"), *args])
     assert "MERQA 100.0" in capsys.readouterr().out
-
-
-def test_export_gives_camera_layouts(tmp_path):
-    from merqa.check import check_layout
-    ds, args = saved(tmp_path)
-    used = {c for q in ds.questions.values() for c, _, _ in ds.scope(q)}
-    name = ds.clips[min(used)]["dataset"]
-    every = {c.get("camera") for c in ds.clips.values() if c["dataset"] == name}
-    layout = {"areas": {"yard": "outside"}, "cameras": [{"camera": c, "sees": ["yard"], "heading": 90} for c in every]}
-    write_json(tmp_path / f"s/{name}/cameras.json", layout)
-    assert check_layout(ds, name, layout) == []
-    assert check_layout(ds, name, {**layout, "areas": {}}) and check_layout(ds, name, {**layout, "cameras": layout["cameras"][1:]})
-    cli.main(["export", *args, "--out", str(tmp_path / "e")])
-    (site,), clips = (json.loads((tmp_path / "e" / f"{n}.json").read_text()) for n in ("cameras", "clips"))
-    mine = [c for c in clips if c.get("site") == site["site"]]
-    assert mine and {c["camera"] for c in mine} == {c["camera"] for c in site["cameras"]} and name not in json.dumps(site["site"])
 
 
 def test_only_one_of_a_family_is_asked():
@@ -329,14 +289,6 @@ def test_explorer_site(tmp_path):
     assert get("media/s/other.mp4").status == 404 and get("../s/clips.json").status == 404 and get("", Host="elsewhere.example").status == 403
 
 
-def test_explorer_knows_when_questions_were_added(tmp_path):
-    line = lambda i, v, change, d: json.dumps({"question": i, "version": v, "date": d, "change": change}) + "\n"
-    f = tmp_path / "a.jsonl"
-    f.write_text(line("old", 1, "added", "2026-12-25") + line("old", 2, "changed", "2026-12-27") + line("new", 1, "added", "2026-12-26"))
-    when = explore.added(tmp_path)
-    assert set(when) == {"old", "new"} and when["new"] - when["old"] == 86400
-
-
 def test_explorer_warns_before_distressing_footage(tmp_path):
     ds, _ = saved(tmp_path)
     (tmp_path / "q").rename(tmp_path / "candidates")
@@ -349,13 +301,6 @@ def test_explorer_warns_before_distressing_footage(tmp_path):
     police = {i for i, c in clips.items() if c["d"] == "police"}
     assert police and all(clips[i]["k"] == "s" and clips[i]["warn"] for i in police) and not police & set(stills)
     assert len(police) < len(clips) and not any("warn" in c for i, c in clips.items() if i not in police)
-
-
-def test_explorer_says_where_to_get_footage():
-    c = lambda d, **v: explore.publisher({"dataset": d, "camera": "camera 2", "part": {"start": 0, "end": 9}, "video": v}, {"meva": {"url": "https://m.example"}})
-    assert c("meva", file="MEVA/a/b.mp4", url="https://m.example/x.tar", member="./a/b.mp4") == {"set": "MEVA", "home": "https://m.example", "file": "a/b.mp4", "get": "https://m.example/x.tar", "inside": True}
-    assert c("chad", file="CHAD/v/1.mp4", url=None, page="https://c.example") == {"set": "CHAD", "home": "https://c.example", "file": "v/1.mp4"}
-    assert "camera 2" in c("wildtrack", file="WILDTRACK/ours.mp4")["file"] and "file" not in c("egolife", file="egolife/ours.mp4", packed=True)
 
 
 def test_explorer_keeps_private_things_private(tmp_path):

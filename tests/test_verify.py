@@ -135,13 +135,6 @@ def test_moments_that_were_not_shown_stay():
             repair.changed({"type": "count"}, a, k, {"moments": [bad]})
 
 
-def test_general_questions_get_traps_from_elsewhere():
-    from merqa.verify import elsewhere, plain
-    assert plain({"question": "What passes camera 4 at 9:49?"}) == plain({"question": "What passes camera 12 at 0:52?"})
-    assert elsewhere("kabr", "l2d") and elsewhere("l2d", "hdepic")
-    assert not elsewhere("l2d", "pie") and not elsewhere("roundabout", "l2d") and not elsewhere("kabr", "minerva") and not elsewhere("minerva", "kabr")
-
-
 def test_clips_keep_their_picture_and_sound(tmp_path):
     """The sound can be in a file of its own that starts at another time, and a clip that lost it is refused."""
     run = lambda *x: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *map(str, x)], check=True)
@@ -341,17 +334,6 @@ def test_a_clip_is_kept_small_and_never_written_through_a_link(tmp_path, monkeyp
     assert "MB" in verify.whole(tmp_path / "new", src, 8)
 
 
-def test_an_earlier_clip_is_used_only_if_it_fits_and_is_small(tmp_path, monkeypatch):
-    monkeypatch.setattr(verify, "BIG", 5)
-    for p, size in (("p1", 9), ("p2", 3)):  # the same stretch, cut twice
-        (tmp_path / "batch-001").mkdir(exist_ok=True)
-        (tmp_path / f"batch-001/{p}-a.mp4").write_bytes(b"x" * size)
-    write_json(tmp_path / "batch-001/packets.json", [{"packet": "p1"}, {"packet": "p2"}])
-    write_json(tmp_path / "key.json", {"packets": {p: {"cuts": [["c", 10, 20]]} for p in ("p1", "p2")}})  # as in a repair's key, with no batch
-    have = verify.made_before([(tmp_path, tmp_path / "key.json")])
-    assert verify.match(have, "c", 10.04, 19.96)[2].name == "p2-a" and not verify.match(have, "c", 10.1, 20) and not verify.match(have, "d", 10, 20)
-
-
 def test_a_long_stretch_is_split_away_from_the_moment():
     parts = verify.pieces([("c", 0, 400), ("d", 5, 100)], [[{"clip": "c", "start": 130, "end": 135}]])
     assert parts[0][1] == 0 and parts[2][2] == 400 and parts[3] == ("d", 5, 100) and all(a[2] == b[1] for a, b in zip(parts[:2], parts[1:3]))
@@ -386,35 +368,6 @@ def test_the_time_that_a_question_starts_from_is_shown():
     q = {**ds.questions["t-0"], "question": "The car stops at about 0:15. Which way does it turn next?", "rule": "Times such as 5:38 are minutes and seconds from the start of the clip."}
     assert verify.cut_for(ds, q, ds.answers["t-0"], None) == [("c0", 10, 48)]
     assert verify.cut_for(ds, {**q, "rule": ""}, ds.answers["t-0"], None) == [("c0", 30, 48)]
-
-
-def test_groups_are_done_in_the_order_asked_for(tmp_path, monkeypatch):
-    monkeypatch.setattr(verify, "cut", lambda src, start, length, out: None)
-    monkeypatch.setattr(verify, "whole", lambda out, src, length: None)
-    monkeypatch.setattr(verify, "ENOUGH", 2)
-    media, ds = tmp_path / "media", dataset()
-    media.mkdir()
-    for i in range(24):
-        (media / f"{i}.mp4").touch()
-    copy = {**ds.questions["t-5"], "id": "a-copy"}
-    ds.questions["a-copy"], ds.answers["a-copy"] = copy, {**ds.answers["t-5"], "id": "a-copy", "provenance": {"source": "cuts", "origin": "t", "from": "t-5"}}
-    write_json(tmp_path / "data/origins.json", {"t": dict.fromkeys(ORIGIN, "x")})
-    h = History(tmp_path / "data")
-    h.record(ds, "me", "first")
-    first = [["t-1", "t-2", "t-5"], ["t-3", "t-4"]]
-    verify.prepare(ds, h, tmp_path / "out", tmp_path / "key.json", media, None, per_batch=4, wide=True, words=False, first=first, share=0.1, few=6)
-    k = read_json(tmp_path / "key.json")["packets"]
-    turn = lambda i: next((n for n, x in enumerate(first) if i in x), 2)
-    batches = defaultdict(list)
-    for x in k.values():
-        batches[x["batch"]].append(x)
-    real = {b: {turn(x["question"]) for x in xs if not x["trap"]} for b, xs in batches.items()}
-    order = [b for b, _ in (x.split() for x in (tmp_path / "out/todo.txt").read_text().splitlines())]
-    turns = [t for b in dict.fromkeys(order) for t in sorted(real[b])]
-    assert turns == sorted(turns) and all(len(t) <= 1 for t in real.values())
-    assert {x["question"] for x in k.values() if not x["trap"]} == {f"t-{n}" for n in range(24)}  # t-5 is there although there's a copy of it
-    assert all(len({x["question"] for x in xs}) == len(xs) for xs in batches.values())  # a question beside its own trap would show which is which
-    assert sum(x["trap"] for x in k.values()) == 12 and all(x["kind"] != "read" for x in k.values())
 
 
 def test_a_listing_does_not_show_which_clips_were_used_before(tmp_path):

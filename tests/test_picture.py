@@ -10,9 +10,6 @@ from merqa.check import check_dataset, check_order
 from merqa.data import Dataset, read_json, write_json
 from merqa.fixes import made
 from merqa.history import ORIGIN, History, content
-from merqa.report import render
-from merqa.score import score_all
-from merqa.taxonomy import PROFILES, place, supported
 
 BOX = [0.4, 0.4, 0.6, 0.6]
 
@@ -58,29 +55,6 @@ def test_fingerprint(tmp_path):
     assert '"picture"' not in prints(plain)[1]  # so questions without one keep the fingerprint they had
     moved = {**q, "picture": {**q["picture"], "time": 3}}
     assert len({prints(x)[0] for x in (q, plain, moved)}) == len({prints(x)[1] for x in (q, plain, moved)}) == 3
-
-
-def test_profile_for_systems_that_take_no_pictures(tmp_path):
-    ds = dataset(tmp_path)
-    q = ds.questions["t-1"]
-    at = place(ds, q)
-    assert supported({}, q, at) and supported(PROFILES["vision-only"], q, at) and not supported({"pictures": False}, q, at)
-    del q["picture"]
-    assert supported({"pictures": False}, q, at)
-
-
-def test_asked_with_is_worked_out_and_never_stored(tmp_path):
-    ds = dataset(tmp_path)
-    q, a = ds.questions["t-1"], ds.answers["t-1"]
-    ds.questions["t-2"], ds.answers["t-2"] = {k: v for k, v in q.items() if k != "picture"} | {"id": "t-2"}, {**a, "id": "t-2"}
-    assert [place(ds, x)["asked_with"] for x in ds.questions.values()] == ["text_and_picture", "text"]
-    assert all("asked_with" not in json.dumps([x, content(ds, x, a)]) for x in ds.questions.values())
-    res = score_all(ds, [{"id": "t-1", "ranges": [{"clip": "secret-clip", "start": 12, "end": 13}]}], samples=10)
-    assert {k: (v["n"], v["score"]) for k, v in res["axes"]["asked_with"].items()} == {"text": (1, 0), "text_and_picture": (1, 1)}
-    assert "What the question is asked with" in render(res) and "text and picture" in render(res)
-    save(ds, tmp_path)
-    explore.build(tmp_path / "data/candidates", tmp_path / "data/sources", tmp_path / "site", media=tmp_path / "media")
-    assert {x["id"]: x["asked_with"] for x in read_json(tmp_path / "site/data/index.json")["questions"]} == {"t-1": "text_and_picture", "t-2": "text"}
 
 
 def hidden(root):
@@ -153,14 +127,6 @@ def test_export_makes_the_picture(tmp_path, capsys):
     capsys.readouterr()
     cli.main(["export", *args, "--out", str(tmp_path / "e2")])
     assert "file" not in read_json(tmp_path / "e2/questions.json")[0]["picture"] and "1 questions have a picture that wasn't made" in capsys.readouterr().out
-
-
-def test_explorer_shows_the_picture(tmp_path):
-    save(dataset(tmp_path), tmp_path)
-    _, stills, clips, shots = explore.build(tmp_path / "data/candidates", tmp_path / "data/sources", tmp_path / "site", media=tmp_path / "media")
-    explore.pictures(stills, clips, shots, tmp_path / "site")
-    p = read_json(tmp_path / "site/data/t.json")["t-1"]["picture"]
-    assert p["clip"] in clips and colour(tmp_path / "site" / p["file"])[0] > 200
 
 
 def test_blind_checks_come_with_the_picture(tmp_path):

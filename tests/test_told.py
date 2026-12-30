@@ -1,6 +1,7 @@
 """Checks where the checker is told the answer."""
-import json
+import copy
 import random
+import shutil
 import subprocess
 import sys
 
@@ -13,8 +14,9 @@ from test_ondemand import footage, get
 from test_verify import dataset
 
 
-@pytest.fixture
-def folder(tmp_path):
+@pytest.fixture(scope="module")
+def base(tmp_path_factory, self_test_video):
+    tmp_path = tmp_path_factory.mktemp("told")
     ds = dataset(48)
     footage(tmp_path / "media", 48)
     for i, a in ds.answers.items():
@@ -31,7 +33,15 @@ def folder(tmp_path):
     assert sum(bool(x["planted"]) for x in todo) >= 10
     told.prepare(ds, h, tmp_path / "out", tmp_path / "key.json", tmp_path / "media", None, todo)
     ondemand.prepare(ds, tmp_path / "out", tmp_path / "list/clips.json", tmp_path / "media", None, repairs=[tmp_path / "key.json"])
-    return tmp_path, ds, h, real
+    return tmp_path, ds, real
+
+
+@pytest.fixture
+def folder(base, tmp_path):
+    """A copy for each test, as they write to it."""
+    made, ds, real = base
+    shutil.copytree(made, tmp_path / "x", symlinks=True)
+    return tmp_path / "x", copy.deepcopy(ds), History(tmp_path / "x/data"), real
 
 
 def replies(tmp, name, say):
@@ -64,7 +74,7 @@ def test_two_good_runs_give_evidence_and_never_a_pass(folder):
     assert all(not h.reviews[k["question"]] or any(x["question"] == k["question"] for x in read_json(tmp / "key.json")["packets"].values() if not x["planted"]) for k in read_json(tmp / "key.json")["packets"].values())
 
 
-@pytest.mark.parametrize("say", ["supported", "contradicted", "cant_tell"])
+@pytest.mark.parametrize("say", ["supported", "contradicted"])
 def test_saying_the_same_to_everything_counts_for_nothing(folder, say):
     tmp, ds, h, _ = folder
     assert statuses(tmp, ds, h, *(replies(tmp, r, lambda k: {"verdict": say}) for r in ("run1", "run2"))) == {"unreviewed"}

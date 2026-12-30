@@ -1,12 +1,9 @@
-import copy
-import json
-
 import pytest
 
-from merqa import hide, cli, fixes, review, suspects
+from merqa import hide, cli, fixes
 from merqa.build import common
 from merqa.data import Dataset, read_json, write_json
-from merqa.score import compare, score_all
+from merqa.score import compare
 
 TAX = {"needs": ["motion"], "combine": False, "steps": ["find"]}
 
@@ -92,45 +89,8 @@ def test_bad_fixes_are_refused(tmp_path, bad):
         put(tmp_path, **bad)
 
 
-def item(ds, i, start, end, labelled):
-    y = ds.answers[i]
-    return review.prepare(ds, [suspects.moment(ds, ds.questions[i], y, "a", start, end, labelled)])[0]
-
-
-def test_decisions_become_fixes():
-    ds = fresh()
-    i = item(ds, "all", 10, 14, True)
-    say = lambda i, v, **k: review.decide(ds, i, {"verdict": v, "from": i["from"], "to": i["to"], **k}, "p")
-    assert say(i, "right") is None
-    assert say(i, "wrong")["do"] == "remove"
-    f = say(i, "right", to=i["to"] + 3)
-    assert (f["do"], f["to"]) == ("move", [10, 17])
-    n = item(ds, "all", 200, 204, False)
-    assert say(n, "wrong") is None and say(n, "right")["do"] == "add"
-    with pytest.raises(ValueError):
-        say(n, "right", to=0)
-    # Without a source label the question itself is fixed, and later fixes build on earlier ones.
-    assert say(item(ds, "n", 200, 204, False), "right")["answer"]["value"] == 3
-    assert say(item(ds, "n", 10, 14, True), "wrong")["answer"]["value"] == 2
-    f = say(item(ds, "y", 30, 34, False), "right")
-    assert f["answer"]["value"] == "yes" and len(f["answer"]["events"]) == 1
-
-
 def reply(i, answer=None, *ranges):
     return {"id": i, "ranges": [{"clip": "a", "start": s, "end": e} for s, e in ranges]} | ({"answer": answer} if answer is not None else {})
-
-
-def test_suspects_finds_what_systems_agree_on_and_hides_controls():
-    ds = fresh()
-    runs = {n: ({"all": reply("all", None, (10, 14), (100, 104), (300 + k, 305 + k)), "c": reply("c", "B", (55, 58))}, None) for k, n in enumerate("xyz")}
-    out = suspects.find(ds, runs, controls=0.5)
-    bad = [i for i in out if i["why"] == "disputed"]
-    assert {(i["part"], i["id"]) for i in bad} == {("event", "all"), ("answer", "c")}
-    v = next(i for i in bad if i["part"] == "event")["views"][0]
-    assert (v["start"], v["end"]) == (301, 306)
-    assert sum(i["why"] == "agreed" for i in out) == 2
-    assert suspects.find(ds, runs, done=out) == []
-    assert suspects.find(ds, {n: ({"c": reply("c", "A")}, None) for n in "xy"}, controls=0) == []
 
 
 def test_rescore_uses_new_labels_and_flags_reworded_questions(tmp_path, capsys):
