@@ -23,7 +23,7 @@ from .taxonomy import place
 WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
-    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "hard": "Hard conversations", "haystack": "Mixed haystacks",
+    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "hard": "Hard conversations", "haystack": "Mixed haystacks",
     "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",

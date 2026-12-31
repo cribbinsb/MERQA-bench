@@ -1,0 +1,343 @@
+{
+ "sequences": [
+  {
+   "id": "red-engine",
+   "clip": "station-b",
+   "scope": [
+    [
+     "station-b"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find a red and yellow engine going slowly through with empty flat wagons behind it.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       377,
+       400
+      ]
+     ],
+     "rule": "The part where what's described can be seen.",
+     "in_words": "A red engine with a yellow front goes by, with a long line of empty flat wagons behind it."
+    },
+    {
+     "type": "read_text",
+     "q": "What number is on its front?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       378,
+       392
+      ]
+     ],
+     "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+     "value": "60039",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "read_text",
+     "q": "It also has a name, on a small plate further along its side. What is it?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       394,
+       398
+      ]
+     ],
+     "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+     "value": "Dove Holes",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "car-park",
+   "clip": "drive-bay",
+   "scope": [
+    [
+     "drive-bay"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 to 20 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the car waiting on the pavement to get into a covered car park.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       1826,
+       1867
+      ]
+     ],
+     "rule": "The part where what's described can be seen.",
+     "in_words": "The car stands across the pavement, facing the way into a car park. A dark car waits just inside, and people walk by in front."
+    },
+    {
+     "type": "duration",
+     "q": "How long does it wait there before it can drive in?",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "at": [
+      [
+       1827,
+       1867
+      ]
+     ],
+     "rule": "From when it stops until it moves in. Give the time in seconds.",
+     "value": 40,
+     "within": 6,
+     "unit": "seconds",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "Once it's inside, the recording breaks off and starts again. By the clock in the picture, how long was the break?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "at": [
+      [
+       1969,
+       1974
+      ]
+     ],
+     "rule": "Give the time in minutes.",
+     "value": 81,
+     "within": 2,
+     "unit": "minutes",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motorhome",
+   "clip": "drive-alps",
+   "scope": [
+    [
+     "drive-alps"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "After the last long tunnel, find the car following close behind a motorhome.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       1204,
+       1296
+      ]
+     ],
+     "rule": "The part where what's described can be seen.",
+     "in_words": "A white motorhome with bicycles on its back drives just ahead."
+    },
+    {
+     "type": "choice",
+     "q": "What's fixed to the back of it?",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       1230,
+       1290
+      ]
+     ],
+     "rule": "Choose the best answer.",
+     "options": [
+      "Bicycles",
+      "A canoe",
+      "A ladder and two gas bottles",
+      "A small motorbike",
+      "A folded pram"
+     ],
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "read_text",
+     "q": "What's its number plate?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       1234,
+       1256
+      ]
+     ],
+     "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+     "value": "GL EZ 783",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "green-truck",
+   "clip": "ride-island",
+   "scope": [
+    [
+     "ride-island"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the scooter behind a green open truck with tools standing up in the back.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       163,
+       456
+      ]
+     ],
+     "rule": "The part where what's described can be seen.",
+     "in_words": "A dark green open truck drives ahead of the scooter, with tools sticking up out of it."
+    },
+    {
+     "type": "read_text",
+     "q": "What's the number plate of the truck?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       355,
+       395
+      ]
+     ],
+     "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+     "value": "HC714",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long does it lead the way, from first being seen until it turns off?",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "at": [
+      [
+       163,
+       456
+      ]
+     ],
+     "rule": "Give the time in seconds.",
+     "value": 292,
+     "within": 25,
+     "unit": "seconds",
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}
