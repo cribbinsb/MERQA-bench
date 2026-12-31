@@ -338,6 +338,94 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ambulance",
+   "clip": "trams-tokyo",
+   "scope": [
+    [
+     "trams-tokyo"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find an ambulance coming through heavy traffic.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       597,
+       635
+      ]
+     ],
+     "rule": "The part where what's described can be seen.",
+     "in_words": "A white ambulance with a red stripe and red lights on its roof comes down a wide road among cars, then drives away."
+    },
+    {
+     "type": "read_text",
+     "q": "What are the last three digits on its number plate?",
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       611,
+       617
+      ]
+     ],
+     "rule": "Only the three big digits.",
+     "value": "640",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does it do as it gets to the camera?",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "at": [
+      [
+       612,
+       636
+      ]
+     ],
+     "rule": "Choose the best answer.",
+     "options": [
+      "Drives straight on past",
+      "Stops by the tram stop",
+      "Turns into a side street",
+      "Turns round in the road",
+      "Lets a patient out"
+     ],
+     "builds_on": [
+      1
+     ]
+    }
+   ]
   }
  ]
 }
