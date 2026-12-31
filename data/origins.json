@@ -559,5 +559,26 @@
   "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "holoassist-written": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model), from HoloAssist's labels",
+  "answers": "The times of HoloAssist's labels for single actions. Claude looked at still frames of each one, and those that didn't clearly show the action count neither way.",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "comind-changes": {
+  "name": "Our own questions about things put down or taken away, about CoMind",
+  "wrote": "Claude (an AI model), from still frames of the footage",
+  "answers": "Claude's own look at still frames, up to two a second around the moment. Nobody else has checked them yet.",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "meva-changes": {
+  "name": "Our own questions about vehicles that arrive or leave, about MEVA",
+  "wrote": "Claude (an AI model), from still frames of the footage",
+  "answers": "Claude's own look at still frames, one every one to three seconds around the moment. Nobody else has checked them yet.",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0"
  }
 }

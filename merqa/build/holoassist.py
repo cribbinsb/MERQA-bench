@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ..data import read_json
+from . import written
 from .common import LETTERS, Out, existing, fair_four, like, probe, rng_for, tally
 
 URL = "https://hl2data.z5.web.core.windows.net/holoassist-data-release/video_pitch_shifted.tar"
@@ -322,6 +323,7 @@ def main():
                 continue
             spread[want, noun] += ask(want, f"any-{c[5:]}-{noun.replace('_', '-')}", "yes_no", f"Is there a moment in this recording when the person wearing the camera {STEPS[v, noun]}?", ["motion"], ["find"],
                                       {"value": want, "events": [view(c, *x[:2]) for x in hits]}, "Answer from this footage only.", c=c)
+    written.add(out, written.read(a.out, "holoassist"))
     print(dict(made))
     out.save()
 

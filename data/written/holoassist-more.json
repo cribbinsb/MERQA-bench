@@ -1,0 +1,411 @@
+{
+ "sets": {},
+ "questions": [
+  {
+   "id": "act-cream",
+   "type": "find_one",
+   "q": "Find a time when someone peels open a small pot of creamer.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-z031-02",
+      98.2,
+      100.85
+     ]
+    ],
+    [
+     [
+      "holo-z036-01",
+      98.2,
+      107.31
+     ]
+    ],
+    [
+     [
+      "holo-z039-02",
+      105.47,
+      117.34
+     ]
+    ],
+    [
+     [
+      "holo-z050-02",
+      98,
+      104.28
+     ]
+    ],
+    [
+     [
+      "holo-z058-02",
+      101.16,
+      105.1
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "holo-z171-01",
+     106.1,
+     107.9
+    ]
+   ]
+  },
+  {
+   "id": "act-sugar",
+   "type": "find_one",
+   "q": "Find a time when someone tears open a packet of sugar or sweetener.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-r087-02",
+      104.52,
+      109.17
+     ]
+    ],
+    [
+     [
+      "holo-r089-02",
+      103.2,
+      105.1
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "holo-r076-04",
+     148.86,
+     150.06
+    ]
+   ]
+  },
+  {
+   "id": "act-stick",
+   "type": "find_one",
+   "q": "Find a time when someone takes a stirring stick out of its paper wrapper.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-r076-04",
+      196.1,
+      197.3
+     ]
+    ],
+    [
+     [
+      "holo-r087-02",
+      170.2,
+      173.72
+     ]
+    ],
+    [
+     [
+      "holo-r089-02",
+      146.83,
+      148.03
+     ]
+    ],
+    [
+     [
+      "holo-r097-02",
+      172.98,
+      174.18
+     ]
+    ],
+    [
+     [
+      "holo-r100-02",
+      256.58,
+      259.05
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-sleeve",
+   "type": "find_one",
+   "q": "Find a time when someone slides a cardboard sleeve onto a paper cup.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-r076-04",
+      135.73,
+      138.36
+     ]
+    ],
+    [
+     [
+      "holo-r087-02",
+      95.69,
+      97.67
+     ]
+    ],
+    [
+     [
+      "holo-r097-02",
+      89.2,
+      91.6
+     ]
+    ],
+    [
+     [
+      "holo-r100-02",
+      23.75,
+      29.18
+     ]
+    ],
+    [
+     [
+      "holo-r101-02",
+      116.32,
+      121.44
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "holo-r089-02",
+     91.09,
+     92.29
+    ]
+   ]
+  },
+  {
+   "id": "act-lid",
+   "type": "find_one",
+   "q": "Find a time when someone presses a lid onto a paper cup.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-r076-04",
+      125.61,
+      128.1
+     ]
+    ],
+    [
+     [
+      "holo-r087-02",
+      203.44,
+      206.03
+     ]
+    ],
+    [
+     [
+      "holo-r089-02",
+      182.06,
+      184.37
+     ]
+    ],
+    [
+     [
+      "holo-r100-02",
+      265.52,
+      268.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "holo-z026-01",
+     143.11,
+     145.05
+    ]
+   ]
+  },
+  {
+   "id": "act-fridge",
+   "type": "find_one",
+   "q": "Find a time when someone pulls open the glass door of a drinks fridge.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-r076-04",
+      170.01,
+      172.13
+     ]
+    ],
+    [
+     [
+      "holo-r087-02",
+      142.13,
+      145.08
+     ]
+    ],
+    [
+     [
+      "holo-r089-02",
+      128.2,
+      130.77
+     ]
+    ],
+    [
+     [
+      "holo-r097-02",
+      122.55,
+      124.71
+     ]
+    ],
+    [
+     [
+      "holo-r097-02",
+      151.08,
+      152.28
+     ]
+    ],
+    [
+     [
+      "holo-r100-02",
+      127.32,
+      131.23
+     ]
+    ],
+    [
+     [
+      "holo-r100-02",
+      176.69,
+      180.09
+     ]
+    ],
+    [
+     [
+      "holo-r101-02",
+      162.53,
+      165.22
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "holo-r101-02",
+     194.49,
+     195.79
+    ]
+   ]
+  },
+  {
+   "id": "act-spoon",
+   "type": "find_one",
+   "q": "Find a time when someone taps a spoon against a cup to shake the drops off.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "holoassist-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "holo-z168-01",
+      107.17,
+      110.1
+     ]
+    ],
+    [
+     [
+      "holo-z179-02",
+      94.15,
+      96.09
+     ]
+    ],
+    [
+     [
+      "holo-z201-02",
+      94.13,
+      96.03
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  }
+ ]
+}
