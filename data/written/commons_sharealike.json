@@ -1,0 +1,1993 @@
+{
+ "clips": [
+  {
+   "id": "taxis-street",
+   "file": "WikimediaShareAlike/taxis-street.webm",
+   "category": "vehicle",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Taxi_Driver_protest_Hannover_2019-03-28_20.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "tractors-square",
+   "file": "WikimediaShareAlike/tractors-square.webm",
+   "category": "vehicle",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Treckerdemo_von_Bauern_am_Trammplatz_in_Hannover_2024-01-08.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "site-a",
+   "file": "WikimediaShareAlike/site-a.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_20.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "site-b",
+   "file": "WikimediaShareAlike/site-b.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_12.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "site-c",
+   "file": "WikimediaShareAlike/site-c.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_11.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "site-d",
+   "file": "WikimediaShareAlike/site-d.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_19.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "site-e",
+   "file": "WikimediaShareAlike/site-e.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_09.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "gate-upper",
+   "file": "WikimediaShareAlike/gate-upper.webm",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Schachtschleuse_Minden_Tor_Oberhaupt.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "gate-lower",
+   "file": "WikimediaShareAlike/gate-lower.webm",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Schachtschleuse_Unterhaupt_Torsequenz.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "river-lock",
+   "file": "WikimediaShareAlike/river-lock.ogg",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonneville_Lock_3885.ogg",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "city-traffic",
+   "file": "WikimediaShareAlike/city-traffic.ogv",
+   "category": "vehicle",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenverkehr_in_D%C3%BCsseldorf.ogv",
+   "licence": "CC0"
+  },
+  {
+   "id": "bus-road-b",
+   "file": "WikimediaShareAlike/bus-road-b.webm",
+   "category": "vehicle",
+   "camera": "window",
+   "page": "https://commons.wikimedia.org/wiki/File:102-Road_Bus,_Fanhe_20190508_161511_02.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "bus-road-c",
+   "file": "WikimediaShareAlike/bus-road-c.webm",
+   "category": "vehicle",
+   "camera": "window",
+   "page": "https://commons.wikimedia.org/wiki/File:102-Road_Bus,_Fanhe_20190512_104519_04.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "hall-tracks",
+   "file": "WikimediaShareAlike/hall-tracks.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hauptbahnhof,_Juli_2020_02_part_1_of_2.webm",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "questions": [
+  {
+   "id": "taxis-street-01",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the old-fashioned taxi with round headlights?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     10,
+     13
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H F 3811H"
+  },
+  {
+   "id": "taxis-street-02",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the taxi that says it loves hybrids?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     415,
+     417
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H OX 135"
+  },
+  {
+   "id": "taxis-street-03",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "A dark red car with no taxi sign drives past. What's its number plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     270,
+     272
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H U 3754"
+  },
+  {
+   "id": "taxis-street-04",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the big orange emergency vehicle?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     187,
+     190
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H FW 2720"
+  },
+  {
+   "id": "taxis-street-05",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find a white van with someone standing up through its roof.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     58.5,
+     62
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "taxis-street-06",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What's the person standing up through the roof of a van holding?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     59,
+     61.5
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A video camera",
+    "A flag",
+    "A loudspeaker",
+    "An umbrella",
+    "A trumpet"
+   ]
+  },
+  {
+   "id": "taxis-street-07",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What company's name is beside a round red logo on the side of an estate taxi?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     404,
+     407
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Veolia"
+  },
+  {
+   "id": "taxis-street-08",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "Which vehicle comes first in the line, just before the first ordinary modern taxi?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     9.5,
+     14
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "An old cream taxi",
+    "A red car",
+    "A white van",
+    "A black car",
+    "A police motorbike"
+   ]
+  },
+  {
+   "id": "tractors-square-01",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "A silver car follows close behind a red lorry cab. What's its number plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     106,
+     114
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H E 6766"
+  },
+  {
+   "id": "tractors-square-02",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the police van that leads the tractors?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     20,
+     30
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H ZD 728"
+  },
+  {
+   "id": "tractors-square-03",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the white pickup truck with its model name in big letters across the back?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     331,
+     344
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "H N 1032"
+  },
+  {
+   "id": "tractors-square-04",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_one",
+   "q": "Find a tractor being carried on the back of a lorry.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     238,
+     254
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tractors-square-05",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "A red tractor carries a board with three short lines, each starting with the same red word. What's the last word on the board, in green?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     246,
+     252
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Future"
+  },
+  {
+   "id": "tractors-square-06",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "A red tractor carries a white board with two green lines above one red word. What's the red word?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     134,
+     150
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Rot"
+  },
+  {
+   "id": "tractors-square-07",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_one",
+   "q": "Find an ambulance seen from behind, with red and yellow slanting stripes on its doors.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     511,
+     530
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tractors-square-08",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "choice",
+   "q": "What's standing on the paving with nobody on it, near a low wall dusted with snow?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     608,
+     614
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "An electric scooter",
+    "A pram",
+    "A bicycle",
+    "A shopping trolley",
+    "A motorbike"
+   ]
+  },
+  {
+   "id": "site-a-01",
+   "clip": "site-a",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_one",
+   "q": "Find a big yellow crane hook hanging with nothing on it, in front of trees and a brick house.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     171,
+     212
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "site-a-02",
+   "clip": "site-a",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_last",
+   "q": "Find the last time a pallet of pale boards hangs from the crane.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     1106,
+     1150
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when it can first be seen until it's down."
+  },
+  {
+   "id": "site-a-03",
+   "clip": "site-a",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "What colour is the crane's tower?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     285,
+     335
+    ],
+    [
+     1182,
+     1229
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Blue",
+    "Yellow",
+    "Red",
+    "White",
+    "Green"
+   ]
+  },
+  {
+   "id": "site-b-01",
+   "clip": "site-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "read_text",
+   "q": "What name is above the windscreen of the lorry that backs in with a load of steel bars?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     165,
+     265
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Maurice Hill"
+  },
+  {
+   "id": "site-b-02",
+   "clip": "site-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_one",
+   "q": "Find the crane driver, seen through the glass of the cab from close by.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     676,
+     718
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "site-b-03",
+   "clip": "site-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "What's the crane carrying when it swings its load across the rooftops?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     416,
+     460
+    ],
+    [
+     736,
+     815
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A drooping bundle of dark steel bars",
+    "A pallet of bricks",
+    "A portable toilet",
+    "A concrete skip",
+    "A digger"
+   ]
+  },
+  {
+   "id": "site-b-04",
+   "clip": "site-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "How does the lorry with the steel bars get along the road?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "at": [
+    [
+     150,
+     265
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "It backs up",
+    "It's towed",
+    "It drives forwards and out of sight",
+    "It's lifted by the crane",
+    "It never moves"
+   ]
+  },
+  {
+   "id": "site-c-01",
+   "clip": "site-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What's the name in big black letters down the side of the crane's cab?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     564,
+     599
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Trident"
+  },
+  {
+   "id": "site-c-02",
+   "clip": "site-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "find_one",
+   "q": "Find the crane bringing in a stack of orange panels.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     342,
+     372
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "site-c-03",
+   "clip": "site-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What's written on the sign that turns into view on the back of the crane?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     656,
+     684
+    ]
+   ],
+   "rule": "Only the big word.",
+   "value": "Formation"
+  },
+  {
+   "id": "site-c-04",
+   "clip": "site-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "choice",
+   "q": "What's on top of the crane's back end, at the far side from the cab?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     84,
+     160
+    ],
+    [
+     204,
+     236
+    ],
+    [
+     676,
+     694
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Big pale blocks, one on top of another",
+    "A water tank",
+    "A row of solar panels",
+    "A flag",
+    "A cabin with a red roof"
+   ]
+  },
+  {
+   "id": "site-d-01",
+   "clip": "site-d",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "find_one",
+   "q": "Find a yellow machine being lowered between the walls by a crane.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     263,
+     300
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "site-d-02",
+   "clip": "site-d",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What's the big red word on the sign on the back of the crane?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     339,
+     357
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Haringey"
+  },
+  {
+   "id": "site-d-03",
+   "clip": "site-d",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "choice",
+   "q": "What hangs from the crane while it waits beside a brick house, near the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     576,
+     648
+    ],
+    [
+     732,
+     762
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A blue and white concrete skip",
+    "A bundle of steel bars",
+    "A yellow machine",
+    "A stack of orange panels",
+    "A wooden crate"
+   ]
+  },
+  {
+   "id": "site-d-04",
+   "clip": "site-d",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What two words are on the blue part of a sign on the fence, beside a big white drum?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     546,
+     566
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Pedestrian walkway"
+  },
+  {
+   "id": "taxis-street-09",
+   "clip": "taxis-street",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds. An object detector also went through the whole recording, one picture a second, and what it picked out was looked at.",
+   "type": "find_all",
+   "q": "Find every time someone goes by under an open umbrella.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Closed umbrellas and parasols on the ground don't count."
+  },
+  {
+   "id": "tractors-square-09",
+   "clip": "tractors-square",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds. An object detector also went through the whole recording, one picture a second, and what it picked out was looked at.",
+   "type": "find_all",
+   "q": "Find every horse.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Real horses only, not pictures of them."
+  },
+  {
+   "id": "site-e-01",
+   "clip": "site-e",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "scope": [
+    [
+     "site-e",
+     8,
+     650
+    ]
+   ],
+   "type": "read_text",
+   "q": "What two words are across the front of the concrete lorry that comes along the road by the zebra crossing?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     537,
+     556
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "London Concrete"
+  },
+  {
+   "id": "site-e-02",
+   "clip": "site-e",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "scope": [
+    [
+     "site-e",
+     8,
+     650
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find two people walking a dog on the pavement, near a zebra crossing.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     536,
+     549
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "site-e-03",
+   "clip": "site-e",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "scope": [
+    [
+     "site-e",
+     8,
+     650
+    ]
+   ],
+   "type": "count",
+   "q": "How many concrete lorries can be seen at once, when the camera looks over a white wall near the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     582,
+     612
+    ],
+    [
+     582,
+     612
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Give a whole number.",
+   "value": 2
+  },
+  {
+   "id": "site-e-04",
+   "clip": "site-e",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "scope": [
+    [
+     "site-e",
+     8,
+     650
+    ]
+   ],
+   "type": "choice",
+   "q": "What colour is the sheeting along the bank of earth where the concrete goes in?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     300,
+     400
+    ],
+    [
+     634,
+     650
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red",
+    "Blue",
+    "Green",
+    "White",
+    "Black"
+   ]
+  },
+  {
+   "id": "gate-upper-01",
+   "clip": "gate-upper",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What happens to the walkway with the yellow handrail, once the water is level on both sides?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     246,
+     275
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "It sinks under the water",
+    "It swings open like a door",
+    "It lifts up into the air",
+    "It slides away sideways",
+    "Somebody walks across it"
+   ]
+  },
+  {
+   "id": "gate-upper-02",
+   "clip": "gate-upper",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find the yellow handrail going down into the water.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     248,
+     274
+    ]
+   ],
+   "rule": "From when it starts to go down until none of it is left above the water."
+  },
+  {
+   "id": "gate-upper-03",
+   "clip": "gate-upper",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What does the camera turn to look at, once the gate has gone?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     278,
+     307
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "The front of a dark boat, by a red light",
+    "A row of parked lorries",
+    "A road bridge",
+    "A person waving",
+    "A swan"
+   ]
+  },
+  {
+   "id": "gate-lower-01",
+   "clip": "gate-lower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find the dark gate with a yellow boat on it going up out of sight.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     238,
+     276
+    ]
+   ],
+   "rule": "From when it starts to rise until it stops."
+  },
+  {
+   "id": "gate-lower-02",
+   "clip": "gate-lower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What happens to the water before the gate starts to lift?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     22,
+     215
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "It churns and foams in front of the gate, then calms",
+    "It drains away to bare mud",
+    "It freezes over",
+    "It stays as still as glass",
+    "It floods over the red path"
+   ]
+  },
+  {
+   "id": "gate-lower-03",
+   "clip": "gate-lower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What's painted on the gate?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     0,
+     238
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A yellow boat with sails",
+    "A white anchor",
+    "A red fish",
+    "A black number 5",
+    "A blue bridge"
+   ]
+  },
+  {
+   "id": "gate-lower-04",
+   "clip": "gate-lower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds. An object detector also went through the whole recording, one picture a second, and what it picked out was looked at.",
+   "type": "find_all",
+   "q": "Find every boat that goes through.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "A picture of a boat doesn't count."
+  },
+  {
+   "id": "river-lock-01",
+   "clip": "river-lock",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find the two big dark doors swinging open.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     0,
+     45
+    ]
+   ],
+   "rule": "Until they're flat against the walls."
+  },
+  {
+   "id": "river-lock-02",
+   "clip": "river-lock",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What becomes clear about the camera near the end?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "at": [
+    [
+     245,
+     302
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "It's on a boat, which moves out past the open doors",
+    "It's on the wall, and never moves",
+    "It's on a drone, which climbs over the wall",
+    "It's under the water",
+    "It's in a car on the bridge"
+   ]
+  },
+  {
+   "id": "river-lock-03",
+   "clip": "river-lock",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds. An object detector also went through the whole recording, one picture a second, and what it picked out was looked at.",
+   "type": "find_all",
+   "q": "Find every boat that comes in the other way.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "A boat has to come in through the open doors towards the camera."
+  },
+  {
+   "id": "city-traffic-01",
+   "clip": "city-traffic",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "read_text",
+   "q": "What name is in big white letters on the side of the blue tram?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     193,
+     213
+    ]
+   ],
+   "rule": "The first word, by the round badge.",
+   "value": "Nürnberger"
+  },
+  {
+   "id": "city-traffic-02",
+   "clip": "city-traffic",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find someone in a bright yellow top crossing the road on foot.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     231,
+     245
+    ]
+   ],
+   "rule": "Someone on a bicycle doesn't count."
+  },
+  {
+   "id": "city-traffic-03",
+   "clip": "city-traffic",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find a cyclist in a bright yellow top pulling a small trailer.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     167,
+     175
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "city-traffic-04",
+   "clip": "city-traffic",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "count",
+   "q": "How many trams go by close to the camera?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     64,
+     72
+    ],
+    [
+     121,
+     131
+    ],
+    [
+     131,
+     141
+    ],
+    [
+     190,
+     215
+    ],
+    [
+     242,
+     273
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Count each tram once. Ones that stay on the far side of the junction don't count. Give a whole number.",
+   "value": 5
+  },
+  {
+   "id": "city-traffic-05",
+   "clip": "city-traffic",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What colours are the first tram to go by close to the camera?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     64,
+     72
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "White, yellow and black",
+    "Blue and white",
+    "Grey and red",
+    "Green and cream",
+    "All red"
+   ]
+  },
+  {
+   "id": "bus-road-b-01",
+   "clip": "bus-road-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find someone in a red top walking on the pavement by a round flower bed.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     73,
+     85
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bus-road-b-02",
+   "clip": "bus-road-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find bushes covered in bright yellow, in front of tall buildings.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     112,
+     133
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bus-road-c-01",
+   "clip": "bus-road-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find the crossing of a bridge held up by long slanting cables.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     19,
+     45
+    ]
+   ],
+   "rule": "From the first of the cables until the last."
+  },
+  {
+   "id": "bus-road-c-02",
+   "clip": "bus-road-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "What goes past right beside the window, soon after the bridge and a long stretch of lawn?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     82.5,
+     85
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A white lorry",
+    "A red fire engine",
+    "A train",
+    "A horse and cart",
+    "A yellow digger"
+   ]
+  },
+  {
+   "id": "bus-road-c-03",
+   "clip": "bus-road-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_last",
+   "q": "Find the last bus to go past the window.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     159,
+     161
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when it comes into view until it's gone."
+  },
+  {
+   "id": "hall-tracks-01",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the red engine that comes past close by, alongside a white train?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     40,
+     44
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "146 257"
+  },
+  {
+   "id": "hall-tracks-02",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the white and blue train that comes past the cathedral?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     197,
+     199.5
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "154"
+  },
+  {
+   "id": "hall-tracks-03",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the last train to come by?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     407,
+     408.8
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "462 037"
+  },
+  {
+   "id": "hall-tracks-04",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find a wall of hundreds of padlocks.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     323.5,
+     330.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "hall-tracks-05",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What statue can be seen above the red train that comes off the bridge?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     83,
+     86
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A rider on a horse",
+    "A lion",
+    "An angel with wings",
+    "A soldier with a cannon",
+    "A ship"
+   ]
+  },
+  {
+   "id": "hall-tracks-06",
+   "clip": "hall-tracks",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What one word, in red, is on the windowless coach of the first train to pass?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     23,
+     26
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "BordBistro"
+  }
+ ]
+}
