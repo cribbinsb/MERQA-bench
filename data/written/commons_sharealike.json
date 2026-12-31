@@ -111,6 +111,86 @@
    "camera": "hand-held",
    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hauptbahnhof,_Juli_2020_02_part_1_of_2.webm",
    "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "pots",
+   "file": "WikimediaShareAlike/pots.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Aluminium_pot-making_in_a_foundry_in_Kaduna.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "pavement",
+   "file": "WikimediaShareAlike/pavement.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Tehran_-_sidewalk_-_July_2015.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "tiles",
+   "file": "WikimediaShareAlike/tiles.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman-Tiles-Workshop.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "hive",
+   "file": "WikimediaShareAlike/hive.webm",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Routine_hive_inspection_of_Italian_honeybees.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "cane",
+   "file": "WikimediaShareAlike/cane.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Video_of_Sugar_cane_harvest.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "drive-suburb-road",
+   "file": "WikimediaShareAlike/drive-suburb-road.webm",
+   "category": "vehicle",
+   "camera": "dashcam",
+   "page": "https://commons.wikimedia.org/wiki/File:Renwick_Road_Full_Route_in_December_12_2026.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "drive-city-china",
+   "file": "WikimediaShareAlike/drive-city-china.webm",
+   "category": "vehicle",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Baidu_self-driving_car_in_Wuhan,_China.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "judo",
+   "file": "WikimediaShareAlike/judo.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Judo_tournament_2024-05-05.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "parade-gams",
+   "file": "WikimediaShareAlike/parade-gams.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Fastnachstumzug_in_Gams._2006-02-12.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "parade-stuttgart",
+   "file": "WikimediaShareAlike/parade-stuttgart.webm",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Alemannische_Fasnacht,_Umzug_am_Fasnachtsdienstag_Stuttgart_2023_0003.webm",
+   "licence": "CC BY-SA 4.0"
   }
  ],
  "questions": [
@@ -1988,6 +2068,1316 @@
    ],
    "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
    "value": "BordBistro"
+  },
+  {
+   "id": "pots-01",
+   "clip": "pots",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "What does the person turning the wheel in the dark shed look like it's made from?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     551,
+     562
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A motorbike wheel",
+    "A car's steering wheel",
+    "A wooden cart wheel",
+    "A bicycle pedal",
+    "A tyre with no spokes"
+   ]
+  },
+  {
+   "id": "pots-02",
+   "clip": "pots",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "What colour is the metal in the bucket as it's poured into the hole?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     427,
+     447
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Glowing orange-red",
+    "Black",
+    "Silver grey",
+    "Green",
+    "Blue"
+   ]
+  },
+  {
+   "id": "pots-03",
+   "clip": "pots",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "find_one",
+   "q": "Find a finished pot, still smoking, being held up with a stick.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     666,
+     695
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pots-04",
+   "clip": "pots",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "Which of these happens first?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     56,
+     62
+    ],
+    [
+     427,
+     447
+    ],
+    [
+     551,
+     562
+    ],
+    [
+     620,
+     630
+    ],
+    [
+     666,
+     695
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A box of packed earth is lifted off a metal pot",
+    "Hot metal is poured into a hole",
+    "Someone turns a wheel",
+    "Smoke comes from the broken-up earth",
+    "A smoking pot is held up"
+   ]
+  },
+  {
+   "id": "pots-05",
+   "clip": "pots",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "How is a lid with a knob, dusted with white, picked up near the end?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     734,
+     743
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "With two long metal rods",
+    "With bare hands",
+    "With a folded cloth",
+    "With a shovel",
+    "On a rope"
+   ]
+  },
+  {
+   "id": "pavement-01",
+   "clip": "pavement",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_one",
+   "q": "Find a blue stall piled with small, round, pale fruit or vegetables.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     619,
+     623
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pavement-02",
+   "clip": "pavement",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "choice",
+   "q": "What's the carved wooden figure outside a shop, by a tall mirror?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     444,
+     449
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A lion",
+    "An elephant",
+    "A horse",
+    "An eagle",
+    "A bear"
+   ]
+  },
+  {
+   "id": "pavement-03",
+   "clip": "pavement",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_one",
+   "q": "Find someone crossing the road with a pushchair.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     592,
+     595.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pavement-04",
+   "clip": "pavement",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_one",
+   "q": "Find a plane standing on the ground, seen through a window.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     805,
+     807.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pavement-05",
+   "clip": "pavement",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "choice",
+   "q": "What's odd about how a very tall, thin tower is filmed?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     783,
+     796
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "The picture lies on its side",
+    "It's filmed in black and white",
+    "It's upside down",
+    "It's filmed at night",
+    "It's filmed in a mirror"
+   ]
+  },
+  {
+   "id": "tiles-01",
+   "clip": "tiles",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "find_first",
+   "q": "Find the first time the person holds up a piece of clay tile.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     94,
+     112
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when they have it in their hands until they put it down."
+  },
+  {
+   "id": "tiles-02",
+   "clip": "tiles",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "What does the view from the air show after the woods, just before going back to them?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     462,
+     475
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Mist lying in a valley, with mountains behind",
+    "A city at night",
+    "A beach",
+    "A football ground",
+    "A frozen lake with skaters"
+   ]
+  },
+  {
+   "id": "hive-01",
+   "clip": "hive",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "count",
+   "q": "How many frames of bees does the beekeeper hold up close to the camera?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     279,
+     289
+    ],
+    [
+     383,
+     391
+    ],
+    [
+     475,
+     485
+    ],
+    [
+     551,
+     559
+    ],
+    [
+     651,
+     662
+    ],
+    [
+     749,
+     756
+    ],
+    [
+     843,
+     852
+    ],
+    [
+     930,
+     937
+    ],
+    [
+     1032,
+     1039
+    ],
+    [
+     1138,
+     1146
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Each one is turned round to show its other side: count the frame once, not each side. Give a whole number.",
+   "value": 10
+  },
+  {
+   "id": "hive-02",
+   "clip": "hive",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "find_one",
+   "q": "Find the beekeeper holding out two dirty gloves to the camera.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     975,
+     978.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "hive-03",
+   "clip": "hive",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "What does the beekeeper usually do halfway through showing a frame of bees to the camera?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     279,
+     289
+    ],
+    [
+     383,
+     391
+    ],
+    [
+     551,
+     559
+    ],
+    [
+     651,
+     662
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Turn it round to show the other side",
+    "Shake the bees off it",
+    "Scrape it with a knife",
+    "Pour water over it",
+    "Break it in half"
+   ]
+  },
+  {
+   "id": "cane-01",
+   "clip": "cane",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "cane",
+     0,
+     340
+    ]
+   ],
+   "type": "choice",
+   "q": "What does the machine with the tall green arm do with what it cuts?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     26,
+     34
+    ],
+    [
+     200,
+     300
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Drops it into a trailer beside it",
+    "Leaves it in round bales",
+    "Burns it",
+    "Lays it in neat rows",
+    "Ties it in bundles"
+   ]
+  },
+  {
+   "id": "cane-02",
+   "clip": "cane",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds. An object detector also went through the whole recording, one picture a second, and what it picked out was looked at.",
+   "scope": [
+    [
+     "cane",
+     0,
+     340
+    ]
+   ],
+   "type": "find_all",
+   "q": "Find every time someone cuts the crop by hand.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Cutting with a knife, a machete or another hand tool."
+  },
+  {
+   "id": "drive-suburb-road-01",
+   "clip": "drive-suburb-road",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the white car we stop behind at traffic lights, with a car dealer's name around its plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     339,
+     349
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "FW 52428"
+  },
+  {
+   "id": "drive-suburb-road-02",
+   "clip": "drive-suburb-road",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What car dealer's name is around the number plate of a white car we stop behind?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     339,
+     349
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Hawk Auto"
+  },
+  {
+   "id": "drive-suburb-road-03",
+   "clip": "drive-suburb-road",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "We follow the same dark car for a long way in the second half. What's its number plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "at": [
+    [
+     1186,
+     1194
+    ],
+    [
+     1445,
+     1452
+    ],
+    [
+     1538,
+     1550
+    ],
+    [
+     1660,
+     1670
+    ]
+   ],
+   "rule": "Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "AK 71189"
+  },
+  {
+   "id": "drive-suburb-road-04",
+   "clip": "drive-suburb-road",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "find_one",
+   "q": "Find a big farm machine standing in a bare field beside the road.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     839,
+     843
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-suburb-road-05",
+   "clip": "drive-suburb-road",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "choice",
+   "q": "What's beside the road, not far after a white delivery van comes the other way past open fields?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     839,
+     843
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A farm machine",
+    "A broken-down bus",
+    "A herd of cows",
+    "A petrol station",
+    "A lake"
+   ]
+  },
+  {
+   "id": "drive-city-china-01",
+   "clip": "drive-city-china",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "A dark red car stops in front of us, with a green number plate. What's on the plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     215,
+     228
+    ]
+   ],
+   "rule": "Leave out the first character, which is Chinese. Write the letters and numbers as they're shown. Spaces, dashes and the round stickers don't matter.",
+   "value": "AF73933"
+  },
+  {
+   "id": "drive-city-china-02",
+   "clip": "drive-city-china",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "What four-figure number is at the top of the windscreen of the car we ride in?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     13,
+     16
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "0235"
+  },
+  {
+   "id": "drive-city-china-03",
+   "clip": "drive-city-china",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "Who's in the driver's seat during the ride?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     77,
+     1025
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Nobody",
+    "A person in a uniform",
+    "A person in a red shirt",
+    "A child",
+    "Two people taking turns"
+   ]
+  },
+  {
+   "id": "drive-city-china-04",
+   "clip": "drive-city-china",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "find_one",
+   "q": "Find a bright pink vehicle in front of us at a crossing.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1021,
+     1023.8
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-city-china-05",
+   "clip": "drive-city-china",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "What do the two red lights show while we wait beside a yellow and black striped bridge pillar?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     714,
+     777
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "An arrow to the left and an arrow ahead",
+    "Two crosses",
+    "Two walking people",
+    "A bicycle and a bus",
+    "The numbers 3 and 0"
+   ]
+  },
+  {
+   "id": "judo-01",
+   "clip": "judo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What does the camera show at the very end, after the sports hall?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     430,
+     443
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Parked cars and a red building",
+    "A swimming pool",
+    "A train station",
+    "A football match",
+    "A restaurant"
+   ]
+  },
+  {
+   "id": "judo-02",
+   "clip": "judo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find a child climbing onto the wooden vaulting horse while a grown-up in a white T-shirt stands in front of it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     355,
+     361
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "judo-03",
+   "clip": "judo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What are the mats on the floor of the hall coloured?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     0,
+     430
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red and pale green, with a blue edge",
+    "All yellow",
+    "Black and white",
+    "Orange and purple",
+    "All blue"
+   ]
+  },
+  {
+   "id": "parade-gams-01",
+   "clip": "parade-gams",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "parade-gams",
+     8,
+     648
+    ]
+   ],
+   "type": "choice",
+   "q": "What's a big model on one of the floats, next to a tall stone pillar with signs carved on it?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     238,
+     254
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A sphinx",
+    "A giraffe",
+    "A rocket",
+    "A windmill",
+    "A whale"
+   ]
+  },
+  {
+   "id": "parade-gams-02",
+   "clip": "parade-gams",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "parade-gams",
+     8,
+     648
+    ]
+   ],
+   "type": "read_text",
+   "q": "What number is in the middle of the big round sign on the front of a tractor?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     399,
+     403
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "20"
+  },
+  {
+   "id": "parade-gams-03",
+   "clip": "parade-gams",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "parade-gams",
+     8,
+     648
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find someone leading a live sheep along the street.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     354,
+     359
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parade-gams-04",
+   "clip": "parade-gams",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "parade-gams",
+     8,
+     648
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find people dressed all in yellow as ducks or chicks.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     499,
+     508
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parade-gams-05",
+   "clip": "parade-gams",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "scope": [
+    [
+     "parade-gams",
+     8,
+     648
+    ]
+   ],
+   "type": "choice",
+   "q": "Which of these comes past first?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     56,
+     86
+    ],
+    [
+     238,
+     254
+    ],
+    [
+     368,
+     400
+    ],
+    [
+     499,
+     508
+    ],
+    [
+     512,
+     540
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "People in green with butterfly wings",
+    "The model sphinx",
+    "The red train carried by people",
+    "People dressed in yellow as birds",
+    "The band in green"
+   ]
+  },
+  {
+   "id": "parade-stuttgart-01",
+   "clip": "parade-stuttgart",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "read_text",
+   "q": "What two things does the big white van in the parade say it sells?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     240,
+     262
+    ]
+   ],
+   "rule": "In German, as it's shown on the van. The & doesn't matter.",
+   "value": "Obst & Gemüse"
+  },
+  {
+   "id": "parade-stuttgart-02",
+   "clip": "parade-stuttgart",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "choice",
+   "q": "What's on the big black banner?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     405,
+     446
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A rider on a black horse",
+    "A bear",
+    "An eagle",
+    "A castle",
+    "A ship"
+   ]
+  },
+  {
+   "id": "parade-stuttgart-03",
+   "clip": "parade-stuttgart",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "choice",
+   "q": "What's the giant pink animal that comes into view at the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     762,
+     776
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A pig",
+    "An elephant",
+    "A cat",
+    "A flamingo",
+    "An octopus"
+   ]
+  },
+  {
+   "id": "parade-stuttgart-04",
+   "clip": "parade-stuttgart",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "type": "find_first",
+   "q": "Find the first big vehicle to come through the parade.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     225,
+     266
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when it comes into view until it's gone."
   }
  ]
 }
