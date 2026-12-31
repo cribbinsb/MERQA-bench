@@ -1272,26 +1272,6 @@
    "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
   },
   {
-   "id": "act-cac77d543b",
-   "type": "find_all",
-   "q": "Find every time the person uses an electric blender.",
-   "rule": "Grinding or whisking by hand doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
-   "in": "p05",
-   "needs": [
-    "motion"
-   ],
-   "steps": [
-    "find"
-   ],
-   "use": [
-    "video"
-   ],
-   "route": "generated",
-   "complete": "source",
-   "origin": "hdepic-written",
-   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
-  },
-  {
    "id": "act-d4b1647906",
    "type": "find_all",
    "q": "Find every time the person opens a tin with a tin opener.",

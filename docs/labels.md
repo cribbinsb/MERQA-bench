@@ -154,6 +154,13 @@ In that day's second check, 39 of the 481 repair replies weren't used:
 
 A stronger model, Gemini Neon, did most of the part that was told the answer, before a switch to the usual one, Gemini Helium. Each model's replies are recorded and judged separately. Helium's 15 weren't enough to include any planted wrong answers, so they count neither way, which left 5 questions without a result.
 
+### Wrong options and empty answers, checked on 31 December 2026
+
+Two kinds of new question rest on something *not* being in the footage. An AI model looked at stills before these were settled. That isn't a blind check: it knew the answers.
+
+- **Wrong options in `choose_all` questions about MEVA.** A detector found people in every recording asked about, one frame every two seconds. The 16 that looked most like each wrong option were then looked at, with extra stills where they weren't enough. 17 options were dropped because the same person, or someone alike, did something close to it. One question went completely, because none of its wrong options was safe. Three more, from MEVA, Street Scene and EgoLife, went for being nearly the same as others.
+- **HD-EPIC questions where nothing fits.** They were written from the narrations. The 24 frames most like each thing asked about were looked at, and so was every gap of over 20 seconds in the narrations. 26 of the 27 held up. One about an electric blender was retired, because that person uses an electric hand mixer.
+
 ## Measuring how good a source is
 
 ```bash
