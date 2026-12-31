@@ -1,0 +1,3188 @@
+{
+ "clips": [
+  {
+   "id": "walk-bamberg",
+   "file": "WikimediaLong/walk-bamberg.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BAMBERG_-_Germany_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-bangkok",
+   "file": "WikimediaLong/walk-bangkok.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BANGKOK_-_Thailand_-_Modern_City_Center_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-berlin",
+   "file": "WikimediaLong/walk-berlin.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BERLIN_-_Germany_-_Long_Tour_in_the_Rain_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-dusseldorf",
+   "file": "WikimediaLong/walk-dusseldorf.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_DÜSSELDORF_-_Germany_-_Central_City_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-gdansk",
+   "file": "WikimediaLong/walk-gdansk.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_GDANSK_-_Poland_-_Evening_Tour_in_Fall_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-toledo",
+   "file": "WikimediaLong/walk-toledo.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_TOLEDO_-_Spain_-_Rainy_winter_tour_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-zielona-gora",
+   "file": "WikimediaLong/walk-zielona-gora.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ZIELONA_GORA_-_Poland_-_4K_60fps_(UHD)_tour.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-krakow",
+   "file": "WikimediaLong/drive-krakow.webm",
+   "category": "vehicle",
+   "camera": "car",
+   "page": "https://commons.wikimedia.org/wiki/File:City_Driving_4K-_Kraków_Poland_2024.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-plitvice",
+   "file": "WikimediaLong/drive-plitvice.webm",
+   "category": "vehicle",
+   "camera": "car",
+   "page": "https://commons.wikimedia.org/wiki/File:Dashcam_-_Plitvice_Lakes,_Croatia_to_just_south_of_Ljubljana,_Slovenia_-_06_June_2015.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-foggy-ljubljana",
+   "file": "WikimediaLong/drive-foggy-ljubljana.webm",
+   "category": "vehicle",
+   "camera": "car",
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_Road-_Foggy_Ljubljana.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-wintry",
+   "file": "WikimediaLong/drive-wintry.webm",
+   "category": "vehicle",
+   "camera": "car",
+   "page": "https://commons.wikimedia.org/wiki/File:Wintry_Dashcam_(Feb_2016,_720p).webm",
+   "licence": "CC BY 3.0"
+  }
+ ],
+ "questions": [
+  {
+   "id": "bamberg-01",
+   "clip": "walk-bamberg",
+   "type": "find_one",
+   "q": "Find a small round fountain spraying water, with fallen leaves around it and green benches behind.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     661,
+     674
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bamberg-02",
+   "clip": "walk-bamberg",
+   "type": "find_one",
+   "q": "Find a close-up of a big metal door knocker, a face holding a ring.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     514,
+     516.5
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bamberg-03",
+   "clip": "walk-bamberg",
+   "type": "find_one",
+   "q": "Find rainbow-coloured umbrellas hanging in the air above a street.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2372,
+     2401
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bamberg-04",
+   "clip": "walk-bamberg",
+   "type": "read_text",
+   "q": "What is the name of the hotel in the pale stone building with dark glass doors, at the end of a cobbled street?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1456,
+     1469
+    ]
+   ],
+   "value": "Hotel Nepomuk",
+   "rule": "The full name as it's written on the front. Capitals don't matter."
+  },
+  {
+   "id": "bamberg-05",
+   "clip": "walk-bamberg",
+   "type": "short_answer",
+   "q": "A chalkboard stands by a red and white striped parasol at the edge of a market square. What hot food does it offer?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2710,
+     2714
+    ]
+   ],
+   "value": "Hot chestnuts (Heiße Maroni)",
+   "accept": [
+    "chestnut|maroni|marroni|marone"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "bamberg-06",
+   "clip": "walk-bamberg",
+   "type": "find_one",
+   "q": "Find a red and white lifebuoy hanging on the outside of a building.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3344,
+     3351
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bamberg-07",
+   "clip": "walk-bamberg",
+   "type": "choice",
+   "q": "What is painted very large on the end wall of a building, above an ice cream shop?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2977,
+     2997
+    ]
+   ],
+   "options": [
+    "A stone bridge over rushing water",
+    "A castle on a hill",
+    "A sailing ship",
+    "A row of monks at a table",
+    "A field of sunflowers"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "bamberg-08",
+   "clip": "walk-bamberg",
+   "type": "choice",
+   "q": "The camera goes through a covered passage where shoes are for sale. What is in the yard at the other end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2803,
+     2822
+    ]
+   ],
+   "options": [
+    "Café tables under pale parasols, and more shoes on racks",
+    "A row of parked police cars",
+    "A fountain with a statue in it",
+    "A children's playground",
+    "A vegetable market"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "bamberg-09",
+   "clip": "walk-bamberg",
+   "type": "duration",
+   "q": "The camera goes into a cathedral and comes out by another door. How long is it inside?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     795,
+     947
+    ]
+   ],
+   "value": 152,
+   "within": 15,
+   "unit": "seconds",
+   "rule": "From going through the inner door to coming back out into the daylight. Give the time in seconds."
+  },
+  {
+   "id": "bamberg-10",
+   "clip": "walk-bamberg",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     661,
+     674
+    ],
+    [
+     2372,
+     2401
+    ],
+    [
+     2710,
+     2714
+    ],
+    [
+     3344,
+     3351
+    ]
+   ],
+   "options": [
+    "A round garden fountain, rainbow umbrellas above a street, a chestnut stall, a lifebuoy on a wall",
+    "Rainbow umbrellas above a street, a round garden fountain, a chestnut stall, a lifebuoy on a wall",
+    "A round garden fountain, a chestnut stall, a lifebuoy on a wall, rainbow umbrellas above a street",
+    "A chestnut stall, rainbow umbrellas above a street, a round garden fountain, a lifebuoy on a wall",
+    "A round garden fountain, a lifebuoy on a wall, rainbow umbrellas above a street, a chestnut stall"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "bangkok-01",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find dancers in traditional costume performing in an open-sided pavilion, with musicians in blue shirts.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1805,
+     1851
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-02",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find a giant white rabbit's head with long upright ears, on the ground in front of a building.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2826,
+     2838
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-03",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find a digger with a green and blue body breaking up paving next to closed pink parasols.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2325,
+     2351
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-04",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find a row of car wheels and tyres standing on the pavement outside a workshop.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3703,
+     3715
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-05",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find a tall stack of wooden pallets on the pavement.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3790,
+     3796
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-06",
+   "clip": "walk-bangkok",
+   "type": "find_one",
+   "q": "Find an orange ribbon-shaped sculpture in front of jets of water.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     765,
+     781
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bangkok-07",
+   "clip": "walk-bangkok",
+   "type": "short_answer",
+   "q": "Which university's centenary park does the walk end in? Its name is on a low brick wall outside.",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3859,
+     3865
+    ]
+   ],
+   "value": "Chulalongkorn University",
+   "accept": [
+    "chulalongkorn|chulalongkom"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "bangkok-08",
+   "clip": "walk-bangkok",
+   "type": "read_text",
+   "q": "A blue and white sign on the pavement has a pair of glasses made from a 6 and a 9 lying on their sides. What does it say in English underneath?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     964,
+     968
+    ]
+   ],
+   "value": "TOP CHAROEN",
+   "rule": "Capitals, accents and spaces don't matter."
+  },
+  {
+   "id": "bangkok-09",
+   "clip": "walk-bangkok",
+   "type": "choice",
+   "q": "What are the big green metal boxes on the pavement painted with?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2664,
+     2692
+    ]
+   ],
+   "options": [
+    "Trees in a forest",
+    "Fish in the sea",
+    "Elephants",
+    "Flags of the world",
+    "Musical notes"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "bangkok-10",
+   "clip": "walk-bangkok",
+   "type": "choice",
+   "q": "Among the big white animal figures outside a shopping centre, what is on the back of the tall one that sits upright?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2844,
+     2880
+    ]
+   ],
+   "options": [
+    "A row of coloured stripes",
+    "A pair of wings",
+    "A saddle",
+    "A clock",
+    "Red spots all over"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "bangkok-11",
+   "clip": "walk-bangkok",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     765,
+     781
+    ],
+    [
+     1805,
+     1851
+    ],
+    [
+     2325,
+     2351
+    ],
+    [
+     2826,
+     2838
+    ]
+   ],
+   "options": [
+    "An orange ribbon-shaped sculpture, dancers in a pavilion, a digger breaking up paving, a giant white rabbit's head",
+    "Dancers in a pavilion, an orange ribbon-shaped sculpture, a giant white rabbit's head, a digger breaking up paving",
+    "An orange ribbon-shaped sculpture, a digger breaking up paving, dancers in a pavilion, a giant white rabbit's head",
+    "A giant white rabbit's head, dancers in a pavilion, a digger breaking up paving, an orange ribbon-shaped sculpture",
+    "An orange ribbon-shaped sculpture, a giant white rabbit's head, dancers in a pavilion, a digger breaking up paving"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "dusseldorf-01",
+   "clip": "walk-dusseldorf",
+   "type": "find_one",
+   "q": "Find a large old bell on display behind glass.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1605,
+     1614
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dusseldorf-02",
+   "clip": "walk-dusseldorf",
+   "type": "find_one",
+   "q": "Find a wall covered in small pieces of white, green, blue and orange tile, curving up beside a crowded path.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2077,
+     2095
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dusseldorf-03",
+   "clip": "walk-dusseldorf",
+   "type": "find_one",
+   "q": "Find a long, low cargo barge going along a wide river.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1727,
+     1761
+    ],
+    [
+     2096,
+     2116
+    ],
+    [
+     2150,
+     2163
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dusseldorf-04",
+   "clip": "walk-dusseldorf",
+   "type": "find_one",
+   "q": "Find three stone crosses with figures on them, above two standing statues on the outside of a church.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2293,
+     2303
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dusseldorf-05",
+   "clip": "walk-dusseldorf",
+   "type": "short_answer",
+   "q": "What is the name on the blue sign at the stairs down to an underground station, early in the walk?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     208,
+     212
+    ]
+   ],
+   "value": "Oststraße",
+   "accept": [
+    "oststraße|oststrasse|oststr"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "dusseldorf-06",
+   "clip": "walk-dusseldorf",
+   "type": "read_text",
+   "q": "What is written in white on the blue barrier around a restaurant's seats?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2880,
+     2887
+    ]
+   ],
+   "value": "La Bouillabaisse",
+   "rule": "Capitals, accents and spaces don't matter."
+  },
+  {
+   "id": "dusseldorf-07",
+   "clip": "walk-dusseldorf",
+   "type": "choice",
+   "q": "What is on the big wall across an open square, painted from edge to edge?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2719,
+     2740
+    ]
+   ],
+   "options": [
+    "Triangles in yellow, blue, orange, black and white",
+    "A blue whale",
+    "Rows of black and white stripes",
+    "The faces of four people",
+    "A map of the river"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "dusseldorf-08",
+   "clip": "walk-dusseldorf",
+   "type": "choice",
+   "q": "Which of these does the fountain in a long shallow pool look like?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     436,
+     478
+    ]
+   ],
+   "options": [
+    "Tall pointed grey slabs with water running down between them",
+    "A lion with water coming from its mouth",
+    "A stack of round bowls",
+    "A ring of dancing children",
+    "A globe turning in the water"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "dusseldorf-09",
+   "clip": "walk-dusseldorf",
+   "type": "duration",
+   "q": "How long does it take to walk through the indoor shopping centre with the arched ceiling, from one entrance to the other?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     594,
+     708
+    ]
+   ],
+   "value": 114,
+   "within": 12,
+   "unit": "seconds",
+   "rule": "From going in through the doorway to coming out again under the trees. Give the time in seconds."
+  },
+  {
+   "id": "dusseldorf-10",
+   "clip": "walk-dusseldorf",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1605,
+     1614
+    ],
+    [
+     2077,
+     2095
+    ],
+    [
+     2293,
+     2303
+    ],
+    [
+     2719,
+     2740
+    ]
+   ],
+   "options": [
+    "A big bell behind glass, a wall of coloured tiles, three stone crosses on a church, a wall painted with triangles",
+    "A wall of coloured tiles, a big bell behind glass, three stone crosses on a church, a wall painted with triangles",
+    "A big bell behind glass, three stone crosses on a church, a wall painted with triangles, a wall of coloured tiles",
+    "Three stone crosses on a church, a big bell behind glass, a wall painted with triangles, a wall of coloured tiles",
+    "A wall painted with triangles, a big bell behind glass, a wall of coloured tiles, three stone crosses on a church"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "berlin-01",
+   "clip": "walk-berlin",
+   "type": "find_one",
+   "q": "Find an old white open-topped car on show indoors, in front of a wall of small lights.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2718,
+     2731
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "berlin-02",
+   "clip": "walk-berlin",
+   "type": "find_one",
+   "q": "Find a bright green figure of a man in a hat, striding, on the pavement outside a shop.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     941,
+     948
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "berlin-03",
+   "clip": "walk-berlin",
+   "type": "find_one",
+   "q": "Find golden statues on stone blocks, seen through a metal fence.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     4123,
+     4131
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "berlin-04",
+   "clip": "walk-berlin",
+   "type": "find_one",
+   "q": "Find a big see-through inflated bubble standing in a wide open square.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1470,
+     1505
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "berlin-05",
+   "clip": "walk-berlin",
+   "type": "find_last",
+   "q": "Find the last time a huge balloon painted like a globe is seen.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     5274,
+     5286
+    ]
+   ],
+   "rule": "While any part of the balloon is in view.",
+   "complete": "watched"
+  },
+  {
+   "id": "berlin-06",
+   "clip": "walk-berlin",
+   "type": "read_text",
+   "q": "What is written on the side of a long white coach that goes past, just before the camera turns to a big stone gate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3731,
+     3738
+    ]
+   ],
+   "value": "Follow me!",
+   "rule": "The words in large letters. Punctuation doesn't matter."
+  },
+  {
+   "id": "berlin-07",
+   "clip": "walk-berlin",
+   "type": "read_text",
+   "q": "The camera walks behind people sharing a red umbrella. What brand name is on it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2840,
+     2868
+    ]
+   ],
+   "value": "LOCTITE",
+   "rule": "Capitals, accents and spaces don't matter."
+  },
+  {
+   "id": "berlin-08",
+   "clip": "walk-berlin",
+   "type": "choice",
+   "q": "Behind a row of square pillars there is a long painting on a wall. What does it show?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     4748,
+     4778
+    ]
+   ],
+   "options": [
+    "Crowds of smiling workers and people marching",
+    "A battle at sea",
+    "Wild animals by a lake",
+    "A map of the city",
+    "Planets and stars"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "berlin-09",
+   "clip": "walk-berlin",
+   "type": "choice",
+   "q": "Two life-size painted bears stand on the same pavement a short way apart. What are the main colours, in the order they are passed?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2796,
+     2806
+    ],
+    [
+     2811,
+     2822
+    ]
+   ],
+   "options": [
+    "Blue, then yellow",
+    "Yellow, then blue",
+    "Red, then green",
+    "Green, then red",
+    "White, then black"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "berlin-10",
+   "clip": "walk-berlin",
+   "type": "choice",
+   "q": "What is stacked up in front of the small white hut in the middle of the road near the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     5563,
+     5583
+    ]
+   ],
+   "options": [
+    "Sandbags",
+    "Suitcases",
+    "Logs",
+    "Beer barrels",
+    "Car tyres"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "berlin-11",
+   "clip": "walk-berlin",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1509,
+     1540
+    ],
+    [
+     2718,
+     2731
+    ],
+    [
+     3878,
+     4036
+    ],
+    [
+     4123,
+     4131
+    ]
+   ],
+   "options": [
+    "A clock with place names all round it, a white open-topped car behind glass, a field of grey concrete blocks, golden statues behind a fence",
+    "A white open-topped car behind glass, a clock with place names all round it, a field of grey concrete blocks, golden statues behind a fence",
+    "A clock with place names all round it, golden statues behind a fence, a white open-topped car behind glass, a field of grey concrete blocks",
+    "A field of grey concrete blocks, a clock with place names all round it, golden statues behind a fence, a white open-topped car behind glass",
+    "A clock with place names all round it, a field of grey concrete blocks, golden statues behind a fence, a white open-topped car behind glass"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "gdansk-01",
+   "clip": "walk-gdansk",
+   "type": "find_one",
+   "q": "Find a brightly lit carousel at dusk.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2014,
+     2070
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "gdansk-02",
+   "clip": "walk-gdansk",
+   "type": "find_one",
+   "q": "Find a dark vintage car with a rounded body and chrome bumpers, parked by the road at night.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2722,
+     2734
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "gdansk-03",
+   "clip": "walk-gdansk",
+   "type": "find_one",
+   "q": "Find a white submarine-shaped object standing on land beside a scaffolded building lit in green.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2438,
+     2449
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "gdansk-04",
+   "clip": "walk-gdansk",
+   "type": "find_one",
+   "q": "Find old stone foundations uncovered below the floor of a building, with walkways above them.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1159,
+     1167
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "gdansk-05",
+   "clip": "walk-gdansk",
+   "type": "short_answer",
+   "q": "What city name do the big lit-up letters beside the water spell?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2286,
+     2311
+    ]
+   ],
+   "value": "Gdańsk",
+   "accept": [
+    "gdansk|gdańsk"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "gdansk-06",
+   "clip": "walk-gdansk",
+   "type": "read_text",
+   "q": "What name is on the front of the statue that sits in front of a red building with a pointed tower?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     602,
+     608
+    ]
+   ],
+   "value": "JAN HEWELIUSZ",
+   "rule": "Capitals, accents and spaces don't matter."
+  },
+  {
+   "id": "gdansk-07",
+   "clip": "walk-gdansk",
+   "type": "choice",
+   "q": "Bronze animals lie in the paving in front of a red and green domed building. What kind are they?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1478,
+     1518
+    ]
+   ],
+   "options": [
+    "Lions",
+    "Horses",
+    "Dogs",
+    "Bears",
+    "Crocodiles"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "gdansk-08",
+   "clip": "walk-gdansk",
+   "type": "choice",
+   "q": "What is drawn in gold lines on a large dark purple wall in a park?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     585,
+     599
+    ]
+   ],
+   "options": [
+    "A map of the sky, with figures and stars",
+    "A plan of the city's streets",
+    "A sailing ship in a storm",
+    "A family tree",
+    "Musical notes"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "gdansk-09",
+   "clip": "walk-gdansk",
+   "type": "choice",
+   "q": "What is moored right next to the big wooden sailing ship?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1978,
+     2000
+    ]
+   ],
+   "options": [
+    "A white passenger boat with strings of lights",
+    "A grey warship",
+    "A row of kayaks",
+    "A red fishing boat with nets out",
+    "Nothing"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "gdansk-10",
+   "clip": "walk-gdansk",
+   "type": "duration",
+   "q": "The camera goes into a brick market hall where clothes are sold, and leaves by another door. How long is it inside?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1147,
+     1265
+    ]
+   ],
+   "value": 118,
+   "within": 14,
+   "unit": "seconds",
+   "rule": "From going in through the door to coming out of the other one. Give the time in seconds."
+  },
+  {
+   "id": "gdansk-11",
+   "clip": "walk-gdansk",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1147,
+     1265
+    ],
+    [
+     2014,
+     2070
+    ],
+    [
+     2286,
+     2311
+    ],
+    [
+     2722,
+     2734
+    ]
+   ],
+   "options": [
+    "A market hall full of clothes, a lit-up carousel, big lit-up letters beside the water, a vintage car",
+    "A lit-up carousel, a market hall full of clothes, big lit-up letters beside the water, a vintage car",
+    "A market hall full of clothes, big lit-up letters beside the water, a vintage car, a lit-up carousel",
+    "A vintage car, a lit-up carousel, a market hall full of clothes, big lit-up letters beside the water",
+    "A market hall full of clothes, a vintage car, a lit-up carousel, big lit-up letters beside the water"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "foggy-ljubljana-01",
+   "clip": "drive-foggy-ljubljana",
+   "type": "find_all",
+   "q": "Find every time the car stands at a red light for more than half a minute.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     479,
+     538
+    ],
+    [
+     663,
+     711
+    ],
+    [
+     999,
+     1088
+    ],
+    [
+     1300,
+     1365
+    ]
+   ],
+   "rule": "Count a stop if the car doesn't move at all for more than 30 seconds. Slowing down and shorter stops don't count. From when it stops until it moves off.",
+   "complete": "watched"
+  },
+  {
+   "id": "foggy-ljubljana-02",
+   "clip": "drive-foggy-ljubljana",
+   "type": "find_one",
+   "q": "Find the longest time that the car stands still at a red light.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     999,
+     1088
+    ]
+   ],
+   "rule": "From when it stops until it moves off."
+  },
+  {
+   "id": "foggy-ljubljana-03",
+   "clip": "drive-foggy-ljubljana",
+   "type": "duration",
+   "q": "How long does the car stand still at the last red light where it waits for more than half a minute?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1300,
+     1365
+    ]
+   ],
+   "value": 65,
+   "within": 8,
+   "unit": "seconds",
+   "rule": "From when it stops until it moves off. Give the time in seconds."
+  },
+  {
+   "id": "foggy-ljubljana-04",
+   "clip": "drive-foggy-ljubljana",
+   "type": "short_answer",
+   "q": "The drive starts in a car park. What is the name on the big lit sign of the building beside it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     21,
+     31
+    ]
+   ],
+   "value": "WOOP! Arena",
+   "accept": [
+    "woop|whoop"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "plitvice-01",
+   "clip": "drive-plitvice",
+   "type": "duration",
+   "q": "The car queues at a border crossing with a wide flat roof. How long does it take, from stopping at the back of the queue to driving away on the other side?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2264,
+     2385
+    ]
+   ],
+   "value": 8,
+   "within": 1,
+   "unit": "minutes",
+   "rule": "Go by the clock printed at the bottom of the picture, because the video is speeded up. Give the time in minutes."
+  },
+  {
+   "id": "plitvice-02",
+   "clip": "drive-plitvice",
+   "type": "duration",
+   "q": "The recording has breaks, where the clock printed on the picture jumps ahead. How much time does the longest break leave out?",
+   "needs": [
+    "text"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1545,
+     1548
+    ]
+   ],
+   "value": 20,
+   "within": 1,
+   "unit": "minutes",
+   "rule": "Go by the clock at the bottom of the picture, just before and just after the jump. Give the time in minutes."
+  },
+  {
+   "id": "plitvice-03",
+   "clip": "drive-plitvice",
+   "type": "count",
+   "q": "How many times does the car go through a row of toll booths across the road?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1703,
+     1709
+    ],
+    [
+     2006,
+     2027
+    ],
+    [
+     2219,
+     2231
+    ]
+   ],
+   "value": 3,
+   "rule": "Count only rows of booths with several lanes on the motorway. The barrier at the car park where the drive starts doesn't count, and nor does the border crossing with the wide flat roof. Give a whole number.",
+   "complete": "watched"
+  },
+  {
+   "id": "plitvice-04",
+   "clip": "drive-plitvice",
+   "type": "find_one",
+   "q": "Find the drive through an automatic barrier on the way out of a car park.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     64,
+     73
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "plitvice-05",
+   "clip": "drive-plitvice",
+   "type": "choice",
+   "q": "For a long stretch of the ordinary two-way road, before the motorway, the car follows one large vehicle. What does it look like from behind?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1080,
+     1546
+    ]
+   ],
+   "options": [
+    "A lorry with a tall plain blue back",
+    "A yellow school bus",
+    "A white camper van",
+    "A tractor pulling hay",
+    "A tanker with a shiny round back"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "plitvice-06",
+   "clip": "drive-plitvice",
+   "type": "choice",
+   "q": "In what order does this happen?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     52,
+     73
+    ],
+    [
+     1080,
+     1546
+    ],
+    [
+     1703,
+     2230
+    ],
+    [
+     2264,
+     2385
+    ]
+   ],
+   "options": [
+    "The car leaves a car park with coaches in it, follows a blue lorry, takes the motorway, and queues at a border",
+    "The car follows a blue lorry, leaves a car park with coaches in it, takes the motorway, and queues at a border",
+    "The car leaves a car park with coaches in it, takes the motorway, follows a blue lorry, and queues at a border",
+    "The car queues at a border, follows a blue lorry, takes the motorway, and stops in a car park with coaches in it",
+    "The car takes the motorway, queues at a border, follows a blue lorry, and stops in a car park with coaches in it"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "wintry-01",
+   "clip": "drive-wintry",
+   "type": "duration",
+   "q": "How long does the car stand behind a dark SUV in the longest wait of the drive?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1983,
+     2098
+    ]
+   ],
+   "value": 115,
+   "within": 8,
+   "unit": "seconds",
+   "rule": "From when it stops until it moves off. Give the time in seconds."
+  },
+  {
+   "id": "wintry-02",
+   "clip": "drive-wintry",
+   "type": "duration",
+   "q": "How long does the car stand at the first red light, with nothing in front of it?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     103,
+     163
+    ]
+   ],
+   "value": 60,
+   "within": 8,
+   "unit": "seconds",
+   "rule": "From when it stops until it moves off. Give the time in seconds."
+  },
+  {
+   "id": "wintry-03",
+   "clip": "drive-wintry",
+   "type": "find_one",
+   "q": "Find a white pickup truck with something bright red in the back, overtaking on the right.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     511,
+     535
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "wintry-04",
+   "clip": "drive-wintry",
+   "type": "find_one",
+   "q": "Find a bright yellow car at a junction, off to the right.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1620,
+     1626
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "wintry-05",
+   "clip": "drive-wintry",
+   "type": "find_one",
+   "q": "Find orange and white striped barrels at the edge of the road.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     300,
+     312
+    ],
+    [
+     318,
+     332
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "wintry-06",
+   "clip": "drive-wintry",
+   "type": "choice",
+   "q": "How does the roadside change between the start of the drive and the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     0,
+     60
+    ],
+    [
+     2200,
+     2370
+    ]
+   ],
+   "options": [
+    "Bare grass at the start, and snow on the ground at the end",
+    "Snow at the start, and bare grass at the end",
+    "Desert at the start, and forest at the end",
+    "Snow on the ground the whole way",
+    "Bare grass the whole way"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "krakow-01",
+   "clip": "drive-krakow",
+   "type": "find_last",
+   "q": "Find the last time the drive comes past a round red-brick fort with a ring of small pointed turrets.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     742,
+     757
+    ]
+   ],
+   "rule": "While it's close enough to make out its shape.",
+   "complete": "watched",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-02",
+   "clip": "drive-krakow",
+   "type": "find_one",
+   "q": "Find a blue estate car with yellow stickers on its side cutting across in front of the camera car, from the left.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     334,
+     354
+    ]
+   ],
+   "rule": "The part where what's described can be seen.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-03",
+   "clip": "drive-krakow",
+   "type": "find_one",
+   "q": "Find an orange dustbin lorry coming the other way.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     44.5,
+     47.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-04",
+   "clip": "drive-krakow",
+   "type": "find_one",
+   "q": "Find yellow and orange diggers working on a road that's been dug up.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1392,
+     1402
+    ]
+   ],
+   "rule": "The part where what's described can be seen.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-05",
+   "clip": "drive-krakow",
+   "type": "choice",
+   "q": "What do the parts of the painted tram that the camera car sits beside at a junction look like?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     806,
+     832
+    ]
+   ],
+   "options": [
+    "Turquoise and bright pink, with coloured dots",
+    "Black, with white stars",
+    "All yellow",
+    "Red, with a big white face",
+    "Green, with leaves"
+   ],
+   "rule": "Choose the best answer.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-06",
+   "clip": "drive-krakow",
+   "type": "choice",
+   "q": "What hangs in strings above the bridge that is crossed twice?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1676,
+     1696
+    ],
+    [
+     2494,
+     2518
+    ]
+   ],
+   "options": [
+    "Small yellow and white flags",
+    "Red paper lanterns",
+    "Coloured umbrellas",
+    "Shoes",
+    "Light bulbs in the shape of stars"
+   ],
+   "rule": "Choose the best answer.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "krakow-07",
+   "clip": "drive-krakow",
+   "type": "duration",
+   "q": "A yellow car turns out in front near a square and then leads the way for a long time. How long is it in front of the camera car, until the camera car turns off to the right?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2292,
+     2524
+    ]
+   ],
+   "value": 232,
+   "within": 20,
+   "unit": "seconds",
+   "rule": "From when it's first in front until the camera car takes the slip road away from it. Give the time in seconds.",
+   "scope": [
+    [
+     "drive-krakow",
+     25,
+     2711
+    ]
+   ]
+  },
+  {
+   "id": "toledo-01",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find a dark metal figure riding a bicycle, on a terrace with a view over rooftops.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     246,
+     257
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-02",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find a big cone-shaped Christmas tree made of golden metal, in a square.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     724,
+     743
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-03",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find a floor of black and white squares in front of a tall carved stone doorway.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1888,
+     1901
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-04",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find a yellow post van driving past parked cars in a square.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3214,
+     3218
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-05",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find a group of people standing together under a cluster of umbrellas at the edge of a square.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3218,
+     3223
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-06",
+   "clip": "walk-toledo",
+   "type": "find_one",
+   "q": "Find workers in bright yellow jackets kneeling on the ground behind metal barriers.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2793,
+     2801
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "toledo-07",
+   "clip": "walk-toledo",
+   "type": "short_answer",
+   "q": "What is the name of the hostel whose tall sign, with letters on black and white squares, hangs over a narrow lane?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     992,
+     1000
+    ]
+   ],
+   "value": "Alcázar",
+   "accept": [
+    "alcazar|alcázar"
+   ],
+   "rule": "Answer in a few words, with one answer only."
+  },
+  {
+   "id": "toledo-08",
+   "clip": "walk-toledo",
+   "type": "choice",
+   "q": "How does the walk get up the hill at the start?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     53,
+     174
+    ]
+   ],
+   "options": [
+    "On a series of escalators",
+    "In a glass lift",
+    "On a cable car",
+    "Up a long spiral staircase",
+    "In a bus"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "toledo-09",
+   "clip": "walk-toledo",
+   "type": "choice",
+   "q": "What stands at the foot of the steps that lead up to an archway?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     776,
+     790
+    ]
+   ],
+   "options": [
+    "A metal statue of a man in old-fashioned clothes",
+    "A stone lion",
+    "A cannon",
+    "A red telephone box",
+    "A fountain"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "toledo-10",
+   "clip": "walk-toledo",
+   "type": "choice",
+   "q": "What is hung on the scaffolding poles that a dark 4x4 drives past in a narrow street, in the rain?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     3339,
+     3352
+    ]
+   ],
+   "options": [
+    "Round red lights or balls",
+    "Blue flags",
+    "Orange cones",
+    "White sheets",
+    "Flower baskets"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "toledo-11",
+   "clip": "walk-toledo",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     246,
+     257
+    ],
+    [
+     724,
+     743
+    ],
+    [
+     1888,
+     1901
+    ],
+    [
+     3214,
+     3218
+    ]
+   ],
+   "options": [
+    "A metal cyclist on a terrace, a golden Christmas tree, a black and white squared floor, a yellow post van",
+    "A golden Christmas tree, a metal cyclist on a terrace, a black and white squared floor, a yellow post van",
+    "A metal cyclist on a terrace, a black and white squared floor, a golden Christmas tree, a yellow post van",
+    "A yellow post van, a metal cyclist on a terrace, a golden Christmas tree, a black and white squared floor",
+    "A metal cyclist on a terrace, a golden Christmas tree, a yellow post van, a black and white squared floor"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "zielona-gora-01",
+   "clip": "walk-zielona-gora",
+   "type": "find_one",
+   "q": "Find photographs of the Moon and of astronauts on big black boards in a square.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     124,
+     158
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "zielona-gora-02",
+   "clip": "walk-zielona-gora",
+   "type": "find_one",
+   "q": "Find a big black ball with the outlines of continents on it, held up by brown stone supports.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     937,
+     956
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "zielona-gora-03",
+   "clip": "walk-zielona-gora",
+   "type": "find_one",
+   "q": "Find a maze made of green hedges, seen from beside it.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     884,
+     902
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "zielona-gora-04",
+   "clip": "walk-zielona-gora",
+   "type": "find_one",
+   "q": "Find a statue of a person rearing up on a motorbike or bicycle, with one wheel high in the air.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     2062,
+     2073
+    ]
+   ],
+   "wide": true,
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "zielona-gora-05",
+   "clip": "walk-zielona-gora",
+   "type": "find_one",
+   "q": "Find a fat round-bodied white statue on a white block, in a park.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     780,
+     785
+    ],
+    [
+     1089,
+     1094
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "zielona-gora-06",
+   "clip": "walk-zielona-gora",
+   "type": "choice",
+   "q": "What do the big white letters in the park have in place of a heart?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     808,
+     836
+    ]
+   ],
+   "options": [
+    "A green leaf or fruit",
+    "A red star",
+    "A yellow sun",
+    "A blue drop of water",
+    "A bunch of grapes"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "zielona-gora-07",
+   "clip": "walk-zielona-gora",
+   "type": "choice",
+   "q": "What is on top of a big pale boulder beside a street?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1170,
+     1181
+    ]
+   ],
+   "options": [
+    "A dark bird with its wings spread",
+    "A cannon",
+    "A bronze lion",
+    "A ship's anchor",
+    "An old bicycle"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "zielona-gora-08",
+   "clip": "walk-zielona-gora",
+   "type": "choice",
+   "q": "What are the round pillars outside a red bank building painted like?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1684,
+     1692
+    ]
+   ],
+   "options": [
+    "Red and green bands",
+    "Black and white checks",
+    "Gold spirals",
+    "Blue with white stars",
+    "Yellow with black spots"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "zielona-gora-09",
+   "clip": "walk-zielona-gora",
+   "type": "choice",
+   "q": "What covers a wall in a gap between shops, on a street for walkers?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     1458,
+     1486
+    ]
+   ],
+   "options": [
+    "A painting of many large faces",
+    "A climbing plant with red flowers",
+    "Old number plates",
+    "A map of the world",
+    "A row of clocks"
+   ],
+   "rule": "Choose the best answer."
+  },
+  {
+   "id": "zielona-gora-10",
+   "clip": "walk-zielona-gora",
+   "type": "choice",
+   "q": "In what order does the walk come to these?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [
+    [
+     124,
+     158
+    ],
+    [
+     884,
+     902
+    ],
+    [
+     937,
+     956
+    ],
+    [
+     2062,
+     2073
+    ]
+   ],
+   "options": [
+    "Moon photographs on boards, a hedge maze, a black globe, a statue on one wheel",
+    "A hedge maze, Moon photographs on boards, a black globe, a statue on one wheel",
+    "Moon photographs on boards, a black globe, a hedge maze, a statue on one wheel",
+    "A statue on one wheel, Moon photographs on boards, a black globe, a hedge maze",
+    "Moon photographs on boards, a statue on one wheel, a hedge maze, a black globe"
+   ],
+   "rule": "Go by when each one first comes into view close enough to make out."
+  },
+  {
+   "id": "toledo-12",
+   "clip": "walk-toledo",
+   "type": "yes_no",
+   "q": "Does the person with the camera walk across a bridge over the river?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "value": "no",
+   "rule": "Seeing the river or a bridge from a distance doesn't count.",
+   "complete": "watched"
+  },
+  {
+   "id": "bangkok-12",
+   "clip": "walk-bangkok",
+   "type": "find_all",
+   "q": "Find every ride that the person with the camera takes on a train, tram, bus or boat, on any of these walks.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "at": [],
+   "scope": [
+    [
+     "walk-bamberg"
+    ],
+    [
+     "walk-bangkok"
+    ],
+    [
+     "walk-berlin"
+    ],
+    [
+     "walk-dusseldorf"
+    ],
+    [
+     "walk-gdansk"
+    ],
+    [
+     "walk-toledo"
+    ],
+    [
+     "walk-zielona-gora"
+    ]
+   ],
+   "rule": "The camera has to be on board while it moves. Escalators and lifts don't count.",
+   "complete": "watched"
+  }
+ ]
+}
