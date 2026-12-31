@@ -92,7 +92,7 @@ To look through the questions and play their footage in a browser, use `merqa ex
 
 ## Footage
 
-This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 333 GB in all:
+This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 335 GB in all:
 
 ```bash
 hf download MERQA-bench/footage --repo-type dataset --local-dir standard
