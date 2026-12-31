@@ -1,0 +1,1838 @@
+{
+ "crossings": [
+  [
+   "street-01",
+   499.1,
+   520.9,
+   "R"
+  ],
+  [
+   "street-01",
+   561.7,
+   570.8,
+   "L"
+  ],
+  [
+   "street-01",
+   561.7,
+   570.3,
+   "L"
+  ],
+  [
+   "street-02",
+   0.0,
+   7.5,
+   "L"
+  ],
+  [
+   "street-02",
+   291.8,
+   301.5,
+   "L"
+  ],
+  [
+   "street-02",
+   407.8,
+   412.1,
+   "L"
+  ],
+  [
+   "street-02",
+   658.7,
+   670.6,
+   "R"
+  ],
+  [
+   "street-03",
+   51.5,
+   61.5,
+   "L"
+  ],
+  [
+   "street-03",
+   110.7,
+   125.3,
+   "R"
+  ],
+  [
+   "street-03",
+   152.4,
+   163.3,
+   "R"
+  ],
+  [
+   "street-03",
+   206.1,
+   217.1,
+   "L"
+  ],
+  [
+   "street-03",
+   435.5,
+   449.2,
+   "R"
+  ],
+  [
+   "street-03",
+   591.7,
+   604.3,
+   "R"
+  ],
+  [
+   "street-03",
+   1166.3,
+   1174.3,
+   "R"
+  ],
+  [
+   "street-03",
+   1181.4,
+   1195.1,
+   "L"
+  ],
+  [
+   "street-04",
+   504.9,
+   529.6,
+   "L"
+  ],
+  [
+   "street-04",
+   559.6,
+   571.1,
+   "L"
+  ],
+  [
+   "street-04",
+   882.7,
+   897.3,
+   "L"
+  ],
+  [
+   "street-04",
+   927.5,
+   933.1,
+   "L"
+  ],
+  [
+   "street-04",
+   987.3,
+   994.5,
+   "R"
+  ],
+  [
+   "street-04",
+   1799.0,
+   1810.5,
+   "R"
+  ],
+  [
+   "street-05",
+   343.7,
+   360.9,
+   "L"
+  ],
+  [
+   "street-06",
+   153.6,
+   167.9,
+   "L"
+  ],
+  [
+   "street-06",
+   149.7,
+   160.5,
+   "R"
+  ],
+  [
+   "street-06",
+   200.3,
+   210.7,
+   "L"
+  ],
+  [
+   "street-08",
+   182.3,
+   190.6,
+   "L"
+  ],
+  [
+   "street-08",
+   296.1,
+   304.7,
+   "L"
+  ],
+  [
+   "street-08",
+   554.3,
+   568.0,
+   "L"
+  ],
+  [
+   "street-08",
+   655.7,
+   665.5,
+   "L"
+  ],
+  [
+   "street-09",
+   106.4,
+   119.5,
+   "R"
+  ],
+  [
+   "street-09",
+   361.9,
+   369.6,
+   "L"
+  ],
+  [
+   "street-09",
+   361.9,
+   369.6,
+   "L"
+  ],
+  [
+   "street-09",
+   371.5,
+   385.6,
+   "L"
+  ],
+  [
+   "street-09",
+   372.1,
+   383.8,
+   "L"
+  ],
+  [
+   "street-09",
+   477.1,
+   484.7,
+   "R"
+  ],
+  [
+   "street-09",
+   477.7,
+   484.0,
+   "R"
+  ],
+  [
+   "street-10",
+   55.7,
+   67.3,
+   "R"
+  ],
+  [
+   "street-10",
+   67.5,
+   80.1,
+   "L"
+  ],
+  [
+   "street-11",
+   141.8,
+   154.0,
+   "R"
+  ],
+  [
+   "street-11",
+   151.9,
+   161.5,
+   "L"
+  ],
+  [
+   "street-12",
+   58.5,
+   68.9,
+   "L"
+  ],
+  [
+   "street-12",
+   478.2,
+   494.0,
+   "L"
+  ],
+  [
+   "street-12",
+   589.3,
+   598.3,
+   "L"
+  ],
+  [
+   "street-12",
+   1050.3,
+   1068.9,
+   "R"
+  ],
+  [
+   "street-13",
+   59.9,
+   78.1,
+   "L"
+  ],
+  [
+   "street-13",
+   353.6,
+   367.4,
+   "L"
+  ],
+  [
+   "street-13",
+   563.3,
+   571.6,
+   "R"
+  ],
+  [
+   "street-13",
+   600.6,
+   612.7,
+   "R"
+  ],
+  [
+   "street-14",
+   57.3,
+   67.0,
+   "L"
+  ],
+  [
+   "street-14",
+   59.3,
+   67.0,
+   "R"
+  ],
+  [
+   "ordinary-30",
+   23.3,
+   32.3,
+   "R"
+  ]
+ ],
+ "unsure": [
+  [
+   "street-11",
+   146.1,
+   152.1
+  ],
+  [
+   "street-13",
+   370.3,
+   372.7
+  ]
+ ],
+ "questions": [
+  {
+   "id": "delivery",
+   "type": "find_one",
+   "q": "Find the driver of a yellow delivery van getting out and crossing the road.",
+   "views": [
+    [
+     [
+      "street-02",
+      407.8,
+      412.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "gardener",
+   "type": "find_one",
+   "q": "Find a gardener in a bright yellow vest stepping from the pavement into the flower bed on the left and coming back out.",
+   "views": [
+    [
+     [
+      "street-01",
+      258.3,
+      267.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-01"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bike-dog",
+   "type": "find_one",
+   "q": "Find a cyclist riding along the pavement with a white dog running beside the bicycle.",
+   "views": [
+    [
+     [
+      "street-04",
+      1490.7,
+      1501.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "yellow-helmet",
+   "type": "find_one",
+   "q": "Find a cyclist in a yellow helmet riding down the right-hand pavement and past the steps.",
+   "views": [
+    [
+     [
+      "street-04",
+      210.1,
+      218.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "motorbike",
+   "type": "find_one",
+   "q": "Find a motorcyclist leaving the road and riding over the pavement on the left.",
+   "views": [
+    [
+     [
+      "street-12",
+      1151.7,
+      1164.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "glide",
+   "type": "find_one",
+   "q": "Find someone in dark clothes gliding down the bike lane standing upright, with no bicycle.",
+   "views": [
+    [
+     [
+      "street-03",
+      716.7,
+      722.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ticket",
+   "type": "find_one",
+   "q": "Find someone in a dark uniform reaching over the windscreen of a parked black pickup truck.",
+   "views": [
+    [
+     [
+      "street-07",
+      130.6,
+      134.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "driver-out",
+   "type": "find_one",
+   "q": "Find a driver getting out of a blue car that has stopped in the traffic lane, at the bottom of the picture.",
+   "views": [
+    [
+     [
+      "street-07",
+      484.9,
+      489.0
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "load-cover",
+   "type": "find_one",
+   "q": "Find a worker in a bright yellow top lifting the cover on the back of a parked white pickup truck.",
+   "views": [
+    [
+     [
+      "street-12",
+      643.1,
+      650.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "white-turn",
+   "type": "find_one",
+   "q": "Find a white car pulling out from the right-hand kerb and turning round to go the other way.",
+   "views": [
+    [
+     [
+      "street-04",
+      1200.7,
+      1206.6
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "black-turn",
+   "type": "find_one",
+   "q": "Find a black 4x4 pulling out from the left-hand kerb at the top of the picture and turning round to go the other way.",
+   "views": [
+    [
+     [
+      "street-09",
+      89.3,
+      93.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "driveway",
+   "type": "find_one",
+   "q": "Find a black car pulling out from the right-hand kerb and driving straight over to the driveway on the left.",
+   "views": [
+    [
+     [
+      "street-05",
+      70.5,
+      81.3
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pushed",
+   "type": "find_one",
+   "q": "Find someone in black pushing a bicycle up the right-hand pavement.",
+   "views": [
+    [
+     [
+      "street-09",
+      102.3,
+      127.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-09"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "digger",
+   "type": "find_one",
+   "q": "Find a cyclist crossing to the left-hand side of the road just behind a yellow digger.",
+   "views": [
+    [
+     [
+      "street-06",
+      286.9,
+      292.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "box",
+   "type": "find_one",
+   "q": "Find someone in a blue helmet carrying a cardboard box across the road.",
+   "views": [
+    [
+     [
+      "street-14",
+      59.3,
+      67.0
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "umbrella",
+   "type": "find_one",
+   "q": "Find someone walking along the pavement under a red and blue umbrella.",
+   "views": [
+    [
+     [
+      "street-07",
+      78.6,
+      99.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pickup-leaves",
+   "type": "find_one",
+   "q": "Find a white pickup truck pulling out of its parking place on the right.",
+   "views": [
+    [
+     [
+      "street-12",
+      685.3,
+      691.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pair",
+   "type": "find_one",
+   "q": "Find two people crossing the road side by side, one of them in a teal jacket.",
+   "views": [
+    [
+     [
+      "street-01",
+      561.7,
+      570.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "red-bag",
+   "type": "find_one",
+   "q": "Find a cyclist in a red top with a big red bag on the back of the bicycle.",
+   "views": [
+    [
+     [
+      "street-09",
+      158.3,
+      162.9
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-09"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "green-top",
+   "type": "find_one",
+   "q": "Find someone in a bright green top and white trousers crossing the road from right to left.",
+   "views": [
+    [
+     [
+      "street-08",
+      655.7,
+      665.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "pink-dog",
+   "type": "find_one",
+   "q": "Find someone in a pink top walking a light brown dog.",
+   "views": [
+    [
+     [
+      "street-06",
+      0.0,
+      21.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dog-stops",
+   "type": "find_one",
+   "q": "Find the owner of a black dog standing and waiting while it sniffs around a young tree.",
+   "views": [
+    [
+     [
+      "street-06",
+      256.9,
+      284.0
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-06"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "bends",
+   "type": "find_one",
+   "q": "Find someone in a pink shirt bending down on the pavement on the left.",
+   "views": [
+    [
+     [
+      "street-10",
+      478.3,
+      480.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-10"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "boot",
+   "type": "find_one",
+   "q": "Find someone standing in the road at the raised boot of a car parked on the left.",
+   "views": [
+    [
+     [
+      "street-01",
+      389.5,
+      420.7
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-01"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "talk",
+   "type": "find_one",
+   "q": "Find two people standing and talking on the right-hand pavement, next to a parked white car.",
+   "views": [
+    [
+     [
+      "street-04",
+      1166.5,
+      1179.8
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "dropped-off",
+   "type": "find_one",
+   "q": "Find a passenger getting out of a light blue car that has stopped at the top of the picture, and crossing the road.",
+   "views": [
+    [
+     [
+      "street-12",
+      475.9,
+      494.0
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "cycle-waits",
+   "type": "find_one",
+   "q": "Find a cyclist who has stopped at the kerb near the top right, waiting to cross.",
+   "views": [
+    [
+     [
+      "street-10",
+      257.4,
+      272.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-10"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "spare-wheel",
+   "type": "find_one",
+   "q": "Find a silver 4x4 with a spare wheel on its back stopping at the top of the picture.",
+   "views": [
+    [
+     [
+      "street-04",
+      412.9,
+      428.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "stopped-suv",
+   "type": "find_one",
+   "q": "Find someone in a white shirt getting out of a black 4x4 that has stopped at the top of the picture, and crossing the road with a bag.",
+   "views": [
+    [
+     [
+      "street-13",
+      59.9,
+      78.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-13"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "fall",
+   "type": "find_one",
+   "q": "Find someone falling off a bicycle.",
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "source",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "crash",
+   "type": "find_one",
+   "q": "Find two vehicles hitting each other.",
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "source",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "horse",
+   "type": "find_one",
+   "q": "Find a horse being ridden along the road.",
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "source",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "roof",
+   "type": "choice",
+   "q": "A black pickup truck stops in the road beside a row of parked cars. What is it carrying on its rack?",
+   "views": [
+    [
+     [
+      "street-12",
+      604.3,
+      610.6
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A ladder",
+    "A bicycle",
+    "A surfboard",
+    "A roll of carpet",
+    "Long pipes"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "bike-where",
+   "type": "choice",
+   "q": "A motorcyclist rides up onto the pavement on the left. Where does the motorcycle go next?",
+   "views": [
+    [
+     [
+      "street-12",
+      1151.7,
+      1164.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "options": [
+    "In among the tables on the left, and out of the picture",
+    "Back onto the road further up",
+    "Down the driveway at the bottom",
+    "It parks under the tree",
+    "It parks next to the flower bed"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "dog-white-car",
+   "type": "choice",
+   "q": "Two people stand talking next to a parked white car. What does the one in the blue shirt do afterwards?",
+   "views": [
+    [
+     [
+      "street-04",
+      1179.8,
+      1193.3
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "options": [
+    "Gets into the white car on the driver's side",
+    "Crosses the road to the left-hand pavement",
+    "Sits down on the steps",
+    "Gets into the back of the white car",
+    "Walks away down the pavement and out of the picture"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "turn-colour",
+   "type": "choice",
+   "q": "A black 4x4 pulls out from the left-hand kerb and turns round in the road. Which way does it leave the picture?",
+   "views": [
+    [
+     [
+      "street-09",
+      89.5,
+      93.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-09"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "options": [
+    "By the top",
+    "By the bottom",
+    "By the left",
+    "By the right"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "blue-car-behind",
+   "type": "choice",
+   "q": "A driver gets out of a blue car that has stopped in the traffic lane. What is stopped right behind it?",
+   "views": [
+    [
+     [
+      "street-07",
+      482.1,
+      512.3
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A white van",
+    "A yellow taxi",
+    "A bus",
+    "A motorcycle",
+    "A police car"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "digger-front",
+   "type": "choice",
+   "q": "A yellow digger comes down the road. What is just ahead of it in the same lane?",
+   "views": [
+    [
+     [
+      "street-06",
+      283.0,
+      289.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "A white box truck",
+    "A bus",
+    "A red car",
+    "A cement mixer",
+    "A yellow taxi"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "dog-beside",
+   "type": "choice",
+   "q": "A cyclist rides along the pavement with a dog running alongside. What colour are the cyclist's shorts?",
+   "views": [
+    [
+     [
+      "street-04",
+      1490.7,
+      1501.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Red",
+    "White",
+    "Yellow",
+    "Bright green"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "uniform-back",
+   "type": "choice",
+   "q": "Someone in a dark uniform checks the parked cars on the right. What is in the open back of the black pickup truck they stop at?",
+   "views": [
+    [
+     [
+      "street-07",
+      80.4,
+      103.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-07"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Orange equipment",
+    "A white dog",
+    "Cardboard boxes",
+    "A bicycle",
+    "Nothing"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "pink-legs",
+   "type": "choice",
+   "q": "Someone holds a light brown dog on a lead by a young tree on the right. What colour is their top?",
+   "views": [
+    [
+     [
+      "street-06",
+      7.2,
+      9.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-06"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Pink",
+    "Yellow",
+    "White",
+    "Green",
+    "Black"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "fine",
+   "type": "choice",
+   "q": "Someone in a dark uniform puts something on the windscreen of a black pickup truck. How much is the fine?",
+   "views": [
+    [
+     [
+      "street-07",
+      130.6,
+      134.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-07"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "$20",
+    "$25",
+    "$40",
+    "$60",
+    "$100"
+   ],
+   "value": "cant_tell",
+   "complete": "watched",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "in-box",
+   "type": "choice",
+   "q": "Someone in a blue helmet carries a cardboard box across the road. What is in it?",
+   "views": [
+    [
+     [
+      "street-14",
+      59.3,
+      75.4
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "Food",
+    "Books",
+    "Shoes",
+    "Tools",
+    "Flowers"
+   ],
+   "value": "cant_tell",
+   "complete": "watched",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "driver-goes",
+   "type": "choice",
+   "q": "The driver of a yellow delivery van crosses the road. Which floor do they go up to?",
+   "views": [
+    [
+     [
+      "street-02",
+      407.8,
+      412.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-02"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "options": [
+    "The ground floor",
+    "The first floor",
+    "The second floor",
+    "The third floor"
+   ],
+   "value": "cant_tell",
+   "complete": "watched",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "dog-chase",
+   "type": "choice",
+   "q": "A cyclist rides along the pavement with a white dog running beside the bicycle. What does the dog stop to eat?",
+   "views": [
+    [
+     [
+      "street-04",
+      1490.7,
+      1501.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "options": [
+    "A sandwich",
+    "Bread left for the birds",
+    "An ice cream",
+    "A dog biscuit from the cyclist"
+   ],
+   "value": "didnt_happen",
+   "complete": "watched",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "moto-fall",
+   "type": "choice",
+   "q": "A motorcyclist rides over the pavement on the left. Who helps to pick up the motorcycle when it falls over?",
+   "views": [
+    [
+     [
+      "street-12",
+      1151.3,
+      1164.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "options": [
+    "A gardener",
+    "Two people from the tables",
+    "A cyclist",
+    "The driver of a parked car"
+   ],
+   "value": "didnt_happen",
+   "complete": "watched",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "van-waits",
+   "type": "yes_no",
+   "q": "Is the yellow delivery van still parked when its driver comes back to it?",
+   "views": [
+    [
+     [
+      "street-02",
+      665.3,
+      670.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-02"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "value": "yes"
+  },
+  {
+   "id": "one-go",
+   "type": "yes_no",
+   "q": "A black pickup truck with a ladder takes over the parking place that a white pickup truck has left. Does it get in on the first try, without pulling out again?",
+   "views": [
+    [
+     [
+      "street-12",
+      734.5,
+      746.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "value": "no",
+   "complete": "watched"
+  },
+  {
+   "id": "truck-first",
+   "type": "yes_no",
+   "q": "A white pickup truck and a black one with a ladder both use the same parking place on the right. Is the white one there first?",
+   "views": [
+    [
+     [
+      "street-12",
+      685.3,
+      693.3
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "value": "yes"
+  },
+  {
+   "id": "opposite",
+   "type": "yes_no",
+   "q": "Does anyone cross the road on foot from left to right while someone else is crossing from right to left?",
+   "views": [
+    [
+     [
+      "street-14",
+      59.3,
+      64.3
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-14"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "value": "yes"
+  },
+  {
+   "id": "driver-away",
+   "type": "duration",
+   "q": "How long is the driver of the yellow delivery van away from it?",
+   "views": [
+    [
+     [
+      "street-02",
+      407.8,
+      670.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-02"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 263,
+   "within": 15,
+   "unit": "seconds",
+   "rule": "From when they step away from the open door until they're back at it. Give the time in seconds."
+  },
+  {
+   "id": "sit-blue",
+   "type": "duration",
+   "q": "Someone in a blue shirt sits down on the low wall by the flower bed on the left. How long do they sit there?",
+   "views": [
+    [
+     [
+      "street-03",
+      256.7,
+      581.2
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-03"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 325,
+   "within": 25,
+   "unit": "seconds",
+   "rule": "From sitting down until standing up again. Give the time in seconds."
+  },
+  {
+   "id": "suv-top",
+   "type": "duration",
+   "q": "A black 4x4 stops at the top of the picture and lets someone out. How long does it stay there?",
+   "views": [
+    [
+     [
+      "street-13",
+      43.3,
+      342.3
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-13"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 5,
+   "within": 0.5,
+   "unit": "minutes",
+   "rule": "From stopping until it moves off for good. Give the time in minutes."
+  },
+  {
+   "id": "blue-car",
+   "type": "duration",
+   "q": "A blue car stops in the traffic lane at the bottom of the picture, and its driver gets out. How long does the car stand there?",
+   "views": [
+    [
+     [
+      "street-07",
+      476.3,
+      513.8
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-07"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 38,
+   "within": 6,
+   "unit": "seconds",
+   "rule": "From stopping until it moves off. Give the time in seconds."
+  },
+  {
+   "id": "black-car",
+   "type": "duration",
+   "q": "A black car stops at the top of the picture, and a passenger with a backpack gets out. How long does the car stand there?",
+   "views": [
+    [
+     [
+      "street-04",
+      501.9,
+      558.3
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 56,
+   "within": 7,
+   "unit": "seconds",
+   "rule": "From stopping until it moves off. Give the time in seconds."
+  },
+  {
+   "id": "cyclist-waits",
+   "type": "duration",
+   "q": "A cyclist stops at the kerb near the top right and waits before crossing. How long do they wait?",
+   "views": [
+    [
+     [
+      "street-10",
+      257.4,
+      272.9
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-10"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 15,
+   "within": 4,
+   "unit": "seconds",
+   "rule": "From stopping until setting off across the road. Give the time in seconds."
+  },
+  {
+   "id": "dog-tree",
+   "type": "duration",
+   "q": "The owner of a black dog waits while it sniffs around a young tree on the right. How long do they stand there?",
+   "views": [
+    [
+     [
+      "street-06",
+      257.9,
+      283.8
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "street-06"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "value": 26,
+   "within": 6,
+   "unit": "seconds",
+   "rule": "From stopping until walking on. Give the time in seconds."
+  }
+ ]
+}

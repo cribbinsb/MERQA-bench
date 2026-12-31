@@ -1,0 +1,980 @@
+{
+ "sequences": [
+  {
+   "id": "van",
+   "scope": [
+    [
+     "street-02"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find the driver of the yellow delivery van getting out and crossing the road.",
+     "views": [
+      [
+       [
+        "street-02",
+        407.8,
+        412.1
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "The driver, in a yellow and red shirt, gets out of the yellow van on the right and crosses to the left.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What are they carrying when they come back?",
+     "views": [
+      [
+       [
+        "street-02",
+        658.7,
+        670.6
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "Something light brown, held under one arm",
+      "A red sack over the shoulder",
+      "A stack of boxes in both arms",
+      "Nothing at all"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "duration",
+     "q": "How long were they away from the van?",
+     "views": [
+      [
+       [
+        "street-02",
+        407.8,
+        670.6
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "value": 263,
+     "within": 15,
+     "unit": "seconds",
+     "rule": "From when they step away from the open door until they're back at it. Give the time in seconds."
+    }
+   ]
+  },
+  {
+   "id": "uniform",
+   "scope": [
+    [
+     "street-07"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in a dark uniform standing for a while next to the parking meter behind a black pickup truck.",
+     "views": [
+      [
+       [
+        "street-07",
+        87.3,
+        103.5
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a dark uniform and shorts stands by the meter behind the black pickup truck.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What does somebody carry past them while they stand there?",
+     "views": [
+      [
+       [
+        "street-07",
+        90.2,
+        99.1
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "A red and blue umbrella",
+      "A long ladder",
+      "A yellow surfboard",
+      "A bunch of balloons",
+      "A large potted plant"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "find_one",
+     "q": "Now find them reaching over the pickup truck's windscreen.",
+     "views": [
+      [
+       [
+        "street-07",
+        130.6,
+        134.1
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "in_words": "They lean over the front of the black pickup truck, with something white in their hand.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What do they look at next, further up the pavement?",
+     "views": [
+      [
+       [
+        "street-07",
+        147.2,
+        152.7
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1,
+      3
+     ],
+     "options": [
+      "Another parking meter",
+      "A map",
+      "A parked bicycle",
+      "A dog tied to a tree"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  },
+  {
+   "id": "pickups",
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find two workers in bright yellow tops getting out of a black pickup truck that has stopped in the road.",
+     "views": [
+      [
+       [
+        "street-12",
+        632.1,
+        641.0
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Two workers in bright yellow tops get out of the black pickup truck with a ladder.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "One of them walks up to a parked white pickup truck. What do they do first when they get to it?",
+     "views": [
+      [
+       [
+        "street-12",
+        643.1,
+        650.7
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "Lift the cover on its back",
+      "Get into the driver's seat",
+      "Open the bonnet",
+      "Change a wheel",
+      "Put a ladder on its roof"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "choice",
+     "q": "What happens to the place where the white one was parked?",
+     "views": [
+      [
+       [
+        "street-12",
+        704.3,
+        722.4
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "options": [
+      "The black pickup truck backs into it",
+      "A delivery van pulls into it",
+      "It stays empty until the end",
+      "A cyclist leaves a bicycle in it",
+      "The white pickup truck comes back to it"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  },
+  {
+   "id": "small-dog",
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in a bright blue shirt with a small dog, waiting by the big tree on the left-hand pavement.",
+     "views": [
+      [
+       [
+        "street-04",
+        1425.3,
+        1438.8
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a bright blue shirt stands on the left-hand pavement while a small dog sits by the tree.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "The two of them come back a few minutes later. Where are they then?",
+     "views": [
+      [
+       [
+        "street-04",
+        1589.9,
+        1608.9
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "On the right-hand pavement, walking up the picture",
+      "On the left-hand pavement, walking up the picture",
+      "In the road, walking down the picture",
+      "At the tables on the left",
+      "On the steps on the right"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "choice",
+     "q": "What do they stop at there?",
+     "views": [
+      [
+       [
+        "street-04",
+        1602.1,
+        1608.9
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "options": [
+      "The signs on the lamp post",
+      "A parking meter",
+      "A parked bicycle",
+      "The door of a black car"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "scope": [
+    [
+     "street-14"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone carrying a cardboard box across the road.",
+     "views": [
+      [
+       [
+        "street-14",
+        59.3,
+        67.0
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a blue helmet carries a box from left to right across the road.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What do they do when they reach the other side?",
+     "views": [
+      [
+       [
+        "street-14",
+        67.3,
+        75.4
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "Go up to someone who's waiting there",
+      "Put the box in a parked car",
+      "Put the box down by a parking meter",
+      "Carry it up the steps",
+      "Turn round and carry it back"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "yes_no",
+     "q": "Does anyone cross the other way at the same time?",
+     "views": [
+      [
+       [
+        "street-14",
+        59.3,
+        64.3
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      1
+     ],
+     "value": "yes"
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "scope": [
+    [
+     "street-12"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in dark clothes stopping in front of a person who's sitting by the left-hand pavement.",
+     "views": [
+      [
+       [
+        "street-12",
+        979.5,
+        982.2
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in dark clothes stops in front of the person in a pale top who sits at the left.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What is the person who's sitting wearing on top?",
+     "views": [
+      [
+       [
+        "street-12",
+        945.5,
+        1105.5
+       ]
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "Something pale",
+      "Something bright red",
+      "A bright yellow vest",
+      "Something bright blue"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "duration",
+     "q": "How long does that person sit there altogether?",
+     "views": [
+      [
+       [
+        "street-12",
+        880.0,
+        1113.6
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1
+     ],
+     "value": 234,
+     "within": 20,
+     "unit": "seconds",
+     "rule": "From sitting down until standing up again. Give the time in seconds."
+    }
+   ]
+  },
+  {
+   "id": "white-car",
+   "scope": [
+    [
+     "street-04"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find two people standing and talking on the right-hand pavement, next to a parked white car.",
+     "views": [
+      [
+       [
+        "street-04",
+        1166.5,
+        1179.8
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Two people, one in a blue shirt, stand talking next to the white car.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What does the one in the blue shirt do after that?",
+     "views": [
+      [
+       [
+        "street-04",
+        1179.8,
+        1193.3
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "Gets into the white car on the driver's side",
+      "Crosses the road to the left-hand pavement",
+      "Sits down on the steps",
+      "Walks away down the pavement and out of the picture"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "choice",
+     "q": "How does that car leave its parking place?",
+     "views": [
+      [
+       [
+        "street-04",
+        1200.7,
+        1206.6
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "options": [
+      "It turns round and goes down the road",
+      "It drives straight on up the road",
+      "It backs down the road",
+      "It crosses into the driveway on the left",
+      "It doesn't leave"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  },
+  {
+   "id": "long-stop",
+   "scope": [
+    [
+     "street-13"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in a white shirt getting out of a black 4x4 at the top of the picture and crossing the road.",
+     "views": [
+      [
+       [
+        "street-13",
+        59.9,
+        78.1
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a white shirt leaves the black 4x4 and crosses from right to left.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What are they carrying?",
+     "views": [
+      [
+       [
+        "street-13",
+        59.9,
+        78.1
+       ]
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "A dark bag",
+      "A white box",
+      "A folded pushchair",
+      "A bunch of flowers",
+      "Nothing"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "duration",
+     "q": "How long does the black 4x4 stay where it stopped?",
+     "views": [
+      [
+       [
+        "street-13",
+        43.3,
+        342.3
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "builds_on": [
+      1
+     ],
+     "value": 5,
+     "within": 0.5,
+     "unit": "minutes",
+     "rule": "From stopping until it moves off for good. Give the time in minutes."
+    }
+   ]
+  },
+  {
+   "id": "both-ways",
+   "scope": [
+    [
+     "street-10"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in a pale top and white trousers crossing the road from left to right, at the top of the picture.",
+     "views": [
+      [
+       [
+        "street-10",
+        55.7,
+        67.3
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a pale top and white trousers crosses from left to right at the top.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "find_one",
+     "q": "Now find the next person to cross on foot the other way.",
+     "views": [
+      [
+       [
+        "street-10",
+        67.5,
+        80.1
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "in_words": "Someone in a white top and dark trousers crosses from right to left at the top.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What is that second person wearing?",
+     "views": [
+      [
+       [
+        "street-10",
+        67.5,
+        80.1
+       ]
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "options": [
+      "A white top and dark trousers",
+      "A red top and white trousers",
+      "A bright yellow vest and shorts",
+      "A long dark coat",
+      "A blue top and white trousers"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  },
+  {
+   "id": "post",
+   "scope": [
+    [
+     "street-06"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find someone in a white T-shirt, dark shorts and a dark cap crossing the road from right to left.",
+     "views": [
+      [
+       [
+        "street-06",
+        200.3,
+        210.7
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Someone in a white T-shirt, dark shorts and a dark cap crosses from right to left.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What did they stop at just before that?",
+     "views": [
+      [
+       [
+        "street-06",
+        190.6,
+        192.0
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "The lamp post with signs on it",
+      "A parked white car",
+      "A young tree",
+      "A parking meter"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    },
+    {
+     "type": "choice",
+     "q": "Someone else in a white top had crossed about 40 seconds earlier. Which way did they go?",
+     "views": [
+      [
+       [
+        "street-06",
+        149.7,
+        160.5
+       ]
+      ]
+     ],
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "From left to right",
+      "From right to left",
+      "Straight down the middle of the road",
+      "Halfway, and back again"
+     ],
+     "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+    }
+   ]
+  }
+ ]
+}

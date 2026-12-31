@@ -55,6 +55,14 @@
   "changed": "MF2 asks whether single statements are true. We put one true and three false ones about the same film together, and ask which is true. We added full stops where they were missing.",
   "terms": "Treated as CC BY-NC-SA 4.0"
  },
+ "streetscene": {
+  "name": "Street Scene",
+  "url": "https://zenodo.org/records/10870472",
+  "wrote": "Claude (an AI model), some of them through our program",
+  "answers": "The dataset's labels, which follow every unusual event by hand but don't say what it is. Claude looked at still frames of all 205 labelled tracks to say what each one shows, and to time the details. A person detector was run over all the footage to look for people crossing the road that the labels leave out, and found one.",
+  "changed": "The dataset has no questions. We made them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
  "mot": {
   "name": "MOT17 and MOT20",
   "url": "https://motchallenge.net/",

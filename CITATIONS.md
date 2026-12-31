@@ -22,6 +22,7 @@ MERQA-bench is built on other people's datasets. If you use it in published work
 - [BWC-VideoText-359](https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359)
 - [Toulouse Campus](https://zenodo.org/records/3697806)
 - [RoundaboutHD](https://researchdata.bath.ac.uk/1574/)
+- [Street Scene](https://zenodo.org/records/10870472), from Mitsubishi Electric Research Laboratories (MERL)
 - [CHAD](https://github.com/TeCSAR-UNCC/CHAD)
 - [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/)
 - [AGH parking](https://qoe.agh.edu.pl/parking-database)

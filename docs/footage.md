@@ -21,6 +21,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [Out the Window](https://github.com/stresearch/otw) | 12 | CC BY 4.0 | By hand |
 | [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos) | 11 | CC0 | Yes |
 | [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), crowds | 0.1 | CC BY-NC-SA 3.0. We leave out two clips that came from elsewhere, MOT17-02 and MOT17-05 | By hand. They come as pictures, and `merqa/build/mot.py --videos` makes them into videos |
+| [Street Scene](https://zenodo.org/records/10870472), one street from an upstairs window | 3.8 | CC BY-SA 4.0 | By hand. It comes as pictures, and `merqa/build/streetscene.py --videos` makes them into videos |
 | [Okutama-Action](https://github.com/miquelmarti/Okutama-Action) | 0.7 | CC BY-NC-SA 3.0 | By hand |
 | [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA), its own drone footage | 1.8 | Apache 2.0 | Yes |
 | [STARSS23](https://zenodo.org/records/23735039) | 11 | MIT-style | Yes |

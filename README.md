@@ -11,14 +11,14 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 6,994 different candidate questions (7,674 with the ones asked again over other footage), plus 223 multi-part ones and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 7,092 different candidate questions (7,772 with the ones asked again over other footage), plus 233 multi-part ones and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,498 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,560 | MEVA, RoundaboutHD, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam |
+| Fixed CCTV and street | 1,658 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam |
 | Indoor cameras | 1,319 | STARSS23, MultiSensor-Home, CHIRLA, CoMind |
 | General video | 393 | MINERVA, Out the Window, AgentVidBench, MOT17 |
 | Vehicle | 456 | L2D, PIE, BDD-X |
@@ -30,7 +30,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 144 questions come with a picture of what to look for: a thing (55, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
-223 multi-part questions come on top of these, with 636 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
+233 multi-part questions come on top of these, with 667 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
@@ -102,10 +102,10 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
     | Have an open problem | 200 |
     | Corrected, and need checking again | 78 |
-    | No result yet | 445 |
-    | **All** | **6,994** |
+    | No result yet | 543 |
+    | **All** | **7,092** |
 
-    - 607 of the 636 parts of multi-part questions have passed too.
+    - 607 of the 667 parts of multi-part questions have passed too.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
