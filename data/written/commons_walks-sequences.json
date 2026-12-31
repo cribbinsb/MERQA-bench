@@ -1,0 +1,368 @@
+{
+ "sequences": [
+  {
+   "id": "bronze-head",
+   "clip": "walk-bamberg",
+   "scope": [
+    [
+     "walk-bamberg"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find a huge dark bronze head on a stone block, beside a river.",
+     "at": [
+      [
+       43,
+       54
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "A huge dark bronze face, without a body, on a pale stone block by a low wall above the river.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What can be seen on the river from beside it?",
+     "options": [
+      "White boats moored along the bank",
+      "A rowing race",
+      "A line of swans",
+      "Nothing but a weir"
+     ],
+     "at": [
+      [
+       49,
+       58
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    },
+    {
+     "type": "choice",
+     "q": "Which of these is on the building that stands in the middle of the river, which they come to straight after that?",
+     "options": [
+      "Painted figures all over its walls",
+      "A thatched roof",
+      "A giant clock with one hand",
+      "Solar panels"
+     ],
+     "at": [
+      [
+       66,
+       86
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "rule": "Choose the best answer."
+    }
+   ]
+  },
+  {
+   "id": "pavilion",
+   "clip": "walk-bangkok",
+   "scope": [
+    [
+     "walk-bangkok"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find musicians in blue shirts playing in an open-sided pavilion.",
+     "at": [
+      [
+       1805,
+       1851
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "Men in blue shirts sit playing at the edge of a pavilion with marble pillars. Dancers in costume stand behind them.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What is the nearest of them playing?",
+     "options": [
+      "A drum, with his hands",
+      "A flute",
+      "A violin",
+      "A pair of cymbals"
+     ],
+     "at": [
+      [
+       1812,
+       1848
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    },
+    {
+     "type": "choice",
+     "q": "The camera turns away from them to something in the middle of a crowd. What is it?",
+     "options": [
+      "A golden shrine covered in orange flowers",
+      "A burning bonfire",
+      "A statue of a horse",
+      "A stage with a singer"
+     ],
+     "at": [
+      [
+       1853,
+       1890
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    }
+   ]
+  },
+  {
+   "id": "time-zones",
+   "clip": "walk-berlin",
+   "scope": [
+    [
+     "walk-berlin"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find a big drum-shaped clock on a column, with the names of cities all round it.",
+     "at": [
+      [
+       1511,
+       1539
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "A wide metal drum on a column, with numbers on a coloured band and place names above and below.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What colour is the umbrella that somebody holds in front of it?",
+     "options": [
+      "Turquoise",
+      "Red",
+      "Black",
+      "Yellow",
+      "Striped pink"
+     ],
+     "at": [
+      [
+       1512,
+       1521
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    },
+    {
+     "type": "choice",
+     "q": "Which of these is in the same square, seen a little before it?",
+     "options": [
+      "A see-through bubble next to a red truck",
+      "A big wheel",
+      "An ice rink",
+      "A stage with a band playing"
+     ],
+     "at": [
+      [
+       1470,
+       1505
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    }
+   ]
+  },
+  {
+   "id": "sitting-figure",
+   "clip": "walk-zielona-gora",
+   "scope": [
+    [
+     "walk-zielona-gora"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_walks",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find a metal figure of somebody sitting on a chair among trees, next to a park path.",
+     "at": [
+      [
+       1930,
+       1941
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find"
+     ],
+     "in_words": "A dark metal figure sits on a chair, beside an empty one, with trees and a round wooden structure behind.",
+     "rule": "The part where what's described can be seen."
+    },
+    {
+     "type": "choice",
+     "q": "What is right beside the figure?",
+     "options": [
+      "An empty chair and a small table",
+      "A dog",
+      "A child",
+      "A piano"
+     ],
+     "at": [
+      [
+       1933,
+       1941
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    },
+    {
+     "type": "choice",
+     "q": "Which of these does the walk come to a couple of minutes later?",
+     "options": [
+      "Strings of coloured balls or bottles hanging on a wall",
+      "A hedge maze",
+      "A black globe",
+      "Moon photographs on boards"
+     ],
+     "at": [
+      [
+       2036,
+       2050
+      ]
+     ],
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "builds_on": [
+      1
+     ],
+     "rule": "Choose the best answer."
+    }
+   ]
+  }
+ ]
+}
