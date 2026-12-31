@@ -5,6 +5,7 @@
      "questions": [{"id", "clip", "type", "q", "at": [[start, end], ...], ...}]}
 
 "clips" can also be {"files": "folder/*.mp4", "id": "source-", "drop": "video", ...}, which adds every file that matches.
+A clip can also have "start_utc" with "timezone", "clock" and "sync_error", and a "warning" if it's distressing.
 Its "url" can have {} where the path goes, without the first folder.
 "at" lists moments on one clip. For find_one, more than one means any of them is right. When several cameras show the
 same moment, "views" does the same with [[clip, start, end], ...] for each moment.
@@ -53,7 +54,7 @@ def clips(d, source, media):
         video = {"file": c["file"], "url": c.get("url"), "member": c.get("member"), "page": c.get("page"), "bytes": Path(media, c["file"]).stat().st_size, "licence": c["licence"]}
         out.append({"id": c["id"], "dataset": source, "category": c["category"], "group": c.get("group", c["id"]), "camera": c.get("camera"),
                     "video": {k: v for k, v in video.items() if v is not None or k in ("url", "page")},
-                    "part": {"start": 0, "end": round(secs, 2)}, "start_utc": None, "has_audio": audio})
+                    "part": {"start": 0, "end": round(secs, 2)}, "start_utc": None, **{k: c[k] for k in ("start_utc", "timezone", "clock", "sync_error", "warning") if k in c}, "has_audio": audio})
     return out
 
 

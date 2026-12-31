@@ -10,7 +10,7 @@ from .taxonomy import CATEGORIES, FIND_TYPES, LEVELS, MAX_HOURS, NEEDS, STEPS, T
 LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
 CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
-             "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps"}
+             "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps", "warning"}
 QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
                  "taxonomy", "time_limit", "nest", "sequence", "unit", "level"}
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",

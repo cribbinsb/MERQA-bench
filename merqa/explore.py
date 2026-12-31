@@ -25,13 +25,14 @@ OPEN = {"candidates", "development"}
 NAMES = {
     "agentvid": "AgentVidBench", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "chirla": "CHIRLA", "comind": "CoMind", "cuts": "Cut short", "egolife": "EgoLife", "hard": "Hard conversations", "haystack": "Mixed haystacks",
     "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
-    "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "reva": "ReVA", "roundabout": "RoundaboutHD",
+    "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",
 }
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
 WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
+ASK_FIRST = {"policefile"}  # left out of the lists until the viewer ticks a box
 YOUTUBE = {"minerva", "police"}  # on a public site, played by YouTube itself
 OUR_FILE_NAMES = {"wildtrack": "The video of {camera}. We use two minutes of it"}  # our copies don't have the publisher's names
 NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
@@ -100,7 +101,7 @@ def where(ds, media, originals, public, published=None):
             kind, f, at = "y", page.split("watch?v=")[1], first["part"]["start"]
         elif public and c["dataset"] in WITHHELD:
             kind, local = None, None
-        if c["dataset"] in WARN:
+        if c["dataset"] in WARN or c.get("warning"):
             local = None
         out[i] = {"kind": kind, "file": f if kind else None, "at": at, "local": local, "local_at": at if local_at is None else local_at, "sound": sound if kind else None, "sound_at": first["part"]["start"], "page": page}
     ds.clips = raw
@@ -146,7 +147,7 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
                 stills[pick] = files[pick]
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
                          "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
-                         "main": i in main, "asked_as": q.get("level") or "multi" if q.get("sequence") else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
+                         "main": i in main, **({"distressing": True} if source in ASK_FIRST else {}), "asked_as": q.get("level") or "multi" if q.get("sequence") else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
                          "cant": a.get("value") == "cant_tell", "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now", "unit") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence", "accept", "reject", "within", "ordered") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
@@ -172,7 +173,7 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
         v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
-             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "src": None if f["kind"] else publisher(x, past.origins), "warn": WARN.get(x["dataset"])}
+             "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "src": None if f["kind"] else publisher(x, past.origins), "warn": x.get("warning") or WARN.get(x["dataset"])}
         clips[c] = {k: y for k, y in v.items() if y}
     out = Path(out)
     (out / "data").mkdir(parents=True, exist_ok=True)

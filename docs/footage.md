@@ -31,6 +31,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | Chicago body-worn, from [BWC-VideoText-359](https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359) | 6 | Published by Chicago's police oversight office (COPA) and subject to its disclosure policies. The dataset asks that it isn't used to identify people | Yes |
 | [Toulouse Campus](https://zenodo.org/records/3697806) | 3 | CC BY 4.0 | Yes |
 | [RoundaboutHD](https://researchdata.bath.ac.uk/1574/) | 0.7 | MIT, given on its page for the archive that holds the videos, though labelled "Software" | By hand |
+| Police records, 12 recordings released by agencies in California and Florida and kept on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Template:PD-CAGov) | 4.5 | Public domain, as marked by Wikimedia Commons ([California](https://commons.wikimedia.org/wiki/Template:PD-CAGov), [Florida](https://commons.wikimedia.org/wiki/Template:PD-FLGov)). **Some of it is violent.** See [Police records](#police-records) | `merqa/build/policefile.py --root` downloads the files, checks them and cuts them up |
 | Three US police videos, from [PoliceActivity](https://www.youtube.com/@PoliceActivity) ([house](https://www.youtube.com/watch?v=_iZYP7FtG8Y), [chase](https://www.youtube.com/watch?v=A6xOSg604Aw)) and [Body Cam Edition](https://www.youtube.com/@BodycamEdition) ([airport](https://www.youtube.com/watch?v=2OJ0czveMMY)) | 0.5 | They belong to their uploaders on YouTube | By hand. Save them as `police/bc1.mp4`, `police/bc2.mp4` and `police/airport_arrest.mp4` |
 | [CHAD](https://github.com/TeCSAR-UNCC/CHAD) | 0.4 | Apache 2.0 on the repository. Not stated separately for the video | By hand |
 | [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
@@ -43,6 +44,29 @@ The repository holds no video. Smaller copies of every source we can share are o
 This table is our reading, not legal advice. Check the publisher's terms before you use or share footage. Some of it shows real incidents, including police use of force.
 
 If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
+
+## Police records
+
+**Warning: this footage shows real people in distress. Officers use force, and one man dies.** The explorer leaves it out of its lists until you tick a box, and shows a warning before each clip that needs one.
+
+The footage isn't on Hugging Face yet.
+
+Each file was recorded and released by a California or Florida police agency. `data/written/policefile-files.json` gives the agency, where it released the file, the licence tag, the revision of the Commons page, the SHA-1 and the date we checked. We turned down copies from news outlets and video channels, and anything with their marks on it.
+
+The questions name nobody, and don't ask who was in the right. The recordings do contain names, spoken or shown by the agency, and most faces aren't blurred. Don't use them to identify anyone.
+
+We left some parts out: title cards, studio pieces and phone calls to the police; a shooting and the first aid after it; a search of somebody's clothing; names with birth dates read out over the radio; and music on a car radio.
+
+| Clips | What happens | An outside model may refuse it |
+|---|---|---|
+| `park-body-1` to `-3` | Officers hold a man down, he stops breathing, and they give first aid. He died | Yes, very likely |
+| `store-body-1` to `-3`, `store-dash-1`, `store-dash-2` | Officers point guns, force men to the ground and use a police dog | Possibly |
+| `night-dash`, `night-body-1`, `night-body-2` | A stun gun is used and a car window broken. People scream | Possibly |
+| `platform-body-1` to `-3` | A frightened driver is questioned. She was shot soon afterwards, which we left out | Possibly |
+| `stop-body-1` to `-3` | A man is handcuffed, searched and let go. There's talk of drugs | Unlikely |
+| `kerb-body`, `kerb-dash` | An argument over a traffic ticket | No |
+| `visit-body` | An argument over a dog that's taken away | No |
+| `centre-dash`, `witness-body` | A car park near a protest, and an interview with a cleaner | No |
 
 ## Downloading
 

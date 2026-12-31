@@ -4,7 +4,7 @@ import { Field, legend, table } from './field.js';
 import { Detail } from './detail.js';
 
 const $ = id => document.getElementById(id), LANES = ['understanding', 'reasoning', 'devices', 'asked_with', 'asked_as', 'type', 'category', 's', 'made', 'verification'];
-const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, sort: 'mix', picked: {}, q: null });
+const CLEAR = () => ({ view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning', text: '', repeats: false, distressing: false, sort: 'mix', picked: {}, q: null });
 let S = CLEAR(), pool = [], list = [], cards = [], field, shown = 0, detail, scrolled = 0;
 const store = (k, v) => { try { if (v === undefined) return localStorage[k]; localStorage[k] = v; } catch { return undefined; } };
 
@@ -13,13 +13,13 @@ function read() {
   for (const k of ['view', 'lanes', 'rows', 'cols', 'text', 'sort', 'q']) if (p.get(k)) S[k] = p.get(k);
   if (!LANES.includes(S.lanes)) S.lanes = 'understanding';
   for (const k of ['rows', 'cols']) if (!AXES[S[k]]) S[k] = CLEAR()[k];
-  S.repeats = p.has('repeats');
+  S.repeats = p.has('repeats'); S.distressing = p.has('distressing');
   for (const a in AXES) if (p.get('in.' + a)) S.picked[a] = new Set(p.get('in.' + a).split(','));
 }
 export function address(over = {}) {
   const s = { ...S, ...over }, d = CLEAR(), p = new URLSearchParams();
   for (const k of ['view', 'lanes', 'rows', 'cols', 'text', 'sort', 'q']) if (s[k] && s[k] !== d[k]) p.set(k, s[k]);
-  if (s.repeats) p.set('repeats', '1');
+  for (const k of ['repeats', 'distressing']) if (s[k]) p.set(k, '1');
   for (const a in s.picked) if (s.picked[a].size) p.set('in.' + a, [...s.picked[a]].join(','));
   return '#' + p.toString().replaceAll('%2C', ',');
 }
@@ -33,7 +33,7 @@ const words = () => S.text.toLowerCase().split(/\s+/).filter(Boolean);
 const passes = (q, w, skip) => w.every(x => q.low.includes(x) || q.id === x) && Object.entries(S.picked).every(([a, set]) => a === skip || !set.size || [...set].some(v => has(q, a, v)));
 
 function filter() {
-  const w = words(); pool = db.questions.filter(q => S.repeats || q.main); list = pool.filter(q => passes(q, w));
+  const w = words(); pool = db.questions.filter(q => (S.repeats || q.main) && (S.distressing || !q.distressing)); list = pool.filter(q => passes(q, w));
   const by = { mix: (a, b) => a.mix - b.mix, small: (a, b) => a.h - b.h || a.mix - b.mix, big: (a, b) => b.h - a.h || a.mix - b.mix, new: (a, b) => b.added - a.added || a.mix - b.mix, source: (a, b) => label('s', a.s).localeCompare(label('s', b.s)) || a.mix - b.mix };
   const order = by[S.sort] || by.mix;
   list.sort((a, b) => order(a, b) || (a.seq && b.seq ? a.seq.part - b.seq.part : 0));
@@ -99,7 +99,7 @@ function render() {
   }
   detail?.close(); document.title = 'MERQA-bench explorer';
   if ($('search').value !== S.text && document.activeElement !== $('search')) $('search').value = S.text;
-  $('repeats').checked = S.repeats; $('sort').value = S.sort;
+  $('repeats').checked = S.repeats; $('distressing').checked = S.distressing; $('sort').value = S.sort;
   $('count').replaceChildren(...(list.length === pool.length ? [h('b', {}, num(pool.length)), ' questions'] : [h('b', {}, num(list.length)), ` of ${num(pool.length)} questions`]));
   const chips = Object.entries(S.picked).flatMap(([a, set]) => [...set].map(v => h('button', { type: 'button', class: 'chip', 'aria-label': `Remove ${AXES[a].name}: ${label(a, v)}`, onclick: () => toggle(a, v) }, h('span', {}, AXES[a].name), label(a, v), h('i', {}, '×'))));
   if (chips.length || S.text) chips.push(h('button', { type: 'button', class: 'quiet', onclick: () => { $('search').value = ''; go({ picked: {}, text: '' }); } }, 'Clear all'));
@@ -128,7 +128,7 @@ async function main() {
   let wait; $('search').oninput = e => { clearTimeout(wait); wait = setTimeout(() => go({ text: e.target.value.trim(), q: null }, true), 160); };
   // A quiet change doesn't fire hashchange, so read the address here.
   const old = history.replaceState.bind(history); history.replaceState = (...a) => { old(...a); read(); };
-  $('repeats').onchange = e => go({ repeats: e.target.checked }); $('sort').onchange = e => go({ sort: e.target.value });
+  $('repeats').onchange = e => go({ repeats: e.target.checked }); $('distressing').onchange = e => go({ distressing: e.target.checked }); $('sort').onchange = e => go({ sort: e.target.value });
   document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => go({ view: b.dataset.view }));
   let was = null;
   addEventListener('hashchange', () => { const y = scrollY; if (!S.q) scrolled = y; was = S.q; read(); render(); if (was && !S.q) scrollTo(0, scrolled); });
