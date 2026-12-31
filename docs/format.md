@@ -47,6 +47,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`start_utc`** is always UTC and ends in `Z`. It's missing or `null` if the time was never published.
 - **`clock`**: `real`, or `nominal` if the date or time zone is made up. Nominal times are still right between clips of the same source.
 - **`sync`**: clips with the same name here started at the same moment, even if nobody knows when that was.
+- **`warning`** says what's distressing in the clip. The explorer shows it before the clip can be played.
 
 ## Camera layout
 
