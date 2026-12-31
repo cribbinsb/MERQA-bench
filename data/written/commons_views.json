@@ -143,6 +143,94 @@
    "camera": "dashcam",
    "page": "https://commons.wikimedia.org/wiki/File:Driving_Slovenia_border_to_border_(from_Italy_to_Hungary)_-_summer_2024_-_4K.webm",
    "licence": "CC BY 3.0"
+  },
+  {
+   "id": "yard-night",
+   "file": "WikimediaFixed/yard-night.webm",
+   "category": "general",
+   "camera": "fixed",
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Florence_Back_Yard_Cam.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "coal-hills",
+   "file": "WikimediaFixed/coal-hills.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Coal_train_climbs_mullan_(LONG_VIDEO).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "trains-snow",
+   "file": "WikimediaFixed/trains-snow.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:TE33A_with_trains.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "trams-dublin",
+   "file": "WikimediaFixed/trams-dublin.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Dublin_2013-09-27-rS8TRMujarE.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "trams-prague",
+   "file": "WikimediaFixed/trams-prague.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Prague_2012-03-03_and_2012-03-04-eC7m62qhYlY.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "trams-tokyo",
+   "file": "WikimediaFixed/trams-tokyo.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Sakura_tram_(Toden_Arakawa_Line)_2019-04-05.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "parade-boats",
+   "file": "WikimediaFixed/parade-boats.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_Bruins_Stanley_Cup_Victory_Parade_(1).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "crowd-night",
+   "file": "WikimediaFixed/crowd-night.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Broad_Street_after_SB_win.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "ball-hall",
+   "file": "WikimediaFixed/ball-hall.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Unicycle_Hockey_-_3rd_March_2012_-_Cardiff_vs._Severn_Wheelers_(Bristol).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "chase-train",
+   "file": "WikimediaFixed/chase-train.webm",
+   "category": "general",
+   "camera": "drone",
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_31,_-2,_Locomotive_train_flight.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "tram-cab",
+   "file": "WikimediaFixed/tram-cab.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Tatra_KT4D_Cabview_in_Oradea_(Autumn_Edition).webm",
+   "licence": "CC BY 3.0"
   }
  ],
  "questions": [
@@ -3431,6 +3519,1761 @@
    "at": [],
    "complete": "watched",
    "rule": "Gantries over the road don't count."
+  },
+  {
+   "id": "yard-night-01",
+   "clip": "yard-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 60 seconds.",
+   "type": "find_one",
+   "q": "Someone puts a hand in front of the camera and makes a ring with finger and thumb, with the shed behind it. Find it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     977,
+     982
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "yard-night-02",
+   "clip": "yard-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 60 seconds.",
+   "type": "find_one",
+   "q": "Something tan-coloured covers the camera completely, so that nothing of the yard can be seen for several seconds. Find it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     4624,
+     4640
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "yard-night-03",
+   "clip": "yard-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 60 seconds.",
+   "type": "find_all",
+   "q": "Find every time a person walks across the yard, or stands in it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Hands and fingers near the camera don't count. The person has to be out in the yard."
+  },
+  {
+   "id": "yard-night-04",
+   "clip": "yard-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 60 seconds.",
+   "type": "choice",
+   "q": "What's the only building that can be seen in the yard?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     30,
+     3650
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A small pale shed",
+    "A greenhouse",
+    "A stone barn",
+    "A wooden tree house",
+    "A caravan"
+   ]
+  },
+  {
+   "id": "coal-hills-01",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What's the number on the single orange engine at the very back of the train?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     237,
+     245
+    ],
+    [
+     826,
+     833
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "6022"
+  },
+  {
+   "id": "coal-hills-02",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What number is on the blue engine with the big white emblem that passes close to the camera, with old rails lying beside the track?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1147,
+     1153
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "4315"
+  },
+  {
+   "id": "coal-hills-03",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "count",
+   "q": "How many orange engines are at the front of the train?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     24,
+     48
+    ],
+    [
+     478,
+     494
+    ],
+    [
+     904,
+     926
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Count the engines at the head of the train. The one at its other end doesn't count. Give a whole number.",
+   "value": 3,
+   "all": false
+  },
+  {
+   "id": "coal-hills-04",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "What colour are the engines in the middle of the long train?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     118,
+     172
+    ],
+    [
+     672,
+     704
+    ],
+    [
+     1120,
+     1188
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Dark blue",
+    "Orange",
+    "Green",
+    "Yellow",
+    "Silver"
+   ]
+  },
+  {
+   "id": "coal-hills-05",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find the train going past a yellow road sign with a black arrow and a small yellow sign with a bicycle.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     246,
+     264
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "coal-hills-06",
+   "clip": "coal-hills",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_all",
+   "q": "Find every train going the other way, while the coal train is climbing.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "A real train on another track, not another part of the coal train."
+  },
+  {
+   "id": "trains-snow-01",
+   "clip": "trains-snow",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "trains-snow",
+     0,
+     629
+    ]
+   ],
+   "type": "find_last",
+   "q": "Find the last train or engine to go by.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     601,
+     615.5
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when it can first be made out until it's gone."
+  },
+  {
+   "id": "trains-snow-02",
+   "clip": "trains-snow",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "trains-snow",
+     0,
+     629
+    ]
+   ],
+   "type": "find_one",
+   "q": "Two headlights can be seen far off in the fog for a long time before the train arrives. Find it, from the first glimpse of the lights until the train has gone.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     124,
+     203
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trains-snow-03",
+   "clip": "trains-snow",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "trains-snow",
+     0,
+     629
+    ]
+   ],
+   "type": "choice",
+   "q": "A goods train goes past a bend in the sunshine, with a white kilometre post beside the track. What number is on the post?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     218,
+     295
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "3",
+    "7",
+    "12",
+    "21",
+    "48"
+   ]
+  },
+  {
+   "id": "trains-snow-04",
+   "clip": "trains-snow",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "trains-snow",
+     0,
+     629
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find a single round tank wagon among the closed wagons at the tail of a goods train.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     285,
+     290
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trains-snow-05",
+   "clip": "trains-snow",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "trains-snow",
+     0,
+     629
+    ]
+   ],
+   "type": "choice",
+   "q": "What's different about the last engine to go by?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     601,
+     615.5
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "It's on its own, with nothing behind it",
+    "It's pushing a snow plough",
+    "It's running backwards with a passenger train",
+    "It's pulled by another engine",
+    "It stops in front of the camera"
+   ]
+  },
+  {
+   "id": "trams-dublin-01",
+   "clip": "trams-dublin",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 seconds.",
+   "type": "find_one",
+   "q": "Find a tram crossing an old arched bridge over a river, seen from the side.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     396,
+     413
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-dublin-02",
+   "clip": "trams-dublin",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 seconds.",
+   "type": "find_one",
+   "q": "Find a tram crossing in front of the setting sun, with the passengers showing as dark shapes in its windows.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1510,
+     1529
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-dublin-03",
+   "clip": "trams-dublin",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 seconds.",
+   "type": "choice",
+   "q": "What birds are on the bank and in the water beside the tram line?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     666,
+     690
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Swans",
+    "Flamingos",
+    "Pelicans",
+    "Herons",
+    "Penguins"
+   ]
+  },
+  {
+   "id": "trams-dublin-04",
+   "clip": "trams-dublin",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 seconds.",
+   "type": "read_text",
+   "q": "After dark, a big blue sign by the track says which place the trams from that platform go to. What is it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2176,
+     2222
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Brides Glen"
+  },
+  {
+   "id": "trams-dublin-05",
+   "clip": "trams-dublin",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 15 seconds.",
+   "type": "find_one",
+   "q": "Find a tram running beside a motorway full of cars, seen from above.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     806,
+     814
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-prague-01",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the red and grey tram that comes past a row of black bollards, bound for Bílá Hora?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1258,
+     1262
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "8619"
+  },
+  {
+   "id": "trams-prague-02",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the modern tram that comes out through an archway in an old building?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1498,
+     1506
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "9212"
+  },
+  {
+   "id": "trams-prague-03",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "What's the name of the underground station with round dimples all over its blue and silver walls?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1794,
+     1807
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Náměstí Míru"
+  },
+  {
+   "id": "trams-prague-04",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "find_one",
+   "q": "Find the view from inside a tram, along its empty seats.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1176,
+     1233
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-prague-05",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "A tram with a red front that curves down into a point comes over a bridge and passes close by. What's its number?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     574,
+     577
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "8267"
+  },
+  {
+   "id": "trams-prague-06",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "choice",
+   "q": "What colour is the tram that comes round the bend on the bridge just after a silver and red one?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     658,
+     681
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Turquoise",
+    "Yellow",
+    "Purple",
+    "Orange",
+    "Black"
+   ]
+  },
+  {
+   "id": "trams-prague-07",
+   "clip": "trams-prague",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 seconds.",
+   "type": "read_text",
+   "q": "An underground train goes off into its tunnel, and the station's name is on the ribbed yellowish wall beside it. What is it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1824,
+     1830
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Nádraží Holešovice"
+  },
+  {
+   "id": "trams-tokyo-01",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "read_text",
+   "q": "What's the number of the green tram with a round picture of a dark-haired girl on its front?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     390,
+     398
+    ],
+    [
+     514,
+     527
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "7701"
+  },
+  {
+   "id": "trams-tokyo-02",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "read_text",
+   "q": "What's the number on the side of the cream and red tram with pictures in its windows?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     566,
+     569
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "9001"
+  },
+  {
+   "id": "trams-tokyo-03",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "read_text",
+   "q": "What's the number on the front of the dark red tram whose driver wears a face mask?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     949,
+     954
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "7707"
+  },
+  {
+   "id": "trams-tokyo-04",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "find_one",
+   "q": "Find a tram made of metal, as decoration on a railing.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     815,
+     819
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-tokyo-05",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "find_one",
+   "q": "Find two trams passing each other beside a tall sign for a hospital, one pink and one cream and red.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     553,
+     562
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-tokyo-06",
+   "clip": "trams-tokyo",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "choice",
+   "q": "What are the trees in bloom behind the waiting white truck covered with?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     884,
+     913
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Pale pink blossom",
+    "Red leaves",
+    "Yellow flowers",
+    "Snow",
+    "Strings of lamps"
+   ]
+  },
+  {
+   "id": "parade-boats-01",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the boat on wheels painted pale pink with darker spots.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     350,
+     385
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parade-boats-02",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the boat on wheels painted all along its side as an American flag.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     622,
+     653
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parade-boats-03",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the moment when paper confetti fills the air.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     217,
+     226
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parade-boats-04",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "count",
+   "q": "How many yellow boats on wheels go by?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare",
+    "count"
+   ],
+   "at": [
+    [
+     590,
+     621
+    ],
+    [
+     773,
+     781
+    ]
+   ],
+   "complete": "watched",
+   "rule": "A deep golden yellow counts as yellow. Give a whole number.",
+   "value": 2
+  },
+  {
+   "id": "parade-boats-05",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "A white boat on wheels has a black banner with an airline's name. Which airline?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     735,
+     741
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "JetBlue"
+  },
+  {
+   "id": "parade-boats-06",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What comes straight after the last boat on wheels?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     781,
+     786
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A white van",
+    "A green coach",
+    "A marching band",
+    "A fire engine",
+    "People on horses"
+   ]
+  },
+  {
+   "id": "parade-boats-07",
+   "clip": "parade-boats",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find a big plain white lorry with people sitting on its roof, some with their arms hanging over the side.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     786,
+     814
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "crowd-night-01",
+   "clip": "crowd-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "type": "find_one",
+   "q": "Someone has climbed the pole of a traffic light. Find them.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     474,
+     493
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "crowd-night-02",
+   "clip": "crowd-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "type": "read_text",
+   "q": "What's the name of the street on the sign above the traffic light someone has climbed?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     473,
+     491
+    ]
+   ],
+   "rule": "Only the name in big letters, not the line under it.",
+   "value": "Broad St"
+  },
+  {
+   "id": "crowd-night-03",
+   "clip": "crowd-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "type": "read_text",
+   "q": "Someone in a red cap stands above the crowd with their back to the camera, taking a picture. What number is on their shirt?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     789,
+     793
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "86"
+  },
+  {
+   "id": "crowd-night-04",
+   "clip": "crowd-night",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "type": "choice",
+   "q": "What does the red neon sign over the shop on the corner say?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     410,
+     411
+    ],
+    [
+     658,
+     664
+    ],
+    [
+     790,
+     801
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Wawa",
+    "Subway",
+    "Target",
+    "Wendy's",
+    "Walgreens"
+   ]
+  },
+  {
+   "id": "ball-hall-01",
+   "clip": "ball-hall",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "What are the players riding?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     0,
+     943
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Unicycles",
+    "Scooters",
+    "Skateboards",
+    "Ordinary bicycles",
+    "Roller skates"
+   ]
+  },
+  {
+   "id": "ball-hall-02",
+   "clip": "ball-hall",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "What colours are the two teams' shirts?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     0,
+     943
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red and orange",
+    "Blue and yellow",
+    "Green and white",
+    "Black and red",
+    "Purple and orange"
+   ]
+  },
+  {
+   "id": "ball-hall-03",
+   "clip": "ball-hall",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "find_all",
+   "q": "Find every time someone falls and is carried off the floor on a stretcher.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "A fall alone, or someone getting off their unicycle, doesn't count."
+  },
+  {
+   "id": "ball-hall-04",
+   "clip": "ball-hall",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "What's fixed to the far wall, above the goal in the corner?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     147,
+     161
+    ],
+    [
+     343,
+     371
+    ],
+    [
+     483,
+     492
+    ],
+    [
+     526,
+     539
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Climbing holds",
+    "A big clock face",
+    "Mirrors",
+    "Flags",
+    "Rows of windows"
+   ]
+  },
+  {
+   "id": "tram-cab-01",
+   "clip": "tram-cab",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "tram-cab",
+     1,
+     471
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find a green lorry with a concrete mixer coming the other way.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     28,
+     31.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-cab-02",
+   "clip": "tram-cab",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "tram-cab",
+     1,
+     471
+    ]
+   ],
+   "type": "choice",
+   "q": "A pink, a yellow and a blue tram come the other way. In what order?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     102,
+     107.5
+    ],
+    [
+     356,
+     367
+    ],
+    [
+     437,
+     447
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Pink, yellow, blue",
+    "Pink, blue, yellow",
+    "Yellow, pink, blue",
+    "Blue, yellow, pink",
+    "Yellow, blue, pink"
+   ]
+  },
+  {
+   "id": "tram-cab-03",
+   "clip": "tram-cab",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "tram-cab",
+     1,
+     471
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find a blue tram coming the other way.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     437,
+     447
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-cab-04",
+   "clip": "tram-cab",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "tram-cab",
+     1,
+     471
+    ]
+   ],
+   "type": "count",
+   "q": "How many times does the camera turn away from the road and look out through the side at the tram's own green door frame?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     82,
+     87.5
+    ],
+    [
+     246.5,
+     254
+    ],
+    [
+     401.5,
+     411.5
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Give a whole number.",
+   "value": 3
+  },
+  {
+   "id": "tram-cab-05",
+   "clip": "tram-cab",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "tram-cab",
+     1,
+     471
+    ]
+   ],
+   "type": "find_all",
+   "q": "Find every tunnel the tram goes through.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Bridges and trees over the street don't count."
+  },
+  {
+   "id": "chase-train-01",
+   "clip": "chase-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "read_text",
+   "q": "What company's name is on the pale grey containers with a pale blue star?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     432,
+     460
+    ],
+    [
+     628,
+     636
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Maersk"
+  },
+  {
+   "id": "chase-train-02",
+   "clip": "chase-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "find_one",
+   "q": "Find a white car parked beside the dirt road next to the train.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     542,
+     549
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "chase-train-03",
+   "clip": "chase-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "choice",
+   "q": "What colour are the engines at the front of the goods train?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     176,
+     262
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Orange",
+    "Blue",
+    "Green",
+    "Silver",
+    "White"
+   ]
+  },
+  {
+   "id": "chase-train-04",
+   "clip": "chase-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 8 seconds.",
+   "type": "choice",
+   "q": "What does the camera look at just after it leaves the railway behind, from close up?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     766,
+     812
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Pale, rounded rocks",
+    "A waterfall",
+    "A row of houses",
+    "A lake",
+    "A wind farm"
+   ]
   }
  ]
 }
