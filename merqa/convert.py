@@ -35,7 +35,7 @@ def shuffled(path):
 def timed(path):
     """Frames a second, and the picture's length, from the time of every frame. Reads the whole file, but decodes nothing. None if the times aren't there."""
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True).stdout.split()
-    t = [float(x.strip(",")) for x in r if x.strip(",") not in ("", "N/A")]
+    t = {float(x.strip(",")) for x in r if x.strip(",") not in ("", "N/A")}  # VP9 stores frames that are never shown, with the time of the next one
     span = max(t) - min(t) if t else 0
     return (fps := (len(t) - 1) / span, span + 1 / fps) if span else None
 
