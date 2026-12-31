@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 7,473 different candidate questions (8,153 with the ones asked again over other footage), plus 241 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 7,572 different candidate questions (8,252 with the ones asked again over other footage), plus 245 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -20,8 +20,8 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 | Body-worn and head-worn | 1,646 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
 | Fixed CCTV and street | 1,756 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam |
 | Indoor cameras | 1,447 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting |
-| General video | 393 | MINERVA, Out the Window, AgentVidBench, MOT17 |
-| Vehicle | 463 | L2D, PIE, BDD-X |
+| General video | 469 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks |
+| Vehicle | 486 | L2D, PIE, BDD-X, drives from Wikimedia Commons |
 | Film | 250 | MF2, MINERVA |
 | Drone | 1,262 | KABR, MEVA drones, Okutama-Action, ReVA |
 | Sound only (scored apart) | 256 | NOTSOFAR-1 meetings |
@@ -30,11 +30,11 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 144 questions come with a picture of what to look for: a thing (55, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
-241 multi-part questions come on top of these, with 699 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
+245 multi-part questions come on top of these, with 711 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
 
 106 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 25 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
-**The newest questions haven't had a blind check.** These are 325 of the questions, and all the alerts. They ask for:
+**The newest questions haven't had a blind check.** These are 424 of the questions, 12 parts of multi-part ones, and all the alerts. 99 of the questions, and the 12 parts, are about 11 long city walks and drives. The other 325 ask for:
 
 - every option that's true, from a list (55)
 - something that never happens in the footage, or a similar thing that does (90)
@@ -42,7 +42,6 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 - how long something stayed (27)
 - short hand actions (101)
 - things left, taken or moved (28)
-
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
@@ -114,10 +113,10 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
     | Have an open problem | 206 |
     | Corrected, and need checking again | 68 |
-    | No result yet, including the 325 newest | 811 |
-    | **All** | **7,473** |
+    | No result yet, including the 424 newest | 910 |
+    | **All** | **7,572** |
 
-    - 646 of the 699 parts of multi-part questions have passed too.
+    - 646 of the 711 parts of multi-part questions have passed too.
     - 117 of those that passed, nearly all about Street Scene and MNNIT shoplifting, were found right in one blind run, not two. So were 39 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed.
