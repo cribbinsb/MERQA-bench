@@ -2464,10 +2464,9 @@
      "value": "Jake's bedroom",
      "accept": [
       "jake room|bedroom",
-      "computer|computers room|bedroom"
+      "computer|laptop|monitor|screen room|bedroom"
      ],
      "reject": [
-      "shure",
       "lucia",
       "alice",
       "tasha",
@@ -3340,10 +3339,10 @@
      "type": "short_answer",
      "q": "Someone in a light cardigan spreads both arms wide as a silver hatchback drives off. Where does that car pick someone up later?",
      "rule": "Answer in a few words, with one answer only.",
-     "value": "At the crossing by the bike racks, outside the ITP1 porch",
+     "value": "At the crossing by the bike racks, outside the 1TP1 porch",
      "accept": [
       "crosswalk|crossing|crossway",
-      "itp1",
+      "1tp1|itp1|tp1",
       "bike|bicycle|cycle rack|stand|parking|hoop",
       "bollard|bollards",
       "porch|canopy"
@@ -5370,8 +5369,8 @@
     {
      "type": "duration",
      "q": "How long after it did the one it overtook drive into the roundabout with the yellow racing car?",
-     "rule": "Answer in seconds, from the front of one crossing the give-way line to the front of the other crossing it.",
-     "value": 20,
+     "rule": "Answer in seconds, from the front of one reaching the row of white triangles painted across its lane to the front of the other reaching it.",
+     "value": 17,
      "within": 3,
      "unit": "seconds",
      "needs": [

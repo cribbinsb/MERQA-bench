@@ -1,0 +1,682 @@
+{
+ "verifier": "gemini-neon-high-c6f81b6b",
+ "model_said_it_was": "Gemini Neon (High)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Neon (High)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  }
+ },
+ "results": {
+  "agree": 73,
+  "differ": 3,
+  "undecided": 0
+ },
+ "checks": [
+  {
+   "packet": "c01-1",
+   "question": "hard-seq-office-parka-1",
+   "version": 2,
+   "result": "agree",
+   "reply": "The person wearing a grey sweater, cream pants, and black boots",
+   "sure": "high"
+  },
+  {
+   "packet": "c01-2",
+   "question": "hard-seq-office-parka-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "In the corridor, just outside the office with three monitors and a tripod",
+   "sure": "high"
+  },
+  {
+   "packet": "c01-3",
+   "question": "hard-seq-office-parka-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "The small room with a 3D printer, a black Happy Birthday balloon, and black-and-white square markers on a wooden box",
+   "sure": "high"
+  },
+  {
+   "packet": "c01-4",
+   "question": "hard-seq-office-parka-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "no",
+   "sure": "high"
+  },
+  {
+   "packet": "c02-4",
+   "question": "hard-seq-ego-vases-4",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "On top of the microwave by the window in the kitchen",
+    "On the low bench/table under the projection screen in the living room"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c03-3",
+   "question": "hard-seq-ego-guitar-3",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "home2-shure-1700-12",
+    34.5,
+    37.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c03-4",
+   "question": "hard-seq-ego-guitar-4",
+   "version": 2,
+   "result": "differ",
+   "reply": "The ground-floor bedroom with the laptops and monitors, next to Shure's bedroom",
+   "sure": "high"
+  },
+  {
+   "packet": "c03-5",
+   "question": "hard-seq-ego-guitar-5",
+   "version": 2,
+   "result": "agree",
+   "reply": 52.6,
+   "sure": "high"
+  },
+  {
+   "packet": "c04-5",
+   "question": "hard-seq-ego-puppy-5",
+   "version": 2,
+   "result": "agree",
+   "reply": "The outdoor courtyard outside the café",
+   "sure": "high"
+  },
+  {
+   "packet": "c05-3",
+   "question": "hard-seq-meva-silver-car-driver-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "The man in a brown coat, dark pants, and a black baseball cap",
+   "sure": "high"
+  },
+  {
+   "packet": "c05-4",
+   "question": "hard-seq-meva-silver-car-driver-4",
+   "version": 2,
+   "result": "agree",
+   "reply": 1,
+   "sure": "high"
+  },
+  {
+   "packet": "c06-1",
+   "question": "hard-seq-kitchen-blender-cup-1",
+   "version": 2,
+   "result": "agree",
+   "reply": "The man in the green sweatshirt and blue jeans",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-2",
+   "question": "hard-seq-kitchen-blender-cup-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "Top shelf of the lower kitchen cupboard to the left of the oven",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-3",
+   "question": "hard-seq-kitchen-blender-cup-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "didnt_happen",
+   "sure": "high"
+  },
+  {
+   "packet": "c06-4",
+   "question": "hard-seq-kitchen-blender-cup-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "The man in the black sweatshirt and dark grey sweatpants",
+   "sure": "high"
+  },
+  {
+   "packet": "c07-1",
+   "question": "hard-seq-campus-motorcycles-1",
+   "version": 2,
+   "result": "agree",
+   "reply": "Another motorcyclist in a black jacket and blue jeans",
+   "sure": "high"
+  },
+  {
+   "packet": "c07-2",
+   "question": "hard-seq-campus-motorcycles-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "left",
+   "sure": "high"
+  },
+  {
+   "packet": "c07-3",
+   "question": "hard-seq-campus-motorcycles-3",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "yard-cam3-0000-3",
+    90,
+    92
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c07-4",
+   "question": "hard-seq-campus-motorcycles-4",
+   "version": 2,
+   "result": "agree",
+   "reply": 213,
+   "sure": "high"
+  },
+  {
+   "packet": "c08-1",
+   "question": "hard-seq-roundabout-red-sports-car-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "A yellow vintage racing car on a stone base labeled MARMON",
+   "sure": "high"
+  },
+  {
+   "packet": "c08-2",
+   "question": "hard-seq-roundabout-red-sports-car-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 166,
+   "sure": "high"
+  },
+  {
+   "packet": "c08-3",
+   "question": "hard-seq-roundabout-red-sports-car-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "no",
+   "sure": "high"
+  },
+  {
+   "packet": "c08-4",
+   "question": "hard-seq-roundabout-red-sports-car-4",
+   "version": 1,
+   "result": "agree",
+   "reply": 9.5,
+   "sure": "high"
+  },
+  {
+   "packet": "c08-5",
+   "question": "hard-seq-roundabout-red-sports-car-5",
+   "version": 1,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  },
+  {
+   "packet": "c09-1",
+   "question": "hard-seq-office-headset-and-door-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c09-2",
+   "question": "hard-seq-office-headset-and-door-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "man in a dark blue and grey striped sweater and dark jeans",
+   "sure": "high"
+  },
+  {
+   "packet": "c09-3",
+   "question": "hard-seq-office-headset-and-door-3",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "man in a black long-sleeve graphic shirt and black pants",
+    "man in a dark grey sweater and blue jeans",
+    "man in a dark blue and grey striped sweater and dark jeans"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c09-4",
+   "question": "hard-seq-office-headset-and-door-4",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "woman in a brown quilted jacket over a black top, black pants, and white sneakers",
+    "man in a black long-sleeve graphic shirt and black pants",
+    "man in a dark blue and grey striped sweater and dark jeans"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c10-1",
+   "question": "hard-seq-kitchen-salad-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "The leftmost upper cupboard in the kitchen",
+   "sure": "high"
+  },
+  {
+   "packet": "c10-2",
+   "question": "hard-seq-kitchen-salad-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "no",
+   "sure": "high"
+  },
+  {
+   "packet": "c10-3",
+   "question": "hard-seq-kitchen-salad-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "The kitchen island",
+   "sure": "high"
+  },
+  {
+   "packet": "c10-4",
+   "question": "hard-seq-kitchen-salad-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "A black frying pan",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-1",
+   "question": "hard-seq-home-black-phone-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "lounge-cam1-0439-1",
+    49.5,
+    51.0
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c11-2",
+   "question": "hard-seq-home-black-phone-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-3",
+   "question": "hard-seq-home-black-phone-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "At the dining table in the lounge, on a wooden chair on the kitchen-counter side",
+   "sure": "high"
+  },
+  {
+   "packet": "c11-4",
+   "question": "hard-seq-home-black-phone-4",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "lounge-cam4-0855-1",
+    0.0,
+    89.0
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c11-5",
+   "question": "hard-seq-home-black-phone-5",
+   "version": 2,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  },
+  {
+   "packet": "c12-1",
+   "question": "hard-seq-home-kitchen-counter-1",
+   "version": 2,
+   "result": "agree",
+   "reply": "The stovetop (induction hob) on the left end of the kitchen counter",
+   "sure": "high"
+  },
+  {
+   "packet": "c12-2",
+   "question": "hard-seq-home-kitchen-counter-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "At the window beside the kitchen counter",
+   "sure": "high"
+  },
+  {
+   "packet": "c12-3",
+   "question": "hard-seq-home-kitchen-counter-3",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "lounge-cam1-0716-1",
+    24,
+    26.5
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c12-4",
+   "question": "hard-seq-home-kitchen-counter-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "A clear glass",
+   "sure": "high"
+  },
+  {
+   "packet": "c13-1",
+   "question": "hard-seq-meva-orange-jacket-1",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "mar12-G424-1030-2",
+    0,
+    10
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c13-2",
+   "question": "hard-seq-meva-orange-jacket-2",
+   "version": 2,
+   "result": "agree",
+   "reply": 4,
+   "sure": "high"
+  },
+  {
+   "packet": "c13-3",
+   "question": "hard-seq-meva-orange-jacket-3",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "mar12-G299-1050-3",
+    4,
+    18
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c13-4",
+   "question": "hard-seq-meva-orange-jacket-4",
+   "version": 2,
+   "result": "agree",
+   "reply": 265,
+   "sure": "high"
+  },
+  {
+   "packet": "c14-2",
+   "question": "hard-seq-ego-fake-flower-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "Pink eyeshadow",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-3",
+   "question": "hard-seq-ego-fake-flower-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "Outside in the back courtyard, by the tree against the wall",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-4",
+   "question": "hard-seq-ego-fake-flower-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "Tasha",
+   "sure": "high"
+  },
+  {
+   "packet": "c14-5",
+   "question": "hard-seq-ego-fake-flower-5",
+   "version": 2,
+   "result": "agree",
+   "reply": 8.2,
+   "sure": "high"
+  },
+  {
+   "packet": "c15-2",
+   "question": "hard-seq-ego-ride-home-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "On the platform of Jiu Ke Shu subway station",
+   "sure": "high"
+  },
+  {
+   "packet": "c15-3",
+   "question": "hard-seq-ego-ride-home-3",
+   "version": 2,
+   "result": "agree",
+   "reply": 20.5,
+   "sure": "high"
+  },
+  {
+   "packet": "c15-4",
+   "question": "hard-seq-ego-ride-home-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  },
+  {
+   "packet": "c15-5",
+   "question": "hard-seq-ego-ride-home-5",
+   "version": 2,
+   "result": "agree",
+   "reply": 343,
+   "sure": "high"
+  },
+  {
+   "packet": "c16-2",
+   "question": "hard-seq-ego-grapes-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "The downstairs red fridge (top shelf), in the downstairs living/dining room next to the kitchen",
+   "sure": "high"
+  },
+  {
+   "packet": "c16-3",
+   "question": "hard-seq-ego-grapes-3",
+   "version": 2,
+   "result": "agree",
+   "reply": [
+    "home1-alice-1902-7",
+    76,
+    80
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c16-4",
+   "question": "hard-seq-ego-grapes-4",
+   "version": 2,
+   "result": "agree",
+   "reply": 112,
+   "sure": "high"
+  },
+  {
+   "packet": "c16-5",
+   "question": "hard-seq-ego-grapes-5",
+   "version": 2,
+   "result": "agree",
+   "reply": "Alice",
+   "sure": "high"
+  },
+  {
+   "packet": "c17-4",
+   "question": "hard-seq-meva-pink-coat-luggage-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "By the central black bench in the bus station waiting room",
+   "sure": "high"
+  },
+  {
+   "packet": "c17-5",
+   "question": "hard-seq-meva-pink-coat-luggage-5",
+   "version": 2,
+   "result": "agree",
+   "reply": 262,
+   "sure": "high"
+  },
+  {
+   "packet": "c18-1",
+   "question": "hard-seq-office-orange-toy-1",
+   "version": 1,
+   "result": "agree",
+   "reply": "Person in a blue denim jacket, white graphic T-shirt, and black trousers",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-2",
+   "question": "hard-seq-office-orange-toy-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "Woman in a black T-shirt, light blue jeans, and white sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-3",
+   "question": "hard-seq-office-orange-toy-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a beige T-shirt, blue denim shorts, and grey sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-4",
+   "question": "hard-seq-office-orange-toy-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "On top of the tall grey cabinet in the corner of the office/lab room next to the poster wall and white humanoid robot",
+   "sure": "high"
+  },
+  {
+   "packet": "c18-5",
+   "question": "hard-seq-office-orange-toy-5",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a black cap, grey graphic T-shirt, blue jeans, and black-and-white sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c19-1",
+   "question": "hard-seq-roundabout-tanker-1",
+   "version": 1,
+   "result": "agree",
+   "reply": [
+    "maroon tanker truck",
+    "white-and-green InnoServ van",
+    "red-cab dump truck"
+   ],
+   "sure": "high"
+  },
+  {
+   "packet": "c19-2",
+   "question": "hard-seq-roundabout-tanker-2",
+   "version": 1,
+   "result": "agree",
+   "reply": "The roundabout with the tall blue-and-green tapered metal tower sculpture topped with a spiky circular starburst in the middle",
+   "sure": "high"
+  },
+  {
+   "packet": "c19-3",
+   "question": "hard-seq-roundabout-tanker-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c19-4",
+   "question": "hard-seq-roundabout-tanker-4",
+   "version": 1,
+   "result": "differ",
+   "reply": 16,
+   "sure": "medium"
+  },
+  {
+   "packet": "c20-1",
+   "question": "hard-seq-office-fire-extinguisher-1",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a plain white t-shirt, black trousers, and white sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c20-2",
+   "question": "hard-seq-office-fire-extinguisher-2",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a black graphic t-shirt, grey shorts, and black-and-white sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c20-3",
+   "question": "hard-seq-office-fire-extinguisher-3",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a light grey graphic t-shirt, grey shorts, and black sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c20-4",
+   "question": "hard-seq-office-fire-extinguisher-4",
+   "version": 2,
+   "result": "agree",
+   "reply": "Man in a plain white t-shirt, black trousers, and white sneakers",
+   "sure": "high"
+  },
+  {
+   "packet": "c21-1",
+   "question": "hard-seq-campus-silver-hatchback-1",
+   "version": 1,
+   "result": "differ",
+   "reply": "On the road outside the entrance of building 1TP1",
+   "sure": "high"
+  },
+  {
+   "packet": "c21-2",
+   "question": "hard-seq-campus-silver-hatchback-2",
+   "version": 1,
+   "result": "agree",
+   "reply": 56,
+   "sure": "high"
+  },
+  {
+   "packet": "c21-3",
+   "question": "hard-seq-campus-silver-hatchback-3",
+   "version": 1,
+   "result": "agree",
+   "reply": "yes",
+   "sure": "high"
+  },
+  {
+   "packet": "c21-4",
+   "question": "hard-seq-campus-silver-hatchback-4",
+   "version": 1,
+   "result": "agree",
+   "reply": "cant_tell",
+   "sure": "high"
+  }
+ ],
+ "date": "2026-12-31"
+}
