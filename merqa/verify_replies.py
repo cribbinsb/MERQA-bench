@@ -15,8 +15,8 @@ def bad_change(p, c):
         return "question and rule must be the whole new text"
     if "options" in c:
         o = c["options"]
-        if kind != "choice":
-            return "only a choice question has options"
+        if kind not in ("choice", "choose_all"):
+            return "only a choice or choose_all question has options"
         if not isinstance(o, dict) or list(o) != list(p["options"]) or not all(isinstance(v, str) and v.strip() for v in o.values()):
             return "options must have all of them, with the same letters in the same order"
         if len({v.strip().casefold() for v in o.values()}) < len(o):
@@ -90,6 +90,11 @@ for b in sorted(here.glob("batch-*")):
             bad.append(f"{f.name}, {i}: clips needs yes, no or unclear for each of {', '.join(p['clips'])}")
         elif p["kind"] in ("answer", "whole") and p["type"] == "count" and str(r.get("answer")) not in ("not_shown", "unclear") and not str(r.get("answer")).isdigit():
             bad.append(f"{f.name}, {i}: the answer must be a whole number")
+        elif p["kind"] in ("answer", "whole") and p["type"] == "choose_all" and str(r.get("answer")) not in ("not_shown", "unclear"):
+            if not isinstance(r.get("answer"), list) or not r["answer"] or set(map(str, r["answer"])) - set(p["options"]):
+                bad.append(f"{f.name}, {i}: the answer must be a list of the letters of every option that's true")
+            else:
+                done += 1
         elif p["kind"] in ("answer", "whole") and p["type"] != "count" and str(r.get("answer")) not in ("not_shown", "unclear") and (not r.get("answer") or p["type"] == "choice" and r["answer"] not in p["options"] or p["type"] == "yes_no" and r["answer"] not in ("yes", "no")):
             bad.append(f"{f.name}, {i}: bad answer {r.get('answer')}")
         else:

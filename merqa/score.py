@@ -5,6 +5,7 @@ camera that recorded it. A scope is a list of tuples of the same shape.
 """
 import math
 import random
+import statistics
 import unicodedata
 from collections import defaultdict
 
@@ -15,6 +16,7 @@ CANT_TELL = "cant_tell"
 DIDNT_HAPPEN = "didnt_happen"  # allowed on every question, like cant_tell, so that neither is a clue
 RANKED = ("ap", "found5", "found12", "found50", "reached_half", "wrong_per_hour")
 SURVEILLANCE = ("cctv", "indoor")
+EARLY, LATE, NEAR = 1, 60, 2  # seconds. For alerts: how much too soon is still in time, as labels aren't exact; how late one can be; and how far from the event it can point
 EPS = 1e-6  # seconds; times like 265.91 - 255.91 don't come out as exactly 10
 
 
@@ -146,6 +148,38 @@ def closeness(given, value):
     return min(1.0, max(0.0, (0.5 - abs(given - value) / value) / 0.4 + EPS))
 
 
+def f1_options(given, value):
+    """F1 over the options picked. Nothing picked scores 0."""
+    return 2 * len(set(given) & set(value)) / (len(set(given)) + len(value))
+
+
+def judge_alerts(ds, scope, events, ignore, alerts):
+    """Go through the alerts in the order they were raised. events are lists of (clip, start, end, when the rule was met).
+
+    Returns how many were wrong and how many were late, and {event: seconds from the rule being met to the alert}.
+    """
+    told, on, wrong, late = {}, set(), 0, 0
+    for clip, at, raised in sorted(alerts, key=lambda x: ((ds.clock(x[0]) or 0) + x[2], x)):
+        inside = raised >= at and any(c == clip and s <= at <= e for c, s, e in scope)
+        near = sorted((v[3], k) for k, e in enumerate(events) for v in e if inside and v[0] == clip and v[1] - NEAR <= at <= v[2] + NEAR)
+        ready = [(met, k) for met, k in near if raised >= met - EARLY - EPS]
+        new = [(met, k) for met, k in ready if k not in told and raised <= met + LATE + EPS]
+        again = [k for _, k in ready if k in told and (k, clip) not in on]
+        if new:
+            met, k = new[0]
+            told[k] = max(0.0, raised - met)
+            on.add((k, clip))
+        elif again:  # the same event on another camera: once for each camera is fine
+            on.add((again[0], clip))
+        elif inside and any(i[0] == clip and i[1] - NEAR <= at <= i[2] + NEAR for i in ignore):
+            pass
+        elif any(k not in told for _, k in ready):
+            late += 1
+        else:
+            wrong += 1
+    return wrong, late, told
+
+
 def ranking(marks, n_events, hours):
     """How good a find_all list is as a ranked search result, whatever length the system chose.
     Ranges that are dropped (repeats, unclear moments) still take up a place in the first 5, 12 or 50."""
@@ -189,6 +223,12 @@ def clean_reply(question, reply):
         took = reply.get("seconds")
         if not isinstance(took, (int, float)) or isinstance(took, bool) or not took <= limit:
             return None
+    if question["type"] == "alert":
+        try:
+            out = [(x["clip"], float(x["at"]), float(x["raised"])) for x in ([] if reply.get("answer") == DIDNT_HAPPEN and "alerts" not in reply else reply["alerts"])]
+        except (TypeError, KeyError, ValueError, OverflowError):
+            return None
+        return (out, None) if all(isinstance(c, str) and math.isfinite(at) and math.isfinite(raised) for c, at, raised in out) else None
     raw = reply.get("ranges") or []
     if not isinstance(raw, list):
         return None
@@ -228,6 +268,12 @@ def clean_reply(question, reply):
             return None
         if not math.isfinite(answer) or answer < 0:
             return None
+    elif question["type"] == "choose_all":
+        if isinstance(answer, str):
+            answer = answer.replace(",", " ").split()
+        if not isinstance(answer, list) or not all(isinstance(x, str) for x in answer):
+            return None
+        answer = sorted({x.strip().upper() for x in answer})
     elif question["type"] == "list" and isinstance(answer, list):
         if not answer or not all(isinstance(x, str) and x.strip() for x in answer):
             return None
@@ -243,6 +289,14 @@ def score_question(ds, question, answer, reply):
     out = {"id": question["id"], "score": 0.0, "bounded": None, "valid": False,
            "answer": None, "both": None, "top5": None, "top12": None, **dict.fromkeys(RANKED)}
     cleaned = clean_reply(question, reply)
+    if kind == "alert":
+        scope, hours = ds.scope(question), sum(e - s for _, s, e in ds.scope(question)) / 3600
+        met = [[(v["clip"], float(v["start"]), float(v["end"]), float(v.get("met", v["start"]))) for v in e] for e in answer["events"]]
+        wrong, late, told = judge_alerts(ds, scope, met, views(answer.get("ignore", [])), cleaned[0]) if cleaned else (0, 0, {})
+        out["alerts"] = {"events": len(events), "told": len(told), "wrong": wrong, "late": late, "hours": hours, "delays": [round(x, 2) for x in told.values()]}
+        out["valid"] = cleaned is not None
+        out["score"] = float(out["valid"] and (len(told) / len(events) if events else not wrong))
+        return out
     m = Matcher(events, views(answer.get("ignore", [])), ds.scope(question))
     if kind in FIND_TYPES:
         out["bounded"] = 0.0
@@ -275,6 +329,8 @@ def score_question(ds, question, answer, reply):
         out["answer"] = given
         if {CANT_TELL, DIDNT_HAPPEN} & {x for x in (value, given) if isinstance(x, str)}:
             out["score"] = float(given == value)
+        elif kind == "choose_all":
+            out["score"] = f1_options(given, value)
         elif kind == "read_text":
             out["score"] = text_score(str(given), value)
         elif kind == "duration":
@@ -293,8 +349,10 @@ def score_question(ds, question, answer, reply):
     return out
 
 
-def guess_rate(question):
+def guess_rate(question, answer):
     """Rough score from guessing, used only for the chance-corrected figure."""
+    if question["type"] == "choose_all" and isinstance(answer["value"], list):
+        return f1_options(question["options"], answer["value"])  # picking every option
     if question["type"] == "yes_no":
         return 0.5
     return 1 / len(question["options"]) if question["type"] == "choice" else 0.0
@@ -306,8 +364,8 @@ def mean(xs):
 
 
 def alone(rows):
-    """The questions that aren't part of a sequence. Only these count in the headline and everything broken down from it."""
-    return [r for r in rows if not r.get("sequence")]
+    """The questions that aren't part of a sequence, or alerts. Only these count in the headline and everything broken down from it."""
+    return [r for r in rows if not r.get("sequence") and "alerts" not in r]
 
 
 def headline(rows, key="score"):
@@ -347,6 +405,21 @@ def score_sequences(rows, samples=1000, level=None):
             "first_parts": mean([r["score"] for r in parts if r["sequence"]["part"] == 1]), "later_parts": mean([r["score"] for r in parts if r["sequence"]["part"] > 1]), "all_parts": mean([r["score"] for r in parts])}
 
 
+def score_alerts(rows, samples=1000):
+    """The three numbers for standing alerts, on the rules the system's profile covers. No single score is made of them."""
+    rows = [r for r in rows if "alerts" in r]
+    inside = [r for r in rows if r["in_range"]]
+    told = lambda x: mean([r["alerts"]["told"] / r["alerts"]["events"] for r in x if r["alerts"]["events"]])
+    def wrong(x):
+        x = [r["alerts"] for r in x if r["valid"]]
+        return sum(a["wrong"] for a in x) / sum(a["hours"] for a in x) if x else None
+    never, delays = [r for r in inside if not r["alerts"]["events"]], [d for r in inside for d in r["alerts"]["delays"]]
+    return {"n": len(rows), "n_in_range": len(inside), "answered": sum(r["valid"] for r in inside), "events": sum(r["alerts"]["events"] for r in inside),
+            "told": told(inside), "told_range": resample(inside, told, samples), "false_per_hour": wrong(inside), "false_range": resample(inside, wrong, samples),
+            "delay": statistics.median(delays) if delays else None, "late": sum(r["alerts"]["late"] for r in inside),
+            "never": len(never), "never_quiet": mean([r["score"] for r in never])}
+
+
 def score_all(ds, replies, profile=None, samples=1000):
     """Score a run. Questions outside the declared profile count 0 in the MERQA score. Sequences are scored apart, and change nothing else."""
     profile = profile or {}
@@ -359,7 +432,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         a, p, s = ds.answers[qid], placed[qid], q.get("sequence")
         ok = able[qid] and not (s and s["id"] in cut)
         r = score_question(ds, q, a, replies.get(qid) if ok else None)
-        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), trained=trained_on(profile, ds, q, a), guess=guess_rate(q),
+        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
         if s:
             r["sequence"] = {"id": s["id"], "part": s["part"]}
@@ -397,7 +470,7 @@ def score_all(ds, replies, profile=None, samples=1000):
                       "said_wrongly": mean([float(r["answer"] == CANT_TELL) for r in answered if r["truth"] != CANT_TELL]),
                       "times_said": len(said)},
         "axes": {ax: {v: block([r for r in rows if (r[ax] or "?") == v]) for v in vals} for ax, vals in axes.items()},
-        "sequences": score_sequences(every, samples), "hard": score_sequences(every, samples, "hard"), "profile": profile, "rows": every,
+        "sequences": score_sequences(every, samples), "hard": score_sequences(every, samples, "hard"), "alerts": score_alerts(every, samples), "profile": profile, "rows": every,
     }
 
 

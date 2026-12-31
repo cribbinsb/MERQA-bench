@@ -9,6 +9,7 @@ from ..check import LETTERS, check_dataset
 from ..data import Dataset, digest, read_json, write_json
 from ..fixes import Fixes
 from ..hide import salt
+from ..taxonomy import MOMENTS
 
 
 def probe(path):
@@ -71,7 +72,7 @@ INTO_SOURCES = ("bddx", "cuts", "l2d", "mot", "pie", "roundabout", "streetscene"
 
 
 def settle(q):
-    if not q["type"].startswith("find") and SETTLE not in (q.get("rule") or ""):
+    if q["type"] not in MOMENTS and SETTLE not in (q.get("rule") or ""):
         q["rule"] = f"{q.get('rule') or ''} {SETTLE}".strip()
 
 

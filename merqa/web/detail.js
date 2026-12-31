@@ -3,7 +3,7 @@ import { AXES, clock, db, detail, h, hours, label, num, plural, together, utc, u
 import { FootageMap } from './map.js';
 import { Player, ahead } from './player.js';
 
-const FIND = new Set(['find_all', 'find_one', 'find_first', 'find_last']);
+const FIND = new Set(['find_all', 'find_one', 'find_first', 'find_last', 'alert']);
 // How short answers and lists are marked. merqa/words.py is the original, and says what the wordings mean.
 const SMALL = new Set('the a an at in on of to by into from inside outside it was is there their his her'.split(' ')), HEDGES = new Set('or either neither nor not maybe perhaps possibly probably unless'.split(' '));
 const single = w => w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
@@ -101,6 +101,7 @@ export class Detail {
     if (q.type === 'duration') return g !== '' && Math.abs(Number(g) - v) <= d.within;
     if (q.type === 'estimate') return g !== '' && Math.abs(Number(g) - v) <= v * 0.1;
     if (q.type === 'short_answer') return says(g, d.accept, d.reject);
+    if (q.type === 'choose_all') return [...g].sort().join() === [...v].join();
     if (q.type === 'list') return lists(g, d);
     return q.type === 'read_text' ? [v].flat().some(x => plain(x) === plain(g)) : String(v) === String(g);
   }
@@ -119,14 +120,18 @@ export class Detail {
 
   drawAnswer(list) {
     const { d, q, guess: g } = this, done = this.shown, find = FIND.has(q.type), pick = v => { this.guess = v; this.reveal(true); };
-    const verdict = g != null && done && h('p', { class: 'verdict ' + (this.right(g) ? 'yes' : 'no') }, this.right(g) ? 'That’s right.' : q.type === 'estimate' && g !== 'cant_tell' && Math.abs(Number(g) - d.value) < d.value / 2 ? 'Close enough for some of the marks, but not all.' : find ? 'Not there. The marked moments are the ones we have.' : 'That’s not the answer we have.');
+    const verdict = g != null && done && h('p', { class: 'verdict ' + (this.right(g) ? 'yes' : 'no') }, this.right(g) ? 'That’s right.' : q.type === 'estimate' && g !== 'cant_tell' && Math.abs(Number(g) - d.value) < d.value / 2 ? 'Close enough for some of the marks, but not all.' : q.type === 'choose_all' && Array.isArray(g) && Array.isArray(d.value) ? `You found ${g.filter(x => d.value.includes(x)).length} of the ${d.value.length}${g.some(x => !d.value.includes(x)) ? ', and picked some that didn’t happen then' : ''}.` : find ? 'Not there. The marked moments are the ones we have.' : 'That’s not the answer we have.');
     const button = (v, text, key) => h('button', { type: 'button', class: 'opt' + (done && String(d.value) === v ? ' right' : done && g === v ? ' wrong' : ''), 'aria-pressed': String(g === v), onclick: () => pick(v) }, key && h('b', {}, key), h('span', {}, text), done && String(d.value) === v && h('i', {}, 'Answer'));
     const kids = [];
-    if (q.type === 'choice') kids.push(...Object.entries(d.options).map(([k, t]) => button(k, t, k)));
+    if (q.type === 'choose_all') {
+      const all = Array.isArray(d.value) ? d.value : [], mine = new Set(Array.isArray(g) ? g : []);
+      kids.push(...Object.entries(d.options).map(([k, t]) => h('button', { type: 'button', class: 'opt' + (done && all.includes(k) ? ' right' : done && mine.has(k) ? ' wrong' : ''), 'aria-pressed': String(mine.has(k)), disabled: done, onclick: e => { const b = e.currentTarget, on = !mine.has(k); on ? mine.add(k) : mine.delete(k); b.setAttribute('aria-pressed', String(on)); } }, h('b', {}, k), h('span', {}, t), done && all.includes(k) && h('i', {}, 'Answer'))));
+      if (!done) kids.push(h('button', { type: 'button', class: 'main', onclick: () => mine.size && pick([...mine]) }, 'Check'));
+    } else if (q.type === 'choice') kids.push(...Object.entries(d.options).map(([k, t]) => button(k, t, k)));
     else if (q.type === 'yes_no') kids.push(button('yes', 'Yes'), button('no', 'No'));
     else if (!find && !done) kids.push(h('form', { class: 'type', onsubmit: e => { e.preventDefault(); const v = e.target.v.value.trim(); if (v) pick(v); } }, h('input', { name: 'v', inputmode: ['count', 'estimate'].includes(q.type) ? 'numeric' : q.type === 'duration' ? 'decimal' : 'text', placeholder: q.type === 'count' ? 'How many?' : q.type === 'estimate' ? 'About how many?' : q.type === 'duration' ? `How many ${d.unit}?` : q.type === 'short_answer' ? 'A few words' : q.type === 'list' ? 'Separate them with commas' : 'What does it say?', 'aria-label': 'Your answer', autocomplete: 'off' }), h('button', { type: 'submit' }, 'Check')));
     else if (!find) kids.push(h('p', { class: 'value' }, d.value === 'cant_tell' ? 'Can’t tell' : q.type === 'duration' ? `${num(d.value)} ${d.unit}, give or take ${num(d.within)}` : q.type === 'estimate' ? `About ${num(d.value)}` : q.type === 'list' ? d.value.join(d.ordered ? ', then ' : ', ') : [d.value].flat().join(' or ')));
-    if (!find && (['choice', 'yes_no'].includes(q.type) || !done)) kids.push(button('cant_tell', 'Can’t tell from this footage'));
+    if (!find && (['choice', 'yes_no', 'choose_all'].includes(q.type) || !done)) kids.push(button('cant_tell', 'Can’t tell from this footage'));
     if (q.asked_as === 'hard' && !done) kids.push(button('didnt_happen', 'It didn’t happen'));
     if (find && !done) kids.push(h('button', { type: 'button', class: 'main', onclick: () => pick({ ...this.spot }) }, 'It’s at this moment'), h('p', { class: 'hint' }, 'Find it in the footage, stop there, and choose this to check.'));
     if (!done) kids.push(h('button', { type: 'button', class: 'show', onclick: () => this.reveal(true) }, 'Show the answer'));

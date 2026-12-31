@@ -48,8 +48,9 @@ class Codes:
         out = dict(reply)
         if isinstance(out.get("id"), str):
             out["id"] = self.back.get(out["id"], out["id"])
-        if isinstance(out.get("ranges"), list):
-            out["ranges"] = [{**r, "clip": self.back.get(r["clip"], r["clip"])} if isinstance(r, dict) and isinstance(r.get("clip"), str) else r for r in out["ranges"]]
+        for k in ("ranges", "alerts"):
+            if isinstance(out.get(k), list):
+                out[k] = [{**r, "clip": self.back.get(r["clip"], r["clip"])} if isinstance(r, dict) and isinstance(r.get("clip"), str) else r for r in out[k]]
         return out
 
 

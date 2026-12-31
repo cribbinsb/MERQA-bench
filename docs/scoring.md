@@ -10,6 +10,7 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 | `find_first`, `find_last` | 1 if the most confident range finds the right event. If nothing happens: 1 for an empty list |
 | `find_one` | 1 if the most confident range finds the event |
 | `count`, `yes_no`, `choice` | 1 if exactly right |
+| `choose_all` | F1 over the options: 2 × right ones picked ÷ (options picked + options that are right). Picking nothing scores 0 |
 | `read_text` | Partly right counts: 1 minus the edits needed, divided by the longer length. Case, spaces and punctuation are ignored. Below 0.5 scores 0. Characters nobody can read match anything |
 | `duration` | 1 if the number is within a set margin of ours, otherwise 0 |
 | `estimate` | 1 if the number is within 10% of ours, falling steadily to 0 at 50% out |
@@ -86,7 +87,7 @@ The **MERQA score** is the plain average of seven category scores: CCTV, indoor,
 
 Scores are also split by category, question type, source and the axes in [taxonomy.md](../taxonomy.md): devices, understanding, reasoning, haystack size, what the question is asked with, and verification. Treat any group with fewer than 50 questions as too small to read.
 
-Only the MERQA and in-range scores are averages of the category scores. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise.
+Only the MERQA and in-range scores are averages of the category scores. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise. For `choose_all` a guess is every option picked, which scores 0.63 on average.
 
 ## Multi-part questions
 
@@ -113,9 +114,44 @@ Each part is scored by the same rules as any other question. Then three numbers 
 - `--every-copy` adds a second copy of each, over its own source's footage only (half an hour to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
 - With 31 conversations, the 95% range is wide. Read "all parts" beside "every part right".
 
+## Standing alerts
+
+A rule is given first, such as *Tell me when someone gets into a vehicle*. The footage then plays in order, and the system raises an alert each time the rule is met. **Alerts are scored apart**, and are in no other number.
+
+Each alert gives the clip, a moment when it's happening (`at`), and how far the footage had played when the alert was raised (`raised`).
+
+| Number | Meaning |
+|---|---|
+| Events told of | The average, over the rules that come true, of the share of events that were told of in time, with its 95% range |
+| False alerts an hour | All wrong alerts, divided by all the hours of footage that the rules cover. The hours of every camera are added up |
+| Delay | The median number of footage seconds from the rule being met to the alert, for the events told of |
+
+Read the three together: a system that raises alerts all the time tells of most events. They're never combined into one. Two more are shown beside them: the share of rules that never come true for which no wrong alert was raised, and how many alerts were too late.
+
+**When a rule is met.** As soon as the event starts. For a rule with a time limit, such as *has stood still for a full minute*, it's when the limit is reached, not when the car stops.
+
+**Which alerts are right.** Alerts are taken in the order they were raised. One is right if all of these are true:
+
+1. `at` is during the event, on a clip that shows it, or within 2 seconds of it.
+2. It was raised no earlier than 1 second before the rule was met. The second allows for labels that aren't exact.
+3. It was raised within 60 seconds of the rule being met.
+4. That event hasn't been told of yet.
+
+**The rest:**
+
+- **Too early** is wrong. An alert for a car that has stood still for 40 seconds is a false one, even if the car goes on to stand for a minute. The event can still be told of later.
+- **Too late**, by more than 60 seconds, isn't a false alert, but the event counts as missed.
+- **The same event again** is wrong if it's on a camera that already had an alert for it. The first alert from each other camera that shows it is ignored.
+- **Optional events**, too unclear or distant to be sure of, are ignored whether or not they're reported. So is a stop that's within a few seconds of its time limit.
+- **An alert for a moment that hadn't played yet**, with `raised` before `at`, is wrong. So is one outside the scope.
+- **Rules that never come true** are about a quarter of them. They have no events to be told of, but every alert for one is wrong. `[]` and `didnt_happen` both mean that nothing was raised.
+- **A missing or invalid reply** counts as telling of nothing. Its hours are left out of the false alerts, so that saying nothing at all doesn't make a system look careful.
+
+**We can't rule out looking ahead.** Replies are only a file, and nothing in it proves that `raised` is when the system really knew. So say who ran the system and how the footage was fed to it. Treat results that people report about their own systems as claims.
+
 ## Guessing without the footage
 
-Some answers could be guessed from the wording, for example if one kind of answer is nearly always right. We look for this by training a simple classifier on each kind of `choice` and `yes_no` question and testing it on other recordings. Where it beat chance clearly, we changed how the wrong options are chosen. A language model may still guess better than that classifier, so when you report a score, also run your model on the questions with no footage.
+Some answers could be guessed from the wording, for example if one kind of answer is nearly always right. We look for this by training a simple classifier on each kind of `choice`, `choose_all` and `yes_no` question and testing it on other recordings. Where it beat chance clearly, we changed how the wrong options are chosen. A language model may still guess better than that classifier, so when you report a score, also run your model on the questions with no footage.
 
 ## Labels version
 

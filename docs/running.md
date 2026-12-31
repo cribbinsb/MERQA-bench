@@ -17,7 +17,7 @@ This writes the files below, and they're all a system may see. Give it nothing e
 | `question`, `rule` | The question, and how to settle borderline cases |
 | `picture` | For some questions, a picture that's part of it. `file` is the JPEG to show your system, with the thing meant outlined in yellow. `clip`, `time` and `box` say where it's from. If it's from a recording that isn't in `scope`, or part of it is blurred, there's only `file`. It's never from the footage in `scope` |
 | `unit` | For `duration`: `seconds`, `minutes` or `hours` |
-| `options` | For `choice`: four to eight, lettered from A |
+| `options` | For `choice` and `choose_all`: four to eight, lettered from A |
 | `scope` | The footage the question covers: clips with `start` and `end`, or a named collection |
 | `use` | What may be used: `video`, `audio` or both |
 | `now` | When the question is asked, if the wording depends on it (UTC) |
@@ -44,6 +44,13 @@ for sequence in json.load(open("sequences.json")):
 **`collections.json`** lists the footage in each named collection. An entry is a clip id, meaning the whole clip, or a clip with `start` and `end`.
 
 In the hard set's mixes, every entry also has its own `start_utc`, `timezone` and `clock`. `start_utc` is when the whole clip starts, even if the entry only covers part of it. Use these for that collection, not the ones in `clips.json`, which can differ or be missing. All of them are marked `nominal`, because some may be made up. We don't say which, and your system mustn't work it out by comparing them with `clips.json`.
+
+**`alerts.json`** holds the standing alerts: rules to be given *before* the footage plays. They have the same fields as a question. For each one:
+
+- Give the system the rule, then play it the footage in its scope, in order. It may use only what has played so far.
+- Clips with a `start_utc` play by the clock, so cameras that ran at the same time play together. So do clips with the same `sync`. Otherwise, play the clips one after another, as listed.
+- An alert raised at one moment may use nothing filmed after it, on any camera.
+- Don't index the footage beforehand for these, as that would be looking ahead.
 
 **`clips.json`** describes each clip:
 
@@ -91,11 +98,21 @@ One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a mu
 | `count` | `answer`: a whole number or `cant_tell` |
 | `yes_no` | `answer`: `yes`, `no` or `cant_tell` |
 | `choice` | `answer`: the option's letter, such as `A`, or `cant_tell` |
+| `choose_all` | `answer`: a list of the letters of every option that's right, such as `["A", "D"]`, or `cant_tell` |
 | `read_text` | `answer`: the text or `cant_tell` |
 | `duration` | `answer`: a number in the question's `unit`, such as `210` or `3.5`, or `cant_tell` |
 | `estimate` | `answer`: a number, or `cant_tell`. Close is worth something, so always give your best guess |
 | `short_answer` | `answer`: a place, person or thing in a few words, or `cant_tell`. One answer only: "the kitchen or the hall" is wrong |
 | `list` | `answer`: a list of text with one entry for each item, such as `["Alice", "Jake"]`, or `cant_tell`. In order, if the question asks for an order |
+| `alert` | `alerts`: one for each time the rule was met, or `[]` if it never was |
+
+An alert has `clip`, `at` and `raised`, all in clip time:
+
+```json
+{"id": "...", "alerts": [{"clip": "...", "at": 121.0, "raised": 124.5}]}
+```
+
+`at` is any moment when it's happening. `raised` is how far that clip had played when the alert was raised. If the clip had already ended, carry on counting past its end.
 
 - Each range needs `clip`, `start` and `end`. `confidence` is optional; without it, all ranges are equal and keep the order you sent.
 - **`cant_tell` means the footage doesn't settle the question for anyone.** It isn't a way to say "I'm not sure". It isn't accepted on `find` questions.

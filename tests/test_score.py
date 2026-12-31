@@ -204,3 +204,48 @@ def test_training_footage_is_shown_apart():
     assert (res["merqa"], res["trained"]) == (0.5, {"n": 1, "score": 1, "score_without": 0})
     assert score_all(ds, said, {"trained_on": [source]}, 20)["trained"]["n"] == 2
     assert res["surveillance"]["score"] == 0.5
+
+
+X = lambda *x: {"alerts": [{"clip": c, "at": at, "raised": raised} for c, at, raised in x]}
+
+
+@pytest.mark.parametrize("name,alerts,told,wrong,late", [
+    ("in time", [("a", 105, 110)], 1, 0, 0),
+    ("raised before the moment it points at", [("a", 105, 101)], 0, 1, 0),
+    ("before it started", [("a", 98.5, 98.5)], 0, 1, 0),
+    ("over a minute late", [("a", 105, 161)], 0, 0, 1),
+    ("again on the same camera", [("a", 105, 105), ("a", 106, 106)], 1, 1, 0),
+    ("again on another camera, once and then twice", [("a", 105, 105), ("b", 105, 406), ("b", 106, 407)], 1, 1, 0),
+    ("something optional", [("a", 305, 305)], 0, 0, 0),
+    ("nothing there", [("a", 500, 500)], 0, 1, 0),
+    ("outside the scope", [("a", 950, 950)], 0, 1, 0),
+    ("early, and then in time", [("a", 98, 98), ("a", 105, 105)], 1, 1, 0),
+])
+def test_alerts(name, alerts, told, wrong, late):
+    # The second camera starts five minutes after the first, so its clock is ahead of its clip time.
+    r = one(X(*alerts), type="alert", events=[[("a", 100, 200), ("b", 100, 200)]], ignore=[("a", 300, 310)])["alerts"]
+    assert (r["told"], r["wrong"], r["late"]) == (told, wrong, late), name
+
+
+def test_a_time_limit_is_met_when_it_runs_out():
+    q, a = make(type="alert", events=[[("a", 100, 200)]])
+    a["events"][0][0]["met"] = 160
+    ds = data((q, a))
+    assert not check_answer(ds, q, a)
+    early, right = (score_question(ds, q, a, X(("a", 120, t)))["alerts"] for t in (150, 163))
+    assert (early["told"], early["wrong"], right["delays"]) == (0, 1, [3])
+
+
+def test_alerts_are_kept_apart():
+    ds = data(make(id="x", type="yes_no", value="yes", events=[[("a", 1, 3)]]), make(id="y", type="alert", events=[[("a", 100, 200)]]), make(id="z", type="alert"))
+    quiet, always, silent = (score_all(ds, r, samples=20) for r in ([{"id": "y", "alerts": []}, {"id": "z", "alerts": []}], run("tiling", ds), []))
+    assert (quiet["alerts"]["told"], quiet["alerts"]["false_per_hour"], quiet["alerts"]["never_quiet"]) == (0, 0, 1)
+    assert always["alerts"]["told"] == 1 and always["alerts"]["false_per_hour"] > 300 and always["alerts"]["never_quiet"] == 0
+    assert silent["alerts"]["false_per_hour"] is None  # no reply isn't the same as raising nothing
+    assert (quiet["merqa"], quiet["n"]) == (0, 1) and always["merqa"] == score_all(data(make(id="x", type="yes_no", value="yes", events=[[("a", 1, 3)]])), run("tiling", ds)[:1], samples=20)["merqa"]
+
+
+@pytest.mark.parametrize("said,want", [(["A", "C"], 1), ("c, a", 1), (["A"], 2 / 3), (["A", "B", "C", "D"], 2 / 3), (["B"], 0), ([], 0), ("cant_tell", 0)])
+def test_choosing_all_that_are_right(said, want):
+    r = one({"answer": said}, type="choose_all", value=["A", "C"], options={"A": "w", "B": "x", "C": "y", "D": "z"})
+    assert r["score"] == pytest.approx(want)

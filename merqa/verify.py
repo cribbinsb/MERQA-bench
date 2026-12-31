@@ -80,7 +80,7 @@ def whole_ok(ds, q, a):
     """Short enough to watch everything the question covers, so its answer can be checked in full."""
     s = ds.scope(q)
     most = WHOLE if spot_ok(q, a) or answer_ok(q, a) else WIDE  # nothing but the whole footage can show a "no", a count, or that something can't be told
-    return q["type"] in ("choice", "read_text", "yes_no", "count") and a.get("value") is not None and len(s) <= 6 and sum(e - b for _, b, e in s) <= most
+    return q["type"] in ("choice", "read_text", "yes_no", "count", "choose_all") and a.get("value") is not None and len(s) <= 6 and sum(e - b for _, b, e in s) <= most
 
 
 def asks_where(ds, q):
@@ -652,6 +652,9 @@ def judge(k, r, q):
         return "trap ok" if blank or q["type"] == "yes_no" and said.lower() == "no" else "trap missed", ""
     if blank:
         return None, ""
+    if q["type"] == "choose_all" and isinstance(k["value"], list):
+        ok = sorted(set(re.findall(r"\b[A-H]\b", said))) == k["value"]
+        return ("right", "") if ok else ("issue", f"A blind check, shown all the footage, answered {said} instead of {k['value']}. {r.get('seen') or ''}".strip())
     ok = max(text_score(said, v) for v in (k["value"] if isinstance(k["value"], list) else [k["value"]])) >= 0.99 if q["type"] == "read_text" else said.lower() == str(k["value"]).lower()
     return ("right", "") if ok else ("issue", f"A blind check, shown only the footage this answer rests on, answered {said} instead of {k['value']}. {r.get('seen') or ''}".strip())
 
