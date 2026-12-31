@@ -1,6 +1,6 @@
 # Footage
 
-The repository holds no video. Smaller copies of some sources are on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage), and more are being added. Its page lists what's there. Everything else comes from its publishers, under their terms.
+The repository holds no video. Smaller copies of every source we can share are on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage). They cover about five in six questions, and all of the hard set. AgentVidBench, AGH, CHAD, the Chicago recordings, MINERVA, the police videos and WILDTRACK aren't there, and have to come from their publishers, under their terms.
 
 ## Sources
 
@@ -50,7 +50,7 @@ merqa fetch --questions data/candidates/kabr --media media
 
 All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC has them so far.
 
-About a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources. The hard set's mix needs nearly every source.
+Without those copies, about a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources. The hard set's mix needs nearly every source.
 
 ### The hard set's mix
 
