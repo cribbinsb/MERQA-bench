@@ -94,27 +94,28 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 ## Know before you use it
 
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and over a thousand were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **Over a third of the questions haven't passed a check**, not counting copies or the hard set. To pass, an AI model that wasn't told the answer has to find the same one twice from the footage. Only AI models have checked them.
+- **Over a third of the questions haven't passed a check**, not counting copies or the hard set. To pass, an AI model that wasn't told the answer has to find the same one from the footage, in two separate runs for most of them. Only AI models have checked them.
 
     | | Questions |
     |---|---|
-    | Passed | 4,393 |
+    | Passed | 4,510 |
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
-    | Have an open problem | 200 |
-    | Corrected, and need checking again | 78 |
-    | No result yet | 599 |
+    | Have an open problem | 206 |
+    | Corrected, and need checking again | 68 |
+    | No result yet | 486 |
     | **All** | **7,148** |
 
-    - 607 of the 699 parts of multi-part questions have passed too.
+    - 646 of the 699 parts of multi-part questions have passed too.
+    - 117 of those that passed, nearly all about Street Scene and MNNIT shoplifting, were found right in one blind run, not two. So were 39 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
     - Five faulty traps were left out, and the hearing test was widened, after seeing the results. [labels.md](docs/labels.md) says what that changed.
     - `merqa history --questions data/candidates` gives the current numbers.
-- **128 of the hard set's 135 questions have passed a blind check.** An AI model answered them from the footage, with sound where there is any, without being told the answers. It searched only each question's own footage, not the 600-hour mix.
-    - For the 84 about MEVA and EgoLife, the checker was a different model from the one that wrote them. 82 have passed.
-    - For the 51 about the other five datasets, it was the same model that wrote them, in a separate session that wasn't told so. 46 have passed. That's a weaker check, and the reviews say so. A different model had found the same answers for most of them, but from still frames only.
-    - The other 7 need checking again. For three, the accepted wordings, the timing rule or the answer were corrected after the check. The other four are later parts of those conversations.
+- **134 of the hard set's 135 questions have passed a blind check.** An AI model answered them from the footage, with sound where there is any, without being told the answers. It searched only each question's own footage, not the 600-hour mix.
+    - For the 84 about MEVA and EgoLife, the checker was a different model from the one that wrote them. 83 have passed.
+    - For the 51 about the other five datasets, it was the same model that wrote them, in a separate session that wasn't told so, except for 5 that a closely related model checked again after a correction. All 51 have passed. That's a weaker check, and the reviews say so. A different model had found the same answers for most of them, but from still frames only.
+    - The other one asks which room a guitar turns up in. Its last check described the same room as our answer, but in words that the scorer doesn't accept, so it hasn't passed.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't get everything automatically.** About one question in eight needs footage that you must fetch by hand.
 - **All the answers here are public.** Use this version for development, not for ranking systems.

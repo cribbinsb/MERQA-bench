@@ -650,20 +650,20 @@
   {
    "id": "cutter",
    "type": "find_all",
-   "q": "Find every time somebody puts a yellow box cutter in a back trouser pocket.",
+   "q": "Find every time somebody puts a small yellow case with a clear lid in a back trouser pocket.",
    "views": [
+    [
+     [
+      "shop-12",
+      19.9,
+      29.9
+     ]
+    ],
     [
      [
       "shop-53",
       21,
       26.5
-     ]
-    ],
-    [
-     [
-      "shop-65",
-      12.6,
-      20.8
      ]
     ]
    ],
@@ -679,7 +679,14 @@
    ],
    "route": "written",
    "rule": "From picking it up to letting go of it in the pocket.",
-   "complete": "watched"
+   "complete": "watched",
+   "ignore": [
+    [
+     "shop-65",
+     12.6,
+     20.8
+    ]
+   ]
   },
   {
    "id": "bag-pocket",
@@ -696,7 +703,7 @@
     [
      [
       "shop-82",
-      1.9,
+      2.6,
       11.2
      ]
     ]
@@ -1817,7 +1824,7 @@
   {
    "id": "first-look",
    "type": "choice",
-   "q": "The first thing the man picks up is a red and white box. What does he do with it?",
+   "q": "The first thing the man picks up is a red and white box. What does he do with it before he touches anything else?",
    "views": [
     [
      [

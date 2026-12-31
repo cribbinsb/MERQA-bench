@@ -853,13 +853,13 @@
   {
    "id": "boot",
    "type": "find_one",
-   "q": "Find someone standing in the road at the raised boot of a car parked on the left.",
+   "q": "Find someone opening the boot of a car parked on the left.",
    "views": [
     [
      [
       "street-01",
-      389.5,
-      420.7
+      388,
+      396.5
      ]
     ]
    ],

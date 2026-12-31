@@ -1,0 +1,4257 @@
+{
+ "verifier": "gemini-helium-medium-803cdd3c",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  }
+ },
+ "results": {
+  "agree": 178,
+  "partly": 14,
+  "differ": 44,
+  "undecided": 4
+ },
+ "checks": [
+  {
+   "packet": "c01-1",
+   "question": "streetscene-seq-both-ways-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-10",
+      "start": 57,
+      "end": 67
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-2",
+   "question": "streetscene-seq-both-ways-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-10",
+      "start": 65,
+      "end": 73
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-3",
+   "question": "streetscene-seq-both-ways-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-4",
+   "question": "streetscene-street-10-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-10",
+      "start": 57,
+      "end": 67
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-5",
+   "question": "streetscene-bends",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-6",
+   "question": "streetscene-cycle-waits",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c01-7",
+   "question": "streetscene-cyclist-waits",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c02-1+c17-1+c24-1+c54-1",
+   "question": "streetscene-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 149.5,
+      "end": 160.0
+     },
+     {
+      "clip": "street-06",
+      "start": 201.5,
+      "end": 210.0
+     },
+     {
+      "clip": "street-02",
+      "start": 0.0,
+      "end": 4.5
+     },
+     {
+      "clip": "street-02",
+      "start": 291.5,
+      "end": 301.0
+     },
+     {
+      "clip": "street-02",
+      "start": 405.0,
+      "end": 412.0
+     },
+     {
+      "clip": "street-02",
+      "start": 661.0,
+      "end": 670.6
+     },
+     {
+      "clip": "street-12",
+      "start": 479.5,
+      "end": 490.0
+     },
+     {
+      "clip": "street-12",
+      "start": 588.0,
+      "end": 595.5
+     },
+     {
+      "clip": "street-12",
+      "start": 1053.0,
+      "end": 1065.5
+     },
+     {
+      "clip": "street-04",
+      "start": 517.5,
+      "end": 524.5
+     },
+     {
+      "clip": "street-04",
+      "start": 560.0,
+      "end": 567.0
+     },
+     {
+      "clip": "street-04",
+      "start": 881.5,
+      "end": 897.0
+     },
+     {
+      "clip": "street-04",
+      "start": 929.0,
+      "end": 933.5
+     },
+     {
+      "clip": "street-04",
+      "start": 987.0,
+      "end": 993.5
+     },
+     {
+      "clip": "street-10",
+      "start": 59.0,
+      "end": 66.0
+     },
+     {
+      "clip": "street-10",
+      "start": 66.0,
+      "end": 76.0
+     },
+     {
+      "clip": "street-01",
+      "start": 498.5,
+      "end": 517.0
+     },
+     {
+      "clip": "street-01",
+      "start": 561.5,
+      "end": 569.0
+     },
+     {
+      "clip": "street-01",
+      "start": 561.5,
+      "end": 569.0
+     },
+     {
+      "clip": "street-11",
+      "start": 143.0,
+      "end": 154.0
+     },
+     {
+      "clip": "street-11",
+      "start": 151.5,
+      "end": 160.5
+     },
+     {
+      "clip": "street-05",
+      "start": 350.5,
+      "end": 360.5
+     },
+     {
+      "clip": "street-13",
+      "start": 72.0,
+      "end": 78.0
+     },
+     {
+      "clip": "street-13",
+      "start": 352.5,
+      "end": 365.5
+     },
+     {
+      "clip": "street-13",
+      "start": 563.5,
+      "end": 571.0
+     },
+     {
+      "clip": "street-13",
+      "start": 602.0,
+      "end": 612.0
+     },
+     {
+      "clip": "street-14",
+      "start": 57.0,
+      "end": 66.0
+     },
+     {
+      "clip": "street-14",
+      "start": 59.5,
+      "end": 67.0
+     },
+     {
+      "clip": "street-09",
+      "start": 372.5,
+      "end": 381.0
+     },
+     {
+      "clip": "street-09",
+      "start": 376.5,
+      "end": 384.0
+     },
+     {
+      "clip": "street-09",
+      "start": 477.5,
+      "end": 483.5
+     },
+     {
+      "clip": "street-09",
+      "start": 477.5,
+      "end": 484.0
+     },
+     {
+      "clip": "street-03",
+      "start": 55,
+      "end": 62
+     },
+     {
+      "clip": "street-03",
+      "start": 111,
+      "end": 120
+     },
+     {
+      "clip": "street-03",
+      "start": 153,
+      "end": 162
+     },
+     {
+      "clip": "street-03",
+      "start": 204,
+      "end": 215
+     },
+     {
+      "clip": "street-03",
+      "start": 435,
+      "end": 448
+     },
+     {
+      "clip": "street-03",
+      "start": 590,
+      "end": 603
+     },
+     {
+      "clip": "street-03",
+      "start": 1166,
+      "end": 1173
+     },
+     {
+      "clip": "street-03",
+      "start": 1187,
+      "end": 1194
+     }
+    ]
+   },
+   "sure": [
+    "medium",
+    "medium",
+    "medium",
+    "medium"
+   ]
+  },
+  {
+   "packet": "c02-2+c17-2+c24-2+c54-2",
+   "question": "streetscene-fall",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c02-3+c17-3+c24-3+c54-3",
+   "question": "streetscene-crash",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c02-4+c17-4+c24-4+c54-4",
+   "question": "streetscene-horse",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c03-1",
+   "question": "meva-layout-way-15",
+   "version": 2,
+   "result": "differ",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c04-1",
+   "question": "streetscene-load-cover",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 642,
+      "end": 651
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-2",
+   "question": "streetscene-umbrella",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-07",
+      "start": 78,
+      "end": 98
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-3",
+   "question": "streetscene-white-turn",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 1200,
+      "end": 1212
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-4",
+   "question": "streetscene-glide",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-03",
+      "start": 717,
+      "end": 723
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-5",
+   "question": "streetscene-pink-dog",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 0,
+      "end": 20
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-6",
+   "question": "streetscene-motorbike",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 1151,
+      "end": 1161
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c04-7",
+   "question": "streetscene-pair",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-01",
+      "start": 562,
+      "end": 568
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c05-1",
+   "question": "mnnit-cap-pocket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c05-2",
+   "question": "mnnit-two-bottles",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "silver",
+     "blue"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-1",
+   "question": "mnnit-seq-spill-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-74",
+      "start": 13.0,
+      "end": 14.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-2",
+   "question": "mnnit-seq-spill-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-3",
+   "question": "mnnit-seq-spill-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-4",
+   "question": "mnnit-seq-spill-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-5",
+   "question": "mnnit-seq-green-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-90",
+      "start": 0.5,
+      "end": 2.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-6",
+   "question": "mnnit-seq-green-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-7",
+   "question": "mnnit-seq-green-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c06-8",
+   "question": "mnnit-seq-green-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c07-1",
+   "question": "streetscene-digger",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 287.5,
+      "end": 293.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c07-2",
+   "question": "streetscene-driveway",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-05",
+      "start": 42,
+      "end": 94
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The black car enters the frame from the bottom-right already moving beside a parked black SUV rather than clearly pulling out from a parked position at the right-hand kerb."
+   ]
+  },
+  {
+   "packet": "c07-3",
+   "question": "streetscene-box",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ],
+   "problem": [
+    "Not found in any of the start_with pieces or the additional recordings checked."
+   ]
+  },
+  {
+   "packet": "c07-4",
+   "question": "streetscene-ticket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-07",
+      "start": 128,
+      "end": 134
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c07-5",
+   "question": "streetscene-delivery",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-02",
+      "start": 405,
+      "end": 412
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c07-6",
+   "question": "streetscene-bike-dog",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ],
+   "problem": [
+    "Not found in any of the start_with pieces or the additional recordings checked."
+   ]
+  },
+  {
+   "packet": "c07-7",
+   "question": "streetscene-blue-car-behind",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "In street-r20-5, a blue car stops in the traffic lane with a white van (option E) right behind it, but no driver gets out of the blue car."
+   ]
+  },
+  {
+   "packet": "c07-8",
+   "question": "streetscene-black-turn",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ],
+   "problem": [
+    "Not found in any of the start_with pieces or the additional recordings checked."
+   ]
+  },
+  {
+   "packet": "c08-1",
+   "question": "agentvid-089",
+   "version": 3,
+   "result": "agree",
+   "reply": {
+    "answer": "G"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c09-1",
+   "question": "roundabout-later-338-cam4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "roundabout-cam3",
+      "start": 553,
+      "end": 562
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c10-1",
+   "question": "streetscene-seq-box-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-14",
+      "start": 59.5,
+      "end": 66.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "From this high camera angle the small light-colored object carried at the person's side is hard to confirm specifically as a cardboard box, though no one else crosses the road carrying anything."
+   ]
+  },
+  {
+   "packet": "c10-2",
+   "question": "streetscene-seq-box-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c10-3",
+   "question": "streetscene-seq-box-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c10-4",
+   "question": "streetscene-street-14-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-14",
+      "start": 58.0,
+      "end": 64.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c10-5",
+   "question": "streetscene-opposite",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c11-1",
+   "question": "streetscene-street-03-cross-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-03",
+      "start": 54.0,
+      "end": 62.0
+     },
+     {
+      "clip": "street-03",
+      "start": 110.0,
+      "end": 120.0
+     },
+     {
+      "clip": "street-03",
+      "start": 152.5,
+      "end": 162.5
+     },
+     {
+      "clip": "street-03",
+      "start": 203.0,
+      "end": 215.5
+     },
+     {
+      "clip": "street-03",
+      "start": 435.0,
+      "end": 447.5
+     },
+     {
+      "clip": "street-03",
+      "start": 589.5,
+      "end": 603.0
+     },
+     {
+      "clip": "street-03",
+      "start": 1162.0,
+      "end": 1173.0
+     },
+     {
+      "clip": "street-03",
+      "start": 1186.5,
+      "end": 1194.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Two crossings span piece boundaries (street-r57-1 to street-r57-2, and street-r57-10 to street-r57-11); each is listed once using the piece where the crossing begins and crosses the double yellow line."
+   ]
+  },
+  {
+   "packet": "c11-2",
+   "question": "streetscene-street-03-cross-r",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "One L-to-R crosser (street-r57-1 110s into street-r57-2 13s) enters a parked black SUV on the right rather than stepping onto the right-hand pavement; counted under the rule because they are seen on foot on both sides of the double yellow line."
+   ]
+  },
+  {
+   "packet": "c11-3",
+   "question": "streetscene-street-03-last-r",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-03",
+      "start": 1162.0,
+      "end": 1173.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Crossing finishes 2.5s into street-r57-11 (which overlaps the last 3s of street-r57-10)."
+   ]
+  },
+  {
+   "packet": "c11-4",
+   "question": "streetscene-street-03-cross-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c11-5",
+   "question": "streetscene-street-03-last-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-03",
+      "start": 1186.5,
+      "end": 1194.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c11-6",
+   "question": "streetscene-street-03-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-03",
+      "start": 54.0,
+      "end": 62.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c11-7",
+   "question": "streetscene-sit-blue",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 327
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c12-1",
+   "question": "streetscene-street-09-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-09",
+      "start": 363,
+      "end": 370
+     },
+     {
+      "clip": "street-09",
+      "start": 373,
+      "end": 380
+     },
+     {
+      "clip": "street-09",
+      "start": 376,
+      "end": 384
+     },
+     {
+      "clip": "street-09",
+      "start": 477,
+      "end": 484
+     },
+     {
+      "clip": "street-09",
+      "start": 477,
+      "end": 484
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-2",
+   "question": "streetscene-street-09-cross-r",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-3",
+   "question": "streetscene-street-09-cross-l",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-4",
+   "question": "streetscene-street-09-first",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-09",
+      "start": 363,
+      "end": 370
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-5",
+   "question": "streetscene-pushed",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-09",
+      "start": 104,
+      "end": 120
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-6",
+   "question": "streetscene-red-bag",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-09",
+      "start": 158,
+      "end": 163
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c12-7",
+   "question": "streetscene-turn-colour",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c13-1",
+   "question": "streetscene-seq-van-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-02",
+      "start": 405.5,
+      "end": 412
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c13-2",
+   "question": "streetscene-seq-van-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c13-3",
+   "question": "streetscene-seq-van-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 263
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c13-4",
+   "question": "streetscene-street-02-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-02",
+      "start": 0,
+      "end": 4.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The person is already mid-road when the recording starts at 0.0 s, so the exact moment they first stepped into the road is not recorded."
+   ]
+  },
+  {
+   "packet": "c13-5",
+   "question": "streetscene-van-waits",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c13-6",
+   "question": "streetscene-ordinary-06-cross",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c13-7",
+   "question": "streetscene-ordinary-30-cross",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c14-1",
+   "question": "meva-nest-person_interacts_with_laptop-cam-G421-2018-03-15",
+   "version": 3,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-15-14-55-00-15-00-00-school-G421",
+      "start": 114.0,
+      "end": 120.0
+     },
+     {
+      "clip": "meva-2018-03-15-14-55-00-15-00-00-school-G421",
+      "start": 120.0,
+      "end": 237.0
+     },
+     {
+      "clip": "meva-2018-03-15-14-55-00-15-00-00-school-G421",
+      "start": 237.0,
+      "end": 299.9
+     },
+     {
+      "clip": "meva-2018-03-15-15-10-00-15-15-00-school-G421",
+      "start": 0.0,
+      "end": 120.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-10-00-15-15-00-school-G421",
+      "start": 120.0,
+      "end": 237.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-10-00-15-15-00-school-G421",
+      "start": 237.0,
+      "end": 299.9
+     },
+     {
+      "clip": "meva-2018-03-15-15-15-00-15-20-00-school-G421",
+      "start": 0.0,
+      "end": 120.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-15-00-15-20-00-school-G421",
+      "start": 120.0,
+      "end": 237.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-15-00-15-20-00-school-G421",
+      "start": 237.0,
+      "end": 299.9
+     },
+     {
+      "clip": "meva-2018-03-15-15-55-00-16-00-00-school-G421",
+      "start": 0.0,
+      "end": 120.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-55-00-16-00-00-school-G421",
+      "start": 120.0,
+      "end": 237.0
+     },
+     {
+      "clip": "meva-2018-03-15-15-55-00-16-00-00-school-G421",
+      "start": 237.0,
+      "end": 299.9
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c15-1",
+   "question": "streetscene-seq-long-stop-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-13",
+      "start": 45,
+      "end": 78
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c15-2",
+   "question": "streetscene-seq-long-stop-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c15-3",
+   "question": "streetscene-seq-long-stop-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5.0
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c15-4",
+   "question": "streetscene-street-13-cross-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-13",
+      "start": 73,
+      "end": 78
+     },
+     {
+      "clip": "street-13",
+      "start": 353,
+      "end": 366
+     },
+     {
+      "clip": "street-13",
+      "start": 563,
+      "end": 571
+     },
+     {
+      "clip": "street-13",
+      "start": 601,
+      "end": 611
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c15-5",
+   "question": "streetscene-stopped-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-13",
+      "start": 45,
+      "end": 78
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Near-duplicate of q1, and mentions 'with a bag', which gives away q2's answer (B: A dark bag)."
+   ]
+  },
+  {
+   "packet": "c15-6",
+   "question": "streetscene-suv-top",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5.0
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Duplicate of q3."
+   ]
+  },
+  {
+   "packet": "c16-1",
+   "question": "mnnit-seq-putting-back-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-19",
+      "start": 15,
+      "end": 17
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-2",
+   "question": "mnnit-seq-putting-back-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-3",
+   "question": "mnnit-seq-putting-back-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-4",
+   "question": "mnnit-seq-putting-back-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-5",
+   "question": "mnnit-parcel-held",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 8
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-6",
+   "question": "mnnit-purple-total",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 9
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-7",
+   "question": "mnnit-after-steel",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c16-8",
+   "question": "mnnit-first-look",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "He puts it back on the table the first time (6.7-7.3s), then later picks it up again and puts it in his bag (16.0-17.0s), so both B and D occur in sequence depending on whether the question means immediately or eventually."
+   ]
+  },
+  {
+   "packet": "c18-1",
+   "question": "egolife-jake-39",
+   "version": 3,
+   "result": "undecided",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The speaker who first mentions century eggs (松花蛋/皮蛋) at 14:00:28 in x07-day1-89 (the woman in the black long-sleeve top and dark jeans) is never named in the checked footage, so I cannot tell whether she is Tasha, Katrina, or Alice. Also, only Shure is named (in x07-day1-97, referring to the woman in the teal/blue patterned dress, who is a different person), and asked_at (17:32:49) matches the later shopping-list mention in x07-day1-110."
+   ]
+  },
+  {
+   "packet": "c19-1+c28-1+c40-1",
+   "question": "mnnit-parcel",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-74",
+      "start": 10.0,
+      "end": 25.0
+     },
+     {
+      "clip": "shop-43",
+      "start": 1,
+      "end": 7
+     },
+     {
+      "clip": "shop-59",
+      "start": 2,
+      "end": 6
+     },
+     {
+      "clip": "shop-48",
+      "start": 1,
+      "end": 6
+     },
+     {
+      "clip": "shop-54",
+      "start": 5,
+      "end": 7
+     },
+     {
+      "clip": "shop-24",
+      "start": 1,
+      "end": 9
+     },
+     {
+      "clip": "shop-32",
+      "start": 2,
+      "end": 9
+     },
+     {
+      "clip": "shop-55",
+      "start": 2.0,
+      "end": 4.5
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-2+c28-2+c40-2",
+   "question": "mnnit-steel-bottle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-01",
+      "start": 17.0,
+      "end": 22.0
+     },
+     {
+      "clip": "shop-81",
+      "start": 14.0,
+      "end": 16.0
+     },
+     {
+      "clip": "shop-74",
+      "start": 5.0,
+      "end": 10.0
+     },
+     {
+      "clip": "shop-69",
+      "start": 1,
+      "end": 2
+     },
+     {
+      "clip": "shop-25",
+      "start": 27.0,
+      "end": 31.0
+     },
+     {
+      "clip": "shop-18",
+      "start": 6.5,
+      "end": 7.5
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-3+c28-3+c40-3",
+   "question": "mnnit-steel-bottle-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-19",
+      "start": 15.0,
+      "end": 22.0
+     },
+     {
+      "clip": "shop-60",
+      "start": 1.0,
+      "end": 4.5
+     },
+     {
+      "clip": "shop-02",
+      "start": 22,
+      "end": 27
+     },
+     {
+      "clip": "shop-15",
+      "start": 4.5,
+      "end": 9.0
+     },
+     {
+      "clip": "shop-09",
+      "start": 5.0,
+      "end": 13.0
+     },
+     {
+      "clip": "shop-33",
+      "start": 0.0,
+      "end": 8.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-4+c28-4+c40-4",
+   "question": "mnnit-water-bottle",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-01",
+      "start": 0.0,
+      "end": 7.0
+     },
+     {
+      "clip": "shop-81",
+      "start": 16.0,
+      "end": 18.0
+     },
+     {
+      "clip": "shop-26",
+      "start": 53,
+      "end": 58
+     },
+     {
+      "clip": "shop-90",
+      "start": 17,
+      "end": 21
+     },
+     {
+      "clip": "shop-31",
+      "start": 7,
+      "end": 9
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-5+c28-5+c40-5",
+   "question": "mnnit-glass",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-23",
+      "start": 0.5,
+      "end": 3.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-6+c28-6+c40-6",
+   "question": "mnnit-kettle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-90",
+      "start": 12,
+      "end": 14
+     },
+     {
+      "clip": "shop-18",
+      "start": 3.0,
+      "end": 5.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-7+c28-7+c40-7",
+   "question": "mnnit-tape",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium",
+    "medium",
+    "medium"
+   ],
+   "problem": [
+    "In shop-r83-1 around 8.5-10.0 s an item taken from behind the white box goes into the backpack, but it is partially obscured from the camera."
+   ]
+  },
+  {
+   "packet": "c19-8+c28-8+c40-8",
+   "question": "mnnit-cutter",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-53",
+      "start": 21.0,
+      "end": 26.5
+     },
+     {
+      "clip": "shop-12",
+      "start": 20,
+      "end": 29.5
+     },
+     {
+      "clip": "shop-65",
+      "start": 12.5,
+      "end": 18.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-9+c28-9+c40-9",
+   "question": "mnnit-bag-pocket",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-82",
+      "start": 6.0,
+      "end": 10.5
+     },
+     {
+      "clip": "shop-16",
+      "start": 2.0,
+      "end": 5.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-10+c28-10+c40-10",
+   "question": "mnnit-seated-pair",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-42",
+      "start": 0.0,
+      "end": 11.5
+     },
+     {
+      "clip": "shop-50",
+      "start": 0.0,
+      "end": 10.7
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-11+c28-11+c40-11",
+   "question": "mnnit-helmet-bagged",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-12+c28-12+c40-12",
+   "question": "mnnit-deserted",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c19-13+c28-13+c40-13",
+   "question": "mnnit-pink",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c20-1",
+   "question": "streetscene-seq-wall-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c20-2",
+   "question": "streetscene-seq-wall-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c20-3",
+   "question": "streetscene-seq-wall-3",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c20-4",
+   "question": "streetscene-street-12-cross-l",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 1
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The passenger from the light blue car in street-r58-5 (8–21 s) crosses from the right side of the extended yellow line to the left, but starts from a stopped car in the road rather than the right-hand pavement, so only 1 person crosses from pavement to pavement."
+   ]
+  },
+  {
+   "packet": "c20-5",
+   "question": "streetscene-street-12-first",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 476,
+      "end": 489
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "This crossing begins from a stopped car in the road rather than a pavement; the first pavement-to-pavement crossing is in street-r58-6 (2–11 s)."
+   ]
+  },
+  {
+   "packet": "c20-6",
+   "question": "streetscene-dropped-off",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 476,
+      "end": 489
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c20-7",
+   "question": "streetscene-one-go",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c21-1",
+   "question": "streetscene-street-02-cross-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-02",
+      "start": 0,
+      "end": 4.5
+     },
+     {
+      "clip": "street-02",
+      "start": 292,
+      "end": 301.3
+     },
+     {
+      "clip": "street-02",
+      "start": 407.3,
+      "end": 412
+     },
+     {
+      "clip": "street-02",
+      "start": 663,
+      "end": 670.3
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c21-2",
+   "question": "streetscene-street-02-cross-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c21-3",
+   "question": "streetscene-street-02-last-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-02",
+      "start": 407.3,
+      "end": 412
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c21-4",
+   "question": "streetscene-driver-goes",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The footage only shows the street outside and never shows which building or floor the driver enters."
+   ]
+  },
+  {
+   "packet": "c21-5",
+   "question": "streetscene-driver-away",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 263
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The driver's door is closed while they are away, and the recording ends at 85.6 s just after they reach the closed door at about 85.3 s."
+   ]
+  },
+  {
+   "packet": "c22-1",
+   "question": "l2d-again-0-150-0",
+   "version": 3,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "l2d-0-630",
+      "start": 49.0,
+      "end": 51.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-1",
+   "question": "mnnit-pocketing",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "shop-r87-1 shows a computer lab desk rather than the same table of goods as the other nine recordings."
+   ]
+  },
+  {
+   "packet": "c23-2",
+   "question": "mnnit-three-women",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-3",
+   "question": "mnnit-jeans-total",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-4",
+   "question": "mnnit-three-bagged",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "silver bottle",
+     "orange box",
+     "brown cardboard box"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-5",
+   "question": "mnnit-carried-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-6",
+   "question": "mnnit-worn",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c23-7",
+   "question": "mnnit-silver-hidden",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The question assumes the man hides the tall silver bottle, but he puts it back on the table."
+   ]
+  },
+  {
+   "packet": "c25-4",
+   "question": "hard-seq-ego-guitar-4",
+   "version": 3,
+   "result": "differ",
+   "reply": {
+    "answer": "the small bedroom/computer room off the downstairs living/projector room (right doorway next to the mirror, with the laptops on the bed and a yellow dog poster on the wall)"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c25-5",
+   "question": "hard-seq-ego-guitar-5",
+   "version": 3,
+   "result": "agree",
+   "reply": {
+    "answer": 52.6
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c26-1",
+   "question": "l2d-reverse-1-410",
+   "version": 2,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c27-1",
+   "question": "roundabout-later-428-cam2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "roundabout-cam3",
+      "start": 515.1,
+      "end": 520.6
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c29-1",
+   "question": "mnnit-bagless",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "In shop-r83-1 a second man in a green shirt stands in the background behind the man in the orange shirt, though only the man in the orange shirt is at the table."
+   ]
+  },
+  {
+   "packet": "c29-2",
+   "question": "mnnit-pocketless",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-1",
+   "question": "streetscene-seq-small-dog-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 1422,
+      "end": 1438
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-2",
+   "question": "streetscene-seq-small-dog-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-3",
+   "question": "streetscene-seq-small-dog-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-4",
+   "question": "streetscene-street-04-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 518,
+      "end": 524
+     },
+     {
+      "clip": "street-04",
+      "start": 560,
+      "end": 565
+     },
+     {
+      "clip": "street-04",
+      "start": 879,
+      "end": 896
+     },
+     {
+      "clip": "street-04",
+      "start": 929,
+      "end": 933
+     },
+     {
+      "clip": "street-04",
+      "start": 987,
+      "end": 993
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c30-5",
+   "question": "streetscene-street-04-last-r",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 987,
+      "end": 993
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-6",
+   "question": "streetscene-street-04-last-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 929,
+      "end": 933
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c30-7",
+   "question": "streetscene-talk",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 1151,
+      "end": 1173
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-8",
+   "question": "streetscene-dog-white-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c30-9",
+   "question": "streetscene-black-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 57
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Two different black cars stop at the top of the picture and drop off passengers who cross left: street-r01-5 (32-89 s, 57 s; whole car visible) and street-r01-8 (100-116 s, 16 s; partly cut off at top edge)."
+   ]
+  },
+  {
+   "packet": "c31-1",
+   "question": "mnnit-seq-second-thoughts-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-21",
+      "start": 0.0,
+      "end": 2.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-2",
+   "question": "mnnit-seq-second-thoughts-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 3.3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-3",
+   "question": "mnnit-seq-second-thoughts-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-4",
+   "question": "mnnit-seq-second-thoughts-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-5",
+   "question": "mnnit-seq-box-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-39",
+      "start": 2.0,
+      "end": 7.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-6",
+   "question": "mnnit-seq-box-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-7",
+   "question": "mnnit-seq-box-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c31-8",
+   "question": "mnnit-seq-box-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-1",
+   "question": "mnnit-shirt",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-07",
+      "start": 4.5,
+      "end": 10.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-2",
+   "question": "mnnit-camera",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-11",
+      "start": 5.5,
+      "end": 7.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-3",
+   "question": "mnnit-shirt-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-4",
+   "question": "mnnit-empty-handed",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-35",
+      "start": 0.0,
+      "end": 11.6
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-5",
+   "question": "mnnit-tape-pocket",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-6",
+   "question": "mnnit-arrives-with",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-73",
+      "start": 0.0,
+      "end": 3.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-7",
+   "question": "mnnit-camera-wearer",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c32-8",
+   "question": "mnnit-after-kettle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c33-1",
+   "question": "kabr-next-130123-0020-2",
+   "version": 5,
+   "result": "agree",
+   "reply": {
+    "answer": "H"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c34-1",
+   "question": "streetscene-street-08-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-08",
+      "start": 182.5,
+      "end": 187.0
+     },
+     {
+      "clip": "street-08",
+      "start": 295.5,
+      "end": 301.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c34-2",
+   "question": "streetscene-street-08-cross-count",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c34-3",
+   "question": "streetscene-street-08-last",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-08",
+      "start": 295.5,
+      "end": 301.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c34-4",
+   "question": "streetscene-street-08-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-08",
+      "start": 182.5,
+      "end": 187.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c35-1",
+   "question": "mnnit-there-and-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-68",
+      "start": 8.0,
+      "end": 20.6
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-2",
+   "question": "mnnit-brown-box",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-87",
+      "start": 5.0,
+      "end": 10.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-3",
+   "question": "mnnit-jacket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-67",
+      "start": 0.0,
+      "end": 10.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-4",
+   "question": "mnnit-blue-bottle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-60",
+      "start": 4.5,
+      "end": 8.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-5",
+   "question": "mnnit-on-top",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-6",
+   "question": "mnnit-helmet",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-66",
+      "start": 0.5,
+      "end": 6.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-7",
+   "question": "mnnit-parcel-inside",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c35-8",
+   "question": "mnnit-kettle-price",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c36-1",
+   "question": "streetscene-street-01-cross-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-01",
+      "start": 498.5,
+      "end": 517.0
+     },
+     {
+      "clip": "street-01",
+      "start": 562.0,
+      "end": 568.5
+     },
+     {
+      "clip": "street-01",
+      "start": 562.0,
+      "end": 569.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c36-2",
+   "question": "streetscene-street-01-cross-count",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c36-3",
+   "question": "streetscene-street-01-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-01",
+      "start": 498.5,
+      "end": 517.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c36-4",
+   "question": "streetscene-gardener",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-01",
+      "start": 257.5,
+      "end": 270.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c36-5",
+   "question": "streetscene-boot",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The footage in r17 does not show anyone standing in the road at the raised boot of a car parked on the left."
+   ]
+  },
+  {
+   "packet": "c37-1",
+   "question": "streetscene-seq-pickups-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 632,
+      "end": 637
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c37-2",
+   "question": "streetscene-seq-pickups-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c37-3",
+   "question": "streetscene-seq-pickups-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c37-4",
+   "question": "streetscene-street-12-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 479,
+      "end": 489
+     },
+     {
+      "clip": "street-12",
+      "start": 588,
+      "end": 596
+     },
+     {
+      "clip": "street-12",
+      "start": 1053,
+      "end": 1066
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c37-5",
+   "question": "streetscene-street-12-last-l",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 588,
+      "end": 596
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c37-6",
+   "question": "streetscene-pickup-leaves",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-12",
+      "start": 685,
+      "end": 690
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c37-7",
+   "question": "streetscene-moto-fall",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The question assumes the motorcycle falls over, which never happens in r58."
+   ]
+  },
+  {
+   "packet": "c37-8",
+   "question": "streetscene-truck-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-1",
+   "question": "mnnit-seq-rucksack-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-26",
+      "start": 6.5,
+      "end": 9.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-2",
+   "question": "mnnit-seq-rucksack-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-3",
+   "question": "mnnit-seq-rucksack-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-4",
+   "question": "mnnit-seq-rucksack-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-5",
+   "question": "mnnit-seq-pockets-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-53",
+      "start": 23.5,
+      "end": 26.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-6",
+   "question": "mnnit-seq-pockets-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-7",
+   "question": "mnnit-seq-pockets-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c38-8",
+   "question": "mnnit-seq-pockets-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-1",
+   "question": "streetscene-seq-uniform-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-07",
+      "start": 77,
+      "end": 120
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-2",
+   "question": "streetscene-seq-uniform-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-3",
+   "question": "streetscene-seq-uniform-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-07",
+      "start": 130,
+      "end": 134
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-4",
+   "question": "streetscene-seq-uniform-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-5",
+   "question": "streetscene-street-07-cross-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-6",
+   "question": "streetscene-uniform-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c39-7",
+   "question": "streetscene-fine",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The camera is too far away to read a parking ticket or fine amount."
+   ]
+  },
+  {
+   "packet": "c39-8",
+   "question": "streetscene-blue-car",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The question falsely says the driver gets out of the blue car. A blue car does stop in the traffic lane at the bottom of street-r20-5 (roughly 7 s to 45 s, ~38 s) in a line of traffic and moves off, without its driver exiting."
+   ]
+  },
+  {
+   "packet": "c41-1",
+   "question": "streetscene-seq-white-car-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 1170,
+      "end": 1180
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-2",
+   "question": "streetscene-seq-white-car-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-3",
+   "question": "streetscene-seq-white-car-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-4",
+   "question": "streetscene-street-04-cross-r",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-5",
+   "question": "streetscene-street-04-cross-l",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-6",
+   "question": "streetscene-street-04-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 518,
+      "end": 525
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-7",
+   "question": "streetscene-spare-wheel",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 409,
+      "end": 427
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c41-8",
+   "question": "streetscene-dog-chase",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "No cyclist riding along the pavement with a white dog appears anywhere in recording r01."
+   ]
+  },
+  {
+   "packet": "c42-1",
+   "question": "kabr-flight-feed-0007",
+   "version": 4,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kabr-120123-0007-17",
+      "start": 58.5,
+      "end": 61.0
+     },
+     {
+      "clip": "kabr-120123-0007-17",
+      "start": 80.0,
+      "end": 82.0
+     },
+     {
+      "clip": "kabr-120123-0007-2",
+      "start": 7.0,
+      "end": 15.0
+     },
+     {
+      "clip": "kabr-120123-0007-2",
+      "start": 30.0,
+      "end": 33.0
+     },
+     {
+      "clip": "kabr-120123-0007-2",
+      "start": 53.0,
+      "end": 60.0
+     },
+     {
+      "clip": "kabr-120123-0007-3",
+      "start": 68.0,
+      "end": 90.0
+     },
+     {
+      "clip": "kabr-120123-0007-3",
+      "start": 156.0,
+      "end": 165.0
+     },
+     {
+      "clip": "kabr-120123-0007-3",
+      "start": 238.0,
+      "end": 245.0
+     },
+     {
+      "clip": "kabr-120123-0007-3",
+      "start": 274.0,
+      "end": 280.0
+     },
+     {
+      "clip": "kabr-120123-0007-4",
+      "start": 0.0,
+      "end": 11.0
+     },
+     {
+      "clip": "kabr-120123-0007-4",
+      "start": 14.0,
+      "end": 29.0
+     },
+     {
+      "clip": "kabr-120123-0007-4",
+      "start": 36.0,
+      "end": 42.0
+     },
+     {
+      "clip": "kabr-120123-0007-8",
+      "start": 85.0,
+      "end": 120.0
+     },
+     {
+      "clip": "kabr-120123-0007-8",
+      "start": 120.0,
+      "end": 196.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Some footage is shared across recordings (e.g. r02-1 overlaps in scene/moment with r07-3), and drone resolution/angle makes brief head dips near bushes (like r02-1 46.5-47.5 s and r08-1 53-56 s) ambiguous between feeding and looking/sniffing. The feeding bout in r10-1/r10-2 crosses the piece boundary."
+   ]
+  },
+  {
+   "packet": "c43-1",
+   "question": "streetscene-seq-post-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 202,
+      "end": 210
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-2",
+   "question": "streetscene-seq-post-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-3",
+   "question": "streetscene-seq-post-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-4",
+   "question": "streetscene-street-06-cross-all",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 150,
+      "end": 159
+     },
+     {
+      "clip": "street-06",
+      "start": 202,
+      "end": 210
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-5",
+   "question": "streetscene-street-06-cross-count",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-6",
+   "question": "streetscene-street-06-first",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 150,
+      "end": 159
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-7",
+   "question": "streetscene-dog-stops",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-06",
+      "start": 257,
+      "end": 284
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c43-8",
+   "question": "streetscene-pink-legs",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The question asks about a light brown dog, but the only dog in the recording is black."
+   ]
+  },
+  {
+   "packet": "c43-9",
+   "question": "streetscene-dog-tree",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 27
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-1",
+   "question": "mnnit-seq-browsing-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-78",
+      "start": 19.5,
+      "end": 27.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-2",
+   "question": "mnnit-seq-browsing-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-3",
+   "question": "mnnit-seq-browsing-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-4",
+   "question": "mnnit-seq-browsing-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-5",
+   "question": "mnnit-phone-held",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 10
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-6",
+   "question": "mnnit-phone-pocket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-7",
+   "question": "mnnit-striped-total",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 10
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c44-8",
+   "question": "mnnit-before-steel",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c45-1",
+   "question": "agentvid-094",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "G"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The cherry tomatoes in the photo are small and closely packed at video resolution, making an exact count difficult, and there are a few extra yellow/greenish tomatoes sitting along the leaves behind the digits '150'."
+   ]
+  },
+  {
+   "packet": "c46-1",
+   "question": "egolife-jake-13",
+   "version": 2,
+   "result": "differ",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c47-4",
+   "question": "hard-seq-roundabout-tanker-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 17
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c48-1",
+   "question": "mnnit-pale-total",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 8
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c48-2",
+   "question": "mnnit-held-longest",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-3",
+   "question": "mnnit-four-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-4",
+   "question": "mnnit-odd-one",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-5",
+   "question": "mnnit-pink-looks",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-6",
+   "question": "mnnit-pink-bagged",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-7",
+   "question": "mnnit-striped-pockets",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c48-8",
+   "question": "mnnit-left-pocket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c49-1",
+   "question": "holoassist-fixed-z190-03",
+   "version": 4,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-z190-03",
+      "start": 27.0,
+      "end": 36.5
+     },
+     {
+      "clip": "holo-z190-03",
+      "start": 41.5,
+      "end": 47.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Borderline moment at x08-r01-1 68.5-70.5 s: the wearer reaches toward the far outer ring hole with a screw right as the instructor says 'First take the longest screw and put it in the center, top center.' It reads as a timely next-step instruction rather than an explicit correction of a completed mistake, so it is noted here rather than counted as a third mistake."
+   ]
+  },
+  {
+   "packet": "c50-1",
+   "question": "chicago-s111",
+   "version": 3,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chicago-116",
+      "start": 32.5,
+      "end": 35
+     },
+     {
+      "clip": "chicago-134",
+      "start": 3,
+      "end": 7.5
+     },
+     {
+      "clip": "chicago-134",
+      "start": 19,
+      "end": 22.5
+     },
+     {
+      "clip": "chicago-134",
+      "start": 44,
+      "end": 46
+     },
+     {
+      "clip": "chicago-157",
+      "start": 2.5,
+      "end": 5.5
+     },
+     {
+      "clip": "chicago-193",
+      "start": 5.5,
+      "end": 7
+     },
+     {
+      "clip": "chicago-193",
+      "start": 13.5,
+      "end": 15
+     },
+     {
+      "clip": "chicago-193",
+      "start": 35,
+      "end": 38
+     },
+     {
+      "clip": "chicago-193",
+      "start": 52,
+      "end": 54.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c51-1",
+   "question": "egolife-jake-374",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c52-1",
+   "question": "agentvid-095",
+   "version": 3,
+   "result": "agree",
+   "reply": {
+    "answer": "F"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c53-1",
+   "question": "streetscene-digger-front",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c53-2",
+   "question": "streetscene-yellow-helmet",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-04",
+      "start": 211,
+      "end": 218
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c53-3",
+   "question": "streetscene-bike-where",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c53-4",
+   "question": "streetscene-roof",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c53-5",
+   "question": "streetscene-dog-beside",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Only checked start_with pieces; if this event occurs in another recording not listed in start_with, it would not have been seen."
+   ]
+  },
+  {
+   "packet": "c53-6",
+   "question": "streetscene-in-box",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Only checked start_with pieces. Also, from this distant overhead window camera, the contents of a closed cardboard box could not be determined."
+   ]
+  },
+  {
+   "packet": "c53-7",
+   "question": "streetscene-green-top",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Only checked start_with pieces. Two close non-crossing matches exist in start_with (street-r42-6 and street-r58-9)."
+   ]
+  },
+  {
+   "packet": "c53-8",
+   "question": "streetscene-driver-out",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "Only checked start_with pieces. Closest matches are street-r53-1 (car parked along the kerb, not in the traffic lane) and street-r20-5 (blue car stopped in lane, driver does not exit)."
+   ]
+  },
+  {
+   "packet": "c55-1",
+   "question": "hard-seq-campus-silver-hatchback-1",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "On the road at the raised beige pedestrian crossing lined with dark grey bollards, right outside the 1TP1 building entrance next to the bike racks."
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c55-2",
+   "question": "hard-seq-campus-silver-hatchback-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 58.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c55-3",
+   "question": "hard-seq-campus-silver-hatchback-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c55-4",
+   "question": "hard-seq-campus-silver-hatchback-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The driver never exits the car and the face/window blur and glare prevent seeing what they are wearing."
+   ]
+  }
+ ],
+ "date": "2026-12-31"
+}

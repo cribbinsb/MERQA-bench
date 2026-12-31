@@ -915,13 +915,13 @@
     },
     {
      "type": "choice",
-     "q": "What did they stop at just before that?",
+     "q": "About ten seconds before that, they walked up to something, turned round and came back. What was it?",
      "views": [
       [
        [
         "street-06",
-        190.6,
-        192.0
+        188.5,
+        192.5
        ]
       ]
      ],
@@ -939,7 +939,7 @@
      "options": [
       "The lamp post with signs on it",
       "A parked white car",
-      "A young tree",
+      "A parked motorbike",
       "A parking meter"
      ],
      "rule": "If what's asked about never happened, the answer is \"didn't happen\"."

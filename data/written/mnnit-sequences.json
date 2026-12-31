@@ -20,7 +20,7 @@
        [
         "shop-74",
         13.1,
-        16
+        14
        ]
       ]
      ],
@@ -31,7 +31,7 @@
       "find"
      ],
      "rule": "The part where what's described can be seen.",
-     "in_words": "A silver bottle drops out of the upturned blue bag, and he bends down for it."
+     "in_words": "A silver bottle drops out of the upturned blue bag."
     },
     {
      "type": "choice",
@@ -289,8 +289,8 @@
       [
        [
         "shop-26",
-        6.6,
-        11.6
+        6.4,
+        8.5
        ]
       ]
      ],
@@ -301,7 +301,7 @@
       "find"
      ],
      "rule": "The part where what's described can be seen.",
-     "in_words": "A man in a checked shirt comes out from behind the partition with a blue bag on his back and walks to the table."
+     "in_words": "A man in a checked shirt comes out from behind the partition with a blue bag on his back."
     },
     {
      "type": "duration",
@@ -446,8 +446,8 @@
       [
        [
         "shop-19",
-        15.5,
-        23.1
+        15.3,
+        16.7
        ]
       ]
      ],
@@ -458,7 +458,7 @@
       "find"
      ],
      "rule": "The part where what's described can be seen.",
-     "in_words": "A man in a striped T-shirt picks up a tall silver bottle, looks at it and stands it back on the table."
+     "in_words": "A man in a striped T-shirt picks up a tall silver bottle."
     },
     {
      "type": "choice",
@@ -575,7 +575,7 @@
       [
        [
         "shop-53",
-        21,
+        23.4,
         26.5
        ]
       ]
@@ -587,7 +587,7 @@
       "find"
      ],
      "rule": "The part where what's described can be seen.",
-     "in_words": "A man in a pale blue shirt puts a yellow box cutter in his back trouser pocket."
+     "in_words": "A man in a pale blue shirt puts a small yellow case in his back trouser pocket."
     },
     {
      "type": "choice",
@@ -743,8 +743,8 @@
       [
        [
         "shop-21",
-        3.1,
-        7.9
+        3.7,
+        7.1
        ]
       ]
      ],
@@ -759,7 +759,7 @@
      "builds_on": [
       1
      ],
-     "value": 5,
+     "value": 3.5,
      "within": 1.5,
      "unit": "seconds"
     },
