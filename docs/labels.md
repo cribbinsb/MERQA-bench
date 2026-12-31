@@ -82,7 +82,7 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md). [checking.md](checking.md) has both in one, for a folder whose clips are made only when the checker asks for them (`merqa/ondemand.py`).
 - Such a folder can use traps from an earlier check again: ones that both of its runs got right. They're judged as one group. They show up a run that guesses or doesn't look, but don't measure skill, and the run's record says so.
 
-**In a blind check or a repair, a later part of a multi-part question comes with the earlier parts and their right answers**, since it means nothing without them. No two parts of one sequence are in the same batch of a blind check, because a later part gives away the earlier answers. A repair can't change the answer of a part with `in_words`, as both have to change together. One-sided checks and `merqa review` leave multi-part questions out.
+**In a blind check or a repair, a later part of a multi-part question comes with the earlier parts and their right answers**, since it means nothing without them. No two parts of one sequence are in the same batch of a blind check, because a later part gives away the earlier answers. A change to one part, even only to its accepted or rejected wordings, is a new version of that part and of every later one, so they all need a new check. A repair can't change the answer of a part with `in_words`, as both have to change together. One-sided checks and `merqa review` leave multi-part questions out.
 
 ### Traps left out on 28 December 2026
 

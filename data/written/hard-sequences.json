@@ -270,7 +270,8 @@
       "g331"
      ],
      "reject": [
-      "coach",
+      "=coach",
+      "off|outside|beside|near coach",
       "pavement|sidewalk|curb|kerb",
       "=outside station",
       "car|parking park|lot"
@@ -414,7 +415,8 @@
      ],
      "reject": [
       "fleece",
-      "third|new|other|extra|second",
+      "third|new|extra",
+      "other|second came|come|got",
       "joined|picked",
       "=she|woman|herself"
      ],
@@ -1113,7 +1115,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "A person in a bright orange jacket and a striped scarf got into a silver car this morning. When did the car pull out?",
+     "q": "A person in a bright orange jacket and a striped scarf went off in a silver car twice this morning. When did the car pull out the first time?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "The silver car backs out and drives off",
      "needs": [
@@ -1576,9 +1578,8 @@
       "fridge|refrigerator"
      ],
      "reject": [
-      "freezer",
-      "upstairs|second",
-      "white|black|silver"
+      "=second|upstairs|white|black|silver fridge|refrigerator",
+      "upstairs"
      ],
      "needs": [
       "image"
@@ -1984,10 +1985,7 @@
       "cosmetic|cosmetics"
      ],
      "reject": [
-      "paint|paints",
       "marker|pen|crayon",
-      "dye|ink",
-      "watercolour|watercolor",
       "lipstick"
      ],
      "needs": [
@@ -2031,7 +2029,8 @@
       "courtyard|yard|backyard|patio"
      ],
      "reject": [
-      "kitchen|bedroom|bathroom|balcony|cafe"
+      "=kitchen|bedroom|bathroom",
+      "balcony|cafe"
      ],
      "needs": [
       "image",
@@ -2301,7 +2300,7 @@
      "ordered": true,
      "reject": [
       "garden|outside|outdoors",
-      "window|windowsill"
+      "windowsill|sill|ledge"
      ],
      "needs": [
       "image",
@@ -2432,7 +2431,7 @@
     },
     {
      "type": "find_one",
-     "q": "A visitor in a black T-shirt had played it in there before dinner. When did he last put it down?",
+     "q": "Before dinner, a visitor in a black T-shirt played it in that room and later in a different one. When did he finish in the first room and put it down?",
      "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
      "in_words": "Choiszt, the visitor in the black T-shirt, stops playing and puts the guitar down",
      "needs": [
@@ -2697,7 +2696,9 @@
       "puppy|dog"
      ],
      "reject": [
-      "kitchen|garden|supermarket|bedroom|upstairs"
+      "kitchen|supermarket|bedroom|upstairs",
+      "house|home garden",
+      "=garden with|and|playing puppy|dog"
      ],
      "needs": [
       "image",
@@ -3003,7 +3004,7 @@
       "=station|platform"
      ],
      "reject": [
-      "car|taxi"
+      "taxi"
      ],
      "needs": [
       "image",
@@ -3509,7 +3510,7 @@
       "bike black|dark|rider"
      ],
      "reject": [
-      "cyclist|bicycle|pedestrian|walker|van|car|hatchback"
+      "cyclist|bicycle|pedestrian|walker"
      ],
      "needs": [
       "image",
@@ -3773,9 +3774,6 @@
      "accept": [
       "hob|cooktop|stove|stovetop|cooker|burner|induction|hotplate"
      ],
-     "reject": [
-      "sink|table"
-     ],
      "needs": [
       "image",
       "motion"
@@ -3819,7 +3817,7 @@
       "window|windowsill|blind|curtain"
      ],
      "reject": [
-      "sink|hob|sofa|door|table"
+      "sink|hob|cooktop|stove"
      ],
      "needs": [
       "image",
@@ -3891,7 +3889,8 @@
       "glass|tumbler|cup"
      ],
      "reject": [
-      "mug|can|straight|directly"
+      "mug",
+      "straight|directly"
      ],
      "needs": [
       "image",
@@ -4021,7 +4020,7 @@
       "=table chair"
      ],
      "reject": [
-      "sofa|couch|coffee|desk|bed|armchair|floor"
+      "armchair|bed|desk|floor"
      ],
      "needs": [
       "image",
@@ -4222,9 +4221,6 @@
      "accept": [
       "island"
      ],
-     "reject": [
-      "fridge|stove|hob"
-     ],
      "needs": [
       "image",
       "motion"
@@ -4262,7 +4258,7 @@
       "pan|skillet|frypan"
      ],
      "reject": [
-      "pot|saucepan|bowl|plate|lid|knife"
+      "pot|saucepan|bowl|plate"
      ],
      "needs": [
       "image",
@@ -4315,7 +4311,9 @@
       "sandal|flip|slipper"
      ],
      "reject": [
-      "black|jogger|zip"
+      "jogger|sweatpants",
+      "zip",
+      "black half|jumper|pullover|sweater"
      ],
      "needs": [
       "image",
@@ -4569,7 +4567,7 @@
       "denim|jean|blue shorts"
      ],
      "reject": [
-      "jacket|teal|beard|bearded|cap|black|grey|gray|green"
+      "jacket|teal|beard|bearded|cap"
      ],
      "needs": [
       "image",
@@ -4600,9 +4598,6 @@
      "value": "The top of the tall grey cabinet",
      "accept": [
       "cabinet|cupboard|locker|wardrobe"
-     ],
-     "reject": [
-      "shelf|floor|chair|drawer"
      ],
      "needs": [
       "image",
@@ -4642,7 +4637,7 @@
       "skull"
      ],
      "reject": [
-      "beige|jacket|teal|woman|cabinet"
+      "beige|jacket|teal|woman"
      ],
      "needs": [
       "image",
@@ -4692,7 +4687,9 @@
       "cream|white|beige|ivory|off|wide trousers|pants|slacks"
      ],
      "reject": [
-      "long|jogger|hoodie|beard|bearded|jean|curly|sweatpants|trainer|sneaker"
+      "long hair",
+      "jogger|hoodie|beard|bearded|curly|sweatpants|trainer|sneaker",
+      "blue|dark jean"
      ],
      "needs": [
       "image",
@@ -5083,7 +5080,8 @@
       "white shirt|tee|tshirt|top trousers|pants|black|plain|trainer|sneaker|shoe|beard|bearded"
      ],
      "reject": [
-      "print|printed|graphic|logo|navy|polo|bald|balding|grey|gray"
+      "print|printed|graphic|logo|navy|polo|bald|balding",
+      "grey|gray shorts"
      ],
      "needs": [
       "image",
@@ -5200,7 +5198,8 @@
       "white shirt|tee|tshirt|top trousers|pants|black|plain|trainer|sneaker|shoe|beard|bearded"
      ],
      "reject": [
-      "print|printed|graphic|logo|navy|polo|bald|balding|grey|gray",
+      "print|printed|graphic|logo|navy|polo|bald|balding",
+      "grey|gray shorts",
       "black shirt|tee|tshirt back|front"
      ],
      "needs": [
