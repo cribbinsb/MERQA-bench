@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from . import written
 from .common import LETTERS, Out, existing, probe, rng_for
 from .pie import clock, runs
 
@@ -242,6 +243,7 @@ def main():
                       rule="From about 40 metres before the spot to about 40 metres after it. If it happens more than once, any one of them is right.", scope=[{"collection": "l2d-all"}], taxonomy=tax(["find", "describe", "find"], ("image",))):
             places.append(i)
     print(dict(made), f"{sum(end.values()) / 3600:.1f} hours")
+    written.add(out, written.read(a.out, "l2d"))
     out.save()
 
 

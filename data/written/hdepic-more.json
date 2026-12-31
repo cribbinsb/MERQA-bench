@@ -546,6 +546,864 @@
    "complete": "source",
    "in": "kitchen-p07",
    "origin": "hdepic-more"
+  },
+  {
+   "id": "act-06f77bc947",
+   "type": "find_all",
+   "q": "Find every time the person squeezes or pours out ketchup.",
+   "rule": "Taking the bottle out or putting it away doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p06",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p06-03",
+      1408.2,
+      1418.2
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-09",
+      2187.5,
+      2198.5
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-1c0da4bd3d",
+   "type": "find_all",
+   "q": "Find every time the person opens a tin with a tin opener.",
+   "rule": "Tins opened by a ring pull don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p05",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p05-23",
+      708.1,
+      718.7
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-22ed919851",
+   "type": "find_all",
+   "q": "Find every time the person chops up mushrooms.",
+   "rule": "Chopping other vegetables doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p01",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-2791601ec5",
+   "type": "find_all",
+   "q": "Find every time the person adds honey to something.",
+   "rule": "Other sweet things, such as sugar or jam, don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p02",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-30f1625687",
+   "type": "find_all",
+   "q": "Find every time the person cuts up a chilli.",
+   "rule": "Other vegetables don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p07",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-37f965f408",
+   "type": "find_all",
+   "q": "Find every time the person presses garlic with a garlic press.",
+   "rule": "Chopping garlic doesn't count. All the cloves pressed one after another are one time. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p01",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-09",
+      887.5,
+      893.5
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-24",
+      991.9,
+      1022.7
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-3a7fbdcc30",
+   "type": "find_all",
+   "q": "Find every time the person cuts up a carrot.",
+   "rule": "Other vegetables don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p02",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-4670e300e1",
+   "type": "find_all",
+   "q": "Find every time the person spoons yoghurt into a bowl.",
+   "rule": "Other foods don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p08",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-4ee61448ec",
+   "type": "find_all",
+   "q": "Find every time the person peels a carrot.",
+   "rule": "Other vegetables and fruit don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p09",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-4fbfe33693",
+   "type": "find_all",
+   "q": "Find every time the person fries bacon.",
+   "rule": "Frying anything else doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p03",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-5ca5896798",
+   "type": "find_all",
+   "q": "Find every time the person cuts something open with scissors.",
+   "rule": "Opening a packet by hand or with a knife doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p09",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-6830464b4a",
+   "type": "find_all",
+   "q": "Find every time the person cuts up chicken.",
+   "rule": "Cutting up anything else doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p06",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-69491a20c8",
+   "type": "find_all",
+   "q": "Find every time the person cracks an egg.",
+   "rule": "Putting eggs away or taking them out doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p07",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p07-06",
+      652.1,
+      658.7
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-754dfd7ab2",
+   "type": "find_all",
+   "q": "Find every time the person puts something in a microwave.",
+   "rule": "Other ovens and cookers don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p04",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-7c6f11bffe",
+   "type": "find_all",
+   "q": "Find every time the person rolls out dough with a rolling pin.",
+   "rule": "Spreading or flattening something in another way doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p04",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-847443fd66",
+   "type": "find_all",
+   "q": "Find every time the person cuts something open with scissors.",
+   "rule": "Opening a packet by hand or with a knife doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p05",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-8cf06080c9",
+   "type": "find_all",
+   "q": "Find every time the person cuts a pizza with a pizza wheel in any of the nine kitchens.",
+   "rule": "Cutting it with a knife or scissors doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "all",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-8ee34fb339",
+   "type": "find_all",
+   "q": "Find every time the person adds chicken to a pan.",
+   "rule": "Other foods don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p07",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-910b895c87",
+   "type": "find_all",
+   "q": "Find every time the person peels a potato.",
+   "rule": "Other vegetables and fruit don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p01",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-91fbd03b4b",
+   "type": "find_all",
+   "q": "Find every time the person heats something in a microwave.",
+   "rule": "Other ovens and cookers don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p08",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-928c963691",
+   "type": "find_all",
+   "q": "Find every time the person cracks an egg.",
+   "rule": "Putting eggs away or taking them out doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p01",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-9299716255",
+   "type": "find_all",
+   "q": "Find every time the person pours out vinegar.",
+   "rule": "Taking the bottle out or putting it away doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p08",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p08-12",
+      687.5,
+      694.8
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-960e370487",
+   "type": "find_all",
+   "q": "Find every time the person peels a carrot.",
+   "rule": "Other vegetables and fruit don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p04",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-9b499947b4",
+   "type": "find_all",
+   "q": "Find every time the person spoons honey into a blender.",
+   "rule": "Other foods don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p09",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p09-07",
+      1787,
+      1804
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-9bd6a8a4bb",
+   "type": "find_all",
+   "q": "Find every time the person checks food with a thermometer in any of the nine kitchens.",
+   "rule": "Checking it by eye, by touch or with a knife doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "all",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-af13dcc199",
+   "type": "find_all",
+   "q": "Find every time the person peels a potato.",
+   "rule": "Moving potatoes doesn't count, and nor does peeling something else. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p05",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-afeb64f308",
+   "type": "find_all",
+   "q": "Find every time the person grates cheese.",
+   "rule": "Cutting it or crumbling it doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p06",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-b03e4fafd0",
+   "type": "find_all",
+   "q": "Find every time the person stirs sugar into a drink.",
+   "rule": "Stirring a drink without adding sugar doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p08",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-bc117db135",
+   "type": "find_all",
+   "q": "Find every time the person adds chicken to a pan.",
+   "rule": "Meat substitutes and other foods don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p03",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-c320eef6cf",
+   "type": "find_all",
+   "q": "Find every time the person lights a candle in any of the nine kitchens.",
+   "rule": "Lighting a hob doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "all",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-c881ec7e7a",
+   "type": "find_all",
+   "q": "Find every time the person cuts up mushrooms.",
+   "rule": "Other vegetables don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p09",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-c9b7c41ad8",
+   "type": "find_all",
+   "q": "Find every time the person pours out vinegar.",
+   "rule": "Taking the bottle out or putting it away doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p05",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p05-10",
+      1179.2,
+      1182.7
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-17",
+      223.5,
+      225.9
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-cac77d543b",
+   "type": "find_all",
+   "q": "Find every time the person uses an electric blender.",
+   "rule": "Grinding or whisking by hand doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p05",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-d4b1647906",
+   "type": "find_all",
+   "q": "Find every time the person opens a tin with a tin opener.",
+   "rule": "Tins opened by a ring pull don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p09",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p09-01",
+      1085.6,
+      1102.2
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-07",
+      1290.7,
+      1312.1
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-e37ba2f834",
+   "type": "find_all",
+   "q": "Find every time the person opens a tin with a tin opener.",
+   "rule": "Tins opened by a ring pull don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p01",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-12",
+      368.5,
+      384.8
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
+  },
+  {
+   "id": "act-ee5fd41b86",
+   "type": "find_all",
+   "q": "Find every time the person cuts something open with scissors.",
+   "rule": "Opening a packet by hand or with a knife doesn't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p07",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "checked": "None of HD-EPIC's narrations, which describe every action in these recordings, mentions it. A wide search for the words was made in the narrations, their nouns and their verbs."
+  },
+  {
+   "id": "act-f03bc60a98",
+   "type": "find_all",
+   "q": "Find every time the person opens a tin with a tin opener.",
+   "rule": "Tins opened by a ring pull don't count. From when they start doing it until they stop. The person is whoever is wearing the camera.",
+   "in": "p03",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p03-10",
+      1990.9,
+      2005.6
+     ]
+    ]
+   ],
+   "checked": "HD-EPIC's narrations give the times, and a wide search of them for the words found no others."
   }
  ]
 }

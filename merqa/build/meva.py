@@ -314,7 +314,8 @@ def main():
     labels = read_labels(a.sizes)
     clips = {n: make_clip(n, *keys[n]) for n in labels}
     fixes = Fixes(a.out, "meva")
-    b = Builder(labels, clips, fixes, existing(a.out, "meva"), last_options(a.out, "meva"))
+    by_hand = {"meva-" + q["id"] for q in written.read(a.out, "meva")["questions"]}  # not ones for the builder to make again
+    b = Builder(labels, clips, fixes, existing(a.out, "meva") - by_hand, last_options(a.out, "meva"))
     print(dict(b.build()))
     hand = Path(a.out, "written/meva.json")
     if hand.exists():  # these can use clips without labels, so they join only after the labelled questions are built

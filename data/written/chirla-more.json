@@ -4202,6 +4202,2547 @@
    "route": "written",
    "origin": "chirla-own",
    "combine": true
+  },
+  {
+   "id": "different-167cc8087b",
+   "type": "count",
+   "q": "How many different people are in view on camera 3, 4 or 7 at any time between 1:30 and 3:30?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-004-cam3",
+     90,
+     210
+    ],
+    [
+     "chirla-004-cam4",
+     90,
+     210
+    ],
+    [
+     "chirla-004-cam7",
+     90,
+     210
+    ]
+   ],
+   "value": 8,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-004-cam3",
+      136.07,
+      149.23
+     ],
+     [
+      "chirla-004-cam4",
+      145.37,
+      149.83
+     ],
+     [
+      "chirla-004-cam7",
+      159.03,
+      169.73
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      195.77,
+      204.57
+     ],
+     [
+      "chirla-004-cam4",
+      90,
+      97.2
+     ],
+     [
+      "chirla-004-cam7",
+      136.7,
+      148.87
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      154.1,
+      161.37
+     ],
+     [
+      "chirla-004-cam4",
+      171.5,
+      210
+     ],
+     [
+      "chirla-004-cam7",
+      104.87,
+      139.0
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      110.83,
+      210
+     ],
+     [
+      "chirla-004-cam4",
+      108.63,
+      116.4
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      150.87,
+      158.87
+     ],
+     [
+      "chirla-004-cam4",
+      179.83,
+      181.33
+     ],
+     [
+      "chirla-004-cam7",
+      115.73,
+      137.67
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      164.93,
+      174.9
+     ],
+     [
+      "chirla-004-cam4",
+      175.03,
+      180.87
+     ],
+     [
+      "chirla-004-cam7",
+      127.97,
+      136.4
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam3",
+      117.47,
+      139.47
+     ],
+     [
+      "chirla-004-cam4",
+      115.03,
+      124.03
+     ],
+     [
+      "chirla-004-cam7",
+      93.33,
+      101.33
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam4",
+      163.2,
+      210
+     ],
+     [
+      "chirla-004-cam7",
+      124.47,
+      150.7
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-4174af1ad5",
+   "type": "count",
+   "q": "How many different people are in view on camera 2, 4 or 7 at any time between 2:00 and 5:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-020-cam2",
+     120,
+     300
+    ],
+    [
+     "chirla-020-cam4",
+     120,
+     300
+    ],
+    [
+     "chirla-020-cam7",
+     120,
+     300
+    ]
+   ],
+   "value": 13,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-020-cam2",
+      218.57,
+      222.03
+     ],
+     [
+      "chirla-020-cam4",
+      182.43,
+      186.53
+     ],
+     [
+      "chirla-020-cam7",
+      120,
+      153.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      158.0,
+      198.13
+     ],
+     [
+      "chirla-020-cam4",
+      132.97,
+      157.03
+     ],
+     [
+      "chirla-020-cam7",
+      220.67,
+      276.07
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      175.97,
+      196.7
+     ],
+     [
+      "chirla-020-cam4",
+      289.87,
+      300
+     ],
+     [
+      "chirla-020-cam7",
+      269.8,
+      281.67
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      222.63,
+      243.93
+     ],
+     [
+      "chirla-020-cam4",
+      141.2,
+      170.57
+     ],
+     [
+      "chirla-020-cam7",
+      257.37,
+      277.8
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      138.1,
+      150.13
+     ],
+     [
+      "chirla-020-cam4",
+      283.5,
+      296.17
+     ],
+     [
+      "chirla-020-cam7",
+      223.97,
+      245.13
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      216.87,
+      245.3
+     ],
+     [
+      "chirla-020-cam4",
+      134.7,
+      135.57
+     ],
+     [
+      "chirla-020-cam7",
+      151.37,
+      193.77
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      183.23,
+      199.13
+     ],
+     [
+      "chirla-020-cam4",
+      179.0,
+      182.33
+     ],
+     [
+      "chirla-020-cam7",
+      120,
+      136.4
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      259.77,
+      274.6
+     ],
+     [
+      "chirla-020-cam4",
+      274.77,
+      284.87
+     ],
+     [
+      "chirla-020-cam7",
+      129.27,
+      150.37
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      187.87,
+      199.67
+     ],
+     [
+      "chirla-020-cam4",
+      242.07,
+      252.87
+     ],
+     [
+      "chirla-020-cam7",
+      216.4,
+      221.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      165.53,
+      194.13
+     ],
+     [
+      "chirla-020-cam4",
+      160.1,
+      164.93
+     ],
+     [
+      "chirla-020-cam7",
+      207.67,
+      232.47
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      139.73,
+      147.13
+     ],
+     [
+      "chirla-020-cam4",
+      233.0,
+      240.87
+     ],
+     [
+      "chirla-020-cam7",
+      158.4,
+      182.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      218.07,
+      228.5
+     ],
+     [
+      "chirla-020-cam4",
+      188.57,
+      200.67
+     ],
+     [
+      "chirla-020-cam7",
+      152.83,
+      180.57
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      225.9,
+      233.27
+     ],
+     [
+      "chirla-020-cam4",
+      120,
+      128.77
+     ],
+     [
+      "chirla-020-cam7",
+      157.4,
+      179.23
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-f6d7554b13",
+   "type": "count",
+   "q": "How many different people are in view on camera 1, 2 or 4 at any time in this recording?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment.",
+   "scope": [
+    [
+     "chirla-025-cam1"
+    ],
+    [
+     "chirla-025-cam2"
+    ],
+    [
+     "chirla-025-cam4"
+    ]
+   ],
+   "value": 7,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-025-cam1",
+      0.0,
+      16.03
+     ],
+     [
+      "chirla-025-cam2",
+      12.97,
+      31.3
+     ],
+     [
+      "chirla-025-cam4",
+      60.07,
+      64.3
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      0.0,
+      32.57
+     ],
+     [
+      "chirla-025-cam2",
+      190.77,
+      224.03
+     ],
+     [
+      "chirla-025-cam4",
+      119.33,
+      128.4
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      134.3,
+      139.53
+     ],
+     [
+      "chirla-025-cam2",
+      0.0,
+      28.63
+     ],
+     [
+      "chirla-025-cam4",
+      76.0,
+      81.57
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      229.7,
+      253.07
+     ],
+     [
+      "chirla-025-cam2",
+      172.73,
+      191.37
+     ],
+     [
+      "chirla-025-cam4",
+      191.57,
+      195.57
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      71.13,
+      80.47
+     ],
+     [
+      "chirla-025-cam2",
+      9.4,
+      27.53
+     ],
+     [
+      "chirla-025-cam4",
+      141.8,
+      150.6
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      133.07,
+      144.67
+     ],
+     [
+      "chirla-025-cam2",
+      17.5,
+      27.0
+     ],
+     [
+      "chirla-025-cam4",
+      3.87,
+      16.57
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam1",
+      199.13,
+      217.4
+     ],
+     [
+      "chirla-025-cam2",
+      102.9,
+      111.5
+     ],
+     [
+      "chirla-025-cam4",
+      22.77,
+      35.3
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-dbe59d234a",
+   "type": "count",
+   "q": "How many different people are in view on camera 1, 3 or 4 at any time between 2:00 and 4:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-024-cam1",
+     120,
+     240
+    ],
+    [
+     "chirla-024-cam3",
+     120,
+     240
+    ],
+    [
+     "chirla-024-cam4",
+     120,
+     240
+    ]
+   ],
+   "value": 8,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-024-cam1",
+      120,
+      240
+     ],
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      120,
+      240
+     ],
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      120,
+      240
+     ],
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      120,
+      240
+     ],
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      120,
+      240
+     ],
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      120,
+      240
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-1ff8354688",
+   "type": "count",
+   "q": "How many different people are in view on camera 1, 6 or 7 at any time between 0:00 and 3:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-024-cam1",
+     0,
+     180
+    ],
+    [
+     "chirla-024-cam6",
+     0,
+     180
+    ],
+    [
+     "chirla-024-cam7",
+     0,
+     180
+    ]
+   ],
+   "value": 6,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-024-cam1",
+      0.0,
+      180
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      3.43,
+      180
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      5.07,
+      180
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      74.67,
+      180
+     ],
+     [
+      "chirla-024-cam6",
+      12.27,
+      15.67
+     ],
+     [
+      "chirla-024-cam7",
+      0.0,
+      12.67
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      19.57,
+      180
+     ],
+     [
+      "chirla-024-cam6",
+      13.43,
+      16.13
+     ],
+     [
+      "chirla-024-cam7",
+      0.0,
+      13.77
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam1",
+      25.4,
+      27.9
+     ],
+     [
+      "chirla-024-cam6",
+      20.83,
+      23.13
+     ],
+     [
+      "chirla-024-cam7",
+      0.0,
+      21.03
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-b449208926",
+   "type": "count",
+   "q": "How many different people are in view on camera 1, 2 or 4 at any time between 0:00 and 3:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-000-cam1",
+     0,
+     180
+    ],
+    [
+     "chirla-000-cam2",
+     0,
+     180
+    ],
+    [
+     "chirla-000-cam4",
+     0,
+     180
+    ]
+   ],
+   "value": 6,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-000-cam1",
+      0.0,
+      1.1
+     ],
+     [
+      "chirla-000-cam2",
+      0.0,
+      4.4
+     ],
+     [
+      "chirla-000-cam4",
+      111.27,
+      120.77
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      100.5,
+      117.5
+     ],
+     [
+      "chirla-000-cam2",
+      97.67,
+      119.4
+     ],
+     [
+      "chirla-000-cam4",
+      170.2,
+      171.27
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      130.23,
+      159.97
+     ],
+     [
+      "chirla-000-cam2",
+      129.37,
+      147.57
+     ],
+     [
+      "chirla-000-cam4",
+      175.0,
+      179.1
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      12.7,
+      35.07
+     ],
+     [
+      "chirla-000-cam2",
+      104.9,
+      180
+     ],
+     [
+      "chirla-000-cam4",
+      69.77,
+      70.83
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      41.73,
+      48.4
+     ],
+     [
+      "chirla-000-cam2",
+      101.0,
+      116.53
+     ],
+     [
+      "chirla-000-cam4",
+      50.63,
+      79.23
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      60.97,
+      70.47
+     ],
+     [
+      "chirla-000-cam2",
+      60.33,
+      73.0
+     ],
+     [
+      "chirla-000-cam4",
+      164.43,
+      166.07
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-2538dd16e3",
+   "type": "count",
+   "q": "How many different people are in view on camera 1, 4 or 7 at any time between 2:00 and 4:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-000-cam1",
+     120,
+     240
+    ],
+    [
+     "chirla-000-cam4",
+     120,
+     240
+    ],
+    [
+     "chirla-000-cam7",
+     120,
+     240
+    ]
+   ],
+   "value": 5,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-000-cam1",
+      212.7,
+      225.57
+     ],
+     [
+      "chirla-000-cam4",
+      182.03,
+      183.3
+     ],
+     [
+      "chirla-000-cam7",
+      131.57,
+      143.07
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam1",
+      130.23,
+      159.97
+     ],
+     [
+      "chirla-000-cam4",
+      175.0,
+      179.1
+     ],
+     [
+      "chirla-000-cam7",
+      207.97,
+      223.9
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam4",
+      179.37,
+      181.1
+     ],
+     [
+      "chirla-000-cam7",
+      210.87,
+      225.03
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam4",
+      230.0,
+      234.27
+     ],
+     [
+      "chirla-000-cam7",
+      148.27,
+      149.93
+     ]
+    ],
+    [
+     [
+      "chirla-000-cam4",
+      132.33,
+      148.4
+     ],
+     [
+      "chirla-000-cam7",
+      187.03,
+      232.2
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-b91c71de6a",
+   "type": "count",
+   "q": "How many different people are in view on both camera 4 and camera 7 between 0:30 and 3:30?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. Somebody seen on both counts whether or not it's at the same time. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-025-cam4",
+     30,
+     210
+    ],
+    [
+     "chirla-025-cam7",
+     30,
+     210
+    ]
+   ],
+   "value": 7,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-025-cam4",
+      181.1,
+      192.83
+     ],
+     [
+      "chirla-025-cam7",
+      71.8,
+      101.67
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      30,
+      35.3
+     ],
+     [
+      "chirla-025-cam7",
+      77.6,
+      85.43
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      60.07,
+      64.3
+     ],
+     [
+      "chirla-025-cam7",
+      75.8,
+      91.37
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      119.33,
+      128.4
+     ],
+     [
+      "chirla-025-cam7",
+      80.33,
+      99.37
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      191.57,
+      195.57
+     ],
+     [
+      "chirla-025-cam7",
+      35.03,
+      54.3
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      141.8,
+      150.6
+     ],
+     [
+      "chirla-025-cam7",
+      33.57,
+      60.27
+     ]
+    ],
+    [
+     [
+      "chirla-025-cam4",
+      76.0,
+      81.57
+     ],
+     [
+      "chirla-025-cam7",
+      36.13,
+      59.33
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-836a078f89",
+   "type": "count",
+   "q": "How many different people are in view on both camera 2 and camera 5 between 3:30 and 5:30?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. Somebody seen on both counts whether or not it's at the same time. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-024-cam2",
+     210,
+     330
+    ],
+    [
+     "chirla-024-cam5",
+     210,
+     330
+    ]
+   ],
+   "value": 1,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-024-cam2",
+      295.77,
+      308.43
+     ],
+     [
+      "chirla-024-cam5",
+      323.47,
+      330
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-c483abef62",
+   "type": "count",
+   "q": "How many different people are in view on both camera 3 and camera 7 between 6:00 and 8:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. Somebody seen on both counts whether or not it's at the same time. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-024-cam3",
+     360,
+     480
+    ],
+    [
+     "chirla-024-cam7",
+     360,
+     480
+    ]
+   ],
+   "value": 5,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-024-cam3",
+      411.3,
+      419.13
+     ],
+     [
+      "chirla-024-cam7",
+      384.9,
+      400.97
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      459.03,
+      465.2
+     ],
+     [
+      "chirla-024-cam7",
+      379.73,
+      402.37
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      367.97,
+      378.77
+     ],
+     [
+      "chirla-024-cam7",
+      460.43,
+      480
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      363.23,
+      377.33
+     ],
+     [
+      "chirla-024-cam7",
+      427.23,
+      436.13
+     ]
+    ],
+    [
+     [
+      "chirla-024-cam3",
+      360,
+      374.37
+     ],
+     [
+      "chirla-024-cam7",
+      381.57,
+      389.3
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-fda44cae42",
+   "type": "count",
+   "q": "How many different people are in view on both camera 2 and camera 7 between 2:00 and 5:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. Somebody seen on both counts whether or not it's at the same time. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-020-cam2",
+     120,
+     300
+    ],
+    [
+     "chirla-020-cam7",
+     120,
+     300
+    ]
+   ],
+   "value": 13,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-020-cam2",
+      218.57,
+      222.03
+     ],
+     [
+      "chirla-020-cam7",
+      120,
+      153.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      158.0,
+      198.13
+     ],
+     [
+      "chirla-020-cam7",
+      220.67,
+      276.07
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      175.97,
+      196.7
+     ],
+     [
+      "chirla-020-cam7",
+      269.8,
+      281.67
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      222.63,
+      243.93
+     ],
+     [
+      "chirla-020-cam7",
+      257.37,
+      277.8
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      138.1,
+      150.13
+     ],
+     [
+      "chirla-020-cam7",
+      223.97,
+      245.13
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      216.87,
+      245.3
+     ],
+     [
+      "chirla-020-cam7",
+      151.37,
+      193.77
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      183.23,
+      199.13
+     ],
+     [
+      "chirla-020-cam7",
+      120,
+      136.4
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      259.77,
+      274.6
+     ],
+     [
+      "chirla-020-cam7",
+      129.27,
+      150.37
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      187.87,
+      199.67
+     ],
+     [
+      "chirla-020-cam7",
+      216.4,
+      221.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      165.53,
+      194.13
+     ],
+     [
+      "chirla-020-cam7",
+      207.67,
+      232.47
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      139.73,
+      147.13
+     ],
+     [
+      "chirla-020-cam7",
+      158.4,
+      182.0
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      218.07,
+      228.5
+     ],
+     [
+      "chirla-020-cam7",
+      152.83,
+      180.57
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam2",
+      225.9,
+      233.27
+     ],
+     [
+      "chirla-020-cam7",
+      157.4,
+      179.23
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-bbeae30a4e",
+   "type": "count",
+   "q": "How many different people are in view on camera 3 but never on camera 4 between 1:00 and 4:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-026-cam3",
+     60,
+     240
+    ],
+    [
+     "chirla-026-cam4",
+     60,
+     240
+    ]
+   ],
+   "value": 2,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-026-cam3",
+      60,
+      240
+     ]
+    ],
+    [
+     [
+      "chirla-026-cam3",
+      145.4,
+      220.27
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-a4b009ded6",
+   "type": "count",
+   "q": "How many different people are in view on camera 3 but never on camera 7 between 1:30 and 3:30?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-004-cam3",
+     90,
+     210
+    ],
+    [
+     "chirla-004-cam7",
+     90,
+     210
+    ]
+   ],
+   "value": 1,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-004-cam3",
+      110.83,
+      210
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-98dc26fc0e",
+   "type": "count",
+   "q": "How many different people are in view on camera 4 but never on camera 3 between 0:30 and 2:30?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-004-cam4",
+     30,
+     150
+    ],
+    [
+     "chirla-004-cam3",
+     30,
+     150
+    ]
+   ],
+   "value": 1,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-004-cam4",
+      30,
+      70.67
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "different-070093dc7a",
+   "type": "count",
+   "q": "How many different people are in view on camera 3 but never on camera 4 between 3:00 and 6:00?",
+   "rule": "Count each person once, however often they come and go and whichever camera they're on. Include anybody whose head or body is only partly in the picture. Ignore reflections, robots and dummies. All seven cameras started at the same moment. Times such as 5:38 are minutes and seconds from the start of the recording.",
+   "scope": [
+    [
+     "chirla-020-cam3",
+     180,
+     360
+    ],
+    [
+     "chirla-020-cam4",
+     180,
+     360
+    ]
+   ],
+   "value": 2,
+   "all": true,
+   "combine": true,
+   "views": [
+    [
+     [
+      "chirla-020-cam3",
+      291.4,
+      334.77
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam3",
+      204.63,
+      240.2
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame, and a person detector found nobody they leave out."
+  },
+  {
+   "id": "meet-000-cam7-bc",
+   "type": "find_one",
+   "q": "Find a time when the person in a black T-shirt and long dark green trousers and the person in a plain white T-shirt and long black trousers are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-004-cam7-ac",
+   "type": "find_one",
+   "q": "Find a time when the person in a dark grey T-shirt with a skull on it and blue jeans and the person in a beige T-shirt and short denim shorts are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-004-cam6-ad",
+   "type": "find_one",
+   "q": "Find a time when the person in a dark grey T-shirt with a skull on it and blue jeans and the person in a white T-shirt with a cartoon on it and blue jeans are both in view on camera 6.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-004-cam6"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-004-cam7-ce",
+   "type": "find_one",
+   "q": "Find a time when the person in a beige T-shirt and short denim shorts and the person in a black top and pale blue jeans are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-004-cam6-de",
+   "type": "find_one",
+   "q": "Find a time when the person in a white T-shirt with a cartoon on it and blue jeans and the person in a black top and pale blue jeans are both in view on camera 6.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-004-cam6"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-004-cam7-af",
+   "type": "find_one",
+   "q": "Find a time when the person in a dark grey T-shirt with a skull on it and blue jeans and the person in a yellow-green polo shirt and black shorts are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-024-cam1-ac",
+   "type": "find_one",
+   "q": "Find a time when the person in a yellow and black checked shirt and the person in a green long-sleeved top and black trousers are both in view on camera 1.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-024-cam7-bd",
+   "type": "find_one",
+   "q": "Find a time when the person in blue and green patterned trousers and the person in a pale grey jumper and blue jeans are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-026-cam7-ab",
+   "type": "find_one",
+   "q": "Find a time when the person in cream trousers and black boots and the person in a plain grey-blue T-shirt and black trousers are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "meet-026-cam7-ac",
+   "type": "find_one",
+   "q": "Find a time when the person in cream trousers and black boots and the person in a pale grey hooded top and matching pale grey trousers are both in view on camera 7.",
+   "rule": "If it happens more than once, any one of them is right. Give only the part where both can be seen. Reflections in glass don't count.",
+   "scope": [
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Both people appear, but never within four seconds of each other."
+  },
+  {
+   "id": "all-024-cam4-d",
+   "type": "find_all",
+   "q": "Find every time the person in a pale grey jumper and blue jeans is in view on camera 4.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds.",
+   "scope": [
+    [
+     "chirla-024-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. This person is on other cameras but never this one."
+  },
+  {
+   "id": "all-024-cam6-a",
+   "type": "find_all",
+   "q": "Find every time the person in a yellow and black checked shirt is in view on camera 6.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds.",
+   "scope": [
+    [
+     "chirla-024-cam6"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. This person is on other cameras but never this one."
+  },
+  {
+   "id": "longest-000-cam2-b",
+   "type": "duration",
+   "q": "What is the longest time that the person in a black T-shirt and long dark green trousers stays in view on camera 2 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-000-cam2"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-000-cam2",
+      104.9,
+      297.27
+     ]
+    ]
+   ],
+   "value": 192,
+   "within": 15,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-004-cam1-a",
+   "type": "duration",
+   "q": "What is the longest time that the person in a dark grey T-shirt with a skull on it and blue jeans stays in view on camera 1 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-004-cam1"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-004-cam1",
+      0.0,
+      52.77
+     ]
+    ]
+   ],
+   "value": 53,
+   "within": 6,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-020-cam2-a",
+   "type": "duration",
+   "q": "What is the longest time that the person in a white strappy top and short black shorts stays in view on camera 2 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-020-cam2"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-020-cam2",
+      287.37,
+      336.6
+     ]
+    ]
+   ],
+   "value": 49,
+   "within": 6,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-020-cam2-d",
+   "type": "duration",
+   "q": "What is the longest time that the person in a white T-shirt with a busy black pattern all over it and denim shorts stays in view on camera 2 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-020-cam2"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-020-cam2",
+      26.83,
+      76.63
+     ]
+    ]
+   ],
+   "value": 50,
+   "within": 6,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-020-cam7-a",
+   "type": "duration",
+   "q": "What is the longest time that the person in a white strappy top and short black shorts stays in view on camera 7 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-020-cam7",
+      342.87,
+      450.9
+     ]
+    ]
+   ],
+   "value": 108,
+   "within": 10,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-024-cam3-c",
+   "type": "duration",
+   "q": "What is the longest time that the person in a green long-sleeved top and black trousers stays in view on camera 3 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-024-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-024-cam3",
+      26.57,
+      374.37
+     ]
+    ]
+   ],
+   "value": 348,
+   "within": 25,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-026-cam1-c",
+   "type": "duration",
+   "q": "What is the longest time that the person in a pale grey hooded top and matching pale grey trousers stays in view on camera 1 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-026-cam1"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-026-cam1",
+      93.8,
+      131.7
+     ]
+    ]
+   ],
+   "value": 38,
+   "within": 5,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-025-cam3-a",
+   "type": "duration",
+   "q": "What is the longest time that the person in a white hooded top with writing on the front and blue jeans stays in view on camera 3 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-025-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-025-cam3",
+      117.3,
+      142.57
+     ]
+    ]
+   ],
+   "value": 25,
+   "within": 4,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "longest-026-cam7-c",
+   "type": "duration",
+   "q": "What is the longest time that the person in a pale grey hooded top and matching pale grey trousers stays in view on camera 7 without a break?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds, up to the end of the recording if they're still there.",
+   "scope": [
+    [
+     "chirla-026-cam7"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-026-cam7",
+      212.1,
+      258.03
+     ]
+    ]
+   ],
+   "value": 46,
+   "within": 5,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends."
+  },
+  {
+   "id": "total-004-cam6-f",
+   "type": "duration",
+   "q": "How long is the person in a yellow-green polo shirt and black shorts in view on camera 6 in this recording, adding up all the times?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds. Give the time in seconds.",
+   "scope": [
+    [
+     "chirla-004-cam6"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-004-cam6",
+      109.83,
+      125.27
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam6",
+      146.8,
+      151.77
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam6",
+      261.2,
+      265.63
+     ]
+    ],
+    [
+     [
+      "chirla-004-cam6",
+      277.43,
+      284.83
+     ]
+    ]
+   ],
+   "value": 32,
+   "within": 5,
+   "unit": "seconds",
+   "all": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends of each time."
+  },
+  {
+   "id": "over-020-cam3-a",
+   "type": "find_all",
+   "q": "Find every time the person in a white strappy top and short black shorts stays in view on camera 3 for more than 30 seconds without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds.",
+   "scope": [
+    [
+     "chirla-020-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-020-cam3",
+      0.0,
+      72.67
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam3",
+      291.4,
+      334.77
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends. No other time is near the limit."
+  },
+  {
+   "id": "over-020-cam7-c",
+   "type": "find_all",
+   "q": "Find every time the person in a dark blue patterned jumpsuit stays in view on camera 7 for more than 20 seconds without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a reflection in glass, but being seen through a doorway or window does. Ignore breaks of under four seconds.",
+   "scope": [
+    [
+     "chirla-020-cam7"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-020-cam7",
+      100.07,
+      136.4
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam7",
+      360.6,
+      450.03
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends. No other time is near the limit."
   }
  ]
 }

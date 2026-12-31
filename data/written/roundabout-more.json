@@ -1,0 +1,759 @@
+{
+ "questions": [
+  {
+   "id": "same-both-1-2",
+   "type": "estimate",
+   "q": "About how many different vehicles drive past both camera 1 and camera 2 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. It has to be the same vehicle on both cameras, in either order. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 177,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "same-both-3-4",
+   "type": "estimate",
+   "q": "About how many different vehicles drive past both camera 3 and camera 4 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. It has to be the same vehicle on both cameras, in either order. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "value": 189,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "same-all-four",
+   "type": "estimate",
+   "q": "About how many different vehicles drive past all four cameras during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. It has to be the same vehicle on all of them, in any order. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "value": 74,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "same-2-then-1",
+   "type": "estimate",
+   "q": "About how many different vehicles drive past camera 2 first and camera 1 after that?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. It has to be the same vehicle on both cameras. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 96,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "order",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "different-any",
+   "type": "estimate",
+   "q": "About how many different vehicles drive past at least one of the four cameras during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. One that passes several cameras is still one vehicle. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "value": 522,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "same-pickups",
+   "type": "estimate",
+   "q": "About how many different pickup trucks drive past both camera 1 and camera 2 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. It has to be the same vehicle on both cameras, in either order. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 23,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "RoundaboutHD gives each vehicle one number on all its cameras."
+  },
+  {
+   "id": "same-lorries",
+   "type": "count",
+   "q": "How many different lorries drive past both camera 1 and camera 2 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. A lorry is a heavy truck; pickup trucks and vans are separate kinds. It has to be the same vehicle on both cameras, in either order.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 11,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "Claude also compared stills of every lorry on the four cameras, one with another.",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      273.0,
+      296.13
+     ],
+     [
+      "roundabout-cam2",
+      196.4,
+      233.13
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      268.33,
+      284.2
+     ],
+     [
+      "roundabout-cam2",
+      319.93,
+      332.6
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      191.4,
+      219.87
+     ],
+     [
+      "roundabout-cam2",
+      132.73,
+      153.87
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      333.93,
+      348.53
+     ],
+     [
+      "roundabout-cam2",
+      282.73,
+      299.0
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      444.47,
+      459.4
+     ],
+     [
+      "roundabout-cam2",
+      396.47,
+      412.4
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      571.53,
+      594.0
+     ],
+     [
+      "roundabout-cam2",
+      524.2,
+      538.53
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      177.67,
+      199.0
+     ],
+     [
+      "roundabout-cam2",
+      134.53,
+      143.2
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      58.67,
+      75.47
+     ],
+     [
+      "roundabout-cam2",
+      109.4,
+      129.13
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      171.6,
+      193.4
+     ],
+     [
+      "roundabout-cam2",
+      225.8,
+      244.33
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      449.13,
+      461.53
+     ],
+     [
+      "roundabout-cam2",
+      487.73,
+      497.6
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      594.87,
+      600.0
+     ],
+     [
+      "roundabout-cam2",
+      539.8,
+      559.13
+     ]
+    ]
+   ],
+   "all": true
+  },
+  {
+   "id": "same-lorries-red",
+   "type": "count",
+   "q": "How many different lorries with a red or dark red cab drive past both camera 1 and camera 2 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. A lorry is a heavy truck; pickup trucks and vans are separate kinds. It has to be the same vehicle on both cameras, in either order.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 5,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "Claude also compared stills of every lorry on the four cameras, one with another.",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      58.67,
+      75.47
+     ],
+     [
+      "roundabout-cam2",
+      109.4,
+      129.13
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      177.67,
+      199.0
+     ],
+     [
+      "roundabout-cam2",
+      134.53,
+      143.2
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      191.4,
+      219.87
+     ],
+     [
+      "roundabout-cam2",
+      132.73,
+      153.87
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      268.33,
+      284.2
+     ],
+     [
+      "roundabout-cam2",
+      319.93,
+      332.6
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      594.87,
+      600.0
+     ],
+     [
+      "roundabout-cam2",
+      539.8,
+      559.13
+     ]
+    ]
+   ],
+   "all": true
+  },
+  {
+   "id": "different-red-pickups",
+   "type": "count",
+   "q": "How many different red or dark red pickup trucks drive past camera 1, 2 or 3 during these ten minutes?",
+   "rule": "Count each vehicle once, however often it passes. Count vehicles on the road, including any waiting to enter the roundabout, and ignore parked ones. The cameras all started at the same moment. One that passes several cameras is still one pickup truck.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ]
+   ],
+   "value": 4,
+   "combine": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "checked": "Claude looked at stills of every red or dark pickup truck on the four cameras.",
+   "views": [
+    [
+     [
+      "roundabout-cam1",
+      456.0,
+      471.0
+     ],
+     [
+      "roundabout-cam2",
+      501.53,
+      520.93
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      83.73,
+      101.53
+     ],
+     [
+      "roundabout-cam2",
+      132.33,
+      147.33
+     ],
+     [
+      "roundabout-cam3",
+      196.07,
+      210.47
+     ]
+    ],
+    [
+     [
+      "roundabout-cam1",
+      459.73,
+      475.73
+     ],
+     [
+      "roundabout-cam2",
+      410.73,
+      424.47
+     ],
+     [
+      "roundabout-cam3",
+      343.0,
+      350.53
+     ]
+    ],
+    [
+     [
+      "roundabout-cam3",
+      593.47,
+      600.0
+     ]
+    ]
+   ],
+   "all": true
+  },
+  {
+   "id": "kind-yellow-lorry-all",
+   "type": "find_all",
+   "q": "Find every yellow lorry that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles. A lorry is a heavy truck; pickup trucks and vans are separate kinds.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "yellow lorry",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are yellow vans."
+  },
+  {
+   "id": "kind-orange-lorry-all",
+   "type": "find_all",
+   "q": "Find every orange lorry that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles. A lorry is a heavy truck; pickup trucks and vans are separate kinds.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "orange lorry",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are red lorries."
+  },
+  {
+   "id": "kind-teal-lorry-all",
+   "type": "find_all",
+   "q": "Find every teal lorry that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles. A lorry is a heavy truck; pickup trucks and vans are separate kinds.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "teal lorry",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are green and blue lorries, and a teal van."
+  },
+  {
+   "id": "kind-orange-pickup-truck-all",
+   "type": "find_all",
+   "q": "Find every orange pickup truck that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "orange pickup truck",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are dark red pickup trucks."
+  },
+  {
+   "id": "kind-teal-pickup-truck-all",
+   "type": "find_all",
+   "q": "Find every teal pickup truck that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "teal pickup truck",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are a dark blue pickup truck."
+  },
+  {
+   "id": "kind-orange-van-all",
+   "type": "find_all",
+   "q": "Find every orange van that drives past on any of the four cameras.",
+   "rule": "Count vehicles on the road, including any waiting to enter the roundabout, from when each can first be made out to when it leaves the picture. Ignore parked vehicles.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "complete": "source",
+   "origin": "roundabout",
+   "label": "orange van",
+   "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are a red van."
+  }
+ ]
+}

@@ -3537,6 +3537,80 @@
    ],
    "route": "written",
    "origin": "astoria-own"
+  },
+  {
+   "id": "stay-far-kerb",
+   "type": "duration",
+   "q": "The white U-Haul van first reverses into a space at the far kerb, near the crossing. How long does it stand there before it pulls out again?",
+   "rule": "From stopping in the space until starting to move out of it. Give the time in minutes.",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-july",
+      767,
+      1517
+     ]
+    ]
+   ],
+   "value": 12.5,
+   "within": 1,
+   "unit": "minutes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills around both ends of the stay, and at others in between."
+  },
+  {
+   "id": "stay-first-stop",
+   "type": "duration",
+   "q": "A large plain white box truck stops in front of the camera, and later pulls forward a few metres before stopping again. How long does it stand in the first place?",
+   "rule": "From first stopping until starting to pull forward. Give the time in minutes.",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      2446,
+      2908
+     ]
+    ]
+   ],
+   "value": 7.7,
+   "within": 0.7,
+   "unit": "minutes",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills around both ends of the stay, and at others in between."
   }
  ]
 }

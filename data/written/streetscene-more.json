@@ -1,0 +1,195 @@
+{
+ "questions": [
+  {
+   "id": "bus-school",
+   "type": "find_all",
+   "q": "Find every time a yellow school bus drives past.",
+   "rule": "Yellow lorries and vans don't count. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found.",
+   "views": [
+    [
+     [
+      "street-05",
+      88.4,
+      93.0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bus-red",
+   "type": "find_all",
+   "q": "Find every time a red bus drives past.",
+   "rule": "Red lorries, vans and cars don't count. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found."
+  },
+  {
+   "id": "bus-purple",
+   "type": "find_all",
+   "q": "Find every time a purple bus drives past.",
+   "rule": "Purple lorries, vans and cars don't count. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found."
+  },
+  {
+   "id": "mixer-blue",
+   "type": "find_all",
+   "q": "Find every time a cement mixer with a blue cab drives past.",
+   "rule": "A cement mixer is a lorry with a large drum on its back. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found.",
+   "views": [
+    [
+     [
+      "ordinary-13",
+      256.6,
+      262.6
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mixer-orange",
+   "type": "find_all",
+   "q": "Find every time an orange cement mixer drives past.",
+   "rule": "A cement mixer is a lorry with a large drum on its back. Other orange lorries don't count. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found."
+  },
+  {
+   "id": "lorry-green",
+   "type": "find_all",
+   "q": "Find every time a large green lorry drives past.",
+   "rule": "Go by the colour of the whole lorry, cab and body. From when it can first be seen to when it leaves the picture.",
+   "wide": true,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "A detector was run over all 60 recordings, and Claude looked at every bus, truck and motorcycle that it found.",
+   "views": [
+    [
+     [
+      "ordinary-32",
+      13.6,
+      18.6
+     ]
+    ],
+    [
+     [
+      "street-07",
+      408.6,
+      414.8
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stay-first-space",
+   "type": "duration",
+   "q": "A white car pulls in at the kerb on the right, behind another white car, and a little later it moves up closer to that car. How long does it stand in the first place?",
+   "rule": "From stopping until it starts to move up. Give the time in seconds.",
+   "scope": [
+    [
+     "ordinary-11"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "ordinary-11",
+      56,
+      111
+     ]
+    ]
+   ],
+   "value": 55,
+   "within": 8,
+   "unit": "seconds",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "complete": "watched",
+   "origin": "streetscene",
+   "checked": "Claude looked at stills around both ends of the stay."
+  }
+ ]
+}
