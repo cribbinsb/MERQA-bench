@@ -546,6 +546,3930 @@
    "complete": "source",
    "in": "kitchen-p07",
    "origin": "hdepic-more"
+  },
+  {
+   "id": "act-plug-out-1",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera pulls a plug out of a wall socket.",
+   "rule": "The moment the plug comes out. Plugging something in does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p01-01",
+      69.81,
+      71.01
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-02",
+      28.88,
+      30.13
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-05",
+      130.27,
+      131.47
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-12",
+      2037.22,
+      2038.42
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-12",
+      2423.99,
+      2425.18
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-13",
+      501.14,
+      502.34
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-21",
+      769.09,
+      770.29
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-24",
+      1460.98,
+      1462.18
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-25",
+      571.34,
+      572.54
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-plug-out-2",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera unplugs something from a wall socket.",
+   "rule": "The moment the plug comes out. Switching off at the socket on its own does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-02",
+      302.15,
+      303.36
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-08",
+      229.8,
+      231.69
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      1906.1,
+      1907.3
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-15",
+      475.84,
+      477.04
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-17",
+      85.35,
+      87.15
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-18",
+      13.94,
+      15.42
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p03-18",
+     11.81,
+     13.92
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-plug-out-3",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera unplugs a kitchen appliance.",
+   "rule": "The moment the plug comes out.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p08-06",
+      147.83,
+      149.09
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-06",
+      831.21,
+      833.39
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-08",
+      411.32,
+      414.75
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-08",
+      1502.64,
+      1503.84
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-hob-plug",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera plugs the portable electric hob into the wall.",
+   "rule": "The moment the plug goes in.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p04-02",
+      27.06,
+      29.27
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-08",
+      491.72,
+      493.35
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-17",
+      561.97,
+      563.17
+     ]
+    ]
+   ],
+   "in": "p04",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-unlock-door",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera unlocks a door with a key.",
+   "rule": "From the key going into the lock until it has turned. Locking the door again does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-01",
+      1257.86,
+      1260.05
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-12",
+      184.68,
+      187.1
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      308.7,
+      310.29
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-lock-door",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera locks a door.",
+   "rule": "The key turning in the lock. Unlocking does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-01",
+      1547.23,
+      1550.02
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-12",
+      207.93,
+      209.13
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      374.18,
+      375.38
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-tablet-in",
+   "type": "find_all",
+   "q": "Find every time someone puts a dishwasher tablet into the compartment in the dishwasher door.",
+   "rule": "The someone is whoever is wearing the camera. Taking a tablet back out does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-13",
+      375.87,
+      377.46
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-02",
+      189.56,
+      190.76
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-04",
+      568.31,
+      570.53
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-15",
+      120.65,
+      121.85
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-16",
+      155.06,
+      156.5
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-23",
+      882.6,
+      883.86
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      198.32,
+      199.52
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p03-21",
+     432.81,
+     435.97
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-oven-timer",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera sets the oven's timer.",
+   "rule": "Pressing its button and turning its dial. Only checking the time left, or switching the timer off, does not count. Changing the time it is set to also counts as setting it, but finding the changes is optional.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-16",
+      453.6,
+      455.48
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-16",
+      845.58,
+      848.32
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-16",
+      1270.33,
+      1272.04
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-18",
+      899.09,
+      901.15
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      110.0,
+      114.12
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      489.57,
+      490.77
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      916.59,
+      918.64
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-19",
+      1046.26,
+      1048.85
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p02-19",
+     119.57,
+     122.95
+    ],
+    [
+     "hdepic-p02-19",
+     128.76,
+     132.9
+    ],
+    [
+     "hdepic-p02-19",
+     530.76,
+     531.97
+    ],
+    [
+     "hdepic-p02-19",
+     531.95,
+     533.15
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-voice-timer",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera sets a timer on their phone by speaking to it.",
+   "rule": "Any one time is enough. They hold down the button and say what they want.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p05-04",
+      231.06,
+      235.36
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-16",
+      789.57,
+      794.38
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-19",
+      935.23,
+      938.68
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-19",
+      1467.25,
+      1469.96
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-23",
+      209.25,
+      211.59
+     ]
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-dust-hands",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera claps their bare hands together to get food off them.",
+   "rule": "Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-03",
+      422.68,
+      423.97
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-11",
+      208.06,
+      209.6
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-12",
+      72.19,
+      73.39
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-20",
+      89.05,
+      90.25
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-20",
+      219.26,
+      220.46
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-21",
+      818.84,
+      820.04
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-21",
+      1516.27,
+      1519.39
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-25",
+      487.44,
+      488.64
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-25",
+      593.36,
+      594.56
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-25",
+      605.9,
+      607.11
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-leg-drawer",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera pushes a drawer shut with their leg.",
+   "rule": "The push that shuts it.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p01-02",
+      123.91,
+      125.12
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-09",
+      885.1,
+      886.58
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-18",
+      651.1,
+      652.54
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-hip-drawer",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera shuts a drawer with their hip because their hands are busy.",
+   "rule": "Any one time is enough. Knees and legs do not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p05-14",
+      32.18,
+      33.38
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-23",
+      17.05,
+      18.25
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p05-16",
+     222.87,
+     224.06
+    ],
+    [
+     "hdepic-p05-23",
+     364.03,
+     365.24
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-crack-eggs",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera breaks an egg open into a jug.",
+   "rule": "Each egg is a separate event: the shell being pulled apart.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-07",
+      209.18,
+      211.1
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-07",
+      215.32,
+      217.77
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-07",
+      237.18,
+      239.31
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-07",
+      245.38,
+      247.07
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      1154.41,
+      1158.11
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      1172.5,
+      1174.47
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      1186.97,
+      1189.08
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      1236.29,
+      1238.55
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p02-07",
+     243.5,
+     244.69
+    ],
+    [
+     "hdepic-p02-07",
+     206.48,
+     208.82
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-band-on",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera closes a plastic bag by winding a rubber band round it.",
+   "rule": "From stretching the band until it is on.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p04-15",
+      177.24,
+      182.7
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      309.28,
+      316.52
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      551.31,
+      559.77
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      563.11,
+      565.81
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p04-08",
+     196.0,
+     205.27
+    ]
+   ],
+   "in": "p04",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-band-off",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera takes a rubber band off a plastic bag.",
+   "rule": "Bands round bunches of herbs do not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p04-09",
+      134.73,
+      143.29
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      272.59,
+      284.08
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      456.52,
+      458.78
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-16",
+      506.27,
+      507.58
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p04-08",
+     175.27,
+     180.71
+    ],
+    [
+     "hdepic-p04-08",
+     179.56,
+     181.79
+    ],
+    [
+     "hdepic-p04-08",
+     182.62,
+     185.31
+    ],
+    [
+     "hdepic-p04-08",
+     189.57,
+     194.04
+    ]
+   ],
+   "in": "p04",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-hood-on",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera switches on the light over the hob.",
+   "rule": "The switch is on the extractor hood. Switching it off, or switching on the fan, does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-03",
+      1154.81,
+      1156.49
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-04",
+      986.44,
+      987.64
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      272.05,
+      273.25
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-20",
+      671.66,
+      673.02
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-hood-off",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera switches off the light over the hob.",
+   "rule": "The switch is on the extractor hood. Switching it on, or switching off the fan, does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-04",
+      1407.36,
+      1408.55
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-10",
+      3266.41,
+      3267.61
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-20",
+      3225.7,
+      3226.89
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-21",
+      843.21,
+      844.77
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-roll-sheet",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera pulls a sheet off the kitchen roll.",
+   "rule": "From pulling the paper until the sheet is free.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-01",
+      172.53,
+      175.05
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-04",
+      675.69,
+      677.0
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      850.66,
+      853.79
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      2880.39,
+      2885.37
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      3246.66,
+      3251.28
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-21",
+      476.67,
+      478.86
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-roll-fold",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera tears a piece off the kitchen roll and folds it in half.",
+   "rule": "From the tear to the fold.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p07-03",
+      539.89,
+      542.45
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-05",
+      536.82,
+      541.47
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-stool-up",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera steps up onto a folding stool.",
+   "rule": "Any one time is enough. Stepping down does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p07-06",
+      705.39,
+      707.78
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-06",
+      833.13,
+      834.33
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      1932.06,
+      1933.26
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2125.98,
+      2128.98
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2169.91,
+      2172.91
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-stool-down",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera steps down from a folding stool.",
+   "rule": "The step down. Stepping up does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p07-06",
+      728.11,
+      730.11
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-06",
+      836.89,
+      838.45
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      1920.92,
+      1923.38
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2092.0,
+      2094.0
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2159.53,
+      2162.53
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-bean-clip",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera fastens a clip onto the bag of coffee beans.",
+   "rule": "The clip going on. Taking it off does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-01",
+      318.37,
+      321.06
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-01",
+      328.48,
+      329.9
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-16",
+      535.47,
+      536.67
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-16",
+      542.58,
+      545.03
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-19",
+      567.7,
+      568.9
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p03-05",
+     55.9,
+     57.1
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-clip-falls",
+   "type": "find_all",
+   "q": "Find every time the clip comes off the bag of coffee beans by accident.",
+   "rule": "It gets knocked off as the bag is put away in the cupboard. Taking it off on purpose does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-01",
+      323.78,
+      324.98
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-16",
+      539.95,
+      541.15
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-strainer",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera knocks the bits out of the sink strainer into the food waste bin.",
+   "rule": "Taps against the bin less than 10 seconds apart are one time.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-04",
+      1215.48,
+      1224.07
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-10",
+      2694.48,
+      2700.01
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-11",
+      864.03,
+      867.45
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-19",
+      351.67,
+      352.91
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-21",
+      766.15,
+      767.35
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-garlic-press",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera squeezes garlic through a garlic press.",
+   "rule": "Squeezes less than 5 seconds apart are one time. Brushing the press clean does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p01-09",
+      890.43,
+      893.54
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-24",
+      997.13,
+      998.33
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-24",
+      1006.07,
+      1010.88
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-24",
+      1021.47,
+      1022.68
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-beer-open",
+   "type": "find_one",
+   "q": "Find the moment when someone takes the cap off a bottle of beer with a bottle opener.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p03-05",
+      122.01,
+      126.14
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-blow-food",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera blows on hot food to cool it before trying it.",
+   "rule": "The blowing itself.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p05-03",
+      69.32,
+      71.21
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-04",
+      458.58,
+      459.9
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-04",
+      776.33,
+      778.09
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-25",
+      103.61,
+      105.91
+     ]
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-sniff",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera smells food or drink to check it.",
+   "rule": "Bringing it up to the nose, or leaning over it. Looks less than 5 seconds apart are one time.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-12",
+      290.63,
+      293.57
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-18",
+      429.13,
+      430.34
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-18",
+      848.46,
+      849.66
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-18",
+      1529.63,
+      1531.32
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-squash",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera sips a glass of squash to see how strong it is.",
+   "rule": "The sip. Other tastings do not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-02",
+      913.67,
+      915.7
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-03",
+      23.98,
+      26.63
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-09",
+      174.13,
+      175.85
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-10",
+      38.9,
+      40.81
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p02-02",
+     919.84,
+     921.24
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-garlic-blade",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera hits the flat of a knife to crush garlic.",
+   "rule": "Each blow, but blows less than 10 seconds apart are one time.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p05-16",
+      234.38,
+      242.35
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-23",
+      622.73,
+      623.93
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p05-23",
+     633.15,
+     635.63
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-cable-tie",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera fastens a tie round a kitchen machine's cable.",
+   "rule": "Getting the tie out, and undoing one, do not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p09-07",
+      2621.8,
+      2637.32
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-07",
+      3489.76,
+      3495.31
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-09",
+      226.63,
+      236.67
+     ]
+    ]
+   ],
+   "in": "p09",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-open-window",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera opens the kitchen window.",
+   "rule": "The window being pushed or pulled open.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p05-01",
+      419.64,
+      421.18
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-17",
+      127.4,
+      128.94
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-19",
+      956.53,
+      957.74
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-23",
+      4.44,
+      9.95
+     ]
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-scale-battery",
+   "type": "find_one",
+   "q": "Find the moment when someone turns kitchen scales upside down to look at the battery.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-03",
+      103.49,
+      112.2
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-lunch-bag",
+   "type": "find_one",
+   "q": "Find the moment when someone unzips a lunch bag.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-07",
+      2524.39,
+      2527.95
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-jar-label",
+   "type": "find_one",
+   "q": "Find a moment when someone picks at the label of an empty jam jar at the sink to get it off.",
+   "rule": "The someone is whoever is wearing the camera. Any part of it is right.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-16",
+      414.81,
+      419.81
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-16",
+      423.08,
+      425.19
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-16",
+      426.01,
+      432.1
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-bottle-label",
+   "type": "find_one",
+   "q": "Find the moment when someone peels the sticker off a plastic bottle.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-02",
+      532.21,
+      559.52
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-bin-bag",
+   "type": "find_one",
+   "q": "Find the moment when someone tucks a new green bag over the rim of a food waste bin.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p07-09",
+      1732.98,
+      1740.59
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-basil",
+   "type": "find_one",
+   "q": "Find the moment when someone picks leaves off a basil plant and lays them on a pan lid.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-01",
+      1899.78,
+      1964.31
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-coriander",
+   "type": "find_one",
+   "q": "Find the moment when someone picks fresh coriander leaves off a plant growing in a pot.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p06-05",
+      775.19,
+      785.45
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-sugar-jar",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera refills the sugar jar from a bag of sugar.",
+   "rule": "The sugar going in.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p09-02",
+      766.0,
+      775.81
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-05",
+      223.41,
+      226.18
+     ]
+    ]
+   ],
+   "in": "p09",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-multivitamin",
+   "type": "find_one",
+   "q": "Find the moment when someone tips a vitamin tablet out of its bottle into their hand.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-12",
+      311.24,
+      313.15
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-ice-out",
+   "type": "find_one",
+   "q": "Find a moment when someone pushes ice cubes out of an ice tray.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-07",
+      1823.47,
+      1829.11
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-stock-crush",
+   "type": "find_one",
+   "q": "Find the moment when someone crumbles a stock cube with the fingers and thumbs of both hands over the food.",
+   "rule": "The someone is whoever is wearing the camera. Slicing one with a knife does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p07-04",
+      1222.55,
+      1232.2
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p01-24",
+     365.92,
+     378.46
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-spine",
+   "type": "find_one",
+   "q": "Find a moment when the person wearing the camera presses on the spine of a recipe book so that it stays open.",
+   "rule": "Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-13",
+      35.58,
+      36.78
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-13",
+      188.99,
+      190.19
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      976.86,
+      978.1
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      1740.74,
+      1745.0
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-kick-toy",
+   "type": "find_one",
+   "q": "Find the moment when someone kicks a dog's toy under the table so as not to trip on it.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p05-20",
+      7.52,
+      8.72
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-dog-bed",
+   "type": "find_one",
+   "q": "Find the moment when someone tidies a dog's bed and then goes to wash their hands.",
+   "rule": "The someone is whoever is wearing the camera. The bed being tidied.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p05-16",
+      12.68,
+      20.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-spatula-falls",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera knocks a spatula onto the floor.",
+   "rule": "The spatula falling.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-01",
+      1596.0,
+      1597.2
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-vacuum-on",
+   "type": "find_all",
+   "q": "Find every time someone switches a vacuum cleaner on and it starts.",
+   "rule": "The someone is whoever is wearing the camera. Switching its brush on or off separately does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-11",
+      26.99,
+      30.42
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-11",
+      223.34,
+      224.54
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-18",
+      23.79,
+      26.79
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-05",
+      1218.23,
+      1221.23
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p03-16",
+     3.89,
+     5.09
+    ],
+    [
+     "hdepic-p02-11",
+     157.32,
+     159.36
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-vacuum-off",
+   "type": "find_all",
+   "q": "Find every time someone switches a running vacuum cleaner off.",
+   "rule": "The someone is whoever is wearing the camera. Switching only its brush off does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-11",
+      210.41,
+      212.39
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-11",
+      318.92,
+      320.12
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-18",
+      142.69,
+      144.45
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-05",
+      1265.86,
+      1267.19
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p02-11",
+     101.11,
+     105.03
+    ],
+    [
+     "hdepic-p02-11",
+     196.36,
+     197.64
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-corn-clip",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera clips a bag of frozen sweetcorn shut.",
+   "rule": "The clip going on, not coming off.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-01",
+      1478.48,
+      1481.25
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-stopwatch",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera presses a button on their wristwatch.",
+   "rule": "Only looking at the watch does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p03-10",
+      2192.98,
+      2195.45
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-10",
+      2748.51,
+      2753.18
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-10",
+      2777.51,
+      2778.71
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-10",
+      3120.33,
+      3122.68
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-13",
+      898.8,
+      900.0
+     ]
+    ],
+    [
+     [
+      "hdepic-p03-16",
+      102.76,
+      104.62
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-gasket",
+   "type": "find_one",
+   "q": "Find the moment when someone pulls the rubber seal out of the lid of a pressure cooker.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p04-15",
+      401.48,
+      402.68
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-sneeze",
+   "type": "find_one",
+   "q": "Find the moment when someone sneezes into their hand.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p07-02",
+      504.29,
+      506.13
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-surface-spray",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera sprays cleaner onto the worktop.",
+   "rule": "Spraying oil onto food or into a pan does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p08-10",
+      1024.02,
+      1027.23
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-11",
+      1536.19,
+      1540.89
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-oil-spray",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera sprays oil from a bottle onto food or into a pan.",
+   "rule": "Spraying cleaner does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p08-03",
+      276.9,
+      278.39
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-03",
+      394.01,
+      395.88
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-04",
+      151.68,
+      154.0
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-06",
+      491.86,
+      493.55
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-11",
+      438.54,
+      442.55
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-tamp",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera presses ground coffee down with the flat end of the coffee spoon.",
+   "rule": "The pressing, not the scooping.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p07-01",
+      842.99,
+      845.16
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2391.64,
+      2395.14
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-chapati-tongs",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera turns a chapati over in the pan with tongs.",
+   "rule": "Turning one over on the board does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p06-08",
+      942.21,
+      946.82
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      986.13,
+      989.47
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1031.81,
+      1033.6
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1065.49,
+      1066.69
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1093.01,
+      1094.47
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1131.49,
+      1132.83
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1169.04,
+      1170.66
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1190.67,
+      1192.5
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1273.76,
+      1275.51
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1318.1,
+      1319.29
+     ]
+    ],
+    [
+     [
+      "hdepic-p06-08",
+      1513.75,
+      1515.31
+     ]
+    ]
+   ],
+   "in": "p06",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-coffee-press",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera presses ground coffee flat in an espresso filter.",
+   "rule": "The press being pushed down.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p08-01",
+      142.25,
+      151.13
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-grinder-tap",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera taps a coffee grinder to make the ground coffee settle.",
+   "rule": "Any of the taps is right.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p08-01",
+      120.3,
+      121.49
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-01",
+      125.55,
+      128.0
+     ]
+    ],
+    [
+     [
+      "hdepic-p08-01",
+      131.4,
+      133.15
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-knot-undone",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera undoes the knot in a plastic bag.",
+   "rule": "Tying it again afterwards does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-04",
+      292.14,
+      295.65
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-knot-tied",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera ties a knot in a plastic bag to close it.",
+   "rule": "Undoing the knot does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-04",
+      324.67,
+      332.42
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-rice-shut",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera fastens an opened bag of rice shut.",
+   "rule": "The fastening going on.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p08-11",
+      595.13,
+      600.41
+     ]
+    ]
+   ],
+   "in": "p08",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-nails",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera stops cooking to look closely at their fingernails.",
+   "rule": "The look at the nails.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p07-05",
+      1541.05,
+      1545.76
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-magnet",
+   "type": "find_one",
+   "q": "Find the moment when someone slides a magnet up the fridge door to line it up with others.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p03-10",
+      2872.66,
+      2875.0
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-cough",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera coughs into their arm.",
+   "rule": "The arm coming up and the cough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p02-11",
+      124.45,
+      125.72
+     ]
+    ],
+    [
+     [
+      "hdepic-p02-14",
+      887.83,
+      889.03
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-curtains",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera opens the curtains.",
+   "rule": "Either curtain is right. Holding one aside later does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-11",
+      2.78,
+      6.03
+     ]
+    ]
+   ],
+   "ignore": [
+    [
+     "hdepic-p02-11",
+     66.28,
+     67.47
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-yolks",
+   "type": "find_one",
+   "q": "Find the moment when someone pokes a fork into egg yolks in a measuring jug to break them.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-14",
+      1294.2,
+      1296.39
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-cashew",
+   "type": "find_one",
+   "q": "Find the moment when someone splits a cashew nut in half with their fingers.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p04-16",
+      397.2,
+      400.45
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-avocado",
+   "type": "find_one",
+   "q": "Find the moment when someone tips an avocado stone out of a dirty bowl into the bin.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p05-16",
+      54.24,
+      55.44
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-garlic-stab",
+   "type": "find_one",
+   "q": "Find the moment when someone jabs at a frozen block of garlic in a pan with a wooden spoon to break it up.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p05-01",
+      1133.47,
+      1138.95
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-foil-ball",
+   "type": "find_one",
+   "q": "Find a time when someone scrunches up used kitchen foil in their hands.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p02-19",
+      475.29,
+      477.97
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-18",
+      133.94,
+      137.72
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-04",
+      1315.52,
+      1316.86
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-disinfectant",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera pours disinfectant into the bottom of the sink.",
+   "rule": "Any of the pours is right.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p07-08",
+      2497.06,
+      2500.67
+     ]
+    ],
+    [
+     [
+      "hdepic-p07-08",
+      2501.12,
+      2505.14
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-skewer-glove",
+   "type": "find_one",
+   "q": "Find a time when someone pulls a kebab skewer free after it has stuck to their oven glove.",
+   "rule": "The someone is whoever is wearing the camera. Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-12",
+      325.58,
+      331.93
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-12",
+      355.38,
+      361.8
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-wine-glasses",
+   "type": "find_one",
+   "q": "Find the moment when someone pushes wine glasses aside in a cupboard to make room for tumblers.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-13",
+      89.96,
+      91.75
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-dumplings",
+   "type": "find_one",
+   "q": "Find the moment when someone counts dumplings through their plastic bag by tapping along it with their thumbs.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p03-18",
+      175.73,
+      181.57
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-chilli-count",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera counts chillies.",
+   "rule": "Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p09-01",
+      793.52,
+      800.62
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-07",
+      969.06,
+      971.5
+     ]
+    ]
+   ],
+   "in": "p09",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-frother-knock",
+   "type": "find_all",
+   "q": "Find every time the person wearing the camera knocks a jug of frothed milk down on the worktop to settle it.",
+   "rule": "Knocks less than 5 seconds apart are one time.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "complete": "source",
+   "views": [
+    [
+     [
+      "hdepic-p01-01",
+      137.06,
+      138.26
+     ]
+    ],
+    [
+     [
+      "hdepic-p01-19",
+      114.94,
+      116.49
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-whisk-bowl",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera taps a whisk on the rim of a bowl or tub to knock off what is stuck to it.",
+   "rule": "Any one time is enough. Shaking a wet whisk over the sink does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p04-05",
+      709.51,
+      714.27
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-13",
+      216.58,
+      222.84
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-13",
+      295.88,
+      297.09
+     ]
+    ]
+   ],
+   "in": "p04",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-receipt",
+   "type": "find_one",
+   "q": "Find the moment when someone crumples up a shopping receipt and puts it in their pocket.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p03-03",
+      154.65,
+      157.92
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-cloth-sink",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera unfolds a cloth and hangs it over the middle of the sink to dry.",
+   "rule": "Over the divider between the two basins.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p07-08",
+      2277.17,
+      2280.09
+     ]
+    ]
+   ],
+   "in": "p07",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-tea-leaves",
+   "type": "find_one",
+   "q": "Find the moment when someone knocks a tea strainer on the rim of a flask to get the last leaves out.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-05",
+      28.93,
+      30.62
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-lemon-pips",
+   "type": "find_one",
+   "q": "Find the moment when someone knocks a lemon squeezer against the edge of a bin to empty out the pips.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-18",
+      357.25,
+      358.72
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-carrot-end",
+   "type": "find_one",
+   "q": "Find the moment when the end of a carrot jumps off the board as it is cut, and lands on the floor.",
+   "rule": "The someone is whoever is wearing the camera. The cut.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-10",
+      335.56,
+      337.08
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-date-floor",
+   "type": "find_one",
+   "q": "Find the moment when someone picks up a date that has fallen on the floor and rinses it under the tap.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-21",
+      98.56,
+      102.69
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-uncork",
+   "type": "find_one",
+   "q": "Find the moment when someone pulls the stopper out of a bottle of oil.",
+   "rule": "The someone is whoever is wearing the camera. Unscrewing a cap does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p09-11",
+      781.9,
+      783.74
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-flour-pin",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera rubs flour along a rolling pin.",
+   "rule": "From sprinkling the flour on it.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-15",
+      404.98,
+      409.99
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-seed-tea",
+   "type": "find_one",
+   "q": "Find the moment when someone fishes a lemon pip out of their tea with a spoon.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p01-05",
+      171.44,
+      175.23
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-hot-tin",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera tries to lift a muffin tray and finds it is still too hot.",
+   "rule": "The attempt to lift it.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-16",
+      2128.2,
+      2130.83
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-spoon-drop",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera drops a wooden spoon by accident.",
+   "rule": "The spoon falling.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p03-03",
+      552.21,
+      553.41
+     ]
+    ]
+   ],
+   "in": "p03",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-charge-check",
+   "type": "find_one",
+   "q": "Find the moment when someone crouches down to check whether a vacuum cleaner has finished charging.",
+   "rule": "The someone is whoever is wearing the camera.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "wide": true,
+   "views": [
+    [
+     [
+      "hdepic-p03-18",
+      8.88,
+      11.61
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-pastry-drop",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera drops a piece of puff pastry by accident.",
+   "rule": "The pastry falling.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p02-15",
+      276.53,
+      277.73
+     ]
+    ]
+   ],
+   "in": "p02",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-water-level",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera squats down to read the water level in a measuring jug.",
+   "rule": "Any one time is enough.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p04-11",
+      261.37,
+      263.2
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-11",
+      268.5,
+      271.07
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-17",
+      402.74,
+      408.64
+     ]
+    ]
+   ],
+   "in": "p04",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-dishwasher-knock",
+   "type": "find_one",
+   "q": "Find the moment when the person wearing the camera sets off the dishwasher by accident and switches it off again.",
+   "rule": "From knocking the button to switching it off.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p01-06",
+      315.71,
+      319.59
+     ]
+    ]
+   ],
+   "in": "p01",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "act-cheese-grater",
+   "type": "find_one",
+   "q": "Find a time when the person wearing the camera knocks a cheese grater against something to shake loose what is stuck to it.",
+   "rule": "Any one time is enough. Tapping the cheese on the grater does not count.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "hdepic-written",
+   "views": [
+    [
+     [
+      "hdepic-p05-10",
+      716.95,
+      718.4
+     ]
+    ],
+    [
+     [
+      "hdepic-p05-11",
+      207.35,
+      208.55
+     ]
+    ]
+   ],
+   "in": "p05",
+   "checked": "Claude looked at still frames of every moment listed."
   }
  ]
 }

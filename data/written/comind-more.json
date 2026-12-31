@@ -26463,6 +26463,576 @@
    ],
    "route": "written",
    "origin": "comind-own"
+  },
+  {
+   "id": "change-stick-blender",
+   "type": "find_one",
+   "q": "Find when a white stick blender with a coiled cable is laid down right in front of the camera on the counter.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-9db1ea2e-front",
+      39.5,
+      42.5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-steel-mill",
+   "type": "find_one",
+   "q": "A tall steel salt mill has stood right up against the camera for most of a cooking session. Find when it's taken away.",
+   "rule": "From when it is taken hold of until it is out of its place. It being moved closer to the camera does not count.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-9db1ea2e-front",
+      1038.8,
+      1041
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-blue-box",
+   "type": "find_one",
+   "q": "Find when a dark blue box is stood on the counter behind a white stick blender that is lying in front of the camera.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-9db1ea2e-front",
+      187.3,
+      190.5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-kettle-1",
+   "type": "find_one",
+   "q": "Find when a pale kettle is put down close to the camera, just behind an open green-rimmed appliance.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-2fc0aa53-front",
+      141,
+      144.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-kettle-2",
+   "type": "find_one",
+   "q": "A pale kettle has been standing close to the camera behind a rounded pale appliance. Find when it's taken away.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-2fc0aa53-front",
+      376.5,
+      380.5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-appliance-lid",
+   "type": "find_one",
+   "q": "An appliance stands open right next to the camera, with its tall pale lid filling the left of the picture. Find when the lid is shut.",
+   "rule": "The lid coming down.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-2fc0aa53-front",
+      205,
+      207.8
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-mushroom-box",
+   "type": "find_one",
+   "q": "A white cardboard box of mushrooms stands on the counter near the camera. Find when the box is picked up and taken away.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-222861ac-front",
+      177,
+      180.8
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-egg-1",
+   "type": "find_one",
+   "q": "Find when an egg is set down so close to the camera that it looks huge.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-222861ac-front",
+      248,
+      250.8
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-egg-2",
+   "type": "find_one",
+   "q": "An egg has been lying so close to the camera that it looks huge. Find when it's picked up.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-222861ac-front",
+      579.3,
+      582
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-bowls",
+   "type": "find_one",
+   "q": "Find when a white bowl near the camera is lifted away and a blue one is put down where it was.",
+   "rule": "From the white bowl being lifted until the blue one is down.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-222861ac-front",
+      1157,
+      1163.5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-red-pepper",
+   "type": "find_one",
+   "q": "A whole red pepper has been standing right in front of the camera. Find when it's taken away.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-5533b1d7-front",
+      480.3,
+      483.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-orange-pack-1",
+   "type": "find_one",
+   "q": "Find when an orange pack with a big black circle on it is stood up at the left of the picture, close to the camera.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-5533b1d7-front",
+      911.8,
+      914
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-orange-pack-2",
+   "type": "find_one",
+   "q": "An orange pack with a big black circle on it has been standing close to the camera. Find when it's taken away.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-5533b1d7-front",
+      1131.3,
+      1133.8
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-wooden-mills",
+   "type": "find_one",
+   "q": "Find when two wooden mills are brought over and stood on the counter near the camera, beside a jar with a red lid.",
+   "rule": "From when they are carried over until both are standing on the counter.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-f794039a-front",
+      831.8,
+      837.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-sauce-jar",
+   "type": "find_one",
+   "q": "Find when a jar of orange sauce with a purple label is put down in the middle of the counter, near the camera.",
+   "rule": "From when it comes into view until the hand lets go.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-01d63ce5-front",
+      150,
+      152.6
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-wine-bottle",
+   "type": "find_one",
+   "q": "Find when a green wine bottle is stood on the counter in front of someone in a dark blue T-shirt.",
+   "rule": "It being put down, or the hands letting go of it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-199d1b52-front",
+      1083.5,
+      1087
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-glasses-1",
+   "type": "find_one",
+   "q": "Find when drinking glasses are stood on the counter in front of the camera, beside a big black pot.",
+   "rule": "The first ones being put down.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-39097cb5-front",
+      1438.5,
+      1441
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-glasses-2",
+   "type": "find_one",
+   "q": "Drinking glasses have been standing on the counter beside a big black pot. Find when the last one is taken away.",
+   "rule": "From when it is taken hold of until it is out of its place.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-39097cb5-front",
+      1706.5,
+      1710
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "change-blue-bowl",
+   "type": "find_one",
+   "q": "A deep blue bowl has been on or over the counter for most of a cooking session. Find when it's handed to the other cook and leaves the picture for good.",
+   "rule": "From when it is held out until it is out of view.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "comind-changes",
+   "wide": true,
+   "views": [
+    [
+     [
+      "comind-9a667685-front",
+      1475,
+      1478.3
+     ]
+    ]
+   ],
+   "checked": "Claude looked at still frames of every moment listed."
   }
  ]
 }

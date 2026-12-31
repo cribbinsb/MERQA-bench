@@ -117,6 +117,13 @@
   "changed": "The dataset has no such question. We made it from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
  },
+ "holoassist-written": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model), from HoloAssist's labels",
+  "answers": "The times of HoloAssist's labels for single actions. Claude looked at still frames of each one, and those that didn't clearly show the action count neither way.",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
  "kabr": {
   "name": "KABR",
   "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
@@ -341,6 +348,13 @@
   "changed": "The dataset has no such question.",
   "terms": "CC BY-NC 4.0"
  },
+ "comind-changes": {
+  "name": "Our own questions about things put down or taken away, about CoMind",
+  "wrote": "Claude (an AI model), from still frames of the footage",
+  "answers": "Claude's own look at still frames, up to two a second around the moment. Nobody else has checked them yet.",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0"
+ },
  "astoria": {
   "name": "Astoria webcam, on the Internet Archive",
   "url": "https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc",
@@ -459,6 +473,13 @@
   "wrote": "Claude (an AI model) wrote it from still frames of the footage, and reworked it for this benchmark",
   "answers": "Written from still frames by an AI model. A second one answered nearly all of them without seeing the answers. Then each was compared with the footage again, and with the dataset's own labels where they say anything about it.",
   "changed": "Given options, a rule, exact times and footage to search. Where the first answer or wording was wrong, it was corrected. source_label is the question's number in the earlier set.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "meva-changes": {
+  "name": "Our own questions about vehicles that arrive or leave, about MEVA",
+  "wrote": "Claude (an AI model), from still frames of the footage",
+  "answers": "Claude's own look at still frames, one every one to three seconds around the moment. Nobody else has checked them yet.",
+  "changed": "Nothing: it was new.",
   "terms": "CC BY-NC 4.0"
  },
  "hdepic-more": {
