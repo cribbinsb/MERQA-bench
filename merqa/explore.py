@@ -29,7 +29,7 @@ NAMES = {
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "wildtrack": "WILDTRACK",
 }
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
-WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
+WITHHELD = {"agentvid", "agh", "chad", "chicago", "policefile", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
 WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
 ASK_FIRST = {"policefile"}  # left out of the lists until the viewer ticks a box

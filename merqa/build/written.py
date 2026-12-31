@@ -51,7 +51,7 @@ def clips(d, source, media):
         info = list(pool.map(probe, [Path(media, c["file"]) for c in spec]))
     out = []
     for c, (secs, audio) in zip(spec, info):
-        video = {"file": c["file"], "url": c.get("url"), "member": c.get("member"), "page": c.get("page"), "bytes": Path(media, c["file"]).stat().st_size, "licence": c["licence"]}
+        video = {"file": c["file"], "url": c.get("url"), "member": c.get("member"), "page": c.get("page"), "bytes": Path(media, c["file"]).stat().st_size, "sha256": c.get("sha256"), "licence": c["licence"]}
         out.append({"id": c["id"], "dataset": source, "category": c["category"], "group": c.get("group", c["id"]), "camera": c.get("camera"),
                     "video": {k: v for k, v in video.items() if v is not None or k in ("url", "page")},
                     "part": {"start": 0, "end": round(secs, 2)}, "start_utc": None, **{k: c[k] for k in ("start_utc", "timezone", "clock", "sync_error", "warning") if k in c}, "has_audio": audio})

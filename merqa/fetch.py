@@ -1,7 +1,9 @@
 """Download footage from its original source and check it."""
 import hashlib
+import os
 import shutil
 import tarfile
+import urllib.error
 import urllib.request
 import zipfile
 from collections import Counter, defaultdict
@@ -22,12 +24,25 @@ def file_hash(path, kind="sha256"):
 sha256 = file_hash
 
 
+def token():
+    """The user's own Hugging Face token, from where its tools keep it. Some footage is only given to people who have accepted its terms."""
+    f = Path(os.environ.get("HF_HOME") or Path.home() / ".cache/huggingface", "token")
+    return os.environ.get("HF_TOKEN") or (f.read_text().strip() if f.exists() else "")
+
+
 def download(url, path):
     if urlparse(url).scheme not in SCHEMES:
         raise OSError(f"won't open {url}")
-    part = Path(f"{path}.download")
-    with urllib.request.urlopen(url, timeout=60) as r, open(part, "wb") as o:
-        shutil.copyfileobj(r, o, 1 << 20)
+    part, ask = Path(f"{path}.download"), urllib.request.Request(url)
+    if url.startswith("https://huggingface.co/datasets/MERQA-bench/") and (key := token()):
+        ask.add_unredirected_header("Authorization", f"Bearer {key}")  # so it isn't passed on to wherever the file is kept
+    try:
+        with urllib.request.urlopen(ask, timeout=60) as r, open(part, "wb") as o:
+            shutil.copyfileobj(r, o, 1 << 20)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403) and "/resolve/" in url:
+            raise OSError(f"accept the terms at {url.split('/resolve/')[0]} first, then log in with `hf auth login` or set HF_TOKEN") from e
+        raise
     part.replace(path)
 
 

@@ -1,6 +1,6 @@
 # Footage
 
-The repository holds no video. Smaller copies of every source we can share are on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage). They cover about five in six questions, and all of the hard set. AgentVidBench, AGH, CHAD, the Chicago recordings, MINERVA, the police videos and WILDTRACK aren't there, and have to come from their publishers, under their terms.
+The repository holds no video. Smaller copies of every source we can share are on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage). They cover about five in six questions, and all of the hard set. The police records are [on their own](https://huggingface.co/datasets/MERQA-bench/police-records), behind a warning. AgentVidBench, AGH, CHAD, the Chicago recordings, MINERVA, the three US police videos and WILDTRACK aren't there, and have to come from their publishers, under their terms.
 
 ## Sources
 
@@ -31,7 +31,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | Chicago body-worn, from [BWC-VideoText-359](https://huggingface.co/datasets/BodyCam-VQA/BWC-VideoText-359) | 6 | Published by Chicago's police oversight office (COPA) and subject to its disclosure policies. The dataset asks that it isn't used to identify people | Yes |
 | [Toulouse Campus](https://zenodo.org/records/3697806) | 3 | CC BY 4.0 | Yes |
 | [RoundaboutHD](https://researchdata.bath.ac.uk/1574/) | 0.7 | MIT, given on its page for the archive that holds the videos, though labelled "Software" | By hand |
-| Police records, 12 recordings released by agencies in California and Florida and kept on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Template:PD-CAGov) | 4.5 | Public domain, as marked by Wikimedia Commons ([California](https://commons.wikimedia.org/wiki/Template:PD-CAGov), [Florida](https://commons.wikimedia.org/wiki/Template:PD-FLGov)). **Some of it is violent.** See [Police records](#police-records) | `merqa/build/policefile.py --root` downloads the files, checks them and cuts them up |
+| Police records, 12 recordings released by agencies in California and Florida and kept on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Template:PD-CAGov) | 4.5 | Public domain, as marked by Wikimedia Commons ([California](https://commons.wikimedia.org/wiki/Template:PD-CAGov), [Florida](https://commons.wikimedia.org/wiki/Template:PD-FLGov)). **Some of it is violent.** See [Police records](#police-records) | Yes, once you've accepted the terms on [their page](https://huggingface.co/datasets/MERQA-bench/police-records) |
 | Three US police videos, from [PoliceActivity](https://www.youtube.com/@PoliceActivity) ([house](https://www.youtube.com/watch?v=_iZYP7FtG8Y), [chase](https://www.youtube.com/watch?v=A6xOSg604Aw)) and [Body Cam Edition](https://www.youtube.com/@BodycamEdition) ([airport](https://www.youtube.com/watch?v=2OJ0czveMMY)) | 0.5 | They belong to their uploaders on YouTube | By hand. Save them as `police/bc1.mp4`, `police/bc2.mp4` and `police/airport_arrest.mp4` |
 | [CHAD](https://github.com/TeCSAR-UNCC/CHAD) | 0.4 | Apache 2.0 on the repository. Not stated separately for the video | By hand |
 | [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
@@ -49,11 +49,24 @@ If you're in some of this footage, or hold rights in it, and want it removed, wr
 
 **Warning: this footage shows real people in distress. Officers use force, and one man dies.** The explorer leaves it out of its lists until you tick a box, and shows a warning before each clip that needs one.
 
-The footage isn't on Hugging Face yet.
+The footage has [its own page on Hugging Face](https://huggingface.co/datasets/MERQA-bench/police-records), apart from the rest. You have to log in and accept its terms, which happens at once, and then `merqa fetch` can download it too:
+
+```bash
+hf auth login
+merqa fetch --questions data/candidates/policefile --media standard
+```
+
+Those files are already the standard edition, so don't convert them again. They're kept off the explorer's public site.
 
 Each file was recorded and released by a California or Florida police agency. `data/written/policefile-files.json` gives the agency, where it released the file, the licence tag, the revision of the Commons page, the SHA-1 and the date we checked. We turned down copies from news outlets and video channels, and anything with their marks on it.
 
-The questions name nobody, and don't ask who was in the right. The recordings do contain names, spoken or shown by the agency, and most faces aren't blurred. Don't use them to identify anyone.
+The questions name nobody, and don't ask who was in the right. Don't use the recordings to identify anyone.
+
+**Names are removed as far as we could find them.** Names, badge numbers, birth dates, records read over the radio and addresses are silenced. Captions, title cards, officers' name tags, a traffic ticket and the cameras' serial numbers are covered. That goes for officers too. Times don't change. `data/written/policefile-removed.json` says when and where, but not what was there. We searched with two speech recognition models and with text recognition, then searched the finished files again. No person has listened to them, so some names may be left.
+
+**The recordings can still identify people.** Most faces aren't blurred and voices aren't changed. Number plates, houses and street signs can be seen. The agencies' own releases, and the pages we link to, do name people.
+
+To make the files yourself, use `python -m merqa.build.policefile --root policefile`. It downloads the agencies' versions from Wikimedia Commons, checks them, cuts them up and removes the same parts. Don't share the files in its `whole` folder, as they still have the names. Encoding again gives different checksums from the copies on Hugging Face.
 
 We left some parts out: title cards, studio pieces and phone calls to the police; a shooting and the first aid after it; a search of somebody's clothing; names with birth dates read out over the radio; and music on a car radio.
 
@@ -75,7 +88,7 @@ merqa fetch --questions data/candidates/kabr --media media --dry-run   # see how
 merqa fetch --questions data/candidates/kabr --media media
 ```
 
-All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC has them so far.
+All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC and the police records have them so far.
 
 Without those copies, about a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources. The hard set's mix needs nearly every source.
 
