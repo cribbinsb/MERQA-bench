@@ -22,6 +22,7 @@ from pathlib import Path
 from . import evidence, ondemand, picture, sequence, verify
 from .data import digest, read_json, write_json
 from .repair import IN_CLIP, join, other_views, shown
+from .taxonomy import MOMENTS
 
 LONG, SAMPLE, PART, BOTH = 60, 6, 900, 20  # seconds of a moment shown; moments at most; seconds in one packet when there's a lot to watch; planted packets for a group
 SAID = ("supported", "contradicted", "cant_tell")
@@ -33,7 +34,7 @@ WHOLE_ONLY = re.compile(r"most often|^How many")
 def none(q, a):
     """Whether the answer is that there's nothing: "no", none, "can't tell", or a search that should find nothing. All of the footage has to agree with that."""
     v = a.get("value")
-    return v in ("no", "cant_tell", 0) or q["type"].startswith("find") and not a["events"] or str((q.get("options") or {}).get(v, "")).lower().startswith("none")
+    return v in ("no", "cant_tell", 0) or q["type"] in MOMENTS and not a["events"] or isinstance(v, str) and str((q.get("options") or {}).get(v, "")).lower().startswith("none")
 
 
 def group(q, a):
@@ -68,7 +69,7 @@ def of_moments(ds, q, a, rng):
             cuts += more
         elif len(cuts) == 1:  # only one person's camera is here, so show more, as names may be said before or after
             cuts = [(c, max(0, s - 45), min(ds.duration(c), e + 45)) for c, s, e in cuts]
-    elif not q["type"].startswith("find") and q["type"] != "count" and not WHOLE_ONLY.search(q["question"]):
+    elif q["type"] not in (*MOMENTS, "count") and not WHOLE_ONLY.search(q["question"]):
         cuts = verify.cut_for(ds, q, {**a, "evidence": "all"}, rng, 1500, len(verify.LETTERS))
         cuts = cuts and verify.pieces(cuts, a["events"])
     if not cuts or len(cuts) > len(verify.LETTERS):
@@ -112,7 +113,7 @@ def claim(q, a, value, events, all_of_it):
     """What the checker has to judge, in words."""
     if value == "cant_tell":
         return "Nothing in these clips settles the question, so it can't be answered."
-    if q["type"].startswith("find") and not events:
+    if q["type"] in MOMENTS and not events:
         return "What the question asks for never appears in these clips."
     if q["type"] == "yes_no":
         return f"The answer is {value}."
@@ -123,8 +124,10 @@ def claim(q, a, value, events, all_of_it):
         return "The marked moment shows the place that the question asks about, seen going the same way if the question says so."
     if look == "follow":
         return "The marked moment shows the very same one that the question points at, not just one of the same kind."
-    if q["type"].startswith("find") or events and WHOLE_ONLY.search(q["question"]) or q["type"] == "count" and events:
+    if q["type"] in MOMENTS or events and WHOLE_ONLY.search(q["question"]) or q["type"] == "count" and events:
         return "Every marked moment shows what the question describes. Judge only that. You aren't shown the rest, so ignore whether these are all of them, the first, the last or the most."
+    if q["type"] == "choose_all" and isinstance(value, list):
+        return ("The answer is all of these, and no others: " if all_of_it else "Each of these is shown. You aren't shown the rest, so ignore whether other options are right too: ") + "; ".join(f"{v}: {q['options'][v]}" for v in value)
     return f"The answer is {value}: {q['options'][value]}" if q.get("options") else f"The answer is {value[0] if isinstance(value, list) else value}."
 
 

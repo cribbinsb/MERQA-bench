@@ -5,7 +5,7 @@ from datetime import datetime
 
 from . import picture, sequence, words
 from .score import CANT_TELL, DIDNT_HAPPEN, clean_reply, length, overlap, tiling_score, views
-from .taxonomy import CATEGORIES, FIND_TYPES, LEVELS, MAX_HOURS, NEEDS, STEPS, TYPES, UNITS, place
+from .taxonomy import CATEGORIES, LEVELS, MAX_HOURS, MOMENTS, NEEDS, STEPS, TYPES, UNITS, place
 
 LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
@@ -16,7 +16,7 @@ QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",
                "accept", "reject", "within", "ordered"}
 MARKING = {"find_one": {"within"}, "duration": {"within"}, "short_answer": {"accept", "reject"}, "list": {"accept", "reject", "ordered"}}  # what only these types have
-NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate"}
+NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate", "choose_all", "alert"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
 
@@ -61,14 +61,14 @@ def check_question(ds, q):
         e.append("bad taxonomy steps")
     if not isinstance(t.get("combine"), bool):
         e.append("taxonomy combine must be true or false")
-    if q["type"] == "choice":
+    if q["type"] in ("choice", "choose_all"):
         o = q.get("options") or {}
         if len(o) < 4 or list(o) != list(LETTERS[:len(o)]):
-            e.append("choice needs four to eight options, lettered from A")
+            e.append(f"{q['type']} needs four to eight options, lettered from A")
         elif len({str(v).strip().casefold() for v in o.values()}) < len(o):
             e.append("options repeat")
     elif q.get("options"):
-        e.append("only choice questions have options")
+        e.append("only choice and choose_all questions have options")
     if (q.get("unit") in UNITS) != (q["type"] == "duration") or q.get("unit") and q["unit"] not in q["rule"]:
         e.append("a duration, and nothing else, needs a unit, and its rule must name it")
     if "level" in q and q["level"] not in LEVELS:
@@ -93,6 +93,8 @@ def check_question(ds, q):
         return e
     if "picture" in q and (bad := picture.problem(ds, q, scope)):
         e.append(bad)
+    if q["type"] == "alert" and (q.get("sequence") or q.get("level")):
+        e.append("an alert can't be part of a sequence or a level")
     if "sequence" in q and (bad := sequence.problem(q["sequence"])):
         e.append(bad)
     if "picture" in q and "video" not in use:
@@ -140,9 +142,10 @@ def check_answer(ds, q, a, tiling=True):
             if any(overlap(v, i) > 0 for i in ignore):
                 e.append(f"ignore range overlaps an event: {v}")
     value = a.get("value")
-    if kind in FIND_TYPES:
+    if kind in MOMENTS:
         if value is not None:
-            e.append("find questions have no value")
+            e.append("find questions and alerts have no value")
+        e += check_met(kind, a)
         e += check_marking(kind, a)
         if kind == "find_one" and not events and a.get("provenance", {}).get("complete") not in COMPLETE:
             e.append("find_one needs an event, or complete labels that show it never happens")
@@ -154,6 +157,8 @@ def check_answer(ds, q, a, tiling=True):
             e.append("value must be yes, no or cant_tell")
         if kind == "choice" and value not in q["options"]:
             e.append("value must be the letter of an option, or cant_tell")
+        if kind == "choose_all" and (not isinstance(value, list) or value != sorted(set(value)) or not set(value) < set(q["options"]) or not value):
+            e.append("value must list the letters of some of the options, but not all, in order")
         if kind == "count" and (not isinstance(value, int) or isinstance(value, bool) or value < 0):
             e.append("value must be a whole number")
         if kind == "count" and events and value != len(events) and a.get("evidence") != "any":  # with "any", they only say where to look
@@ -193,6 +198,14 @@ def check_marking(kind, a):
         elif kind == "list" and (not text(value) or not isinstance(a.get("ordered"), bool) or not words.list_matches(value, a["accept"], a["ordered"], a.get("reject", ()))):
             e.append("needs a list of items that its own accepted wordings match, and ordered as true or false")
     return e
+
+
+def check_met(kind, a):
+    """When a rule was met, on a view of an alert's event. If it isn't given, it was as the event started."""
+    vs = [v for ev in a.get("events", []) for v in ev if "met" in v]
+    if vs and kind != "alert":
+        return ["only alerts say when a rule was met"]
+    return ["a rule must be met during its event"] if any(not v["start"] <= v["met"] <= v["end"] for v in vs) else []
 
 
 def check_order(ds, kind, events, ignore):
@@ -280,6 +293,6 @@ def check_replies(ds, replies):
             out.append((qid, "invalid or late reply; scores 0"))
         else:
             clips = {c for c, _, _ in ds.scope(ds.questions[qid])}
-            if any(x["clip"] not in clips for x in r.get("ranges") or []):
-                out.append((qid, "has ranges outside the scope; they count as wrong"))
+            if any(x["clip"] not in clips for x in [*(r.get("ranges") or []), *(r.get("alerts") or [])]):
+                out.append((qid, "has ranges or alerts outside the scope; they count as wrong"))
     return out + [(q, "no reply; scores 0") for q in ds.questions if q not in seen]

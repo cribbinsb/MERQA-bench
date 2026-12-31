@@ -109,6 +109,18 @@ def conversations(title, about, sq):
             f"{tile('Every part right', sq['score'], sq['range'])}{tile('First parts', sq['first_parts'])}{tile('Later parts', sq['later_parts'])}{tile('All parts', sq.get('all_parts'))}</div></section>")
 
 
+def alerts(x):
+    if not x or not x["n"]:
+        return ""
+    rate = lambda v: "–" if v is None else f"{v:,.0f}" if v >= 10 else f"{v:.2g}"
+    rng = x["false_range"]
+    plain = lambda label, value, note="": f"<div class=tile><span class=n>{label}</span><b>{value}</b><span class=n>{note}</span></div>"
+    return (f"<section><h2>Standing alerts</h2><p>{x['n']} rules given before the footage plays. {x['n_in_range']} are within the system's limits, and {x['answered']} of those had a valid reply. They're scored apart, and aren't in any other number here.</p><div class=tiles>"
+            f"{tile('Events told of, out of 100', x['told'], x['told_range'])}{plain('False alerts an hour of footage', rate(x['false_per_hour']), f'95% range {rate(rng[0])} to {rate(rng[1])}' if rng else '')}"
+            f"{plain('Typical delay', rate(x['delay']) + (' s' if x['delay'] is not None else ''), 'median, for the events told of')}{tile('Rules that never come true, kept quiet', x['never_quiet'])}</div>"
+            f"<p>{x['late']} alerts came more than a minute late, and counted neither way. Nothing here proves that the system didn't look ahead.</p></section>")
+
+
 def render(res, title="MERQA-bench run", min_n=MIN_N):
     ct, rows, sq = res["cant_tell"], alone(res["rows"]), res.get("sequences") or {"n": 0}
     more = [("Answer and evidence both right", res["both"]), ("Find questions, with exact boundaries", res["bounded"]),
@@ -125,7 +137,7 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
     multi = (conversations("Hard set", "conversations of three to five linked questions, most needing several cameras.", res.get("hard") or {"n": 0})
-             + conversations("Multi-part questions", "sequences of two or more parts, asked one at a time. The hard set isn't among them.", sq))
+             + conversations("Multi-part questions", "sequences of two or more parts, asked one at a time. The hard set isn't among them.", sq) + alerts(res.get("alerts")))
     limits = {k: v for k, v in res["profile"].items() if k not in ("system", "trained_on", "camera_layout")}
     seen = (f"<p><b>Declared training footage:</b> {tr['n']} of these questions use footage the system was trained on. In-range score on those: {pct(tr['score'])}. On the rest: {pct(tr['score_without'])}.</p>"
             if res["profile"].get("trained_on") else "")

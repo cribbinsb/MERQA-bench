@@ -92,6 +92,7 @@ A long stretch is split into clips that follow on from each other, so something 
 Work out your own answer first, then look at the options.
 
 - `choice`: the option's letter. `yes_no`: `yes` or `no`. `read_text`: exactly what's written.
+- `choose_all`: a list of the letters of every option that's true, such as `["A", "D"]`.
 - `not_shown`: the clips don't contain what's needed to answer. If the question asks whether something happens in a whole recording and these clips don't show it, use this.
 - Several clips may show the same moment from different cameras. One that shows it is enough. If the question asks **which** camera, look at them all.
 - `unclear`: it's there, but you can't make it out.

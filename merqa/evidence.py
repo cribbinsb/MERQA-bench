@@ -38,7 +38,7 @@ def rule(q):
 def ok_each(q, a):
     if not a["events"] or q["taxonomy"]["combine"]:
         return False
-    return q["type"] in ("find_all", "find_first", "find_last", "count") or "which camera most often shows" in q["question"] or q["type"] == "yes_no" and HEAD.match(q["question"]) and a.get("value") == "yes" and a.get("evidence") != "all" and "compare" not in q["taxonomy"]["steps"]
+    return q["type"] in ("find_all", "find_first", "find_last", "count", "alert") or "which camera most often shows" in q["question"] or q["type"] == "yes_no" and HEAD.match(q["question"]) and a.get("value") == "yes" and a.get("evidence") != "all" and "compare" not in q["taxonomy"]["steps"]
 
 
 def wanted(ds, q, a):

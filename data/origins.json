@@ -481,5 +481,69 @@
   "answers": "Written from the footage by Gemini. Claude then answered every part from still frames, without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected, replaced or dropped. The reviews say which parts have changed since.",
   "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 20 other datasets as well.",
   "terms": "CC BY-NC 4.0"
+ },
+ "choose-meva": {
+  "name": "What happened when: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The answers to our own questions about MEVA, each of which was looked for over far more footage than is asked about here",
+  "changed": "We put several of our single questions together as options, and asked which of them fall in one stretch of time.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "choose-streetscene": {
+  "name": "What happened when: Street Scene",
+  "url": "https://zenodo.org/records/10870472",
+  "wrote": "Claude (an AI model)",
+  "answers": "The answers to our own questions about Street Scene. Claude had looked at stills of every labelled track",
+  "changed": "We put several of our single questions together as options, and asked which of them can be seen in a few of the recordings.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "choose-multisensor_home": {
+  "name": "What happened when: MultiSensor-Home",
+  "url": "https://huggingface.co/datasets/thanhhff/MultiSensor-Home1",
+  "wrote": "Claude (an AI model)",
+  "answers": "MultiSensor-Home's activity labels. Claude looked at stills of every recording asked about, and swapped options that they left in doubt",
+  "changed": "The dataset has no such question. We made it from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "choose-egolife": {
+  "name": "What happened when: EgoLife",
+  "url": "https://huggingface.co/datasets/lmms-lab/EgoLife",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from EgoLife's second-by-second captions. The right options were looked at in stills, and the captions of the hours asked about were searched for the wrong ones",
+  "changed": "The dataset has no such question. We made it from the captions and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. EgoLife: treated as the S-Lab License 1.0"
+ },
+ "alerts-meva": {
+  "name": "Standing alerts: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MEVA's activity labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-multisensor_home": {
+  "name": "Standing alerts: MultiSensor-Home",
+  "url": "https://huggingface.co/datasets/thanhhff/MultiSensor-Home1",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MultiSensor-Home's activity labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-l2d": {
+  "name": "Standing alerts: L2D",
+  "url": "https://huggingface.co/datasets/yaak-ai/L2D",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "L2D's recorded position, speed and controls",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are Apache 2.0"
+ },
+ "alerts-streetscene": {
+  "name": "Standing alerts: Street Scene",
+  "url": "https://zenodo.org/records/10870472",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
  }
 }
