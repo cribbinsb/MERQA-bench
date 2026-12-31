@@ -320,3 +320,15 @@ def test_convert_puts_shuffled_pictures_back_in_order(tmp_path):
     pictures = lambda f: subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-fps_mode", "passthrough", "-vf", "scale=80:45,format=gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
     a, b = pictures(good), pictures(out)
     assert not convert.shuffled(out) and len(a) == len(b) == 75 * 80 * 45 and sum(abs(x - y) for x, y in zip(a, b)) / len(a) < 3
+
+
+def test_convert_measures_what_a_file_gets_wrong_or_leaves_out(tmp_path):
+    """One file says 120 frames a second but has 30. The other doesn't give its picture's length, and its sound is a second longer."""
+    run_ = lambda *a: subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, a)], check=True)
+    fast, short = tmp_path / "fast.webm", tmp_path / "short.mkv"
+    run_("-f", "lavfi", "-i", "testsrc=s=320x180:r=30:d=3", "-c:v", "libx264", "-pix_fmt", "yuv420p", tmp_path / "a.mkv")
+    run_("-i", tmp_path / "a.mkv", "-c", "copy", "-r", "120", "-f", "matroska", fast)
+    run_("-f", "lavfi", "-i", "testsrc=s=320x180:r=30:d=3", "-f", "lavfi", "-i", "sine=d=4", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", short)
+    for f in (fast, short):
+        convert.one(f, tmp_path / "out" / f"{f.stem}.mp4")
+        assert len(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "packet=pts", "-of", "csv=p=0", str(tmp_path / "out" / f"{f.stem}.mp4")], capture_output=True, text=True, check=True).stdout.split()) == 90

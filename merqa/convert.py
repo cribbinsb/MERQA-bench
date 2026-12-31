@@ -32,6 +32,14 @@ def shuffled(path):
     return t != sorted(t)
 
 
+def timed(path):
+    """Frames a second, and the picture's length, from the time of every frame. Reads the whole file, but decodes nothing. None if the times aren't there."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True).stdout.split()
+    t = [float(x.strip(",")) for x in r if x.strip(",") not in ("", "N/A")]
+    span = max(t) - min(t) if t else 0
+    return (fps := (len(t) - 1) / span, span + 1 / fps) if span else None
+
+
 def look(path):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,avg_frame_rate,duration:format=duration", "-of", "json", str(path)],
                        capture_output=True, text=True, check=True)
@@ -39,7 +47,13 @@ def look(path):
     v = next(s for s in d["streams"] if s["codec_type"] == "video")
     a = next((s for s in d["streams"] if s["codec_type"] == "audio"), None)
     n, m = map(int, v["avg_frame_rate"].split("/"))
-    return {"size": (v["width"], v["height"]), "codec": v["codec_name"], "fps": n / m if m else 0, "rate": v["avg_frame_rate"], "seconds": float(v.get("duration") or d["format"]["duration"]), "audio": a and a["codec_name"]}
+    fps, rate, seconds = n / m if m else 0, v["avg_frame_rate"], float(v.get("duration") or 0)
+    # Some files give the wrong rate, which would lose frames, or none. Many don't give the picture's own length, and the sound can be longer.
+    if (not fps or fps > FPS * 1.02 or not seconds) and (real := timed(path)):
+        if not fps or abs(real[0] / fps - 1) > 0.02:
+            fps, rate = real[0], f"{real[0]:.6f}"
+        seconds = seconds or real[1]
+    return {"size": (v["width"], v["height"]), "codec": v["codec_name"], "fps": fps, "rate": rate, "seconds": seconds or float(d["format"]["duration"]), "audio": a and a["codec_name"]}
 
 
 def starts(ds):
