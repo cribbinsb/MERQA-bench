@@ -16,7 +16,7 @@ QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",
                "accept", "reject", "within", "ordered"}
 MARKING = {"find_one": {"within"}, "duration": {"within"}, "short_answer": {"accept", "reject"}, "list": {"accept", "reject", "ordered"}}  # what only these types have
-NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count"}
+NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
 
@@ -158,6 +158,8 @@ def check_answer(ds, q, a, tiling=True):
             e.append("value must be a whole number")
         if kind == "count" and events and value != len(events) and a.get("evidence") != "any":  # with "any", they only say where to look
             e.append(f"count is {value}, but {len(events)} events are listed")
+        if kind == "estimate" and (not isinstance(value, int) or isinstance(value, bool) or value < 20):
+            e.append("an estimate needs a whole number of at least 20; use count for fewer")
         if kind == "read_text" and not any(c.isalnum() for c in str(value)):
             e.append("value must be text")
     complete = a.get("provenance", {}).get("complete")

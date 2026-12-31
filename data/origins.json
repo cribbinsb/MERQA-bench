@@ -55,6 +55,14 @@
   "changed": "MF2 asks whether single statements are true. We put one true and three false ones about the same film together, and ask which is true. We added full stops where they were missing.",
   "terms": "Treated as CC BY-NC-SA 4.0"
  },
+ "mot": {
+  "name": "MOT17 and MOT20",
+  "url": "https://motchallenge.net/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MOTChallenge's labels, which follow every person by hand",
+  "changed": "The datasets have no such questions. We made them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC-SA 3.0"
+ },
  "reva": {
   "name": "ReVA",
   "url": "https://huggingface.co/datasets/ReVA-Benchmark/ReVA",
@@ -448,14 +456,14 @@
   "name": "The hard set: conversations of our own, about MEVA and EgoLife",
   "wrote": "Claude (an AI model) wrote it for this benchmark, from still frames and from the datasets' own labels and captions",
   "answers": "Written from still frames by an AI model. A second one then answered every part from the footage without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected or replaced. The reviews say which parts have changed since.",
-  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 18 other datasets as well.",
+  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 19 other datasets as well.",
   "terms": "CC BY-NC 4.0"
  },
  "hard-gemini": {
   "name": "The hard set: conversations of our own, about CHIRLA, CoMind, MultiSensor-Home, RoundaboutHD and Toulouse Campus",
   "wrote": "Gemini Neon (High), an AI model, wrote it for this benchmark from the footage. Claude, another AI model, then reworded nearly all of it and rewrote a few parts",
   "answers": "Written from the footage by Gemini. Claude then answered every part from still frames, without seeing the answers. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected, replaced or dropped. The reviews say which parts have changed since.",
-  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 19 other datasets as well.",
+  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 20 other datasets as well.",
   "terms": "CC BY-NC 4.0"
  }
 }

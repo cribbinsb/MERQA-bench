@@ -93,6 +93,7 @@ One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a mu
 | `choice` | `answer`: the option's letter, such as `A`, or `cant_tell` |
 | `read_text` | `answer`: the text or `cant_tell` |
 | `duration` | `answer`: a number in the question's `unit`, such as `210` or `3.5`, or `cant_tell` |
+| `estimate` | `answer`: a number, or `cant_tell`. Close is worth something, so always give your best guess |
 | `short_answer` | `answer`: a place, person or thing in a few words, or `cant_tell`. One answer only: "the kitchen or the hall" is wrong |
 | `list` | `answer`: a list of text with one entry for each item, such as `["Alice", "Jake"]`, or `cant_tell`. In order, if the question asks for an order |
 

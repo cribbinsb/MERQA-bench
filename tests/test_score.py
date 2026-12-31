@@ -53,6 +53,12 @@ def test_text(reply, truth, want):
     assert text_score(reply, truth) == pytest.approx(want)
 
 
+@pytest.mark.parametrize("said,want", [(200, 1), ("180", 1), (220, 1), (160, 0.75), (260, 0.5), (100, 0), (300, 0), (0, 0), (1e9, 0), ("cant_tell", 0), ("many", 0)])
+def test_an_estimate_scores_more_the_closer_it_is(said, want):
+    ds, q = Dataset({"a": clip("a")}), {"id": "q", "type": "estimate", "scope": [{"clip": "a"}]}
+    assert score_question(ds, q, {"value": 200}, {"answer": said})["score"] == pytest.approx(want, abs=1e-5)
+
+
 def clip(i, **k):
     return {"id": i, "dataset": "made-up", "category": "cctv", "group": "g1", "camera": i, "has_audio": True,
             "video": {"licence": "CC0"}, "part": {"start": 0, "end": 900},

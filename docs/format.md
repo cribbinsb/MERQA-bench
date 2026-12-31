@@ -141,6 +141,7 @@ If an earlier part changes, every later part gets a new version too, because wha
 - **`value`**: the answer, for types other than `find`. For a `list`, a list. `cant_tell` and `didnt_happen` are allowed for every type. A `find` question about something that never happened has no events.
 - **`evidence`**: `all` if every event is needed to support the answer. The default is any one. On a `count`, `any` means that the events only say where to look, so there needn't be one for each thing counted.
 - **`within`**: the margin. For a `duration`, in its unit. For a `find_one` that asks when, in seconds. Its event then has a view for every recording from there that was running, and the ones that show it come first.
+- **`value`** of an `estimate` is a whole number, 20 or more. It has no margin of its own: [scoring.md](scoring.md) says how close counts.
 - **`accept`**, **`reject`**: the wordings that a `short_answer` or `list` is marked against. All the words of one wording must be in the reply. `a|b` means either word, and `=` at the start means there may be nothing else. For a `list`, `accept` has one list of wordings for each item.
 - **`ordered`**: for a `list`, whether the order counts.
 - **`in_words`**: what the right moment shows, for a part of a [multi-part question](#multi-part-questions).

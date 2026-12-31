@@ -13,6 +13,7 @@ MERQA-bench is built on other people's datasets. If you use it in published work
 - [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR)
 - [Out the Window](https://github.com/stresearch/otw)
 - [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos)
+- [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), from MOTChallenge
 - [Okutama-Action](https://github.com/miquelmarti/Okutama-Action)
 - [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA), its own drone footage and the questions about it
 - [STARSS23](https://zenodo.org/records/23735039)

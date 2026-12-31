@@ -32,7 +32,7 @@ from .written import parts
 
 # Everything we may share, other than MEVA and EgoLife. MEVA's drones are left out: they filmed the same place on the same
 # days, so they could show another right answer that nobody has looked for.
-OTHERS = ("astoria", "bddx", "chirla", "comind", "hdepic", "holoassist", "kabr", "l2d", "mf2", "multisensor_home", "notsofar", "okutama",
+OTHERS = ("astoria", "bddx", "chirla", "comind", "hdepic", "holoassist", "kabr", "l2d", "mf2", "mot", "multisensor_home", "notsofar", "okutama",
           "otw", "pie", "reva", "roundabout", "starss23", "toulouse")
 ASKED_ABOUT = ("meva", "egolife")
 NEVER = "If it never happened, the answer is \"didn't happen\"."  # on every part, like the sentence about "can't tell", so that it isn't a clue

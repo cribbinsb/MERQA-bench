@@ -12,6 +12,7 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 | `count`, `yes_no`, `choice` | 1 if exactly right |
 | `read_text` | Partly right counts: 1 minus the edits needed, divided by the longer length. Case, spaces and punctuation are ignored. Below 0.5 scores 0. Characters nobody can read match anything |
 | `duration` | 1 if the number is within a set margin of ours, otherwise 0 |
+| `estimate` | 1 if the number is within 10% of ours, falling steadily to 0 at 50% out |
 | `short_answer` | 1 if it matches the question's fixed list of accepted wordings, otherwise 0 |
 | `list` | 1 if every item is there once and nothing else is, and in the right order if the question asks for one. Otherwise 0 |
 
@@ -20,6 +21,12 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 ### Durations
 
 Each has its own margin, set by how exactly the start and end can be seen: from about 3% to 30% of the answer, and under 9% for half of them. The margin is kept with the answer (`within`) and isn't shown to a system.
+
+### Estimates
+
+These ask about how many people there are in a dense crowd: up to 1,145 in two minutes. Nobody could be sure of the exact number, so being close counts. With an answer of 200, anything from 180 to 220 scores 1, 160 or 240 scores 0.75, 140 or 260 scores 0.5, and 100 or 300 scores 0.
+
+Our numbers come from labels that follow each person by hand. How many it is depends on how much of somebody must show for them to count, so we counted three ways, from a tenth of them showing to two fifths. A question is only used if the lowest and highest are within 15% of the middle one, which is the answer.
 
 ### Short answers and lists
 
@@ -102,7 +109,7 @@ Each part is scored by the same rules as any other question. Then three numbers 
 
 31 conversations of three to five linked questions, 135 parts in all. Most need several cameras, and a later part usually needs the earlier answers. **They're scored by themselves**, with the same numbers as the multi-part questions above, and aren't in those or in any other number. `scores.json` has them under `hard`.
 
-- Each is asked over a mix of 20 datasets and about 600 hours. That's what a normal run is given.
+- Each is asked over a mix of 21 datasets and about 600 hours. That's what a normal run is given.
 - `--every-copy` adds a second copy of each, over its own source's footage only (half an hour to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
 - With 31 conversations, the 95% range is wide. Read "all parts" beside "every part right".
 

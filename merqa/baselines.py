@@ -19,7 +19,7 @@ def always(word):
             return {"answer": word, "ranges": []}
         if q["type"] == "choice":
             return {"answer": "A", "ranges": []}
-        return {"answer": 1, "ranges": []} if q["type"] in ("count", "duration") else cant_tell(ds, q)
+        return {"answer": 1, "ranges": []} if q["type"] in ("count", "duration", "estimate") else cant_tell(ds, q)
     return f
 
 

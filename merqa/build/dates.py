@@ -21,7 +21,7 @@ from .common import rng_for
 
 MARK = 300  # MEVA's recordings start on five-minute marks, or a few seconds after
 LATE = (0,) * 10 + (1,) * 6 + (2, 3, 4, 4, 7, 8, 8)  # about how many seconds after, how often
-OUTDOORS = ("astoria", "bddx", "kabr", "l2d", "meva", "okutama", "otw", "pie", "reva", "roundabout", "toulouse")
+OUTDOORS = ("astoria", "bddx", "kabr", "l2d", "meva", "mot", "okutama", "otw", "pie", "reva", "roundabout", "toulouse")
 AWAKE, LIGHT, DARK = ((6, 23),), ((8, 18),), ((0, 6), (20, 24))  # hours of the day, local time
 CLOSE = ("kabr", "multisensor_home")  # so many short pieces that five-minute marks would stretch them out for days
 NIGHT = {  # picked by eye from the darkest frames
@@ -33,6 +33,7 @@ NIGHT = {  # picked by eye from the darkest frames
     bddx-1683a857-4bae22fe bddx-182dc406-c8968ae9 bddx-191538e6-34f45c3b bddx-197b15e4-afbab4dc bddx-1aa6dd36-6a185586
     bddx-1bcf2906-50102fca bddx-245ddac9-2779680f bddx-29b1cb44-eef3a93e
     """.split(),
+    "mot": ["mot17-04", "mot17-10", "mot20-03", "mot20-05"],
     "otw": """
     otw-00007 otw-00062 otw-00063 otw-00107 otw-00145 otw-00153 otw-00158 otw-00198 otw-00219 otw-00224 otw-00262 otw-00300 otw-00342
     otw-00360 otw-00377 otw-00416 otw-00544 otw-00574

@@ -141,6 +141,11 @@ def text_score(reply, truth):
     return s if s >= 0.5 else 0.0
 
 
+def closeness(given, value):
+    """1 for an estimate within 10% of the right number, falling steadily to 0 at 50% out."""
+    return min(1.0, max(0.0, (0.5 - abs(given - value) / value) / 0.4 + EPS))
+
+
 def ranking(marks, n_events, hours):
     """How good a find_all list is as a ranked search result, whatever length the system chose.
     Ranges that are dropped (repeats, unclear moments) still take up a place in the first 5, 12 or 50."""
@@ -216,7 +221,7 @@ def clean_reply(question, reply):
             answer = int(answer)
         except (TypeError, ValueError, OverflowError):
             return None
-    elif question["type"] == "duration":
+    elif question["type"] in ("duration", "estimate"):
         try:
             answer = float(answer)
         except (TypeError, ValueError, OverflowError):
@@ -274,6 +279,8 @@ def score_question(ds, question, answer, reply):
             out["score"] = text_score(str(given), value)
         elif kind == "duration":
             out["score"] = float(abs(given - value) <= answer["within"] + EPS)
+        elif kind == "estimate":
+            out["score"] = closeness(given, value)
         elif kind == "short_answer":
             out["score"] = float(words.matches(given, answer["accept"], answer.get("reject", ())))
         elif kind == "list":
