@@ -3629,28 +3629,6 @@
    "rule": "The part where what's described can be seen."
   },
   {
-   "id": "yard-night-03",
-   "clip": "yard-night",
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "commons_views",
-   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 60 seconds.",
-   "type": "find_all",
-   "q": "Find every time a person walks across the yard, or stands in it.",
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find"
-   ],
-   "at": [],
-   "complete": "watched",
-   "rule": "Hands and fingers near the camera don't count. The person has to be out in the yard."
-  },
-  {
    "id": "yard-night-04",
    "clip": "yard-night",
    "use": [
@@ -6195,28 +6173,6 @@
     "Sinks",
     "Lowers a diver"
    ]
-  },
-  {
-   "id": "ships-sail-06",
-   "clip": "ships-sail",
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "commons_views",
-   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
-   "type": "find_all",
-   "q": "Find every time a submarine comes to the surface.",
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find"
-   ],
-   "at": [],
-   "complete": "watched",
-   "rule": "Low, dark boats that float don't count."
   },
   {
    "id": "walk-istanbul-01",
