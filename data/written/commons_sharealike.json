@@ -191,6 +191,62 @@
    "camera": "fixed",
    "page": "https://commons.wikimedia.org/wiki/File:Alemannische_Fasnacht,_Umzug_am_Fasnachtsdienstag_Stuttgart_2023_0003.webm",
    "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "trams-zurich",
+   "file": "WikimediaShareAlike/trams-zurich.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Zurich_2012-03-10_and_2012-03-11-77L3RmQysJ0.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "trolley-buses",
+   "file": "WikimediaShareAlike/trolley-buses.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Winterthur_Trolleybuses_2012-03-11-VJHqHR0Q_8U.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "freight-junction",
+   "file": "WikimediaShareAlike/freight-junction.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Freight_Trains_at_Axios_Junction,_Central_Macedonia,_September_2015..webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "freight-yard",
+   "file": "WikimediaShareAlike/freight-yard.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Rail_Traffic_at_Thessaloniki_Dialoghi_%C2%AB%CE%92%CE%AC%CF%81%CE%B1_%CE%9A%CE%BF%CE%BC%CE%BC%CE%AD%CE%BD%CE%B1%C2%BB,_May_2015..webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "snow-blower",
+   "file": "WikimediaShareAlike/snow-blower.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Schmidt_Supra_5002_im_Einsatz.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "train-ferry",
+   "file": "WikimediaShareAlike/train-ferry.webm",
+   "category": "general",
+   "camera": "window",
+   "page": "https://commons.wikimedia.org/wiki/File:Loading_and_unloading_operations_of_a_RORO_passenger_train_ferry,_Strait_of_Messina,_Italy.webm",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "drive-border",
+   "file": "WikimediaShareAlike/drive-border.webm",
+   "category": "vehicle",
+   "camera": "dashcam",
+   "page": "https://commons.wikimedia.org/wiki/File:Elten_to%E2%80%99s-Heerenberg_drive,_jan_8,23.webm",
+   "licence": "CC BY-SA 3.0"
   }
  ],
  "questions": [
@@ -3378,6 +3434,986 @@
    ],
    "complete": "watched",
    "rule": "From when it comes into view until it's gone."
+  },
+  {
+   "id": "trams-zurich-01",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the black car that stops close to the camera while a tram crosses behind it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2459,
+     2463.8
+    ]
+   ],
+   "rule": "Letters and numbers. Spaces, dots and shields don't matter.",
+   "value": "ZH 612145"
+  },
+  {
+   "id": "trams-zurich-02",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "Where does the sign on the front of the number 7 tram in the underground station say it's going?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     810,
+     822
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Wollishofen"
+  },
+  {
+   "id": "trams-zurich-03",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the tram that comes out of the dark into the underground station with one bright light on?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     778,
+     787
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "9"
+  },
+  {
+   "id": "trams-zurich-04",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find a white dog waiting at a stop as a tram comes past.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1563,
+     1592
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trams-zurich-05",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "What colours are the tram that comes towards the camera near the end, unlike all the blue ones?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     2588,
+     2608
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red and cream",
+    "Green and black",
+    "Purple",
+    "Orange and grey",
+    "Pink and white"
+   ]
+  },
+  {
+   "id": "trams-zurich-06",
+   "clip": "trams-zurich",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "count",
+   "q": "How many separate times does the camera ride inside a tram, looking along the seats?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     459,
+     662
+    ],
+    [
+     1988,
+     2047
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Give a whole number.",
+   "value": 2
+  },
+  {
+   "id": "trolley-buses-01",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "count",
+   "q": "How many separate times does the camera ride inside a bus, looking along the seats?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "at": [
+    [
+     446,
+     508
+    ],
+    [
+     837,
+     871
+    ],
+    [
+     1175,
+     1271
+    ]
+   ],
+   "complete": "watched",
+   "rule": "Give a whole number.",
+   "value": 3
+  },
+  {
+   "id": "trolley-buses-02",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "choice",
+   "q": "What's filmed close up against the white sky, when there are no buses in the picture?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     124,
+     150
+    ],
+    [
+     170,
+     250
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "The overhead wires and the poles that touch them",
+    "Birds on a roof",
+    "A church tower",
+    "A plane",
+    "Fireworks"
+   ]
+  },
+  {
+   "id": "freight-junction-01",
+   "clip": "freight-junction",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "freight-junction",
+     2,
+     714
+    ]
+   ],
+   "type": "read_text",
+   "q": "What number is under the big round logo on the side of a red engine, when it's filmed close up?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     422,
+     428
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "120 007"
+  },
+  {
+   "id": "freight-junction-02",
+   "clip": "freight-junction",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "freight-junction",
+     2,
+     714
+    ]
+   ],
+   "type": "choice",
+   "q": "What makes the carriages of the last train different from everything before?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     703,
+     709
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "They carry people, and are covered in graffiti",
+    "They're open wagons of coal",
+    "They're made of wood",
+    "They're all bright yellow",
+    "They carry cars"
+   ]
+  },
+  {
+   "id": "freight-junction-03",
+   "clip": "freight-junction",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "freight-junction",
+     2,
+     714
+    ]
+   ],
+   "type": "read_text",
+   "q": "What name in white capital letters is on the first dark blue containers behind the engine of the train that passes close by near the end?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     619,
+     626
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Cobelfret"
+  },
+  {
+   "id": "freight-junction-04",
+   "clip": "freight-junction",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "freight-junction",
+     2,
+     714
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find the first passenger train to go by.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     702,
+     709.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "trolley-buses-03",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "A small, boxy, dark blue car passes very close to the camera, just after a white lorry in the first minute or so. What's its number plate?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     59,
+     60.5
+    ]
+   ],
+   "rule": "Letters and numbers. Spaces, dots and shields don't matter.",
+   "value": "ZH 688178"
+  },
+  {
+   "id": "trolley-buses-04",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the small dark green car that drives past a bus with its headlights on?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     544.5,
+     546.5
+    ]
+   ],
+   "rule": "Letters and numbers. Spaces, dots and shields don't matter.",
+   "value": "ZH 678547"
+  },
+  {
+   "id": "trolley-buses-05",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "What number is the red and white bus that drives past a big glass building, with a row of parked bikes beside it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     267,
+     273
+    ]
+   ],
+   "rule": "The number painted on the front of the bus, not its route.",
+   "value": "205"
+  },
+  {
+   "id": "trolley-buses-06",
+   "clip": "trolley-buses",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "type": "read_text",
+   "q": "What delivery company's name is on the front of the yellow van that crosses in front of a pale green building?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     734,
+     738
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "DHL"
+  },
+  {
+   "id": "freight-yard-01",
+   "clip": "freight-yard",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "scope": [
+    [
+     "freight-yard",
+     2,
+     1090
+    ]
+   ],
+   "type": "read_text",
+   "q": "What number is on the front of the green engine?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     84,
+     104
+    ],
+    [
+     640,
+     655
+    ]
+   ],
+   "rule": "A letter and three numbers. The dot doesn't matter.",
+   "value": "A.206"
+  },
+  {
+   "id": "freight-yard-02",
+   "clip": "freight-yard",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "scope": [
+    [
+     "freight-yard",
+     2,
+     1090
+    ]
+   ],
+   "type": "read_text",
+   "q": "What number is on the front of the red engine that comes right up to the camera?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     858,
+     861.5
+    ],
+    [
+     941,
+     948
+    ]
+   ],
+   "rule": "A letter and three numbers.",
+   "value": "A 455"
+  },
+  {
+   "id": "freight-yard-03",
+   "clip": "freight-yard",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "scope": [
+    [
+     "freight-yard",
+     2,
+     1090
+    ]
+   ],
+   "type": "read_text",
+   "q": "What city's name is on the sign on the signal building?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     660,
+     666
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Thessaloniki"
+  },
+  {
+   "id": "freight-yard-04",
+   "clip": "freight-yard",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
+   "scope": [
+    [
+     "freight-yard",
+     2,
+     1090
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find the tall stone water tower standing behind an engine.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     72,
+     84
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "snow-blower-01",
+   "clip": "snow-blower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "Where does the orange machine throw the snow?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     84,
+     106
+    ],
+    [
+     114,
+     130
+    ],
+    [
+     296,
+     308
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Into trailers and lorries",
+    "Over a cliff",
+    "Into a river",
+    "Onto a roof",
+    "Into a skip on a crane"
+   ]
+  },
+  {
+   "id": "snow-blower-02",
+   "clip": "snow-blower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "choice",
+   "q": "Which of these is pulled by a green and yellow tractor?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     10,
+     15
+    ],
+    [
+     110,
+     130
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A green trailer",
+    "A yellow trailer",
+    "A red trailer",
+    "A log cart",
+    "A caravan"
+   ]
+  },
+  {
+   "id": "snow-blower-03",
+   "clip": "snow-blower",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 2 seconds.",
+   "type": "find_one",
+   "q": "Find a red tractor pushing snow with an orange blade on the front.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     246,
+     254
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "train-ferry-01",
+   "clip": "train-ferry",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "Where are the railway tracks that the carriages are being moved on?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     50,
+     110
+    ],
+    [
+     180,
+     215
+    ],
+    [
+     354,
+     384
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Inside a ship",
+    "In a tunnel under a city",
+    "In a factory that makes cars",
+    "On a bridge",
+    "In a museum"
+   ]
+  },
+  {
+   "id": "train-ferry-02",
+   "clip": "train-ferry",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the view of open water with hills beyond it.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     235,
+     243
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "train-ferry-03",
+   "clip": "train-ferry",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What does the big door at the end of the hold do, while people in bright vests stand in front of it?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "describe"
+   ],
+   "at": [
+    [
+     188,
+     213
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Closes",
+    "Opens",
+    "Falls off",
+    "Stays wide open",
+    "Is painted"
+   ]
+  },
+  {
+   "id": "train-ferry-04",
+   "clip": "train-ferry",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "How does the video end?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     364,
+     384
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "The camera leaves the ship along the tracks",
+    "The ship sails away without the train",
+    "The camera goes up some stairs",
+    "Someone closes a curtain",
+    "The train stops in the dark"
+   ]
+  },
+  {
+   "id": "drive-border-01",
+   "clip": "drive-border",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the police car we stop behind at the lights?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     359,
+     367
+    ]
+   ],
+   "rule": "Letters and numbers. Spaces and dashes don't matter.",
+   "value": "BP 17-823"
+  },
+  {
+   "id": "drive-border-02",
+   "clip": "drive-border",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "find_one",
+   "q": "Find a small yellow car parked beside the road.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     462,
+     465
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-border-03",
+   "clip": "drive-border",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
+   "type": "choice",
+   "q": "What does the round mirror on a pole stand in front of, in the town near the end?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     506,
+     510
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A supermarket",
+    "A church",
+    "A school",
+    "A fire station",
+    "A windmill"
+   ]
   }
  ]
 }
