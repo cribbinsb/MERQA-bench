@@ -231,6 +231,62 @@
    "camera": "hand-held",
    "page": "https://commons.wikimedia.org/wiki/File:Tatra_KT4D_Cabview_in_Oradea_(Autumn_Edition).webm",
    "licence": "CC BY 3.0"
+  },
+  {
+   "id": "track-subte",
+   "file": "WikimediaFixed/track-subte.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:(Subte_-_L%C3%ADnea_H)_Recorrido-_Hospitales_-_Las_Heras.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "helmet-fire",
+   "file": "WikimediaFixed/helmet-fire.webm",
+   "category": "general",
+   "camera": "helmet",
+   "page": "https://commons.wikimedia.org/wiki/File:Working_Vehicle_Fire_on_Garden_State_Parkway_NJ_-_Helmet_Cam.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "ride-hill-town",
+   "file": "WikimediaFixed/ride-hill-town.webm",
+   "category": "vehicle",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Waling_Bazar_Syangja_During_Lockdown_(COVID-19)_AT_5PM_-_%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BE%E0%A4%89%E0%A4%A8_%E0%A4%95%E0%A5%8B_%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A4%BE_%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%99%E0%A4%9C%E0%A4%BE_%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%A8_%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%B0.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-coast",
+   "file": "WikimediaFixed/drive-coast.webm",
+   "category": "vehicle",
+   "camera": "dashcam",
+   "page": "https://commons.wikimedia.org/wiki/File:Dakar_to_Bissau_time_lapse.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "drive-pass",
+   "file": "WikimediaFixed/drive-pass.webm",
+   "category": "vehicle",
+   "camera": "dashcam",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangart_drive.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "ships-sail",
+   "file": "WikimediaFixed/ships-sail.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:LARGE_SAILING_SHIPS_AT_SEA,_4K_%E2%80%A2_ISOT_PURJELAIVAT_MERELL%C3%84.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-istanbul",
+   "file": "WikimediaFixed/walk-istanbul.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ISTANBUL_-_Turkey_-_Galata_Tower,_Taksim,_Dolmabah%C3%A7e_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
   }
  ],
  "questions": [
@@ -5273,6 +5329,1133 @@
     "A row of houses",
     "A lake",
     "A wind farm"
+   ]
+  },
+  {
+   "id": "track-subte-01",
+   "clip": "track-subte",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "track-subte",
+     9,
+     853
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find the station with a big picture of a face with straight dark hair and a fringe above the mouth of the tunnel.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     450,
+     470
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "track-subte-02",
+   "clip": "track-subte",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "track-subte",
+     9,
+     853
+    ]
+   ],
+   "type": "choice",
+   "q": "What's in the last station the train comes to?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     833,
+     853
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A yellow train standing at the other platform",
+    "Workers on the track",
+    "A red train coming towards the camera",
+    "An empty platform with no other train",
+    "Water covering the track"
+   ]
+  },
+  {
+   "id": "track-subte-03",
+   "clip": "track-subte",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "track-subte",
+     9,
+     853
+    ]
+   ],
+   "type": "read_text",
+   "q": "What Spanish word is on the sign hanging from the ceiling, with an arrow and a picture of someone on the stairs, at the last station?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     844,
+     853
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Salida"
+  },
+  {
+   "id": "track-subte-04",
+   "clip": "track-subte",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 6 seconds.",
+   "scope": [
+    [
+     "track-subte",
+     9,
+     853
+    ]
+   ],
+   "type": "find_all",
+   "q": "Find every part of the journey that's out in the open air.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "It has to be daylight or open sky, not a lit station."
+  },
+  {
+   "id": "helmet-fire-01",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "find_first",
+   "q": "When does the spray first hit the burning vehicle?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     254,
+     262
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From when the jet starts until it's covering the front of the vehicle."
+  },
+  {
+   "id": "helmet-fire-02",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "choice",
+   "q": "What kind of vehicle is on fire?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     176,
+     266
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A red pickup truck",
+    "A white van",
+    "A blue saloon car",
+    "A yellow school bus",
+    "A motorcycle"
+   ]
+  },
+  {
+   "id": "helmet-fire-03",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "read_text",
+   "q": "What number is on the front of the helmet in the cab of the fire engine?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     156,
+     164
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "60"
+  },
+  {
+   "id": "helmet-fire-04",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "read_text",
+   "q": "What two words are on the yellow bag with an American flag at the back of the fire engine?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     578,
+     581
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Keep back"
+  },
+  {
+   "id": "helmet-fire-05",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find the shadow of someone in a firefighter's helmet on the bare road.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     584,
+     588.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "helmet-fire-06",
+   "clip": "helmet-fire",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 5 seconds.",
+   "scope": [
+    [
+     "helmet-fire",
+     152,
+     611
+    ]
+   ],
+   "type": "find_all",
+   "q": "Find every time someone is lifted into an ambulance.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Someone standing or walking near a vehicle doesn't count."
+  },
+  {
+   "id": "ride-hill-town-01",
+   "clip": "ride-hill-town",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 9 seconds.",
+   "type": "duration",
+   "q": "The camera is set down and films a parked blue scooter from one place, before the ride goes on. How long does that shot last?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "at": [
+    [
+     499.5,
+     599
+    ]
+   ],
+   "rule": "From when the camera stops moving until it's picked up again. Give the answer in seconds.",
+   "value": 99,
+   "within": 8,
+   "unit": "seconds"
+  },
+  {
+   "id": "ride-hill-town-02",
+   "clip": "ride-hill-town",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 9 seconds.",
+   "type": "find_one",
+   "q": "Find the stop at a petrol pump, from when the rider pulls up until they leave.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     657,
+     824
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ride-hill-town-03",
+   "clip": "ride-hill-town",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 9 seconds.",
+   "type": "choice",
+   "q": "What does the person who works the petrol pump wear?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     783,
+     818
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A red top",
+    "A yellow waistcoat",
+    "A white coat",
+    "A green overall",
+    "A blue raincoat"
+   ]
+  },
+  {
+   "id": "ride-hill-town-04",
+   "clip": "ride-hill-town",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 9 seconds.",
+   "type": "choice",
+   "q": "What does the person who comes up to the rider near the end wear?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     1026,
+     1053
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red clothes and a black face mask",
+    "A white shirt and a hat",
+    "A police uniform",
+    "A yellow raincoat",
+    "Green clothes and sunglasses"
+   ]
+  },
+  {
+   "id": "drive-coast-01",
+   "clip": "drive-coast",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find the crossing of a long iron bridge with crisscross sides, including the wait before it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     806,
+     818.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-coast-02",
+   "clip": "drive-coast",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What name is on the blue roof over the pumps at one petrol station?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     677,
+     679
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Engen"
+  },
+  {
+   "id": "drive-coast-03",
+   "clip": "drive-coast",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "read_text",
+   "q": "What word is on the orange front of the shop at two of the petrol stations?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     509,
+     528.5
+    ],
+    [
+     668,
+     670.5
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "loja"
+  },
+  {
+   "id": "drive-coast-04",
+   "clip": "drive-coast",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find the crowded roadside stop with a bright blue and white minibus, a silver van and a dark blue van side by side.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     717,
+     721
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-coast-05",
+   "clip": "drive-coast",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "What's the road like in the stretch just before the iron bridge?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     790,
+     806
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Red earth",
+    "Smooth black tarmac",
+    "Cobbles",
+    "Snow",
+    "Sand dunes across it"
+   ]
+  },
+  {
+   "id": "drive-pass-01",
+   "clip": "drive-pass",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_last",
+   "q": "Find the last tunnel the car goes through.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     856,
+     871
+    ]
+   ],
+   "complete": "watched",
+   "rule": "From just before the mouth until the car is out again."
+  },
+  {
+   "id": "drive-pass-02",
+   "clip": "drive-pass",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find the red wooden hut close beside the road, with someone standing by it.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     194,
+     203
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-pass-03",
+   "clip": "drive-pass",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find a motorbike with two people on it coming the other way.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     287.5,
+     290.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "drive-pass-04",
+   "clip": "drive-pass",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find a cyclist in a blue top beside a stone wall.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     698,
+     702
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ships-sail-01",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "find_one",
+   "q": "Find an aeroplane.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1319.5,
+     1341
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ships-sail-02",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "choice",
+   "q": "How many engines does the aeroplane that flies over have?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1319.5,
+     1341
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Two",
+    "One",
+    "Three",
+    "Four",
+    "None, it's a glider"
+   ]
+  },
+  {
+   "id": "ships-sail-03",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "find_one",
+   "q": "Find a boat with bright red sails.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     801.5,
+     818.8
+    ],
+    [
+     936.5,
+     951
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ships-sail-04",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "find_one",
+   "q": "Find a big modern cruise ship behind the sailing ships.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1124.5,
+     1149.5
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "ships-sail-05",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "choice",
+   "q": "What does a small boat do near the big ship at the start of the parade?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     48,
+     100
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Sprays jets of water into the air",
+    "Tows it backwards",
+    "Burns",
+    "Sinks",
+    "Lowers a diver"
+   ]
+  },
+  {
+   "id": "ships-sail-06",
+   "clip": "ships-sail",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 14 seconds.",
+   "type": "find_all",
+   "q": "Find every time a submarine comes to the surface.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [],
+   "complete": "watched",
+   "rule": "Low, dark boats that float don't count."
+  },
+  {
+   "id": "walk-istanbul-01",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_one",
+   "q": "Find the ride in a lift.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     408,
+     474
+    ]
+   ],
+   "rule": "From getting in until getting out."
+  },
+  {
+   "id": "walk-istanbul-02",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "read_text",
+   "q": "What floor does the lift's display show as the doors are about to close?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     417,
+     423
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "7"
+  },
+  {
+   "id": "walk-istanbul-03",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "What covers the wall beside the lift's buttons?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     416,
+     424
+    ],
+    [
+     458,
+     463
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Tiles with red and blue flowers",
+    "A mirror",
+    "Wood panels",
+    "A map of the city",
+    "Newspaper pages"
+   ]
+  },
+  {
+   "id": "walk-istanbul-04",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "read_text",
+   "q": "What's the name in big red letters on the restaurant with a dark red awning and a second name board under it?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1937,
+     1943
+    ]
+   ],
+   "rule": "Two words. Capitals, and dots on or off the letter i, don't matter.",
+   "value": "Balkan Lokantası"
+  },
+  {
+   "id": "walk-istanbul-05",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_one",
+   "q": "Find the way through a row of big square rusty frames with pictures in them.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     2318,
+     2350
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-istanbul-06",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "find_one",
+   "q": "Find the visit to a dark church with tall coloured windows.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1247,
+     1280
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-istanbul-07",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "What's the first thing seen from high up, before the walk goes down to the streets?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     15,
+     330
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Rooftops and a wide stretch of water",
+    "A desert",
+    "A football stadium",
+    "Snowy mountains",
+    "A motorway junction"
+   ]
+  },
+  {
+   "id": "walk-istanbul-08",
+   "clip": "walk-istanbul",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_views",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "type": "choice",
+   "q": "What does the camera look at last, just before the end?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     3268,
+     3289
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A tall pale stone tower, then the sky",
+    "A yellow taxi",
+    "A boat on the water",
+    "The inside of a shop",
+    "A tram"
    ]
   }
  ]
