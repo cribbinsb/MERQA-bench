@@ -23,6 +23,7 @@ MERQA-bench is built on other people's datasets. If you use it in published work
 - [Toulouse Campus](https://zenodo.org/records/3697806)
 - [RoundaboutHD](https://researchdata.bath.ac.uk/1574/)
 - [Street Scene](https://zenodo.org/records/10870472), from Mitsubishi Electric Research Laboratories (MERL)
+- [MNNIT shoplifting dataset](https://data.mendeley.com/datasets/r3yjf35hzr/1), by Ansari and Singh, MNNIT Allahabad
 - [CHAD](https://github.com/TeCSAR-UNCC/CHAD)
 - [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/)
 - [AGH parking](https://qoe.agh.edu.pl/parking-database)

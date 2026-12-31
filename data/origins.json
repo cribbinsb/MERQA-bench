@@ -63,6 +63,14 @@
   "changed": "The dataset has no questions. We made them from the labels and the footage.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
  },
+ "mnnit": {
+  "name": "MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "An AI model watched every clip and wrote down what each person picked up and where it went. Claude looked at still frames, and used only what they also showed. The dataset only says whether each clip has shoplifting in it, and we didn't use that as an answer.",
+  "changed": "The dataset has no questions. We wrote them from the footage. Many of its 182 clips overlap, so we joined them into 90 recordings and gave those new names.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
  "mot": {
   "name": "MOT17 and MOT20",
   "url": "https://motchallenge.net/",

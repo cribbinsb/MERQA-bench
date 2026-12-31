@@ -1,0 +1,2491 @@
+{
+ "questions": [
+  {
+   "id": "helmet",
+   "type": "find_one",
+   "q": "Find somebody picking up a motorcycle helmet and turning it over in their hands.",
+   "views": [
+    [
+     [
+      "shop-66",
+      0.5,
+      6.4
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "camera",
+   "type": "find_one",
+   "q": "Find a small white security camera being put in a bag.",
+   "views": [
+    [
+     [
+      "shop-11",
+      5.8,
+      7.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "shirt",
+   "type": "find_one",
+   "q": "Find somebody pushing things from the table down the front of their shirt.",
+   "views": [
+    [
+     [
+      "shop-07",
+      4.1,
+      10.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "arrives-with",
+   "type": "find_one",
+   "q": "Find somebody walking up to the table already holding an orange box, and leaving it there.",
+   "views": [
+    [
+     [
+      "shop-73",
+      0,
+      2.9
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "jacket",
+   "type": "find_one",
+   "q": "Find somebody holding up a dark piece of clothing, then folding it over by the desks.",
+   "views": [
+    [
+     [
+      "shop-67",
+      0,
+      10.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "blue-bottle",
+   "type": "find_one",
+   "q": "Find somebody picking up a bright blue bottle and standing it back on the table.",
+   "views": [
+    [
+     [
+      "shop-60",
+      4.8,
+      8.4
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "there-and-back",
+   "type": "find_one",
+   "q": "Find somebody carrying things from the table to the far end of the room, then walking back with them still in their hands.",
+   "views": [
+    [
+     [
+      "shop-68",
+      11.4,
+      20.6
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "brown-box",
+   "type": "find_one",
+   "q": "Find a woman in a long red top putting a small brown cardboard box in a blue bag.",
+   "views": [
+    [
+     [
+      "shop-87",
+      5.3,
+      8.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "empty-handed",
+   "type": "find_one",
+   "q": "Find a man with a bag on his back walking away from the camera, going out of sight at the far end, and coming back.",
+   "views": [
+    [
+     [
+      "shop-35",
+      0,
+      11.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "parcel",
+   "type": "find_all",
+   "q": "Find every time somebody puts a white or grey plastic parcel in a bag.",
+   "views": [
+    [
+     [
+      "shop-24",
+      2.8,
+      8.6
+     ]
+    ],
+    [
+     [
+      "shop-32",
+      2.4,
+      10
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      33.9,
+      38
+     ]
+    ],
+    [
+     [
+      "shop-43",
+      1,
+      11
+     ]
+    ],
+    [
+     [
+      "shop-48",
+      1.5,
+      10.2
+     ]
+    ],
+    [
+     [
+      "shop-54",
+      5.1,
+      6.6
+     ]
+    ],
+    [
+     [
+      "shop-55",
+      0.8,
+      4.6
+     ]
+    ],
+    [
+     [
+      "shop-59",
+      1.8,
+      7.4
+     ]
+    ],
+    [
+     [
+      "shop-74",
+      10.7,
+      25.1
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "Going into a bag counts, even if it comes out again. More than one try with the same thing is one time.",
+   "complete": "watched"
+  },
+  {
+   "id": "steel-bottle",
+   "type": "find_all",
+   "q": "Find every time somebody puts a tall silver bottle in a bag.",
+   "views": [
+    [
+     [
+      "shop-01",
+      17.2,
+      22.3
+     ]
+    ],
+    [
+     [
+      "shop-18",
+      6.6,
+      7.6
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      27.2,
+      30.5
+     ]
+    ],
+    [
+     [
+      "shop-69",
+      1.2,
+      2.5
+     ]
+    ],
+    [
+     [
+      "shop-74",
+      5,
+      8.2
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      14.3,
+      15.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "Going into a bag counts, even if it comes out again. More than one try with the same thing is one time.",
+   "complete": "watched"
+  },
+  {
+   "id": "steel-bottle-back",
+   "type": "find_all",
+   "q": "Find every time somebody picks up a tall silver bottle and puts it back on the table without it ever going in a bag.",
+   "views": [
+    [
+     [
+      "shop-02",
+      22.1,
+      26.5
+     ]
+    ],
+    [
+     [
+      "shop-09",
+      5.6,
+      13.6
+     ]
+    ],
+    [
+     [
+      "shop-15",
+      4.2,
+      9.4
+     ]
+    ],
+    [
+     [
+      "shop-19",
+      15.5,
+      23.1
+     ]
+    ],
+    [
+     [
+      "shop-33",
+      0,
+      8.2
+     ]
+    ],
+    [
+     [
+      "shop-60",
+      1,
+      3.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "From picking it up to putting it back.",
+   "complete": "watched"
+  },
+  {
+   "id": "water-bottle",
+   "type": "find_all",
+   "q": "Find every time somebody puts a clear plastic water bottle in a bag.",
+   "views": [
+    [
+     [
+      "shop-01",
+      5.6,
+      7.6
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      30.7,
+      31.7
+     ]
+    ],
+    [
+     [
+      "shop-26",
+      52.6,
+      57.5
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      33,
+      33.8
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      16.5,
+      17.8
+     ]
+    ],
+    [
+     [
+      "shop-90",
+      17.3,
+      19.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "Going into a bag counts, even if it comes out again. More than one try with the same thing is one time.",
+   "complete": "watched"
+  },
+  {
+   "id": "glass",
+   "type": "find_all",
+   "q": "Find every time somebody picks up a clear, empty drinking glass or plastic cup.",
+   "views": [
+    [
+     [
+      "shop-31",
+      7.2,
+      8.7
+     ]
+    ],
+    [
+     [
+      "shop-40",
+      12,
+      15.2
+     ]
+    ],
+    [
+     [
+      "shop-63",
+      3.4,
+      6
+     ]
+    ],
+    [
+     [
+      "shop-90",
+      0.5,
+      3
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "What they do with it afterwards doesn't matter. Bottles don't count.",
+   "complete": "watched",
+   "ignore": [
+    [
+     "shop-23",
+     0.5,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "kettle",
+   "type": "find_all",
+   "q": "Find every time somebody picks up an electric kettle.",
+   "views": [
+    [
+     [
+      "shop-18",
+      3.2,
+      5.2
+     ]
+    ],
+    [
+     [
+      "shop-90",
+      11.6,
+      14.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "What they do with it afterwards doesn't matter.",
+   "complete": "watched",
+   "ignore": [
+    [
+     "shop-83",
+     0.9,
+     2.6
+    ]
+   ]
+  },
+  {
+   "id": "tape",
+   "type": "find_all",
+   "q": "Find every time somebody puts a roll of tape in a bag or a pocket.",
+   "views": [
+    [
+     [
+      "shop-12",
+      2.8,
+      9.2
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      21.3,
+      22.2
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      10.7,
+      11.3
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "A bag or a pocket both count. Picking it up and putting it down doesn't.",
+   "complete": "watched",
+   "ignore": [
+    [
+     "shop-37",
+     24.3,
+     25.9
+    ]
+   ]
+  },
+  {
+   "id": "cutter",
+   "type": "find_all",
+   "q": "Find every time somebody puts a yellow box cutter in a back trouser pocket.",
+   "views": [
+    [
+     [
+      "shop-53",
+      21,
+      26.5
+     ]
+    ],
+    [
+     [
+      "shop-65",
+      12.6,
+      20.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "From picking it up to letting go of it in the pocket.",
+   "complete": "watched"
+  },
+  {
+   "id": "bag-pocket",
+   "type": "find_all",
+   "q": "Find every time somebody pushes something into a pocket on the outside of a bag.",
+   "views": [
+    [
+     [
+      "shop-16",
+      1,
+      5.1
+     ]
+    ],
+    [
+     [
+      "shop-82",
+      1.9,
+      11.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "The bag's main opening doesn't count.",
+   "complete": "watched"
+  },
+  {
+   "id": "seated-pair",
+   "type": "find_all",
+   "q": "Find every recording of a man in orange and a man in green sitting at desks with laptops.",
+   "views": [
+    [
+     [
+      "shop-42",
+      0,
+      11.5
+     ]
+    ],
+    [
+     [
+      "shop-50",
+      0,
+      10.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "Both men have to be in the picture.",
+   "complete": "watched"
+  },
+  {
+   "id": "helmet-bagged",
+   "type": "find_all",
+   "q": "Find every time somebody puts a motorcycle helmet in a bag.",
+   "views": [],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "rule": "It has to go into the bag.",
+   "complete": "watched"
+  },
+  {
+   "id": "deserted",
+   "type": "count",
+   "q": "In how many of the recordings is nobody seen at all, not even part of them?",
+   "views": [
+    [
+     [
+      "shop-13",
+      0,
+      10.5
+     ]
+    ],
+    [
+     [
+      "shop-36",
+      0,
+      10.4
+     ]
+    ],
+    [
+     [
+      "shop-57",
+      0,
+      10.8
+     ]
+    ],
+    [
+     [
+      "shop-80",
+      0,
+      10.6
+     ]
+    ],
+    [
+     [
+      "shop-86",
+      0,
+      10.4
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 5,
+   "rule": "Give a whole number. An arm or a sleeve at the edge of the picture counts as somebody.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "pink",
+   "type": "count",
+   "q": "How many boxes does the woman in pink put in her bag, over all the recordings?",
+   "views": [
+    [
+     [
+      "shop-10",
+      4.5,
+      7.2
+     ]
+    ],
+    [
+     [
+      "shop-10",
+      7.9,
+      9.8
+     ]
+    ],
+    [
+     [
+      "shop-44",
+      3.2,
+      4.8
+     ]
+    ],
+    [
+     [
+      "shop-44",
+      6.2,
+      8.4
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 4,
+   "rule": "Give a whole number. A box that's still in her hand when a recording ends doesn't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "pocketing",
+   "type": "count",
+   "q": "In how many of these ten recordings does somebody put something from the table in a trouser pocket?",
+   "views": [
+    [
+     [
+      "shop-22",
+      2.9,
+      7.6
+     ]
+    ],
+    [
+     [
+      "shop-47",
+      4.5,
+      10
+     ]
+    ],
+    [
+     [
+      "shop-51",
+      0,
+      9.7
+     ]
+    ],
+    [
+     [
+      "shop-56",
+      5.6,
+      8.6
+     ]
+    ],
+    [
+     [
+      "shop-58",
+      0.4,
+      2.9
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-22"
+    ],
+    [
+     "shop-15"
+    ],
+    [
+     "shop-47"
+    ],
+    [
+     "shop-64"
+    ],
+    [
+     "shop-03"
+    ],
+    [
+     "shop-51"
+    ],
+    [
+     "shop-60"
+    ],
+    [
+     "shop-56"
+    ],
+    [
+     "shop-85"
+    ],
+    [
+     "shop-58"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 5,
+   "rule": "Give a whole number. Things put in a bag or put back don't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "after-kettle",
+   "type": "choice",
+   "q": "Somebody puts an electric kettle in a bag. What goes in straight after it?",
+   "views": [
+    [
+     [
+      "shop-18",
+      5.6,
+      6.5
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "An orange box",
+    "A silver bottle",
+    "A white parcel",
+    "A clear water bottle",
+    "A computer mouse"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "camera-wearer",
+   "type": "choice",
+   "q": "What is the person who bags the small white security camera wearing?",
+   "views": [
+    [
+     [
+      "shop-11",
+      5.8,
+      7.8
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A black top with a white scarf",
+    "A long red top with a blue scarf",
+    "A pink top with a white scarf",
+    "A navy striped T-shirt",
+    "A purple shirt"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "shirt-first",
+   "type": "choice",
+   "q": "Somebody pushes two white things down the front of their shirt. What did they do with the orange packet they picked up before that?",
+   "views": [
+    [
+     [
+      "shop-07",
+      0.3,
+      2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Put it back on the table",
+    "Pushed it down their shirt too",
+    "Put it in a trouser pocket",
+    "Dropped it on the floor",
+    "Put it in a bag"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "on-top",
+   "type": "choice",
+   "q": "A man in a striped T-shirt pushes a big white parcel into a blue bag. What does he then force in on top of it?",
+   "views": [
+    [
+     [
+      "shop-48",
+      10.5,
+      16.7
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A brown cardboard box",
+    "A silver bottle",
+    "A second white parcel",
+    "A kettle",
+    "A red glasses case"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "tape-pocket",
+   "type": "choice",
+   "q": "A man puts a roll of tape in his jeans. Which pocket does it go in?",
+   "views": [
+    [
+     [
+      "shop-12",
+      2.8,
+      9.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Front right",
+    "Front left",
+    "Back right",
+    "Back left"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "bagless",
+   "type": "choice",
+   "q": "Each of these recordings shows one person at the table. Who puts nothing in a bag?",
+   "views": [
+    [
+     [
+      "shop-60",
+      0,
+      11.7
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-43"
+    ],
+    [
+     "shop-55"
+    ],
+    [
+     "shop-60"
+    ],
+    [
+     "shop-71"
+    ],
+    [
+     "shop-90"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The one in a checked shirt",
+    "The one in a pale blue shirt",
+    "The one in an orange shirt",
+    "The one in a green shirt",
+    "The one in a navy cap"
+   ],
+   "rule": "Something still in the hand when the recording ends hasn't been put in a bag."
+  },
+  {
+   "id": "three-women",
+   "type": "choice",
+   "q": "Three women come to the table, one in each recording. Which one puts everything she picks up back?",
+   "views": [
+    [
+     [
+      "shop-05",
+      4,
+      15.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-05"
+    ],
+    [
+     "shop-11"
+    ],
+    [
+     "shop-44"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The one in the long red top",
+    "The one in pink",
+    "The one in black",
+    "All three of them",
+    "None of them"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "pocketless",
+   "type": "choice",
+   "q": "Four of these five men put something in a trouser pocket. Who doesn't?",
+   "views": [
+    [
+     [
+      "shop-63",
+      1.6,
+      10.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-12"
+    ],
+    [
+     "shop-22"
+    ],
+    [
+     "shop-47"
+    ],
+    [
+     "shop-56"
+    ],
+    [
+     "shop-63"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The one in a dark checked shirt and a face mask",
+    "The one in a white shirt",
+    "The one in an orange shirt",
+    "The one in a navy cap",
+    "The one in a striped T-shirt"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "purple-total",
+   "type": "count",
+   "q": "How many things does the man in the purple shirt put in his bag?",
+   "views": [
+    [
+     [
+      "shop-25",
+      15.5,
+      17.2
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      17.6,
+      19
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      20,
+      21.2
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      21.3,
+      22.1
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      22.2,
+      23.3
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      23.4,
+      24.1
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      24.2,
+      24.9
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      25.1,
+      26
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      27.2,
+      30.5
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      30.7,
+      31.7
+     ]
+    ],
+    [
+     [
+      "shop-25",
+      32.2,
+      33
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-25"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 11,
+   "rule": "Give a whole number. Count each thing once, however many tries it takes. Things that are put back or still in the hand don't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "striped-total",
+   "type": "count",
+   "q": "How many things does the man in the striped T-shirt put in his bag?",
+   "views": [
+    [
+     [
+      "shop-81",
+      5.8,
+      6.7
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      7,
+      7.6
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      7.9,
+      8.6
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      8.8,
+      9.5
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      9.7,
+      10.5
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      10.7,
+      11.3
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      11.5,
+      12.2
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      12.4,
+      13.6
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      14.3,
+      15.8
+     ]
+    ],
+    [
+     [
+      "shop-81",
+      16.5,
+      17.8
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-81"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 10,
+   "rule": "Give a whole number. Count each thing once, however many tries it takes. Things that are put back or still in the hand don't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "pale-total",
+   "type": "count",
+   "q": "How many things does the man in the pale blue shirt put in his bag?",
+   "views": [
+    [
+     [
+      "shop-37",
+      12.1,
+      16.4
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      16.9,
+      19.8
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      20.3,
+      23.5
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      24.3,
+      25.9
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      26.4,
+      27.2
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      27.3,
+      32
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      32.2,
+      32.9
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      33,
+      33.8
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      33.9,
+      38
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-37"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 9,
+   "rule": "Give a whole number. Count each thing once, however many tries it takes. Things that are put back or still in the hand don't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "jeans-total",
+   "type": "count",
+   "q": "How many things does the man put in his jeans pockets?",
+   "views": [
+    [
+     [
+      "shop-12",
+      2.8,
+      9.2
+     ]
+    ],
+    [
+     [
+      "shop-12",
+      10.1,
+      17.1
+     ]
+    ],
+    [
+     [
+      "shop-12",
+      19.9,
+      29.9
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-12"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 3,
+   "rule": "Give a whole number. Count each thing once, however many tries it takes. Things that are put back or still in the hand don't count.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "four-back",
+   "type": "count",
+   "q": "How many things does the man pick up and put back before he first puts something in a pocket?",
+   "views": [
+    [
+     [
+      "shop-02",
+      4.8,
+      8.7
+     ]
+    ],
+    [
+     [
+      "shop-02",
+      9,
+      16.9
+     ]
+    ],
+    [
+     [
+      "shop-02",
+      17.3,
+      21.7
+     ]
+    ],
+    [
+     [
+      "shop-02",
+      22.1,
+      26.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-02"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 4,
+   "rule": "Give a whole number. Count each thing once.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "pink-looks",
+   "type": "count",
+   "q": "How many different things does the woman pick up?",
+   "views": [
+    [
+     [
+      "shop-40",
+      1.7,
+      2.7
+     ]
+    ],
+    [
+     [
+      "shop-40",
+      2.9,
+      8.8
+     ]
+    ],
+    [
+     [
+      "shop-40",
+      12,
+      15.2
+     ]
+    ],
+    [
+     [
+      "shop-40",
+      16.6,
+      19.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-40"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 4,
+   "rule": "Give a whole number. Count each thing once.",
+   "all": true,
+   "complete": "watched"
+  },
+  {
+   "id": "before-steel",
+   "type": "choice",
+   "q": "What does the man put in his bag just before the tall silver bottle?",
+   "views": [
+    [
+     [
+      "shop-81",
+      12.4,
+      13.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-81"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A flat red packet",
+    "A roll of tape",
+    "A white box",
+    "A clear water bottle",
+    "An orange box"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "after-steel",
+   "type": "choice",
+   "q": "What goes in the man's bag straight after the tall silver bottle?",
+   "views": [
+    [
+     [
+      "shop-25",
+      30.7,
+      31.7
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-25"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A clear water bottle",
+    "A computer mouse",
+    "A roll of tape",
+    "An orange box",
+    "A red can"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "first-look",
+   "type": "choice",
+   "q": "The first thing the man picks up is a red and white box. What does he do with it?",
+   "views": [
+    [
+     [
+      "shop-25",
+      4.6,
+      7.2
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-25"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Puts it back on the table",
+    "Puts it in his bag",
+    "Puts it in his pocket",
+    "Hands it to somebody"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "held-longest",
+   "type": "choice",
+   "q": "Which of these does the man hold for longest before it goes in his bag?",
+   "views": [
+    [
+     [
+      "shop-37",
+      27.3,
+      32
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-37"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The black computer mouse",
+    "The round cream ball",
+    "The dark wallet",
+    "The clear water bottle"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "odd-one",
+   "type": "choice",
+   "q": "Of the things the man picks up, which one goes in a pocket and not back on the table?",
+   "views": [
+    [
+     [
+      "shop-02",
+      30,
+      36.1
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-02"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A flat white and red box",
+    "A yellow packet",
+    "A clear water bottle",
+    "A tall silver bottle"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "striped-pockets",
+   "type": "choice",
+   "q": "What does the man do with the brown cardboard box he's holding at the start?",
+   "views": [
+    [
+     [
+      "shop-61",
+      0,
+      2.8
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-61"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Puts it back on the table",
+    "Puts it in his right pocket",
+    "Puts it in his left pocket",
+    "Opens it",
+    "Puts it in a bag"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "left-pocket",
+   "type": "choice",
+   "q": "The man fills two front pockets. What goes in the left one?",
+   "views": [
+    [
+     [
+      "shop-61",
+      10.7,
+      14.7
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-61"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "A small white and orange box",
+    "A black computer mouse",
+    "A brown cardboard box",
+    "A roll of tape",
+    "A silver bottle"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "cap-pocket",
+   "type": "choice",
+   "q": "The man in the cap picks up three things. Which one does he keep?",
+   "views": [
+    [
+     [
+      "shop-56",
+      5.6,
+      8.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-56"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The small black one",
+    "The small white box",
+    "The flat white and orange box",
+    "All three",
+    "None of them"
+   ],
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
+  },
+  {
+   "id": "three-bagged",
+   "type": "list",
+   "q": "List the three things the man puts in his bag, in order.",
+   "views": [
+    [
+     [
+      "shop-69",
+      1.2,
+      7.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-69"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": [
+    "silver bottle",
+    "orange box",
+    "small brown box"
+   ],
+   "accept": [
+    [
+     "silver bottle",
+     "steel bottle",
+     "metal bottle",
+     "silver flask",
+     "steel flask",
+     "metal flask",
+     "silver water bottle",
+     "steel water bottle"
+    ],
+    [
+     "orange box",
+     "orange packet",
+     "orange package",
+     "orange carton"
+    ],
+    [
+     "brown box",
+     "cardboard box",
+     "brown parcel",
+     "brown package",
+     "brown carton"
+    ]
+   ],
+   "ordered": true,
+   "rule": "List them in order. Colour and kind of thing are enough."
+  },
+  {
+   "id": "two-bottles",
+   "type": "list",
+   "q": "The man picks up two bottles, one after the other. List their colours in order.",
+   "views": [
+    [
+     [
+      "shop-60",
+      1,
+      8.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-60"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": [
+    "silver",
+    "blue"
+   ],
+   "accept": [
+    [
+     "silver",
+     "steel",
+     "grey",
+     "gray",
+     "metallic",
+     "metal"
+    ],
+    [
+     "blue"
+    ]
+   ],
+   "ordered": true,
+   "rule": "List them in order."
+  },
+  {
+   "id": "parcel-held",
+   "type": "duration",
+   "q": "How long does the man hold the big white parcel?",
+   "views": [
+    [
+     [
+      "shop-19",
+      56.5,
+      64
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-19"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 8,
+   "within": 2,
+   "unit": "seconds",
+   "rule": "From lifting it off the table to letting go of it. Give the time in seconds."
+  },
+  {
+   "id": "phone-held",
+   "type": "duration",
+   "q": "How long does the man hold the smartphone?",
+   "views": [
+    [
+     [
+      "shop-78",
+      39,
+      49.2
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-78"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": 10,
+   "within": 2,
+   "unit": "seconds",
+   "rule": "From lifting it off the table to putting it back. Give the time in seconds."
+  },
+  {
+   "id": "carried-back",
+   "type": "yes_no",
+   "q": "When the man in the cap walks back from the far end of the room, is he still holding things from the table?",
+   "views": [
+    [
+     [
+      "shop-68",
+      16.6,
+      20.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-68"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": "yes",
+   "rule": "Answer from this footage only."
+  },
+  {
+   "id": "worn",
+   "type": "yes_no",
+   "q": "Does the man put the motorcycle helmet on his head?",
+   "views": [
+    [
+     [
+      "shop-66",
+      0.5,
+      6.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-66"
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "value": "no",
+   "complete": "watched",
+   "rule": "Answer from this footage only."
+  },
+  {
+   "id": "kettle-price",
+   "type": "choice",
+   "q": "Somebody puts an electric kettle in a bag. How much does it cost?",
+   "views": [
+    [
+     [
+      "shop-18",
+      3.2,
+      5.2
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "799 rupees",
+    "1,199 rupees",
+    "1,499 rupees",
+    "2,299 rupees"
+   ],
+   "value": "cant_tell",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\".",
+   "complete": "watched"
+  },
+  {
+   "id": "parcel-inside",
+   "type": "choice",
+   "q": "A man in a pale blue shirt pushes a big white parcel into a blue bag. What's in the parcel?",
+   "views": [
+    [
+     [
+      "shop-43",
+      1,
+      11
+     ]
+    ]
+   ],
+   "wide": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Clothes",
+    "Books",
+    "A pair of shoes",
+    "A kettle"
+   ],
+   "value": "cant_tell",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\".",
+   "complete": "watched"
+  },
+  {
+   "id": "pink-bagged",
+   "type": "choice",
+   "q": "What does the woman put in a bag before she walks off?",
+   "views": [
+    [
+     [
+      "shop-40",
+      1.7,
+      20.7
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-40"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "The drinking glass",
+    "A flat white box",
+    "The white and orange box",
+    "A silver bottle"
+   ],
+   "value": "didnt_happen",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\".",
+   "complete": "watched"
+  },
+  {
+   "id": "phone-pocket",
+   "type": "choice",
+   "q": "Which pocket does the man put the smartphone in?",
+   "views": [
+    [
+     [
+      "shop-78",
+      38,
+      49.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-78"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "Front left",
+    "Front right",
+    "Back left",
+    "Back right",
+    "His shirt pocket"
+   ],
+   "value": "didnt_happen",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\".",
+   "complete": "watched"
+  },
+  {
+   "id": "silver-hidden",
+   "type": "choice",
+   "q": "Where does the man hide the tall silver bottle he picks up?",
+   "views": [
+    [
+     [
+      "shop-33",
+      0,
+      8.2
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "shop-33"
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "options": [
+    "In a bag",
+    "Under his shirt",
+    "In a trouser pocket",
+    "Behind the blinds"
+   ],
+   "value": "didnt_happen",
+   "rule": "If what's asked about never happened, the answer is \"didn't happen\".",
+   "complete": "watched"
+  }
+ ],
+ "sets": {}
+}

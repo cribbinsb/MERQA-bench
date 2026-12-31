@@ -9,6 +9,7 @@ Its "url" can have {} where the path goes, without the first folder.
 "at" lists moments on one clip. For find_one, more than one means any of them is right. When several cameras show the
 same moment, "views" does the same with [[clip, start, end], ...] for each moment.
 "in" names the set to search. "wide": true searches all of the source's clips, and otherwise it's just the one clip.
+"ignore" lists unclear moments, as [clip, start, end], which count neither way when finding.
 "origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
 Or "scope" lists the footage to search, as [clip] or [clip, start, end].
 "label" is the question's id in the set it was made from, and "split" the part of that set it was in.
@@ -104,6 +105,8 @@ def add(out, d):
             q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
             if x.get("in_words"):
                 ans["in_words"] = x["in_words"]
+        if x.get("ignore"):
+            ans["ignore"] = [{"clip": c, "start": s, "end": round(min(e, end(c)), 2)} for c, s, e in x["ignore"]]
         if x["type"] == "choice":
             opts = list(x["options"])
             rng_for(f"options {x['id']}").shuffle(opts)
