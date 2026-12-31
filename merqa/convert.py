@@ -53,7 +53,7 @@ def look(path):
         if not fps or abs(real[0] / fps - 1) > 0.02:
             fps, rate = real[0], f"{real[0]:.6f}"
         seconds = seconds or real[1]
-    return {"size": (v["width"], v["height"]), "codec": v["codec_name"], "fps": fps, "rate": rate, "seconds": seconds or float(d["format"]["duration"]), "audio": a and a["codec_name"]}
+    return {"size": (v["width"], v["height"]), "codec": v["codec_name"], "fps": fps, "rate": rate, "seconds": seconds or float(d["format"]["duration"]), "claims": float(d["format"].get("duration") or 0), "audio": a and a["codec_name"]}
 
 
 def starts(ds):
@@ -101,6 +101,8 @@ def one(src, dst, h264=False, keys=()):
     tmp, info = dst.with_name(dst.name + ".part"), look(src)
     info["hidden"] = info["audio"] and hidden(src) > 0.1  # joined files would play it, so that sound is encoded again without it
     info["shuffled"] = shuffled(src)
+    if info["claims"] - info["seconds"] > 5:
+        print(f"warning: {src} says it lasts {info['claims']:.0f} s, but its picture stops after {info['seconds']:.0f} s. It may be cut short", flush=True)
     r = subprocess.run(command(src, tmp, info, h264, keys=keys), capture_output=True, text=True)
     if r.returncode:
         raise RuntimeError(r.stderr.strip()[-300:])
