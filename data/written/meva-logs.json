@@ -17417,7 +17417,7 @@
    ]
   },
   {
-   "id": "log-fae7e360",
+   "id": "log-a881f3b7",
    "type": "choice",
    "q": "Here's the badge log for the red door with the glass panes. What did the person who came in on row 23 have on or with them?",
    "rule": "Go by the recording at that time.",
@@ -17467,7 +17467,7 @@
    "checked": "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes.",
    "table": {
     "title": "Badge log, red door",
-    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds. It also runs between the recordings.",
+    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds.",
     "columns": [
      "time",
      "badge"
@@ -17563,7 +17563,7 @@
      ],
      [
       "2018-03-07T22:18:01Z",
-      "Badge 425"
+      "Badge 123"
      ],
      [
       "2018-03-07T22:26:25Z",
@@ -17636,7 +17636,7 @@
    ]
   },
   {
-   "id": "log-59d5430b",
+   "id": "log-3d0e5d44",
    "type": "yes_no",
    "q": "Here's the badge log for the red door with the glass panes. Does the person who came in on row 8 go out again by this door before the last recording ends?",
    "rule": "Going out needs no badge, so the log doesn't show it.",
@@ -17686,7 +17686,7 @@
    "checked": "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes.",
    "table": {
     "title": "Badge log, red door",
-    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds. It also runs between the recordings.",
+    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds.",
     "columns": [
      "time",
      "badge"
@@ -17722,7 +17722,7 @@
      ],
      [
       "2018-03-07T17:15:00Z",
-      "Badge 415"
+      "Badge 75"
      ],
      [
       "2018-03-07T21:51:25Z",
@@ -17849,7 +17849,7 @@
    "value": "cant_tell"
   },
   {
-   "id": "log-d62cc92c",
+   "id": "log-b2b8aa34",
    "type": "count",
    "q": "Here's the badge log for the red door with the glass panes. How many people came in on the opening that row 1 is for?",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. ",
@@ -17887,7 +17887,7 @@
    "checked": "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes.",
    "table": {
     "title": "Badge log, red door",
-    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds. It also runs between the recordings.",
+    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds.",
     "columns": [
      "time",
      "badge"
@@ -17895,7 +17895,7 @@
     "rows": [
      [
       "2018-03-09T15:24:51Z",
-      "Badge 410"
+      "Badge 52"
      ],
      [
       "2018-03-09T15:39:33Z",
@@ -17926,9 +17926,9 @@
    "value": "cant_tell"
   },
   {
-   "id": "log-b8a8e906",
+   "id": "log-3b0dc980",
    "type": "yes_no",
-   "q": "Badge 442 is in this log for the red door with the glass panes twice, on rows 7 and 8. Did the same person come in both times?",
+   "q": "Badge 201 is in this log for the red door with the glass panes twice, on rows 7 and 8. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -17977,7 +17977,7 @@
    "checked": "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes.",
    "table": {
     "title": "Badge log, red door",
-    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds. It also runs between the recordings.",
+    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds.",
     "columns": [
      "time",
      "badge"
@@ -18009,11 +18009,11 @@
      ],
      [
       "2018-03-07T16:11:48Z",
-      "Badge 442"
+      "Badge 201"
      ],
      [
       "2018-03-07T18:15:00Z",
-      "Badge 442"
+      "Badge 201"
      ],
      [
       "2018-03-07T21:51:24Z",
@@ -18140,7 +18140,7 @@
    "value": "cant_tell"
   },
   {
-   "id": "log-d39af768",
+   "id": "log-f5502c6f",
    "type": "yes_no",
    "q": "Here's the badge log for the red door with the glass panes. Does the person who came in on row 1 go out again by this door before the last recording ends?",
    "rule": "Going out needs no badge, so the log doesn't show it.",
@@ -18178,7 +18178,7 @@
    "checked": "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes.",
    "table": {
     "title": "Badge log, red door",
-    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds. It also runs between the recordings.",
+    "about": "Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone who comes in should show their own. Going out needs no badge. The log's clock agrees with the recordings' to within 2 seconds.",
     "columns": [
      "time",
      "badge"
@@ -18186,7 +18186,7 @@
     "rows": [
      [
       "2018-03-09T15:26:41Z",
-      "Badge 419"
+      "Badge 87"
      ],
      [
       "2018-03-09T15:39:35Z",
@@ -19238,9 +19238,9 @@
    "value": "no"
   },
   {
-   "id": "log-716f56db",
+   "id": "log-aad4bc1c",
    "type": "yes_no",
-   "q": "Badge 451 is in this log for the red door with the glass panes twice, on rows 9 and 25. Did the same person come in both times?",
+   "q": "Badge 216 is in this log for the red door with the glass panes twice, on rows 9 and 25. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -19329,7 +19329,7 @@
      ],
      [
       "2018-03-07T21:52:54Z",
-      "Badge 451"
+      "Badge 216"
      ],
      [
       "2018-03-07T21:54:54Z",
@@ -19393,7 +19393,7 @@
      ],
      [
       "2018-03-07T22:26:46Z",
-      "Badge 451"
+      "Badge 216"
      ],
      [
       "2018-03-07T22:28:15Z",
@@ -19460,9 +19460,9 @@
    "value": "yes"
   },
   {
-   "id": "log-1de7be00",
+   "id": "log-567a1234",
    "type": "yes_no",
-   "q": "Badge 414 is in this log for the red door with the glass panes twice, on rows 8 and 29. Did the same person come in both times?",
+   "q": "Badge 68 is in this log for the red door with the glass panes twice, on rows 8 and 29. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -19547,7 +19547,7 @@
      ],
      [
       "2018-03-07T21:51:25Z",
-      "Badge 414"
+      "Badge 68"
      ],
      [
       "2018-03-07T21:52:54Z",
@@ -19631,7 +19631,7 @@
      ],
      [
       "2018-03-07T22:28:15Z",
-      "Badge 414"
+      "Badge 68"
      ],
      [
       "2018-03-07T22:30:57Z",
@@ -19682,9 +19682,9 @@
    "value": "yes"
   },
   {
-   "id": "log-3d59bfa1",
+   "id": "log-c41ec160",
    "type": "yes_no",
-   "q": "Badge 464 is in this log for the red door with the glass panes twice, on rows 6 and 8. Did the same person come in both times?",
+   "q": "Badge 266 is in this log for the red door with the glass panes twice, on rows 6 and 8. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -19755,7 +19755,7 @@
      ],
      [
       "2018-03-11T20:15:36Z",
-      "Badge 464"
+      "Badge 266"
      ],
      [
       "2018-03-11T20:35:40Z",
@@ -19763,7 +19763,7 @@
      ],
      [
       "2018-03-11T20:38:26Z",
-      "Badge 464"
+      "Badge 266"
      ],
      [
       "2018-03-11T20:40:33Z",
@@ -19790,9 +19790,9 @@
    "value": "yes"
   },
   {
-   "id": "log-eb47ef37",
+   "id": "log-bf025109",
    "type": "yes_no",
-   "q": "Badge 416 is in this log for the red door with the glass panes twice, on rows 8 and 26. Did the same person come in both times?",
+   "q": "Badge 345 is in this log for the red door with the glass panes twice, on rows 8 and 26. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -19849,54 +19849,50 @@
     "rows": [
      [
       "2018-03-07T16:09:11Z",
-      "Badge 191"
-     ],
-     [
-      "2018-03-07T16:09:12Z",
       "Badge 80"
      ],
      [
-      "2018-03-07T16:09:13Z",
+      "2018-03-07T16:09:12Z",
       "Badge 63"
      ],
      [
-      "2018-03-07T16:09:15Z",
-      "Badge 183"
+      "2018-03-07T16:09:13Z",
+      "Badge 395"
      ],
      [
-      "2018-03-07T16:09:16Z",
+      "2018-03-07T16:09:15Z",
       "Badge 53"
      ],
      [
+      "2018-03-07T16:09:16Z",
+      "Badge 286"
+     ],
+     [
       "2018-03-07T16:09:18Z",
-      "Badge 264"
+      "Badge 319"
      ],
      [
-      "2018-03-07T16:11:49Z",
-      "Badge 320"
-     ],
-     [
-      "2018-03-07T21:51:24Z",
-      "Badge 416"
-     ],
-     [
-      "2018-03-07T21:52:53Z",
+      "2018-03-07T16:11:50Z",
       "Badge 133"
      ],
      [
-      "2018-03-07T21:53:41Z",
-      "Badge 42"
+      "2018-03-07T21:51:25Z",
+      "Badge 345"
      ],
      [
-      "2018-03-07T21:54:52Z",
+      "2018-03-07T21:52:54Z",
       "Badge 25"
      ],
      [
-      "2018-03-07T21:55:53Z",
+      "2018-03-07T21:53:41Z",
+      "Badge 215"
+     ],
+     [
+      "2018-03-07T21:54:53Z",
       "Badge 91"
      ],
      [
-      "2018-03-07T21:55:55Z",
+      "2018-03-07T21:55:54Z",
       "Badge 136"
      ],
      [
@@ -19905,108 +19901,112 @@
      ],
      [
       "2018-03-07T21:55:58Z",
-      "Badge 190"
+      "Badge 371"
      ],
      [
       "2018-03-07T21:55:59Z",
-      "Badge 182"
+      "Badge 181"
      ],
      [
       "2018-03-07T21:56:01Z",
-      "Badge 325"
+      "Badge 337"
+     ],
+     [
+      "2018-03-07T21:56:02Z",
+      "Badge 382"
      ],
      [
       "2018-03-07T21:57:41Z",
-      "Badge 391"
-     ],
-     [
-      "2018-03-07T21:58:42Z",
       "Badge 97"
      ],
      [
-      "2018-03-07T22:02:51Z",
-      "Badge 362"
+      "2018-03-07T21:58:42Z",
+      "Badge 361"
      ],
      [
-      "2018-03-07T22:02:52Z",
+      "2018-03-07T22:02:50Z",
       "Badge 127"
      ],
      [
+      "2018-03-07T22:02:52Z",
+      "Badge 246"
+     ],
+     [
       "2018-03-07T22:04:37Z",
-      "Badge 364"
-     ],
-     [
-      "2018-03-07T22:07:08Z",
-      "Badge 215"
-     ],
-     [
-      "2018-03-07T22:26:24Z",
-      "Badge 344"
-     ],
-     [
-      "2018-03-07T22:26:25Z",
-      "Badge 20"
-     ],
-     [
-      "2018-03-07T22:26:44Z",
-      "Badge 416"
-     ],
-     [
-      "2018-03-07T22:28:15Z",
-      "Badge 192"
-     ],
-     [
-      "2018-03-07T22:30:54Z",
-      "Badge 282"
-     ],
-     [
-      "2018-03-07T22:32:28Z",
-      "Badge 174"
-     ],
-     [
-      "2018-03-07T22:32:29Z",
       "Badge 297"
      ],
      [
-      "2018-03-07T22:32:51Z",
+      "2018-03-07T22:07:10Z",
+      "Badge 356"
+     ],
+     [
+      "2018-03-07T22:26:24Z",
+      "Badge 20"
+     ],
+     [
+      "2018-03-07T22:26:26Z",
+      "Badge 191"
+     ],
+     [
+      "2018-03-07T22:26:45Z",
+      "Badge 345"
+     ],
+     [
+      "2018-03-07T22:28:16Z",
+      "Badge 281"
+     ],
+     [
+      "2018-03-07T22:30:56Z",
+      "Badge 174"
+     ],
+     [
+      "2018-03-07T22:32:27Z",
+      "Badge 296"
+     ],
+     [
+      "2018-03-07T22:32:28Z",
       "Badge 73"
      ],
      [
-      "2018-03-07T22:33:56Z",
-      "Badge 303"
+      "2018-03-07T22:32:51Z",
+      "Badge 201"
      ],
      [
-      "2018-03-07T22:39:40Z",
+      "2018-03-07T22:33:54Z",
       "Badge 85"
      ],
      [
-      "2018-03-07T22:39:41Z",
+      "2018-03-07T22:39:38Z",
       "Badge 171"
      ],
      [
-      "2018-03-07T22:39:43Z",
-      "Badge 336"
+      "2018-03-07T22:39:39Z",
+      "Badge 274"
      ],
      [
-      "2018-03-07T22:39:44Z",
-      "Badge 188"
+      "2018-03-07T22:39:40Z",
+      "Badge 324"
      ],
      [
-      "2018-03-07T22:39:46Z",
+      "2018-03-07T22:39:42Z",
       "Badge 180"
      ],
      [
-      "2018-03-07T22:39:47Z",
+      "2018-03-07T22:39:43Z",
       "Badge 27"
+     ],
+     [
+      "2018-03-07T22:39:45Z",
+      "Badge 42"
      ]
     ]
    },
    "value": "no"
   },
   {
-   "id": "log-c4d3eaaa",
+   "id": "log-a8e08b30",
    "type": "yes_no",
-   "q": "Badge 479 is in this log for the red door with the glass panes twice, on rows 10 and 29. Did the same person come in both times?",
+   "q": "Badge 370 is in this log for the red door with the glass panes twice, on rows 10 and 29. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -20063,168 +20063,168 @@
     "rows": [
      [
       "2018-03-07T16:09:12Z",
-      "Badge 365"
+      "Badge 223"
      ],
      [
       "2018-03-07T16:09:13Z",
-      "Badge 394"
-     ],
-     [
-      "2018-03-07T16:09:14Z",
       "Badge 30"
      ],
      [
-      "2018-03-07T16:09:16Z",
+      "2018-03-07T16:09:14Z",
       "Badge 61"
      ],
      [
+      "2018-03-07T16:09:15Z",
+      "Badge 197"
+     ],
+     [
       "2018-03-07T16:09:17Z",
-      "Badge 198"
+      "Badge 225"
      ],
      [
-      "2018-03-07T16:09:19Z",
-      "Badge 347"
-     ],
-     [
-      "2018-03-07T16:11:49Z",
-      "Badge 241"
-     ],
-     [
-      "2018-03-07T21:51:25Z",
-      "Badge 302"
-     ],
-     [
-      "2018-03-07T21:52:55Z",
+      "2018-03-07T16:09:18Z",
       "Badge 240"
      ],
      [
-      "2018-03-07T21:54:52Z",
-      "Badge 479"
+      "2018-03-07T16:11:49Z",
+      "Badge 359"
      ],
      [
-      "2018-03-07T21:55:54Z",
+      "2018-03-07T21:51:25Z",
+      "Badge 239"
+     ],
+     [
+      "2018-03-07T21:52:54Z",
       "Badge 140"
      ],
      [
-      "2018-03-07T21:55:56Z",
-      "Badge 345"
+      "2018-03-07T21:54:52Z",
+      "Badge 370"
      ],
      [
-      "2018-03-07T21:55:57Z",
+      "2018-03-07T21:55:53Z",
+      "Badge 304"
+     ],
+     [
+      "2018-03-07T21:55:54Z",
       "Badge 27"
      ],
      [
-      "2018-03-07T21:55:58Z",
+      "2018-03-07T21:55:56Z",
       "Badge 132"
      ],
      [
-      "2018-03-07T21:56:00Z",
-      "Badge 199"
-     ],
-     [
-      "2018-03-07T21:56:00Z",
+      "2018-03-07T21:55:58Z",
       "Badge 59"
      ],
      [
-      "2018-03-07T21:57:41Z",
+      "2018-03-07T21:55:59Z",
+      "Badge 198"
+     ],
+     [
+      "2018-03-07T21:56:01Z",
       "Badge 111"
      ],
      [
-      "2018-03-07T21:58:44Z",
+      "2018-03-07T21:57:40Z",
       "Badge 72"
      ],
      [
-      "2018-03-07T22:02:51Z",
-      "Badge 196"
-     ],
-     [
-      "2018-03-07T22:02:52Z",
-      "Badge 399"
-     ],
-     [
-      "2018-03-07T22:04:39Z",
+      "2018-03-07T21:58:43Z",
       "Badge 186"
      ],
      [
-      "2018-03-07T22:05:25Z",
-      "Badge 20"
+      "2018-03-07T21:58:57Z",
+      "Badge 212"
      ],
      [
-      "2018-03-07T22:05:26Z",
-      "Badge 213"
+      "2018-03-07T21:58:58Z",
+      "Badge 148"
      ],
      [
-      "2018-03-07T22:07:08Z",
+      "2018-03-07T22:02:51Z",
+      "Badge 288"
+     ],
+     [
+      "2018-03-07T22:02:52Z",
+      "Badge 318"
+     ],
+     [
+      "2018-03-07T22:04:37Z",
       "Badge 54"
      ],
      [
-      "2018-03-07T22:26:25Z",
-      "Badge 392"
-     ],
-     [
-      "2018-03-07T22:26:27Z",
-      "Badge 28"
-     ],
-     [
-      "2018-03-07T22:26:46Z",
-      "Badge 144"
-     ],
-     [
-      "2018-03-07T22:28:16Z",
-      "Badge 311"
-     ],
-     [
-      "2018-03-07T22:30:56Z",
-      "Badge 479"
-     ],
-     [
-      "2018-03-07T22:32:28Z",
-      "Badge 244"
-     ],
-     [
-      "2018-03-07T22:32:29Z",
-      "Badge 158"
-     ],
-     [
-      "2018-03-07T22:32:52Z",
-      "Badge 142"
-     ],
-     [
-      "2018-03-07T22:33:56Z",
-      "Badge 368"
-     ],
-     [
-      "2018-03-07T22:39:40Z",
-      "Badge 137"
-     ],
-     [
-      "2018-03-07T22:39:41Z",
-      "Badge 269"
-     ],
-     [
-      "2018-03-07T22:39:42Z",
+      "2018-03-07T22:07:08Z",
       "Badge 230"
      ],
      [
-      "2018-03-07T22:39:44Z",
+      "2018-03-07T22:26:25Z",
+      "Badge 28"
+     ],
+     [
+      "2018-03-07T22:26:26Z",
+      "Badge 144"
+     ],
+     [
+      "2018-03-07T22:26:45Z",
+      "Badge 249"
+     ],
+     [
+      "2018-03-07T22:28:16Z",
+      "Badge 243"
+     ],
+     [
+      "2018-03-07T22:30:55Z",
+      "Badge 370"
+     ],
+     [
+      "2018-03-07T22:32:28Z",
+      "Badge 158"
+     ],
+     [
+      "2018-03-07T22:32:29Z",
+      "Badge 142"
+     ],
+     [
+      "2018-03-07T22:32:53Z",
+      "Badge 367"
+     ],
+     [
+      "2018-03-07T22:33:55Z",
+      "Badge 137"
+     ],
+     [
+      "2018-03-07T22:39:39Z",
+      "Badge 294"
+     ],
+     [
+      "2018-03-07T22:39:41Z",
+      "Badge 284"
+     ],
+     [
+      "2018-03-07T22:39:42Z",
       "Badge 46"
      ],
      [
+      "2018-03-07T22:39:43Z",
+      "Badge 369"
+     ],
+     [
       "2018-03-07T22:39:45Z",
-      "Badge 397"
+      "Badge 122"
      ],
      [
       "2018-03-07T22:39:46Z",
-      "Badge 122"
+      "Badge 20"
      ]
     ]
    },
    "value": "no"
   },
   {
-   "id": "log-41686060",
+   "id": "log-5388de3d",
    "type": "yes_no",
-   "q": "Badge 456 is in this log for the red door with the glass panes twice, on rows 39 and 63. Did the same person come in both times?",
+   "q": "Badge 234 is in this log for the red door with the glass panes twice, on rows 39 and 63. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -20475,7 +20475,7 @@
      ],
      [
       "2018-03-09T15:39:34Z",
-      "Badge 456"
+      "Badge 234"
      ],
      [
       "2018-03-09T15:43:16Z",
@@ -20571,7 +20571,7 @@
      ],
      [
       "2018-03-15T19:41:06Z",
-      "Badge 456"
+      "Badge 234"
      ],
      [
       "2018-03-15T19:42:29Z",
@@ -20582,9 +20582,9 @@
    "value": "no"
   },
   {
-   "id": "log-47970ca7",
+   "id": "log-40da8d60",
    "type": "yes_no",
-   "q": "Badge 477 is in this log for the red door with the glass panes twice, on rows 26 and 65. Did the same person come in both times?",
+   "q": "Badge 320 is in this log for the red door with the glass panes twice, on rows 26 and 65. Did the same person come in both times?",
    "rule": "Go by how they look in the recordings.",
    "scope": [
     [
@@ -20783,7 +20783,7 @@
      ],
      [
       "2018-03-07T22:28:17Z",
-      "Badge 477"
+      "Badge 320"
      ],
      [
       "2018-03-07T22:30:56Z",
@@ -20939,7 +20939,7 @@
      ],
      [
       "2018-03-15T19:42:28Z",
-      "Badge 477"
+      "Badge 320"
      ]
     ]
    },

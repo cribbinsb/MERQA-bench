@@ -159,7 +159,7 @@ def badge_log(m, s, rng, tail=0, nobody=0, none=0, fixed=0, sure=(), shown=None,
     free = [o for o in ins if o not in odd and o not in sure and o not in never]
     without = rng.sample(free, none) + list(never)
     followed = rng.sample([o for o in free if o["in"] > 1 and o not in without], tail)
-    pool = [f"Badge {n}" for n in rng.sample(range(10, 400), 250)]
+    pool = [b for b in (f"Badge {n}" for n in rng.sample(range(10, 400), 250)) if b not in (shown or {}).values()]
     rows = []
     for o in ins:
         k = 0 if o in without else rng.randint(1, o["in"] - 1) if o in followed else o["in"]
@@ -315,8 +315,8 @@ def people(m, S):
         c = next(c for c in s.clips if c.startswith(f"meva-2018-03-{clip}-"))
         when = utc(s.at(c, late))
         row = next((n for n, r in enumerate(t["rows"]) if r[0] > when), len(t["rows"]))
-        t["rows"].insert(row, [when, f"Badge {rng.randint(400, 480)}"])
-        t["about"] += " It also runs between the recordings."
+        used = {r[-1] for r in t["rows"]}
+        t["rows"].insert(row, [when, rng.choice([b for b in (f"Badge {n}" for n in range(10, 400)) if b not in used])])
         row += 1
         if ask == "clothes":
             m.add(s, "clothes", "choice", f"Here's the badge log for {s.where}. What did the person who came in on row {row} have on or with them?", "Go by the recording at that time.", t, rng, value="cant_tell",
@@ -338,7 +338,7 @@ def people(m, S):
     for name, a, b, same in TWICE:
         s, rng = S["red", name], random.Random(f"twice {name} {a} {b}")
         os = [s.get(*a), s.get(*b)]
-        badge = f"Badge {rng.randint(400, 480)}"
+        badge = f"Badge {rng.randint(10, 399)}"
         t, true, *_ = badge_log(m, s, rng, nobody=1, sure=os, shown={(o["clip"], o["start"]): badge for o in os})
         twice(m, s, t, rows_where(true, lambda x: any(x["opening"] is o for o in os)), "yes" if same else "no", rng)
 
