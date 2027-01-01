@@ -19,7 +19,7 @@ import shutil
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from . import evidence, ondemand, picture, sequence, verify
+from . import evidence, ondemand, picture, sequence, transcript, verify
 from .data import digest, read_json, write_json
 from .repair import IN_CLIP, join, other_views, shown
 from .taxonomy import MOMENTS
@@ -126,6 +126,8 @@ def claim(q, a, value, events, all_of_it):
         return "The marked moment shows the very same one that the question points at, not just one of the same kind."
     if q["type"] in MOMENTS or events and WHOLE_ONLY.search(q["question"]) or q["type"] == "count" and events:
         return "Every marked moment shows what the question describes. Judge only that. You aren't shown the rest, so ignore whether these are all of them, the first, the last or the most."
+    if q["type"] == "transcribe":
+        return f"What's said is:\n{transcript.text(value)}"
     if q["type"] == "choose_all" and isinstance(value, list):
         return ("The answer is all of these, and no others: " if all_of_it else "Each of these is shown. You aren't shown the rest, so ignore whether other options are right too: ") + "; ".join(f"{v}: {q['options'][v]}" for v in value)
     return f"The answer is {value}: {q['options'][value]}" if q.get("options") else f"The answer is {value[0] if isinstance(value, list) else value}."

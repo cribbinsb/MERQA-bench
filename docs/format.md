@@ -136,6 +136,10 @@ If an earlier part changes, every later part gets a new version too, because wha
 
 The type `alert` is a rule that's given before its footage plays. Its events, optional moments and complete labels are kept as for `find_all`. If the rule never comes true, `events` is empty. It can't be part of a sequence or the hard set. `provenance.alert_of` names the question it was made from, if there was one. [scoring.md](scoring.md#standing-alerts) says how it's scored.
 
+### Transcriptions
+
+The type `transcribe` asks for every word said in one part of one clip. The part starts and ends where nobody is talking. It can't be part of a sequence or the hard set. [scoring.md](scoring.md#transcription) says how it's scored.
+
 ## Answer
 
 ```json
@@ -149,6 +153,7 @@ The type `alert` is a rule that's given before its footage plays. Its events, op
 - **`ignore`**: unclear moments. Finding one is neither right nor wrong.
 - **`value`**: the answer, for types other than `find`. For a `list`, a list. `cant_tell` and `didnt_happen` are allowed for every type. A `find` question about something that never happened has no events.
 - **`value`** of a `choose_all` is a list of the right letters, in order: at least one, and never all of them. Its events are the right options' moments. The wrong options must be known not to happen in the scope, so it needs `provenance.complete`.
+- **`value`** of a `transcribe` is the text, or a list of turns in order, each with a `speaker` and a `text`, if speakers are to be kept apart. Speakers are A, B, C and so on. It can't be `cant_tell`, and needs `provenance.complete`.
 - **`met`**, on a view of an `alert`'s event, is when the rule was met, in clip time. It's given for rules with a time limit. Without it, the rule was met when the event started.
 - **`evidence`**: `all` if every event is needed to support the answer. The default is any one. On a `count`, `any` means that the events only say where to look, so there needn't be one for each thing counted.
 - **`within`**: the margin. For a `duration`, in its unit. For a `find_one` that asks when, in seconds. Its event then has a view for every recording from there that was running, and the ones that show it come first.
@@ -156,7 +161,7 @@ The type `alert` is a rule that's given before its footage plays. Its events, op
 - **`accept`**, **`reject`**: the wordings that a `short_answer` or `list` is marked against. All the words of one wording must be in the reply. `a|b` means either word, and `=` at the start means there may be nothing else. For a `list`, `accept` has one list of wordings for each item.
 - **`ordered`**: for a `list`, whether the order counts.
 - **`in_words`**: what the right moment shows, for a part of a [multi-part question](#multi-part-questions).
-- **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last, a count or an alert need it, and so do the answers "no", "can't tell" and "didn't happen", and a `find_one` with no events.
+- **`provenance.complete`** says who vouches that nothing was missed: `source` or `watched`. Questions asking for all, first, last, a count, a transcript or an alert need it, and so do the answers "no", "can't tell" and "didn't happen", and a `find_one` with no events.
 - **`provenance.route`** says how the question was made: `generated` from labels, `imported`, `converted` from an earlier question, or `written`.
 - **`provenance.origin`** names an entry in `origins.json`, and `provenance.source_label` is the question's id in the original dataset. `provenance.split` is the part of that dataset it was in, where that's known.
 - **`provenance.checked`** is how the writer checked the answer. It isn't a review.

@@ -9,7 +9,7 @@ from pathlib import Path
 from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, suspects, verify
 from .data import Dataset, read_json, write_json
 from .score import alone, compare, score_all
-from .taxonomy import AXES, PROFILES, place, supported
+from .taxonomy import AXES, OWN_TRACK, PROFILES, place, supported
 
 
 def load(a, answers=True, every=None):
@@ -216,9 +216,9 @@ def cmd_reviewed(a):
 def cmd_stats(a):
     ds = load(a, False)
     many = sequence.groups(ds)
-    rows = [place(ds, q) for q in ds.questions.values() if not q.get("sequence") and q["type"] != "alert"]
-    alerts = sum(q["type"] == "alert" for q in ds.questions.values())
-    print(len(rows), "questions" + (f", and {alerts} standing alerts, which aren't counted below" if alerts else "") + (f", and {len(many)} sequences with {sum(map(len, many.values()))} parts, which aren't counted below" if many else ""))
+    rows = [place(ds, q) for q in ds.questions.values() if not q.get("sequence") and q["type"] not in OWN_TRACK]
+    alerts, said = (sum(q["type"] == t for q in ds.questions.values()) for t in OWN_TRACK)
+    print(len(rows), "questions" + (f", and {alerts} standing alerts, which aren't counted below" if alerts else "") + (f", and {said} transcriptions, which aren't either" if said else "") + (f", and {len(many)} sequences with {sum(map(len, many.values()))} parts, which aren't counted below" if many else ""))
     for ax in ("category", *AXES, "type"):
         c = Counter(r[ax] for r in rows)
         print(f"{ax}: " + ", ".join(f"{k} {n} ({100 * n / max(1, len(rows)):.0f}%)" for k, n in c.most_common()))
@@ -255,12 +255,14 @@ def cmd_export(a):
     cols = {e["collection"] for q in qs for e in q["scope"] if "collection" in e}
     made = {codes.back[x["id"]]: x for x in out}
     many = [{"id": hide.code("m", s), "parts": [{"part": n, **made[i]} for n, i in enumerate(v, 1)]} for s, v in sequence.groups(ds).items() if v[0] in made]
-    single = [made[q["id"]] for q in qs if not q.get("sequence") and q["type"] != "alert"]
+    single = [made[q["id"]] for q in qs if not q.get("sequence") and q["type"] not in OWN_TRACK]
+    said = [made[q["id"]] for q in qs if q["type"] == "transcribe"]
     alerts = [made[q["id"]] for q in qs if q["type"] == "alert"]
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
     write_json(Path(a.out, "questions.json"), single)
     write_json(Path(a.out, "sequences.json"), many)  # apart, so that nobody asks a part by itself by mistake
     write_json(Path(a.out, "alerts.json"), alerts)  # apart too, as the footage has to be played in order
+    write_json(Path(a.out, "transcriptions.json"), said)  # and these, as they're scored apart
     told = {c: ds.told(c) for c in cols if c in ds.dates}  # recordings in these have their own start times, some of them made up
     whole = lambda c, e: {**({"clip": e} if isinstance(e, str) else e), **told[c][e if isinstance(e, str) else e["clip"]]} if c in told else e
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope([whole(c, e) for e in ds.collections[c]]) for c in sorted(cols)})
@@ -273,7 +275,7 @@ def cmd_export(a):
         cams[ds.clips[i]["dataset"]].add(ds.clips[i].get("camera"))
     sites = [{**v, "site": hide.code("p", d), "cameras": [c for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
     write_json(Path(a.out, "cameras.json"), sites)
-    print(f"{len(single)} of {sum(not q.get('sequence') and q['type'] != 'alert' for q in ds.questions.values())} questions, {len(alerts)} of {sum(q['type'] == 'alert' for q in ds.questions.values())} standing alerts, {len(many)} of {len(sequence.groups(ds))} sequences, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
+    print(f"{len(single)} of {sum(not q.get('sequence') and q['type'] not in OWN_TRACK for q in ds.questions.values())} questions, {len(alerts)} of {sum(q['type'] == 'alert' for q in ds.questions.values())} standing alerts, {len(said)} of {sum(q['type'] == 'transcribe' for q in ds.questions.values())} transcriptions, {len(many)} of {len(sequence.groups(ds))} sequences, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
     if bare := sum("picture" in q and "file" not in q["picture"] for q in out):
         print(f"{bare} questions have a picture that wasn't made. Give --media, the folder with the footage, to make them")
 
@@ -339,6 +341,9 @@ def show_score(res, title):
     if (x := res["alerts"])["n"]:
         num = lambda v, unit: "–" if v is None else (f"{v:,.0f}" if v >= 10 else f"{v:.2g}") + unit
         print(f"  Standing alerts, scored apart: told of {f(x['told'])}% of events, {num(x['false_per_hour'], '')} false alerts an hour, {num(x['delay'], ' s')} typical delay, on {x['answered']} of {x['n_in_range']} rules in range (of {x['n']}). {x['late']} too late to count")
+    if (x := res["transcripts"])["n"]:
+        print(f"  Transcription, scored apart: {f(x['score'])} on average, word error rate {f(x['error_rate'])}% over {x['words']:,} words, on {x['answered']} of {x['n_in_range']} in range (of {x['n']}). "
+              + ", ".join(f"{k.replace('_', ' ')} {f(v['error_rate'])}%" for k, v in x["kinds"].items() if v["n"]))
     if res["profile"].get("camera_layout"):
         print("  The system used the camera layouts.")
     if res["profile"].get("trained_on"):
@@ -391,7 +396,7 @@ def cmd_baselines(a):
     for b in baselines.BASELINES:
         res = score_all(ds, baselines.run(b, ds), samples=0)
         print(f"{b:12} {100 * (res['merqa'] or 0):5.1f}   " + "  ".join(f"{t} {100 * c['score']:.0f}" for t, c in res["axes"]["type"].items())
-              + (f"   alerts: told {100 * (x['told'] or 0):.0f}, false an hour {x['false_per_hour'] or 0:.3g}" if (x := res["alerts"])["n"] else ""), flush=True)
+              + (f"   alerts: told {100 * (x['told'] or 0):.0f}, false an hour {x['false_per_hour'] or 0:.3g}" if (x := res["alerts"])["n"] else "") + (f"   transcription: {100 * x['score']:.0f}" if (x := res["transcripts"])["n"] else ""), flush=True)
         if a.out:
             write_json(Path(a.out, f"{b}.jsonl"), baselines.run(b, ds))
 

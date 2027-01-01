@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,024 different candidate questions (8,704 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,024 different candidate questions (8,704 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -34,7 +34,9 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 106 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 25 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
-**The newest questions haven't had a blind check.** These are 221 of the questions, and all the alerts. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. More than half of the other 46 ask for short hand actions.
+121 transcriptions ask for every word said in part of a NOTSOFAR-1 meeting, or in all of it. Some ask for each speaker's words to be kept apart. They're marked by word error rate, [scored apart](docs/scoring.md#transcription), and not in the counts below.
+
+**The newest questions haven't had a blind check.** These are 221 of the questions, and all the alerts and transcriptions. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. More than half of the other 46 ask for short hand actions.
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
