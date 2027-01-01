@@ -1,0 +1,114 @@
+{
+ "sets": {},
+ "questions": [
+  {
+   "id": "half-17-04",
+   "type": "yes_no",
+   "q": "Are more people in the left half of the picture than in the other half, on average?",
+   "rule": "Count everyone who can be made out, including people who are standing still or partly hidden. Leave out reflections and pictures of people.",
+   "scope": [
+    [
+     "mot17-04"
+    ]
+   ],
+   "value": "yes",
+   "complete": "source",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "mot",
+   "checked": "Counted from MOTChallenge's labels, with three different limits for how much of somebody has to show. All three agree."
+  },
+  {
+   "id": "half-20-02",
+   "type": "yes_no",
+   "q": "Are more people in the right half of the picture than in the other half, on average?",
+   "rule": "Count everyone who can be made out, including people who are standing still or partly hidden. Leave out reflections and pictures of people.",
+   "scope": [
+    [
+     "mot20-02"
+    ]
+   ],
+   "value": "no",
+   "complete": "source",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "mot",
+   "checked": "Counted from MOTChallenge's labels, with three different limits for how much of somebody has to show. All three agree."
+  },
+  {
+   "id": "half-20-03",
+   "type": "yes_no",
+   "q": "Are more people in the right half of the picture than in the other half, on average?",
+   "rule": "Count everyone who can be made out, including people who are standing still or partly hidden. Leave out reflections and pictures of people.",
+   "scope": [
+    [
+     "mot20-03"
+    ]
+   ],
+   "value": "no",
+   "complete": "source",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "mot",
+   "checked": "Counted from MOTChallenge's labels, with three different limits for how much of somebody has to show. All three agree."
+  },
+  {
+   "id": "quarter-20-02",
+   "type": "choice",
+   "q": "During which of these are the most people in view, on average?",
+   "rule": "Count everyone who can be made out, including people who are standing still or partly hidden. Leave out reflections and pictures of people.",
+   "scope": [
+    [
+     "mot20-02"
+    ]
+   ],
+   "options": [
+    "From 1:15 to 1:30",
+    "From 0:15 to 0:30",
+    "From 0:30 to 0:45",
+    "From 1:30 to 1:45"
+   ],
+   "complete": "source",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "mot",
+   "checked": "Counted from MOTChallenge's labels, with three different limits for how much of somebody has to show. All three agree."
+  }
+ ]
+}

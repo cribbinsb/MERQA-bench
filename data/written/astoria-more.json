@@ -3611,6 +3611,239 @@
    "complete": "watched",
    "origin": "astoria-stays",
    "checked": "Claude looked at stills around both ends of the stay, and at others in between."
+  },
+  {
+   "id": "wait-van-red",
+   "type": "find_one",
+   "q": "Find a red car standing in the lane beside a parked van that has a back door open.",
+   "rule": "From when the red car stops until it moves off.",
+   "clip": "astoria-july",
+   "at": [
+    [
+     4248.5,
+     4258
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-van-two",
+   "type": "find_one",
+   "q": "Find two white cars standing one behind the other in the lane, as they wait beside a parked van with a back door open.",
+   "rule": "While both are standing still.",
+   "clip": "astoria-july",
+   "at": [
+    [
+     5313.5,
+     5332.5
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-van-two-long",
+   "type": "duration",
+   "q": "Between 1:28:20 and 1:29:10, two white cars wait one behind the other beside a parked van with a back door open. How long does the one behind stand still?",
+   "rule": "From stopping until starting to move off. Give the time in seconds.",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-july",
+      5313.5,
+      5335
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 21.5,
+   "within": 4,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-silver-long",
+   "type": "duration",
+   "q": "At about 7:36 a silver SUV stops in the lane, with nothing close in front of it. How long does it stand there?",
+   "rule": "From stopping until starting to move off. Give the time in seconds.",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-july",
+      456,
+      472.5
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 16.5,
+   "within": 4,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-silver-behind",
+   "type": "choice",
+   "q": "At about 7:36 a silver SUV stops in the lane. What has to stop behind it?",
+   "scope": [
+    [
+     "astoria-july"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-july",
+      464,
+      474
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "A white car",
+    "A yellow taxi",
+    "A red car",
+    "A bus",
+    "Nothing"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-queue-off",
+   "type": "find_one",
+   "q": "Find a silver people carrier and a black car behind it standing in a queue in the lane until the queue moves off.",
+   "rule": "While both are standing still.",
+   "clip": "astoria-jan14",
+   "at": [
+    [
+     4772,
+     4800.5
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-queue-long",
+   "type": "duration",
+   "q": "Between 1:19:20 and 1:20:10, a silver people carrier joins a queue, with a black car behind it. How long does the people carrier stand still?",
+   "rule": "From stopping until starting to move off. Give the time in seconds.",
+   "scope": [
+    [
+     "astoria-jan14"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "astoria-jan14",
+      4771,
+      4800.5
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 29.5,
+   "within": 4,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "astoria-stays",
+   "checked": "Claude looked at stills every second."
   }
  ]
 }

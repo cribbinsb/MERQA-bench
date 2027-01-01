@@ -4375,6 +4375,1362 @@
     ]
    ],
    "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "flow-red-door-09",
+   "type": "find_all",
+   "q": "Find every time two or more people go through the red door with the glass panes on one opening, on 9 March.",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Give each time from the door opening to it shutting.",
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+      12.7,
+      28
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+      240.5,
+      247
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-15-01-10-20-01-admin-G326",
+      43.4,
+      49.3
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+      82.5,
+      87.8
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+      196.8,
+      209
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+      269.5,
+      276.4
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "meva-2018-03-09-10-10-01-10-15-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-09-10-15-01-10-20-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-09-10-30-01-10-35-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-09-10-35-01-10-40-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-09-10-40-01-10-45-01-admin-G326"
+    ]
+   ],
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-door-11",
+   "type": "find_all",
+   "q": "Find every time two or more people go through the red door with the glass panes on one opening, on 11 March.",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Give each time from the door opening to it shutting.",
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-10-01-16-15-01-admin-G326",
+      210.3,
+      216.2
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-15-01-16-20-01-admin-G326",
+      186.1,
+      192.8
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+      20.1,
+      26.9
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+      34.5,
+      41.6
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-11-16-40-01-16-45-01-admin-G326",
+      137.7,
+      143.6
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "meva-2018-03-11-16-10-01-16-15-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-30-01-16-35-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-admin-G326"
+    ]
+   ],
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-door-long",
+   "type": "find_one",
+   "q": "Find the time the red door with the glass panes stays open longest on 7 March.",
+   "rule": "From when the door starts to open until it's shut.",
+   "views": [
+    [
+     [
+      "meva-2018-03-07-16-55-01-17-00-01-admin-G326",
+      55.5,
+      73.5
+     ]
+    ]
+   ],
+   "scope": [
+    [
+     "meva-2018-03-07-11-05-00-11-10-00-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-11-10-00-11-15-00-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-16-50-01-16-55-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-16-55-01-17-00-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-17-00-01-17-05-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-17-05-01-17-10-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-17-25-01-17-30-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-17-30-01-17-35-01-admin-G326"
+    ],
+    [
+     "meva-2018-03-07-17-35-01-17-40-01-admin-G326"
+    ]
+   ],
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills of every opening. The next longest is about three seconds shorter."
+  },
+  {
+   "id": "flow-red-a",
+   "type": "count",
+   "q": "The red door opens at about 0:55. How many people go through it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count people going in and out. Give a whole number.",
+   "value": 7,
+   "scope": [
+    [
+     "meva-2018-03-07-16-55-01-17-00-01-admin-G326"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-b",
+   "type": "count",
+   "q": "The red door opens at about 4:42. How many people go through it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count people going in and out. Give a whole number.",
+   "value": 6,
+   "scope": [
+    [
+     "meva-2018-03-07-17-35-01-17-40-01-admin-G326"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-c",
+   "type": "count",
+   "q": "The red door opens at about 0:13. How many people go through it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count people going in and out. Give a whole number.",
+   "value": 4,
+   "scope": [
+    [
+     "meva-2018-03-09-10-10-01-10-15-01-admin-G326"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-d",
+   "type": "count",
+   "q": "The red door opens at about 0:08. How many people go through it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count people going in and out. Give a whole number.",
+   "value": 3,
+   "scope": [
+    [
+     "meva-2018-03-12-10-30-00-10-35-00-admin-G326"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-a-long",
+   "type": "duration",
+   "q": "The red door opens at about 0:55. How long does it stay open?",
+   "rule": "From when it starts to open until it's shut. Give the time in seconds.",
+   "value": 18,
+   "within": 3,
+   "unit": "seconds",
+   "scope": [
+    [
+     "meva-2018-03-07-16-55-01-17-00-01-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-07-16-55-01-17-00-01-admin-G326",
+      55.5,
+      73.5
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills around both ends, and at others in between."
+  },
+  {
+   "id": "flow-red-a-ways",
+   "type": "yes_no",
+   "q": "The red door opens at about 0:55 and people come in. Does anyone go out by it before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "yes",
+   "scope": [
+    [
+     "meva-2018-03-07-16-55-01-17-00-01-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-07-16-55-01-17-00-01-admin-G326",
+      55.5,
+      73.5
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-red-e-ways",
+   "type": "count",
+   "q": "The red door opens at about 2:42 and people go out. How many people come in by it before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Give a whole number.",
+   "value": 1,
+   "scope": [
+    [
+     "meva-2018-03-07-16-55-01-17-00-01-admin-G326"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-a",
+   "type": "yes_no",
+   "q": "Somebody opens the red door at about 2:37 and goes through. Does anyone else follow them through before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "yes",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-07-11-05-00-11-10-00-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-07-11-05-00-11-10-00-admin-G326",
+      156.5,
+      162.5
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-b",
+   "type": "yes_no",
+   "q": "Somebody opens the red door at about 0:44 and goes through. Does anyone else follow them through before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "yes",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-09-10-15-01-10-20-01-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-15-01-10-20-01-admin-G326",
+      43.5,
+      49.5
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-c",
+   "type": "yes_no",
+   "q": "Somebody opens the red door at about 4:32 and goes through. Does anyone else follow them through before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "no",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-09-10-10-01-10-15-01-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+      271.5,
+      277
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-d",
+   "type": "yes_no",
+   "q": "Somebody opens the red door at about 3:47 and goes through. Does anyone else follow them through before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "no",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-20-01-16-25-01-admin-G326",
+      226.5,
+      232
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-e",
+   "type": "yes_no",
+   "q": "Somebody opens the red door at about 1:06 and goes through. Does anyone else follow them through before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "yes",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-12-10-30-00-10-35-00-admin-G326"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-12-10-30-00-10-35-00-admin-G326",
+      66,
+      70.9
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels list everybody who goes through, and Claude looked at stills of every opening of the door."
+  },
+  {
+   "id": "flow-next-f",
+   "type": "yes_no",
+   "q": "At about 3:23 somebody in a pale coat goes out by one of the doors. Does anyone follow them out through the same door before it's shut?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way.",
+   "value": "no",
+   "complete": "source",
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-11-50-00-11-55-00-school-G420",
+      202.5,
+      210
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every half second. The next people reach the doors after it's shut, and open another."
+  },
+  {
+   "id": "flow-stairs-a",
+   "type": "count",
+   "q": "At about 2:22 one of the left-hand pair of doors opens. How many people go out by it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count the person who opens it too. Give a whole number.",
+   "value": 5,
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels and stills every half second agree."
+  },
+  {
+   "id": "flow-stairs-b",
+   "type": "count",
+   "q": "At about 4:12 one of the right-hand pair of doors opens. How many people go out by it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count the person who opens it too. Give a whole number.",
+   "value": 7,
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels and stills every half second agree."
+  },
+  {
+   "id": "flow-stairs-c",
+   "type": "count",
+   "q": "At about 3:06 one of the right-hand pair of doors opens. How many people go out by it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count the person who opens it too. Give a whole number.",
+   "value": 6,
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels and stills every half second agree."
+  },
+  {
+   "id": "flow-stairs-d",
+   "type": "count",
+   "q": "At about 4:04 one of the right-hand pair of doors opens. How many people go out by it before it's shut again?",
+   "rule": "One opening lasts from when the door starts to open until it's shut again. Somebody goes through when their whole body passes the doorway, either way. Count the person who opens it too. Give a whole number.",
+   "value": 10,
+   "scope": [
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420"
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels and stills every half second agree."
+  },
+  {
+   "id": "flow-stairs-hold",
+   "type": "find_one",
+   "q": "Find somebody in a red jumper and a green knitted hat standing outside and holding a door open while others walk out past them.",
+   "rule": "From when they start holding it until they let it go.",
+   "clip": "meva-2018-03-11-11-50-00-11-55-00-school-G420",
+   "scope": [
+    [
+     "meva-2018-03-11-11-15-00-11-20-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-20-00-11-25-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-25-00-11-30-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-30-00-11-35-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-35-00-11-40-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-40-00-11-45-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-45-00-11-50-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-11-55-00-12-00-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-12-00-00-12-05-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-13-55-00-14-00-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-14-05-00-14-10-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-14-20-00-14-25-00-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-15-01-16-20-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-20-01-16-25-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-25-01-16-30-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-30-01-16-35-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-16-40-01-16-45-01-school-G420"
+    ],
+    [
+     "meva-2018-03-11-17-20-01-17-25-01-school-G420"
+    ]
+   ],
+   "at": [
+    [
+     253.5,
+     264.5
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at still frames of every moment listed."
+  },
+  {
+   "id": "flow-stairs-d-long",
+   "type": "duration",
+   "q": "At about 4:04 a door opens and a line of people goes out. How long is it before that door's shut again?",
+   "rule": "From when it starts to open until it's shut. Give the time in seconds.",
+   "value": 18.5,
+   "within": 3,
+   "unit": "seconds",
+   "scope": [
+    [
+     "meva-2018-03-11-16-35-01-16-40-01-school-G420"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-16-35-01-16-40-01-school-G420",
+      243.7,
+      262.3
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every half second."
+  },
+  {
+   "id": "flow-stairs-e-long",
+   "type": "duration",
+   "q": "At about 0:35 one of the right-hand pair of doors opens and people come in. How long does it stay open?",
+   "rule": "From when it starts to open until it's shut. Give the time in seconds.",
+   "value": 18.5,
+   "within": 3,
+   "unit": "seconds",
+   "scope": [
+    [
+     "meva-2018-03-11-13-55-00-14-00-00-school-G420"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-11-13-55-00-14-00-00-school-G420",
+      34.8,
+      53.3
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "flow-stairs-pair",
+   "type": "choice",
+   "q": "Between 0:38 and 0:58, two doors are open at the same time. Which of the four is open longest?",
+   "rule": "Counting from the left.",
+   "options": [
+    "The fourth",
+    "The first",
+    "The second",
+    "The third"
+   ],
+   "scope": [
+    [
+     "meva-2018-03-07-17-20-01-17-25-01-school-G420"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "meva-2018-03-07-17-20-01-17-25-01-school-G420",
+      39.3,
+      57.8
+     ]
+    ]
+   ],
+   "all": true,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every half second. It's open for about 18 seconds and the other for about 10."
+  },
+  {
+   "id": "flow-minute-a",
+   "type": "choice",
+   "q": "In which minute do the most people come in by the doors at the foot of the stairs?",
+   "scope": [
+    [
+     "meva-2018-03-11-12-00-00-12-05-00-school-G420"
+    ]
+   ],
+   "options": [
+    "From 3:00 to 4:00",
+    "From 0:00 to 1:00",
+    "From 1:00 to 2:00",
+    "From 2:00 to 3:00",
+    "From 4:00 to 5:00"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels, and no other minute comes close. Claude looked at stills too."
+  },
+  {
+   "id": "flow-minute-b",
+   "type": "choice",
+   "q": "In which minute do the most people go out by the doors at the foot of the stairs?",
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "options": [
+    "From 3:00 to 4:00",
+    "From 0:00 to 1:00",
+    "From 1:00 to 2:00",
+    "From 2:00 to 3:00",
+    "From 4:00 to 5:00"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels, and no other minute comes close. Claude looked at stills too."
+  },
+  {
+   "id": "flow-minute-c",
+   "type": "choice",
+   "q": "In which minute do the most people come in by the doors at the foot of the stairs?",
+   "scope": [
+    [
+     "meva-2018-03-11-13-55-00-14-00-00-school-G420"
+    ]
+   ],
+   "options": [
+    "From 0:00 to 1:00",
+    "From 1:00 to 2:00",
+    "From 2:00 to 3:00",
+    "From 3:00 to 4:00",
+    "From 4:00 to 5:00"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels, and no other minute comes close. Claude looked at stills too."
+  },
+  {
+   "id": "flow-minute-d",
+   "type": "choice",
+   "q": "In which minute do the most people come in by the doors at the foot of the stairs?",
+   "scope": [
+    [
+     "meva-2018-03-13-15-50-01-15-55-01-school-G419"
+    ]
+   ],
+   "options": [
+    "From 2:00 to 3:00",
+    "From 0:00 to 1:00",
+    "From 1:00 to 2:00",
+    "From 3:00 to 4:00",
+    "From 4:00 to 5:00"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels, and no other minute comes close. Claude looked at stills too."
+  },
+  {
+   "id": "flow-many-a",
+   "type": "estimate",
+   "q": "About how many people come in by the doors at the foot of the stairs?",
+   "rule": "Count somebody again if they go through again. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "meva-2018-03-11-12-00-00-12-05-00-school-G420"
+    ]
+   ],
+   "value": 42,
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels."
+  },
+  {
+   "id": "flow-many-b",
+   "type": "estimate",
+   "q": "About how many people go out by the doors at the foot of the stairs?",
+   "rule": "Count somebody again if they go through again. Give your best estimate, as a whole number.",
+   "scope": [
+    [
+     "meva-2018-03-11-11-50-00-11-55-00-school-G420"
+    ]
+   ],
+   "value": 39,
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "meva-doors",
+   "checked": "Counted from MEVA's labels."
+  },
+  {
+   "id": "flow-first-out",
+   "type": "find_first",
+   "q": "Find the first time somebody goes out by the doors at the foot of the stairs.",
+   "rule": "From when they push the door until they're through it.",
+   "clip": "meva-2018-03-12-11-05-00-11-10-01-school-G420",
+   "at": [
+    [
+     183.3,
+     188.4
+    ]
+   ],
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels have nobody before, and Claude looked at stills."
+  },
+  {
+   "id": "flow-last-out",
+   "type": "find_last",
+   "q": "Find the last time somebody goes out by the doors at the foot of the stairs.",
+   "rule": "From when they reach the doorway until they're through it.",
+   "clip": "meva-2018-03-12-11-05-00-11-10-01-school-G420",
+   "at": [
+    [
+     290.5,
+     295
+    ]
+   ],
+   "complete": "source",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "MEVA's labels have nobody after, and Claude looked at stills."
+  },
+  {
+   "id": "crowd-lobby-a",
+   "type": "choice",
+   "q": "How does the number of people in the lobby change over the recording?",
+   "rule": "Take the whole recording, not small changes from moment to moment.",
+   "scope": [
+    [
+     "meva-2018-03-13-17-10-00-17-15-00-school-G421"
+    ]
+   ],
+   "options": [
+    "It goes down",
+    "It goes up",
+    "It goes down at first, then up",
+    "It goes up at first, then down",
+    "It hardly changes"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every 6 to 12 seconds."
+  },
+  {
+   "id": "crowd-lobby-b",
+   "type": "choice",
+   "q": "How does the number of people in the lobby change over the recording?",
+   "rule": "Take the whole recording, not small changes from moment to moment.",
+   "scope": [
+    [
+     "meva-2018-03-13-15-50-00-15-55-00-school-G421"
+    ]
+   ],
+   "options": [
+    "It goes down at first, then up",
+    "It goes up",
+    "It goes down",
+    "It goes up at first, then down",
+    "It hardly changes"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every 6 to 12 seconds."
+  },
+  {
+   "id": "crowd-loop",
+   "type": "choice",
+   "q": "How does the number of people by the brick road change over the recording?",
+   "rule": "Take the whole recording, not small changes from moment to moment.",
+   "scope": [
+    [
+     "meva-2018-03-13-17-10-03-17-15-03-school-G336"
+    ]
+   ],
+   "options": [
+    "It goes up",
+    "It goes down",
+    "It goes down at first, then up",
+    "It goes up at first, then down",
+    "It hardly changes"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every 6 to 12 seconds."
+  },
+  {
+   "id": "crowd-tables",
+   "type": "find_last",
+   "q": "Find when the last person sitting at the round tables gets up.",
+   "rule": "From starting to get up until they've left the table.",
+   "clip": "meva-2018-03-13-17-10-00-17-15-00-school-G421",
+   "at": [
+    [
+     247,
+     252
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every two seconds, and nobody sits there afterwards."
+  },
+  {
+   "id": "crowd-road",
+   "type": "find_first",
+   "q": "Find the first time somebody walks on the brick road itself, and not on the pavement or grass.",
+   "rule": "From when they come into view or step onto it until they're off it or the recording ends.",
+   "clip": "meva-2018-03-13-17-10-03-17-15-03-school-G336",
+   "at": [
+    [
+     59.7,
+     75
+    ]
+   ],
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "meva-doors",
+   "checked": "Claude looked at stills every second around it, and every 12 seconds before."
   }
  ]
 }
