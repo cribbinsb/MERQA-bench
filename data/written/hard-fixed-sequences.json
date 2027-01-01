@@ -8,7 +8,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -150,7 +150,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that.",
    "parts": [
     {
      "type": "find_one",
@@ -178,7 +178,7 @@
     {
      "type": "duration",
      "q": "How long after that do they walk onto the sports hall's floor?",
-     "rule": "Answer in seconds.",
+     "rule": "Answer in seconds, from the first of them going out of the door to the first of them stepping onto the floor.",
      "value": 265,
      "unit": "seconds",
      "within": 12,
@@ -214,7 +214,7 @@
     },
     {
      "type": "find_one",
-     "q": "When do they next come in by the door they left by?",
+     "q": "When are they next seen coming in by the door they left by?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They come back in through the red door",
      "at_utc": [
@@ -318,7 +318,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -458,7 +458,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 4 was reworded or replaced after that.",
    "parts": [
     {
      "type": "short_answer",
@@ -565,7 +565,7 @@
     },
     {
      "type": "yes_no",
-     "q": "Are they still standing in there six minutes later?",
+     "q": "Are they in there six minutes after that as well?",
      "value": "yes",
      "views": [
       [
@@ -606,7 +606,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that.",
    "parts": [
     {
      "type": "find_one",
@@ -633,7 +633,7 @@
     },
     {
      "type": "short_answer",
-     "q": "Somebody comes up from the floor below at that moment. What are they carrying?",
+     "q": "As he does, somebody else comes up from the floor below. What's in that person's hand?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "A white mug",
      "accept": [
@@ -663,7 +663,7 @@
     },
     {
      "type": "find_one",
-     "q": "When were they last on that landing before then?",
+     "q": "When was that person last seen on that landing before then?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They go down the stairs there, 25 minutes before",
      "complete": "watched",
@@ -716,11 +716,11 @@
     "2018-03-15"
    ],
    "rule": "\"Today\" is 15 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1 and 2 were reworded or replaced after that.",
    "parts": [
     {
      "type": "find_one",
-     "q": "Today somebody in a checked shirt and red backpack cycles past a car park where a suitcase goes into a red car. When do they next enter a café?",
+     "q": "Somebody in a checked shirt and red backpack cycles past a car park where a suitcase goes into a red car. When do they next walk in through glass doors?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They walk in through the café's far doors",
      "at_utc": [
@@ -743,7 +743,7 @@
     },
     {
      "type": "duration",
-     "q": "How long after that do they next ride into the brick courtyard?",
+     "q": "How long after that are they next seen riding into the brick courtyard?",
      "rule": "Answer in minutes.",
      "value": 19,
      "unit": "minutes",
@@ -889,7 +889,7 @@
    "only": [
     "roundabout-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that.",
    "parts": [
     {
      "type": "short_answer",
@@ -941,8 +941,8 @@
     },
     {
      "type": "duration",
-     "q": "How far behind had it been at the one with the grey head?",
-     "rule": "Answer in seconds, from the front of one crossing the give-way line to the front of the other crossing it.",
+     "q": "How far behind the tipper does it go round the one with the grey head?",
+     "rule": "Answer in seconds, from the tipper passing one point on the near side of the roundabout to the hatchback passing the same point.",
      "value": 12,
      "unit": "seconds",
      "within": 3,
@@ -976,27 +976,6 @@
      ]
     },
     {
-     "type": "duration",
-     "q": "How long after leaving the roundabout before did it overtake?",
-     "rule": "Answer in seconds.",
-     "value": "cant_tell",
-     "unit": "seconds",
-     "complete": "watched",
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find",
-      "follow",
-      "order"
-     ],
-     "combine": true,
-     "builds_on": [
-      1
-     ]
-    },
-    {
      "type": "find_one",
      "q": "When does it drive into the roundabout with the tall blue-and-white sculpture that has no starburst on it?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
@@ -1022,15 +1001,15 @@
    "only": [
     "roundabout-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
    "parts": [
     {
      "type": "duration",
      "q": "A white tow truck carries a black car into a roundabout with a big grey sculpted head. How long before it enters the one with the coloured starburst?",
      "rule": "Answer in seconds, from the front of the truck crossing the first give-way line to its front crossing the second.",
-     "value": 65,
+     "value": 67,
      "unit": "seconds",
-     "within": 5,
+     "within": 6,
      "views": [
       [
        [
@@ -1093,7 +1072,7 @@
     },
     {
      "type": "find_one",
-     "q": "When does that drive into the roundabout with the yellow racing car?",
+     "q": "When does whatever it waited for drive into the roundabout with the yellow racing car?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "The white lorry drives into the roundabout with the racing car",
      "within": 4,
@@ -1146,7 +1125,7 @@
    "only": [
     "chirla-025-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
    "parts": [
     {
      "type": "short_answer",
@@ -1237,7 +1216,7 @@
     },
     {
      "type": "short_answer",
-     "q": "What do they swap it for?",
+     "q": "What does that second person swap it for?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "A grey parka with a fur-trimmed hood",
      "accept": [
@@ -1312,11 +1291,11 @@
    "only": [
     "chirla-024-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 1 was reworded or replaced after that.",
    "parts": [
     {
      "type": "short_answer",
-     "q": "Somebody walks off down a corridor with a dark glass bottle they were given in a storeroom with a bicycle in it. Who gave it to them?",
+     "q": "Somebody walks off down a corridor with a dark bottle they were given in a storeroom with a bicycle in it. Who gave it to them?",
      "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
      "value": "The bearded man in the olive-green jumper",
      "accept": [
@@ -1503,11 +1482,11 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1, 2 and 4 were reworded or replaced after that.",
    "parts": [
     {
      "type": "find_one",
-     "q": "Two people in sunglasses, one with a topknot and a backpack, go down a staircase and out of some double doors today. When are they next seen sitting down?",
+     "q": "Two people in sunglasses, one with a topknot and backpack, go down a staircase and out of double doors today. When do they next sit down on a sofa?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They sit down on the café's blue sofa",
      "at_utc": [
@@ -1531,7 +1510,7 @@
     {
      "type": "duration",
      "q": "Somebody in dark red trousers later goes out by some wooden doors behind them. How long after?",
-     "rule": "Answer in seconds, from the two sitting down.",
+     "rule": "Answer in seconds, from the two sitting down to that person going through the doors.",
      "value": 305,
      "unit": "seconds",
      "within": 10,
@@ -1592,7 +1571,7 @@
     },
     {
      "type": "short_answer",
-     "q": "Which of the two then puts a cup down on the counter?",
+     "q": "Which of the two then takes the lid off a cup and stands it on the counter?",
      "rule": "Tell them apart by their hair or what they're wearing, in a few words, with one answer only.",
      "value": "The one with the ponytail",
      "accept": [
@@ -1660,7 +1639,7 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "short_answer",
@@ -1799,7 +1778,7 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "duration",
@@ -1888,7 +1867,7 @@
     "2018-03-13"
    ],
    "rule": "\"Today\" is 13 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2, 4 and 5 were reworded or replaced after that.",
    "parts": [
     {
      "type": "find_one",
@@ -1914,7 +1893,7 @@
     },
     {
      "type": "count",
-     "q": "How many people in red bibs walk out of the doors with it, counting anybody carrying something?",
+     "q": "How many people in red bibs walk out of the doors then, whether or not they're carrying anything?",
      "rule": "Give a whole number.",
      "value": 5,
      "complete": "watched",
@@ -1973,7 +1952,7 @@
     },
     {
      "type": "find_one",
-     "q": "When's one of those next carried into the café?",
+     "q": "When's an orange-and-white cooler next seen being carried into the café?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "Somebody in a red hooded top carries one in and across the café",
      "at_utc": [
@@ -1999,7 +1978,7 @@
     },
     {
      "type": "find_one",
-     "q": "And when's the other one brought back in there?",
+     "q": "And when's a second one seen being carried in there after that?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "complete": "watched",
      "needs": [
@@ -2025,7 +2004,7 @@
     "2018-03-13"
    ],
    "rule": "\"Today\" is 13 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
    "parts": [
     {
      "type": "count",
@@ -2091,53 +2070,25 @@
      ]
     },
     {
-     "type": "short_answer",
-     "q": "What does the last one to leave carry out?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "A dark coat",
-     "accept": [
-      "coat|jacket|clothing|clothes|garment|bag|holdall|backpack|rucksack"
-     ],
+     "type": "duration",
+     "q": "How long after the first of them does the last one come into view?",
+     "rule": "Answer in seconds.",
+     "value": 43,
+     "unit": "seconds",
+     "within": 5,
      "views": [
       [
        [
         "meva-2018-03-13-15-55-00-16-00-00-school-G330",
-        170,
-        207
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "follow",
-      "describe"
-     ],
-     "combine": true,
-     "builds_on": [
-      1
-     ]
-    },
-    {
-     "type": "yes_no",
-     "q": "Had they been carrying it on the way in?",
-     "value": "no",
-     "complete": "watched",
-     "views": [
-      [
-       [
-        "meva-2018-03-13-15-55-00-16-00-00-school-G330",
-        149,
-        161
+        106,
+        109
        ]
       ],
       [
        [
         "meva-2018-03-13-15-55-00-16-00-00-school-G330",
-        170,
-        207
+        148,
+        152
        ]
       ]
      ],
@@ -2146,12 +2097,12 @@
       "motion"
      ],
      "steps": [
-      "follow",
+      "find",
       "order"
      ],
      "combine": true,
      "builds_on": [
-      3
+      1
      ]
     }
    ]
@@ -2164,7 +2115,7 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that.",
    "parts": [
     {
      "type": "duration",
@@ -2202,20 +2153,21 @@
     },
     {
      "type": "yes_no",
-     "q": "Does anybody help themselves from it meanwhile?",
-     "value": "no",
-     "complete": "watched",
+     "q": "Is whoever comes back to it then the one who'd walked off?",
+     "value": "yes",
      "views": [
       [
        [
         "meva-2018-03-12-11-00-01-11-05-01-school-G423",
-        200,
-        300
-       ],
+        194,
+        204
+       ]
+      ],
+      [
        [
         "meva-2018-03-12-11-05-01-11-10-01-school-G423",
-        0,
-        58
+        52,
+        62
        ]
       ]
      ],
@@ -2224,7 +2176,8 @@
       "motion"
      ],
      "steps": [
-      "find"
+      "find",
+      "follow"
      ],
      "combine": true,
      "builds_on": [
@@ -2301,7 +2254,7 @@
     "2018-03-13"
    ],
    "rule": "\"Today\" is 13 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -2415,7 +2368,7 @@
     "home2-04-103",
     "home2-04-104"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "count",
@@ -2541,7 +2494,7 @@
     "home1-03-62",
     "home1-03-63"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
    "parts": [
     {
      "type": "short_answer",
@@ -2611,7 +2564,7 @@
     },
     {
      "type": "short_answer",
-     "q": "Where had they gone when they'd got up from it the time before?",
+     "q": "When they'd last got up from it, before shutting the curtains, where did they go straight away?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "Out through the glass-paned door",
      "accept": [
@@ -2681,7 +2634,7 @@
     "home1-08-240",
     "home1-08-241"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "short_answer",
@@ -2849,7 +2802,7 @@
    "only": [
     "toulouse-1-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -3010,7 +2963,7 @@
    "only": [
     "toulouse-1-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "short_answer",
@@ -3124,6 +3077,1270 @@
       "toulouse-1-c10"
      ],
      "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-lime-hood",
+   "now": "2018-03-07T22:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-07"
+   ],
+   "rule": "\"Today\" is 07 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Somebody in a black jacket with a lime green hood waits by a red door as a group comes in, then leaves. When do they next walk into a café?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in through the café's far doors",
+     "at_utc": [
+      "2018-03-07T21:57:57Z",
+      "2018-03-07T21:58:02Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-16-55-00-17-00-00-school-G421"
+     ],
+     "within": 6,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How long is that after they'd gone out of the red door?",
+     "rule": "Answer in seconds, from going out of the red door to coming through the café's door.",
+     "value": 110,
+     "unit": "seconds",
+     "within": 7,
+     "views": [
+      [
+       [
+        "meva-2018-03-07-16-55-01-17-00-01-admin-G326",
+        66,
+        70
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-07-16-55-00-17-00-00-school-G421",
+        177,
+        182
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What do they come away from the counter with?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A bottle of water",
+     "accept": [
+      "bottle|water|drink"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-16-55-00-17-00-00-school-G421",
+        196,
+        205
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When are they next seen coming in by the red door?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in through the red door, on the phone",
+     "at_utc": [
+      "2018-03-07T22:28:18Z",
+      "2018-03-07T22:28:24Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-25-01-17-30-01-admin-G326"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When are they seen in the café again after that?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-red-hat-coat",
+   "now": "2018-03-07T22:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-07"
+   ],
+   "rule": "\"Today\" is 07 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Several people wait inside double doors at the foot of a pale staircase this afternoon. What does the one in a red woolly hat put round their shoulders?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A black coat",
+     "accept": [
+      "coat|jacket|cape|cloak|shawl|black|dark"
+     ],
+     "reject": [
+      "white|bag|backpack|rucksack"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-20-01-17-25-01-school-G420",
+        7,
+        18
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "find_one",
+     "q": "When do they go out of those doors?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go out by the left-hand door",
+     "at_utc": [
+      "2018-03-07T22:20:48Z",
+      "2018-03-07T22:20:53Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-20-01-17-25-01-school-G420"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they next come into the café?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in with two others",
+     "at_utc": [
+      "2018-03-07T22:37:26Z",
+      "2018-03-07T22:37:32Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-07-17-35-00-17-40-00-school-G421"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Are they still wearing what they'd put on as they come in there?",
+     "rule": "Having it over an arm isn't wearing it.",
+     "value": "no",
+     "complete": "watched",
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-35-00-17-40-00-school-G421",
+        150,
+        166
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many people climb the stairs together when they go up after that, counting them?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "complete": "watched",
+     "any": true,
+     "views": [
+      [
+       [
+        "meva-2018-03-07-17-35-01-17-40-01-school-G419",
+        209,
+        222
+       ],
+       [
+        "meva-2018-03-07-17-35-01-17-40-01-school-G420",
+        213,
+        230
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "count"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-patterned-coat",
+   "now": "2016-04-29T17:55:00Z",
+   "footage": "edinburgh_office",
+   "days": [
+    "2016-04-29"
+   ],
+   "rule": "\"Today\" is 29 April 2016, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Somebody hangs a dark patterned coat on an office's wooden door this morning. When's it next taken down?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They take it off the door and put it on",
+     "at_utc": [
+      "2016-04-29T13:20:37Z",
+      "2016-04-29T13:20:42Z"
+     ],
+     "seen_on": [
+      "office-04-29"
+     ],
+     "within": 8,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false
+    },
+    {
+     "type": "duration",
+     "q": "How long is it before it's hanging there again?",
+     "rule": "Answer in minutes.",
+     "value": 48,
+     "unit": "minutes",
+     "within": 2,
+     "views": [
+      [
+       [
+        "office-04-29",
+        22836,
+        22842
+       ]
+      ],
+      [
+       [
+        "office-04-29",
+        25720,
+        25730
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many different people come to see its owner today?",
+     "rule": "Count everybody who comes into the room, other than the person whose desk it is.",
+     "value": 4,
+     "complete": "watched",
+     "any": true,
+     "views": [
+      [
+       [
+        "office-04-29",
+        5525,
+        5575
+       ]
+      ],
+      [
+       [
+        "office-04-29",
+        19777,
+        19793
+       ]
+      ],
+      [
+       [
+        "office-04-29",
+        30484,
+        30501
+       ]
+      ],
+      [
+       [
+        "office-04-29",
+        32664,
+        32705
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long does the last but one of them stay?",
+     "rule": "Answer in minutes.",
+     "value": 20,
+     "unit": "minutes",
+     "within": 1.5,
+     "views": [
+      [
+       [
+        "office-04-29",
+        30483,
+        30490
+       ]
+      ],
+      [
+       [
+        "office-04-29",
+        31682,
+        31690
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "After the last one's gone, the coat's taken down again. When's it hung back up?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-hi-vis-morning",
+   "now": "2016-02-26T18:50:00Z",
+   "footage": "edinburgh_office",
+   "days": [
+    "2016-02-26"
+   ],
+   "rule": "\"Today\" is 26 February 2016, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "duration",
+     "q": "Somebody comes into an office this morning wearing an orange and yellow hi-vis vest. How long after that does their first visitor come in?",
+     "rule": "Answer in minutes.",
+     "value": 36,
+     "unit": "minutes",
+     "within": 2,
+     "views": [
+      [
+       [
+        "office-02-26",
+        1192,
+        1200
+       ]
+      ],
+      [
+       [
+        "office-02-26",
+        3351,
+        3358
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false
+    },
+    {
+     "type": "count",
+     "q": "How many different visitors do they have today?",
+     "rule": "Count everybody who comes into the room, other than the person whose desk it is.",
+     "value": 2,
+     "complete": "watched",
+     "any": true,
+     "views": [
+      [
+       [
+        "office-02-26",
+        3352,
+        3370
+       ]
+      ],
+      [
+       [
+        "office-02-26",
+        15474,
+        15490
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "The first one goes out partway through and comes back. How long are they gone?",
+     "rule": "Answer in seconds, from going out of the door to coming back in.",
+     "value": 90,
+     "unit": "seconds",
+     "within": 10,
+     "views": [
+      [
+       [
+        "office-02-26",
+        7192,
+        7199
+       ]
+      ],
+      [
+       [
+        "office-02-26",
+        7284,
+        7290
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What does the person whose office it is put on as the last visitor's leaving?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A black coat",
+     "accept": [
+      "coat|jacket"
+     ],
+     "reject": [
+      "vest|hi-vis|high-vis|orange|yellow"
+     ],
+     "views": [
+      [
+       [
+        "office-02-26",
+        16800,
+        16812
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does that person leave for the last time today?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go out in the hi-vis vest and rucksack",
+     "at_utc": [
+      "2016-02-26T18:13:48Z",
+      "2016-02-26T18:13:57Z"
+     ],
+     "seen_on": [
+      "office-02-26"
+     ],
+     "within": 8,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-padded-coat",
+   "now": "2016-02-22T18:45:00Z",
+   "footage": "edinburgh_office",
+   "days": [
+    "2016-02-22"
+   ],
+   "rule": "\"Today\" is 22 February 2016, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Somebody in a white padded coat with a furry hood visits an office today. When do they come in?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in past the desk",
+     "at_utc": [
+      "2016-02-22T17:14:24Z",
+      "2016-02-22T17:14:31Z"
+     ],
+     "seen_on": [
+      "office-02-22"
+     ],
+     "within": 8,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "count",
+     "q": "How many other people had already come to see the same person today?",
+     "rule": "Count everybody who comes into the room, other than the person whose desk it is.",
+     "value": 2,
+     "complete": "watched",
+     "any": true,
+     "views": [
+      [
+       [
+        "office-02-22",
+        19696,
+        19712
+       ]
+      ],
+      [
+       [
+        "office-02-22",
+        22006,
+        22016
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "count",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long had the one just before stayed?",
+     "rule": "Answer in minutes.",
+     "value": 58,
+     "unit": "minutes",
+     "within": 3,
+     "views": [
+      [
+       [
+        "office-02-22",
+        22005,
+        22012
+       ]
+      ],
+      [
+       [
+        "office-02-22",
+        25503,
+        25510
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What did that one have over their shoulder?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A black bag",
+     "accept": [
+      "bag|satchel|briefcase|holdall"
+     ],
+     "views": [
+      [
+       [
+        "office-02-22",
+        22007,
+        22012
+       ]
+      ],
+      [
+       [
+        "office-02-22",
+        25486,
+        25508
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Later the person working there puts on a hi-vis vest. When do they leave?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gates-mustard",
+   "footage": "juelich",
+   "only": [
+    "entry-1"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "duration",
+     "q": "Seen from above, a crowd in white hats waits at two narrow gates side by side. How long after somebody in mustard yellow appears do people start going through?",
+     "rule": "Answer in seconds.",
+     "value": 95,
+     "unit": "seconds",
+     "within": 6,
+     "views": [
+      [
+       [
+        "entry-1",
+        106,
+        111
+       ]
+      ],
+      [
+       [
+        "entry-1",
+        201,
+        206
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false
+    },
+    {
+     "type": "find_one",
+     "q": "When does the one in mustard yellow get through?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the first person in a bright red top go through?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go through the right-hand gate",
+     "within": 4,
+     "views": [
+      [
+       [
+        "entry-1",
+        241,
+        252
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long is it before the next one in bright red follows by the same gate?",
+     "rule": "Answer in seconds, from one going out of the picture to the other.",
+     "value": 29,
+     "unit": "seconds",
+     "within": 4,
+     "views": [
+      [
+       [
+        "entry-1",
+        241,
+        253
+       ]
+      ],
+      [
+       [
+        "entry-1",
+        270,
+        282
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What colour top has the person going through the other gate beside that second one?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Green",
+     "accept": [
+      "green"
+     ],
+     "views": [
+      [
+       [
+        "entry-1",
+        273,
+        281
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "site-steel-bars",
+   "footage": "commons_sharealike",
+   "only": [
+    "site-b"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "A white, blue and red lorry backs into a building site with long steel bars. How many bundles of them does a crane then swing over the rooftops?",
+     "rule": "As far as the recording shows.",
+     "value": 2,
+     "complete": "watched",
+     "any": true,
+     "views": [
+      [
+       [
+        "site-b",
+        412,
+        460
+       ]
+      ],
+      [
+       [
+        "site-b",
+        731,
+        800
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "count"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What are they set down beside?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A pile of white bags",
+     "accept": [
+      "bag|sack|white"
+     ],
+     "views": [
+      [
+       [
+        "site-b",
+        500,
+        530
+       ]
+      ],
+      [
+       [
+        "site-b",
+        808,
+        826
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the lorry drive away again?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When's the last bundle lifted off the lorry?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The crane lifts it up past the lorry's cab",
+     "within": 4,
+     "views": [
+      [
+       [
+        "site-b",
+        724,
+        730
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What colour are the vest and hard hat of whoever's standing on the lorry as it goes up?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Orange",
+     "accept": [
+      "orange"
+     ],
+     "views": [
+      [
+       [
+        "site-b",
+        721,
+        730
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home-grey-hood",
+   "footage": "multisensor_home",
+   "only": [
+    "home2-09-249",
+    "home2-09-250"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Somebody in a grey hooded top gets up from a brown sofa in daylight and lowers a kitchen blind. What do they have at the dining table before raising it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A glass of water",
+     "accept": [
+      "water|drink|glass"
+     ],
+     "views": [
+      [
+       [
+        "home2-09-250-part1-cam2",
+        8,
+        27
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How long are they sitting at that table?",
+     "rule": "Answer in seconds.",
+     "value": 24,
+     "unit": "seconds",
+     "within": 4,
+     "views": [
+      [
+       [
+        "home2-09-250-part1-cam2",
+        7,
+        9
+       ]
+      ],
+      [
+       [
+        "home2-09-250-part1-cam2",
+        31,
+        33
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they turn the lights off after that?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They switch them off by the door",
+     "within": 4,
+     "views": [
+      [
+       [
+        "home2-09-250-part2-cam1",
+        8.5,
+        11
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they come back in?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in through the same door in the dark",
+     "within": 4,
+     "views": [
+      [
+       [
+        "home2-09-250-part3-cam1",
+        5.5,
+        9
+       ]
+      ]
+     ],
      "needs": [
       "image",
       "motion"
