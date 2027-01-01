@@ -37,7 +37,8 @@ def main():
     written = read_json(data / "written/alerts.json")
     ours = written["sets"]
     out.ds.collections |= sets | ours
-    for r in written["rules"]:
+    logs = data / "written/alerts-logs.json"  # those that come with a log, written by merqa.build.logs
+    for r in written["rules"] + (read_json(logs)["rules"] if logs.exists() else []):
         if "from" in r:
             s, q = qs[r["from"]]
             ans = answers[r["from"]]
@@ -51,7 +52,7 @@ def main():
             prov = {"complete": r["complete"]}
         key = hashlib.sha1((f"{ask}|{scope}" + (f"|{digest(r['table'])}" if r.get("table") else "")).encode()).hexdigest()[:10]
         ok = out.add({"id": key, "type": "alert", "category": r.get("category") or next(c for c in clips if c["dataset"] == s)["category"], "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax, **({"table": r["table"]} if r.get("table") else {})},
-                     {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{s}"}})
+                     {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": r.get("origin", f"alerts-{s}")}})
         made[s] += ok
         never[s] += ok and not events
     out.save()

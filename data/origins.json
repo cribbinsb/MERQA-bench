@@ -673,5 +673,21 @@
   "answers": "CHIRLA's labels of who is in the picture in every frame",
   "changed": "The dataset has no such rules. We made them from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "meva-logs": {
+  "name": "Logs beside the footage: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude, looking at still frames of every door opening and every customer at the counter. When customers pay is from MEVA's activity labels.",
+  "changed": "The recordings come with no logs. We made the logs to fit what the footage shows, then put mistakes in them. The badge, alarm and sale numbers are made up.",
+  "terms": "CC BY-NC 4.0 for our wording and logs. The footage and labels are CC BY 4.0"
+ },
+ "alerts-logs": {
+  "name": "Standing alerts with a log: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude, looking at still frames of every door opening and every customer at the counter. When customers pay is from MEVA's activity labels.",
+  "changed": "The recordings come with no logs. We made the logs to fit what the footage shows, then put mistakes in them. The badge, alarm and sale numbers are made up.",
+  "terms": "CC BY-NC 4.0 for our wording and logs. The footage and labels are CC BY 4.0"
  }
 }

@@ -42,3 +42,13 @@ def test_export_gives_the_table_as_a_file(tmp_path):
     rows = list(csv.reader((tmp_path / "e" / got["table"]["file"]).open()))
     assert rows[0] == ["row", "time", "badge"] and rows[3] == ["3", *LOG["rows"][2]] and got["table"]["n_rows"] == 4
     assert place(ds, q)["asked_with"] == "text_and_table" and not supported({"tables": False}, q, place(ds, q))
+
+
+def test_our_made_up_logs_are_built_from_what_happened(tmp_path):
+    """The files must be what the program makes from log-facts.json, or an answer could be out of step with its log."""
+    from merqa.build import logs
+    from merqa.data import read_json
+    clips = {c["id"]: logs.datetime.fromisoformat(c["start_utc"]).replace(tzinfo=None) for c in read_json("data/sources/meva/clips.json") if c["camera"] in ("G326", "G420", "G421")}
+    m = logs.make(read_json("data/written/log-facts.json"), clips)
+    assert json.loads(json.dumps(m.questions)) == read_json("data/written/meva-logs.json")["questions"]
+    assert json.loads(json.dumps(m.alerts)) == read_json("data/written/alerts-logs.json")["rules"]

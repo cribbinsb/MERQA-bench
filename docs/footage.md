@@ -48,6 +48,17 @@ This table is our reading, not legal advice. Check the publisher's terms before 
 
 If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
 
+## Made-up logs
+
+Some MEVA questions come with a log: badges shown at a door, a door sensor, door alarms, a people counter or a till. **No such logs exist for this footage. We made them all.** The badges, alarms and sales are invented. Badges are numbers, such as Badge 14, and stand for nobody.
+
+- **What really happened** is in `data/written/log-facts.json`: 99 door openings in 40 five-minute recordings, with how many people went in and out, and 25 customers at a café counter in four. Claude compared every quarter second of the door recordings with a picture of the doors shut, and looked at stills of every stretch where anything moved. Nobody has checked them by eye at full speed.
+- **Where two doors overlapped or a crowd came through**, a count may be one out. No question turns on those.
+- **The logs fit those facts, except where we put a mistake in**: a missing badge, a badge with nobody behind it, a false alarm, a wrong number or the wrong door. Only the answer says which rows these are.
+- **Times are up to 2 seconds out**, and the log says so. In some questions the whole clock is wrong by up to 3 minutes. The log says that too, but not by how much.
+
+`python -m merqa.build.logs` makes the logs and their questions, always the same ones. Run it before `merqa.build.meva` and `merqa.build.alerts` if the facts change.
+
 ## Police records
 
 **Warning: this footage shows real people in distress. Officers use force, and one man dies.** The explorer shows a warning before each clip that needs one, and no still from it.

@@ -98,9 +98,9 @@ export class Detail {
 
   // The log or other table that comes with the question. Times are also given as the clock reads, which is all most people need.
   table() {
-    const t = this.d.table, rows = t.rows.map((r, n) => h('tr', { 'data-row': n + 1 }, h('th', { scope: 'row' }, n + 1), r.map((x, k) => h('td', k ? {} : { title: x }, k ? x : x.slice(11, -1)))));
+    const t = this.d.table, day = t.rows[0][0].slice(0, 10), same = t.rows.every(r => r[0].startsWith(day)), rows = t.rows.map((r, n) => h('tr', { 'data-row': n + 1 }, h('th', { scope: 'row' }, n + 1), r.map((x, k) => h('td', k ? {} : { title: x }, k ? x : (same ? '' : `${+x.slice(8, 10)} ${'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[x.slice(5, 7) - 1]} `) + x.slice(11, -1)))));
     return h('figure', { class: 'table' }, h('figcaption', {}, h('b', {}, t.title), ` ${t.about}`),
-      h('div', { tabindex: 0, role: 'group', 'aria-label': t.title }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Row'), t.columns.map((c, k) => h('th', {}, k ? c[0].toUpperCase() + c.slice(1) : `Time, ${t.rows[0][0].slice(0, 10)}, UTC`)))), h('tbody', {}, rows))));
+      h('div', { tabindex: 0, role: 'group', 'aria-label': t.title }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Row'), t.columns.map((c, k) => h('th', {}, k ? c[0].toUpperCase() + c.slice(1) : `Time, ${same ? `${day}, ` : ''}UTC`)))), h('tbody', {}, rows))));
   }
 
   right(g) {

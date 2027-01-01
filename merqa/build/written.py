@@ -21,6 +21,8 @@ data/written/<source>-asked.json has more questions, made from our own earlier t
 
 data/written/<source>-more.json has still more, with "sets" of its own. A source built by a program needs no first file.
 
+data/written/<source>-logs.json has questions that come with a log. merqa.build.logs writes it, so change that and not the file.
+
 data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
 
     {"sequences": [{"id", "scope", ..., "parts": [{"type", "q", "at", "in_words", ...}, {"type", "q", "builds_on": [1], ...}]}]}
@@ -74,6 +76,8 @@ def read(out, source):
     if (more := more.with_name(f"{source}-more.json")).exists():
         x = read_json(more)
         d["questions"], d["sets"] = d["questions"] + x["questions"], {**d.get("sets", {}), **x.get("sets", {})}
+    if (more := more.with_name(f"{source}-logs.json")).exists():
+        d["questions"] = d["questions"] + read_json(more)["questions"]
     if (more := more.with_name(f"{source}-sequences.json")).exists():
         d["questions"] = d["questions"] + [p for s in read_json(more)["sequences"] for p in parts(source, s)]
     return d
