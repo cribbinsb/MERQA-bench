@@ -1,0 +1,774 @@
+{
+ "clips": [
+  {
+   "id": "theatre-a",
+   "file": "R2PPE/videos/theatre-a.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-b",
+   "file": "R2PPE/videos/theatre-b.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-c",
+   "file": "R2PPE/videos/theatre-c.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-d",
+   "file": "R2PPE/videos/theatre-d.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-e",
+   "file": "R2PPE/videos/theatre-e.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-f",
+   "file": "R2PPE/videos/theatre-f.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-j",
+   "file": "R2PPE/videos/theatre-j.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-m",
+   "file": "R2PPE/videos/theatre-m.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "theatre-n",
+   "file": "R2PPE/videos/theatre-n.avi",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://zenodo.org/records/13851664",
+   "licence": "CC BY-NC 4.0"
+  }
+ ],
+ "sets": {
+  "rooms": [
+   "theatre-b",
+   "theatre-e",
+   "theatre-j",
+   "theatre-m",
+   "theatre-n"
+  ]
+ },
+ "questions": [
+  {
+   "id": "first-gown",
+   "type": "find_first",
+   "q": "When does the first person wearing a yellow gown come in?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-a",
+   "at": [
+    [
+     155,
+     160
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when they come into view.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "bare-build",
+   "type": "yes_no",
+   "q": "Do the people who put the dummy together on the bed wear gloves while they do it?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-a",
+   "value": "no",
+   "at": [
+    [
+     33,
+     120
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "rule": "Judge from their hands while they handle the dummy.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "gloved-touch",
+   "type": "find_first",
+   "q": "The dummy lies ready on the bed. When does somebody with gloves on first touch it?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-a",
+   "at": [
+    [
+     259.5,
+     262
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when a gloved hand first reaches the dummy.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "empty-room",
+   "type": "duration",
+   "q": "For how long is nobody in view, between the last person without a gown leaving and the first person in a gown coming in?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-a",
+   "value": 29,
+   "within": 6,
+   "unit": "seconds",
+   "at": [
+    [
+     126,
+     155
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "calculate"
+   ],
+   "rule": "Answer in seconds. A foot or an arm at the edge of the picture doesn't count as somebody in view.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "who-dressed",
+   "type": "count",
+   "q": "At 1:25, how many people round the bed aren't wearing a gown?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-a",
+   "value": 3,
+   "at": [
+    [
+     84,
+     87
+    ]
+   ],
+   "evidence": "any",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched",
+   "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The dummy isn't a person.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "bare-hands",
+   "type": "count",
+   "q": "At 0:50, four people stand round the bed. How many of them have bare hands?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-b",
+   "value": 3,
+   "at": [
+    [
+     48,
+     56
+    ]
+   ],
+   "evidence": "any",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched",
+   "rule": "Gloves here are blue.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "mixed-up",
+   "type": "choice",
+   "q": "At 0:45, what's the difference between how the person in the white top is dressed and how the other three are?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-b",
+   "at": [
+    [
+     41,
+     56
+    ]
+   ],
+   "options": [
+    "They wear gloves but no gown, and the others wear gowns but no gloves",
+    "They wear a gown but no gloves, and the others wear gloves but no gowns",
+    "They wear a gown and gloves, and the others wear neither",
+    "They wear neither, and the others wear gowns and gloves"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe",
+    "compare"
+   ],
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "white-in",
+   "type": "find_first",
+   "q": "Two people in gowns are at the bed already. When does the person with gloves but no gown come in?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-b",
+   "at": [
+    [
+     14,
+     17
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when they come into view.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "blue-shirt",
+   "type": "find_first",
+   "q": "The person in the light blue shirt first works at the bed without a gown. When do they come back wearing one?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-c",
+   "at": [
+    [
+     101.5,
+     105.5
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when they come into view with the gown on.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "one-glove",
+   "type": "choice",
+   "q": "At 2:10, the person with long dark hair stands by the near end of the bed. What's on their hands?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-c",
+   "at": [
+    [
+     125,
+     136
+    ]
+   ],
+   "options": [
+    "A glove on one hand only",
+    "Gloves on both hands",
+    "No gloves",
+    "Two gloves on the same hand"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "bare-bed",
+   "type": "yes_no",
+   "q": "At 3:08, somebody takes hold of the end of the bed. Are they wearing gloves?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-c",
+   "value": "no",
+   "at": [
+    [
+     184,
+     192
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "rule": "Judge from their hands on the bed.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "half-off",
+   "type": "choice",
+   "q": "At 3:23, how is the person in the light blue shirt wearing their gown?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-c",
+   "at": [
+    [
+     201,
+     206
+    ]
+   ],
+   "options": [
+    "Hanging off the shoulders",
+    "Done up at the back",
+    "Tied round the waist only",
+    "They've taken it off"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "cap-person",
+   "type": "find_first",
+   "q": "Everybody has been wearing a gown so far. When does somebody without one first come in?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-d",
+   "at": [
+    [
+     84,
+     87
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when they come into view.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "half-gloved",
+   "type": "count",
+   "q": "At 2:13, four people stand round the bed. How many of them wear gloves?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-d",
+   "value": 2,
+   "at": [
+    [
+     128,
+     140
+    ]
+   ],
+   "evidence": "any",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "complete": "watched",
+   "rule": "Gloves here are blue.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "flower-cap",
+   "type": "choice",
+   "q": "At 2:13, who works with bare hands?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-d",
+   "at": [
+    [
+     128,
+     140
+    ]
+   ],
+   "options": [
+    "The person in the cap with red flowers and the one at the near end of the bed",
+    "Both people on the right of the bed",
+    "The person on the left of the bed and the one at the far right",
+    "Only the person on the left of the bed"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "no-gown-who",
+   "type": "choice",
+   "q": "Five or six people look after the patient. Which of them, close to the bed, wears gloves but no gown?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-e",
+   "at": [
+    [
+     360,
+     545
+    ]
+   ],
+   "options": [
+    "The person in the white top on the left of the picture, beside the patient's head and shoulder",
+    "The person with fair hair tied back, on the right",
+    "The person at the patient's head, at the bottom of the picture",
+    "The person with curly hair, beside the patient's legs"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "rule": "A yellow gown worn on both arms counts, even if it's open at the back.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "no-gown-leaves",
+   "type": "find_one",
+   "q": "When does the person who wears no gown get up and leave the patient's side for good?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-e",
+   "at": [
+    [
+     562,
+     571
+    ]
+   ],
+   "within": 5,
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The patient is a dummy, and everybody is taking part in an exercise.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "head-bare",
+   "type": "find_first",
+   "q": "When do bare hands first touch the patient?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-f",
+   "at": [
+    [
+     29,
+     33
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "The patient is a dummy, and everybody is taking part in an exercise. Gloves here are blue.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "head-gloved",
+   "type": "find_one",
+   "q": "The person at the patient's head worked with bare hands at first. When do they hold the head again, now with gloves on?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-f",
+   "at": [
+    [
+     115,
+     119
+    ]
+   ],
+   "within": 3,
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "rule": "Give the first time they do.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "collar",
+   "type": "choice",
+   "q": "A black and white support is fitted round the patient's neck. Who holds the head still while that's done?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-f",
+   "at": [
+    [
+     223,
+     235
+    ]
+   ],
+   "options": [
+    "The person in the denim jacket, at the near end of the bed",
+    "The person who fits the support",
+    "The person on the left, by the patient's hip",
+    "Nobody"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "all-gowned",
+   "type": "yes_no",
+   "q": "Does anybody come into view without a yellow gown?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-f",
+   "value": "no",
+   "complete": "watched",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The patient is a dummy, and everybody is taking part in an exercise. The dummy isn't counted.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "any-gown",
+   "type": "yes_no",
+   "q": "Does anybody wear a yellow gown?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "clip": "theatre-j",
+   "value": "no",
+   "complete": "watched",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "A gown worn in any way would count.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "which-hoods",
+   "type": "find_one",
+   "q": "Find people wearing white hoods that cover the whole head.",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "in": "rooms",
+   "views": [
+    [
+     [
+      "theatre-n",
+      1,
+      360
+     ]
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Patterned caps don't count.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  },
+  {
+   "id": "rooms-without",
+   "type": "count",
+   "q": "In how many of these five recordings is somebody in view without a yellow gown at some time?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "trauma_room",
+   "in": "rooms",
+   "views": [
+    [
+     [
+      "theatre-b",
+      15,
+      74
+     ]
+    ],
+    [
+     [
+      "theatre-e",
+      1,
+      568
+     ]
+    ],
+    [
+     [
+      "theatre-j",
+      2,
+      620
+     ]
+    ]
+   ],
+   "value": 3,
+   "all": true,
+   "complete": "watched",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "rule": "A yellow gown worn on both arms counts, even if it's open at the back. A dummy on the bed isn't counted.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+  }
+ ]
+}
