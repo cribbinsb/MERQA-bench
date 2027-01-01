@@ -1,4 +1,5 @@
-"""The hard set: conversations of three to five linked questions that need several cameras, from data/written/hard-sequences.json.
+"""The hard set: conversations of three to five linked questions that need several cameras, from data/written/hard-sequences.json
+and any file like it with a longer name, such as hard-worn-sequences.json (worn cameras and kitchens).
 
 Each is asked twice: over its own footage, and over one big mix of datasets, where "nest" ties each part to its original.
 The mix has everything that can be shared and isn't filmed at the same place and time as the questions. Footage from after a
@@ -41,13 +42,20 @@ SITE = "Everything asked about happened at one site."
 ONE_PLACE = {"meva": SITE, "egolife": "Everything asked about happened to these six or around them."}
 ZONE = {"meva": "America/Indiana/Indianapolis", "egolife": None, "toulouse": "Europe/Paris"}  # everything in a mix is said to be from one time zone, or none
 MARKS = {"toulouse": {"mark": 60, "late": (0,)}}  # its recordings start on a whole minute, not on MEVA's five-minute marks
-# The days that a mix is said to be from, and when it's asked, for conversations with "only". All made up, apart from Toulouse's day. They're asked
+# The days that a mix is said to be from, and when it's asked, for conversations with "only". All made up, apart from Toulouse's day and HD-EPIC's. They're asked
 # well after the footage ends, so that the newest recordings aren't the ones to look at.
 SAID = {
     "toulouse-2": (["2017-07-17"], "2017-07-17T19:00:00Z"),
     "home2-06": (["2024-05-14", "2024-05-15"], "2024-05-15T21:30:00Z"),
     "comind-806c599c": (["2024-09-17", "2024-09-18"], "2024-09-18T21:10:00Z"),
     "comind-39097cb5": (["2024-10-08", "2024-10-09"], "2024-10-09T20:45:00Z"),
+    "comind-4fbe9724": (["2024-11-12", "2024-11-13"], "2024-11-13T21:30:00Z"),
+    "comind-5533b1d7": (["2024-12-03", "2024-12-04"], "2024-12-04T22:05:00Z"),
+    "comind-9a667685": (["2024-11-26", "2024-11-27"], "2024-11-27T20:50:00Z"),
+    # These have real dates, so the rest of the mix is put on those days.
+    "hdepic-p01": (["2024-02-02", "2024-02-03", "2024-02-04"], "2024-02-04T22:30:00Z"),
+    "hdepic-p02": (["2024-02-09", "2024-02-10", "2024-02-11"], "2024-02-11T22:45:00Z"),
+    "hdepic-p09": (["2024-06-21", "2024-06-22", "2024-06-23", "2024-06-24", "2024-06-25"], "2024-06-25T21:15:00Z"),
     "chirla-004": (["2023-10-10", "2023-10-11"], "2023-10-11T20:20:00Z"),
     "chirla-026": (["2024-02-20", "2024-02-21"], "2024-02-21T21:40:00Z"),
     "chirla-000": (["2023-11-28", "2023-11-29"], "2023-11-29T20:55:00Z"),
@@ -111,7 +119,7 @@ def main():
     clips = {s: read_json(data / f"sources/{s}/clips.json") for s in OTHERS + ASKED_ABOUT}
     made_up = {"about": ABOUT, "within": {r: at for v in dates.runs([c for v in clips.values() for c in v]).values() for r, at in v}, "collections": {}}
     out, made = Out("hard", [c for v in clips.values() for c in v], data), defaultdict(list)
-    for s in read_json(data / "written/hard-sequences.json")["sequences"]:
+    for s in (s for f in sorted((data / "written").glob("hard*-sequences.json"), key=lambda f: len(f.name)) for s in read_json(f)["sequences"]):
         f, source = footage(clips, s), s["footage"]
         own, ((small, _),), ((big, _),) = f["own"], f["small"].items(), f["big"].items()
         out.ds.collections |= f["small"] | f["big"]

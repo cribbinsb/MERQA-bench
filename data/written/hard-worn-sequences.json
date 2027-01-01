@@ -1,0 +1,1779 @@
+{
+ "sequences": [
+  {
+   "id": "ego-away-evening",
+   "now": "2000-01-04T22:14:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-04"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "On the evening of day 4, the others knock on one of the six's doors and nobody is in. Where was that person?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "At a health clinic nearby, in Zhangjiawan",
+     "accept": [
+      "clinic|hospital|doctor|doctors|health|medical|zhangjiawan"
+     ],
+     "reject": [
+      "cafe|upstairs|toilet|bathroom|garden|yard|supermarket"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-4-20384404",
+        296,
+        338
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "find_one",
+     "q": "When did what they'd gone there about happen?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "A puppy nips Lucia's hand",
+     "at_utc": [
+      "2000-01-04T16:32:45Z",
+      "2000-01-04T16:33:12Z"
+     ],
+     "seen_on": [
+      "ego-jake-4-16000000"
+     ],
+     "within": 20,
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long had they been out by the time the others got through to them?",
+     "rule": "Answer in minutes.",
+     "value": "cant_tell",
+     "unit": "minutes",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many jabs did they have for it that day?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "views": [
+      [
+       [
+        "ego-jake-4-21000000",
+        3434,
+        3452
+       ]
+      ],
+      [
+       [
+        "ego-jake-4-21000000",
+        3522,
+        3532
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What did the animal's owners still not have from the place they got it from?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Its vaccination record book",
+     "accept": [
+      "record|records|book|booklet|certificate|card|passport|paper|papers|paperwork|proof|document|documents"
+     ],
+     "reject": [
+      "receipt|refund|food|lead"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-4-21000000",
+        3464,
+        3479
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-barbecue",
+   "now": "2000-01-03T20:54:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-03"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "On day 3, somebody checks the barbecue fire and finds it completely out. When?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Shure says the fire is completely out, and Jake that not a spark is left",
+     "at_utc": [
+      "2000-01-03T20:30:25Z",
+      "2000-01-03T20:30:36Z"
+     ],
+     "seen_on": [
+      "ego-jake-3-20000000"
+     ],
+     "within": 15,
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What had Jake already ordered to get it going?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A bottle of alcohol",
+     "accept": [
+      "alcohol|ethanol|spirit|spirits"
+     ],
+     "reject": [
+      "lighter|petrol|gasoline|charcoal|firelighter|oil"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-20000000",
+        1315,
+        1368
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "The quickest delivery he could find was how many minutes?",
+     "rule": "Give a whole number.",
+     "value": 30,
+     "any": true,
+     "views": [
+      [
+       [
+        "ego-jake-3-20000000",
+        1344,
+        1366
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes did it really take to reach him, from when he said he'd buy it?",
+     "rule": "Answer in minutes.",
+     "value": 21,
+     "unit": "minutes",
+     "within": 3,
+     "views": [
+      [
+       [
+        "ego-jake-3-20000000",
+        1317,
+        1324
+       ]
+      ],
+      [
+       [
+        "ego-jake-3-20000000",
+        2560,
+        2566
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "After they'd used it, he ran out to see the flames. What did he find was really burning, instead of the charcoal?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Paper",
+     "accept": [
+      "paper|cardboard|card"
+     ],
+     "reject": [
+      "wood|food|umbrella|meat"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-20000000",
+        2944,
+        2970
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-water-cups",
+   "now": "2000-01-03T12:10:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-03"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Before the blind water tasting on day 3, which brand did Shure say was their favourite?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Yibao (C'estbon)",
+     "accept": [
+      "yibao|yi|cestbon|c'estbon|estbon|怡宝"
+     ],
+     "reject": [
+      "nongfu|wahaha|ganten|baisui|genki|yuanqi|evian"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        1462,
+        1480
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "count",
+     "q": "Which cup turned out to have it in?",
+     "rule": "Give the cup's number.",
+     "value": 5,
+     "any": true,
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        2183,
+        2197
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What had Jake first told everyone was in that cup?",
+     "rule": "Give the brand, with one answer only.",
+     "value": "Wahaha",
+     "accept": [
+      "wahaha|haha|娃哈哈"
+     ],
+     "reject": [
+      "yibao|nongfu|ganten|baisui|genki|yuanqi"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        2155,
+        2166
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many people tied for the best score?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        2240,
+        2275
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "count",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What settled the tie?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Whose phone had the most battery left",
+     "accept": [
+      "battery|batteries|charge|charged|power"
+     ],
+     "reject": [
+      "scissors|dice|vote|another round"
+     ],
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        2340,
+        2368
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ego-wrist",
+   "now": "2000-01-01T20:41:00Z",
+   "footage": "egolife",
+   "days": [
+    "2000-01-01"
+   ],
+   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Cooking on the evening of day 1, Alice gets somebody to take her bracelet off so it won't get wet. Who?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Tasha",
+     "accept": [
+      "tasha"
+     ],
+     "reject": [
+      "jake",
+      "alice",
+      "lucia",
+      "katrina",
+      "shure",
+      "choiszt|nicous|violet|jack|visitor"
+     ],
+     "views": [
+      [
+       [
+        "ego-tasha-1-19024314",
+        2288,
+        2296
+       ],
+       [
+        "ego-alice-1-19024000",
+        2288,
+        2296
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "While it was off, which job did she say was the one she hated most in making the dish?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Cutting up the century eggs",
+     "accept": [
+      "egg|eggs"
+     ],
+     "reject": [
+      "peel|peeling|shell|shelling|wash|washing"
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-1-19024000",
+        3239,
+        3252
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Whose cooking did she say was delicious, though doing that job looked just as disgusting?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Her mother's",
+     "accept": [
+      "mother|mothers|mum|mums|mom|moms|mama"
+     ],
+     "reject": [
+      "father|dad|grandmother|grandma|tasha|katrina|lucia"
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-1-19024000",
+        3209,
+        3224
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When did she put the bracelet back on?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Alice puts her bracelet and rings back on",
+     "at_utc": [
+      "2000-01-01T20:36:21Z",
+      "2000-01-01T20:36:28Z"
+     ],
+     "seen_on": [
+      "ego-alice-1-20000000"
+     ],
+     "within": 10,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What fell out when she next opened the fridge?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A carton of milk",
+     "accept": [
+      "milk"
+     ],
+     "reject": [
+      "egg|eggs|juice|mushroom|mushrooms|yakult"
+     ],
+     "views": [
+      [
+       [
+        "ego-alice-1-20000000",
+        2203,
+        2214
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-tea-flask",
+   "footage": "hdepic",
+   "only": [
+    "hdepic-p01-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "Someone fills a flask with tea while they're making candy floss. How many times is tea seen being poured from it before it's rinsed out?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "views": [
+      [
+       [
+        "hdepic-p01-05",
+        15,
+        23
+       ]
+      ],
+      [
+       [
+        "hdepic-p01-06",
+        22,
+        30
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "Where did the leaves left in it go?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Into the food waste bin",
+     "accept": [
+      "bin|caddy|compost|waste|rubbish|trash|garbage"
+     ],
+     "reject": [
+      "sink|plate|garden"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p01-06",
+        41,
+        47
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes had they been in it by then?",
+     "rule": "Answer in minutes.",
+     "value": 160,
+     "unit": "minutes",
+     "within": 6,
+     "views": [
+      [
+       [
+        "hdepic-p01-04",
+        236,
+        287
+       ]
+      ],
+      [
+       [
+        "hdepic-p01-06",
+        41,
+        47
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When was the flask put back in its cupboard?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "The flask goes back on its shelf in the cupboard",
+     "at_utc": [
+      "2024-02-04T15:05:37Z",
+      "2024-02-04T15:05:45Z"
+     ],
+     "seen_on": [
+      "hdepic-p01-25"
+     ],
+     "within": 10,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When was tea next made in it, between the rinse and then?",
+     "rule": "Give the moment as a range on the recording.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-hibiscus",
+   "footage": "hdepic",
+   "only": [
+    "hdepic-p09-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Someone makes a red hibiscus and ginger drink on two days running. On the first day, what do they use as a dish for the petals they've lifted out?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The saucepan's glass lid, upside down",
+     "accept": [
+      "lid|cover"
+     ],
+     "reject": [
+      "saucer|sieve|strainer|jug"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p09-02",
+        812,
+        862
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false
+    },
+    {
+     "type": "find_one",
+     "q": "When does the second day's drink first go into a bottle?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "The second batch is first scooped into the plastic bottle",
+     "at_utc": [
+      "2024-06-22T16:28:57Z",
+      "2024-06-22T16:29:10Z"
+     ],
+     "seen_on": [
+      "hdepic-p09-05"
+     ],
+     "within": 15,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What's done with the second day's petals after that?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "They're put back on the hob and boiled again",
+     "accept": [
+      "boil|boils|boiled|reboil|reboiled|boiling|cook|cooked|hob|stove|heat|heated|reheated|simmer|simmered|brew|brewed|rebrewed"
+     ],
+     "reject": [
+      "bin|binned|thrown|composted|eaten"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p09-05",
+        661,
+        668
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What had to be moved to get the bottle into the fridge?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A pot of yoghurt",
+     "accept": [
+      "yoghurt|yogurt|yoghurts"
+     ],
+     "reject": [
+      "milk|juice|jar|eggs"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p09-05",
+        1042,
+        1050
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many hours later was a mug of it poured?",
+     "rule": "Answer in hours.",
+     "value": 3.15,
+     "unit": "hours",
+     "within": 0.3,
+     "views": [
+      [
+       [
+        "hdepic-p09-05",
+        1042,
+        1050
+       ]
+      ],
+      [
+       [
+        "hdepic-p09-06",
+        170,
+        178
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-curd-tarts",
+   "footage": "hdepic",
+   "only": [
+    "hdepic-p02-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Someone boxes up home-made raspberry and lemon curd tarts. What goes between the two layers in the first box?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The lid of a smaller box",
+     "accept": [
+      "lid|cover"
+     ],
+     "reject": [
+      "towel|foil|film|parchment|napkin|baking"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p02-17",
+        320,
+        330
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What did they stir the last of the curd into?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A pot of yoghurt",
+     "accept": [
+      "yoghurt|yogurt"
+     ],
+     "reject": [
+      "cream|custard|porridge|milk"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p02-17",
+        538,
+        612
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "They'd first spooned some out of that pot. What did it end up on that evening?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Kebab wraps",
+     "accept": [
+      "wrap|wraps|kebab|kebabs|tortilla|tortillas|flatbread|flatbreads|burrito|burritos|fajita|fajitas"
+     ],
+     "reject": [
+      "tart|tarts|porridge|fruit|curry"
+     ],
+     "views": [
+      [
+       [
+        "hdepic-p02-17",
+        495,
+        508
+       ]
+      ],
+      [
+       [
+        "hdepic-p02-19",
+        1287,
+        1315
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many hours had it been in the fridge?",
+     "rule": "Answer in hours, from going in to coming out.",
+     "value": 4.1,
+     "unit": "hours",
+     "within": 0.3,
+     "views": [
+      [
+       [
+        "hdepic-p02-17",
+        713,
+        720
+       ]
+      ],
+      [
+       [
+        "hdepic-p02-19",
+        428,
+        434
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When is one of the boxed tarts taken out and eaten?",
+     "rule": "Give the moment as a range on the recording.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-kettle",
+   "footage": "comind",
+   "only": [
+    "comind-4fbe9724-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Two people are getting ready to make spring rolls. When does one of them scald a hand?",
+     "rule": "Give the moment as a range on either camera.",
+     "in_words": "Hot water splashes over one cook's hand",
+     "within": 8,
+     "views": [
+      [
+       [
+        "comind-4fbe9724-back",
+        1356,
+        1362
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "Which of the two had last filled the kettle that water came from?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The one in the chunky grey-beige jumper and light blue jeans",
+     "accept": [
+      "jumper|sweater|knit|knitted|beige|grey|gray|pullover|cardigan|light|pale"
+     ],
+     "reject": [
+      "stripe|striped|stripy",
+      "dark blue",
+      "shirt|tee"
+     ],
+     "views": [
+      [
+       [
+        "comind-4fbe9724-back",
+        1044,
+        1063
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where had they found it when they went to fill it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "On the counter to the right of the hob",
+     "accept": [
+      "right|beside|next|near|by|side hob|stove|cooker|oven|cooktop|stovetop|pan"
+     ],
+     "reject": [
+      "left|cupboard|sink|table|shelf"
+     ],
+     "views": [
+      [
+       [
+        "comind-4fbe9724-back",
+        1038,
+        1046
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who had left it there?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The one who got scalded, in a striped T-shirt and dark blue jeans",
+     "accept": [
+      "stripe|stripes|striped|stripy|scalded|burnt|burned|hurt|dark|white"
+     ],
+     "reject": [
+      "jumper|sweater|knit|beige"
+     ],
+     "views": [
+      [
+       [
+        "comind-4fbe9724-back",
+        826,
+        836
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long was the hurt person told to keep the hand under the tap?",
+     "rule": "Answer in minutes.",
+     "value": 10,
+     "unit": "minutes",
+     "within": 0.5,
+     "views": [
+      [
+       [
+        "comind-4fbe9724-back",
+        1434,
+        1444
+       ],
+       [
+        "comind-4fbe9724-front",
+        1434,
+        1444
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the first rice paper go into the water that did it?",
+     "rule": "Give the moment as a range on either camera.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-salmon",
+   "footage": "comind",
+   "only": [
+    "comind-5533b1d7-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "duration",
+     "q": "Two people fry salmon in two batches. How long is the first batch out of the pan before it goes back in with the second?",
+     "rule": "Answer in seconds.",
+     "value": 354,
+     "unit": "seconds",
+     "within": 25,
+     "views": [
+      [
+       [
+        "comind-5533b1d7-front",
+        1198,
+        1206
+       ]
+      ],
+      [
+       [
+        "comind-5533b1d7-front",
+        1553,
+        1559
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false
+    },
+    {
+     "type": "list",
+     "q": "After that, three different things cover the pan, one after another. Give them in order.",
+     "rule": "Give a list with one entry for each, and nothing else.",
+     "ordered": true,
+     "value": [
+      "A small metal lid",
+      "The lid of the rice pot",
+      "A white dinner plate"
+     ],
+     "accept": [
+      [
+       "small|smaller|little|metal|steel|silver lid|cover"
+      ],
+      [
+       "rice|other|bigger|larger|large|big|pot|saucepan lid|cover"
+      ],
+      [
+       "plate|dish"
+      ]
+     ],
+     "views": [
+      [
+       [
+        "comind-5533b1d7-front",
+        1638,
+        1650
+       ]
+      ],
+      [
+       [
+        "comind-5533b1d7-front",
+        1904,
+        1912
+       ]
+      ],
+      [
+       [
+        "comind-5533b1d7-front",
+        1974,
+        1984
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The first of those had been tried on something else, long before. What was wrong with it there?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "It was too small for the rice pot",
+     "accept": [
+      "small|smaller|narrow|fit|little|size"
+     ],
+     "reject": [
+      "big|large|dirty|hot|broken"
+     ],
+     "views": [
+      [
+       [
+        "comind-5533b1d7-front",
+        366,
+        394
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "While that first batch was out, a cup was fetched for a sauce and later put away unused. Which sauce?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Sriracha mayo",
+     "accept": [
+      "sriracha|siracha|mayo|mayonnaise"
+     ],
+     "reject": [
+      "soy|teriyaki|vinegar|tartare"
+     ],
+     "views": [
+      [
+       [
+        "comind-5533b1d7-front",
+        1486,
+        1514
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What did they settle on instead?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Everyone could mix their own",
+     "accept": [
+      "own|themselves|themself|individually|each|everyone|everybody|separately"
+     ],
+     "reject": [
+      "soy|vinegar|shop|buy"
+     ],
+     "views": [
+      [
+       [
+        "comind-5533b1d7-front",
+        1510,
+        1524
+       ],
+       [
+        "comind-5533b1d7-back",
+        1510,
+        1524
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen-mousse",
+   "footage": "comind",
+   "only": [
+    "comind-9a667685-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "Two people make chocolate mousse. How many separate times do they turn the bowl of whipped egg whites upside down to test it?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "views": [
+      [
+       [
+        "comind-9a667685-front",
+        1010,
+        1015
+       ]
+      ],
+      [
+       [
+        "comind-9a667685-front",
+        1058,
+        1068
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What had been whisked in that same bowl earlier?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The egg yolks and sugar",
+     "accept": [
+      "yolk|yolks|yellow|yellows"
+     ],
+     "reject": [
+      "cream|creme|butter|chocolate"
+     ],
+     "views": [
+      [
+       [
+        "comind-9a667685-front",
+        427,
+        528
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What did they say the whites would only do if the bowl was clean?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Foam up",
+     "accept": [
+      "foam|foamy|stiff|stiffen|whip|rise|fluffy|peak|peaks|froth|volume|up"
+     ],
+     "reject": [
+      "curdle|taste|burn|scramble"
+     ],
+     "views": [
+      [
+       [
+        "comind-9a667685-front",
+        520,
+        541
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "About how many minutes does the melted chocolate stand off the heat before anything is mixed into it?",
+     "rule": "Answer in minutes.",
+     "value": 7,
+     "unit": "minutes",
+     "within": 1,
+     "views": [
+      [
+       [
+        "comind-9a667685-front",
+        680,
+        684
+       ]
+      ],
+      [
+       [
+        "comind-9a667685-front",
+        1093,
+        1115
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What is the last ingredient scooped into it with?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A beater from the electric mixer",
+     "accept": [
+      "beater|beaters|whisk|whisks|mixer"
+     ],
+     "reject": [
+      "spoon|spatula|ladle|fork"
+     ],
+     "views": [
+      [
+       [
+        "comind-9a667685-front",
+        1516,
+        1526
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the mousse go into the fridge?",
+     "rule": "Give the moment as a range on either camera.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}
