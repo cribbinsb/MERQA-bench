@@ -1,0 +1,4227 @@
+{
+ "clips": [
+  {
+   "id": "bend-1",
+   "file": "JuelichPedestrian/clips/bend-1.wmv",
+   "category": "indoor",
+   "group": "bend",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=corner",
+   "member": "eo-300-150-300.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "0974ea7c9b764b9b25d8609c992ad2765089f8032b5bafdb1cfdb1c2abc10a19"
+  },
+  {
+   "id": "branch-1",
+   "file": "JuelichPedestrian/clips/branch-1.wmv",
+   "category": "indoor",
+   "group": "branch",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=tjunction",
+   "member": "ko-240-150-240.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "510263d18a01b01b97ed1f01e4bf87a5bc94824387a3e2f49ba02d895b46e5aa"
+  },
+  {
+   "id": "branch-2",
+   "file": "JuelichPedestrian/clips/branch-2.wmv",
+   "category": "indoor",
+   "group": "branch",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=tjunction",
+   "member": "ko-300-150-300.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "e7040576c3b7ef7bdd71e21dda5d0b844721fdb8187d319076b2aa34e32b9780"
+  },
+  {
+   "id": "entry-1",
+   "file": "JuelichPedestrian/clips/entry-1.mp4",
+   "category": "indoor",
+   "group": "entry",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=entrance_semicircle",
+   "member": "entrance_1.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "e13121cd403e58d83994589fd79498e924d9e8407333c5c51d7c533f5ce7fec9"
+  },
+  {
+   "id": "entry-2",
+   "file": "JuelichPedestrian/clips/entry-2.mp4",
+   "category": "indoor",
+   "group": "entry",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=entrance_corridor",
+   "member": "entrance_2.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "18ca2d40f2365aa522ed2a7afb4f08e154df16b6fb7b1390867dadf5ccfbb6a4"
+  },
+  {
+   "id": "entry-3",
+   "file": "JuelichPedestrian/clips/entry-3.mp4",
+   "category": "indoor",
+   "group": "entry",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=entrance_corridor",
+   "member": "entrance_3.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6303309833c469bcc72044f5aa17740dd9475b1ccfa6889f79cbbe6630322afa"
+  },
+  {
+   "id": "foyer-01",
+   "file": "JuelichPedestrian/clips/foyer-01.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_01_010_noInt.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "784dd789e2e6a4ead6ff10f80ae88ebed9cd3575473f8bea9afd03b6644474a2"
+  },
+  {
+   "id": "foyer-02",
+   "file": "JuelichPedestrian/clips/foyer-02.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_01_020_Surp+_l.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "e4b05e24c4c75303639d81c1e46e8c8744b76fa378cb12635e8279bd742c514f"
+  },
+  {
+   "id": "foyer-03",
+   "file": "JuelichPedestrian/clips/foyer-03.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_01_030_Info_f.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "f489746246c73853ed33e860914cdb958e95020f8bba279b4032d3d8661dfa04"
+  },
+  {
+   "id": "foyer-04",
+   "file": "JuelichPedestrian/clips/foyer-04.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_01_060_Com_l.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "1313d84745c4a1601f275e8eaf72504c567acb7043e4a847e50ea88d939c6d33"
+  },
+  {
+   "id": "foyer-05",
+   "file": "JuelichPedestrian/clips/foyer-05.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_02_010_noInt.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "c73e459edcabc287b9a0357e9d9b2e214b81d715cb8692c711ca87363fa87a71"
+  },
+  {
+   "id": "foyer-06",
+   "file": "JuelichPedestrian/clips/foyer-06.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_02_030_Com_r.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "63b4f351dd651b46fd023aa85bfe31349aa2efcab4af503d67e13acc3a42a877"
+  },
+  {
+   "id": "foyer-07",
+   "file": "JuelichPedestrian/clips/foyer-07.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_02_040_Info_b.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "c94369d8f1c5f7fbbf48211369dae827dea5c062b581a9bd07a50692beb1c9cc"
+  },
+  {
+   "id": "foyer-08",
+   "file": "JuelichPedestrian/clips/foyer-08.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_02_060_Com_f.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "b8408c4550196e20d817a6b1f4dfe8894fa225f690f14174be9de132653d8577"
+  },
+  {
+   "id": "foyer-09",
+   "file": "JuelichPedestrian/clips/foyer-09.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_03_010_noInt.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "e33004dc0de6352559ba6f76d08678e43dca7e6ef0acc61250ee6c5d563c97a1"
+  },
+  {
+   "id": "foyer-10",
+   "file": "JuelichPedestrian/clips/foyer-10.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_03_020_Surp+_l.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "c8ef0b00104e50fdd60f5506bd7aa4026fa4067f91288a699c85510c3fb97dec"
+  },
+  {
+   "id": "foyer-11",
+   "file": "JuelichPedestrian/clips/foyer-11.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_03_040_Info_f.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "dbeede30830c53736ca16651609d31e3cd2c70c9ebbf2af7b37966e638ecd998"
+  },
+  {
+   "id": "foyer-12",
+   "file": "JuelichPedestrian/clips/foyer-12.mp4",
+   "category": "indoor",
+   "group": "foyer",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "Tue_03_060_Com_f.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "97d268eef13dbb28188d1f464c228948f83e97b92f23f1cbf44c76d4da0da5d8"
+  },
+  {
+   "id": "gate-01",
+   "file": "JuelichPedestrian/clips/gate-01.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "010_c_12_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "385deff13d6ec72a061d620aebd420a20553a6b731dcddce932fe16627c27d07"
+  },
+  {
+   "id": "gate-02",
+   "file": "JuelichPedestrian/clips/gate-02.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "020_c_12_h+.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "653ce58dc84cadfba18b21a36384ae38b558098b06b10e609a6ded6983c1ce17"
+  },
+  {
+   "id": "gate-03",
+   "file": "JuelichPedestrian/clips/gate-03.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "030_c_56_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "8801578caece22c8e7126583d20ce4f2163793c2a0375580fe567c707ce4edf8"
+  },
+  {
+   "id": "gate-04",
+   "file": "JuelichPedestrian/clips/gate-04.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "040_c_56_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "7b3208ead8ee3a9d03cde7f120a131c86c9578c2e9d7886e02c6a7f1e05921cc"
+  },
+  {
+   "id": "gate-05",
+   "file": "JuelichPedestrian/clips/gate-05.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "050_c_45_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "e1c2d0288000f305a0e9f021c03322577ebaa4280ea05e7304d93572f5234b2f"
+  },
+  {
+   "id": "gate-06",
+   "file": "JuelichPedestrian/clips/gate-06.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "060_c_45_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "df23e432d66d035bf570a07eac20b1901ffe74cf558d3967215538499bf7948d"
+  },
+  {
+   "id": "gate-07",
+   "file": "JuelichPedestrian/clips/gate-07.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "070_c_23_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "8d43b51e8e6872b60604b65bcc77bc4e3b2ce279879ed777642a4cf6a3d64130"
+  },
+  {
+   "id": "gate-08",
+   "file": "JuelichPedestrian/clips/gate-08.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "080_c_23_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "5dcb2fe2d04396030218b8084b2edd6a210be95583ce4bc08a36e3effcbc9330"
+  },
+  {
+   "id": "gate-09",
+   "file": "JuelichPedestrian/clips/gate-09.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "090_c_12_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "fa59abda9128485268b0091a06bd7f26e0159e4e68ea0af918f8b10df4c9f233"
+  },
+  {
+   "id": "gate-10",
+   "file": "JuelichPedestrian/clips/gate-10.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "100_c_12_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6781454bb9d1f1dbb46d331391cef56700eecb76efd6f30e28b54fbc790bd1e4"
+  },
+  {
+   "id": "gate-11",
+   "file": "JuelichPedestrian/clips/gate-11.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "110_c_12_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "9aca431f2cc1daf42070f2dcdcb2f28cdf37d0696f9e704e86a2edb4a9d89209"
+  },
+  {
+   "id": "gate-12",
+   "file": "JuelichPedestrian/clips/gate-12.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "120_c_12_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "4813f9b1070595211ab05cead22c8abbd105b49bc10cfc71e120b6ce087efb4f"
+  },
+  {
+   "id": "gate-13",
+   "file": "JuelichPedestrian/clips/gate-13.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "150_q_56_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "68fab50085ee8954b2e77ba11e61134cddefd0383435faaa2c58c32f40178787"
+  },
+  {
+   "id": "gate-14",
+   "file": "JuelichPedestrian/clips/gate-14.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "160_q_56_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "5173f1cd0f1016962de8c2440bc1840f2224a742e14afcb01de23b6a5eb0cf77"
+  },
+  {
+   "id": "gate-15",
+   "file": "JuelichPedestrian/clips/gate-15.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "170_q_12_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "ae96187b61030b8edc9805ecdd530510b771184fdbff997f503f64187670f42c"
+  },
+  {
+   "id": "gate-16",
+   "file": "JuelichPedestrian/clips/gate-16.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "180_q_12_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "a0f0eb921de35fe22acc3342cc41767394b90913bcf5bc42856f423d5124974b"
+  },
+  {
+   "id": "gate-17",
+   "file": "JuelichPedestrian/clips/gate-17.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "190_q_34_h0.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "7d14c5bd1b18cffb298faacb54e11dfc29a5dde41652d8de139886a5530a06f6"
+  },
+  {
+   "id": "gate-18",
+   "file": "JuelichPedestrian/clips/gate-18.mp4",
+   "category": "indoor",
+   "group": "gate",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=crowdqueue",
+   "member": "200_q_34_h-.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "2c2127c6f2f7cfed3f8d459f3700a4b4cdbcdce9d5233a83ed1a00c08ee88715"
+  },
+  {
+   "id": "hall-1",
+   "file": "JuelichPedestrian/clips/hall-1.mp4",
+   "category": "indoor",
+   "group": "hall",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "4D320_w060_l021_he_interupt.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "de9bc90b83a63287f6b0fc77d3d529a54e6c8aa39719f41342e77a713de679b5"
+  },
+  {
+   "id": "hall-2",
+   "file": "JuelichPedestrian/clips/hall-2.mp4",
+   "category": "indoor",
+   "group": "hall",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=information_propagation",
+   "member": "4D330_w060_l021_he_interupt.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "1c9fd3a95f45b624f1fc6becac4b492e6310d441c7861b9939b9eb52694f7a91"
+  },
+  {
+   "id": "lanes-1",
+   "file": "JuelichPedestrian/clips/lanes-1.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C070.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "1921d1acf131575cf2e6e294aa2734fc621795017a0dafeda363fc125e25bf9e"
+  },
+  {
+   "id": "lanes-2",
+   "file": "JuelichPedestrian/clips/lanes-2.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C080.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "8d50039510e4429026bed42d5a98c0beba5ac400f196688bc90cd210e30b94e3"
+  },
+  {
+   "id": "lanes-3",
+   "file": "JuelichPedestrian/clips/lanes-3.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C090.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "eff8381ed82a18fef3a9e34613c2d38dcf27fd03f5816cc92d43f8d0825291ee"
+  },
+  {
+   "id": "lanes-4",
+   "file": "JuelichPedestrian/clips/lanes-4.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C100.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "2b5a12e88624d3b2dc9c2ef9c030ea1a4932c631d4eaaa8e06abb2f96b9d7711"
+  },
+  {
+   "id": "lanes-5",
+   "file": "JuelichPedestrian/clips/lanes-5.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C110.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "72dc54cb1489731952508ca9a6196f57c6cde76c910ad87bfef930dc9ca495ed"
+  },
+  {
+   "id": "lanes-6",
+   "file": "JuelichPedestrian/clips/lanes-6.mp4",
+   "category": "indoor",
+   "group": "lanes",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=interruption_crowd",
+   "member": "3C120.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6740f6978affdaff4031b602eb3fa2ee15ad2199d9cd63372685e556f0913f1f"
+  },
+  {
+   "id": "opening-1a",
+   "file": "JuelichPedestrian/clips/opening-1a.wmv",
+   "category": "indoor",
+   "group": "opening-1",
+   "camera": "side a",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=hermes_bottleneck",
+   "member": "ao-240-400.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "3431117983cff72a031057852fb899a77866d3938080faf65bbdd8d6ef3108b3"
+  },
+  {
+   "id": "opening-1b",
+   "file": "JuelichPedestrian/clips/opening-1b.wmv",
+   "category": "indoor",
+   "group": "opening-1",
+   "camera": "side b",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=hermes_bottleneck",
+   "member": "ao-240-400.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "15b36fa45e15518b7f1875c57683444a3c7fb70ad59bce0a90c4c5db129e59ae"
+  },
+  {
+   "id": "opening-2a",
+   "file": "JuelichPedestrian/clips/opening-2a.wmv",
+   "category": "indoor",
+   "group": "opening-2",
+   "camera": "side a",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=hermes_bottleneck",
+   "member": "ao-360-400.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "9d36ae400b5b6b88893bfb2b7b7ffeeb315f025723892329a0eb8e93896cf9aa"
+  },
+  {
+   "id": "opening-2b",
+   "file": "JuelichPedestrian/clips/opening-2b.wmv",
+   "category": "indoor",
+   "group": "opening-2",
+   "camera": "side b",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=hermes_bottleneck",
+   "member": "ao-360-400.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "2da7ad7fc8cd8541ca0f947162404b10c4f882cc9c0f53b53e4b91205596f2bc"
+  },
+  {
+   "id": "passage-1a",
+   "file": "JuelichPedestrian/clips/passage-1a.wmv",
+   "category": "indoor",
+   "group": "passage-1",
+   "camera": "side a",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=corridor4",
+   "member": "bo-360-120-120.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "2c122b9451b23600d2615f5278ed07eeedf8a1ac50722c0a27f47197a3404a9e"
+  },
+  {
+   "id": "passage-1b",
+   "file": "JuelichPedestrian/clips/passage-1b.wmv",
+   "category": "indoor",
+   "group": "passage-1",
+   "camera": "side b",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=corridor4",
+   "member": "bo-360-120-120.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "3880f17c24ac7ee9fa9dc64cf5a9f2f9477b5df4714e3d6ba120e913effc6455"
+  },
+  {
+   "id": "passage-2a",
+   "file": "JuelichPedestrian/clips/passage-2a.wmv",
+   "category": "indoor",
+   "group": "passage-2",
+   "camera": "side a",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=corridor4",
+   "member": "bo-360-160-160.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "25f9b48b7225f2b620356a7c05865f9c5d1578f559060a3fc1401cefc6d9d67f"
+  },
+  {
+   "id": "passage-2b",
+   "file": "JuelichPedestrian/clips/passage-2b.wmv",
+   "category": "indoor",
+   "group": "passage-2",
+   "camera": "side b",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=corridor4",
+   "member": "bo-360-160-160.wmv",
+   "licence": "CC BY 4.0",
+   "sha256": "33ed200005f3a2342c3a19d69606f348fd6775a3b674b76a7c85ecb9cbbdd108"
+  },
+  {
+   "id": "platform-01",
+   "file": "JuelichPedestrian/clips/platform-01.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "1B050.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "8de5bc6aa9c77e1f52be3cbd8442fcda93128a7053c1c4c8e3398c9c87eddd1f"
+  },
+  {
+   "id": "platform-02",
+   "file": "JuelichPedestrian/clips/platform-02.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "1B060.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "466895608763d2f91638d23f60a69afe0a8c07a66b31919e43acff2aee956bc8"
+  },
+  {
+   "id": "platform-03",
+   "file": "JuelichPedestrian/clips/platform-03.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "1B100.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6a645d9aa39934f0f4d4c373140111169b0c5092fc1e91ee40379ca4d776d4ca"
+  },
+  {
+   "id": "platform-04",
+   "file": "JuelichPedestrian/clips/platform-04.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "1B130.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "f7f8c7ab735f2d128fdb88ddf94eb8159404c0b6d6338e42a9167e816569b536"
+  },
+  {
+   "id": "platform-05",
+   "file": "JuelichPedestrian/clips/platform-05.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B050.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6254ec35550c880046d7b1907714be7b38d09c7fa605ce98f3a33f97a3be3b2c"
+  },
+  {
+   "id": "platform-06",
+   "file": "JuelichPedestrian/clips/platform-06.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B060.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "8f0758dd2255bd392aa6e553aaff9dd5073b51018aa5a79691c68e0a4b47ff27"
+  },
+  {
+   "id": "platform-07",
+   "file": "JuelichPedestrian/clips/platform-07.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B070.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "2fb2681ef77472233e9a234603d49a3db0bd453158c80e3f25a50560a82f2b5e"
+  },
+  {
+   "id": "platform-08",
+   "file": "JuelichPedestrian/clips/platform-08.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B100.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "bc012773fe75357f571c0395eba6600cb0901189dc7d2a053221b06e87540eb7"
+  },
+  {
+   "id": "platform-09",
+   "file": "JuelichPedestrian/clips/platform-09.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B110.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "d46724f2a65b4a0fe6b5a79d0cb9bb39cd12470172c0fdd294ae8bc27095c26a"
+  },
+  {
+   "id": "platform-10",
+   "file": "JuelichPedestrian/clips/platform-10.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "2B130.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "792d1e6167d4a9332280e454695557404263a94f869407631c6727a67667e263"
+  },
+  {
+   "id": "platform-11",
+   "file": "JuelichPedestrian/clips/platform-11.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "3B050.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "c4c8edd22019536fc2f350f5a4ead52400adfc478a947b8acdcb5ccbcbba69ec"
+  },
+  {
+   "id": "platform-12",
+   "file": "JuelichPedestrian/clips/platform-12.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "3B060.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "b6d5e4900370b6600f68e828c382fba3cec70b90bbc1472944a5657dcb1e7dad"
+  },
+  {
+   "id": "platform-13",
+   "file": "JuelichPedestrian/clips/platform-13.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "3B070.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "497d0563f08245f2efb06aaee075ed5f28ddfd420647e092b173ddb386395512"
+  },
+  {
+   "id": "platform-14",
+   "file": "JuelichPedestrian/clips/platform-14.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "3B100.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "0315e7aa9e79ebd1fab45fd113e4e9eb96bc7dd5adbbabb5b4defa44d42da2cb"
+  },
+  {
+   "id": "platform-15",
+   "file": "JuelichPedestrian/clips/platform-15.mp4",
+   "category": "indoor",
+   "group": "platform",
+   "camera": "overhead",
+   "page": "https://ped.fz-juelich.de/da/doku.php?id=train_platform",
+   "member": "3B120.mp4",
+   "licence": "CC BY 4.0",
+   "sha256": "6bc5fb4cd121f866f2f8ac24d84d58fe61c0fcc838ba92eb579ef7a02a7614a2"
+  }
+ ],
+ "sets": {
+  "foyer-stops": [
+   "foyer-02",
+   "foyer-03",
+   "foyer-04",
+   "foyer-06",
+   "foyer-07",
+   "foyer-08",
+   "foyer-10",
+   "foyer-11"
+  ],
+  "lanes-all": [
+   "lanes-1",
+   "lanes-2",
+   "lanes-3",
+   "lanes-4",
+   "lanes-5",
+   "lanes-6"
+  ],
+  "gate-all": [
+   "gate-01",
+   "gate-02",
+   "gate-03",
+   "gate-04",
+   "gate-05",
+   "gate-06",
+   "gate-07",
+   "gate-08",
+   "gate-09",
+   "gate-10",
+   "gate-11",
+   "gate-12",
+   "gate-13",
+   "gate-14",
+   "gate-15",
+   "gate-16",
+   "gate-17",
+   "gate-18"
+  ],
+  "foyer-all": [
+   "foyer-01",
+   "foyer-02",
+   "foyer-03",
+   "foyer-04",
+   "foyer-05",
+   "foyer-06",
+   "foyer-07",
+   "foyer-08",
+   "foyer-09",
+   "foyer-10",
+   "foyer-11",
+   "foyer-12"
+  ],
+  "platform-all": [
+   "platform-01",
+   "platform-02",
+   "platform-03",
+   "platform-04",
+   "platform-05",
+   "platform-06",
+   "platform-07",
+   "platform-08",
+   "platform-09",
+   "platform-10",
+   "platform-11",
+   "platform-12",
+   "platform-13",
+   "platform-14",
+   "platform-15"
+  ],
+  "platform-few": [
+   "platform-01",
+   "platform-02",
+   "platform-05",
+   "platform-09",
+   "platform-11"
+  ]
+ },
+ "questions": [
+  {
+   "id": "gate-03-q1",
+   "clip": "gate-03",
+   "type": "estimate",
+   "q": "About how many people are waiting to go through the gate at 0:00?",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 75
+  },
+  {
+   "id": "gate-05-q1",
+   "clip": "gate-05",
+   "type": "estimate",
+   "q": "About how many people are waiting to go through the gate at 0:00?",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 42
+  },
+  {
+   "id": "gate-13-q1",
+   "clip": "gate-13",
+   "type": "estimate",
+   "q": "About how many people are waiting to go through the gate at 0:00?",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 57
+  },
+  {
+   "id": "foyer-09-q1",
+   "clip": "foyer-09",
+   "type": "estimate",
+   "q": "About how many people are waiting to go through the entrance at 0:00?",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 40
+  },
+  {
+   "id": "hall-1-q1",
+   "clip": "hall-1",
+   "type": "estimate",
+   "q": "About how many people are waiting to go through the gap at 1:00?",
+   "rule": "Somebody is waiting until they have gone into the gap between the two metal structures. Count only the crowd in front of the gap, in green hats. Leave out the staff in blue and the people standing off to the sides. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 94
+  },
+  {
+   "id": "gate-04-q1",
+   "clip": "gate-04",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 40 people are left waiting to go through the gate.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     28.4,
+     34.4
+    ]
+   ]
+  },
+  {
+   "id": "gate-13-q2",
+   "clip": "gate-13",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 30 people are left waiting to go through the gate.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     29.8,
+     35.8
+    ]
+   ]
+  },
+  {
+   "id": "gate-12-q1",
+   "clip": "gate-12",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 20 people are left waiting to go through the gate.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     43.0,
+     49.0
+    ]
+   ]
+  },
+  {
+   "id": "gate-09-q1",
+   "clip": "gate-09",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 10 people are left waiting to go through the gate.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     12.7,
+     18.7
+    ]
+   ]
+  },
+  {
+   "id": "foyer-10-q1",
+   "clip": "foyer-10",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 20 people are left waiting to go through the entrance.",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     142.6,
+     148.6
+    ]
+   ]
+  },
+  {
+   "id": "hall-2-q1",
+   "clip": "hall-2",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 50 people are left waiting to go through the gap.",
+   "rule": "Somebody is waiting until they have gone into the gap between the two metal structures. Count only the crowd in front of the gap, in green hats. Leave out the staff in blue and the people standing off to the sides. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     163.4,
+     169.4
+    ]
+   ]
+  },
+  {
+   "id": "lanes-1-q1",
+   "clip": "lanes-1",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 30 people are left waiting to go through the lanes.",
+   "rule": "Somebody is waiting until they have left the fenced area through the lanes at its end. Count the people in green hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     185.5,
+     191.5
+    ]
+   ]
+  },
+  {
+   "id": "foyer-05-q1",
+   "clip": "foyer-05",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 15 people are left waiting to go through the entrance.",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     16.5,
+     22.5
+    ]
+   ]
+  },
+  {
+   "id": "gate-14-q1",
+   "clip": "gate-14",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gate, in people per minute?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Take it from the first person going through to the last. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 63
+  },
+  {
+   "id": "gate-01-q1",
+   "clip": "gate-01",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gate, in people per minute?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Take it from the first person going through to the last. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 86
+  },
+  {
+   "id": "foyer-01-q1",
+   "clip": "foyer-01",
+   "type": "estimate",
+   "q": "At about what rate do people go through the entrance, in people per minute?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Take it from the first person going through to the last. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 78
+  },
+  {
+   "id": "gate-11-q1",
+   "clip": "gate-11",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gate between 0:10 and 0:40, in people per minute?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 74
+  },
+  {
+   "id": "hall-2-q2",
+   "clip": "hall-2",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gap between 2:30 and 3:30, in people per minute?",
+   "rule": "Someone goes through when they go into the gap between the two metal structures. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 66
+  },
+  {
+   "id": "lanes-3-q1",
+   "clip": "lanes-3",
+   "type": "estimate",
+   "q": "At about what rate do people go through the lanes between 1:30 and 2:30, in people per minute?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 61
+  },
+  {
+   "id": "lanes-6-q1",
+   "clip": "lanes-6",
+   "type": "estimate",
+   "q": "At about what rate do people go through the lanes between 4:00 and 5:00, in people per minute?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 56
+  },
+  {
+   "id": "gate-06-q1",
+   "clip": "gate-06",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the gate to the last?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 38.1,
+   "unit": "seconds",
+   "within": 2.7
+  },
+  {
+   "id": "gate-17-q1",
+   "clip": "gate-17",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the gate to the last?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 17.6,
+   "unit": "seconds",
+   "within": 2
+  },
+  {
+   "id": "gate-04-q2",
+   "clip": "gate-04",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the gate to the last?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 64.5,
+   "unit": "seconds",
+   "within": 4.5
+  },
+  {
+   "id": "foyer-09-q2",
+   "clip": "foyer-09",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the entrance to the last?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 37.0,
+   "unit": "seconds",
+   "within": 2.6
+  },
+  {
+   "id": "lanes-5-q1",
+   "clip": "lanes-5",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the lanes to the last?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 128.8,
+   "unit": "seconds",
+   "within": 9.0
+  },
+  {
+   "id": "foyer-02-q1",
+   "clip": "foyer-02",
+   "type": "duration",
+   "q": "People start to go through the entrance, and then the crowd is held back for a while. How long does nobody go through?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Time it from the last person to go through before the stop to the first one after it. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 120.8,
+   "unit": "seconds",
+   "within": 7.2
+  },
+  {
+   "id": "foyer-07-q1",
+   "clip": "foyer-07",
+   "type": "duration",
+   "q": "People start to go through the entrance, and then the crowd is held back for a while. How long does nobody go through?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Time it from the last person to go through before the stop to the first one after it. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 61.6,
+   "unit": "seconds",
+   "within": 3.7
+  },
+  {
+   "id": "foyer-03-q1",
+   "clip": "foyer-03",
+   "type": "duration",
+   "q": "People start to go through the entrance, and then the crowd is held back for a while. How long does nobody go through?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Time it from the last person to go through before the stop to the first one after it. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 38.9,
+   "unit": "seconds",
+   "within": 2.5
+  },
+  {
+   "id": "lanes-4-q1",
+   "clip": "lanes-4",
+   "type": "duration",
+   "q": "People start to go through the lanes, and then the crowd is held back for a while. How long does nobody go through?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Time it from the last person to go through before the stop to the first one after it. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 70.0,
+   "unit": "seconds",
+   "within": 4.2
+  },
+  {
+   "id": "hall-2-q3",
+   "clip": "hall-2",
+   "type": "duration",
+   "q": "People start to go through the gap, and then the crowd is held back for a while. How long does nobody go through?",
+   "rule": "Someone goes through when they go into the gap between the two metal structures. Time it from the last person to go through before the stop to the first one after it. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 128.0,
+   "unit": "seconds",
+   "within": 7.7
+  },
+  {
+   "id": "foyer-12-q1",
+   "clip": "foyer-12",
+   "type": "count",
+   "q": "How many people get through the entrance before the crowd is held back for the first time?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 3
+  },
+  {
+   "id": "foyer-06-q1",
+   "clip": "foyer-06",
+   "type": "count",
+   "q": "How many people get through the entrance before the crowd is held back for the first time?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 2
+  },
+  {
+   "id": "foyer-04-q1",
+   "clip": "foyer-04",
+   "type": "count",
+   "q": "How many people get through the entrance before the crowd is held back for the first time?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 3
+  },
+  {
+   "id": "lanes-2-q1",
+   "clip": "lanes-2",
+   "type": "count",
+   "q": "How many people get through the lanes before the crowd is held back for the first time?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Give a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 7
+  },
+  {
+   "id": "foyer-08-q1",
+   "clip": "foyer-08",
+   "type": "find_one",
+   "q": "Find the moment when people start going through the entrance again after the crowd has been held back.",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give a short range that starts when the first person goes through again.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     67.0,
+     73.0
+    ]
+   ]
+  },
+  {
+   "id": "hall-1-q2",
+   "clip": "hall-1",
+   "type": "find_one",
+   "q": "Find the moment when people start going through the gap again after the crowd has been held back.",
+   "rule": "Someone goes through when they go into the gap between the two metal structures. Give a short range that starts when the first person goes through again.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     132.3,
+     138.3
+    ]
+   ]
+  },
+  {
+   "id": "lanes-6-q2",
+   "clip": "lanes-6",
+   "type": "find_one",
+   "q": "People have begun going through the lanes when the crowd is made to stand and wait. Find the whole of the stop.",
+   "rule": "It lasts from the last person going through before the stop to the first one going through after it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     84.4,
+     218.4
+    ]
+   ]
+  },
+  {
+   "id": "foyer-11-q1",
+   "clip": "foyer-11",
+   "type": "find_one",
+   "q": "People have begun going through the entrance when the crowd is made to stand and wait. Find the whole of the stop.",
+   "rule": "It lasts from the last person going through before the stop to the first one going through after it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     4.5,
+     65.7
+    ]
+   ]
+  },
+  {
+   "id": "foyer-10-q2",
+   "clip": "foyer-10",
+   "type": "estimate",
+   "q": "About how many people are held up in front of the entrance while nobody is let through?",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 37
+  },
+  {
+   "id": "lanes-4-q2",
+   "clip": "lanes-4",
+   "type": "estimate",
+   "q": "About how many people are held up in front of the lanes while nobody is let through?",
+   "rule": "Somebody is waiting until they have left the fenced area through the lanes at its end. Count the people in green hats, not the staff. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 93
+  },
+  {
+   "id": "foyer-11-q2",
+   "clip": "foyer-11",
+   "type": "duration",
+   "q": "Once people are let through the entrance again after the stop, how long is it until nobody is left waiting?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Time it from the first person let through again to the last one of all. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 36.9,
+   "unit": "seconds",
+   "within": 2.6
+  },
+  {
+   "id": "foyer-06-q2",
+   "clip": "foyer-06",
+   "type": "duration",
+   "q": "Once people are let through the entrance again after the stop, how long is it until nobody is left waiting?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Time it from the first person let through again to the last one of all. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 29.4,
+   "unit": "seconds",
+   "within": 2.5
+  },
+  {
+   "id": "lanes-2-q2",
+   "clip": "lanes-2",
+   "type": "duration",
+   "q": "Once people are let through the lanes again after the stop, how long is it until nobody is left waiting?",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. Time it from the first person let through again to the last one of all. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 124.1,
+   "unit": "seconds",
+   "within": 8.7
+  },
+  {
+   "id": "gate-08-q1",
+   "clip": "gate-08",
+   "type": "duration",
+   "q": "Somebody stands furthest from the gate when the recording starts. How long is it until they go through?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Time it from the start of the recording. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 11.5,
+   "unit": "seconds",
+   "within": 1.5
+  },
+  {
+   "id": "foyer-09-q3",
+   "clip": "foyer-09",
+   "type": "yes_no",
+   "q": "After the first person has gone through the entrance, is the crowd ever held back?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. It counts if nobody goes through for 20 seconds or more although people are waiting.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "no"
+  },
+  {
+   "id": "foyer-10-q3",
+   "clip": "foyer-10",
+   "type": "yes_no",
+   "q": "After the first person has gone through the entrance, is the crowd ever held back?",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. It counts if nobody goes through for 20 seconds or more although people are waiting.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "yes"
+  },
+  {
+   "id": "gate-12-q2",
+   "clip": "gate-12",
+   "type": "yes_no",
+   "q": "After the first person has gone through the gate, is the crowd ever held back?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. It counts if nobody goes through for 20 seconds or more although people are waiting.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "no"
+  },
+  {
+   "id": "foyer-all-q1",
+   "type": "find_one",
+   "q": "In each of these recordings nobody is let through the entrance for a while, with people waiting in front of it. Find the shortest of the stops.",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. A stop lasts from the last person going through before it to the first one after it. Give the whole stop.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "views": [
+    [
+     [
+      "foyer-03",
+      5.1,
+      44.0
+     ]
+    ]
+   ],
+   "in": "foyer-stops"
+  },
+  {
+   "id": "lanes-all-q1",
+   "type": "find_all",
+   "q": "Find every time the crowd is held up because nobody is let through the lanes for 30 seconds or more.",
+   "rule": "Someone goes through when they go into one of the metal lanes at the end of the fenced area. The time before the first person of a recording goes through doesn't count. Give each stop from the last person going through before it to the first one after it.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "views": [
+    [
+     [
+      "lanes-2",
+      102.4,
+      235.6
+     ]
+    ],
+    [
+     [
+      "lanes-4",
+      123.3,
+      193.3
+     ]
+    ],
+    [
+     [
+      "lanes-6",
+      84.4,
+      218.4
+     ]
+    ]
+   ],
+   "in": "lanes-all"
+  },
+  {
+   "id": "gate-all-q1",
+   "type": "find_one",
+   "q": "In which of these recordings do people get through the gate at the fastest rate? Find the time when they're going through.",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. The rate is how many people go through for each second, from the first to the last of them.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "views": [
+    [
+     [
+      "gate-02",
+      0.5,
+      5.2
+     ]
+    ]
+   ],
+   "in": "gate-all"
+  },
+  {
+   "id": "gate-10-q1",
+   "clip": "gate-10",
+   "type": "duration",
+   "q": "How long does the crowd take to clear, from the first person going through the gate to the last?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 21.4,
+   "unit": "seconds",
+   "within": 2
+  },
+  {
+   "id": "gate-16-q1",
+   "clip": "gate-16",
+   "type": "find_first",
+   "q": "Find the first moment when fewer than 10 people are left waiting to go through the gate.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     14.3,
+     20.3
+    ]
+   ]
+  },
+  {
+   "id": "gate-18-q1",
+   "clip": "gate-18",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gate, in people per minute?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Take it from the first person going through to the last. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 63
+  },
+  {
+   "id": "gate-15-q1",
+   "clip": "gate-15",
+   "type": "estimate",
+   "q": "At about what rate do people go through the gate, in people per minute?",
+   "rule": "Someone goes through when their head reaches the gap between the white metal bars of the gate. Take it from the first person going through to the last. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 69
+  },
+  {
+   "id": "gate-03-q2",
+   "clip": "gate-03",
+   "type": "find_one",
+   "q": "Find two people who leave their place at the front, beside the fence, and walk out round the crowd before going back in.",
+   "rule": "Only the people in orange hats.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     17,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "gate-13-q3",
+   "clip": "gate-13",
+   "type": "find_one",
+   "q": "Find somebody who gives up their place on one side of the crowd, walks round behind everyone and joins it on the other side, towards the bottom of the picture.",
+   "rule": "Only the people in orange hats.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     22,
+     26.5
+    ]
+   ]
+  },
+  {
+   "id": "lanes-3-q2",
+   "clip": "lanes-3",
+   "type": "find_first",
+   "q": "Find the first moment when there are 50 people inside the long fenced area.",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     19.4,
+     25.4
+    ]
+   ]
+  },
+  {
+   "id": "lanes-4-q3",
+   "clip": "lanes-4",
+   "type": "estimate",
+   "q": "About how many people are inside the long fenced area at 1:30?",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 100
+  },
+  {
+   "id": "lanes-1-q2",
+   "clip": "lanes-1",
+   "type": "choice",
+   "q": "How does the number of people inside the long fenced area change between 0:45 and 1:20?",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. About the same means within a tenth.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "It stays about the same",
+    "It grows",
+    "It shrinks",
+    "It grows, and then shrinks again"
+   ]
+  },
+  {
+   "id": "lanes-6-q3",
+   "clip": "lanes-6",
+   "type": "choice",
+   "q": "How does the number of people inside the long fenced area change between 0:08 and 0:30?",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. About the same means within a tenth.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "It grows",
+    "It shrinks",
+    "It stays about the same",
+    "It grows, and then shrinks again"
+   ]
+  },
+  {
+   "id": "lanes-5-q2",
+   "clip": "lanes-5",
+   "type": "choice",
+   "q": "How does the number of people inside the long fenced area change between 1:40 and 2:50?",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. About the same means within a tenth.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "It shrinks",
+    "It grows",
+    "It stays about the same",
+    "It grows, and then shrinks again"
+   ]
+  },
+  {
+   "id": "lanes-2-q3",
+   "clip": "lanes-2",
+   "type": "choice",
+   "q": "How does the number of people inside the long fenced area change between 2:00 and 3:40?",
+   "rule": "Count the people in green hats inside the long fenced area, not the staff. About the same means within a tenth.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "It stays about the same",
+    "It grows",
+    "It shrinks",
+    "It grows, and then shrinks again"
+   ]
+  },
+  {
+   "id": "platform-03-q1",
+   "clip": "platform-03",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 2:00?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 48
+  },
+  {
+   "id": "platform-08-q1",
+   "clip": "platform-08",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 3:10?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 48
+  },
+  {
+   "id": "platform-04-q1",
+   "clip": "platform-04",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 3:00?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 43
+  },
+  {
+   "id": "platform-13-q1",
+   "clip": "platform-13",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 5:00?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 61
+  },
+  {
+   "id": "platform-07-q1",
+   "clip": "platform-07",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 2:40?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 47
+  },
+  {
+   "id": "platform-14-q1",
+   "clip": "platform-14",
+   "type": "estimate",
+   "q": "About how many people are on the platform at 1:50?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 24
+  },
+  {
+   "id": "platform-02-q1",
+   "clip": "platform-02",
+   "type": "find_first",
+   "q": "Find the first moment when there are 30 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     51.1,
+     57.1
+    ]
+   ]
+  },
+  {
+   "id": "platform-07-q2",
+   "clip": "platform-07",
+   "type": "find_first",
+   "q": "Find the first moment when there are 60 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     215.6,
+     221.6
+    ]
+   ]
+  },
+  {
+   "id": "platform-10-q1",
+   "clip": "platform-10",
+   "type": "find_first",
+   "q": "Find the first moment when there are 40 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     133.4,
+     139.4
+    ]
+   ]
+  },
+  {
+   "id": "platform-13-q2",
+   "clip": "platform-13",
+   "type": "find_first",
+   "q": "Find the first moment when there are 80 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     398.0,
+     404.0
+    ]
+   ]
+  },
+  {
+   "id": "platform-06-q1",
+   "clip": "platform-06",
+   "type": "find_first",
+   "q": "Find the first moment when there are 20 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     48.3,
+     54.3
+    ]
+   ]
+  },
+  {
+   "id": "platform-14-q2",
+   "clip": "platform-14",
+   "type": "find_first",
+   "q": "Find the first moment when there are 60 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     246.6,
+     252.6
+    ]
+   ]
+  },
+  {
+   "id": "platform-05-q1",
+   "clip": "platform-05",
+   "type": "find_first",
+   "q": "Find the first moment when there are 40 people on the platform.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     91.3,
+     97.3
+    ]
+   ]
+  },
+  {
+   "id": "platform-09-q1",
+   "clip": "platform-09",
+   "type": "choice",
+   "q": "Which steps do the most people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand ones",
+    "The middle ones",
+    "The right-hand ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-02-q2",
+   "clip": "platform-02",
+   "type": "choice",
+   "q": "Which steps do the most people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The right-hand ones",
+    "The left-hand ones",
+    "The middle ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-11-q1",
+   "clip": "platform-11",
+   "type": "choice",
+   "q": "Which steps do the most people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The right-hand ones",
+    "The left-hand ones",
+    "The middle ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-10-q2",
+   "clip": "platform-10",
+   "type": "choice",
+   "q": "Which steps do the most people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand ones",
+    "The middle ones",
+    "The right-hand ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-07-q3",
+   "clip": "platform-07",
+   "type": "choice",
+   "q": "Which steps do the fewest people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle ones",
+    "The left-hand ones",
+    "The right-hand ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-13-q3",
+   "clip": "platform-13",
+   "type": "choice",
+   "q": "Which steps do the fewest people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle ones",
+    "The left-hand ones",
+    "The right-hand ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-15-q1",
+   "clip": "platform-15",
+   "type": "choice",
+   "q": "Which steps do the fewest people use to leave the platform?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle ones",
+    "The left-hand ones",
+    "The right-hand ones",
+    "Two or more of them, by the same number of people"
+   ]
+  },
+  {
+   "id": "platform-13-q4",
+   "clip": "platform-13",
+   "type": "estimate",
+   "q": "About how many people leave the platform by the left-hand set of steps?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 39
+  },
+  {
+   "id": "platform-04-q2",
+   "clip": "platform-04",
+   "type": "estimate",
+   "q": "About how many people leave the platform by the right-hand set of steps?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 28
+  },
+  {
+   "id": "platform-08-q2",
+   "clip": "platform-08",
+   "type": "estimate",
+   "q": "About how many people leave the platform by the middle set of steps?",
+   "rule": "Three sets of wheeled steps are pushed up to the near side of the platform, and people leave by them. Left and right are as seen in the picture. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 24
+  },
+  {
+   "id": "platform-03-q2",
+   "clip": "platform-03",
+   "type": "duration",
+   "q": "How long does it take for everybody to leave the platform once the first person steps off it onto the wheeled steps?",
+   "rule": "Time it until the last person has stepped off the platform onto the steps. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 23.4,
+   "unit": "seconds",
+   "within": 2.5
+  },
+  {
+   "id": "platform-06-q2",
+   "clip": "platform-06",
+   "type": "duration",
+   "q": "How long does it take for everybody to leave the platform once the first person steps off it onto the wheeled steps?",
+   "rule": "Time it until the last person has stepped off the platform onto the steps. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 15.1,
+   "unit": "seconds",
+   "within": 2.5
+  },
+  {
+   "id": "platform-13-q5",
+   "clip": "platform-13",
+   "type": "duration",
+   "q": "How long does it take for everybody to leave the platform once the first person steps off it onto the wheeled steps?",
+   "rule": "Time it until the last person has stepped off the platform onto the steps. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 30.1,
+   "unit": "seconds",
+   "within": 3.0
+  },
+  {
+   "id": "platform-15-q2",
+   "clip": "platform-15",
+   "type": "duration",
+   "q": "How long does it take for everybody to leave the platform once the first person steps off it onto the wheeled steps?",
+   "rule": "Time it until the last person has stepped off the platform onto the steps. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 16.9,
+   "unit": "seconds",
+   "within": 2.5
+  },
+  {
+   "id": "platform-12-q1",
+   "clip": "platform-12",
+   "type": "find_one",
+   "q": "Find the time when everybody leaves the platform by the wheeled steps.",
+   "rule": "It lasts from the first person stepping off the platform to the last.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     449.9,
+     464.2
+    ]
+   ]
+  },
+  {
+   "id": "platform-01-q1",
+   "clip": "platform-01",
+   "type": "find_one",
+   "q": "Find the time when everybody leaves the platform by the wheeled steps.",
+   "rule": "It lasts from the first person stepping off the platform to the last.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     276.5,
+     288.9
+    ]
+   ]
+  },
+  {
+   "id": "platform-09-q2",
+   "clip": "platform-09",
+   "type": "choice",
+   "q": "Which part of the platform has the most people on it at 4:10?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-10-q3",
+   "clip": "platform-10",
+   "type": "choice",
+   "q": "Which part of the platform has the fewest people on it at 7:15?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle third",
+    "The left-hand third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-02-q3",
+   "clip": "platform-02",
+   "type": "choice",
+   "q": "Which part of the platform has the fewest people on it at 4:47?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-14-q3",
+   "clip": "platform-14",
+   "type": "choice",
+   "q": "Which part of the platform has the most people on it at 9:20?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-11-q2",
+   "clip": "platform-11",
+   "type": "choice",
+   "q": "Which part of the platform has the fewest people on it at 4:29?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-01-q2",
+   "clip": "platform-01",
+   "type": "choice",
+   "q": "Which part of the platform has the most people on it at 3:36?",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle third",
+    "The left-hand third",
+    "The right-hand third",
+    "Two of them, which hold the same number"
+   ]
+  },
+  {
+   "id": "platform-09-q3",
+   "clip": "platform-09",
+   "type": "choice",
+   "q": "Where does the crowd build up first? Say which part of the platform is the first to have 10 people on it.",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "None of them ever has that many"
+   ]
+  },
+  {
+   "id": "platform-08-q3",
+   "clip": "platform-08",
+   "type": "choice",
+   "q": "Where does the crowd build up first? Say which part of the platform is the first to have 10 people on it.",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle third",
+    "The left-hand third",
+    "The right-hand third",
+    "None of them ever has that many"
+   ]
+  },
+  {
+   "id": "platform-06-q3",
+   "clip": "platform-06",
+   "type": "choice",
+   "q": "Where does the crowd build up first? Say which part of the platform is the first to have 10 people on it.",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The middle third",
+    "The left-hand third",
+    "The right-hand third",
+    "None of them ever has that many"
+   ]
+  },
+  {
+   "id": "platform-15-q3",
+   "clip": "platform-15",
+   "type": "choice",
+   "q": "Where does the crowd build up first? Say which part of the platform is the first to have 10 people on it.",
+   "rule": "Divide the platform's length into three equal parts, left, middle and right as seen in the picture, and go by where people stand.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand third",
+    "The middle third",
+    "The right-hand third",
+    "None of them ever has that many"
+   ]
+  },
+  {
+   "id": "platform-08-q4",
+   "clip": "platform-08",
+   "type": "find_one",
+   "q": "People keep coming onto the platform at first, a few seconds apart. Find the longest spell when nobody new comes onto it, before the last of them has arrived.",
+   "rule": "It lasts from one person stepping onto the platform to the next one doing so.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     153.0,
+     225.7
+    ]
+   ]
+  },
+  {
+   "id": "platform-03-q3",
+   "clip": "platform-03",
+   "type": "duration",
+   "q": "People come onto the platform a few seconds apart, and then for a while nobody does, before more follow. How long is that gap?",
+   "rule": "Time it from one person stepping onto the platform to the next one doing so. Take the longest such gap. Answer in seconds.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 75.0,
+   "unit": "seconds",
+   "within": 5.3
+  },
+  {
+   "id": "platform-13-q6",
+   "clip": "platform-13",
+   "type": "yes_no",
+   "q": "Does the number of people on the platform grow between 4:24 and 5:27?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "no"
+  },
+  {
+   "id": "platform-04-q3",
+   "clip": "platform-04",
+   "type": "find_one",
+   "q": "People keep coming onto the platform at first, a few seconds apart. Find the longest spell when nobody new comes onto it, before the last of them has arrived.",
+   "rule": "It lasts from one person stepping onto the platform to the next one doing so.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     146.5,
+     214.9
+    ]
+   ]
+  },
+  {
+   "id": "platform-10-q4",
+   "clip": "platform-10",
+   "type": "yes_no",
+   "q": "Does the number of people on the platform grow between 3:35 and 4:50?",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "yes"
+  },
+  {
+   "id": "platform-07-q4",
+   "clip": "platform-07",
+   "type": "estimate",
+   "q": "About how many people come onto the platform between 0:00 and 2:00?",
+   "rule": "Somebody has come onto it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 41
+  },
+  {
+   "id": "platform-08-q5",
+   "clip": "platform-08",
+   "type": "estimate",
+   "q": "About how many people come onto the platform between 4:00 and 6:20?",
+   "rule": "Somebody has come onto it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 35
+  },
+  {
+   "id": "platform-14-q4",
+   "clip": "platform-14",
+   "type": "estimate",
+   "q": "About how many people come onto the platform between 0:00 and 4:00?",
+   "rule": "Somebody has come onto it once they have stepped up from the stairs at the right-hand end. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 58
+  },
+  {
+   "id": "platform-05-q2",
+   "clip": "platform-05",
+   "type": "find_one",
+   "q": "Find somebody going past the white safety line, close to the near edge of the platform.",
+   "rule": "A white line runs along the platform just inside its near edge. Somebody is past it when both their feet are between the line and the edge. Look only at the time before the wheeled steps are brought up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     37.5,
+     42
+    ]
+   ]
+  },
+  {
+   "id": "platform-04-q4",
+   "clip": "platform-04",
+   "type": "find_one",
+   "q": "Find somebody walking along between the white safety line and the near edge of the platform.",
+   "rule": "A white line runs along the platform just inside its near edge. Somebody is past it when both their feet are between the line and the edge. Look only at the time before the wheeled steps are brought up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     342,
+     355
+    ]
+   ]
+  },
+  {
+   "id": "platform-06-q4",
+   "clip": "platform-06",
+   "type": "yes_no",
+   "q": "Does anybody stand or walk past the white safety line, close to the near edge of the platform, while they're waiting?",
+   "rule": "A white line runs along the platform just inside its near edge. Somebody is past it when both their feet are between the line and the edge. Look only at the time before the wheeled steps are brought up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "no"
+  },
+  {
+   "id": "platform-12-q2",
+   "clip": "platform-12",
+   "type": "yes_no",
+   "q": "Does anybody stand or walk past the white safety line, close to the near edge of the platform, while they're waiting?",
+   "rule": "A white line runs along the platform just inside its near edge. Somebody is past it when both their feet are between the line and the edge. Look only at the time before the wheeled steps are brought up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "no"
+  },
+  {
+   "id": "platform-14-q5",
+   "clip": "platform-14",
+   "type": "yes_no",
+   "q": "Does anybody stand or walk past the white safety line, close to the near edge of the platform, while they're waiting?",
+   "rule": "A white line runs along the platform just inside its near edge. Somebody is past it when both their feet are between the line and the edge. Look only at the time before the wheeled steps are brought up.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": "yes",
+   "at": [
+    [
+     349,
+     372
+    ]
+   ]
+  },
+  {
+   "id": "platform-few-q1",
+   "type": "find_one",
+   "q": "In each of these recordings about 40 people leave a platform by three sets of wheeled steps. Find the time it takes them longest to do it.",
+   "rule": "It lasts from the first person stepping off the platform to the last.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "views": [
+    [
+     [
+      "platform-02",
+      347.3,
+      365.3
+     ]
+    ]
+   ],
+   "in": "platform-few"
+  },
+  {
+   "id": "entry-3-q1",
+   "clip": "entry-3",
+   "type": "estimate",
+   "q": "About how many people go through the two gates, taken together, between 1:10 and 4:20?",
+   "rule": "Two narrow gates stand side by side at the top of the picture. Somebody goes through when their head passes the front of a gate's metal frame. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 101
+  },
+  {
+   "id": "entry-1-q1",
+   "clip": "entry-1",
+   "type": "estimate",
+   "q": "About how many people go through the two gates, taken together, between 3:25 and 5:10?",
+   "rule": "Two narrow gates stand side by side at the top of the picture. Somebody goes through when their head passes the front of a gate's metal frame. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 65
+  },
+  {
+   "id": "entry-2-q1",
+   "clip": "entry-2",
+   "type": "estimate",
+   "q": "About how many people go through the two gates, taken together, between 0:30 and 2:15?",
+   "rule": "Two narrow gates stand side by side at the top of the picture. Somebody goes through when their head passes the front of a gate's metal frame. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 65
+  },
+  {
+   "id": "entry-3-q2",
+   "clip": "entry-3",
+   "type": "find_one",
+   "q": "Find the longest spell between 1:06 and 4:24 when nobody goes through either of the two gates.",
+   "rule": "Two narrow gates stand side by side at the top of the picture. Somebody goes through when their head passes the front of a gate's metal frame.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "at": [
+    [
+     189.7,
+     195.8
+    ]
+   ],
+   "scope": [
+    [
+     "entry-3",
+     66,
+     264
+    ]
+   ]
+  },
+  {
+   "id": "entry-1-q2",
+   "clip": "entry-1",
+   "type": "choice",
+   "q": "Which of the two gates lets more people through between 3:23 and 5:13?",
+   "rule": "Two narrow gates stand side by side at the top of the picture. Somebody goes through when their head passes the front of a gate's metal frame.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "The left-hand one",
+    "The right-hand one",
+    "Both let through the same number",
+    "Nobody goes through either"
+   ]
+  },
+  {
+   "id": "entry-1-q3",
+   "clip": "entry-1",
+   "type": "choice",
+   "q": "How tightly packed are the people just in front of the two gates at 4:00?",
+   "rule": "The middles of the two gates are about 1 metre apart. Take the square in front of both gates, 2 metres wide and 2 metres deep.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "7 to 8 people per square metre",
+    "4 to 5 people per square metre",
+    "2 to 3 people per square metre",
+    "About 1 person per square metre"
+   ]
+  },
+  {
+   "id": "entry-2-q2",
+   "clip": "entry-2",
+   "type": "choice",
+   "q": "How tightly packed are the people just in front of the two gates at 1:00?",
+   "rule": "The middles of the two gates are about 1 metre apart. Take the square in front of both gates, 2 metres wide and 2 metres deep.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "options": [
+    "4 to 5 people per square metre",
+    "7 to 8 people per square metre",
+    "1 to 2 people per square metre",
+    "Fewer than 1 person per square metre"
+   ]
+  },
+  {
+   "id": "passage-1-q1",
+   "type": "estimate",
+   "q": "Two overhead cameras film the same crowd from side by side, so that one shows where the other leaves off. About how many different people do they see between them?",
+   "rule": "Count each person once. Everybody wears a white hat. Somebody who is seen by both counts once. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "scope": [
+    [
+     "passage-1a"
+    ],
+    [
+     "passage-1b"
+    ]
+   ],
+   "value": 307,
+   "combine": true
+  },
+  {
+   "id": "opening-2-q1",
+   "type": "estimate",
+   "q": "Two overhead cameras film the same crowd from side by side, so that one shows where the other leaves off. About how many different people do they see between them?",
+   "rule": "Count each person once. Everybody wears a white hat. Somebody who is seen by both counts once. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "scope": [
+    [
+     "opening-2a"
+    ],
+    [
+     "opening-2b"
+    ]
+   ],
+   "value": 350,
+   "combine": true
+  },
+  {
+   "id": "opening-1-q1",
+   "type": "estimate",
+   "q": "Two overhead cameras film the same crowd from side by side, and their views overlap. About how many people can they see between them at 0:24?",
+   "rule": "Count each person once. Everybody wears a white hat. Somebody in both pictures at that time counts once. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "scope": [
+    [
+     "opening-1a"
+    ],
+    [
+     "opening-1b"
+    ]
+   ],
+   "value": 208,
+   "combine": true
+  },
+  {
+   "id": "passage-2-q1",
+   "type": "estimate",
+   "q": "Two overhead cameras film the same crowd from side by side, and their views overlap. About how many people can they see between them at 0:40?",
+   "rule": "Count each person once. Everybody wears a white hat. Somebody in both pictures at that time counts once. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "scope": [
+    [
+     "passage-2a"
+    ],
+    [
+     "passage-2b"
+    ]
+   ],
+   "value": 99,
+   "combine": true
+  },
+  {
+   "id": "passage-2a-q1",
+   "clip": "passage-2a",
+   "type": "estimate",
+   "q": "People walk through this passage in both directions. About how many walk from left to right?",
+   "rule": "Count each person once. Everybody wears a white hat. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 143
+  },
+  {
+   "id": "opening-1a-q1",
+   "clip": "opening-1a",
+   "type": "estimate",
+   "q": "About how many people are in view at 0:15?",
+   "rule": "Count each person once. Everybody wears a white hat. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 188
+  },
+  {
+   "id": "branch-2-q1",
+   "clip": "branch-2",
+   "type": "estimate",
+   "q": "Two streams of people come together where these passages meet. About how many people come through in all?",
+   "rule": "Count each person once. Everybody wears a white hat. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 307
+  },
+  {
+   "id": "branch-1-q1",
+   "clip": "branch-1",
+   "type": "estimate",
+   "q": "About how many people are in view at 0:40?",
+   "rule": "Count each person once. Everybody wears a white hat. Give your best estimate, as a whole number.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 57
+  },
+  {
+   "id": "bend-1-q1",
+   "clip": "bend-1",
+   "type": "estimate",
+   "q": "About how many people walk round this corner?",
+   "rule": "Count each person once. Everybody wears a white hat. Give your best estimate, as a whole number.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "juelich",
+   "complete": "source",
+   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
+   "value": 137
+  }
+ ]
+}

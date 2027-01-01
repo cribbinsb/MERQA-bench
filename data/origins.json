@@ -87,6 +87,22 @@
   "changed": "The footage came with no questions. We wrote them.",
   "terms": "CC BY-NC 4.0 for our wording. Each video has its own licence, given with it. Most are share-alike, CC BY-SA 4.0 or 3.0, and the rest are CC BY 3.0 or CC0. The share-alike videos, and our converted copies of them, stay under that same licence. Each one's page on Commons names its author"
  },
+ "juelich": {
+  "name": "Pedestrian Dynamics Data Archive, Forschungszentrum Jülich",
+  "url": "https://ped.fz-juelich.de/da/doku.php",
+  "wrote": "Claude (an AI model), through our program",
+  "answers": "The archive's tracks, which give every person's position several times a second. We worked out how each camera sees the floor, checked that the tracks fall on people's hats in the video, and found any difference between the two clocks. Claude looked at stills around many of the answers",
+  "changed": "The archive has no questions. We made them from the tracks. The crowds are volunteers taking part in experiments.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos and tracks are CC BY 4.0"
+ },
+ "alerts-juelich": {
+  "name": "Standing alerts: queues and crowds from above",
+  "url": "https://ped.fz-juelich.de/da/doku.php",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The Jülich archive's tracks, which give every person's position several times a second",
+  "changed": "The archive has no such rules. We made them from the tracks.",
+  "terms": "CC BY-NC 4.0 for our wording. The tracks are CC BY 4.0"
+ },
  "mnnit": {
   "name": "MNNIT shoplifting",
   "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
