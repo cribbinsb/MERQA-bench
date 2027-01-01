@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import clip, evidence, picture, sequence
+from . import clip, evidence, picture, sequence, table
 from .data import digest, read_json, write_json
 from .hide import one_each
 from .score import text_score
@@ -510,6 +510,8 @@ def prepare(ds, history, out, key, media, originals, limit=None, per_batch=20, o
             for y in packet["about"]:
                 if y.pop("recording_starts", None):
                     y["recording_started_utc"] = y.pop("utc")
+        if q.get("table"):
+            packet["table"] = table.told(q["table"])
         if q.get("picture"):
             packet["picture"] = f"{p}-picture.jpg"
         batches[b].append(packet)

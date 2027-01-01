@@ -3,7 +3,7 @@ import re
 from collections import defaultdict
 from datetime import datetime
 
-from . import picture, sequence, transcript, words
+from . import picture, sequence, table, transcript, words
 from .score import CANT_TELL, DIDNT_HAPPEN, clean_reply, length, overlap, tiling_score, views
 from .taxonomy import CATEGORIES, LEVELS, MAX_HOURS, MOMENTS, NEEDS, OWN_TRACK, STEPS, TYPES, UNITS, place
 
@@ -11,12 +11,12 @@ LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
 CLIP_KEYS = {"id", "dataset", "category", "group", "camera", "video", "audio", "microphones", "part",
              "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "gaps", "warning"}
-QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge_gap", "scope", "use", "now", "options",
+QUESTION_KEYS = {"id", "type", "category", "question", "picture", "table", "rule", "merge_gap", "scope", "use", "now", "options",
                  "taxonomy", "time_limit", "nest", "sequence", "unit", "level"}
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",
                "accept", "reject", "within", "ordered"}
 MARKING = {"find_one": {"within"}, "duration": {"within"}, "short_answer": {"accept", "reject"}, "list": {"accept", "reject", "ordered"}}  # what only these types have
-NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate", "choose_all", "alert", "transcribe"}
+NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate", "choose_all", "alert", "transcribe"}  # and questions that ask for rows of a table
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
 
@@ -99,6 +99,8 @@ def check_question(ds, q):
         e.append("a transcription covers one part of one clip")
     if "sequence" in q and (bad := sequence.problem(q["sequence"])):
         e.append(bad)
+    if "table" in q and (bad := table.problem(q["table"])):
+        e.append(bad)
     if "picture" in q and "video" not in use:
         e.append("has a picture, but video is not in use")
     if sum(map(length, scope)) > MAX_HOURS * 3600:
@@ -156,7 +158,7 @@ def check_answer(ds, q, a, tiling=True):
     elif kind == "transcribe":
         e += check_marking(kind, a) + check_transcript(value)
     elif value not in (CANT_TELL, DIDNT_HAPPEN):
-        e += check_marking(kind, a)
+        e += check_rows(q, a) if table.asks_rows(q) else check_marking(kind, a)
         if kind == "yes_no" and value not in ("yes", "no"):
             e.append("value must be yes, no or cant_tell")
         if kind == "choice" and value not in q["options"]:
@@ -172,7 +174,7 @@ def check_answer(ds, q, a, tiling=True):
         if kind == "read_text" and not any(c.isalnum() for c in str(value)):
             e.append("value must be text")
     complete = a.get("provenance", {}).get("complete")
-    if (kind in NEEDS_COMPLETE or value in ("no", CANT_TELL, DIDNT_HAPPEN)) and complete not in COMPLETE:
+    if (kind in NEEDS_COMPLETE or table.asks_rows(q) or value in ("no", CANT_TELL, DIDNT_HAPPEN)) and complete not in COMPLETE:
         e.append("needs complete labels")
     if kind in ("find_first", "find_last") and events and not e:
         e += check_order(ds, kind, events, ignore)
@@ -201,6 +203,14 @@ def check_marking(kind, a):
             e.append("its own answer isn't one of the accepted wordings")
         elif kind == "list" and (not text(value) or not isinstance(a.get("ordered"), bool) or not words.list_matches(value, a["accept"], a["ordered"], a.get("reject", ()))):
             e.append("needs a list of items that its own accepted wordings match, and ordered as true or false")
+    return e
+
+
+def check_rows(q, a):
+    v = a["value"]
+    e = ["row numbers need no accepted wordings or order"] if {"accept", "reject", "ordered"} & set(a) else []
+    if not isinstance(v, list) or not v or any(type(x) is not int for x in v) or v != sorted(set(v)) or not 1 <= v[0] <= v[-1] <= len(q["table"]["rows"]):
+        e.append("value must list numbers of rows in the table, in order")
     return e
 
 
@@ -287,7 +297,7 @@ def check_dataset(ds, tier="development", tiling=True):
                 pairs[a["pair_id"]].append(qid)
         if PRIVATE.search(q.get("question", "")):
             found.append("may ask for or contain private details")
-        key = (q["question"], str(q["scope"]), str(q.get("options")), str(q.get("picture")), str(q.get("sequence")))
+        key = (q["question"], str(q["scope"]), str(q.get("options")), str(q.get("picture")), str(q.get("table")), str(q.get("sequence")))
         if key in words:
             found.append(f"same as {words[key]}")
         words.setdefault(key, qid)
