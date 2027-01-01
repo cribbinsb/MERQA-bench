@@ -9,7 +9,7 @@ TYPES = ("find_all", "find_first", "find_last", "find_one", "count", "yes_no", "
 FIND_TYPES = TYPES[:4]
 OWN_TRACK = ("alert", "transcribe")  # scored by themselves, and in no other number
 MOMENTS = (*FIND_TYPES, "alert")  # what's answered with moments, and has no value
-ASKED_WITH = ("text", "text_and_picture")  # what the question itself is made of, not what the footage has to show. A sound or a video clip would be added here
+ASKED_WITH = ("text", "text_and_picture", "text_and_table")  # what the question itself is made of, not what the footage has to show. A sound or a video clip would be added here
 AXES = {
     "devices": ("single", "search_many", "combine"),
     "understanding": ("still_image", "action", "reading", "speech", "sound", "sound_and_picture"),
@@ -54,7 +54,7 @@ def haystack(hours):
 
 
 def asked_with(question):
-    return "text_and_picture" if question.get("picture") else "text"
+    return "text_and_picture" if question.get("picture") else "text_and_table" if question.get("table") else "text"
 
 
 def answer_format(kind):
@@ -116,7 +116,7 @@ PROFILES = {
     "small-haystack": {"max_haystack_hours": 1},
     "search-only": {"question_types": list(FIND_TYPES)},
 }
-PROFILE_KEYS = {"system", "needs", "combine_devices", "max_devices", "max_haystack_hours", "question_types", "trained_on", "camera_layout", "pictures"}
+PROFILE_KEYS = {"system", "needs", "combine_devices", "max_devices", "max_haystack_hours", "question_types", "trained_on", "camera_layout", "pictures", "tables"}
 
 
 def supported(profile, question, placed):
@@ -128,6 +128,7 @@ def supported(profile, question, placed):
     return (
         set(t["needs"]) <= set(profile.get("needs", NEEDS))
         and (profile.get("pictures", True) or not question.get("picture"))
+        and (profile.get("tables", True) or not question.get("table"))
         and (profile.get("combine_devices", True) or not t["combine"])
         and placed["n_devices"] <= profile.get("max_devices", float("inf"))
         and placed["hours"] <= profile.get("max_haystack_hours", float("inf"))

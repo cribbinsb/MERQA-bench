@@ -103,6 +103,8 @@ def add(out, d):
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
         ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
+        if x.get("table"):
+            q["table"] = x["table"]
         if s := x.get("sequence"):
             q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
             if x.get("in_words"):

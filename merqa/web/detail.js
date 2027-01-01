@@ -13,6 +13,7 @@ const has = (said, wording) => {
   return !(wording[0] === '=' && said.some(w => !SMALL.has(w) && !want.flat().includes(w))) && want.every(w => w.some(x => said.includes(x)));
 };
 const says = (reply, accept, reject = []) => { const said = tokens(reply); return said.length > 0 && said.length <= 25 && !said.some(w => HEDGES.has(w)) && !reject.some(w => has(said, w)) && accept.some(w => has(said, w)); };
+const rowsIn = s => [...new Set((String(s).match(/\d+/g) || []).map(Number))].sort((a, b) => a - b); // row numbers, as merqa/table.py reads them
 const lists = (reply, { accept, reject, ordered }) => {
   let said = String(reply).split(/[,;\n>→]|\band\b|\bthen\b/).filter(x => x.trim());
   if (said.length < accept.length) said = said.flatMap(x => x.split(/[+&]/)).filter(x => x.trim());
@@ -92,7 +93,14 @@ export class Detail {
   asked() {
     const d = this.d, n = this.ids().length, end = d.now && new Date(d.now), nominal = this.d.clips[d.scope[0].clip].nominal;
     const p = d.picture, shot = p && (p.file ? h('img', { class: 'shot', src: p.file, alt: 'The picture that is part of this question, with one thing outlined in yellow' }) : h('p', { class: 'hint' }, `This question comes with a picture, which isn’t shown here.${p.clip ? ` It’s from ${p.clip} at ${clock(p.time)}.` : ''}`));
-    return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage${this.q.similar < this.q.h * .98 ? `, of which ${this.q.similar ? hours(this.q.similar) : 'none'} ${this.q.similar && hours(this.q.similar) !== '1 hour' ? 'are' : 'is'} from the same kind of camera,` : ''} in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
+    return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), d.table && this.table(), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage${this.q.similar < this.q.h * .98 ? `, of which ${this.q.similar ? hours(this.q.similar) : 'none'} ${this.q.similar && hours(this.q.similar) !== '1 hour' ? 'are' : 'is'} from the same kind of camera,` : ''} in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
+  }
+
+  // The log or other table that comes with the question. Times are also given as the clock reads, which is all most people need.
+  table() {
+    const t = this.d.table, rows = t.rows.map((r, n) => h('tr', { 'data-row': n + 1 }, h('th', { scope: 'row' }, n + 1), r.map((x, k) => h('td', k ? {} : { title: x }, k ? x : x.slice(11, -1)))));
+    return h('figure', { class: 'table' }, h('figcaption', {}, h('b', {}, t.title), ` ${t.about}`),
+      h('div', { tabindex: 0, role: 'group', 'aria-label': t.title }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Row'), t.columns.map((c, k) => h('th', {}, k ? c[0].toUpperCase() + c.slice(1) : `Time, ${t.rows[0][0].slice(0, 10)}, UTC`)))), h('tbody', {}, rows))));
   }
 
   right(g) {
@@ -104,7 +112,7 @@ export class Detail {
     if (q.type === 'estimate') return g !== '' && Math.abs(Number(g) - v) <= v * 0.1;
     if (q.type === 'short_answer') return says(g, d.accept, d.reject);
     if (q.type === 'choose_all') return [...g].sort().join() === [...v].join();
-    if (q.type === 'list') return lists(g, d);
+    if (q.type === 'list') return d.table ? String(rowsIn(g)) === String(v) : lists(g, d);
     return q.type === 'read_text' ? [v].flat().some(x => plain(x) === plain(g)) : String(v) === String(g);
   }
   // Moments in time order. First and last questions want just one of them.
@@ -117,6 +125,7 @@ export class Detail {
     if (!this.d || this.box.hidden || !this.player) return;
     this.shown = on; const list = this.wanted();
     const marks = on ? [...list.flat(), ...(this.d.ignore || []).map(x => ({ ...x, ignore: true }))] : [];
+    if (this.d.table && this.q.type === 'list') for (const r of this.box.querySelectorAll('[data-row]')) r.classList.toggle('right', on && [this.d.value].flat().includes(Number(r.dataset.row)));
     this.player.mark(marks); this.map.mark(marks); this.drawAnswer(list);
   }
 
