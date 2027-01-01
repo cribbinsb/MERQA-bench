@@ -41,6 +41,7 @@ h1, h2, p { margin: 0 }
 @media (max-width: 1180px) { #starts { grid-template-columns: repeat(4, minmax(0, 1fr)) } #welcome { grid-template-columns: minmax(0, 1fr) 320px; column-gap: 36px } .lead { font-size: 31px } }
 @media (max-width: 820px) { .intro { padding-top: 22px } #welcome { grid-template-columns: minmax(0, 1fr); margin-bottom: 26px } .lead { font-size: 27px } .more { font-size: 17px } #close { position: static; justify-self: start } #starts { display: flex; overflow-x: auto; margin: 0 -16px; padding: 0 16px 8px; scroll-snap-type: x proximity; scroll-padding: 16px } #starts a { flex: 0 0 190px; scroll-snap-align: start } }
 
+mark { background: color-mix(in srgb, var(--needle) 32%, transparent); color: inherit; border-radius: 2px } .searching .intro, .tucked .seg, .tucked #controls, .tucked #chart { display: none } #matches { margin-top: 4px; color: var(--ink-2) }
 .over { background: var(--panel); padding: 26px 28px 20px; border-bottom: 1px solid var(--line) }
 .overhead { display: flex; align-items: center; justify-content: space-between; gap: 12px 30px; flex-wrap: wrap }
 .over h1 { font: 500 34px/1.1 var(--narrow); color: var(--ink-2); font-variant-numeric: tabular-nums }

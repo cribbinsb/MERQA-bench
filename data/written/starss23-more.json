@@ -1,0 +1,679 @@
+{
+ "sets": {
+  "rooms-1": [
+   "starss-room3-mix006",
+   "starss-room8-mix005",
+   "starss-room9-mix002",
+   "starss-room12-mix002",
+   "starss-room16-mix006",
+   "starss-room22-mix011",
+   "starss-room25-mix015",
+   "starss-room26-mix017"
+  ],
+  "rooms-2": [
+   "starss-room12-mix007",
+   "starss-room14-mix002",
+   "starss-room17-mix004",
+   "starss-room18-mix006",
+   "starss-room21-mix020",
+   "starss-room22-mix008",
+   "starss-room26-mix003",
+   "starss-room4-mix005"
+  ],
+  "rooms-3": [
+   "starss-room12-mix005",
+   "starss-room18-mix003",
+   "starss-room21-mix016",
+   "starss-room22-mix009",
+   "starss-room23-mix006",
+   "starss-room24-mix004",
+   "starss-room25-mix011",
+   "starss-room26-mix010"
+  ],
+  "rooms-4": [
+   "starss-room2-mix005",
+   "starss-room9-mix001",
+   "starss-room10-mix006",
+   "starss-room13-mix006",
+   "starss-room21-mix022",
+   "starss-room22-mix002",
+   "starss-room24-mix011"
+  ],
+  "rooms-5": [
+   "starss-room11-mix002",
+   "starss-room4-mix007",
+   "starss-room15-mix003",
+   "starss-room16-mix014",
+   "starss-room18-mix009",
+   "starss-room24-mix008",
+   "starss-room25-mix012",
+   "starss-room23-mix007"
+  ],
+  "rooms-6": [
+   "starss-room1-mix002",
+   "starss-room3-mix007",
+   "starss-room8-mix007",
+   "starss-room10-mix005",
+   "starss-room21-mix025",
+   "starss-room26-mix008",
+   "starss-room9-mix003"
+  ],
+  "rooms-7": [
+   "starss-room2-mix001",
+   "starss-room10-mix007",
+   "starss-room12-mix009",
+   "starss-room21-mix015",
+   "starss-room22-mix006",
+   "starss-room23-mix011",
+   "starss-room24-mix005",
+   "starss-room25-mix007"
+  ],
+  "rooms-8": [
+   "starss-room13-mix007",
+   "starss-room16-mix010",
+   "starss-room17-mix010",
+   "starss-room21-mix027",
+   "starss-room25-mix010",
+   "starss-room22-mix007"
+  ],
+  "rooms-9": [
+   "starss-room18-mix007",
+   "starss-room9-mix004",
+   "starss-room17-mix011",
+   "starss-room25-mix008",
+   "starss-room21-mix022",
+   "starss-room1-mix004",
+   "starss-room13-mix007"
+  ],
+  "rooms-10": [
+   "starss-room9-mix006",
+   "starss-room10-mix007",
+   "starss-room21-mix016",
+   "starss-room26-mix011",
+   "starss-room24-mix005",
+   "starss-room3-mix003",
+   "starss-room23-mix011",
+   "starss-room2-mix001"
+  ]
+ },
+ "questions": [
+  {
+   "id": "rooms-1",
+   "type": "count",
+   "q": "These recordings are of eight different rooms. In how many of the rooms does a telephone ring?",
+   "rule": "Count a room once, however often it rings.",
+   "in": "rooms-1",
+   "views": [
+    [
+     [
+      "starss-room3-mix006",
+      126.5,
+      129.5
+     ]
+    ],
+    [
+     [
+      "starss-room8-mix005",
+      147.0,
+      148.0
+     ]
+    ],
+    [
+     [
+      "starss-room9-mix002",
+      88.0,
+      95.0
+     ]
+    ],
+    [
+     [
+      "starss-room25-mix015",
+      51.5,
+      60.8
+     ]
+    ],
+    [
+     [
+      "starss-room26-mix017",
+      49.0,
+      55.3
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "value": 5,
+   "all": true
+  },
+  {
+   "id": "rooms-2",
+   "type": "find_all",
+   "q": "Find every time someone knocks, in any of these eight rooms.",
+   "rule": "Sounds less than a second apart are one moment.",
+   "in": "rooms-2",
+   "views": [
+    [
+     [
+      "starss-room12-mix007",
+      4.65,
+      5.25
+     ]
+    ],
+    [
+     [
+      "starss-room17-mix004",
+      11.2,
+      12.1
+     ]
+    ],
+    [
+     [
+      "starss-room17-mix004",
+      21.3,
+      22.2
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix006",
+      72.4,
+      73.1
+     ]
+    ],
+    [
+     [
+      "starss-room21-mix020",
+      15.2,
+      15.8
+     ]
+    ],
+    [
+     [
+      "starss-room22-mix008",
+      14.75,
+      15.35
+     ]
+    ],
+    [
+     [
+      "starss-room26-mix003",
+      3.8,
+      4.5
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear."
+  },
+  {
+   "id": "rooms-3",
+   "type": "find_all",
+   "q": "Find every time a bell is rung, in any of these eight rooms.",
+   "rule": "Sounds less than a second apart are one moment.",
+   "in": "rooms-3",
+   "views": [
+    [
+     [
+      "starss-room23-mix006",
+      6.6,
+      9.9
+     ]
+    ],
+    [
+     [
+      "starss-room26-mix010",
+      55.8,
+      58.3
+     ]
+    ],
+    [
+     [
+      "starss-room26-mix010",
+      80.0,
+      82.3
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear."
+  },
+  {
+   "id": "rooms-4",
+   "type": "find_all",
+   "q": "Find every time a tap runs, in any of these seven rooms.",
+   "rule": "Sounds less than a second apart are one moment.",
+   "in": "rooms-4",
+   "views": [],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear."
+  },
+  {
+   "id": "rooms-5",
+   "type": "find_all",
+   "q": "Find every time a tap runs, in any of these eight rooms.",
+   "rule": "Sounds less than a second apart are one moment.",
+   "in": "rooms-5",
+   "views": [
+    [
+     [
+      "starss-room11-mix002",
+      190.5,
+      199.0
+     ]
+    ],
+    [
+     [
+      "starss-room4-mix007",
+      100.0,
+      105.0
+     ]
+    ],
+    [
+     [
+      "starss-room15-mix003",
+      160.5,
+      169.3
+     ]
+    ],
+    [
+     [
+      "starss-room16-mix014",
+      16.3,
+      20.4
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix009",
+      43.9,
+      50.1
+     ]
+    ],
+    [
+     [
+      "starss-room24-mix008",
+      1.5,
+      68.6
+     ]
+    ],
+    [
+     [
+      "starss-room25-mix012",
+      0.1,
+      7.0
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear."
+  },
+  {
+   "id": "rooms-6",
+   "type": "choice",
+   "q": "In which of these rooms is there both a telephone ringing and someone clapping?",
+   "rule": "",
+   "in": "rooms-6",
+   "views": [
+    [
+     [
+      "starss-room26-mix008",
+      44.0,
+      50.3
+     ]
+    ],
+    [
+     [
+      "starss-room26-mix008",
+      84.9,
+      85.7
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "options": [
+    "Room 26",
+    "Room 1",
+    "Room 3",
+    "Room 8",
+    "Room 10",
+    "Room 21",
+    "Room 9"
+   ],
+   "all": true
+  },
+  {
+   "id": "rooms-7",
+   "type": "count",
+   "q": "These recordings are of eight different rooms. In how many of the rooms does music play from a loudspeaker and a telephone also ring?",
+   "rule": "The two needn't overlap.",
+   "in": "rooms-7",
+   "views": [
+    [
+     [
+      "starss-room21-mix015",
+      89.5,
+      104.0
+     ]
+    ],
+    [
+     [
+      "starss-room24-mix005",
+      95.5,
+      104.7
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "count"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "value": 2,
+   "all": true
+  },
+  {
+   "id": "rooms-8",
+   "type": "choice",
+   "q": "In which of these rooms are all three of these heard: a knock, a bell and a clap?",
+   "rule": "",
+   "in": "rooms-8",
+   "views": [
+    [
+     [
+      "starss-room25-mix010",
+      0.7,
+      1.6
+     ]
+    ],
+    [
+     [
+      "starss-room25-mix010",
+      24.2,
+      29.5
+     ]
+    ],
+    [
+     [
+      "starss-room25-mix010",
+      77.1,
+      77.8
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "options": [
+    "Room 25",
+    "Room 13",
+    "Room 16",
+    "Room 17",
+    "Room 21",
+    "Room 22"
+   ],
+   "all": true
+  },
+  {
+   "id": "rooms-9",
+   "type": "choice",
+   "q": "In which of these rooms does someone clap the greatest number of separate times?",
+   "rule": "Sounds less than a second apart are one moment.",
+   "in": "rooms-9",
+   "views": [
+    [
+     [
+      "starss-room18-mix007",
+      14.55,
+      15.15
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      17.15,
+      17.75
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      19.45,
+      20.05
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      21.25,
+      21.85
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      22.35,
+      22.95
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      23.65,
+      24.25
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      36.05,
+      36.65
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      37.55,
+      38.15
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      42.95,
+      43.55
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      60.2,
+      60.8
+     ]
+    ],
+    [
+     [
+      "starss-room18-mix007",
+      65.1,
+      66.2
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "count",
+    "compare"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "options": [
+    "Room 18",
+    "Room 9",
+    "Room 17",
+    "Room 25",
+    "Room 21",
+    "Room 1",
+    "Room 13"
+   ]
+  },
+  {
+   "id": "rooms-10",
+   "type": "choice",
+   "q": "In which of these rooms does a telephone ring soonest after the recording starts?",
+   "rule": "Time each room from the start of its own recording.",
+   "in": "rooms-10",
+   "views": [
+    [
+     [
+      "starss-room9-mix006",
+      17.5,
+      21.5
+     ]
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "combine": false,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "starss23-own",
+   "complete": "source",
+   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
+   "options": [
+    "Room 9",
+    "Room 10",
+    "Room 21",
+    "Room 26",
+    "Room 24",
+    "Room 3",
+    "Room 23",
+    "Room 2"
+   ]
+  }
+ ]
+}
