@@ -13,6 +13,7 @@ const has = (said, wording) => {
   return !(wording[0] === '=' && said.some(w => !SMALL.has(w) && !want.flat().includes(w))) && want.every(w => w.some(x => said.includes(x)));
 };
 const says = (reply, accept, reject = []) => { const said = tokens(reply); return said.length > 0 && said.length <= 25 && !said.some(w => HEDGES.has(w)) && !reject.some(w => has(said, w)) && accept.some(w => has(said, w)); };
+const rowsIn = s => [...new Set((String(s).match(/\d+/g) || []).map(Number))].sort((a, b) => a - b); // row numbers, as merqa/table.py reads them
 const lists = (reply, { accept, reject, ordered }) => {
   let said = String(reply).split(/[,;\n>→]|\band\b|\bthen\b/).filter(x => x.trim());
   if (said.length < accept.length) said = said.flatMap(x => x.split(/[+&]/)).filter(x => x.trim());
@@ -92,7 +93,14 @@ export class Detail {
   asked() {
     const d = this.d, n = this.ids().length, end = d.now && new Date(d.now), nominal = this.d.clips[d.scope[0].clip].nominal;
     const p = d.picture, shot = p && (p.file ? h('img', { class: 'shot', src: p.file, alt: 'The picture that is part of this question, with one thing outlined in yellow' }) : h('p', { class: 'hint' }, `This question comes with a picture, which isn’t shown here.${p.clip ? ` It’s from ${p.clip} at ${clock(p.time)}.` : ''}`));
-    return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage${this.q.similar < this.q.h * .98 ? `, of which ${this.q.similar ? hours(this.q.similar) : 'none'} ${this.q.similar && hours(this.q.similar) !== '1 hour' ? 'are' : 'is'} from the same kind of camera,` : ''} in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
+    return h('div', { class: 'asked' }, shot, d.rule && h('p', { class: 'rule' }, d.rule), d.table && this.table(), h('p', { class: 'scope' }, `Covers ${hours(this.q.h)} of footage${this.q.similar < this.q.h * .98 ? `, of which ${this.q.similar ? hours(this.q.similar) : 'none'} ${this.q.similar && hours(this.q.similar) !== '1 hour' ? 'are' : 'is'} from the same kind of camera,` : ''} in ${plural(n, 'recording')}${this.q.n > 1 ? `, from ${plural(this.q.n, 'camera')}` : ''}.`, end && ` Asked at ${utcTime(end)}${nominal ? ` on day ${end.getUTCDate()}` : ` UTC on ${utcDay(end)}`}.`));
+  }
+
+  // The log or other table that comes with the question. Times are also given as the clock reads, which is all most people need.
+  table() {
+    const t = this.d.table, day = t.rows[0][0].slice(0, 10), same = t.rows.every(r => r[0].startsWith(day)), rows = t.rows.map((r, n) => h('tr', { 'data-row': n + 1 }, h('th', { scope: 'row' }, n + 1), r.map((x, k) => h('td', k ? {} : { title: x }, k ? x : (same ? '' : `${+x.slice(8, 10)} ${'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[x.slice(5, 7) - 1]} `) + x.slice(11, -1)))));
+    return h('figure', { class: 'table' }, h('figcaption', {}, h('b', {}, t.title), ` ${t.about}`, this.d.from.key?.endsWith('-logs') && h('small', {}, 'We made this log up. The footage is real, but it came with no logs.')),
+      h('div', { tabindex: 0, role: 'group', 'aria-label': t.title }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Row'), t.columns.map((c, k) => h('th', {}, k ? c[0].toUpperCase() + c.slice(1) : `Time, ${same ? `${day}, ` : ''}UTC`)))), h('tbody', {}, rows))));
   }
 
   right(g) {
@@ -104,7 +112,7 @@ export class Detail {
     if (q.type === 'estimate') return g !== '' && Math.abs(Number(g) - v) <= v * 0.1;
     if (q.type === 'short_answer') return says(g, d.accept, d.reject);
     if (q.type === 'choose_all') return [...g].sort().join() === [...v].join();
-    if (q.type === 'list') return lists(g, d);
+    if (q.type === 'list') return d.table ? String(rowsIn(g)) === String(v) : lists(g, d);
     return q.type === 'read_text' ? [v].flat().some(x => plain(x) === plain(g)) : String(v) === String(g);
   }
   // Moments in time order. First and last questions want just one of them.
@@ -117,6 +125,7 @@ export class Detail {
     if (!this.d || this.box.hidden || !this.player) return;
     this.shown = on; const list = this.wanted();
     const marks = on ? [...list.flat(), ...(this.d.ignore || []).map(x => ({ ...x, ignore: true }))] : [];
+    if (this.d.table && this.q.type === 'list') for (const r of this.box.querySelectorAll('[data-row]')) r.classList.toggle('right', on && [this.d.value].flat().includes(Number(r.dataset.row)));
     this.player.mark(marks); this.map.mark(marks); this.drawAnswer(list);
   }
 
@@ -173,7 +182,7 @@ export class Detail {
 
   // At the top of every question: its version, whether it's been verified, and by what.
   standing() {
-    const { q, d } = this, own = q.own && q.verification === 'unreviewed' && db.byId.get(q.own), who = { person: 'Human', model: 'AI' }, said = { right: 'right', wrong: 'wrong', unclear: 'couldn’t confirm', bad: 'poor question', differs: 'disagreed', undecided: 'couldn’t say' };
+    const { q, d } = this, own = q.own && q.verification !== db.byId.get(q.own)?.verification && db.byId.get(q.own), who = { person: 'Human', model: 'AI' }, said = { right: 'right', wrong: 'wrong', unclear: 'couldn’t confirm', bad: 'poor question', differs: 'disagreed', undecided: 'couldn’t say' };
     return h('section', { class: `standing ${q.verification}` }, h('p', {}, h('b', {}, label('verification', q.verification)), ` Version ${q.v}, ${d.log.at(-1)?.date || ''}. `,
       h('button', { type: 'button', onclick: () => { const x = this.box.querySelector('.past'); x.open = true; this.box.querySelector('#past').scrollIntoView({ behavior: 'smooth' }); } }, `History (${plural(d.log.length, 'change')}, ${plural(d.reviews?.length || 0, 'check')})`)),
       d.checks ? h('table', {}, h('tr', {}, ['Checked by', '', 'Version', 'Verdict'].map(x => h('th', {}, x))), d.checks.map(c => h('tr', { class: c.current ? '' : 'old' }, h('td', {}, who[c.kind]), h('td', {}, h('a', { href: '#past', onclick: e => { e.preventDefault(); const x = this.box.querySelector('.who'); x.open = true; x.scrollIntoView({ behavior: 'smooth' }); } }, c.by)), h('td', {}, c.version ? `v${c.version}${c.current ? '' : ', out of date'}` : 'draft, out of date'), h('td', {}, said[c.verdict] + (c.part ? ' (part)' : ''))))) : h('p', {}, own ? `No person or AI has checked it over these ${hours(q.h)}.` : 'No person or AI has checked it.'),

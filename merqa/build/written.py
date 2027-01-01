@@ -14,12 +14,18 @@ same moment, "views" does the same with [[clip, start, end], ...] for each momen
 "ignore" lists unclear moments, as [clip, start, end], which count neither way when finding.
 "origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
 Or "scope" lists the footage to search, as [clip] or [clip, start, end].
+"loudness" says how loud an added sound is over the background, in decibels, for the synthetic recordings.
+For a count, "evidence": "any" means that the moments only say where to look, and aren't the things counted.
 "label" is the question's id in the set it was made from, and "split" the part of that set it was in.
 For choice, "options" has the right answer first; it's shuffled here.
 
 data/written/<source>-asked.json has more questions, made from our own earlier test sets, for a source that already has some.
 
 data/written/<source>-more.json has still more, with "sets" of its own. A source built by a program needs no first file.
+
+data/written/<source>-logs.json has questions that come with a log. merqa.build.logs writes it, so change that and not the file.
+
+data/written/<source>-not.json has searches with a "not", a "without" or an "except" in them. Something nearly fits each of them.
 
 data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
 
@@ -71,9 +77,10 @@ def read(out, source):
     d = read_json(f) if (f := Path(out, f"written/{source}.json")).exists() else {"questions": []}
     if (more := Path(out, f"written/{source}-asked.json")).exists():
         d["questions"] = d["questions"] + read_json(more)["questions"]
-    if (more := more.with_name(f"{source}-more.json")).exists():
-        x = read_json(more)
-        d["questions"], d["sets"] = d["questions"] + x["questions"], {**d.get("sets", {}), **x.get("sets", {})}
+    for end in ("more", "logs", "not"):
+        if (more := more.with_name(f"{source}-{end}.json")).exists():
+            x = read_json(more)
+            d["questions"], d["sets"] = d["questions"] + x["questions"], {**d.get("sets", {}), **x.get("sets", {})}
     if (more := more.with_name(f"{source}-sequences.json")).exists():
         d["questions"] = d["questions"] + [p for s in read_json(more)["sequences"] for p in parts(source, s)]
     return d
@@ -83,7 +90,7 @@ def add(out, d):
     """Add a file's questions to a source whose clips are already known."""
     cat, groups = {c: v["category"] for c, v in out.ds.clips.items()}, {}
     if any(x.get("wide") for x in d["questions"]) and len(cat) > 50:
-        out.ds.collections[f"{out.source}-all"] = list(cat)
+        out.ds.collections.setdefault(f"{out.source}-all", list(cat))  # a builder's own list may be in another order, which older questions rely on
     for name, ids in d.get("sets", {}).items():
         out.ds.collections[f"{out.source}-{name}"] = ids
     for x in d["questions"]:
@@ -102,7 +109,9 @@ def add(out, d):
         q = {"id": x["id"], "type": x["type"], "category": cat[first], "question": x["q"], "rule": x.get("rule") or RULES.get(x["type"], ""),
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
-        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
+        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked"), ("loudness", "loudness")) if x.get(f)}}}
+        if x.get("table"):
+            q["table"] = x["table"]
         if s := x.get("sequence"):
             q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
             if x.get("in_words"):
@@ -120,7 +129,7 @@ def add(out, d):
             ans["evidence"] = "all"
         if x.get("unit"):
             q["unit"] = x["unit"]
-        ans |= {k: x[k] for k in ("within", "accept", "reject", "ordered") if k in x}
+        ans |= {k: x[k] for k in ("within", "accept", "reject", "ordered", "evidence") if k in x}
         out.add(q, ans)
 
 

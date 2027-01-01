@@ -22,12 +22,17 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos) | 11 | CC0 | Yes |
 | [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), crowds | 0.1 | CC BY-NC-SA 3.0. We leave out two clips that came from elsewhere, MOT17-02 and MOT17-05 | By hand. They come as pictures, and `merqa/build/mot.py --videos` makes them into videos |
 | [Street Scene](https://zenodo.org/records/10870472), one street from an upstairs window | 3.8 | CC BY-SA 4.0 | By hand. It comes as pictures, and `merqa/build/streetscene.py --videos` makes them into videos |
+| [Office monitoring](https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/), University of Edinburgh: 20 days in four people's offices | 143.9 | CC BY-NC-SA 3.0. **Our converted copies are under it too.** The people in it agreed to be recorded | By hand. It comes as pictures, and `merqa/build/edinburgh.py --office` makes them into videos. See [below](#edinburgh) |
+| [Ceilidh](https://homepages.inf.ed.ac.uk/rbf/CEILIDHDATA/), University of Edinburgh: 16 dances from above | 0.3 | CC BY-NC-SA 3.0. **Our converted copies are under it too** | By hand. Unpack `alldata.tar`, and `merqa/build/edinburgh.py --ceilidh` makes it into videos |
 | Seven city walks and four drives from [Wikimedia Commons](https://commons.wikimedia.org/): POPtravel (Bamberg, Bangkok, Berlin, Düsseldorf, Gdańsk, Toledo, Zielona Góra), Relaxing Roads 4K (Kraków), smaug4242 (Croatia to Slovenia), Renato Lozinšek (Ljubljana) and brownpau (Virginia) | 9.9 | CC BY 3.0. Commons' reviewers confirmed each licence | By hand, from each clip's `page`. Kraków and Zielona Góra are Commons' own 1080p copies |
 | 36 videos from [Wikimedia Commons](https://commons.wikimedia.org/): railway stations, a yard, trains and trams, a canal lock, a road race, a parade, a night-time crowd, a sports hall, a garden camera, four short clips from cameras at homes and a junction, sailing ships, a vehicle fire filmed from a helmet, a city walk, and nine drives and rides | 16.3 | CC BY 3.0, and CC BY 4.0 for `ride-elevated`. Commons' reviewers confirmed each licence. `CITATIONS.md` names the authors | By hand, from each clip's `page`. Fifteen are Commons' own 720p or 1080p copies |
 | 38 more videos from [Wikimedia Commons](https://commons.wikimedia.org/), most of them filmed by the people who uploaded them: protests and parades, trams, trolleybuses, goods trains, a cave railway and a train going aboard a ship, a building site, locks, workshops, a beehive, a sugar cane field, a judo hall, drives and three long city walks | 12.8 | Each video's own licence, in its entry: mostly CC BY-SA 4.0, the rest CC BY-SA 3.0, CC BY 3.0 or CC0. **The share-alike videos, and our converted copies of them, stay under that same licence.** `CITATIONS.md` names the authors | By hand, from each clip's `page`. 21 are Commons' own smaller copies |
 | [Pedestrian Dynamics Data Archive](https://ped.fz-juelich.de/da/doku.php), Forschungszentrum Jülich: queues, entrances, a mock railway platform and passages, filmed indoors from above | 3.6 | CC BY 4.0. **The crowds are staged:** volunteers taking part in experiments, in coloured hats. So the questions about crowding and safety say what can be seen, and don't measure real danger | By hand, from each clip's `page`, which has the archives of videos. `member` is the file's name there; ours are renamed. We use 67 of the videos |
 | [MNNIT shoplifting](https://data.mendeley.com/datasets/r3yjf35hzr/1), people at a table of goods in an office | 0.4 | CC BY 4.0 | By hand. The authors' page no longer has the files, so our copy came from a re-upload on Kaggle. `merqa/build/mnnit.py --clips` joins the overlapping clips and renames them |
 | [Stanford Drone Dataset](https://cvgl.stanford.edu/projects/uav_data/): paths, squares and roundabouts on a university campus, filmed from straight above | 1.2 | CC BY-NC-SA 3.0. The questions about near misses say only that two people passed the same spot within a second; they don't say who was at fault | By hand. It's one 71 GB zip, also on [Academic Torrents](https://academictorrents.com/details/01f95ea32e160e6c251ea55a87bd5a24b23cb03d). `member` is the file's name there; ours are renamed |
+| [Safe and Unsafe Behaviours](https://data.mendeley.com/datasets/xjmtb22pff/1), two cameras in a factory | 0.4 | CC BY 4.0 | By hand. We use 167 of its 691 clips. The publisher's file names say what each clip shows, so ours are renamed. The `sha256` of each clip matches the publisher's file |
+| [CAUCAFall](https://data.mendeley.com/datasets/7w7fccy7ky/4), acted falls in one room | 0.3 | CC BY 4.0 | By hand, renamed in the same way |
+| [GMDCSA-24](https://zenodo.org/records/12921216), acted falls in four homes | 0.4 | CC BY 4.0 | By hand, renamed in the same way |
 | [Okutama-Action](https://github.com/miquelmarti/Okutama-Action) | 0.7 | CC BY-NC-SA 3.0 | By hand |
 | [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA), its own drone footage | 1.8 | Apache 2.0 | Yes |
 | [STARSS23](https://zenodo.org/records/23735039) | 11 | MIT-style | Yes |
@@ -42,6 +47,11 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
 | [Astoria webcam](https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc), a street in New York on three days | 1.7 | CC BY-NC-SA 4.0 | By hand. Each day is one file of 24 hours. `merqa/build/astoria.py` says how to cut out the parts we use |
 | [CoMind](https://comind.ethz.ch/), pairs of people cooking, seen by two fixed cameras | 25 | CC BY 4.0. The people filmed agreed to non-profit public research | Yes |
+| [FIgLib](https://www.hpwren.ucsd.edu/FIgLib/), 26 time-lapse recordings from HPWREN's cameras on hilltops in southern California, 18 of them with a wildfire | 0.4 | CC BY-NC 4.0. Its makers ask for credit, and say that the pictures aren't meant for making decisions and mustn't be used to monitor, track or identify people | By hand. It comes as pictures, one a minute. `merqa/build/figlib.py` makes them into videos and shows each for one second, so a second of video is a minute of real time |
+| [R2PPE](https://zenodo.org/records/13851664), a hospital's trauma room seen from above while staff practise with and without protective clothing | 0.9 | CC BY-NC 4.0 | By hand. We use nine of its recordings, and renamed them because their names say what people wear |
+| [MmodalFire](https://doi.org/10.6084/m9.figshare.28804448), small fires, smoke, dry ice and mist in a test room | 3.5 | CC BY 4.0 | By hand. We cut 13 parts from its long recordings |
+| Three videos from [Wikimedia Commons](https://commons.wikimedia.org/): a fire alarm in a shopping centre, a fire drill, and fire engines called out by an alarm | 0.1 | CC BY 3.0, and CC BY 4.0 for the drill | By hand |
+| **Synthetic:** alarms, sirens, breaking glass, shouts and gunshots that we added to 27 ordinary recordings. None of it really happened there. The backgrounds are city walks, trams, a station and a yard from Wikimedia Commons, and kitchens from CoMind. The added sounds are from [FSD50K](https://zenodo.org/records/4060432) and the [Gunshot/Gunfire Audio Dataset](https://zenodo.org/records/7004819) | 10.8 | Backgrounds CC BY 3.0 and CC BY 4.0. Sounds CC0, CC BY 3.0 and CC BY 4.0. `data/written/mixed_sounds-recipe.json` credits each one | By hand. `merqa/build/mixed_sounds.py` makes them from that file, which also gives each sound's time and loudness |
 | [BDD-X](https://github.com/JinkyuKimUCB/BDD-X-dataset), over [BDD100K](http://bdd-data.berkeley.edu/) videos | 0.8 | UC Berkeley's: free to use, change and share for education, research and not-for-profit purposes, if its notices go with every copy | By hand |
 | [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/) | 0.1 | **Unclear:** none stated; free to download, please cite. We use two-minute pieces from four of its cameras | By hand |
 | [AGH parking](https://qoe.agh.edu.pl/parking-database) | 0.1 | Free to the research community, please cite. Re-hosting not mentioned | By hand |
@@ -49,6 +59,27 @@ The repository holds no video. Smaller copies of every source we can share are o
 This table is our reading, not legal advice. Check the publisher's terms before you use or share footage. Some of it shows real incidents, including police use of force.
 
 If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
+
+## Made-up logs
+
+Some MEVA questions come with a log: badges shown at a door, a door sensor, door alarms, a people counter or a till. **No such logs exist for this footage. We made them all.** The badges, alarms and sales are invented. Badges are numbers, such as Badge 14, and stand for nobody.
+
+- **What really happened** is in `data/written/log-facts.json`: 99 door openings in 40 five-minute recordings, with how many people went in and out, and 25 customers at a café counter in four. Claude compared every quarter second of the door recordings with a picture of the doors shut, and looked at stills of every stretch where anything moved. An AI model of the same family then answered 33 of the questions and alerts blind. It was right about two things we had wrong, which we corrected. Nobody has watched the footage at full speed.
+- **A door standing slightly ajar counts as open.** A few openings nearly shut and then didn't, or opened again within a second. No question turns on those.
+- **The logs fit those facts, except where we put a mistake in**: a missing badge, a badge with nobody behind it, a false alarm, a wrong number or the wrong door. Only the answer says which rows these are.
+- **Times are up to 2 seconds out**, and the log says so. In some questions the whole clock is wrong by up to 3 minutes. The log says that too, but not by how much.
+
+`python -m merqa.build.logs` makes the logs and their questions, always the same ones. Run it before `merqa.build.meva` and `merqa.build.alerts` if the facts change.
+
+## Edinburgh
+
+**Offices.** There's about one picture a second, and each is named with the time it was taken. Our videos have one for every second of the day, so a second of video is a second of real time, and a clip's `start_utc` gives the rest. About one second in ten has no picture, and the one before is held. Once it's held for a minute. Longer breaks, on 20 and 29 April, start a new video. We left out six stray pictures at the end of 19 February. The publisher's own videos leave the gaps out, so times in those are different.
+
+The names don't say which time zone they're in. We took them as the time on the wall in Edinburgh, which was an hour ahead of UTC in April.
+
+The falls look acted. Don't use the footage to work out who anyone is or how they work.
+
+**Ceilidh.** The pictures come unevenly, about 4.5 a second. Each file keeps the time it was saved, in whole seconds, and that agrees with the clock in the picture. We spread the pictures from each second evenly over it, so times can be out by about 0.2 seconds. Our videos play at the dance's real speed. The publisher's play about twice as fast. The clock in the picture shows a date in 1970, which is wrong.
 
 ## Police records
 

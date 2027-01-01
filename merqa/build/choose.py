@@ -20,10 +20,13 @@ RULE = "Give the letter of every option that's right. There can be any number of
 RULES = {
     "meva": "",
     "streetscene": "",
+    "factory": "",
+    "gmdcsa": "",
+    "commons_sharealike": "",
     "multisensor_home": " The five cameras show the same moments. One of them is enough.",
     "egolife": " Jake wears the camera. The six people who live in the house are Jake, Alice, Tasha, Lucia, Katrina and Shure. Anyone else named, such as Choiszt or Nicous, is a visitor. The first day is dated 1 January 2000.",
 }
-CATEGORY = {"meva": "cctv", "streetscene": "cctv", "multisensor_home": "indoor", "egolife": "body_worn"}
+CATEGORY = {"meva": "cctv", "streetscene": "cctv", "multisensor_home": "indoor", "egolife": "body_worn", "factory": "cctv", "gmdcsa": "indoor", "commons_sharealike": "general"}
 
 
 def main():
