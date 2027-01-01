@@ -18,7 +18,7 @@ from ..data import read_json, write_json
 from .common import Out
 
 SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "pie", "roundabout", "starss23", "notsofar", "kabr", "okutama", "hdepic", "holoassist", "comind", "mnnit", "astoria",
-           "meva_uav", "commons_walks", "commons_views", "commons_sharealike")
+           "meva_uav", "commons_walks", "commons_views", "commons_sharealike", "juelich", "factory", "caucafall", "gmdcsa")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
