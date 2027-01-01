@@ -110,7 +110,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: nobody is labelled before 2:34, and a gown is from 2:37, when more of the person is in view."
   },
   {
-   "id": "bare-build",
+   "id": "build-gloves",
    "type": "yes_no",
    "q": "Do the people who put the dummy together on the bed wear gloves while they do it?",
    "use": [
@@ -337,7 +337,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark a second head from 1:43. They don't say who it is, so Claude checked that in the stills."
   },
   {
-   "id": "one-glove",
+   "id": "long-hair",
    "type": "choice",
    "q": "At 2:10, the person with long dark hair stands by the near end of the bed. What's on their hands?",
    "use": [
@@ -368,7 +368,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark one gloved hand at 2:10 and don't mark the other. Claude saw that it's bare in the stills."
   },
   {
-   "id": "bare-bed",
+   "id": "bed-end",
    "type": "yes_no",
    "q": "At 3:08, somebody takes hold of the end of the bed. Are they wearing gloves?",
    "use": [
@@ -396,7 +396,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark bare hands here. The one gloved hand they mark, at 3:12, comes as a second person walks in."
   },
   {
-   "id": "half-off",
+   "id": "how-worn",
    "type": "choice",
    "q": "At 3:23, how is the person in the light blue shirt wearing their gown?",
    "use": [
@@ -453,7 +453,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: the first person without a gown is marked at 1:24."
   },
   {
-   "id": "half-gloved",
+   "id": "how-many-gloved",
    "type": "count",
    "q": "At 2:13, four people stand round the bed. How many of them wear gloves?",
    "use": [
@@ -482,7 +482,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: four gloved hands and four bare ones."
   },
   {
-   "id": "flower-cap",
+   "id": "who-works",
    "type": "choice",
    "q": "At 2:13, who works with bare hands?",
    "use": [
@@ -513,7 +513,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree on the number, four bare hands, but don't say whose. Claude saw that in the stills."
   },
   {
-   "id": "no-gown-who",
+   "id": "ungowned-who",
    "type": "choice",
    "q": "Five or six people look after the patient. Which of them, close to the bed, wears gloves but no gown?",
    "use": [
@@ -545,7 +545,7 @@
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree that one person has no gown but don't say who. Claude saw that in the stills."
   },
   {
-   "id": "no-gown-leaves",
+   "id": "ungowned-leaves",
    "type": "find_one",
    "q": "When does the person who wears no gown get up and leave the patient's side for good?",
    "use": [

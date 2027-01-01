@@ -375,7 +375,7 @@
    "loudness": 6
   },
   {
-   "id": "none-2",
+   "id": "any-2",
    "type": "yes_no",
    "q": "Does a smoke alarm or a fire alarm go off in this recording?",
    "use": [
@@ -740,7 +740,7 @@
    "loudness": 0
   },
   {
-   "id": "none-9",
+   "id": "any-9",
    "type": "yes_no",
    "q": "Is any alarm, siren or gunshot heard on this walk?",
    "use": [
@@ -761,7 +761,7 @@
    "clip": "mix-09"
   },
   {
-   "id": "none-20",
+   "id": "any-20",
    "type": "yes_no",
    "q": "Does a siren, an alarm or a reversing beeper sound in this recording?",
    "use": [
@@ -782,7 +782,7 @@
    "clip": "mix-20"
   },
   {
-   "id": "find-none-9",
+   "id": "find-9",
    "type": "find_one",
    "q": "Find the sound of breaking glass.",
    "use": [
@@ -1024,7 +1024,7 @@
    "loudness": 6
   },
   {
-   "id": "none-16",
+   "id": "any-16",
    "type": "yes_no",
    "q": "Does a smoke alarm go off in this recording?",
    "use": [
@@ -1326,7 +1326,7 @@
    "loudness": 6
   },
   {
-   "id": "none-25",
+   "id": "any-25",
    "type": "yes_no",
    "q": "Does a smoke alarm go off while these two are in the kitchen?",
    "use": [
@@ -2033,7 +2033,7 @@
    "loudness": 12
   },
   {
-   "id": "none-11",
+   "id": "any-11",
    "type": "yes_no",
    "q": "Is a gun fired in this recording?",
    "use": [
@@ -2424,7 +2424,7 @@
    ]
   },
   {
-   "id": "no-smoke",
+   "id": "smoke-five",
    "type": "find_one",
    "q": "Find a smoke alarm or a fire alarm in any of these five recordings.",
    "use": [
@@ -2444,7 +2444,7 @@
    ]
   },
   {
-   "id": "no-guns",
+   "id": "guns-five",
    "type": "find_one",
    "q": "Find a gunshot in any of these five recordings.",
    "use": [
