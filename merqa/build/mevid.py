@@ -28,11 +28,11 @@ VISITS = "Ignore breaks of under 15 seconds. Each recording and each camera coun
 MAYBE = "They may never appear."
 ONCE = "Raise one alert each time, as soon as the footage played so far shows it. It may never happen."
 ASK = {
-    "first": ("find_first", "Find the first time the person in the picture is in view in this footage.", f"{WHO} {SEEN} {BEHIND} {MAYBE}", ["find", "compare", "order"]),
-    "last": ("find_last", "Find the last time the person in the picture is in view in this footage.", f"{WHO} {SEEN} {BEHIND} {VISITS} {MAYBE}", ["find", "compare", "order"]),
-    "all": ("find_all", "Find every time the person in the picture is in view in this footage.", f"{WHO} {SEEN} {BEHIND} {VISITS} {MAYBE}", ["find", "compare"]),
-    "here": ("yes_no", "Is the person in the picture in this footage at all?", f"{WHO} {SEEN}", ["find", "compare"]),
-    "days": ("choose_all", "On which of these days is the person in the picture in this footage?", f"{WHO} {SEEN} Days are local time.", ["find", "compare"]),
+    "first": ("find_first", "Find the first time the person in the picture is in view in these recordings.", f"{WHO} {SEEN} {BEHIND} {MAYBE}", ["find", "compare", "order"]),
+    "last": ("find_last", "Find the last time the person in the picture is in view in these recordings.", f"{WHO} {SEEN} {BEHIND} {VISITS} {MAYBE}", ["find", "compare", "order"]),
+    "all": ("find_all", "Find every time the person in the picture is in view in these recordings.", f"{WHO} {SEEN} {BEHIND} {VISITS} {MAYBE}", ["find", "compare"]),
+    "here": ("yes_no", "Is the person in the picture in any of these recordings?", f"{WHO} {SEEN}", ["find", "compare"]),
+    "days": ("choose_all", "On which of these days is the person in the picture in these recordings?", f"{WHO} {SEEN} Days are local time.", ["find", "compare"]),
     "door": ("choice", "Which of the people in the picture is in view in this part of the recording?", WHO.replace("The actor in the picture", "The actors in the picture").replace("The picture was", "The pictures were").replace("the grey patch covers a card", "the grey patches cover cards"), ["find", "compare"]),
     "again_here": ("yes_no", None, f"{SEEN} They may be dressed differently. Everybody filmed is an actor who agreed to it. Times are local.", ["find", "compare"]),
     "again_first": ("find_first", None, f"{SEEN} {BEHIND} They may be dressed differently. Only later days count. Everybody filmed is an actor who agreed to it. Times are local.", ["find", "compare", "order"]),
@@ -56,7 +56,7 @@ def main():
         if kind == "watch":
             one = w["people"] == 1
             who = WHO if one else ASK["door"][2]
-            ask = ("alert", f"Tell me when {'the person' if one else 'anybody'} in the picture comes into view.", f"{who} {SEEN} {BEHIND} {VISITS}{'' if one else ' If two of them are there together, one alert is enough.'} {ONCE}", ["find"])
+            ask = ("alert", f"Tell me when {'the person' if one else 'anybody'} in the picture comes into view.", f"{who} {SEEN} {BEHIND} {VISITS}{'' if one else ' While one of them is in view, anybody else from the picture who arrives needs no new alert.'} {ONCE}", ["find"])
         else:
             ask = ASK[kind]
         q = {"type": ask[0], "category": "cctv", "question": w.get("ask") or ask[1], "rule": ask[2], "scope": scope, "use": ["video"],
