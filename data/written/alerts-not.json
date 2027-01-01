@@ -1,7 +1,6 @@
 {
  "sets": {},
  "rules": [
-  {"from": "chirla-pale-hoodless"},
   {"from": "chirla-dark-top-long"},
   {"from": "roundabout-van-colour", "ask": "Tell me when a van that isn't mostly white comes past, on any of the four cameras."},
   {"from": "roundabout-pickup-colour", "ask": "Tell me when a pickup truck that isn't white, black, grey or silver comes past, on any of the four cameras."},

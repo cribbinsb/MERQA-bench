@@ -838,7 +838,7 @@
   "name": "Searches with a \"not\" in them: NOTSOFAR-1",
   "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
   "wrote": "Claude (an AI model)",
-  "answers": "NOTSOFAR-1's transcripts, which people made. Nobody listened again to check",
+  "answers": "NOTSOFAR-1's transcripts, which people made, searched for other words that mean the same too. Nobody listened again to check",
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  },
@@ -846,7 +846,7 @@
   "name": "Searches with a \"not\" in them: HD-EPIC",
   "url": "https://hd-epic.github.io/site",
   "wrote": "Claude (an AI model)",
-  "answers": "HD-EPIC's labels of when each ingredient is weighed and added",
+  "answers": "HD-EPIC's labels and narrations. For what was weighed, Claude also looked at stills of every option",
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
  },
@@ -862,7 +862,7 @@
   "name": "Searches with a \"not\" in them: KABR",
   "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
   "wrote": "Claude (an AI model)",
-  "answers": "KABR's labels of what the animal in the middle does in every frame",
+  "answers": "KABR's labels of what the animal in the middle does in every frame. Claude looked at stills for anything they missed",
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
  },
@@ -878,7 +878,7 @@
   "name": "Searches with a \"not\" in them: MultiSensor-Home",
   "url": "https://huggingface.co/datasets/thanhhff/MultiSensor-Home1",
   "wrote": "Claude (an AI model)",
-  "answers": "MultiSensor-Home's activity labels. Claude looked at stills of each recording that fits",
+  "answers": "MultiSensor-Home's activity labels. Claude looked at stills of each recording that fits, and of what rules out each that nearly fits",
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  },
