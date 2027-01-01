@@ -38,7 +38,7 @@ def sound(path, start=0, seconds=None, channels=1):
     """Samples of part of a file, as [channel, sample]."""
     part = [*(["-ss", str(start)] if start else []), "-i", str(path), *(["-t", str(seconds)] if seconds else [])]
     raw = subprocess.run(["ffmpeg", "-v", "error", *part, "-vn", "-ac", str(channels), "-ar", str(RATE), "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    return np.frombuffer(raw, np.float32).reshape(-1, channels).T.astype(np.float64)
+    return np.frombuffer(raw, np.float32).reshape(-1, channels).T
 
 
 def gains(freqs):
@@ -47,14 +47,22 @@ def gains(freqs):
     return 1.2589 * 12194**2 * f2**2 / ((f2 + 20.6**2) * np.sqrt((f2 + 107.7**2) * (f2 + 737.9**2)) * (f2 + 12194**2))
 
 
+def quick(n):
+    """A length from n up that's quick to transform."""
+    step = 2 ** max(0, n.bit_length() - 4)
+    return -(-n // step) * step
+
+
 def weighted(x):
-    return np.fft.irfft(np.fft.rfft(x) * gains(np.fft.rfftfreq(len(x), 1 / RATE)), len(x))
+    n = quick(len(x))
+    return np.fft.irfft(np.fft.rfft(x, n) * gains(np.fft.rfftfreq(n, 1 / RATE)), n)[: len(x)]
 
 
 def filtered(x, low, high):
     """Take off what's below one note and above another, gently."""
-    f = np.fft.rfftfreq(len(x), 1 / RATE)
-    return np.fft.irfft(np.fft.rfft(x) / np.sqrt(1 + (low / np.maximum(f, 1e-3)) ** 6) / np.sqrt(1 + (f / high) ** 6), len(x))
+    n = quick(len(x))
+    f = np.fft.rfftfreq(n, 1 / RATE)
+    return np.fft.irfft(np.fft.rfft(x, n) / np.sqrt(1 + (low / np.maximum(f, 1e-3)) ** 6) / np.sqrt(1 + (f / high) ** 6), n)[: len(x)]
 
 
 def powers(x, step):
@@ -83,9 +91,9 @@ def echo(x, place, rng):
     tail = rng.standard_normal(n) * 10 ** (-3 * np.arange(n) / n)
     tail[: RATE // 100] = 0
     tail /= np.sqrt((tail**2).sum())
-    size = len(x) + n
+    size = quick(len(x) + n)
     wet = np.fft.irfft(np.fft.rfft(x, size) * np.fft.rfft(tail, size), size)
-    return filtered(np.pad(x, (0, n)) * (1 - share) + wet * share, 40, high)
+    return filtered(np.pad(x, (0, n)) * (1 - share) + wet[: len(x) + n] * share, 40, high)
 
 
 def stands_out(x, background):
@@ -108,7 +116,7 @@ def place(item, spec, folder, background, rng):
     x = echo(x, item["place"], rng)
     first = int(item["at"] * RATE)
     x = x[: background.shape[1] - first]
-    around = background[:, max(0, first - 2 * RATE): first + len(x) + 2 * RATE].mean(0)
+    around = background[:, max(0, first - 2 * RATE): first + len(x) + 2 * RATE].mean(0).astype(np.float64)
     under = db((weighted(around) ** 2).mean())
     p = powers(weighted(x), RATE // 20)
     mine = db(p.max()) if spec.get("bang") else db(p[p > p.max() / 100].mean())
@@ -123,11 +131,14 @@ def place(item, spec, folder, background, rng):
 def make(mix, sounds, backgrounds, folder, out):
     source = Path(backgrounds, mix["background"])
     under = sound(source, mix["start"] + 0.016, mix["seconds"], 2)
-    total, rng = under.copy(), np.random.default_rng(mix["seed"])
+    rng, ready = np.random.default_rng(mix["seed"]), []
     for item in mix["add"]:
         first, x, item["placed"] = place(item, sounds[item["sound"]], folder, under, rng)
+        ready.append((first, x))
         if item["placed"]["stands_out"] < LEAST:
             raise SystemExit(f"{mix['id']}: {item['sound']} at {item['at']} stands out by only {item['placed']['stands_out']} dB")
+    total = under.copy()
+    for first, x in ready:
         total[:, first: first + x.shape[1]] += x
     total *= min(0.7, 0.9 / np.abs(total).max())  # the same for the whole recording, so that nothing is cut off and no part changes
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(mix["start"] + 0.016), "-t", str(mix["seconds"]), "-i", str(source), "-f", "f32le", "-ar", str(RATE), "-ac", "2", "-i", "-",

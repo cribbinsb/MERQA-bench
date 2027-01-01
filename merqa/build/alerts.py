@@ -2,7 +2,8 @@
 
 data/written/alerts.json lists the rules. Most are other questions, asked again as rules: "from" names one whose labels are complete, and its
 moments are looked up. "ask" and "rule" replace its wording, which a "no" question needs. Others have moments of their own, for rules with a
-time limit: [clip, start, end, when the limit is reached].
+time limit: [clip, start, end, when the limit is reached]. They can also say what they "needs", what they "use", how they were "checked" and, for a
+synthetic recording, the sound's "loudness".
 
 About a quarter never come true. Run it after the sources that it names. Ids are hashed, so that they say nothing about the answer.
 Alerts are scored apart from everything else; see docs/scoring.md.
@@ -17,7 +18,7 @@ from pathlib import Path
 from ..data import read_json, write_json
 from .common import Out
 
-SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla")
+SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "mixed_sounds", "room_fires", "trauma_room", "wildfires")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
@@ -46,9 +47,9 @@ def main():
             ask, rule, scope, tax, use = r.get("ask") or "Tell me when " + q["question"].removeprefix(FIND), r.get("rule", q.get("rule") or ""), q["scope"], {**q["taxonomy"], "steps": ["find"]}, q["use"]
             events, ignore, prov = ans["events"], ans.get("ignore", []), {"complete": ans["provenance"]["complete"], "alert_of": r["from"]}
         else:
-            s, ask, rule, scope, tax, use = r["source"], r["ask"], r["rule"], r["scope"], {"needs": ["motion"], "combine": False, "steps": ["find"]}, ["video"]
+            s, ask, rule, scope, tax, use = r["source"], r["ask"], r["rule"], r["scope"], {"needs": r.get("needs", ["motion"]), "combine": False, "steps": ["find"]}, r.get("use", ["video"])
             events, ignore = [[dict(zip(("clip", "start", "end", "met"), v)) for v in e] for e in r["events"]], [dict(zip(("clip", "start", "end"), v)) for v in r["ignore"]]
-            prov = {"complete": r["complete"]}
+            prov = {"complete": r["complete"], **{k: r[k] for k in ("checked", "loudness") if k in r}}
         key = hashlib.sha1(f"{ask}|{scope}".encode()).hexdigest()[:10]
         ok = out.add({"id": key, "type": "alert", "category": r.get("category") or next(c for c in clips if c["dataset"] == s)["category"], "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax},
                      {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{s}"}})

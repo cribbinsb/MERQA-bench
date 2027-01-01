@@ -14,6 +14,7 @@ same moment, "views" does the same with [[clip, start, end], ...] for each momen
 "ignore" lists unclear moments, as [clip, start, end], which count neither way when finding.
 "origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
 Or "scope" lists the footage to search, as [clip] or [clip, start, end].
+"loudness" says how loud an added sound is over the background, in decibels, for the synthetic recordings.
 "label" is the question's id in the set it was made from, and "split" the part of that set it was in.
 For choice, "options" has the right answer first; it's shuffled here.
 
@@ -102,7 +103,7 @@ def add(out, d):
         q = {"id": x["id"], "type": x["type"], "category": cat[first], "question": x["q"], "rule": x.get("rule") or RULES.get(x["type"], ""),
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
-        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
+        ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked"), ("loudness", "loudness")) if x.get(f)}}}
         if s := x.get("sequence"):
             q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
             if x.get("in_words"):

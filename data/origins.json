@@ -652,5 +652,71 @@
   "answers": "CHIRLA's labels of who is in the picture in every frame",
   "changed": "The dataset has no such rules. We made them from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "wildfires": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still pictures. It looked at every picture around each answer, and the times in the file names of HPWREN's Fire Ignition images Library (FIgLib) agree",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The pictures are CC BY-NC 4.0"
+ },
+ "room_fires": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames. What was burnt, or what made the mist, comes from MmodalFire's own table",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "trauma_room": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames, checked against R2PPE's labels of gowns, gloves, masks and eyewear",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "fire_alarms": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames, the sound's spectrum, a sound classifier, a speech recogniser and the uploaders' descriptions. Nobody has listened to the sound yet",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "mixed_sounds": {
+  "name": "Written for MERQA-bench: synthetic sound",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our program, which added the sounds to ordinary recordings and noted when each one starts and ends. None of the alarms, gunshots or other added sounds really happened there. Nobody has listened to the results yet",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. Each background and added sound has its own licence, listed in `data/written/mixed_sounds-recipe.json`"
+ },
+ "alerts-wildfires": {
+  "name": "Standing alerts: wildfire cameras",
+  "url": "https://www.hpwren.ucsd.edu/FIgLib/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still pictures",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording. The pictures are CC BY-NC 4.0"
+ },
+ "alerts-room_fires": {
+  "name": "Standing alerts: test-room fires",
+  "url": "https://doi.org/10.6084/m9.figshare.28804448",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "alerts-trauma_room": {
+  "name": "Standing alerts: trauma room",
+  "url": "https://zenodo.org/records/13851664",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames and R2PPE's labels",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "alerts-mixed_sounds": {
+  "name": "Standing alerts: synthetic sound",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our program, which added the sounds to ordinary recordings and noted when each one starts and ends",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
  }
 }

@@ -1,0 +1,498 @@
+{
+ "clips": [
+  {
+   "id": "call-a",
+   "file": "CommonsAlarms/ratina.webm",
+   "category": "general",
+   "camera": "handheld",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratina_Mall_Fire_Alarm_Announcement,_Tampere,_Finland.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "call-b",
+   "file": "CommonsAlarms/training.ogv",
+   "category": "general",
+   "camera": "handheld",
+   "page": "https://commons.wikimedia.org/wiki/File:Fire_training_alarm_in_KarRC_RAS_2018.ogv",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "call-c",
+   "file": "CommonsAlarms/callout.webm",
+   "category": "general",
+   "camera": "handheld",
+   "page": "https://commons.wikimedia.org/wiki/File:Ashburton_621,_627_(PFA_Activation).webm",
+   "licence": "CC BY 3.0"
+  }
+ ],
+ "questions": [
+  {
+   "id": "languages",
+   "type": "choice",
+   "q": "In what order does the announcement use its three languages?",
+   "clip": "call-a",
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     1,
+     49
+    ]
+   ],
+   "options": [
+    "Finnish, Swedish, English",
+    "Swedish, Finnish, English",
+    "English, Finnish, Swedish",
+    "Finnish, English, Swedish"
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "do-not",
+   "type": "choice",
+   "q": "What does the English part of the announcement tell people not to do?",
+   "clip": "call-a",
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     44.5,
+     49
+    ]
+   ],
+   "options": [
+    "Use the lifts",
+    "Open the windows",
+    "Go back to their cars",
+    "Run on the stairs"
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "told-to",
+   "type": "choice",
+   "q": "What does the announcement tell shoppers to do for now?",
+   "clip": "call-a",
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     41.5,
+     46
+    ]
+   ],
+   "options": [
+    "Stay calm and wait for more instructions",
+    "Leave at once by the nearest exit",
+    "Meet in the car park",
+    "Gather on the ground floor"
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "english-starts",
+   "type": "find_first",
+   "q": "When does the announcement start in English?",
+   "clip": "call-a",
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     31,
+     34
+    ]
+   ],
+   "needs": [
+    "speech"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when its first English words are said.",
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "shoppers",
+   "type": "choice",
+   "q": "How do shoppers take the announcement at first?",
+   "clip": "call-a",
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     2,
+     18
+    ]
+   ],
+   "options": [
+    "They go on walking and shopping",
+    "They run for the doors",
+    "They sit down on the floor",
+    "They queue at a marked exit"
+   ],
+   "needs": [
+    "speech",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "lift-view",
+   "type": "choice",
+   "q": "What's in the picture when the English warning about the lifts is given?",
+   "clip": "call-a",
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     45.5,
+     48.7
+    ]
+   ],
+   "options": [
+    "A red car with a blue light on its roof",
+    "A loudspeaker in the ceiling",
+    "People on an escalator",
+    "Shoppers in front of a shoe shop"
+   ],
+   "needs": [
+    "speech",
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "crew-seen",
+   "type": "find_first",
+   "q": "When are firefighters in helmets first seen inside the building?",
+   "clip": "call-a",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     18.2,
+     21
+    ]
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when they come into view.",
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "ladder-first",
+   "type": "choice",
+   "q": "Where do the firefighters first put up a ladder?",
+   "clip": "call-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     10,
+     28
+    ]
+   ],
+   "options": [
+    "Against the canopy over the entrance, where people are waiting",
+    "Against the fire engine",
+    "Up a tree beside the car park",
+    "Against a window on the top floor"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "practice-1",
+   "type": "choice",
+   "q": "What do the people beside the low stone wall practise?",
+   "clip": "call-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     76,
+     106
+    ]
+   ],
+   "options": [
+    "Using fire extinguishers",
+    "Unrolling a hose",
+    "Climbing a ladder",
+    "Carrying someone on a stretcher"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "wall-cloud",
+   "type": "choice",
+   "q": "What's the white cloud near the stone wall?",
+   "clip": "call-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     88,
+     106
+    ]
+   ],
+   "options": [
+    "Spray from fire extinguishers",
+    "Smoke from a burning building",
+    "Steam from the fire engine",
+    "Snow blown off the wall"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "explain"
+   ],
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "drill",
+   "type": "choice",
+   "q": "What suggests that this is an exercise and not a real fire?",
+   "clip": "call-b",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     10,
+     30
+    ],
+    [
+     76,
+     110
+    ]
+   ],
+   "options": [
+    "People stand close by and watch calmly or take turns, and nothing burns",
+    "Flames come from one window only",
+    "The firefighters wear no helmets",
+    "The fire engine never arrives"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "describe",
+    "explain"
+   ],
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "crowd",
+   "type": "choice",
+   "q": "Where are the people who left the building waiting?",
+   "clip": "call-c",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     17,
+     22
+    ]
+   ],
+   "options": [
+    "Outside the shop's entrance, at the edge of the car park",
+    "On the shop's roof",
+    "Inside the fire station",
+    "Beside the road, behind a fence"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills all through the recording."
+  },
+  {
+   "id": "beeps",
+   "type": "count",
+   "q": "On how many separate occasions does a fire engine beep as it reverses?",
+   "clip": "call-c",
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "views": [
+    [
+     [
+      "call-c",
+      54.5,
+      70
+     ]
+    ],
+    [
+     [
+      "call-c",
+      107.8,
+      116
+     ]
+    ]
+   ],
+   "value": 2,
+   "all": true,
+   "complete": "watched",
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "rule": "A gap of more than ten seconds without beeps makes a new occasion.",
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "beep-first",
+   "type": "find_first",
+   "q": "When does a fire engine first start beeping as it reverses?",
+   "clip": "call-c",
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     54,
+     57
+    ]
+   ],
+   "needs": [
+    "sound"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment of the first beep.",
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  },
+  {
+   "id": "beep-why",
+   "type": "choice",
+   "q": "What's the fire engine doing when the last set of beeps is heard?",
+   "clip": "call-c",
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "fire_alarms",
+   "at": [
+    [
+     108,
+     116
+    ]
+   ],
+   "options": [
+    "Backing into the fire station",
+    "Leaving the shop's car park",
+    "Backing up to the shop's entrance",
+    "Turning round in a field"
+   ],
+   "needs": [
+    "sound",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Worked out from the sound's spectrum, a sound classifier and a speech recogniser, and checked against stills and the uploader's description. Nobody has listened to it yet."
+  }
+ ]
+}
