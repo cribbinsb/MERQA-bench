@@ -9,7 +9,7 @@ import statistics
 import unicodedata
 from collections import defaultdict
 
-from . import transcript, words
+from . import table, transcript, words
 from .taxonomy import ANSWERS, APART, AXES, CATEGORIES, FIND_TYPES, FORMATS, answer_kind, place, supported
 
 CANT_TELL = "cant_tell"
@@ -281,6 +281,10 @@ def clean_reply(question, reply):
         if not isinstance(answer, list) or not all(isinstance(x, str) for x in answer):
             return None
         answer = sorted({x.strip().upper() for x in answer})
+    elif table.asks_rows(question):
+        answer = table.picked(answer)
+        if answer is None:
+            return None
     elif question["type"] == "list" and isinstance(answer, list):
         if not answer or not all(isinstance(x, str) and x.strip() for x in answer):
             return None
@@ -342,7 +346,7 @@ def score_question(ds, question, answer, reply):
         out["answer"] = given
         if {CANT_TELL, DIDNT_HAPPEN} & {x for x in (value, given) if isinstance(x, str)}:
             out["score"] = float(given == value)
-        elif kind == "choose_all":
+        elif kind == "choose_all" or table.asks_rows(question):
             out["score"] = f1_options(given, value)
         elif kind == "read_text":
             out["score"] = text_score(str(given), value)

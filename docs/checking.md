@@ -100,6 +100,8 @@ First read the question and its `rule`. Then make and open **every** clip in the
 
 If a packet has `earlier`, the question is one part of a conversation. `earlier` lists the parts asked before it, with their right answers. Use it only to work out what words like "he" or "that moment" mean, and judge only this question.
 
+If a packet has a `table`, it's part of the question too, such as a door's badge log. Its first column is the row number. Its `about` says how far its clock may be from the recordings' own. Rows can be wrong about what happened: the clips decide.
+
 If a packet has a `picture`, it's part of the question. Look at it before the clips. "The thing outlined in the picture" is what the yellow line is drawn around, and it must be that very thing, not just one of the same kind. The rule says what kind of place the picture is from. It's never from the footage in question.
 
 ### `spot` packets
@@ -175,6 +177,7 @@ A packet in `batch-001/packets.json` has:
 - `problems`: what was reported.
 - `checks`: how many checkers who weren't shown the answer watched the footage and `gave_this_answer`, how many `gave_another`, and how many `couldnt_say`. A checker can give this answer and still report a problem with the wording. It isn't there if nobody has checked.
 - `picture`: only there if the question comes with one, and part of the question. Look at it first. It can't be changed.
+- `table`: the same, for a table of times such as a badge log. Its first column is the row number.
 - `clips`: their names, for `get_clip.py`. They show the footage around the marked moments, and around any others that were reported.
 - `about`: for each clip, its camera, where it `starts_at` in its recording, and how many `seconds` it lasts.
 - `marked`: the moments now recorded as right, in seconds from the start of each clip. Moments with the same `event` number are one event, seen more than once or by several cameras. It's empty if none were recorded, which isn't a fault.

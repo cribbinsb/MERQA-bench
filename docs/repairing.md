@@ -58,6 +58,7 @@ A packet in `batch-001/packets.json` has:
 - `problems`: what was reported.
 - `checks`: how many checkers who weren't shown the answer watched the footage and `gave_this_answer`, how many `gave_another`, and how many `couldnt_say`. A checker can give this answer and still report a problem with the wording. It isn't there if nobody has checked.
 - `picture`: only there if the question comes with one, and part of the question. Look at it first. It can't be changed.
+- `table`: the same, for a table of times such as a badge log. Its first column is the row number.
 - `clips`: footage around the marked moments, and around any others that were reported.
 - `about`: for each clip, its camera, where it `starts_at` in its recording, and how many `seconds` it lasts.
 - `marked`: the moments now recorded as right, in seconds from the start of each clip. Moments with the same `event` number are one event, seen more than once or by several cameras. It's empty if none were recorded, which isn't a fault.

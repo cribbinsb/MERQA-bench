@@ -2,7 +2,8 @@
 
 data/written/alerts.json and the other alerts-*.json files list the rules. Most are other questions, asked again as rules: "from" names one whose labels are complete, and its
 moments are looked up. "ask" and "rule" replace its wording, which a "no" question needs. Others have moments of their own, for rules with a
-time limit: [clip, start, end, when the limit is reached]. "after" gives a looked-up rule such a limit, in seconds.
+time limit: [clip, start, end, when the limit is reached]. "after" gives a looked-up rule such a limit, in seconds. Rules with moments of their
+own can also say what they "needs", what they "use", how they were "checked" and, for a synthetic recording, the sound's "loudness".
 
 About a quarter never come true. Run it after the sources that it names. Ids are hashed, so that they say nothing about the answer.
 Alerts are scored apart from everything else; see docs/scoring.md.
@@ -14,11 +15,11 @@ import hashlib
 from collections import Counter
 from pathlib import Path
 
-from ..data import read_json, write_json
+from ..data import digest, read_json, write_json
 from .common import Out
 
 SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "pie", "roundabout", "starss23", "notsofar", "kabr", "okutama", "hdepic", "holoassist", "comind", "mnnit", "astoria",
-           "meva_uav", "commons_walks", "commons_views", "commons_sharealike", "juelich", "factory", "caucafall", "gmdcsa")
+           "meva_uav", "commons_walks", "commons_views", "commons_sharealike", "juelich", "factory", "caucafall", "gmdcsa", "edinburgh_office", "mixed_sounds", "room_fires", "trauma_room", "wildfires")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
@@ -35,8 +36,8 @@ def main():
         qs |= {x["id"]: (s, x) for x in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
     out, made, never = Out("alerts", clips, a.out), Counter(), Counter()
-    written = [read_json(f) for f in sorted((data / "written").glob("alerts*.json"))]
-    ours = {k: v for w in written for k, v in w["sets"].items()}
+    written = [read_json(f) for f in sorted((data / "written").glob("alerts*.json"), key=lambda f: f.stem)]
+    ours = {k: v for w in written for k, v in w.get("sets", {}).items()}
     out.ds.collections |= sets | ours
     for r in (r for w in written for r in w["rules"]):
         if "from" in r:
@@ -51,12 +52,12 @@ def main():
                 events = [[{**v, "met": round(v["start"] + after, 2)} for v in e] for e in events]
         else:
             s, ask, rule, scope, tax, use = r["source"], r["ask"], r["rule"], r["scope"], {"needs": r.get("needs", ["motion"]), "combine": r.get("combine", False), "steps": ["find"]}, r.get("use", ["video"])
-            more, kind = {}, next(c for c in clips if c["dataset"] == s)["category"]
+            more, kind = {"table": r["table"]} if r.get("table") else {}, next(c for c in clips if c["dataset"] == s)["category"]
             events, ignore = [[dict(zip(("clip", "start", "end", "met"), v)) for v in e] for e in r["events"]], [dict(zip(("clip", "start", "end"), v)) for v in r["ignore"]]
-            prov = {"complete": r["complete"]}
-        key = hashlib.sha1(f"{ask}|{scope}".encode()).hexdigest()[:10]
+            prov = {"complete": r["complete"], **{k: r[k] for k in ("checked", "loudness") if k in r}}
+        key = hashlib.sha1((f"{ask}|{scope}" + (f"|{digest(r['table'])}" if r.get("table") else "")).encode()).hexdigest()[:10]
         ok = out.add({"id": key, "type": "alert", "category": r.get("category") or kind, "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax, **more},
-                     {**({"picture_from": ans["picture_from"]} if more else {}), "events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{s}"}})
+                     {**({"picture_from": ans["picture_from"]} if "picture" in more else {}), "events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{r.get('origin', s)}"}})
         made[s] += ok
         never[s] += ok and not events
     out.save()
