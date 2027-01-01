@@ -104,7 +104,7 @@ function render() {
   if ($('search').value !== S.text && document.activeElement !== $('search')) $('search').value = S.text;
   $('repeats').checked = S.repeats; $('sort').value = S.sort;
   $('count').replaceChildren(...(list.length === pool.length ? [h('b', {}, num(pool.length)), S.repeats ? ' questions, counting repeats' : ' questions'] : [h('b', {}, num(list.length)), ` of ${num(pool.length)} questions${S.repeats ? ', counting repeats' : ''}`]));
-  document.querySelectorAll('#starts a').forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === address({ sort: 'mix', view: 'field', lanes: 'understanding' }))));
+  document.querySelectorAll('#starts a').forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === address({ sort: 'mix', view: 'field', lanes: 'understanding', rows: 'understanding', cols: 'reasoning' }))));
   const chips = Object.entries(S.picked).flatMap(([a, set]) => [...set].map(v => h('button', { type: 'button', class: 'chip', 'aria-label': `Remove ${AXES[a].name}: ${label(a, v)}`, onclick: () => toggle(a, v) }, h('span', {}, AXES[a].name), label(a, v), h('i', {}, '×'))));
   if (chips.length || S.text) chips.push(h('button', { type: 'button', class: 'quiet', onclick: () => { $('search').value = ''; go({ picked: {}, text: '' }); } }, 'Clear all'));
   $('chips').replaceChildren(...(chips.length ? chips : [h('span', { class: 'hint' }, 'Choose filters to narrow these down')]));
@@ -119,6 +119,16 @@ function reset() {
   $('search').value = ''; $('spoil').checked = false; store('spoil', '0'); $('facets').replaceChildren(); scrolled = 0;
   if (address() !== '#') location.hash = '#'; else render();
   scrollTo(0, 0);
+}
+
+// Each place to start gets a picture from one of its questions, and how many questions it opens.
+function tiles() {
+  for (const a of document.querySelectorAll('#starts a')) {
+    const p = new URLSearchParams(a.getAttribute('href').slice(1)), want = Object.keys(AXES).filter(x => p.get('in.' + x)).map(x => [x, p.get('in.' + x).split(',')]);
+    const n = db.questions.filter(q => (q.main || p.has('repeats')) && want.every(([x, vs]) => vs.some(v => has(q, x, v)))).length, still = db.byId.get(a.dataset.still)?.still;
+    if (still) a.prepend(h('img', { src: `stills/${still}.jpg`, alt: '', decoding: 'async', onerror: e => e.target.remove() }));
+    a.append(h('em', {}, `${num(n)} question${n === 1 ? '' : 's'}`));
+  }
 }
 
 function theme(t) { document.documentElement.dataset.theme = t; $('theme').textContent = t === 'dark' ? 'Light' : 'Dark'; $('theme').setAttribute('aria-label', `Use the ${t === 'dark' ? 'light' : 'dark'} theme`); }
@@ -142,6 +152,6 @@ async function main() {
   addEventListener('hashchange', () => { const y = scrollY; if (!S.q) scrolled = y; was = S.q; read(); render(); if (was && !S.q) scrollTo(0, scrolled); });
   let size; addEventListener('resize', () => { clearTimeout(size); size = setTimeout(() => S.q ? detail?.redraw() : chart(), 120); });
   new IntersectionObserver(e => { if (e[0].isIntersecting && list.length && !S.q) more(); }, { rootMargin: '900px' }).observe($('more'));
-  read(); await document.fonts.load('500 12px "Barlow Semi Condensed"').catch(() => {}); render();
+  tiles(); read(); await document.fonts.load('500 12px "Barlow Semi Condensed"').catch(() => {}); render();
 }
 main();
