@@ -205,7 +205,7 @@
       "alcohol|ethanol|spirit|spirits"
      ],
      "reject": [
-      "lighter|petrol|gasoline|charcoal|firelighter|oil"
+      "lighter|petrol|gasoline|firelighter|oil"
      ],
      "views": [
       [
@@ -803,7 +803,7 @@
    "only": [
     "hdepic-p09-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 5 now gives its start.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. On part 2 it gave the pouring from a jug, a minute after a little was tipped in from a bowl, which is hard to see. The part now asks about the jug. Part 5 now gives its start.",
    "parts": [
     {
      "type": "short_answer",
@@ -838,24 +838,25 @@
     },
     {
      "type": "find_one",
-     "q": "When does the second day's drink first go into a bottle?",
+     "q": "When is the second day's drink first poured from a measuring jug into a bottle?",
      "rule": "Give the moment as a range on the recording.",
-     "in_words": "The second batch is first scooped into the plastic bottle",
+     "in_words": "The red drink is poured from a glass jug into the plastic bottle",
      "at_utc": [
-      "2024-06-22T16:28:57Z",
-      "2024-06-22T16:29:10Z"
+      "2024-06-22T16:29:53Z",
+      "2024-06-22T16:30:04Z"
      ],
      "seen_on": [
       "hdepic-p09-05"
      ],
-     "within": 15,
+     "within": 10,
      "needs": [
       "image",
       "motion"
      ],
      "steps": [
       "find",
-      "follow"
+      "find",
+      "order"
      ],
      "combine": false,
      "builds_on": [
