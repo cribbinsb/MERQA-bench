@@ -123,7 +123,7 @@ def add(out, d):
             ans["evidence"] = "all"
         if x.get("unit"):
             q["unit"] = x["unit"]
-        ans |= {k: x[k] for k in ("within", "accept", "reject", "ordered") if k in x}
+        ans |= {k: x[k] for k in ("within", "accept", "reject", "ordered", "evidence") if k in x}
         out.add(q, ans)
 
 
