@@ -41,7 +41,7 @@ def find(ds, runs, limit=100, controls=0.25, done=(), seed=0):
     """Items to review. runs is {system: ({id: reply}, ids it can answer or None)}; done is earlier review records."""
     rng, moments, answers, fine = random.Random(seed), [], [], []
     for qid, q in ds.questions.items():
-        if q["type"] in ("choose_all", "alert"):  # the review page has no way to answer these
+        if q["type"] in ("choose_all", "alert", "transcribe"):  # the review page has no way to answer these
             continue
         if q.get("picture"):  # the review page doesn't show it
             continue

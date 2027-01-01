@@ -52,6 +52,8 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 - An alert raised at one moment may use nothing filmed after it, on any camera.
 - Don't index the footage beforehand for these, as that would be looking ahead.
 
+**`transcriptions.json`** holds the questions that ask for every word said in part of a recording. They have the same fields as a question, and are apart because they're [scored apart](scoring.md#transcription).
+
 **`clips.json`** describes each clip:
 
 | Field | Meaning |
@@ -104,6 +106,7 @@ One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a mu
 | `estimate` | `answer`: a number, or `cant_tell`. Close is worth something, so always give your best guess |
 | `short_answer` | `answer`: a place, person or thing in a few words, or `cant_tell`. One answer only: "the kitchen or the hall" is wrong |
 | `list` | `answer`: a list of text with one entry for each item, such as `["Alice", "Jake"]`, or `cant_tell`. In order, if the question asks for an order |
+| `transcribe` | `answer`: all the words, as one text. If the question asks to keep speakers apart, one line for each turn, such as `"A: Good morning\nB: Hello"`. Any names will do |
 | `alert` | `alerts`: one for each time the rule was met, or `[]` if it never was |
 
 An alert has `clip`, `at` and `raised`, all in clip time:

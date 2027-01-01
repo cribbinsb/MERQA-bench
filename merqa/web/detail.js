@@ -129,15 +129,16 @@ export class Detail {
       if (!done) kids.push(h('button', { type: 'button', class: 'main', onclick: () => mine.size && pick([...mine]) }, 'Check'));
     } else if (q.type === 'choice') kids.push(...Object.entries(d.options).map(([k, t]) => button(k, t, k)));
     else if (q.type === 'yes_no') kids.push(button('yes', 'Yes'), button('no', 'No'));
+    else if (q.type === 'transcribe') done && kids.push(...(Array.isArray(d.value) ? d.value.map(t => h('p', { class: 'said' }, h('b', {}, `${t.speaker}: `), t.text)) : [h('p', { class: 'said' }, d.value)]));
     else if (!find && !done) kids.push(h('form', { class: 'type', onsubmit: e => { e.preventDefault(); const v = e.target.v.value.trim(); if (v) pick(v); } }, h('input', { name: 'v', inputmode: ['count', 'estimate'].includes(q.type) ? 'numeric' : q.type === 'duration' ? 'decimal' : 'text', placeholder: q.type === 'count' ? 'How many?' : q.type === 'estimate' ? 'About how many?' : q.type === 'duration' ? `How many ${d.unit}?` : q.type === 'short_answer' ? 'A few words' : q.type === 'list' ? 'Separate them with commas' : 'What does it say?', 'aria-label': 'Your answer', autocomplete: 'off' }), h('button', { type: 'submit' }, 'Check')));
     else if (!find) kids.push(h('p', { class: 'value' }, d.value === 'cant_tell' ? 'Can’t tell' : q.type === 'duration' ? `${num(d.value)} ${d.unit}, give or take ${num(d.within)}` : q.type === 'estimate' ? `About ${num(d.value)}` : q.type === 'list' ? d.value.join(d.ordered ? ', then ' : ', ') : [d.value].flat().join(' or ')));
-    if (!find && (['choice', 'yes_no', 'choose_all'].includes(q.type) || !done)) kids.push(button('cant_tell', 'Can’t tell from this footage'));
+    if (!find && q.type !== 'transcribe' && (['choice', 'yes_no', 'choose_all'].includes(q.type) || !done)) kids.push(button('cant_tell', 'Can’t tell from this footage'));
     if (q.asked_as === 'hard' && !done) kids.push(button('didnt_happen', 'It didn’t happen'));
     if (find && !done) kids.push(h('button', { type: 'button', class: 'main', onclick: () => pick({ ...this.spot }) }, 'It’s at this moment'), h('p', { class: 'hint' }, 'Find it in the footage, stop there, and choose this to check.'));
     if (!done) kids.push(h('button', { type: 'button', class: 'show', onclick: () => this.reveal(true) }, 'Show the answer'));
     else {
       if (list.length) kids.push(h('h2', {}, find ? q.type === 'find_first' ? 'The first time' : q.type === 'find_last' ? 'The last time' : list.length === 1 ? 'The moment' : q.type === 'find_one' ? `Any of these ${list.length} moments` : `${num(list.length)} moments` : 'Where to look'), this.moments(list));
-      else kids.push(h('p', { class: 'hint' }, find ? 'It doesn’t happen in this footage.' : d.value === 'no' || d.value === 'cant_tell' || d.value === 0 ? 'There’s nothing to point at, as nothing in the footage shows it.' : 'No times were recorded for this answer.'));
+      else if (q.type !== 'transcribe') kids.push(h('p', { class: 'hint' }, find ? 'It doesn’t happen in this footage.' : d.value === 'no' || d.value === 'cant_tell' || d.value === 0 ? 'There’s nothing to point at, as nothing in the footage shows it.' : 'No times were recorded for this answer.'));
       if (d.ignore?.length) kids.push(h('p', { class: 'hint' }, `${plural(d.ignore.length, 'unclear moment')} ${d.ignore.length === 1 ? 'counts' : 'count'} neither for nor against. They’re grey on the timeline.`));
       kids.push(h('button', { type: 'button', class: 'show', onclick: () => { this.guess = null; this.reveal(false); } }, 'Hide the answer'));
     }

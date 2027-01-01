@@ -8,6 +8,7 @@ from merqa.check import check_answer, check_dataset, check_question, check_repli
 from merqa.data import Dataset
 from merqa.score import Matcher, compare, score_all, score_question, text_score, tiling_score
 from merqa.taxonomy import place, supported
+from merqa.transcript import errors, mark, normalise
 
 S = [("a", 0, 300), ("b", 0, 300)]
 ev = lambda *x, c="a": [[(c, s, e)] for s, e in x]
@@ -249,3 +250,46 @@ def test_alerts_are_kept_apart():
 def test_choosing_all_that_are_right(said, want):
     r = one({"answer": said}, type="choose_all", value=["A", "C"], options={"A": "w", "B": "x", "C": "y", "D": "z"})
     assert r["score"] == pytest.approx(want)
+
+
+@pytest.mark.parametrize("ref,hyp,wrong", [
+    ("the cat sat on the mat", "the cat sat on the mat", 0),
+    ("the cat sat on the mat", "the cat sit on mat", 2),  # one changed, one left out
+    ("the cat sat on the mat", "the big cat sat on the mat now", 2),
+    ("a b c", "", 3),
+    ("", "a b", 2),
+])
+def test_word_errors(ref, hyp, wrong):
+    assert errors(ref.split(), hyp.split()) == wrong
+
+
+@pytest.mark.parametrize("a,b", [
+    ("Okay, I can\u2019t. It's 21 colours!", "ok i can not it is twenty-one colors"), ("Um, we're, uh, gonna go", "we are going to go"), ("365 people, 50%", "three hundred sixty five people fifty percent"),
+])
+def test_the_same_words_written_differently(a, b):
+    assert normalise(a) == normalise(b)
+
+
+TALK = [{"speaker": "A", "text": "good morning all"}, {"speaker": "B", "text": "hello"}, {"speaker": "A", "text": "shall we start"}]
+
+
+@pytest.mark.parametrize("name,reply,wrong", [
+    ("names don't matter", "Bob: hello\n**Ann:** good morning all\n[0:03] Ann: shall we start", 0),
+    ("a line can carry on", "x: good morning all\nshall we start\ny: hello", 0),
+    ("one speaker for everybody", "A: good morning all hello shall we start", 2),  # B's word is missed, and is extra in A's
+    ("no names at all", "good morning all hello shall we start", 2),
+    ("a speaker too many", "A: good morning all\nB: hello\nC: shall we start", 6),
+    ("right words, wrong speaker", "A: good morning all hello\nB: shall we start", 6),
+    ("empty", "", 7),
+])
+def test_words_by_speaker(name, reply, wrong):
+    assert mark(TALK, reply) == (wrong, 7), name
+
+
+def test_transcriptions_are_kept_apart():
+    plain = make(id="x", type="yes_no", value="yes", events=[[("a", 1, 3)]])
+    ds = data(plain, make(id="y", type="transcribe", value="one two three four"), make(id="z", type="transcribe", value="five six"))
+    got = score_all(ds, [{"id": "x", "answer": "yes"}, {"id": "y", "answer": "one two three"}, {"id": "z", "answer": "a b c d e f"}], samples=20)
+    assert (got["merqa"], got["n"]) == (1, 1)
+    assert (got["transcripts"]["score"], got["transcripts"]["error_rate"]) == (0.375, 7 / 6)  # a question can't score below 0, but all its errors count in the rate
+    assert score_all(ds, [], samples=20)["transcripts"]["error_rate"] == 1

@@ -16,6 +16,7 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 | `estimate` | 1 if the number is within 10% of ours, falling steadily to 0 at 50% out |
 | `short_answer` | 1 if it matches the question's fixed list of accepted wordings, otherwise 0 |
 | `list` | 1 if every item is there once and nothing else is, and in the right order if the question asks for one. Otherwise 0 |
+| `transcribe` | 1 minus the word error rate, and never below 0. [Scored apart](#transcription) |
 
 **`didnt_happen` can be said of any question**, and `cant_tell` of any that isn't a `find` question. Each is right only where it's our answer. On a `find` question, `didnt_happen` means the same as an empty list.
 
@@ -113,6 +114,45 @@ Each part is scored by the same rules as any other question. Then three numbers 
 - Each is asked over a mix of 21 datasets and about 600 hours. That's what a normal run is given.
 - `--every-copy` adds a second copy of each, over its own source's footage only (half an hour to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
 - With 31 conversations, the 95% range is wide. Read "all parts" beside "every part right".
+
+## Transcription
+
+A system writes down every word said in a stated part of a recording. It's marked in the way that's usual for speech recognition, by [merqa/transcript.py](../merqa/transcript.py).
+
+**Word error rate** is the fewest words to change, leave out or put in to turn the reply into our transcript, divided by the number of words in ours. A question scores 1 minus that, and never below 0.
+
+**When the question asks to keep speakers apart**, it's cpWER (concatenated minimum-permutation word error rate). Each speaker's lines are joined, and the speakers in the reply are matched to ours in whichever way gives the fewest errors. So names don't matter, but a word given to the wrong speaker usually counts twice: missing from one and extra in another. Words of a speaker who matches nobody all count as errors.
+
+| Number | Meaning |
+|---|---|
+| Average score | The average over the questions, with its 95% range |
+| Word error rate | All the errors divided by all the words, over every question together. Lower is better, and it can go over 100%. Long questions count for more here |
+
+Both are also given for three groups: answers written as one text, answers with each speaker apart, and the 12 questions that cover three minutes or more, up to a whole meeting. Those are the hard ones.
+
+**They're scored apart, and are in no other number.** Word error rate measures something different from finding and answering. Sound-only questions were already outside the MERQA score, but adding these to them would have moved the sound-only and in-range averages that exist now.
+
+### What's compared
+
+Our text and the reply are both put through the same steps first, so that writing style doesn't count:
+
+1. Capitals, accents and punctuation are dropped. So is anything in brackets, such as `[laughs]`.
+2. "Um", "uh", "hmm", "mm-hmm", "ah" and the like are dropped.
+3. Contractions are written out: "we're" and "gonna" become "we are" and "going to".
+4. Numbers up to 1,000 become words, so "21" and "twenty-one" are the same. Larger ones and decimals in digits are left alone, which is why the rule asks for words.
+5. British spellings become American, and a few words that can be split are written one way, such as "okay" and "ok".
+
+These are the steps of the CHiME-8 and NOTSOFAR-1 challenges, which are based on those of OpenAI's Whisper (MIT licence). The code is copied into this repository, so a new version of a library can't change a score. Ours gives the same result as theirs on every line of NOTSOFAR-1, and differs only in also reading curly apostrophes.
+
+- **Broken-off words** aren't in our transcripts, and the rule says to leave them out. Writing one down counts as an extra word.
+- **Repeated words** are kept: "I I think" is three words.
+- **People talking at once** only comes up where speakers are kept apart, or where just one of them is asked for. So the order of overlapping words never matters.
+- **Lines** are split at the first colon. The part before it is the speaker. A line without a colon carries on from the one before.
+- **`cant_tell`, and a missing or invalid reply**, count every word as missed.
+
+### How this differs from NOTSOFAR-1's own score
+
+NOTSOFAR-1 ranks systems by tcpWER. It's cpWER with one more condition: a word only matches if it was said within 5 seconds of ours, so replies must have times. It also scores whole meetings. We don't ask for times, and most of our parts are under two minutes. **So don't compare these numbers with its leaderboard.** Without the time condition, ours can only be the same or lower for the same transcript.
 
 ## Standing alerts
 
