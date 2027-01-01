@@ -1478,8 +1478,8 @@
    "id": "circle-1-q7",
    "clip": "circle-1",
    "type": "find_one",
-   "q": "The road at the top is split into two halves. Find somebody on a bike riding down the right-hand half, against everybody else there.",
-   "rule": "People should ride up the right-hand half and down the left-hand one.",
+   "q": "Most people who ride down the road at the top pass to the left of the tree and the white pickup that stand in the middle of it. Find somebody riding down past them on the right.",
+   "rule": "Left and right are as you see them in the picture. They come down the picture, towards the roundabout, on a bike.",
    "use": [
     "video"
    ],
@@ -1495,12 +1495,12 @@
    "complete": "source",
    "at": [
     [
-     8.5,
-     14
+     6.7,
+     12.5
     ],
     [
-     120.5,
-     125
+     119.5,
+     123.3
     ]
    ]
   },
