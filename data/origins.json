@@ -1115,5 +1115,13 @@
   "answers": "Our own record of each fault that we put into real MEVA recordings by program, and of two that were there already",
   "changed": "MEVA has no such rules. The footage is real, apart from the faults.",
   "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "mevid": {
+  "name": "MEVID",
+  "url": "https://github.com/Kitware/MEVID",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, who watched the footage and compared it with MEVID's check-in photos. MEVID's labels and the actors' position logs were used to find candidates and to catch mistakes, never as the only proof. Another copy of the same model answered them all blind, and the differences were settled",
+  "changed": "The dataset has no such question. We cropped the photos and covered the number cards.",
+  "terms": "CC BY-NC 4.0 for our wording. The photos and the footage are CC BY 4.0"
  }
 }
