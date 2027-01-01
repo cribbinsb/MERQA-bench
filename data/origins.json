@@ -641,7 +641,7 @@
   "answers": "NOTSOFAR-1's transcripts. Professional transcribers made them from microphones worn by the speakers. For most meetings, two worked separately and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
   "changed": "The dataset has no questions. We chose parts that start and end in silence and have no unclear words, took out the marks for noises and broken-off words, and replaced the speakers' names with letters.",
   "terms": "CC BY-NC 4.0 for our wording. The transcripts are CC BY 4.0"
-  },
+ },
  "meva-doors": {
   "name": "Doors, flow and gatherings in MEVA",
   "url": "https://mevadata.org/",
@@ -673,5 +673,21 @@
   "answers": "CHIRLA's labels of who is in the picture in every frame",
   "changed": "The dataset has no such rules. We made them from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "camera_health": {
+  "name": "Camera faults",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our own record of each fault. We put the faults into real MEVA recordings by program, so their cameras, kinds and times are exact. Two more were there already, and Claude timed those from stills",
+  "changed": "MEVA has no such questions. The footage is real, apart from the faults.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "alerts-camera_health": {
+  "name": "Standing alerts: camera faults",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our own record of each fault that we put into real MEVA recordings by program, and of two that were there already",
+  "changed": "MEVA has no such rules. The footage is real, apart from the faults.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
  }
 }

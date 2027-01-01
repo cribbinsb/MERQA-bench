@@ -14,6 +14,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films | 78 | **Unclear:** CC BY-NC-SA 4.0 or CC BY 4.0. We follow the stricter | Yes |
 | [MEVA](https://mevadata.org/), ground cameras | 64 | CC BY 4.0 | Yes |
 | MEVA, drones | 5 | CC BY 4.0 | Yes, from an archive |
+| [Camera faults](#camera-faults), made by us from MEVA | HOURS | CC BY 4.0 | FETCH |
 | [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
 | [HD-EPIC](https://hd-epic.github.io/site) | 41 | CC BY-NC 4.0 | Yes |
 | [MINERVA](https://github.com/google-deepmind/neptune) | 34 | Questions CC BY 4.0. Videos belong to their uploaders on YouTube | By hand |
