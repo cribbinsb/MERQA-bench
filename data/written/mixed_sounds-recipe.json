@@ -311,25 +311,36 @@
   },
   "works-2": {
    "kind": "fireworks",
-   "file": "FSD50K_clips/wav/140728.wav",
-   "from": 0,
-   "to": 12,
-   "title": "whistlingrocketsbox.wav",
-   "author": "j1987",
+   "file": "FSD50K_clips/wav/198354.wav",
+   "from": 2,
+   "to": 20,
+   "title": "fireworks impact26.wav",
+   "author": "schafferdavid",
    "licence": "CC0",
-   "page": "https://freesound.org/s/140728/",
+   "page": "https://freesound.org/s/198354/",
    "fade": 0.3
   },
   "works-3": {
    "kind": "fireworks",
-   "file": "FSD50K_clips/wav/179987.wav",
-   "from": 0.8,
-   "to": 6.8,
-   "title": "Firework during New Years Eve @ Groningen.wav",
-   "author": "JelleGeus",
+   "file": "FSD50K_clips/wav/238953.wav",
+   "from": 6,
+   "to": 24,
+   "title": "Fireworks Rocket Sparkles People",
+   "author": "qubodup",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/238953/",
+   "fade": 0.3
+  },
+  "works-4": {
+   "kind": "fireworks",
+   "file": "FSD50K_clips/wav/198354.wav",
+   "from": 6,
+   "to": 18,
+   "title": "fireworks impact26.wav",
+   "author": "schafferdavid",
    "licence": "CC0",
-   "page": "https://freesound.org/s/179987/",
-   "fade": 0.1
+   "page": "https://freesound.org/s/198354/",
+   "fade": 0.3
   },
   "nails": {
    "kind": "nail gun",
@@ -351,11 +362,11 @@
    "licence": "CC0",
    "page": "https://freesound.org/s/419927/"
   },
-  "guns-6r": {
+  "guns-6": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/0cb09ab3-6e8e-48b1-9d6f-02804ba1fcf5_v0.wav",
-   "from": 1.48,
-   "to": 3.77,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/04187ca0-da31-406a-960b-cb24a97e27a2_v0.wav",
+   "from": 1.71,
+   "to": 4.01,
    "shots": 6,
    "bang": true,
    "fade": 0.02,
@@ -364,7 +375,7 @@
    "licence": "CC BY 4.0",
    "page": "https://zenodo.org/records/7004819"
   },
-  "guns-5r": {
+  "guns-5": {
    "kind": "gunshots",
    "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/3fe57c53-ba00-4e91-b719-8239eebdbebd_v0.wav",
    "from": 1.63,
@@ -379,9 +390,9 @@
   },
   "guns-3s": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/7baabd4f-9659-41ff-bb10-d5d823d09b94_v1.wav",
-   "from": 1.7,
-   "to": 6.62,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/8b94cbfb-1e86-4adb-a90a-1f485c39df9e_v0.wav",
+   "from": 1.63,
+   "to": 6.56,
    "shots": 3,
    "bang": true,
    "fade": 0.02,
@@ -390,11 +401,11 @@
    "licence": "CC BY 4.0",
    "page": "https://zenodo.org/records/7004819"
   },
-  "guns-3r": {
+  "guns-3": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/aacb484a-4c94-4004-af8d-5000066395af_v1.wav",
-   "from": 1.71,
-   "to": 3.3,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/10b9773c-446d-4272-b88b-2f6af91dc413_v0.wav",
+   "from": 1.63,
+   "to": 4.07,
    "shots": 3,
    "bang": true,
    "fade": 0.02,
@@ -403,11 +414,11 @@
    "licence": "CC BY 4.0",
    "page": "https://zenodo.org/records/7004819"
   },
-  "guns-2s": {
+  "guns-2": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/remington_870_12_gauge/aa284beb-9782-4a6a-b349-602493127f7a_v1.wav",
-   "from": 1.65,
-   "to": 4.69,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/remington_870_12_gauge/579f58f1-7926-4419-93a8-a767a7d388d4_v3.wav",
+   "from": 1.68,
+   "to": 4.65,
    "shots": 2,
    "bang": true,
    "fade": 0.02,
@@ -418,9 +429,9 @@
   },
   "guns-1": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/24ed6f76-c141-4366-a98c-f09596a4e5c0_v1.wav",
-   "from": 1.63,
-   "to": 2.0,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/9b5c4fdb-b0ee-447d-ae1b-1d4576660a4e_v5.wav",
+   "from": 1.71,
+   "to": 2.84,
    "shots": 1,
    "bang": true,
    "fade": 0.02,
@@ -431,7 +442,7 @@
   },
   "guns-1b": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/a27a21fe-c4ef-46ef-9cf9-fbcb8c1c9dc3_v1.wav",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/38s&ws_dot38_caliber/9fdf59e0-107c-4ab8-8e5f-828c90bd17a2_v5.wav",
    "from": 1.71,
    "to": 2.84,
    "shots": 1,
@@ -460,7 +471,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": -0.6
+     "side": -0.6,
+     "placed": {
+      "start": 120.54,
+      "end": 121.98,
+      "stands_out": 24.3
+     }
     },
     {
      "sound": "smoke-1",
@@ -468,7 +484,12 @@
      "times": 5,
      "level": 8,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 312.01,
+      "end": 344.88,
+      "stands_out": 31.1
+     }
     },
     {
      "sound": "phone-1",
@@ -476,7 +497,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0.5
+     "side": 0.5,
+     "placed": {
+      "start": 641.4,
+      "end": 648.0,
+      "stands_out": 38.5
+     }
     }
    ]
   },
@@ -496,7 +522,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 410.92,
+      "end": 418.0,
+      "stands_out": 31.4
+     }
     },
     {
      "sound": "clock-1",
@@ -504,7 +535,12 @@
      "times": 3,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 790.29,
+      "end": 802.64,
+      "stands_out": 27.5
+     }
     },
     {
      "sound": "microwave-1",
@@ -512,7 +548,12 @@
      "times": 1,
      "level": 6,
      "place": "room",
-     "side": 0.4
+     "side": 0.4,
+     "placed": {
+      "start": 1130.1,
+      "end": 1133.57,
+      "stands_out": 20.0
+     }
     }
    ]
   },
@@ -532,7 +573,12 @@
      "times": 1,
      "level": 9,
      "place": "far",
-     "side": -0.7
+     "side": -0.7,
+     "placed": {
+      "start": 300.47,
+      "end": 308.83,
+      "stands_out": 12.2
+     }
     },
     {
      "sound": "reverse-1",
@@ -540,7 +586,12 @@
      "times": 1,
      "level": 8,
      "place": "near",
-     "side": 0.6
+     "side": 0.6,
+     "placed": {
+      "start": 700.11,
+      "end": 715.83,
+      "stands_out": 18.8
+     }
     },
     {
      "sound": "fire-1",
@@ -548,7 +599,12 @@
      "times": 4,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1180.13,
+      "end": 1212.09,
+      "stands_out": 27.9
+     }
     }
    ]
   },
@@ -566,17 +622,27 @@
      "sound": "guns-3s",
      "at": 415,
      "times": 1,
-     "level": 18,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 415.01,
+      "end": 419.26,
+      "stands_out": 29.0
+     }
     },
     {
      "sound": "works-1",
      "at": 800,
      "times": 1,
-     "level": 6,
-     "place": "far",
-     "side": 0
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 800.07,
+      "end": 817.91,
+      "stands_out": 16.2
+     }
     }
    ]
   },
@@ -596,7 +662,12 @@
      "times": 2,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1500.1,
+      "end": 1513.83,
+      "stands_out": 35.1
+     }
     },
     {
      "sound": "glass-1",
@@ -604,15 +675,25 @@
      "times": 1,
      "level": 16,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 2210.13,
+      "end": 2212.09,
+      "stands_out": 14.5
+     }
     },
     {
      "sound": "smoke-1",
-     "at": 3920,
+     "at": 4480,
      "times": 7,
-     "level": -6,
+     "level": 0,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 4480.02,
+      "end": 4526.38,
+      "stands_out": 12.2
+     }
     },
     {
      "sound": "phone-3",
@@ -620,7 +701,12 @@
      "times": 1,
      "level": 5,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 4800.35,
+      "end": 4802.68,
+      "stands_out": 16.2
+     }
     }
    ]
   },
@@ -638,17 +724,27 @@
      "sound": "works-2",
      "at": 1210,
      "times": 1,
-     "level": 8,
-     "place": "far",
-     "side": 0
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 1210.06,
+      "end": 1227.97,
+      "stands_out": 19.9
+     }
     },
     {
-     "sound": "guns-6r",
+     "sound": "guns-6",
      "at": 3327,
      "times": 1,
-     "level": 16,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 3327.01,
+      "end": 3328.63,
+      "stands_out": 21.3
+     }
     },
     {
      "sound": "door-1",
@@ -656,7 +752,12 @@
      "times": 1,
      "level": 14,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 4200.19,
+      "end": 4200.46,
+      "stands_out": 12.1
+     }
     }
    ]
   },
@@ -676,7 +777,12 @@
      "times": 1,
      "level": 20,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1300.13,
+      "end": 1302.09,
+      "stands_out": 21.6
+     }
     },
     {
      "sound": "help-1",
@@ -684,7 +790,12 @@
      "times": 1,
      "level": 12,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1314.19,
+      "end": 1315.45,
+      "stands_out": 23.4
+     }
     },
     {
      "sound": "siren-3",
@@ -692,7 +803,12 @@
      "times": 2,
      "level": 9,
      "place": "far",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1620.27,
+      "end": 1643.57,
+      "stands_out": 16.8
+     }
     }
    ]
   },
@@ -712,7 +828,12 @@
      "times": 1,
      "level": 0,
      "place": "near",
-     "side": -0.5
+     "side": -0.5,
+     "placed": {
+      "start": 181.0,
+      "end": 190.69,
+      "stands_out": 10.8
+     }
     },
     {
      "sound": "reverse-2",
@@ -720,7 +841,12 @@
      "times": 2,
      "level": 2,
      "place": "far",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 402.0,
+      "end": 421.66,
+      "stands_out": 11.4
+     }
     },
     {
      "sound": "reverse-2",
@@ -728,7 +854,12 @@
      "times": 1,
      "level": 8,
      "place": "near",
-     "side": 0.5
+     "side": 0.5,
+     "placed": {
+      "start": 733.0,
+      "end": 742.7,
+      "stands_out": 19.2
+     }
     }
    ]
   },
@@ -757,17 +888,27 @@
      "sound": "guns-1",
      "at": 620,
      "times": 1,
-     "level": 18,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 620.0,
+      "end": 621.17,
+      "stands_out": 29.5
+     }
     },
     {
      "sound": "scream-1",
      "at": 633,
      "times": 1,
-     "level": 8,
+     "level": 12,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 633.02,
+      "end": 634.46,
+      "stands_out": 29.3
+     }
     },
     {
      "sound": "nails",
@@ -775,7 +916,12 @@
      "times": 1,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1100.18,
+      "end": 1103.67,
+      "stands_out": 20.4
+     }
     }
    ]
   },
@@ -790,12 +936,17 @@
    "seed": 7010,
    "add": [
     {
-     "sound": "works-1",
+     "sound": "works-3",
      "at": 300,
      "times": 1,
-     "level": 8,
-     "place": "far",
-     "side": 0
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 300.06,
+      "end": 317.98,
+      "stands_out": 25.9
+     }
     },
     {
      "sound": "hammer",
@@ -803,7 +954,12 @@
      "times": 1,
      "level": 12,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 700.52,
+      "end": 704.99,
+      "stands_out": 14.2
+     }
     }
    ]
   },
@@ -823,7 +979,12 @@
      "times": 2,
      "level": 9,
      "place": "far",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 400.56,
+      "end": 424.07,
+      "stands_out": 16.5
+     }
     },
     {
      "sound": "smoke-2",
@@ -831,7 +992,12 @@
      "times": 3,
      "level": -6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 960.01,
+      "end": 1006.74,
+      "stands_out": 16.2
+     }
     },
     {
      "sound": "bell-2",
@@ -839,7 +1005,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 1300.21,
+      "end": 1301.05,
+      "stands_out": 28.0
+     }
     }
    ]
   },
@@ -859,15 +1030,25 @@
      "times": 3,
      "level": 8,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 200.29,
+      "end": 212.64,
+      "stands_out": 25.1
+     }
     },
     {
      "sound": "fire-3",
      "at": 640,
      "times": 6,
-     "level": 6,
+     "level": 0,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 640.0,
+      "end": 696.88,
+      "stands_out": 16.8
+     }
     }
    ]
   },
@@ -887,15 +1068,25 @@
      "times": 1,
      "level": 14,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 120.05,
+      "end": 120.7,
+      "stands_out": 23.3
+     }
     },
     {
-     "sound": "guns-2s",
+     "sound": "guns-2",
      "at": 350,
      "times": 1,
-     "level": 16,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 350.03,
+      "end": 352.46,
+      "stands_out": 15.7
+     }
     }
    ]
   },
@@ -915,7 +1106,12 @@
      "times": 1,
      "level": 12,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 500.1,
+      "end": 501.49,
+      "stands_out": 19.1
+     }
     },
     {
      "sound": "scream-2",
@@ -923,7 +1119,12 @@
      "times": 1,
      "level": 8,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 515.19,
+      "end": 517.43,
+      "stands_out": 18.0
+     }
     }
    ]
   },
@@ -943,7 +1144,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 120.54,
+      "end": 121.98,
+      "stands_out": 27.9
+     }
     },
     {
      "sound": "bell-3",
@@ -951,15 +1157,25 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 430.02,
+      "end": 431.01,
+      "stands_out": 26.2
+     }
     },
     {
      "sound": "bell-1",
      "at": 750,
      "times": 1,
-     "level": 2,
+     "level": 5,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 750.54,
+      "end": 751.98,
+      "stands_out": 15.2
+     }
     }
    ]
   },
@@ -974,20 +1190,30 @@
    "seed": 7016,
    "add": [
     {
-     "sound": "guns-5r",
+     "sound": "guns-5",
      "at": 500,
      "times": 1,
-     "level": 18,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 500.01,
+      "end": 501.3,
+      "stands_out": 33.0
+     }
     },
     {
      "sound": "guns-1b",
      "at": 905,
      "times": 1,
-     "level": 14,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 905.0,
+      "end": 906.2,
+      "stands_out": 21.6
+     }
     }
    ]
   },
@@ -1007,7 +1233,12 @@
      "times": 1,
      "level": 8,
      "place": "far",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 260.56,
+      "end": 272.06,
+      "stands_out": 17.0
+     }
     },
     {
      "sound": "reverse-1",
@@ -1015,7 +1246,12 @@
      "times": 1,
      "level": 6,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 610.11,
+      "end": 625.83,
+      "stands_out": 15.2
+     }
     }
    ]
   },
@@ -1035,15 +1271,25 @@
      "times": 3,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 95.02,
+      "end": 114.25,
+      "stands_out": 18.7
+     }
     },
     {
      "sound": "smoke-1",
      "at": 480,
      "times": 8,
-     "level": -2,
+     "level": 1,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 480.02,
+      "end": 533.14,
+      "stands_out": 15.8
+     }
     }
    ]
   },
@@ -1074,7 +1320,12 @@
      "times": 8,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 190.01,
+      "end": 251.18,
+      "stands_out": 22.1
+     }
     }
    ]
   },
@@ -1089,20 +1340,30 @@
    "seed": 7021,
    "add": [
     {
-     "sound": "works-3",
+     "sound": "works-4",
      "at": 200,
      "times": 1,
-     "level": 8,
-     "place": "far",
-     "side": 0
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 200.11,
+      "end": 212.0,
+      "stands_out": 19.0
+     }
     },
     {
-     "sound": "guns-3r",
+     "sound": "guns-3",
      "at": 560,
      "times": 1,
-     "level": 16,
-     "place": "far",
-     "side": 0
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 560.02,
+      "end": 561.73,
+      "stands_out": 25.7
+     }
     }
    ]
   },
@@ -1122,7 +1383,12 @@
      "times": 1,
      "level": 10,
      "place": "near",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 210.09,
+      "end": 211.01,
+      "stands_out": 17.1
+     }
     }
    ]
   },
@@ -1142,7 +1408,12 @@
      "times": 1,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 181.4,
+      "end": 188.12,
+      "stands_out": 17.6
+     }
     },
     {
      "sound": "smoke-1",
@@ -1150,7 +1421,12 @@
      "times": 6,
      "level": 8,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 520.02,
+      "end": 559.6,
+      "stands_out": 18.3
+     }
     }
    ]
   },
@@ -1170,7 +1446,12 @@
      "times": 1,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 240.0,
+      "end": 243.74,
+      "stands_out": 13.9
+     }
     },
     {
      "sound": "clock-2",
@@ -1178,7 +1459,12 @@
      "times": 3,
      "level": 6,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 610.1,
+      "end": 630.83,
+      "stands_out": 22.4
+     }
     }
    ]
   },
@@ -1198,7 +1484,12 @@
      "times": 1,
      "level": 16,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 300.06,
+      "end": 300.43,
+      "stands_out": 15.0
+     }
     },
     {
      "sound": "smoke-2",
@@ -1206,7 +1497,12 @@
      "times": 2,
      "level": 2,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 560.01,
+      "end": 590.77,
+      "stands_out": 14.4
+     }
     }
    ]
   },
@@ -1226,15 +1522,25 @@
      "times": 1,
      "level": 14,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 260.19,
+      "end": 260.48,
+      "stands_out": 23.6
+     }
     },
     {
      "sound": "help-1",
      "at": 500,
      "times": 1,
-     "level": 10,
+     "level": 14,
      "place": "room",
-     "side": 0
+     "side": 0,
+     "placed": {
+      "start": 500.19,
+      "end": 501.56,
+      "stands_out": 16.6
+     }
     }
    ]
   }

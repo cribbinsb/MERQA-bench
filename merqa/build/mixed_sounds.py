@@ -11,7 +11,8 @@ that's used, its licence and its author. "mixes" lists the recordings:
 "at" is where the sound starts, in seconds, and "times" how often the part is played in a row.
 "level" is how much louder the sound is than the background around it, in decibels, both weighted as ears hear them (A-weighting). For a sustained
 sound it compares the parts when it sounds, and for a bang the loudest 50 ms, with the background from 2 seconds before to 2 seconds after.
-"place" adds an echo and takes off high notes: "near" none, "room" a room's echo, "far" a longer echo and duller sound.
+"place" adds an echo and takes off high notes: "near" none, "room" a room's echo, "open" a street's, and "far" a longer echo
+and duller sound.
 
 Making a mix writes down in "placed" what came out: when the sound can be heard, its level, and by how much it stands out from the background in
 the third of an octave where it stands out most. Every sound has to stand out by at least LEAST decibels there.
@@ -31,7 +32,7 @@ import numpy as np
 from ..data import read_json, write_json
 
 RATE, LEAST = 48000, 9
-PLACES = {"near": None, "room": (0.45, 0.35, 9000), "far": (1.3, 0.6, 3800)}  # echo length in seconds, its share, and the highest note kept
+PLACES = {"near": None, "room": (0.45, 0.35, 9000), "open": (0.9, 0.3, 9000), "far": (1.3, 0.6, 3800)}  # echo length in seconds, its share, and the highest note kept
 
 
 def sound(path, start=0, seconds=None, channels=1):
