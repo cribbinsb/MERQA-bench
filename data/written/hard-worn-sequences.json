@@ -8,7 +8,7 @@
     "2000-01-04"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. It differed on part 2, which asked for the bite itself. That's never clearly seen, so the part now asks when it was first spoken of.",
    "parts": [
     {
      "type": "short_answer",
@@ -43,17 +43,17 @@
     },
     {
      "type": "find_one",
-     "q": "When did what they'd gone there about happen?",
+     "q": "They'd gone there because of something that happened earlier that day. When did they first say out loud that it had happened to them?",
      "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
-     "in_words": "A puppy nips Lucia's hand",
+     "in_words": "Lucia says the puppy has just bitten her hand",
      "at_utc": [
-      "2000-01-04T16:32:45Z",
+      "2000-01-04T16:33:06Z",
       "2000-01-04T16:33:12Z"
      ],
      "seen_on": [
       "ego-jake-4-16000000"
      ],
-     "within": 20,
+     "within": 12,
      "needs": [
       "image",
       "motion",
@@ -170,11 +170,11 @@
     "2000-01-03"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 1 was tightened, because a dark grill is also seen later with nothing said.",
    "parts": [
     {
      "type": "find_one",
-     "q": "On day 3, somebody checks the barbecue fire and finds it completely out. When?",
+     "q": "On day 3, somebody goes to check the barbecue fire and says it's completely out, and Jake says there isn't a spark left. When do they say so?",
      "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
      "in_words": "Shure says the fire is completely out, and Jake that not a spark is left",
      "at_utc": [
@@ -341,7 +341,7 @@
     "2000-01-03"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
    "parts": [
     {
      "type": "short_answer",
@@ -508,7 +508,7 @@
     "2000-01-01"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
    "parts": [
     {
      "type": "find_one",
@@ -642,7 +642,7 @@
    "only": [
     "hdepic-p01-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 5 now says \"in these recordings\", as it only never happens because they stop.",
    "parts": [
     {
      "type": "count",
@@ -778,7 +778,7 @@
     },
     {
      "type": "find_one",
-     "q": "When was tea next made in it, between the rinse and then?",
+     "q": "In these recordings, when was tea next made in it, between the rinse and then?",
      "rule": "Give the moment as a range on the recording.",
      "complete": "watched",
      "needs": [
@@ -803,7 +803,7 @@
    "only": [
     "hdepic-p09-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 5 now gives its start.",
    "parts": [
     {
      "type": "short_answer",
@@ -931,7 +931,7 @@
     },
     {
      "type": "duration",
-     "q": "About how many hours later was a mug of it poured?",
+     "q": "About how many hours after the bottle went into the fridge was a mug poured from it?",
      "rule": "Answer in hours.",
      "value": 3.15,
      "unit": "hours",
@@ -974,7 +974,7 @@
    "only": [
     "hdepic-p02-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 5 now says \"in these recordings\", as it only never happens because they stop.",
    "parts": [
     {
      "type": "short_answer",
@@ -1120,7 +1120,7 @@
     },
     {
      "type": "find_one",
-     "q": "When is one of the boxed tarts taken out and eaten?",
+     "q": "In these recordings, when is one of the boxed tarts taken out and eaten?",
      "rule": "Give the moment as a range on the recording.",
      "complete": "watched",
      "needs": [
@@ -1144,7 +1144,7 @@
    "only": [
     "comind-4fbe9724-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 3 now says \"in these recordings\", as it only never happens because they stop.",
    "parts": [
     {
      "type": "short_answer",
@@ -1216,7 +1216,7 @@
     },
     {
      "type": "find_one",
-     "q": "When does the first rice paper go into the water that did it?",
+     "q": "In these recordings, when does the first rice paper go into the water that did it?",
      "rule": "Give the moment as a range on either camera.",
      "complete": "watched",
      "needs": [
@@ -1240,7 +1240,7 @@
    "only": [
     "comind-5533b1d7-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to parts 2 to 4. On part 1 it said 398 seconds, taking the fish to go back in at about 1600 s. Stills every second show it sliding off the plate at 1555 to 1558 s, and only an empty plate at 1600 s, so the answer stands. Part 4's rule now says what counts as a different thing.",
    "parts": [
     {
      "type": "duration",
@@ -1352,7 +1352,7 @@
     {
      "type": "count",
      "q": "After the first batch went back in, how many different things were used to cover the pan, one after another?",
-     "rule": "Give a whole number.",
+     "rule": "Give a whole number. Two different lids are two things. Something that's taken off and put back on counts once.",
      "value": 3,
      "views": [
       [
@@ -1401,7 +1401,7 @@
    "only": [
     "comind-9a667685-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. For the part that asks about something that didn't happen, Claude looked at a still every 4 seconds of everything it covers, on both cameras.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. For the part that asks about something that didn't happen, Claude looked at a still every 4 seconds of everything it covers, on both cameras. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 3 now says \"in these recordings\", as it only never happens because they stop. Part 2 now gives its start and end.",
    "parts": [
     {
      "type": "short_answer",
@@ -1434,7 +1434,7 @@
     },
     {
      "type": "duration",
-     "q": "About how many minutes does the melted chocolate stand off the heat before anything is mixed into it?",
+     "q": "The pan of melted chocolate is taken off the heat and set down on a board. About how many minutes later does anything start being poured into it?",
      "rule": "Answer in minutes.",
      "value": 7,
      "unit": "minutes",
@@ -1471,7 +1471,7 @@
     },
     {
      "type": "find_one",
-     "q": "When does the mousse go into the fridge?",
+     "q": "In these recordings, when does the mousse go into the fridge?",
      "rule": "Give the moment as a range on either camera.",
      "complete": "watched",
      "needs": [
