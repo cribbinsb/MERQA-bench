@@ -28,6 +28,7 @@ NAMES = {
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
+SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
@@ -168,7 +169,7 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             if files[pick]["local"]:
                 stills[pick] = files[pick]
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
-                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "similar": round(at["similar_hours"], 5), "format": at["format"], "answer": answer_kind(q, a), "needs": needs(q), "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
+                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "similar": round(at["similar_hours"], 5), "format": at["format"], "answer": answer_kind(q, a), "needs": needs(q), "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"), "topic": "safety" if {o := a["provenance"].get("origin") or "", o.removeprefix("choose-").removeprefix("alerts-")} & SAFETY else "rest",
                          "main": i in main, "asked_as": q.get("level") or "multi" if q.get("sequence") else q["type"] if q["type"] in OWN_TRACK else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
                          "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now", "unit") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence", "accept", "reject", "within", "ordered") if a.get(k) not in (None, [])}
