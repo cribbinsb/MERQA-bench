@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 7,987 different candidate questions (8,667 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,006 different candidate questions (8,686 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -20,8 +20,8 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 | Body-worn and head-worn | 1,714 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
 | Fixed CCTV and street | 1,764 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, Wikimedia Commons |
 | Indoor cameras | 1,447 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting |
-| General video | 695 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites and more from Wikimedia Commons |
-| Vehicle | 599 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
+| General video | 709 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites and more from Wikimedia Commons |
+| Vehicle | 604 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
 | Film | 250 | MF2, MINERVA |
 | Drone | 1,262 | KABR, MEVA drones, Okutama-Action, ReVA |
 | Sound only (scored apart) | 256 | NOTSOFAR-1 meetings |
@@ -34,7 +34,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 106 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 25 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
-**The newest questions haven't had a blind check.** These are 839 of the questions, 55 parts of multi-part ones, and all the alerts. 428 of the questions, and 27 of the parts, are about videos from Wikimedia Commons: city walks, drives, trains, ships, building sites, workshops, street scenes and events, and a few from cameras at homes. 86 more, and the other 28 parts, are about recordings that police agencies in California and Florida released. The other 325 ask for:
+**The newest questions haven't had a blind check.** These are 858 of the questions, 55 parts of multi-part ones, and all the alerts. 447 of the questions, and 27 of the parts, are about videos from Wikimedia Commons: city walks, drives, trains, ships, building sites, workshops, street scenes and events, and a few from cameras at homes. 86 more, and the other 28 parts, are about recordings that police agencies in California and Florida released. The other 325 ask for:
 
 - every option that's true, from a list (55)
 - something that never happens in the footage, or a similar thing that does (90)
@@ -92,7 +92,7 @@ To look through the questions and play their footage in a browser, use `merqa ex
 
 ## Footage
 
-This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 340 GB in all:
+This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 341 GB in all:
 
 ```bash
 hf download MERQA-bench/footage --repo-type dataset --local-dir standard
@@ -115,8 +115,8 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
     | Have an open problem | 206 |
     | Corrected, and need checking again | 68 |
-    | No result yet, including the 839 newest | 1,325 |
-    | **All** | **7,987** |
+    | No result yet, including the 858 newest | 1,344 |
+    | **All** | **8,006** |
 
     - 646 of the 754 parts of multi-part questions have passed too.
     - 117 of those that passed, nearly all about Street Scene and MNNIT shoplifting, were found right in one blind run, not two. So were 39 of the parts.
