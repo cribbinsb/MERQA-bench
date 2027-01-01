@@ -10,7 +10,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import fixes, ondemand, picture, sequence
+from . import fixes, ondemand, picture, sequence, table
 from .build.common import SETTLE
 from .check import check_dataset
 from .data import Dataset, digest, read_json, write_json
@@ -130,7 +130,7 @@ def packet(ds, i, p, issues, names, cuts, marked, checked=None):
     for n, (c, s, e) in zip(names, cuts):
         x = ds.clips[c]
         about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": x.get("camera"), "starts_at": clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": x["start_utc"]} if x.get("start_utc") else {}), **({"only_to_see_who": True} if not any(c == d for d, _, _ in ds.scope(q)) else {})})
-    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), **({"asked_at": q["now"]} if q.get("now") else {}), "answer": a.get("value"), "problems": notes, **({"checks": checked} if checked else {}), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
+    return {"packet": p, "kind": "repair", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), **({"asked_at": q["now"]} if q.get("now") else {}), "answer": a.get("value"), "problems": notes, **({"checks": checked} if checked else {}), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"table": table.told(q["table"])} if q.get("table") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
             "clips": names, "about": about, **({"all_footage": True} if sorted(cuts) == sorted(map(tuple, ds.scope(q))) else {}), "marked": marked}
 
 

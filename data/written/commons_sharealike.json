@@ -5767,6 +5767,524 @@
     "A statue of a seated person with their chin on their hand",
     "A glass funnel full of swirling water"
    ]
+  },
+  {
+   "id": "site-a-04",
+   "type": "find_one",
+   "q": "Find a worker standing on a ladder that leans against a tall metal panel.",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     778.5,
+     783
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-a-05",
+   "type": "find_one",
+   "q": "Find a worker crouching down with a bright green safety line running up from their back.",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     1087,
+     1104
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-a-06",
+   "type": "choice",
+   "q": "Two workers stand close together behind a wire fence, one in orange and one in a green vest. What colours are their helmets?",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     444,
+     518
+    ]
+   ],
+   "options": [
+    "White on the one in orange, black on the one in green",
+    "Black on the one in orange, white on the one in green",
+    "White on both",
+    "Black on both"
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "describe"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-a-07",
+   "type": "find_one",
+   "q": "Find two workers, one in orange and one in yellow-green, handling a tall narrow panel that hangs from the crane.",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     328,
+     442
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-a-08",
+   "type": "find_one",
+   "q": "Find a big white bag being lifted off the floor by the crane, with workers standing round it.",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     108,
+     132
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-a-09",
+   "type": "find_one",
+   "q": "Find a tall grey panel being lowered to the ground beside a small red digger.",
+   "clip": "site-a",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     894,
+     926
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-b-05",
+   "type": "find_one",
+   "q": "Find someone in orange working from a raised red platform, with a turquoise digger nearby.",
+   "clip": "site-b",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     63,
+     102
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-b-06",
+   "type": "find_one",
+   "q": "Find someone in orange standing in the road with an arm up, guiding a lorry.",
+   "clip": "site-b",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     155,
+     168
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-b-07",
+   "type": "choice",
+   "q": "How does the worker steady the bundle of steel bars as it hangs from the crane?",
+   "clip": "site-b",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     598,
+     622
+    ]
+   ],
+   "options": [
+    "Holds the end of it by hand",
+    "Pushes it with a long pole",
+    "Pulls on a rope tied to it",
+    "Leans on it from a ladder"
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "describe"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-b-08",
+   "type": "choice",
+   "q": "What's along the edge of the high floor where the steel bars are landed, to stop people falling off?",
+   "clip": "site-b",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     498,
+     596
+    ]
+   ],
+   "options": [
+    "Panels of wire mesh",
+    "A solid brick wall",
+    "Only a line of plastic tape",
+    "Nothing at all"
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "describe"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-c-05",
+   "type": "find_one",
+   "q": "Find a yellow-green hi-vis jacket hanging up with nobody in it.",
+   "clip": "site-c",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     283,
+     316
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-c-06",
+   "type": "find_one",
+   "q": "Find a stack of orange panels on the building being unhooked from its green slings.",
+   "clip": "site-c",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     399,
+     434
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-c-07",
+   "type": "find_one",
+   "q": "Find workers moving a metal step-up frame, tipped over at an angle, near a bare concrete column.",
+   "clip": "site-c",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     501,
+     524
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-d-05",
+   "type": "find_one",
+   "q": "Find two workers standing either side of a ladder that leans in a doorway.",
+   "clip": "site-d",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     87,
+     113
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-d-06",
+   "type": "choice",
+   "q": "What colour is the helmet of the worker who has a hand on the yellow machine as the crane lowers it?",
+   "clip": "site-d",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     275,
+     290
+    ]
+   ],
+   "options": [
+    "Black",
+    "White",
+    "Orange",
+    "Blue"
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "describe"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-d-07",
+   "type": "find_one",
+   "q": "Find a worker hauling long white wrapped bundles up over a wire safety fence.",
+   "clip": "site-d",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     404,
+     423
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-e-05",
+   "type": "find_one",
+   "q": "Find a hi-vis jacket hung on a post with nobody in it, near people working on the ground.",
+   "clip": "site-e",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     300,
+     385
+    ],
+    [
+     634,
+     651
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-e-06",
+   "type": "find_one",
+   "q": "Find someone in white overalls and a white helmet holding a rope.",
+   "clip": "site-e",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     304,
+     332
+    ],
+    [
+     364,
+     390
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-e-07",
+   "type": "choice",
+   "q": "What's been put on the ends of the steel bars that stick up out of the ground?",
+   "clip": "site-e",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     304,
+     404
+    ]
+   ],
+   "options": [
+    "Red caps",
+    "Yellow flags",
+    "Blue buckets",
+    "Nothing"
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "describe"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
+  },
+  {
+   "id": "site-e-08",
+   "type": "find_one",
+   "q": "Find someone in orange at the side of the road as a concrete lorry turns in.",
+   "clip": "site-e",
+   "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
+   "at": [
+    [
+     545,
+     557
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "origin": "sites-safety"
   }
  ]
 }

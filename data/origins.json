@@ -55,6 +55,22 @@
   "changed": "MF2 asks whether single statements are true. We put one true and three false ones about the same film together, and ask which is true. We added full stops where they were missing.",
   "terms": "Treated as CC BY-NC-SA 4.0"
  },
+ "alerts-stanford": {
+  "name": "Standing alerts: paths, squares and junctions from a drone",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The Stanford Drone Dataset's boxes, checked in stills by Claude",
+  "changed": "The dataset has no such rules. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
+ "stanford": {
+  "name": "Stanford Drone Dataset",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Claude (an AI model), through our program",
+  "answers": "The dataset's boxes, which follow everybody in view. Claude checked many of the answers in stills, and counted traffic by eye",
+  "changed": "The dataset has no questions. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
  "streetscene": {
   "name": "Street Scene",
   "url": "https://zenodo.org/records/10870472",
@@ -62,6 +78,30 @@
   "answers": "The dataset's labels, which follow every unusual event by hand but don't say what it is. Claude looked at still frames of all 205 labelled tracks to say what each one shows, and to time the details. A person detector was run over all the footage to look for people crossing the road that the labels leave out, and found one.",
   "changed": "The dataset has no questions. We made them from the labels and the footage.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "edinburgh_office": {
+  "name": "University of Edinburgh office monitoring",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at. A person detector was run to look for mistakes in the labels.",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "edinburgh_office-safety": {
+  "name": "University of Edinburgh office monitoring: safety questions",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at. A person detector was run to look for mistakes in the labels.",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "edinburgh_ceilidh": {
+  "name": "University of Edinburgh ceilidh dances",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/CEILIDHDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which mark where each dancer is in every picture, and still frames that Claude looked at",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
  },
  "commons_walks": {
   "name": "City walks and drives from Wikimedia Commons",
@@ -86,6 +126,22 @@
   "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. For things that never happen, an object detector went through it too",
   "changed": "The footage came with no questions. We wrote them.",
   "terms": "CC BY-NC 4.0 for our wording. Each video has its own licence, given with it. Most are share-alike, CC BY-SA 4.0 or 3.0, and the rest are CC BY 3.0 or CC0. The share-alike videos, and our converted copies of them, stay under that same licence. Each one's page on Commons names its author"
+ },
+ "juelich": {
+  "name": "Pedestrian Dynamics Data Archive, Forschungszentrum Jülich",
+  "url": "https://ped.fz-juelich.de/da/doku.php",
+  "wrote": "Claude (an AI model), through our program",
+  "answers": "The archive's tracks, which give every person's position several times a second. We worked out how each camera sees the floor, checked that the tracks fall on people's hats in the video, and found any difference between the two clocks. Claude looked at stills around many of the answers",
+  "changed": "The archive has no questions. We made them from the tracks. The crowds are volunteers taking part in experiments.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos and tracks are CC BY 4.0"
+ },
+ "alerts-juelich": {
+  "name": "Standing alerts: queues and crowds from above",
+  "url": "https://ped.fz-juelich.de/da/doku.php",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The Jülich archive's tracks, which give every person's position several times a second",
+  "changed": "The archive has no such rules. We made them from the tracks.",
+  "terms": "CC BY-NC 4.0 for our wording. The tracks are CC BY 4.0"
  },
  "mnnit": {
   "name": "MNNIT shoplifting",
@@ -585,7 +641,7 @@
   "name": "Standing alerts: MEVA",
   "url": "https://mevadata.org/",
   "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "MEVA's activity labels",
+  "answers": "MEVA's activity labels. For waits and stays, still frames that Claude looked at",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  },
@@ -609,9 +665,145 @@
   "name": "Standing alerts: Street Scene",
   "url": "https://zenodo.org/records/10870472",
   "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage",
+  "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage. For waits and stays, still frames that Claude looked at",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "alerts-pie": {
+  "name": "Standing alerts: PIE",
+  "url": "https://github.com/aras62/PIE",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "PIE's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT"
+ },
+ "alerts-roundabout": {
+  "name": "Standing alerts: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "alerts-starss23": {
+  "name": "Standing alerts: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "STARSS23's sound labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "alerts-notsofar": {
+  "name": "Standing alerts: NOTSOFAR-1",
+  "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "NOTSOFAR-1's transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-kabr": {
+  "name": "Standing alerts: KABR",
+  "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "KABR's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
+ },
+ "alerts-okutama": {
+  "name": "Standing alerts: Okutama-Action",
+  "url": "https://github.com/miquelmarti/Okutama-Action",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Okutama-Action's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC-SA 3.0"
+ },
+ "alerts-hdepic": {
+  "name": "Standing alerts: HD-EPIC",
+  "url": "https://hd-epic.github.io/site",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HD-EPIC's labels and narrations",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "alerts-holoassist": {
+  "name": "Standing alerts: HoloAssist",
+  "url": "https://holoassist.github.io",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HoloAssist's labels and transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "alerts-comind": {
+  "name": "Standing alerts: CoMind",
+  "url": "https://comind.ethz.ch/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The same as the \"find every time\" and yes or no questions that they come from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY 4.0"
+ },
+ "alerts-mnnit": {
+  "name": "Standing alerts: MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "An AI model watched every clip and wrote down what each person picked up and where it went. Claude looked at still frames, and used only what they also showed. The dataset only says whether each clip has shoplifting in it, and we didn't use that as an answer.",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
+ "alerts-astoria": {
+  "name": "Standing alerts: Astoria",
+  "url": "https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. One rule's answer is the same as the yes or no question that it comes from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC-SA 4.0"
+ },
+ "alerts-meva_uav": {
+  "name": "Standing alerts: MEVA drone footage",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MEVA's activity labels and the drones' recorded positions",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-commons_walks": {
+  "name": "Standing alerts: walks and drives from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at a still from every 12 to 15 seconds of each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, and each one's page on Commons names its author"
+ },
+ "alerts-commons_views": {
+  "name": "Standing alerts: journeys and events from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, except the Yurikamome one, which is CC BY 4.0. Each one's page on Commons names its author"
+ },
+ "alerts-commons_sharealike": {
+  "name": "Standing alerts: share-alike videos from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. For things that never happen, an object detector went through it too",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. Each video has its own licence, given with it. Most are share-alike, CC BY-SA 4.0 or 3.0, and the rest are CC BY 3.0 or CC0. The share-alike videos, and our converted copies of them, stay under that same licence. Each one's page on Commons names its author"
+ },
+ "alerts-edinburgh_office": {
+  "name": "Standing alerts: University of Edinburgh office monitoring",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at",
+  "changed": "The set has no such rules. We wrote them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "alerts-edinburgh_office-safety": {
+  "name": "Standing alerts: University of Edinburgh office monitoring, safety",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at",
+  "changed": "The set has no such rules. We wrote them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
  },
  "holoassist-written": {
   "name": "Written for MERQA-bench",
@@ -641,7 +833,7 @@
   "answers": "NOTSOFAR-1's transcripts. Professional transcribers made them from microphones worn by the speakers. For most meetings, two worked separately and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
   "changed": "The dataset has no questions. We chose parts that start and end in silence and have no unclear words, took out the marks for noises and broken-off words, and replaced the speakers' names with letters.",
   "terms": "CC BY-NC 4.0 for our wording. The transcripts are CC BY 4.0"
-  },
+ },
  "meva-doors": {
   "name": "Doors, flow and gatherings in MEVA",
   "url": "https://mevadata.org/",
@@ -673,5 +865,255 @@
   "answers": "CHIRLA's labels of who is in the picture in every frame",
   "changed": "The dataset has no such rules. We made them from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "meva-logs": {
+  "name": "Logs beside the footage: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude, looking at still frames of every door opening and every customer at the counter. When customers pay is from MEVA's activity labels. An AI model of the same family answered 33 of them blind, and what it found wrong was corrected.",
+  "changed": "The recordings come with no logs. We made the logs to fit what the footage shows, then put mistakes in them. The badge, alarm and sale numbers are made up.",
+  "terms": "CC BY-NC 4.0 for our wording and logs. The footage and labels are CC BY 4.0"
+ },
+ "alerts-logs": {
+  "name": "Standing alerts with a log: MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude, looking at still frames of every door opening and every customer at the counter. When customers pay is from MEVA's activity labels. An AI model of the same family answered 33 of them blind, and what it found wrong was corrected.",
+  "changed": "The recordings come with no logs. We made the logs to fit what the footage shows, then put mistakes in them. The badge, alarm and sale numbers are made up.",
+  "terms": "CC BY-NC 4.0 for our wording and logs. The footage and labels are CC BY 4.0"
+  },
+ "factory": {
+  "name": "Safe and Unsafe Behaviours (a factory)",
+  "url": "https://data.mendeley.com/datasets/xjmtb22pff/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude looked at stills of every clip used, close together in time, and noted what each one shows. The dataset gives each clip one label, but other things happen in some clips and some labels don't match the picture, so the answers don't rest on them.",
+  "changed": "The dataset has no questions. We wrote them from its labels and the footage. The clips have neutral file names, because the original names say what happens.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "caucafall": {
+  "name": "CAUCAFall",
+  "url": "https://data.mendeley.com/datasets/7w7fccy7ky/4",
+  "wrote": "Claude (an AI model)",
+  "answers": "The dataset's own label for each picture says when somebody is on the floor. Claude checked them against stills of all 100 recordings, and corrected one that stopped early.",
+  "changed": "The dataset has no questions. We wrote them from its labels and the footage. The clips have neutral file names, because the original names say what happens.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "gmdcsa": {
+  "name": "GMDCSA-24",
+  "url": "https://zenodo.org/records/12921216",
+  "wrote": "Claude (an AI model)",
+  "answers": "The dataset's short description of each recording. Claude checked them against stills of all 160 recordings, and timed the falls from closer stills.",
+  "changed": "The dataset has no questions. We wrote them from its labels and the footage. The clips have neutral file names, because the original names say what happens.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "alerts-factory": {
+  "name": "Standing alerts: Safe and Unsafe Behaviours (a factory)",
+  "url": "https://data.mendeley.com/datasets/xjmtb22pff/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "The same as our own questions about this footage: what Claude saw in stills of every recording",
+  "changed": "The dataset has no such rules. We made most of them from our own questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "alerts-caucafall": {
+  "name": "Standing alerts: CAUCAFall",
+  "url": "https://data.mendeley.com/datasets/7w7fccy7ky/4",
+  "wrote": "Claude (an AI model)",
+  "answers": "The same as our own questions about this footage: what Claude saw in stills of every recording, and the dataset's own labels",
+  "changed": "The dataset has no such rules. We made most of them from our own questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "alerts-gmdcsa": {
+  "name": "Standing alerts: GMDCSA-24",
+  "url": "https://zenodo.org/records/12921216",
+  "wrote": "Claude (an AI model)",
+  "answers": "The same as our own questions about this footage: what Claude saw in stills of every recording, and the dataset's own labels",
+  "changed": "The dataset has no such rules. We made most of them from our own questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "choose-factory": {
+  "name": "What happened when: Safe and Unsafe Behaviours (a factory)",
+  "url": "https://data.mendeley.com/datasets/xjmtb22pff/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "The answers to our own questions about this footage",
+  "changed": "We put several of our single questions together as options, and asked which of them can be seen in a few of the recordings.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "choose-gmdcsa": {
+  "name": "What happened when: GMDCSA-24",
+  "url": "https://zenodo.org/records/12921216",
+  "wrote": "Claude (an AI model)",
+  "answers": "The answers to our own questions about this footage",
+  "changed": "We put several of our single questions together as options, and asked which of them can be seen in a few of the recordings.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "sites-safety": {
+  "name": "Safety on a building site",
+  "url": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_20.webm",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude looked at stills of the whole of each video, six seconds apart, and closer ones of every part asked about",
+  "changed": "The videos have no questions. We wrote them from the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY-SA 4.0"
+ },
+ "choose-commons_sharealike": {
+  "name": "What happened when: building sites",
+  "url": "https://commons.wikimedia.org/wiki/File:Building_construction_Moira_Close_Broadwater_Farm_Haringey_2025_20.webm",
+  "wrote": "Claude (an AI model)",
+  "answers": "The answers to our own questions about five videos of one building site. Claude looked at stills of the whole of each video",
+  "changed": "We put several of our single questions together as options, and asked which of them one video shows.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY-SA 4.0"
+ },
+ "roundabout-not": {
+  "name": "Searches with a \"not\" in them: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Claude (an AI model)",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours. Claude looked at stills of every vehicle asked about, and corrected or set aside those the labels had wrong",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "mnnit-not": {
+  "name": "Searches with a \"not\" in them: MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "A list of what each person wears, picks up and carries, which Claude made from still frames and an AI model's notes on every clip",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
+ "starss23-not": {
+  "name": "Searches with a \"not\" in them: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Claude (an AI model)",
+  "answers": "STARSS23's labels of what sounds and when. Nobody listened again to check",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "notsofar-not": {
+  "name": "Searches with a \"not\" in them: NOTSOFAR-1",
+  "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+  "wrote": "Claude (an AI model)",
+  "answers": "NOTSOFAR-1's transcripts, which people made, searched for other words that mean the same too. Nobody listened again to check",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "hdepic-not": {
+  "name": "Searches with a \"not\" in them: HD-EPIC",
+  "url": "https://hd-epic.github.io/site",
+  "wrote": "Claude (an AI model)",
+  "answers": "HD-EPIC's labels and narrations. For what was weighed, Claude also looked at stills of every option",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "chirla-not": {
+  "name": "Searches with a \"not\" in them: CHIRLA",
+  "url": "https://huggingface.co/datasets/bdager/CHIRLA",
+  "wrote": "Claude (an AI model)",
+  "answers": "CHIRLA's labels of who is where in every frame, and people's clothes as Claude described them from stills",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "kabr-not": {
+  "name": "Searches with a \"not\" in them: KABR",
+  "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
+  "wrote": "Claude (an AI model)",
+  "answers": "KABR's labels of what the animal in the middle does in every frame. Claude looked at stills for anything they missed",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
+ },
+ "holoassist-not": {
+  "name": "Searches with a \"not\" in them: HoloAssist",
+  "url": "https://holoassist.github.io",
+  "wrote": "Claude (an AI model)",
+  "answers": "HoloAssist's labels of each step, compared with its written account of each recording that fits",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "multisensor_home-not": {
+  "name": "Searches with a \"not\" in them: MultiSensor-Home",
+  "url": "https://huggingface.co/datasets/thanhhff/MultiSensor-Home1",
+  "wrote": "Claude (an AI model)",
+  "answers": "MultiSensor-Home's activity labels. Claude looked at stills of each recording that fits, and of what rules out each that nearly fits",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-roundabout": {
+  "name": "Standing alerts: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "alerts-starss23": {
+  "name": "Standing alerts: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "STARSS23's sound labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "wildfires": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still pictures. It looked at every picture around each answer, and the times in the file names of HPWREN's Fire Ignition images Library (FIgLib) agree",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The pictures are CC BY-NC 4.0"
+ },
+ "room_fires": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames. What was burnt, or what made the mist, comes from MmodalFire's own table",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "trauma_room": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames, compared with R2PPE's labels of gowns, gloves and hoods where they cover the question",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "fire_alarms": {
+  "name": "Written for MERQA-bench",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames, the sound's spectrum, a sound classifier, a speech recogniser and the uploaders' descriptions. Nobody has listened to the sound yet",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "mixed_sounds": {
+  "name": "Written for MERQA-bench: synthetic sound",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our program, which added the sounds to ordinary recordings and noted when each one starts and ends. None of the alarms, gunshots or other added sounds really happened there. Nobody has listened to the results yet",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording. Each background and added sound has its own licence, listed in `data/written/mixed_sounds-recipe.json`"
+ },
+ "alerts-wildfires": {
+  "name": "Standing alerts: wildfire cameras",
+  "url": "https://www.hpwren.ucsd.edu/FIgLib/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still pictures",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording. The pictures are CC BY-NC 4.0"
+ },
+ "alerts-room_fires": {
+  "name": "Standing alerts: test-room fires",
+  "url": "https://doi.org/10.6084/m9.figshare.28804448",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "alerts-trauma_room": {
+  "name": "Standing alerts: trauma room",
+  "url": "https://zenodo.org/records/13851664",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, from still frames and R2PPE's labels",
+  "changed": "The dataset has no such rules.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "alerts-mixed_sounds": {
+  "name": "Standing alerts: synthetic sound",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our program, which added the sounds to ordinary recordings and noted when each one starts and ends",
+  "changed": "Nothing: it was new.",
+  "terms": "CC BY-NC 4.0 for our wording."
  }
 }
