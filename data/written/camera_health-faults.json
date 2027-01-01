@@ -86,11 +86,11 @@
     {"camera": "G423", "kind": "lost", "start": "10:17:30", "end": "10:19:10", "way": "black" },
     {"camera": "G423", "kind": "lost", "start": "10:24:40", "end": "10:26:00", "way": "black" },
     {"camera": "G423", "kind": "lost", "start": "10:33:15", "end": "10:34:00", "way": "black" },
-    {"camera": "G328", "kind": "spray", "start": "10:13:20", "end": "10:25:00", "n": 45, "size": 75, "colour": [28, 128, 128], "in": 10 },
+    {"camera": "G328", "kind": "spray", "start": "10:13:20", "end": "10:23:30", "n": 45, "size": 75, "colour": [28, 128, 128], "in": 10 },
     {"camera": "G326", "kind": "cover", "start": "10:32:00", "end": "10:38:30", "side": "top", "amount": 1, "in": 2, "out": 2 },
     {"camera": "G300", "kind": "cover", "start": "10:12:10", "end": "10:13:30", "side": "bottom", "amount": 0.5, "colour": [105, 116, 142], "in": 1, "out": 1 },
-    {"camera": "G340", "kind": "drop", "start": "10:31:00", "end": "10:36:00", "every": 3.5 },
-    {"camera": "G424", "kind": "frozen", "start": "10:31:30", "end": "10:37:00" },
+    {"camera": "G299", "kind": "drop", "start": "10:13:30", "end": "10:18:30", "every": 3.5 },
+    {"camera": "G330", "kind": "frozen", "start": "10:26:40", "end": "10:32:10" },
     {"camera": "G301", "kind": "blur", "start": "10:34:00", "amount": 3.5, "in": 30 },
     {"camera": "G505", "kind": "flip", "start": "10:11:00", "end": "10:14:00", "way": "upside" }
    ]
