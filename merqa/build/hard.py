@@ -41,7 +41,7 @@ NEVER = "If it never happened, the answer is \"didn't happen\"."  # on every par
 # Added to each part's rule in the mix, where unrelated footage seems to be from the same days. It says nothing about where to look.
 SITE = "Everything asked about happened at one site."
 ONE_PLACE = {"meva": SITE, "egolife": "Everything asked about happened to these six or around them.",
-             "commons_walks": "Everything asked about happened on one walk.", "l2d": "Everything asked about happened on one drive.",
+             "commons_walks": "Everything asked about happened on one walk.", "drive-plitvice": "Everything asked about happened on one drive.", "l2d": "Everything asked about happened on one drive.",
              "notsofar": "Everything asked about was said at meetings of one company."}
 ZONE = {"meva": "America/Indiana/Indianapolis", "egolife": None, "toulouse": "Europe/Paris"}  # everything in a mix is said to be from one time zone, or none
 MARKS = {"toulouse": {"mark": 60, "late": (0,)}}  # its recordings start on a whole minute, not on MEVA's five-minute marks
@@ -59,15 +59,23 @@ SAID = {
     "hdepic-p01": (["2024-02-02", "2024-02-03", "2024-02-04"], "2024-02-04T22:30:00Z"),
     "hdepic-p02": (["2024-02-09", "2024-02-10", "2024-02-11"], "2024-02-11T22:45:00Z"),
     "hdepic-p09": (["2024-06-21", "2024-06-22", "2024-06-23", "2024-06-24", "2024-06-25"], "2024-06-25T21:15:00Z"),
+    "hdepic-p05": (["2024-04-23", "2024-04-24", "2024-04-25", "2024-04-26", "2024-04-27"], "2024-04-27T21:50:00Z"),
+    "hdepic-p07": (["2024-05-29", "2024-05-30", "2024-05-31"], "2024-05-31T23:10:00Z"),
     "chirla-004": (["2023-10-10", "2023-10-11"], "2023-10-11T20:20:00Z"),
     "chirla-026": (["2024-02-20", "2024-02-21"], "2024-02-21T21:40:00Z"),
     "chirla-000": (["2023-11-28", "2023-11-29"], "2023-11-29T20:55:00Z"),
     "notsofar-mtg-32040": (["2024-10-15", "2024-10-16"], "2024-10-16T21:25:00Z"),
+    "holo-r085": (["2024-10-22", "2024-10-23"], "2024-10-23T21:20:00Z"),
+    "holo-z022": (["2024-09-10", "2024-09-11"], "2024-09-11T20:55:00Z"),
     "holo-z106": (["2024-09-24", "2024-09-25"], "2024-09-25T20:50:00Z"),
+    "l2d-803f0e9e": (["2024-05-14", "2024-05-15"], "2024-05-15T21:40:00Z"),
     "l2d-b6380ffd": (["2024-07-02", "2024-07-03"], "2024-07-03T21:35:00Z"),
     "walk-gdansk": (["2024-10-29", "2024-10-30"], "2024-10-30T22:10:00Z"),
     "walk-toledo": (["2024-12-10", "2024-12-11"], "2024-12-11T21:40:00Z"),
     "walk-berlin": (["2024-01-23", "2024-01-24"], "2024-01-24T21:55:00Z"),
+    "walk-dusseldorf": (["2024-05-28", "2024-05-29"], "2024-05-29T21:50:00Z"),
+    "walk-bangkok": (["2024-02-27", "2024-02-28"], "2024-02-28T21:45:00Z"),
+    "drive-plitvice": (["2015-06-06", "2015-06-07"], "2015-06-07T22:15:00Z"),  # the day printed on its picture
     "policefile-visit": (["2022-07-14", "2022-07-15"], "2022-07-16T04:30:00Z"),
     "roundabout": (["2024-06-11", "2024-06-12"], "2024-06-12T21:15:00Z"),
 }
@@ -145,7 +153,7 @@ def main():
             ans = {"events": views, "group": group, **{k: p[k] for k in ("value", "in_words", *MARKED) if k in p}, **({"evidence": "any"} if p.get("any") else {}),
                    "provenance": {"route": "written", "complete": p.get("complete"), "origin": s.get("origin", "hard"), "source_label": f"{s['id']}, part {p['sequence']['part']}", "checked": s["checked"]}}
             made[small].append(out.add(dict(q), dict(ans)))
-            made[big].append(out.add({**q, "rule": rule(ONE_PLACE.get(source, SITE)), "now": f["now"], "id": f"mix-{code(q['id'])}", "scope": [{"collection": big}], "use": ["video", "audio"], "nest": f"hard-{q['id']}", "sequence": {**p["sequence"], "id": f"hard-mix-{code(s['id'])}"}}, dict(ans)))
+            made[big].append(out.add({**q, "rule": rule(ONE_PLACE.get(own[0]["group"]) or ONE_PLACE.get(source, SITE)), "now": f["now"], "id": f"mix-{code(q['id'])}", "scope": [{"collection": big}], "use": ["video", "audio"], "nest": f"hard-{q['id']}", "sequence": {**p["sequence"], "id": f"hard-mix-{code(s['id'])}"}}, dict(ans)))
     out.save()
     write_json(data / "sources/hard/dates.json", made_up)
     # The clips belong to the other sources, so this one lists none of its own.
