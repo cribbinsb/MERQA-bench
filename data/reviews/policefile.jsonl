@@ -112,3 +112,10 @@
 {"question": "policefile-seq-park-leaving-1", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c159-4", "verdict": "differs", "note": "It answered: park-body-2 1306.0 to 1322.0 s."}
 {"question": "policefile-seq-park-leaving-2", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c159-5", "verdict": "right"}
 {"question": "policefile-seq-park-leaving-3", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c159-6", "verdict": "right"}
+{"question": "policefile-stop-shop", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c109-1", "verdict": "right"}
+{"question": "policefile-night-lights", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c198-1", "verdict": "right"}
+{"question": "policefile-platform-tape", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c199-1", "verdict": "right"}
+{"question": "policefile-park-toys", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c200-1", "verdict": "right"}
+{"question": "policefile-seq-park-leaving-1", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c200-2", "verdict": "right"}
+{"question": "policefile-seq-park-leaving-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c200-3", "verdict": "right"}
+{"question": "policefile-seq-park-leaving-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c200-4", "verdict": "right"}
