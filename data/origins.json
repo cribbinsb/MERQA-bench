@@ -55,6 +55,22 @@
   "changed": "MF2 asks whether single statements are true. We put one true and three false ones about the same film together, and ask which is true. We added full stops where they were missing.",
   "terms": "Treated as CC BY-NC-SA 4.0"
  },
+ "alerts-stanford": {
+  "name": "Standing alerts: paths, squares and junctions from a drone",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The Stanford Drone Dataset's boxes, checked in stills by Claude",
+  "changed": "The dataset has no such rules. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
+ "stanford": {
+  "name": "Stanford Drone Dataset",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Claude (an AI model), through our program",
+  "answers": "The dataset's boxes, which follow everybody in view. Claude checked many of the answers in stills, and counted traffic by eye",
+  "changed": "The dataset has no questions. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
  "streetscene": {
   "name": "Street Scene",
   "url": "https://zenodo.org/records/10870472",
@@ -625,7 +641,7 @@
   "name": "Standing alerts: MEVA",
   "url": "https://mevadata.org/",
   "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "MEVA's activity labels",
+  "answers": "MEVA's activity labels. For waits and stays, still frames that Claude looked at",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  },
@@ -649,9 +665,129 @@
   "name": "Standing alerts: Street Scene",
   "url": "https://zenodo.org/records/10870472",
   "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage",
+  "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage. For waits and stays, still frames that Claude looked at",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "alerts-pie": {
+  "name": "Standing alerts: PIE",
+  "url": "https://github.com/aras62/PIE",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "PIE's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT"
+ },
+ "alerts-roundabout": {
+  "name": "Standing alerts: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "alerts-starss23": {
+  "name": "Standing alerts: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "STARSS23's sound labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "alerts-notsofar": {
+  "name": "Standing alerts: NOTSOFAR-1",
+  "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "NOTSOFAR-1's transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-kabr": {
+  "name": "Standing alerts: KABR",
+  "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "KABR's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
+ },
+ "alerts-okutama": {
+  "name": "Standing alerts: Okutama-Action",
+  "url": "https://github.com/miquelmarti/Okutama-Action",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Okutama-Action's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC-SA 3.0"
+ },
+ "alerts-hdepic": {
+  "name": "Standing alerts: HD-EPIC",
+  "url": "https://hd-epic.github.io/site",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HD-EPIC's labels and narrations",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "alerts-holoassist": {
+  "name": "Standing alerts: HoloAssist",
+  "url": "https://holoassist.github.io",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HoloAssist's labels and transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "alerts-comind": {
+  "name": "Standing alerts: CoMind",
+  "url": "https://comind.ethz.ch/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The same as the \"find every time\" and yes or no questions that they come from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY 4.0"
+ },
+ "alerts-mnnit": {
+  "name": "Standing alerts: MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "An AI model watched every clip and wrote down what each person picked up and where it went. Claude looked at still frames, and used only what they also showed. The dataset only says whether each clip has shoplifting in it, and we didn't use that as an answer.",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
+ "alerts-astoria": {
+  "name": "Standing alerts: Astoria",
+  "url": "https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. One rule's answer is the same as the yes or no question that it comes from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC-SA 4.0"
+ },
+ "alerts-meva_uav": {
+  "name": "Standing alerts: MEVA drone footage",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MEVA's activity labels and the drones' recorded positions",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-commons_walks": {
+  "name": "Standing alerts: walks and drives from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at a still from every 12 to 15 seconds of each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, and each one's page on Commons names its author"
+ },
+ "alerts-commons_views": {
+  "name": "Standing alerts: journeys and events from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, except the Yurikamome one, which is CC BY 4.0. Each one's page on Commons names its author"
+ },
+ "alerts-commons_sharealike": {
+  "name": "Standing alerts: share-alike videos from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. For things that never happen, an object detector went through it too",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. Each video has its own licence, given with it. Most are share-alike, CC BY-SA 4.0 or 3.0, and the rest are CC BY 3.0 or CC0. The share-alike videos, and our converted copies of them, stay under that same licence. Each one's page on Commons names its author"
  },
  "alerts-edinburgh_office": {
   "name": "Standing alerts: University of Edinburgh office monitoring",

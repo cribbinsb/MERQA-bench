@@ -15,6 +15,7 @@ MERQA-bench is built on other people's datasets. If you use it in published work
 - [Out the Window](https://github.com/stresearch/otw)
 - [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos)
 - [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), from MOTChallenge
+- [Stanford Drone Dataset](https://cvgl.stanford.edu/projects/uav_data/), [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/): Robicquet, Sadeghian, Alahi and Savarese, *Learning Social Etiquette: Human Trajectory Prediction in Crowded Scenes*, ECCV 2016. Videos converted and renamed
 - [Okutama-Action](https://github.com/miquelmarti/Okutama-Action)
 - [ReVA](https://huggingface.co/datasets/ReVA-Benchmark/ReVA), its own drone footage and the questions about it
 - [STARSS23](https://zenodo.org/records/23735039)
