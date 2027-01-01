@@ -35,21 +35,25 @@ from .written import parts
 # days, so they could show another right answer that nobody has looked for.
 OTHERS = ("astoria", "bddx", "chirla", "comind", "hdepic", "holoassist", "kabr", "l2d", "mf2", "mot", "multisensor_home", "notsofar", "okutama",
           "otw", "pie", "reva", "roundabout", "starss23", "toulouse")
-ASKED_ABOUT = ("meva", "egolife")
-ONLY_ASKED_ABOUT = ("commons_walks", "policefile")  # these are in the mix only for conversations about them
+ASKED_ABOUT = ("meva", "egolife")  # these two are in every mix as well, unless it's about them: see footage()
+# Any other source that a conversation is about is only in the mixes for that source. Adding one changes no mix that's already there.
 NEVER = "If it never happened, the answer is \"didn't happen\"."  # on every part, like the sentence about "can't tell", so that it isn't a clue
 # Added to each part's rule in the mix, where unrelated footage seems to be from the same days. It says nothing about where to look.
 SITE = "Everything asked about happened at one site."
 ONE_PLACE = {"meva": SITE, "egolife": "Everything asked about happened to these six or around them.",
              "commons_walks": "Everything asked about happened on one walk.", "drive-plitvice": "Everything asked about happened on one drive.", "l2d": "Everything asked about happened on one drive.",
              "notsofar": "Everything asked about was said at meetings of one company."}
-ZONE = {"meva": "America/Indiana/Indianapolis", "egolife": None, "toulouse": "Europe/Paris"}  # everything in a mix is said to be from one time zone, or none
+ZONE = {"meva": "America/Indiana/Indianapolis", "egolife": None, "toulouse": "Europe/Paris", "edinburgh_office": "Europe/London"}  # everything in a mix is said to be from one time zone, or none
 MARKS = {"toulouse": {"mark": 60, "late": (0,)}}  # its recordings start on a whole minute, not on MEVA's five-minute marks
 # The days that a mix is said to be from, and when it's asked, for conversations with "only". All made up, apart from Toulouse's day and HD-EPIC's. They're asked
 # well after the footage ends, so that the newest recordings aren't the ones to look at.
 SAID = {
     "toulouse-2": (["2017-07-17"], "2017-07-17T19:00:00Z"),
+    "toulouse-1": (["2017-07-17"], "2017-07-17T19:00:00Z"),
     "home2-06": (["2024-05-14", "2024-05-15"], "2024-05-15T21:30:00Z"),
+    "home2-04": (["2024-04-16", "2024-04-17"], "2024-04-17T21:15:00Z"),
+    "home1-03": (["2024-06-25", "2024-06-26"], "2024-06-26T20:50:00Z"),
+    "home1-08": (["2024-07-09", "2024-07-10"], "2024-07-10T22:05:00Z"),
     "comind-806c599c": (["2024-09-17", "2024-09-18"], "2024-09-18T21:10:00Z"),
     "comind-39097cb5": (["2024-10-08", "2024-10-09"], "2024-10-09T20:45:00Z"),
     "comind-4fbe9724": (["2024-11-12", "2024-11-13"], "2024-11-13T21:30:00Z"),
@@ -62,6 +66,8 @@ SAID = {
     "hdepic-p05": (["2024-04-23", "2024-04-24", "2024-04-25", "2024-04-26", "2024-04-27"], "2024-04-27T21:50:00Z"),
     "hdepic-p07": (["2024-05-29", "2024-05-30", "2024-05-31"], "2024-05-31T23:10:00Z"),
     "chirla-004": (["2023-10-10", "2023-10-11"], "2023-10-11T20:20:00Z"),
+    "chirla-024": (["2024-01-16", "2024-01-17"], "2024-01-17T21:25:00Z"),
+    "chirla-025": (["2024-01-30", "2024-01-31"], "2024-01-31T20:35:00Z"),
     "chirla-026": (["2024-02-20", "2024-02-21"], "2024-02-21T21:40:00Z"),
     "chirla-000": (["2023-11-28", "2023-11-29"], "2023-11-29T20:55:00Z"),
     "notsofar-mtg-32040": (["2024-10-15", "2024-10-16"], "2024-10-16T21:25:00Z"),
@@ -78,6 +84,9 @@ SAID = {
     "drive-plitvice": (["2015-06-06", "2015-06-07"], "2015-06-07T22:15:00Z"),  # the day printed on its picture
     "policefile-visit": (["2022-07-14", "2022-07-15"], "2022-07-16T04:30:00Z"),
     "roundabout": (["2024-06-11", "2024-06-12"], "2024-06-12T21:15:00Z"),
+    "home2-09": (["2024-05-21", "2024-05-22"], "2024-05-22T21:05:00Z"),
+    "entry": (["2024-03-12", "2024-03-13"], "2024-03-13T21:20:00Z"),
+    "site-b": (["2025-05-20", "2025-05-21"], "2025-05-21T20:40:00Z"),
 }
 ABOUT = ("The dates here are MADE UP, apart from the days and times of the question's own footage. It isn't listed if it has real ones, and gets made-up ones like the rest if it doesn't. They stop anybody skipping the unrelated recordings by date, "
          "and say nothing about when those were filmed. 'collections' has when each run of recordings starts in each mix. 'within' has how many seconds into its run each recording starts.")
@@ -109,19 +118,20 @@ def moment(clips, p):
 
 def in_step(clips, p):
     """The same for recordings with no clock: the moment on each camera that started together with those in the views."""
-    views, with_ = {v[0]: v for v in p["views"][0]}, lambda c: c.get("sync") or c["id"]
-    (sync,), a, b = {with_(c) for c in clips if c["id"] in views}, min(v[1] for v in views.values()), max(v[2] for v in views.values())
+    views = {v[0]: v for v in p["views"][0]}
+    sync_of = lambda c: c.get("sync") or c["id"]
+    (sync,), a, b = {sync_of(c) for c in clips if c["id"] in views}, min(v[1] for v in views.values()), max(v[2] for v in views.values())
     first = list(views)
     return [{"clip": c["id"], "start": (v := views.get(c["id"], (0, a, min(b, c["part"]["end"] - c["part"]["start"]))))[1], "end": v[2]}
-            for c in sorted((c for c in clips if with_(c) == sync), key=lambda c: (first.index(c["id"]) if c["id"] in views else len(first), c["id"]))]
+            for c in sorted((c for c in clips if sync_of(c) == sync), key=lambda c: (first.index(c["id"]) if c["id"] in views else len(first), c["id"]))]
 
 
 def footage(clips, s):
     """What one conversation is asked over: {"own": the clips it's about, "small" and "big": its two collections, by name, "added": what has made-up dates in the big one, "days", "now"}."""
     source, name = s["footage"], lambda x: x if isinstance(x, str) else x["clip"]
     if "only" not in s:
-        now, other = when(s["now"]), clips[next(x for x in ASKED_ABOUT if x != source)]
-        own, added = clips[source], [*(c for x in OTHERS for c in clips[x]), *other]
+        now = when(s["now"])
+        own, added = clips[source], [c for x in OTHERS + ASKED_ABOUT if x != source for c in clips[x]]
         small, big = f"hard-{source}-{'-'.join(d[5:] for d in s['days'])}-until-{s['now'][11:16].replace(':', '')}", f"hard-mix-{source}-{s['now'][5:16].replace(':', '')}"
         return {"own": own, "small": {small: until(own, now, s["days"])}, "big": {big: sorted([*(c["id"] for c in added), *until(own, now)], key=name)}, "added": added, "days": s["days"], "now": s["now"]}
     own = [c for c in clips[source] if c["id"].startswith(tuple(s["only"]))]
@@ -134,14 +144,18 @@ def main():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("--out", default="data")
     data = Path(a.parse_args().out)
-    clips = {s: read_json(data / f"sources/{s}/clips.json") for s in OTHERS + ASKED_ABOUT + ONLY_ASKED_ABOUT}
-    made_up = {"about": ABOUT, "within": {r: at for v in dates.runs([c for v in clips.values() for c in v]).values() for r, at in v}, "collections": {}}
+    conversations = [s for f in ("hard-sequences.json", *sorted(f.name for f in (data / "written").glob("hard-*-sequences.json"))) for s in read_json(data / "written" / f)["sequences"]]
+    clips = {s: read_json(data / f"sources/{s}/clips.json") for s in dict.fromkeys((*OTHERS, *ASKED_ABOUT, *sorted({s["footage"] for s in conversations})))}
+    within = lambda sources: {r: at for v in dates.runs([c for s in sources for c in clips[s]]).values() for r, at in v}
+    made_up = {"about": ABOUT, "within": within(OTHERS + ASKED_ABOUT), "collections": {}}
     out, made = Out("hard", [c for v in clips.values() for c in v], data), defaultdict(list)
-    for s in (s for f in sorted((data / "written").glob("hard*-sequences.json"), key=lambda f: len(f.name)) for s in read_json(f)["sequences"]):
+    for s in conversations:
         f, source = footage(clips, s), s["footage"]
         own, ((small, _),), ((big, _),) = f["own"], f["small"].items(), f["big"].items()
         out.ds.collections |= f["small"] | f["big"]
         made_up["collections"][big] = {"timezone": ZONE.get(source), "runs": dates.dates(f["added"], f["days"], when(f["now"]), ZONE.get(source), **MARKS.get(source, {}))}
+        if extra := {} if source in OTHERS + ASKED_ABOUT else {r: at for r, at in within([source]).items() if r in made_up["collections"][big]["runs"]}:
+            made_up["collections"][big]["within"] = extra  # kept apart, so that the other mixes stay as they were
         group = f"ego-day{int(s['days'][0][8:])}" if source == "egolife" else f"meva-{s['days'][0]}" if source == "meva" else own[0]["group"]
         code = lambda x: hashlib.sha1(x.encode()).hexdigest()[:10]
         for p in parts("hard", {k: v for k, v in s.items() if k not in ("rule", "now", "checked")}):
