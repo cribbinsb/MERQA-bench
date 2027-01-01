@@ -1,0 +1,11757 @@
+{
+ "verifier": "gemini-helium-medium-67feb436",
+ "model_said_it_was": "Gemini Helium (Medium)",
+ "self_test": {
+  "replied": {
+   "model": "Gemini Helium (Medium)",
+   "beeps": 5,
+   "beep_times": [
+    1.0,
+    2.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "square_turns_round_at": 4.0,
+   "text": "K7"
+  }
+ },
+ "results": {
+  "agree": 631,
+  "partly": 43,
+  "differ": 59,
+  "undecided": 5
+ },
+ "checks": [
+  {
+   "packet": "c001-1",
+   "question": "commons_walks-bamberg-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bamberg",
+      "start": 513,
+      "end": 516.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-2",
+   "question": "commons_walks-bamberg-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bamberg",
+      "start": 2359,
+      "end": 2405
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-3",
+   "question": "commons_walks-bangkok-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 1802,
+      "end": 1851
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-4",
+   "question": "commons_walks-bangkok-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 2826,
+      "end": 2838.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-5",
+   "question": "commons_walks-bangkok-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 764,
+      "end": 778.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-6",
+   "question": "commons_walks-berlin-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 2715,
+      "end": 2730
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-7",
+   "question": "commons_walks-berlin-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 944,
+      "end": 947.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c001-8",
+   "question": "commons_walks-berlin-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 4123,
+      "end": 4129.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c002-1+c013-1",
+   "question": "commons_views-drive-bay-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c002-2+c013-2",
+   "question": "commons_views-drive-bay-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-1",
+   "question": "chirla-all-024-cam6-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-2",
+   "question": "chirla-different-1ff8354688",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-3",
+   "question": "chirla-different-836a078f89",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 1
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-4",
+   "question": "chirla-different-c483abef62",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-5",
+   "question": "chirla-longest-024-cam3-c",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 346
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c003-6",
+   "question": "chirla-meet-024-cam7-bd",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c004-1+c006-1+c030-1",
+   "question": "meva-all-person_opens_trunk-hour-2018-03-11-18",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c004-2+c006-2+c030-2",
+   "question": "meva-all-person_reads_document-hour-2018-03-11-18",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-1",
+   "question": "chirla-different-2538dd16e3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-2",
+   "question": "chirla-different-b449208926",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-3",
+   "question": "chirla-longest-000-cam2-b",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 192.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-4",
+   "question": "chirla-meet-000-cam7-bc",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-5",
+   "question": "chirla-different-167cc8087b",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 7
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-6",
+   "question": "chirla-different-98dc26fc0e",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 1
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-7",
+   "question": "chirla-different-a4b009ded6",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 0
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c005-8",
+   "question": "chirla-longest-004-cam1-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 52.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c007-1+c038-1",
+   "question": "commons_views-rail-yard-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-1+c048-1+c082-1+c089-1+c121-1+c138-1+c151-1",
+   "question": "streetscene-bus-school",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-05",
+      "start": 88.2,
+      "end": 93.1
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-2+c048-2+c082-2+c089-2+c121-2+c138-2+c151-2",
+   "question": "streetscene-bus-red",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-3+c048-3+c082-3+c089-3+c121-3+c138-3+c151-3",
+   "question": "streetscene-bus-purple",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-4+c048-4+c082-4+c089-4+c121-4+c138-4+c151-4",
+   "question": "streetscene-mixer-blue",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ordinary-13",
+      "start": 256.5,
+      "end": 262.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-5+c048-5+c082-5+c089-5+c121-5+c138-5+c151-5",
+   "question": "streetscene-mixer-orange",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c008-6+c048-6+c082-6+c089-6+c121-6+c138-6+c151-6",
+   "question": "streetscene-lorry-green",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ordinary-32",
+      "start": 13.6,
+      "end": 18.2
+     },
+     {
+      "clip": "street-07",
+      "start": 408.5,
+      "end": 415.0
+     }
+    ]
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-1",
+   "question": "comind-change-appliance-lid",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-2fc0aa53-front",
+      "start": 205.7,
+      "end": 206.7
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-2",
+   "question": "comind-change-blue-bowl",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-9a667685-front",
+      "start": 1475.0,
+      "end": 1478.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-3",
+   "question": "comind-change-blue-box",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-9db1ea2e-front",
+      "start": 187.0,
+      "end": 189.7
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-4",
+   "question": "comind-change-bowls",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-222861ac-front",
+      "start": 1158.5,
+      "end": 1165.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-5",
+   "question": "comind-change-egg-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-222861ac-front",
+      "start": 247.7,
+      "end": 250.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-6",
+   "question": "comind-change-egg-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-222861ac-front",
+      "start": 579.3,
+      "end": 580.4
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-7",
+   "question": "comind-change-glasses-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-39097cb5-front",
+      "start": 1438.7,
+      "end": 1440.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c009-8",
+   "question": "comind-change-glasses-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-39097cb5-front",
+      "start": 1707.0,
+      "end": 1707.7
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-1",
+   "question": "commons_views-road-race-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "road-race",
+      "start": 16.5,
+      "end": 29
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-2",
+   "question": "commons_views-road-race-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "road-race",
+      "start": 1204,
+      "end": 1222
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-3",
+   "question": "commons_views-road-race-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 40
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-4",
+   "question": "commons_views-road-race-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-5",
+   "question": "commons_views-road-race-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-6",
+   "question": "commons_views-road-race-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "road-race",
+      "start": 1098,
+      "end": 1110
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "There is also a runner in yellow briefly on screen alone around places-r25-8 48-54 s, right after a runner in white/blue exits ahead of him, though the runner in places-r25-10 45-57 s is clearly alone for a much longer stretch."
+   ]
+  },
+  {
+   "packet": "c010-7",
+   "question": "commons_views-road-race-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "23"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c010-8",
+   "question": "commons_views-road-race-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c011-1",
+   "question": "choose-1727c04223",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "F"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c011-2",
+   "question": "choose-39e5255d30",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "E",
+     "F"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c011-3",
+   "question": "choose-1234e93086",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "D",
+     "F"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c012-1",
+   "question": "policefile-seq-witness-waiting-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-2",
+   "question": "policefile-seq-witness-waiting-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-3",
+   "question": "policefile-seq-witness-waiting-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-4",
+   "question": "policefile-seq-witness-waiting-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-5",
+   "question": "policefile-witness-anybody",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-6",
+   "question": "policefile-witness-interrupt",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "witness-body",
+      "start": 107.0,
+      "end": 110.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-7",
+   "question": "policefile-witness-job",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c012-8",
+   "question": "policefile-witness-minutes",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c014-1+c025-1+c133-1",
+   "question": "meva-all-vehicle_drops_off_person-cam-G638-2018-03-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium",
+    "high",
+    "medium"
+   ]
+  },
+  {
+   "packet": "c014-2+c025-2+c133-2",
+   "question": "meva-all-vehicle_makes_u_turn-cam-G638-2018-03-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c015-1+c051-1+c067-1",
+   "question": "meva-all-person_opens_trunk-hour-2018-03-13-21",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "medium"
+   ]
+  },
+  {
+   "packet": "c016-1",
+   "question": "choose-e4889d30bf",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c016-2",
+   "question": "choose-e0fa518169",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "F",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-1",
+   "question": "commons_walks-krakow-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-krakow",
+      "start": 1389,
+      "end": 1401.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-2",
+   "question": "commons_walks-krakow-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-3",
+   "question": "commons_walks-krakow-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-4",
+   "question": "commons_walks-krakow-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 233
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The dark SUV ahead partially blocks the view of when the yellow car first enters the lane, so it is revealed already ahead when the SUV turns right at 01:08."
+   ]
+  },
+  {
+   "packet": "c017-5",
+   "question": "commons_walks-plitvice-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 8.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-6",
+   "question": "commons_walks-plitvice-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 20.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-7",
+   "question": "commons_walks-plitvice-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-plitvice",
+      "start": 64,
+      "end": 73.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c017-8",
+   "question": "commons_walks-plitvice-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c018-1",
+   "question": "chirla-meet-024-cam1-ac",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c018-2",
+   "question": "chirla-different-b91c71de6a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 7
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c018-3",
+   "question": "chirla-different-f6d7554b13",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 7
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c018-4",
+   "question": "chirla-longest-025-cam3-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 25
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-1",
+   "question": "hdepic-act-receipt",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-03",
+      "start": 154.5,
+      "end": 157.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-2",
+   "question": "hdepic-act-scale-battery",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-03",
+      "start": 104.0,
+      "end": 111.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-3",
+   "question": "hdepic-act-seed-tea",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-05",
+      "start": 171.5,
+      "end": 177.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-4",
+   "question": "hdepic-act-skewer-glove",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-12",
+      "start": 326.0,
+      "end": 329.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-5",
+   "question": "hdepic-act-sneeze",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-02",
+      "start": 504.5,
+      "end": 507.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-6",
+   "question": "hdepic-act-stock-crush",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-04",
+      "start": 1235.0,
+      "end": 1252.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c019-7",
+   "question": "hdepic-act-tablet-in",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-13",
+      "start": 376.0,
+      "end": 378.0
+     },
+     {
+      "clip": "hdepic-p03-02",
+      "start": 189.5,
+      "end": 192.0
+     },
+     {
+      "clip": "hdepic-p03-04",
+      "start": 570.0,
+      "end": 572.0
+     },
+     {
+      "clip": "hdepic-p03-15",
+      "start": 121.5,
+      "end": 123.5
+     },
+     {
+      "clip": "hdepic-p05-16",
+      "start": 155.0,
+      "end": 157.5
+     },
+     {
+      "clip": "hdepic-p05-23",
+      "start": 883.5,
+      "end": 886.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c019-8",
+   "question": "hdepic-act-tea-leaves",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-05",
+      "start": 28.0,
+      "end": 30.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c020-1",
+   "question": "commons_walks-foggy-ljubljana-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-foggy-ljubljana",
+      "start": 479.5,
+      "end": 537.5
+     },
+     {
+      "clip": "drive-foggy-ljubljana",
+      "start": 664.0,
+      "end": 712.5
+     },
+     {
+      "clip": "drive-foggy-ljubljana",
+      "start": 998.0,
+      "end": 1091.0
+     },
+     {
+      "clip": "drive-foggy-ljubljana",
+      "start": 1301.5,
+      "end": 1364.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c020-2",
+   "question": "commons_walks-foggy-ljubljana-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-foggy-ljubljana",
+      "start": 998.0,
+      "end": 1056.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "This stop spans two pieces (towns-r09-9 from 62.0 to 120.0 s and towns-r09-10 from 0.0 to 38.0 s), while form 'time' takes a single piece interval."
+   ]
+  },
+  {
+   "packet": "c020-3",
+   "question": "commons_walks-foggy-ljubljana-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 62.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c020-4",
+   "question": "commons_walks-foggy-ljubljana-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "WOOP! ARENA"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c021-1",
+   "question": "choose-42256d80e8",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c022-1",
+   "question": "choose-65ad7f09b0",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c023-1",
+   "question": "choose-c575f72b6f",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "D",
+     "E"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c023-2",
+   "question": "choose-67d4199c31",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "D",
+     "E"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-1",
+   "question": "commons_views-station-c-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-2",
+   "question": "commons_views-track-subte-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "track-subte",
+      "start": 457,
+      "end": 466
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-3",
+   "question": "commons_views-track-subte-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-4",
+   "question": "commons_views-track-subte-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Salida"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-5",
+   "question": "commons_views-track-subte-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-6",
+   "question": "commons_views-tram-cab-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "tram-cab",
+      "start": 26.5,
+      "end": 30.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-7",
+   "question": "commons_views-tram-cab-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c024-8",
+   "question": "commons_views-tram-cab-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "tram-cab",
+      "start": 431,
+      "end": 445
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-1",
+   "question": "commons_views-seq-ambulance-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-tokyo",
+      "start": 597,
+      "end": 635
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-2",
+   "question": "commons_views-seq-ambulance-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "640"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-3",
+   "question": "commons_views-seq-ambulance-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-4",
+   "question": "commons_views-trams-tokyo-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7701"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-5",
+   "question": "commons_views-trams-tokyo-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "9001"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-6",
+   "question": "commons_views-trams-tokyo-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7707"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-7",
+   "question": "commons_views-trams-tokyo-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-tokyo",
+      "start": 814,
+      "end": 817
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c026-8",
+   "question": "commons_views-trams-tokyo-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-tokyo",
+      "start": 554,
+      "end": 562
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-1",
+   "question": "commons_walks-bangkok-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 3786,
+      "end": 3795
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-2",
+   "question": "commons_walks-bangkok-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Chulalongkorn University"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-3",
+   "question": "commons_walks-bangkok-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "TOP CHAROEN"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-4",
+   "question": "commons_walks-bangkok-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-5",
+   "question": "commons_walks-bangkok-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-6",
+   "question": "commons_walks-bangkok-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-7",
+   "question": "commons_walks-berlin-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c027-8",
+   "question": "commons_walks-berlin-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c028-1",
+   "question": "hdepic-act-roll-sheet",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-01",
+      "start": 172.5,
+      "end": 175.0
+     },
+     {
+      "clip": "hdepic-p03-04",
+      "start": 676.0,
+      "end": 677.5
+     },
+     {
+      "clip": "hdepic-p03-13",
+      "start": 851.5,
+      "end": 853.5
+     },
+     {
+      "clip": "hdepic-p03-13",
+      "start": 2881.5,
+      "end": 2884.5
+     },
+     {
+      "clip": "hdepic-p03-13",
+      "start": 3247.0,
+      "end": 3250.0
+     },
+     {
+      "clip": "hdepic-p03-21",
+      "start": 476.5,
+      "end": 478.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c028-2",
+   "question": "hdepic-act-spoon-drop",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-03",
+      "start": 552.0,
+      "end": 553.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c028-3",
+   "question": "hdepic-act-stopwatch",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-10",
+      "start": 2749.0,
+      "end": 2753.0
+     },
+     {
+      "clip": "hdepic-p03-10",
+      "start": 2777.5,
+      "end": 2778.5
+     },
+     {
+      "clip": "hdepic-p03-10",
+      "start": 3120.5,
+      "end": 3122.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c028-4",
+   "question": "hdepic-act-strainer",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-04",
+      "start": 1216.5,
+      "end": 1223.5
+     },
+     {
+      "clip": "hdepic-p03-10",
+      "start": 2695.5,
+      "end": 2699.5
+     },
+     {
+      "clip": "hdepic-p03-11",
+      "start": 863.0,
+      "end": 866.5
+     },
+     {
+      "clip": "hdepic-p03-19",
+      "start": 351.0,
+      "end": 357.5
+     },
+     {
+      "clip": "hdepic-p03-19",
+      "start": 351.5,
+      "end": 354.0
+     },
+     {
+      "clip": "hdepic-p03-21",
+      "start": 765.5,
+      "end": 769.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c028-5",
+   "question": "hdepic-act-69491a20c8",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-06",
+      "start": 651.0,
+      "end": 688.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c028-6",
+   "question": "hdepic-act-cloth-sink",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-08",
+      "start": 2277.0,
+      "end": 2280.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-1",
+   "question": "commons_views-trams-dublin-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-dublin",
+      "start": 1509,
+      "end": 1519
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-2",
+   "question": "commons_views-trams-dublin-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-3",
+   "question": "commons_views-trams-dublin-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "BRIDES GLEN"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-4",
+   "question": "commons_views-trams-dublin-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-dublin",
+      "start": 796,
+      "end": 813
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-5",
+   "question": "commons_views-walk-istanbul-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-istanbul",
+      "start": 410,
+      "end": 471
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-6",
+   "question": "commons_views-walk-istanbul-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-7",
+   "question": "commons_views-walk-istanbul-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c029-8",
+   "question": "commons_views-walk-istanbul-04",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": "BALKAN LOKANTASI"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c031-1",
+   "question": "policefile-stop-promise",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c031-2",
+   "question": "policefile-stop-shop",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "stop-body-1",
+      "start": 371,
+      "end": 374
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c031-3",
+   "question": "policefile-stop-week",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c032-1+c108-1+c109-1",
+   "question": "meva-all-vehicle_makes_u_turn-cam-G328-2018-03-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c033-1",
+   "question": "chirla-different-bbeae30a4e",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c033-2",
+   "question": "chirla-longest-026-cam1-c",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 37
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c033-3",
+   "question": "chirla-longest-026-cam7-c",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 46
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c033-4",
+   "question": "chirla-meet-026-cam7-ab",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chirla-026-cam7",
+      "start": 221,
+      "end": 223
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c033-5",
+   "question": "chirla-meet-026-cam7-ac",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chirla-026-cam7",
+      "start": 227,
+      "end": 232
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-1",
+   "question": "commons_views-drive-bay-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "jet.com"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-2",
+   "question": "commons_views-seq-car-park-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-bay",
+      "start": 1834,
+      "end": 1865
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-3",
+   "question": "commons_views-seq-car-park-2",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 30.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-4",
+   "question": "commons_views-seq-car-park-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 81.12
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-5",
+   "question": "commons_views-drive-motorways-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 110.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-6",
+   "question": "commons_views-drive-motorways-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-motorways",
+      "start": 837.5,
+      "end": 846
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-7",
+   "question": "commons_views-drive-motorways-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-motorways",
+      "start": 9086.5,
+      "end": 9109.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c034-8",
+   "question": "commons_views-drive-motorways-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 25.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c035-1",
+   "question": "choose-91fc6a96f9",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "D",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c035-2",
+   "question": "choose-853cf1b00a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c035-3",
+   "question": "meva-change-red-car-behind",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-07-11-00-06-11-05-06-school-G300",
+      "start": 184,
+      "end": 198
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c035-4",
+   "question": "choose-0287f361a1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "D"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c036-1",
+   "question": "astoria-stay-first-stop",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 7.65
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c036-2",
+   "question": "astoria-stay-far-kerb",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 11.8
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-1",
+   "question": "mnnit-cutter",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-12",
+      "start": 20.0,
+      "end": 29.5
+     },
+     {
+      "clip": "shop-53",
+      "start": 21.0,
+      "end": 26.5
+     },
+     {
+      "clip": "shop-65",
+      "start": 12.5,
+      "end": 18.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-2",
+   "question": "mnnit-bag-pocket",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-16",
+      "start": 1.5,
+      "end": 5.0
+     },
+     {
+      "clip": "shop-82",
+      "start": 6.5,
+      "end": 11.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-3",
+   "question": "mnnit-seq-putting-back-1",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-19",
+      "start": 15,
+      "end": 22
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-4",
+   "question": "mnnit-seq-putting-back-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-5",
+   "question": "mnnit-seq-putting-back-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-6",
+   "question": "mnnit-seq-putting-back-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c037-7",
+   "question": "mnnit-first-look",
+   "version": 2,
+   "result": "differ",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c039-1",
+   "question": "meva-change-red-car-circle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-12-10-30-02-10-35-02-school-G336",
+      "start": 63.0,
+      "end": 74.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-1",
+   "question": "commons_views-trams-prague-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "8619"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-2",
+   "question": "commons_views-trams-prague-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "9212"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-3",
+   "question": "commons_views-trams-prague-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "NÁMĚSTÍ MÍRU"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-4",
+   "question": "commons_views-trams-prague-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-prague",
+      "start": 1175,
+      "end": 1232
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-5",
+   "question": "commons_views-trams-prague-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "8267"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-6",
+   "question": "commons_views-trams-prague-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c040-7",
+   "question": "commons_views-trams-prague-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "NÁDRAŽÍ HOLEŠOVICE"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c041-1",
+   "question": "commons_views-trams-tokyo-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c042-1",
+   "question": "policefile-witness-order",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c042-2",
+   "question": "policefile-witness-sign",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "COUNTY OF SACRAMENTO"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c042-3",
+   "question": "policefile-witness-start",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c042-4",
+   "question": "policefile-witness-tape",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "witness-body",
+      "start": 554,
+      "end": 560
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-1",
+   "question": "mnnit-seq-pockets-1",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-53",
+      "start": 23.5,
+      "end": 26.8
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-2",
+   "question": "mnnit-seq-pockets-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-3",
+   "question": "mnnit-seq-pockets-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-4",
+   "question": "mnnit-seq-pockets-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-5",
+   "question": "mnnit-seq-spill-1",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-74",
+      "start": 12.8,
+      "end": 14.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-6",
+   "question": "mnnit-seq-spill-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-7",
+   "question": "mnnit-seq-spill-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c043-8",
+   "question": "mnnit-seq-spill-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c044-1",
+   "question": "hdepic-act-nails",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-05",
+      "start": 1539.5,
+      "end": 1545.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c044-2",
+   "question": "hdepic-act-roll-fold",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-03",
+      "start": 539.0,
+      "end": 542.5
+     },
+     {
+      "clip": "hdepic-p07-05",
+      "start": 537.0,
+      "end": 541.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c044-3",
+   "question": "hdepic-act-stool-down",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-06",
+      "start": 719.0,
+      "end": 720.5
+     },
+     {
+      "clip": "hdepic-p07-08",
+      "start": 1920.0,
+      "end": 1922.0
+     },
+     {
+      "clip": "hdepic-p07-08",
+      "start": 2091.0,
+      "end": 2093.0
+     },
+     {
+      "clip": "hdepic-p07-08",
+      "start": 2160.0,
+      "end": 2162.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c044-4",
+   "question": "hdepic-act-stool-up",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-06",
+      "start": 706.5,
+      "end": 708.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c044-5",
+   "question": "hdepic-act-tamp",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-01",
+      "start": 843.5,
+      "end": 845.0
+     },
+     {
+      "clip": "hdepic-p07-08",
+      "start": 2393.0,
+      "end": 2395.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c044-6",
+   "question": "hdepic-act-9299716255",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-12",
+      "start": 639.5,
+      "end": 642.5
+     },
+     {
+      "clip": "hdepic-p08-12",
+      "start": 689.5,
+      "end": 693.5
+     }
+    ]
+   },
+   "sure": [
+    "low"
+   ],
+   "problem": [
+    "Labels on the two poured bottles in k8.r12-6 are too blurry to confirm which one(s) are vinegar versus soy sauce or oil."
+   ]
+  },
+  {
+   "packet": "c044-7",
+   "question": "hdepic-act-coffee-press",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-01",
+      "start": 143.5,
+      "end": 150.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c044-8",
+   "question": "hdepic-act-grinder-tap",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-01",
+      "start": 126.0,
+      "end": 127.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c045-1",
+   "question": "choose-e18404424b",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c045-2",
+   "question": "choose-d47493b6ca",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "E",
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c046-1",
+   "question": "hdepic-act-chilli-count",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-01",
+      "start": 794,
+      "end": 800
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c046-2",
+   "question": "hdepic-act-d4b1647906",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-01",
+      "start": 1085,
+      "end": 1103
+     },
+     {
+      "clip": "hdepic-p09-07",
+      "start": 1292,
+      "end": 1312
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c046-3",
+   "question": "hdepic-act-sugar-jar",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-02",
+      "start": 769,
+      "end": 775
+     },
+     {
+      "clip": "hdepic-p09-05",
+      "start": 215,
+      "end": 217
+     },
+     {
+      "clip": "hdepic-p09-05",
+      "start": 223,
+      "end": 225
+     },
+     {
+      "clip": "hdepic-p09-05",
+      "start": 229,
+      "end": 230
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c047-1",
+   "question": "policefile-visit-missing",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c047-2",
+   "question": "policefile-visit-new-man",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c047-3",
+   "question": "policefile-visit-towel",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "visit-body",
+      "start": 2123,
+      "end": 2131
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c047-4",
+   "question": "policefile-visit-until",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c047-5",
+   "question": "policefile-visit-word",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c049-1",
+   "question": "hdepic-act-knot-tied",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-04",
+      "start": 326.5,
+      "end": 332.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c049-2",
+   "question": "hdepic-act-knot-undone",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c049-3",
+   "question": "hdepic-act-leg-drawer",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-02",
+      "start": 123.6,
+      "end": 125.0
+     },
+     {
+      "clip": "hdepic-p01-09",
+      "start": 884.8,
+      "end": 886.2
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c049-4",
+   "question": "hdepic-act-lemon-pips",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-18",
+      "start": 356.8,
+      "end": 358.6
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c049-5",
+   "question": "hdepic-act-lunch-bag",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c049-6",
+   "question": "hdepic-act-magnet",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-10",
+      "start": 2872.6,
+      "end": 2874.8
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c049-7",
+   "question": "hdepic-act-multivitamin",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-12",
+      "start": 311.5,
+      "end": 313.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c049-8",
+   "question": "hdepic-act-plug-out-1",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-01",
+      "start": 69.5,
+      "end": 70.5
+     },
+     {
+      "clip": "hdepic-p01-02",
+      "start": 29.0,
+      "end": 30.2
+     },
+     {
+      "clip": "hdepic-p01-12",
+      "start": 2423.2,
+      "end": 2424.5
+     },
+     {
+      "clip": "hdepic-p01-13",
+      "start": 500.5,
+      "end": 501.8
+     },
+     {
+      "clip": "hdepic-p01-21",
+      "start": 769.0,
+      "end": 770.2
+     },
+     {
+      "clip": "hdepic-p01-24",
+      "start": 1460.5,
+      "end": 1462.0
+     },
+     {
+      "clip": "hdepic-p01-25",
+      "start": 570.5,
+      "end": 572.2
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c050-1",
+   "question": "commons_views-ride-elevated-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 14
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-2",
+   "question": "commons_views-ride-elevated-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 146
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-3",
+   "question": "commons_views-ride-elevated-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Odaiba-kaihinkoen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-4",
+   "question": "commons_views-ride-elevated-04",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ride-elevated",
+      "start": 1084,
+      "end": 1093
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Note: In places-r17-11/12, Tokyo Baycourt Club is also visible as two twin towers bridged at the top with a large gap between them, though Telecom Center in r17-10 is clearly the single tower block with a huge square hole through its middle."
+   ]
+  },
+  {
+   "packet": "c050-5",
+   "question": "commons_views-ride-elevated-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-6",
+   "question": "commons_views-ride-elevated-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-7",
+   "question": "commons_views-tram-cab-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c050-8",
+   "question": "commons_views-tram-cab-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c052-1",
+   "question": "hdepic-act-garlic-blade",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-16",
+      "start": 234.5,
+      "end": 242.0
+     },
+     {
+      "clip": "hdepic-p05-23",
+      "start": 622.5,
+      "end": 624.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c052-2",
+   "question": "hdepic-act-hip-drawer",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-16",
+      "start": 817,
+      "end": 818
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c052-3",
+   "question": "hdepic-act-open-window",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-17",
+      "start": 126,
+      "end": 129
+     },
+     {
+      "clip": "hdepic-p05-23",
+      "start": 7,
+      "end": 9
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c052-4",
+   "question": "hdepic-act-voice-timer",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-16",
+      "start": 789,
+      "end": 794
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c052-5",
+   "question": "hdepic-act-06f77bc947",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p06-03",
+      "start": 1408,
+      "end": 1417
+     },
+     {
+      "clip": "hdepic-p06-09",
+      "start": 2187,
+      "end": 2198
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c052-6",
+   "question": "hdepic-act-chapati-tongs",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p06-08",
+      "start": 944,
+      "end": 946
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1093,
+      "end": 1095
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1098,
+      "end": 1099
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1131,
+      "end": 1133
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1169,
+      "end": 1172
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1173,
+      "end": 1174
+     },
+     {
+      "clip": "hdepic-p06-08",
+      "start": 1287,
+      "end": 1289
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c053-1",
+   "question": "commons_views-trains-ring-a-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 11
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c053-2",
+   "question": "commons_views-trains-ring-a-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-ring-a",
+      "start": 69,
+      "end": 118
+     },
+     {
+      "clip": "trains-ring-a",
+      "start": 825,
+      "end": 882
+     },
+     {
+      "clip": "trains-ring-a",
+      "start": 1041,
+      "end": 1087
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c053-3",
+   "question": "commons_views-trains-ring-a-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-ring-a",
+      "start": 1053,
+      "end": 1087
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c053-4",
+   "question": "commons_views-trains-ring-a-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "1679"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c053-5",
+   "question": "commons_views-trains-ring-a-05",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": "0642"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c053-6",
+   "question": "commons_views-trains-ring-a-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-ring-a",
+      "start": 1872,
+      "end": 1899
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c053-7",
+   "question": "commons_views-trains-ring-a-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Could refer to either the pale blue and white electric engine in places-r08-12 or the white, turquoise and blue engine in places-r08-16/17, though both are followed by a red engine."
+   ]
+  },
+  {
+   "packet": "c053-8",
+   "question": "commons_views-trains-ring-a-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c054-1",
+   "question": "choose-984df7390d",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "E",
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c054-2",
+   "question": "choose-c67c33351c",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "E",
+     "G"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c054-3",
+   "question": "meva-stay-g328-am",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 17.7
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c054-4",
+   "question": "meva-change-white-car-circle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-16-35-01-16-40-01-school-G336",
+      "start": 215,
+      "end": 231
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c054-5",
+   "question": "meva-change-silver-car-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-11-50-04-11-55-04-school-G300",
+      "start": 236,
+      "end": 258
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c055-1+c063-1+c105-1+c127-1",
+   "question": "meva-all-person_rides_bicycle-day-2018-03-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "high",
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-1",
+   "question": "policefile-seq-centre-board-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "centre-dash",
+      "start": 478,
+      "end": 486
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-2",
+   "question": "policefile-seq-centre-board-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-3",
+   "question": "policefile-seq-centre-board-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-4",
+   "question": "policefile-seq-centre-board-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-5",
+   "question": "policefile-centre-before",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-6",
+   "question": "policefile-centre-bicycle",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 51
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-7",
+   "question": "policefile-centre-clock",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c056-8",
+   "question": "policefile-centre-gap",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 218
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c057-1",
+   "question": "meva-stay-g424-pm-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 18.9
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c057-2",
+   "question": "meva-stay-g424-pm-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 13.1
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-1",
+   "question": "commons_views-drive-alps-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-alps",
+      "start": 644,
+      "end": 653
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-2",
+   "question": "commons_views-drive-alps-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-alps",
+      "start": 172,
+      "end": 182
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-3",
+   "question": "commons_views-drive-alps-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-alps",
+      "start": 376,
+      "end": 394
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-4",
+   "question": "commons_views-drive-alps-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-5",
+   "question": "commons_views-drive-alps-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-6",
+   "question": "commons_views-drive-pass-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-pass",
+      "start": 855,
+      "end": 870
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-7",
+   "question": "commons_views-drive-pass-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-pass",
+      "start": 192,
+      "end": 201
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c058-8",
+   "question": "commons_views-drive-pass-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-pass",
+      "start": 287.5,
+      "end": 289.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c059-1+c115-1+c123-1",
+   "question": "meva-all-person_interacts_with_laptop-site-hospital-2018-03-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high",
+    "medium",
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-1",
+   "question": "chirla-different-fda44cae42",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 13
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c060-2",
+   "question": "chirla-longest-020-cam2-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 48.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-3",
+   "question": "chirla-longest-020-cam2-d",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 48.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-4",
+   "question": "chirla-longest-020-cam7-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 107.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-5",
+   "question": "chirla-over-020-cam3-a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chirla-020-cam3",
+      "start": 0.0,
+      "end": 72.5
+     },
+     {
+      "clip": "chirla-020-cam3",
+      "start": 291.5,
+      "end": 334.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-6",
+   "question": "chirla-over-020-cam7-c",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chirla-020-cam7",
+      "start": 100.0,
+      "end": 136.0
+     },
+     {
+      "clip": "chirla-020-cam7",
+      "start": 360.5,
+      "end": 449.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-7",
+   "question": "chirla-all-024-cam4-d",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c060-8",
+   "question": "chirla-different-dbe59d234a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 8
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c061-1",
+   "question": "commons_walks-seq-pavilion-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 1800.5,
+      "end": 1851.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-2",
+   "question": "commons_walks-seq-pavilion-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-3",
+   "question": "commons_walks-seq-pavilion-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-4",
+   "question": "commons_walks-berlin-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 5273,
+      "end": 5286.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-5",
+   "question": "commons_walks-berlin-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Follow me!"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-6",
+   "question": "commons_walks-berlin-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Loctite"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-7",
+   "question": "commons_walks-berlin-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c061-8",
+   "question": "commons_walks-berlin-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c062-1",
+   "question": "roundabout-different-any",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": 400
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c062-2",
+   "question": "roundabout-different-red-pickups",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c062-3",
+   "question": "roundabout-kind-orange-lorry-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c062-4",
+   "question": "roundabout-kind-orange-pickup-truck-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c062-5",
+   "question": "roundabout-kind-orange-van-all",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "roundabout-cam4",
+      "start": 98,
+      "end": 110
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c062-6",
+   "question": "roundabout-kind-teal-lorry-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c062-7",
+   "question": "roundabout-kind-teal-pickup-truck-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c062-8",
+   "question": "roundabout-kind-yellow-lorry-all",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c064-1",
+   "question": "commons_views-trains-ring-a-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c065-1",
+   "question": "choose-33688e247a",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-1",
+   "question": "commons_views-drive-motorways-05",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-motorways",
+      "start": 7464,
+      "end": 7469
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "There is also an earlier red-and-white striped roadworks vehicle blocking a lane at about 84–88 s in the same piece, before the one with the clearly visible big round blue arrow sign at 93–98 s."
+   ]
+  },
+  {
+   "packet": "c066-2",
+   "question": "commons_views-drive-motorways-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-motorways",
+      "start": 7979,
+      "end": 7987
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-3",
+   "question": "commons_views-drive-motorways-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Dramlje"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-4",
+   "question": "commons_views-drive-motorways-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-5",
+   "question": "commons_views-drive-motorways-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-motorways",
+      "start": 2925,
+      "end": 3045
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The stretch behind the pale estate car with a white roof box spans multiple pieces (places-r29-25 100–120 s, all of places-r29-26 and places-r29-27, and places-r29-28 0–29 s), though the answer form allows only one range. Immediately after, from places-r29-28 29 s to places-r29-29 74 s, the camera car also follows a white SUV with a black roof box."
+   ]
+  },
+  {
+   "packet": "c066-6",
+   "question": "commons_views-trains-ring-b-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-ring-b",
+      "start": 385,
+      "end": 403
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-7",
+   "question": "commons_views-trains-ring-b-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-ring-b",
+      "start": 528,
+      "end": 574
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c066-8",
+   "question": "commons_views-trams-dublin-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trams-dublin",
+      "start": 395,
+      "end": 415
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c068-1",
+   "question": "meva-stay-g340",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 9.24
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c068-2",
+   "question": "meva-stay-g336-9",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 6.31
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-1",
+   "question": "hdepic-act-uncork",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-11",
+      "start": 783,
+      "end": 786.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-2",
+   "question": "hdepic-act-vacuum-off",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-11",
+      "start": 211,
+      "end": 212.5
+     },
+     {
+      "clip": "hdepic-p02-11",
+      "start": 317.5,
+      "end": 319.5
+     },
+     {
+      "clip": "hdepic-p03-18",
+      "start": 142.5,
+      "end": 144
+     },
+     {
+      "clip": "hdepic-p07-05",
+      "start": 1265.5,
+      "end": 1267
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-3",
+   "question": "hdepic-act-vacuum-on",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-11",
+      "start": 26.5,
+      "end": 28
+     },
+     {
+      "clip": "hdepic-p02-11",
+      "start": 223.5,
+      "end": 225
+     },
+     {
+      "clip": "hdepic-p03-18",
+      "start": 23,
+      "end": 24.5
+     },
+     {
+      "clip": "hdepic-p07-05",
+      "start": 1216.5,
+      "end": 1218
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-4",
+   "question": "hdepic-act-wine-glasses",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-13",
+      "start": 89.5,
+      "end": 93
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-5",
+   "question": "hdepic-act-yolks",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-07",
+      "start": 299.5,
+      "end": 302.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-6",
+   "question": "hdepic-act-corn-clip",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-01",
+      "start": 1477.5,
+      "end": 1481
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-7",
+   "question": "hdepic-act-cough",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-11",
+      "start": 124,
+      "end": 126
+     },
+     {
+      "clip": "hdepic-p02-14",
+      "start": 887.5,
+      "end": 889
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c069-8",
+   "question": "hdepic-act-crack-eggs",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-07",
+      "start": 209,
+      "end": 212
+     },
+     {
+      "clip": "hdepic-p02-07",
+      "start": 216,
+      "end": 218.5
+     },
+     {
+      "clip": "hdepic-p02-07",
+      "start": 237,
+      "end": 240
+     },
+     {
+      "clip": "hdepic-p02-07",
+      "start": 244,
+      "end": 247.5
+     },
+     {
+      "clip": "hdepic-p02-14",
+      "start": 1154.5,
+      "end": 1157
+     },
+     {
+      "clip": "hdepic-p02-14",
+      "start": 1173,
+      "end": 1175.5
+     },
+     {
+      "clip": "hdepic-p02-14",
+      "start": 1187.5,
+      "end": 1191.5
+     },
+     {
+      "clip": "hdepic-p02-14",
+      "start": 1236.5,
+      "end": 1239.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-1",
+   "question": "policefile-seq-stop-release-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "stop-body-3",
+      "start": 55,
+      "end": 74
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-2",
+   "question": "policefile-seq-stop-release-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-3",
+   "question": "policefile-seq-stop-release-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-4",
+   "question": "policefile-stop-choice",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "stop-body-1",
+      "start": 119,
+      "end": 123
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-5",
+   "question": "policefile-stop-colour",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-6",
+   "question": "policefile-stop-complaint",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-7",
+   "question": "policefile-stop-hours",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 18.7
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c070-8",
+   "question": "policefile-stop-meanwhile",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-1",
+   "question": "hdepic-act-oil-spray",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-03",
+      "start": 276,
+      "end": 278
+     },
+     {
+      "clip": "hdepic-p08-03",
+      "start": 394,
+      "end": 395.5
+     },
+     {
+      "clip": "hdepic-p08-06",
+      "start": 492,
+      "end": 493.5
+     },
+     {
+      "clip": "hdepic-p08-11",
+      "start": 440,
+      "end": 442
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-2",
+   "question": "hdepic-act-plug-out-3",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-06",
+      "start": 148,
+      "end": 149
+     },
+     {
+      "clip": "hdepic-p08-06",
+      "start": 832,
+      "end": 833.5
+     },
+     {
+      "clip": "hdepic-p08-08",
+      "start": 410,
+      "end": 411
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-3",
+   "question": "hdepic-act-rice-shut",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-11",
+      "start": 596.5,
+      "end": 600.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-4",
+   "question": "hdepic-act-surface-spray",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p08-10",
+      "start": 1024,
+      "end": 1026.5
+     },
+     {
+      "clip": "hdepic-p08-11",
+      "start": 1536.5,
+      "end": 1539
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-5",
+   "question": "hdepic-act-9b499947b4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-07",
+      "start": 1788,
+      "end": 1804
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c071-6",
+   "question": "hdepic-act-cable-tie",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-07",
+      "start": 2623,
+      "end": 2636
+     },
+     {
+      "clip": "hdepic-p09-07",
+      "start": 3488,
+      "end": 3493
+     },
+     {
+      "clip": "hdepic-p09-09",
+      "start": 229,
+      "end": 236
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-1",
+   "question": "commons_views-cul-de-sac-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 71
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c072-2",
+   "question": "commons_views-cul-de-sac-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-3",
+   "question": "commons_views-seq-motorhome-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-alps",
+      "start": 1206,
+      "end": 1303.8
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-4",
+   "question": "commons_views-seq-motorhome-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-5",
+   "question": "commons_views-seq-motorhome-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "GL EZ 783"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-6",
+   "question": "commons_views-drive-alps-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7864 m"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c072-7",
+   "question": "commons_views-drive-alps-02",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The footage inside the 7864 m tunnel contains jump cuts/crossfades (e.g. around 00:39 and 01:54-01:56 in places-r13-10), leaving only ~110 s of video for a 7864 m tunnel with a 60 km/h limit, so the actual duration in the tunnel cannot be determined."
+   ]
+  },
+  {
+   "packet": "c072-8",
+   "question": "commons_views-drive-alps-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "EDRO TRANS"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-2",
+   "question": "mnnit-seq-second-thoughts-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 3.6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-3",
+   "question": "mnnit-seq-second-thoughts-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-4",
+   "question": "mnnit-seq-second-thoughts-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-5",
+   "question": "mnnit-seq-rucksack-1",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "shop-26",
+      "start": 6.75,
+      "end": 8.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-6",
+   "question": "mnnit-seq-rucksack-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 4.0
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-7",
+   "question": "mnnit-seq-rucksack-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c073-8",
+   "question": "mnnit-seq-rucksack-4",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": 6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c074-1",
+   "question": "choose-ab6230d540",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "E",
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c074-2",
+   "question": "choose-012b10d24a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "C",
+     "D",
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-1",
+   "question": "commons_views-drive-suburbs-01",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-2",
+   "question": "commons_views-drive-suburbs-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "51 DN"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-3",
+   "question": "commons_views-drive-suburbs-03",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-4",
+   "question": "commons_views-drive-suburbs-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-suburbs",
+      "start": 234,
+      "end": 259
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-5",
+   "question": "commons_views-drive-suburbs-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The blue car at the end of the road is actually driving past (left to right), not parked."
+   ]
+  },
+  {
+   "packet": "c075-6",
+   "question": "commons_views-drive-suburbs-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-7",
+   "question": "commons_views-drive-suburbs-07",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-suburbs",
+      "start": 1067.5,
+      "end": 1070.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c075-8",
+   "question": "commons_views-drive-suburbs-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c076-1",
+   "question": "choose-daad547952",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "D",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c077-1",
+   "question": "choose-2844db6934",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "E"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c077-2",
+   "question": "choose-ff4013939e",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c077-3",
+   "question": "choose-7c86c00651",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "B",
+     "E"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c078-1+c102-1",
+   "question": "commons_walks-plitvice-03",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high",
+    "high"
+   ]
+  },
+  {
+   "packet": "c079-1",
+   "question": "commons_walks-zielona-gora-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c079-2",
+   "question": "commons_walks-zielona-gora-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c079-3",
+   "question": "commons_walks-zielona-gora-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c079-4",
+   "question": "commons_walks-zielona-gora-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-1",
+   "question": "commons_walks-bamberg-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-2",
+   "question": "commons_walks-bamberg-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 152
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-3",
+   "question": "commons_walks-bamberg-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-4",
+   "question": "commons_walks-seq-bronze-head-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bamberg",
+      "start": 4,
+      "end": 11
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-5",
+   "question": "commons_walks-seq-bronze-head-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-6",
+   "question": "commons_walks-seq-bronze-head-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-7",
+   "question": "commons_walks-bangkok-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 2319,
+      "end": 2343
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c080-8",
+   "question": "commons_walks-bangkok-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bangkok",
+      "start": 3703,
+      "end": 3714
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-1",
+   "question": "meva-stay-g336-am",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 35.4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-2",
+   "question": "meva-change-dark-red-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-11-15-01-11-20-01-school-G424",
+      "start": 75,
+      "end": 100
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-3",
+   "question": "meva-change-small-red-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-11-30-01-11-35-01-school-G424",
+      "start": 215,
+      "end": 221
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-4",
+   "question": "meva-change-white-suv-row",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-17-10-02-17-15-02-school-G424",
+      "start": 80,
+      "end": 94
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-5",
+   "question": "meva-stay-g424-am-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 24.5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-6",
+   "question": "meva-stay-g424-am-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 21.1
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-7",
+   "question": "meva-change-silver-car-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-11-35-04-11-40-04-school-G300",
+      "start": 111.5,
+      "end": 120
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c081-8",
+   "question": "meva-change-white-car-left",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "meva-2018-03-11-11-15-04-11-20-04-school-G300",
+      "start": 192,
+      "end": 209
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-1",
+   "question": "commons_views-ball-hall-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-2",
+   "question": "commons_views-ball-hall-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-3",
+   "question": "commons_views-ball-hall-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The rule mentions 'getting off their unicycle', which gives away the answer to Q1."
+   ]
+  },
+  {
+   "packet": "c083-4",
+   "question": "commons_views-ball-hall-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-5",
+   "question": "commons_views-bridge-junction-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Ryder"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-6",
+   "question": "commons_views-bridge-junction-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "bridge-junction",
+      "start": 20.5,
+      "end": 22.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-7",
+   "question": "commons_views-canal-lock-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Kolima II"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c083-8",
+   "question": "commons_views-canal-lock-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 86
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c084-1",
+   "question": "commons_views-canal-lock-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "canal-lock",
+      "start": 483,
+      "end": 499.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-2",
+   "question": "commons_views-canal-lock-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-3",
+   "question": "commons_views-chase-train-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "MAERSK"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-4",
+   "question": "commons_views-chase-train-02",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "chase-train",
+      "start": 145,
+      "end": 158
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The same parked white car is visible in multiple pieces (places-r35-2, places-r35-4, and places-r35-5)."
+   ]
+  },
+  {
+   "packet": "c084-5",
+   "question": "commons_views-chase-train-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-6",
+   "question": "commons_views-chase-train-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-7",
+   "question": "commons_views-crowd-night-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "crowd-night",
+      "start": 471,
+      "end": 493
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c084-8",
+   "question": "commons_views-crowd-night-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "BROAD ST"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c085-1",
+   "question": "meva-stay-g336-pm-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5.2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c085-2",
+   "question": "meva-stay-g336-pm-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 18.9
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c086-1",
+   "question": "roundabout-same-2-then-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 100
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c086-2",
+   "question": "roundabout-same-all-four",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 12
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c086-3",
+   "question": "roundabout-same-both-1-2",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": 145
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c086-4",
+   "question": "roundabout-same-both-3-4",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 30
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c086-5",
+   "question": "roundabout-same-lorries",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 12
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c086-6",
+   "question": "roundabout-same-lorries-red",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 5
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c086-7",
+   "question": "roundabout-same-pickups",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "answer": 10
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c087-1",
+   "question": "choose-092e837675",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "D",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c087-2",
+   "question": "choose-372b77f368",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "C",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-1",
+   "question": "hdepic-act-foil-ball",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-18",
+      "start": 133,
+      "end": 137
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-2",
+   "question": "hdepic-act-frother-knock",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-01",
+      "start": 136.5,
+      "end": 137.5
+     },
+     {
+      "clip": "hdepic-p01-19",
+      "start": 114.5,
+      "end": 115.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c088-3",
+   "question": "hdepic-act-garlic-press",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-09",
+      "start": 889.5,
+      "end": 893
+     },
+     {
+      "clip": "hdepic-p01-09",
+      "start": 902,
+      "end": 903
+     },
+     {
+      "clip": "hdepic-p01-24",
+      "start": 995.5,
+      "end": 997
+     },
+     {
+      "clip": "hdepic-p01-24",
+      "start": 1004.5,
+      "end": 1010
+     },
+     {
+      "clip": "hdepic-p01-24",
+      "start": 1021,
+      "end": 1022.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c088-4",
+   "question": "hdepic-act-garlic-stab",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-01",
+      "start": 1134,
+      "end": 1138.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-5",
+   "question": "hdepic-act-gasket",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-15",
+      "start": 401,
+      "end": 405
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-6",
+   "question": "hdepic-act-ice-out",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-07",
+      "start": 1825,
+      "end": 1833
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-7",
+   "question": "hdepic-act-jar-label",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-16",
+      "start": 415,
+      "end": 420
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c088-8",
+   "question": "hdepic-act-kick-toy",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-20",
+      "start": 5,
+      "end": 7
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c090-1",
+   "question": "choose-80c4cf73b8",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-1",
+   "question": "commons_views-station-b-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-2",
+   "question": "commons_views-station-b-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "INTERCITY"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-3",
+   "question": "commons_views-station-b-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-4",
+   "question": "commons_views-station-b-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-b",
+      "start": 421.5,
+      "end": 430.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-5",
+   "question": "commons_views-station-c-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-6",
+   "question": "commons_views-station-c-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-c",
+      "start": 702,
+      "end": 767
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Spans two pieces: first visible in places-r20-6 from 103s to 120s, and continues in places-r20-7 from 0s to 65s, while the time answer format holds a single piece range."
+   ]
+  },
+  {
+   "packet": "c091-7",
+   "question": "commons_views-station-c-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c091-8",
+   "question": "commons_views-station-c-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-c",
+      "start": 272,
+      "end": 319.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c092-1",
+   "question": "choose-0b6cc4d3b1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "D",
+     "E",
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c092-2",
+   "question": "choose-31daefc593",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "D",
+     "E",
+     "F"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c093-1",
+   "question": "chirla-meet-004-cam6-ad",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-2",
+   "question": "chirla-meet-004-cam6-de",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-3",
+   "question": "chirla-meet-004-cam7-ac",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-4",
+   "question": "chirla-meet-004-cam7-af",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-5",
+   "question": "chirla-meet-004-cam7-ce",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-6",
+   "question": "chirla-total-004-cam6-f",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 32
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c093-7",
+   "question": "chirla-different-070093dc7a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c093-8",
+   "question": "chirla-different-4174af1ad5",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 13
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-1",
+   "question": "policefile-seq-visit-dog-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "visit-body",
+      "start": 2334.5,
+      "end": 2337.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-2",
+   "question": "policefile-seq-visit-dog-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-3",
+   "question": "policefile-seq-visit-dog-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-4",
+   "question": "policefile-seq-visit-dog-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-5",
+   "question": "policefile-visit-amount",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-6",
+   "question": "policefile-visit-car",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-7",
+   "question": "policefile-visit-first-day",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c094-8",
+   "question": "policefile-visit-ground",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "visit-body",
+      "start": 1054.0,
+      "end": 1068.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-1",
+   "question": "commons_views-drive-coast-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-coast",
+      "start": 806.0,
+      "end": 818.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-2",
+   "question": "commons_views-drive-coast-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "ENGEN"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c095-3",
+   "question": "commons_views-drive-coast-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "loja"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-4",
+   "question": "commons_views-drive-coast-04",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-coast",
+      "start": 719.5,
+      "end": 720.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-5",
+   "question": "commons_views-drive-coast-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-6",
+   "question": "commons_views-drive-pass-04",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-pass",
+      "start": 870.0,
+      "end": 873.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c095-7",
+   "question": "commons_views-front-garden-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c095-8",
+   "question": "commons_views-front-garden-02",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "front-garden",
+      "start": 50.0,
+      "end": 56.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c096-1",
+   "question": "choose-2d80abb893",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "E",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c096-2",
+   "question": "choose-58be366ca7",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c096-3",
+   "question": "choose-dd6b98aab4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c097-1",
+   "question": "choose-84af1a3964",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c097-2",
+   "question": "choose-7dc64a82ba",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "E",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c097-3",
+   "question": "choose-a4d7ca2ff2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c097-4",
+   "question": "choose-59816c3a2f",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "D",
+     "E",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c098-1",
+   "question": "l2d-long-reverse-set-3",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c098-2",
+   "question": "l2d-long-stop-set-5",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "l2d-1-060",
+      "start": 252,
+      "end": 561.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "In cars-r41-3 at 18.0s there is a hard cut from the vineyard road to the already-stopped car behind the white van, so the exact start of the stop before the cut is not shown."
+   ]
+  },
+  {
+   "packet": "c099-1",
+   "question": "commons_walks-berlin-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 1471,
+      "end": 1501
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-2",
+   "question": "commons_walks-dusseldorf-01",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-dusseldorf",
+      "start": 1608,
+      "end": 1612
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-3",
+   "question": "commons_walks-gdansk-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-gdansk",
+      "start": 2007,
+      "end": 2070
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-4",
+   "question": "commons_walks-gdansk-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-gdansk",
+      "start": 2719,
+      "end": 2733
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-5",
+   "question": "commons_walks-gdansk-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-gdansk",
+      "start": 2438,
+      "end": 2452
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-6",
+   "question": "commons_walks-gdansk-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-gdansk",
+      "start": 1159,
+      "end": 1165
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-7",
+   "question": "commons_walks-toledo-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 245,
+      "end": 256
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c099-8",
+   "question": "commons_walks-toledo-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 722,
+      "end": 742
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c100-1",
+   "question": "choose-e10a30b254",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "C",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c100-2",
+   "question": "choose-1779138618",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "C",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c101-1",
+   "question": "choose-5ee6bc856e",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "F",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c101-2",
+   "question": "choose-7985d1590a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "E",
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c101-3",
+   "question": "choose-b1f0c15be1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c101-4",
+   "question": "choose-38366460c4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "C",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-1",
+   "question": "policefile-kerb-air",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-2",
+   "question": "policefile-kerb-call",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kerb-body",
+      "start": 1206,
+      "end": 1253
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-3",
+   "question": "policefile-kerb-date",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-4",
+   "question": "policefile-kerb-engine",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kerb-dash",
+      "start": 1394,
+      "end": 1404
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-5",
+   "question": "policefile-kerb-loudspeaker",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kerb-dash",
+      "start": 49,
+      "end": 69
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-6",
+   "question": "policefile-kerb-meanwhile",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-7",
+   "question": "policefile-kerb-phone",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c103-8",
+   "question": "policefile-kerb-reason",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c104-1",
+   "question": "choose-c877bb29d2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "F"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-1",
+   "question": "commons_walks-toledo-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-2",
+   "question": "commons_walks-toledo-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-3",
+   "question": "commons_walks-toledo-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-4",
+   "question": "commons_walks-seq-sitting-figure-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 1923,
+      "end": 1949
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-5",
+   "question": "commons_walks-seq-sitting-figure-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c106-6",
+   "question": "commons_walks-seq-sitting-figure-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The items hanging in vertical strings on the wall appear to be colourful painted mannequin heads rather than balls or bottles, though option B is clearly the intended match."
+   ]
+  },
+  {
+   "packet": "c106-7",
+   "question": "commons_walks-zielona-gora-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 1089,
+      "end": 1093
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The walk passes this same white statue twice: earlier in towns-r10-7 (77-82 s) and again in towns-r10-10 (36-40 s)."
+   ]
+  },
+  {
+   "packet": "c106-8",
+   "question": "commons_walks-zielona-gora-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c107-1",
+   "question": "hdepic-act-curtains",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-11",
+      "start": 3,
+      "end": 8
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c107-2",
+   "question": "hdepic-act-flour-pin",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-15",
+      "start": 405,
+      "end": 409
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c107-3",
+   "question": "hdepic-act-hot-tin",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-16",
+      "start": 2129.5,
+      "end": 2132
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c107-4",
+   "question": "hdepic-act-lock-door",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-12",
+      "start": 206.5,
+      "end": 208.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c107-5",
+   "question": "hdepic-act-oven-timer",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-16",
+      "start": 453.5,
+      "end": 455.5
+     },
+     {
+      "clip": "hdepic-p02-16",
+      "start": 845.5,
+      "end": 847.5
+     },
+     {
+      "clip": "hdepic-p02-16",
+      "start": 1270.0,
+      "end": 1272.0
+     },
+     {
+      "clip": "hdepic-p02-18",
+      "start": 899.0,
+      "end": 901.0
+     },
+     {
+      "clip": "hdepic-p02-18",
+      "start": 905.5,
+      "end": 908.0
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 112.0,
+      "end": 113.5
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 490.0,
+      "end": 491.5
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 528.0,
+      "end": 529.5
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 532.0,
+      "end": 533.5
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 538.0,
+      "end": 540.0
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 916.5,
+      "end": 918.0
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 1022.0,
+      "end": 1023.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c107-6",
+   "question": "hdepic-act-pastry-drop",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c107-7",
+   "question": "hdepic-act-sniff",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-16",
+      "start": 919.5,
+      "end": 922.0
+     }
+    ]
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c107-8",
+   "question": "hdepic-act-spatula-falls",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-01",
+      "start": 1600.5,
+      "end": 1601.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-1",
+   "question": "commons_views-trains-ring-b-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-2",
+   "question": "commons_views-trains-ring-b-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-3",
+   "question": "commons_views-trains-ring-b-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-4",
+   "question": "commons_views-trains-snow-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-snow",
+      "start": 595,
+      "end": 615
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-5",
+   "question": "commons_views-trains-snow-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-snow",
+      "start": 123,
+      "end": 203
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-6",
+   "question": "commons_views-trains-snow-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-7",
+   "question": "commons_views-trains-snow-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "trains-snow",
+      "start": 276,
+      "end": 290
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c110-8",
+   "question": "commons_views-trains-snow-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c111-1",
+   "question": "meva-stay-g300",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2.44
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c112-1",
+   "question": "choose-5ba56885f1",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "B",
+     "D",
+     "E",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c112-2",
+   "question": "choose-7d165879c7",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "E",
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c112-3",
+   "question": "choose-d08cd96e9b",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "C",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c113-1",
+   "question": "choose-03ea3a7439",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c113-2",
+   "question": "choose-86aefc6b8a",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "D",
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c114-1",
+   "question": "commons_views-helmet-fire-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "helmet-fire",
+      "start": 254.0,
+      "end": 258.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-2",
+   "question": "commons_views-helmet-fire-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-3",
+   "question": "commons_views-helmet-fire-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "60"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-4",
+   "question": "commons_views-helmet-fire-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "KEEP BACK"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-5",
+   "question": "commons_views-helmet-fire-05",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "helmet-fire",
+      "start": 584.5,
+      "end": 585.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-6",
+   "question": "commons_views-helmet-fire-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-7",
+   "question": "commons_views-parade-boats-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "parade-boats",
+      "start": 351.0,
+      "end": 385.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c114-8",
+   "question": "commons_views-parade-boats-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "parade-boats",
+      "start": 622.0,
+      "end": 653.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-1",
+   "question": "commons_views-walk-istanbul-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-istanbul",
+      "start": 2316,
+      "end": 2343
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The frames continue across the cut from places-r36-20 into places-r36-21 (0 to 17 s)."
+   ]
+  },
+  {
+   "packet": "c116-2",
+   "question": "commons_views-walk-istanbul-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-istanbul",
+      "start": 1246,
+      "end": 1281
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-3",
+   "question": "commons_views-walk-istanbul-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-4",
+   "question": "commons_views-walk-istanbul-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-5",
+   "question": "commons_views-yard-night-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "yard-night",
+      "start": 977,
+      "end": 981.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-6",
+   "question": "commons_views-yard-night-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "yard-night",
+      "start": 4626,
+      "end": 4638
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c116-7",
+   "question": "commons_views-yard-night-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c117-1",
+   "question": "hdepic-act-hood-off",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-04",
+      "start": 1407.5,
+      "end": 1408.5
+     },
+     {
+      "clip": "hdepic-p03-20",
+      "start": 3225.5,
+      "end": 3226.5
+     },
+     {
+      "clip": "hdepic-p03-21",
+      "start": 843.5,
+      "end": 844.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c117-2",
+   "question": "hdepic-act-hood-on",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-03",
+      "start": 1155.5,
+      "end": 1156.5
+     },
+     {
+      "clip": "hdepic-p03-04",
+      "start": 986.5,
+      "end": 987.5
+     },
+     {
+      "clip": "hdepic-p03-13",
+      "start": 272.0,
+      "end": 273.0
+     },
+     {
+      "clip": "hdepic-p03-20",
+      "start": 671.5,
+      "end": 672.5
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c117-3",
+   "question": "hdepic-act-plug-out-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-02",
+      "start": 302.0,
+      "end": 303.0
+     },
+     {
+      "clip": "hdepic-p03-08",
+      "start": 230.5,
+      "end": 231.5
+     },
+     {
+      "clip": "hdepic-p03-13",
+      "start": 1906.0,
+      "end": 1907.0
+     },
+     {
+      "clip": "hdepic-p03-15",
+      "start": 476.0,
+      "end": 477.5
+     },
+     {
+      "clip": "hdepic-p03-17",
+      "start": 85.5,
+      "end": 86.5
+     },
+     {
+      "clip": "hdepic-p03-18",
+      "start": 14.0,
+      "end": 15.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c117-4",
+   "question": "hdepic-act-band-off",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-09",
+      "start": 135.0,
+      "end": 140.5
+     },
+     {
+      "clip": "hdepic-p04-16",
+      "start": 275.0,
+      "end": 280.5
+     },
+     {
+      "clip": "hdepic-p04-16",
+      "start": 457.0,
+      "end": 459.0
+     },
+     {
+      "clip": "hdepic-p04-16",
+      "start": 506.0,
+      "end": 508.0
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c118-1",
+   "question": "hdepic-act-hob-plug",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-02",
+      "start": 26.5,
+      "end": 29.0
+     },
+     {
+      "clip": "hdepic-p04-05",
+      "start": 723.0,
+      "end": 725.5
+     },
+     {
+      "clip": "hdepic-p04-08",
+      "start": 491.5,
+      "end": 493.0
+     },
+     {
+      "clip": "hdepic-p04-17",
+      "start": 561.5,
+      "end": 563.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-2",
+   "question": "hdepic-act-water-level",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-11",
+      "start": 278.5,
+      "end": 286.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-3",
+   "question": "hdepic-act-whisk-bowl",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-13",
+      "start": 295.5,
+      "end": 299.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-4",
+   "question": "hdepic-act-1c0da4bd3d",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-23",
+      "start": 707.5,
+      "end": 721.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-5",
+   "question": "hdepic-act-blow-food",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-04",
+      "start": 460.5,
+      "end": 462.0
+     },
+     {
+      "clip": "hdepic-p05-04",
+      "start": 720.0,
+      "end": 722.0
+     },
+     {
+      "clip": "hdepic-p05-04",
+      "start": 776.0,
+      "end": 777.5
+     },
+     {
+      "clip": "hdepic-p05-25",
+      "start": 105.0,
+      "end": 107.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-6",
+   "question": "hdepic-act-c9b7c41ad8",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-10",
+      "start": 1179.5,
+      "end": 1182.5
+     },
+     {
+      "clip": "hdepic-p05-17",
+      "start": 223.5,
+      "end": 226.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c118-7",
+   "question": "hdepic-act-cheese-grater",
+   "version": 1,
+   "result": "undecided",
+   "reply": {
+    "ranges": [],
+    "answer": "cant_tell"
+   },
+   "sure": [
+    "low"
+   ]
+  },
+  {
+   "packet": "c118-8",
+   "question": "hdepic-act-disinfectant",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-08",
+      "start": 2501.5,
+      "end": 2504.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-1",
+   "question": "commons_walks-seq-time-zones-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-berlin",
+      "start": 1503,
+      "end": 1524
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-2",
+   "question": "commons_walks-seq-time-zones-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-3",
+   "question": "commons_walks-seq-time-zones-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-4",
+   "question": "commons_walks-dusseldorf-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-dusseldorf",
+      "start": 2074,
+      "end": 2100
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-5",
+   "question": "commons_walks-dusseldorf-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-dusseldorf",
+      "start": 1741,
+      "end": 1758
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Another smaller cargo barge is also briefly visible further away across the river in towns-r11-18 around 109 to 115 s, though this barge in towns-r11-15 is much closer and clearly framed."
+   ]
+  },
+  {
+   "packet": "c119-6",
+   "question": "commons_walks-dusseldorf-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-dusseldorf",
+      "start": 2290,
+      "end": 2304
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-7",
+   "question": "commons_walks-dusseldorf-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Oststraße"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c119-8",
+   "question": "commons_walks-dusseldorf-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "La Bouillabaisse"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-1",
+   "question": "commons_views-station-a-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-a",
+      "start": 429,
+      "end": 447
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-2",
+   "question": "commons_views-station-a-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-a",
+      "start": 512,
+      "end": 549
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-3",
+   "question": "commons_views-station-a-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-4",
+   "question": "commons_views-seq-red-engine-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "station-b",
+      "start": 379,
+      "end": 440
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-5",
+   "question": "commons_views-seq-red-engine-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "60039"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-6",
+   "question": "commons_views-seq-red-engine-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Dove Holes"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-7",
+   "question": "commons_views-station-b-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Sir Moir Lockhead OBE"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c120-8",
+   "question": "commons_views-station-b-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "70807"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-1",
+   "question": "commons_views-coal-hills-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "6022"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-2",
+   "question": "commons_views-coal-hills-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "4315"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-3",
+   "question": "commons_views-coal-hills-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 3
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-4",
+   "question": "commons_views-coal-hills-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-5",
+   "question": "commons_views-coal-hills-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "coal-hills",
+      "start": 244,
+      "end": 259
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-6",
+   "question": "commons_views-coal-hills-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [],
+    "answer": "didnt_happen"
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c122-7",
+   "question": "commons_views-crowd-night-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "86"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c122-8",
+   "question": "commons_views-crowd-night-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c124-1",
+   "question": "meva-stay-g328-pm",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 13.6
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-1",
+   "question": "holoassist-act-cream",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-z058-02",
+      "start": 100.5,
+      "end": 106.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-2",
+   "question": "holoassist-act-fridge",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-r076-04",
+      "start": 169.5,
+      "end": 171.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-3",
+   "question": "holoassist-act-lid",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-r076-04",
+      "start": 126.0,
+      "end": 128.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-4",
+   "question": "holoassist-act-sleeve",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-r076-04",
+      "start": 135.5,
+      "end": 138.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-5",
+   "question": "holoassist-act-spoon",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-z201-02",
+      "start": 94.3,
+      "end": 96.2
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-6",
+   "question": "holoassist-act-stick",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-r076-04",
+      "start": 196.0,
+      "end": 198.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c125-7",
+   "question": "holoassist-act-sugar",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "holo-r076-04",
+      "start": 150.0,
+      "end": 153.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-1",
+   "question": "hdepic-act-charge-check",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-18",
+      "start": 9,
+      "end": 16
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-2",
+   "question": "hdepic-act-coriander",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p06-05",
+      "start": 774,
+      "end": 790
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-3",
+   "question": "hdepic-act-date-floor",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-21",
+      "start": 98,
+      "end": 103
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-4",
+   "question": "hdepic-act-dishwasher-knock",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-06",
+      "start": 315,
+      "end": 319.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-5",
+   "question": "hdepic-act-dog-bed",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-16",
+      "start": 13,
+      "end": 20
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-6",
+   "question": "hdepic-act-dumplings",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-18",
+      "start": 176.5,
+      "end": 181
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-7",
+   "question": "hdepic-act-dust-hands",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-12",
+      "start": 72,
+      "end": 73.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c126-8",
+   "question": "hdepic-act-e37ba2f834",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-12",
+      "start": 368,
+      "end": 385
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c128-1",
+   "question": "hdepic-act-spine",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-13",
+      "start": 34,
+      "end": 37
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-2",
+   "question": "hdepic-act-squash",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-02",
+      "start": 913.5,
+      "end": 916
+     },
+     {
+      "clip": "hdepic-p02-03",
+      "start": 24.5,
+      "end": 26
+     },
+     {
+      "clip": "hdepic-p02-10",
+      "start": 38.5,
+      "end": 41
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-3",
+   "question": "hdepic-act-unlock-door",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p02-01",
+      "start": 1257,
+      "end": 1259.5
+     },
+     {
+      "clip": "hdepic-p02-12",
+      "start": 184,
+      "end": 186.5
+     },
+     {
+      "clip": "hdepic-p02-19",
+      "start": 308,
+      "end": 310.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-4",
+   "question": "hdepic-act-bean-clip",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-01",
+      "start": 319,
+      "end": 320.5
+     },
+     {
+      "clip": "hdepic-p03-01",
+      "start": 328,
+      "end": 330
+     },
+     {
+      "clip": "hdepic-p03-16",
+      "start": 534.5,
+      "end": 536
+     },
+     {
+      "clip": "hdepic-p03-16",
+      "start": 543,
+      "end": 544.5
+     },
+     {
+      "clip": "hdepic-p03-19",
+      "start": 567.5,
+      "end": 569
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-5",
+   "question": "hdepic-act-clip-falls",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-01",
+      "start": 323,
+      "end": 324.5
+     },
+     {
+      "clip": "hdepic-p03-16",
+      "start": 538.5,
+      "end": 540
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-6",
+   "question": "hdepic-act-f03bc60a98",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-10",
+      "start": 1991,
+      "end": 2006
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c128-7",
+   "question": "hdepic-act-band-on",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-15",
+      "start": 177,
+      "end": 182
+     },
+     {
+      "clip": "hdepic-p04-16",
+      "start": 555,
+      "end": 560
+     },
+     {
+      "clip": "hdepic-p04-16",
+      "start": 563,
+      "end": 573
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c129-1",
+   "question": "comind-change-stick-blender",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-9db1ea2e-front",
+      "start": 38.5,
+      "end": 41.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c129-2",
+   "question": "comind-change-wine-bottle",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-199d1b52-front",
+      "start": 1083.5,
+      "end": 1085.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c129-3",
+   "question": "comind-change-wooden-mills",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-f794039a-front",
+      "start": 831.5,
+      "end": 837.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-1",
+   "question": "commons_views-drive-bay-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "6RLG106"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-2",
+   "question": "commons_views-drive-bay-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7KEA100"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-3",
+   "question": "commons_views-drive-bay-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "8T83169"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-4",
+   "question": "commons_views-drive-bay-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "7JSS233"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-5",
+   "question": "commons_views-drive-bay-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "BRINKS"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-6",
+   "question": "commons_views-drive-bay-06",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-bay",
+      "start": 1658,
+      "end": 1708
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-7",
+   "question": "commons_views-drive-bay-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-bay",
+      "start": 2933,
+      "end": 2953
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c130-8",
+   "question": "commons_views-drive-bay-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c131-1",
+   "question": "choose-695442ae57",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c131-2",
+   "question": "choose-d6aa594666",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "B",
+     "C",
+     "E",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c131-3",
+   "question": "choose-1ed267b0ad",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": [
+     "C",
+     "D",
+     "F",
+     "G",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c132-1",
+   "question": "choose-0d1728a695",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A",
+     "B",
+     "E",
+     "H"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c132-2",
+   "question": "choose-4e550a43d5",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-1",
+   "question": "commons_walks-wintry-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 114
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-2",
+   "question": "commons_walks-wintry-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 61
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-3",
+   "question": "commons_walks-wintry-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-wintry",
+      "start": 510,
+      "end": 532
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-4",
+   "question": "commons_walks-wintry-04",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-wintry",
+      "start": 1621,
+      "end": 1623
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-5",
+   "question": "commons_walks-wintry-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-wintry",
+      "start": 300,
+      "end": 311
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c134-6",
+   "question": "commons_walks-wintry-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-1",
+   "question": "policefile-kerb-supervisor",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kerb-body",
+      "start": 1038,
+      "end": 1048
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-2",
+   "question": "policefile-kerb-waiting",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-3",
+   "question": "policefile-kerb-writing",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 407
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-4",
+   "question": "policefile-seq-kerb-ticket-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "kerb-body",
+      "start": 1862,
+      "end": 1871
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-5",
+   "question": "policefile-seq-kerb-ticket-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c135-6",
+   "question": "policefile-seq-kerb-ticket-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-1",
+   "question": "hdepic-act-37f965f408",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-09",
+      "start": 887,
+      "end": 905
+     },
+     {
+      "clip": "hdepic-p01-24",
+      "start": 990,
+      "end": 1025
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c136-2",
+   "question": "hdepic-act-avocado",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p05-16",
+      "start": 54,
+      "end": 55.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-3",
+   "question": "hdepic-act-basil",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-01",
+      "start": 1910,
+      "end": 1983
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-4",
+   "question": "hdepic-act-beer-open",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p03-05",
+      "start": 125.5,
+      "end": 129
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-5",
+   "question": "hdepic-act-bin-bag",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p07-09",
+      "start": 1736.5,
+      "end": 1740
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-6",
+   "question": "hdepic-act-bottle-label",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p09-02",
+      "start": 534,
+      "end": 562
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-7",
+   "question": "hdepic-act-carrot-end",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p01-10",
+      "start": 335.5,
+      "end": 336.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c136-8",
+   "question": "hdepic-act-cashew",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "hdepic-p04-16",
+      "start": 398,
+      "end": 400.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c137-1",
+   "question": "choose-c4dbf3150b",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-1",
+   "question": "commons_walks-toledo-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 1880,
+      "end": 1901
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-2",
+   "question": "commons_walks-zielona-gora-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 119,
+      "end": 158
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-3",
+   "question": "commons_walks-zielona-gora-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 936,
+      "end": 956
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-4",
+   "question": "commons_walks-zielona-gora-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 881,
+      "end": 902
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-5",
+   "question": "commons_walks-zielona-gora-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-zielona-gora",
+      "start": 2061,
+      "end": 2073
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-6",
+   "question": "commons_walks-krakow-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-krakow",
+      "start": 738,
+      "end": 756.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-7",
+   "question": "commons_walks-krakow-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-krakow",
+      "start": 326,
+      "end": 354
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c139-8",
+   "question": "commons_walks-krakow-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "drive-krakow",
+      "start": 44,
+      "end": 46.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c140-1",
+   "question": "commons_views-rail-yard-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "rail-yard",
+      "start": 474,
+      "end": 526
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c140-2",
+   "question": "commons_views-rail-yard-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "rail-yard",
+      "start": 936,
+      "end": 975
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The train spans two pieces (places-r03-8 96-120s and places-r03-9 0-39s)."
+   ]
+  },
+  {
+   "packet": "c140-3",
+   "question": "commons_views-rail-yard-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c140-4",
+   "question": "commons_views-rail-yard-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c140-5",
+   "question": "commons_views-ride-hill-town-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 100
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c140-6",
+   "question": "commons_views-ride-hill-town-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ride-hill-town",
+      "start": 702,
+      "end": 822
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The stop spans three pieces (places-r14-6 74-120s, places-r14-7 0-120s, and places-r14-8 0-6s)."
+   ]
+  },
+  {
+   "packet": "c140-7",
+   "question": "commons_views-ride-hill-town-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c140-8",
+   "question": "commons_views-ride-hill-town-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-1",
+   "question": "commons_views-seq-green-truck-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ride-island",
+      "start": 151,
+      "end": 237
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-2",
+   "question": "commons_views-seq-green-truck-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "HC 714"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-3",
+   "question": "commons_views-seq-green-truck-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 303
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-4",
+   "question": "commons_views-ride-island-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "46951"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-5",
+   "question": "commons_views-ride-island-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 52
+   },
+   "sure": [
+    "medium"
+   ]
+  },
+  {
+   "packet": "c141-6",
+   "question": "commons_views-ride-island-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ride-island",
+      "start": 620,
+      "end": 625
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-7",
+   "question": "commons_views-ride-island-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ride-island",
+      "start": 85,
+      "end": 91
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c141-8",
+   "question": "commons_views-station-a-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "150243"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-1",
+   "question": "commons_views-parade-boats-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "parade-boats",
+      "start": 217,
+      "end": 224
+     }
+    ]
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "There are two clear paper confetti bursts in places-r32-2: a shorter one around 49-52 s as the second flatbed truck approaches, and a longer, dense one at 100-107 s in front of the black duck boat."
+   ]
+  },
+  {
+   "packet": "c142-2",
+   "question": "commons_views-parade-boats-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-3",
+   "question": "commons_views-parade-boats-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "jetBlue"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-4",
+   "question": "commons_views-parade-boats-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-5",
+   "question": "commons_views-parade-boats-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "parade-boats",
+      "start": 786,
+      "end": 812
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-6",
+   "question": "commons_views-porch-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-7",
+   "question": "commons_views-porch-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c142-8",
+   "question": "commons_views-rail-yard-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 2
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c143-1",
+   "question": "choose-2de897aeff",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "A",
+     "E"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-1",
+   "question": "commons_views-ships-sail-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ships-sail",
+      "start": 1319,
+      "end": 1340
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-2",
+   "question": "commons_views-ships-sail-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-3",
+   "question": "commons_views-ships-sail-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ships-sail",
+      "start": 788,
+      "end": 818
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-4",
+   "question": "commons_views-ships-sail-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "ships-sail",
+      "start": 1125,
+      "end": 1150
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-5",
+   "question": "commons_views-ships-sail-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-6",
+   "question": "commons_views-station-a-02",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "66037"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-7",
+   "question": "commons_views-station-a-03",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "67020"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c144-8",
+   "question": "commons_views-station-a-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 4
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-1",
+   "question": "commons_walks-dusseldorf-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-2",
+   "question": "commons_walks-dusseldorf-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-3",
+   "question": "commons_walks-dusseldorf-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 113
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-4",
+   "question": "commons_walks-dusseldorf-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-5",
+   "question": "commons_walks-gdansk-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Gdańsk"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-6",
+   "question": "commons_walks-gdansk-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Jan Heweliusz"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-7",
+   "question": "commons_walks-gdansk-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c145-8",
+   "question": "commons_walks-gdansk-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-1",
+   "question": "commons_walks-gdansk-09",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-2",
+   "question": "commons_walks-gdansk-10",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 117
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-3",
+   "question": "commons_walks-gdansk-11",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-4",
+   "question": "commons_walks-toledo-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 3214,
+      "end": 3219
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-5",
+   "question": "commons_walks-toledo-05",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 3204,
+      "end": 3224
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-6",
+   "question": "commons_walks-toledo-06",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-toledo",
+      "start": 2799,
+      "end": 2802
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c146-7",
+   "question": "commons_walks-toledo-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Hostal Alcázar"
+   },
+   "sure": [
+    "medium"
+   ],
+   "problem": [
+    "The hostel sign (HOSTAL ALCÁZAR) has white letters on black boxes, whereas the adjacent hotel sign (HOTEL Conquista de Toledo) is black letters on white with a black horizontal box, so the description of 'black and white squares' does not strictly match a single sign."
+   ]
+  },
+  {
+   "packet": "c146-8",
+   "question": "commons_walks-toledo-08",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "E"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c147-1",
+   "question": "policefile-centre-holding",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c147-2",
+   "question": "policefile-centre-silver",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "centre-dash",
+      "start": 732,
+      "end": 751
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c147-3",
+   "question": "policefile-centre-suv",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "centre-dash",
+      "start": 514,
+      "end": 530
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c147-4",
+   "question": "policefile-centre-turn",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "centre-dash",
+      "start": 640,
+      "end": 645
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-1",
+   "question": "comind-change-kettle-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-2fc0aa53-front",
+      "start": 140.5,
+      "end": 144.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-2",
+   "question": "comind-change-kettle-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-2fc0aa53-front",
+      "start": 376.0,
+      "end": 379.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-3",
+   "question": "comind-change-mushroom-box",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-222861ac-front",
+      "start": 177.5,
+      "end": 178.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-4",
+   "question": "comind-change-orange-pack-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-5533b1d7-front",
+      "start": 912.0,
+      "end": 913.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-5",
+   "question": "comind-change-orange-pack-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-5533b1d7-front",
+      "start": 1131.5,
+      "end": 1133.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-6",
+   "question": "comind-change-red-pepper",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-5533b1d7-front",
+      "start": 480.5,
+      "end": 481.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-7",
+   "question": "comind-change-sauce-jar",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-01d63ce5-front",
+      "start": 168.0,
+      "end": 170.0
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c148-8",
+   "question": "comind-change-steel-mill",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "comind-9db1ea2e-front",
+      "start": 1039.5,
+      "end": 1040.5
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c149-1",
+   "question": "streetscene-stay-first-space",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 56
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c149-2",
+   "question": "streetscene-boot",
+   "version": 2,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "street-01",
+      "start": 394,
+      "end": 398
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c149-3",
+   "question": "choose-bb4c478837",
+   "version": 1,
+   "result": "partly",
+   "reply": {
+    "answer": [
+     "F",
+     "G"
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c149-5",
+   "question": "streetscene-seq-post-2",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c149-6",
+   "question": "streetscene-seq-post-3",
+   "version": 2,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c150-1",
+   "question": "commons_walks-plitvice-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c150-2",
+   "question": "commons_walks-bamberg-01",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bamberg",
+      "start": 663,
+      "end": 672
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c150-3",
+   "question": "commons_walks-bamberg-04",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Hotel Nepomuk"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c150-4",
+   "question": "commons_walks-bamberg-05",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "Heisse Maroni"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c150-5",
+   "question": "commons_walks-bamberg-06",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "walk-bamberg",
+      "start": 3344,
+      "end": 3349
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "The lifebuoy appears orange/red and dark grey or black rather than red and white, and is hung on a low wall in front of the building beside a banner."
+   ]
+  },
+  {
+   "packet": "c150-6",
+   "question": "commons_walks-bamberg-07",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-1",
+   "question": "policefile-seq-night-watching-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "night-body-1",
+      "start": 306,
+      "end": 354
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-2",
+   "question": "policefile-seq-night-watching-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-3",
+   "question": "policefile-seq-night-watching-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "no"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-4",
+   "question": "policefile-night-ambulance",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "night-dash",
+      "start": 591,
+      "end": 600
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-5",
+   "question": "policefile-night-colour",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-6",
+   "question": "policefile-night-door",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-7",
+   "question": "policefile-night-doors",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "night-body-2",
+      "start": 302,
+      "end": 345
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c152-8",
+   "question": "policefile-night-er",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-1",
+   "question": "policefile-night-hand",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-2",
+   "question": "policefile-night-hands",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-3",
+   "question": "policefile-night-lawyer",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "night-body-1",
+      "start": 428,
+      "end": 462
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-4",
+   "question": "policefile-night-lights",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "night-dash",
+      "start": 28,
+      "end": 30
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-5",
+   "question": "policefile-night-meanwhile",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-6",
+   "question": "policefile-night-paper",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c153-7",
+   "question": "policefile-night-stopping",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 33
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-1",
+   "question": "policefile-seq-platform-agent-1",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "platform-body-3",
+      "start": 136,
+      "end": 140
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-2",
+   "question": "policefile-seq-platform-agent-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-3",
+   "question": "policefile-seq-platform-agent-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-4",
+   "question": "policefile-seq-platform-agent-4",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-5",
+   "question": "policefile-platform-back",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "platform-body-1",
+      "start": 152,
+      "end": 161
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-6",
+   "question": "policefile-platform-brand",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "FALCK"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-7",
+   "question": "policefile-platform-gap",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 18
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c154-8",
+   "question": "policefile-platform-mother",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-1",
+   "question": "policefile-platform-report",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-2",
+   "question": "policefile-platform-tape",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "platform-body-3",
+      "start": 375,
+      "end": 378
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-3",
+   "question": "policefile-platform-torch",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-4",
+   "question": "policefile-platform-waiting",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-5",
+   "question": "policefile-platform-who",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c155-6",
+   "question": "policefile-platform-windows",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "platform-body-1",
+      "start": 72,
+      "end": 78
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-1",
+   "question": "policefile-store-arms",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-2",
+   "question": "policefile-store-bottles",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "D"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-3",
+   "question": "policefile-store-dog",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "store-dash-1",
+      "start": 79,
+      "end": 89
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-4",
+   "question": "policefile-store-entrance",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ],
+   "problem": [
+    "Options use old camera labels (store-dash-1/2, store-body-1) instead of patrol-p3.dash1/2 and patrol-p3.body1."
+   ]
+  },
+  {
+   "packet": "c156-5",
+   "question": "policefile-store-kerb",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "NO PARKING FIRE LANE"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-6",
+   "question": "policefile-store-leaving",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-7",
+   "question": "policefile-store-second",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c156-8",
+   "question": "policefile-store-tells",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "store-body-3",
+      "start": 72,
+      "end": 81
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c157-1",
+   "question": "policefile-store-trolleys",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-1",
+   "question": "policefile-park-baskets",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-2",
+   "question": "policefile-park-between",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": 421
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-3",
+   "question": "policefile-park-check",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-4",
+   "question": "policefile-park-doses",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "A"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-5",
+   "question": "policefile-park-eta",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-3",
+      "start": 380,
+      "end": 383
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-6",
+   "question": "policefile-park-order",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-7",
+   "question": "policefile-park-path",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-2",
+      "start": 34,
+      "end": 45
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c158-8",
+   "question": "policefile-park-record",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-2",
+      "start": 142,
+      "end": 147
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-1",
+   "question": "policefile-park-stretcher",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-2",
+      "start": 1230,
+      "end": 1241
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-2",
+   "question": "policefile-park-toys",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-2",
+      "start": 1223,
+      "end": 1227
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-3",
+   "question": "policefile-park-why",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "C"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-4",
+   "question": "policefile-seq-park-leaving-1",
+   "version": 1,
+   "result": "differ",
+   "reply": {
+    "ranges": [
+     {
+      "clip": "park-body-2",
+      "start": 1306,
+      "end": 1322
+     }
+    ]
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-5",
+   "question": "policefile-seq-park-leaving-2",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "B"
+   },
+   "sure": [
+    "high"
+   ]
+  },
+  {
+   "packet": "c159-6",
+   "question": "policefile-seq-park-leaving-3",
+   "version": 1,
+   "result": "agree",
+   "reply": {
+    "answer": "yes"
+   },
+   "sure": [
+    "high"
+   ]
+  }
+ ],
+ "date": "2027-01-01"
+}

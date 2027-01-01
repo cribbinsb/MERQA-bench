@@ -86,3 +86,25 @@
 {"question": "mnnit-pink-bagged", "version": 1, "date": "2026-12-31", "verifier": "gemini-helium-medium-803cdd3c", "run": "2026-12-31-51a3aac5", "packet": "c48-6", "verdict": "right"}
 {"question": "mnnit-striped-pockets", "version": 1, "date": "2026-12-31", "verifier": "gemini-helium-medium-803cdd3c", "run": "2026-12-31-51a3aac5", "packet": "c48-7", "verdict": "right"}
 {"question": "mnnit-left-pocket", "version": 1, "date": "2026-12-31", "verifier": "gemini-helium-medium-803cdd3c", "run": "2026-12-31-51a3aac5", "packet": "c48-8", "verdict": "right"}
+{"question": "mnnit-cutter", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-1", "verdict": "right"}
+{"question": "mnnit-bag-pocket", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-2", "verdict": "right"}
+{"question": "mnnit-seq-putting-back-1", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-3", "verdict": "right"}
+{"question": "mnnit-seq-putting-back-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-4", "verdict": "right"}
+{"question": "mnnit-seq-putting-back-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-5", "verdict": "right"}
+{"question": "mnnit-seq-putting-back-4", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-6", "verdict": "right"}
+{"question": "mnnit-first-look", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c037-7", "verdict": "differs", "note": "It answered: D."}
+{"question": "mnnit-seq-pockets-1", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-1", "verdict": "right"}
+{"question": "mnnit-seq-pockets-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-2", "verdict": "right"}
+{"question": "mnnit-seq-pockets-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-3", "verdict": "right"}
+{"question": "mnnit-seq-pockets-4", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-4", "verdict": "right"}
+{"question": "mnnit-seq-spill-1", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-5", "verdict": "right"}
+{"question": "mnnit-seq-spill-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-6", "verdict": "right"}
+{"question": "mnnit-seq-spill-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-7", "verdict": "right"}
+{"question": "mnnit-seq-spill-4", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c043-8", "verdict": "right"}
+{"question": "mnnit-seq-second-thoughts-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-2", "verdict": "right"}
+{"question": "mnnit-seq-second-thoughts-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-3", "verdict": "right"}
+{"question": "mnnit-seq-second-thoughts-4", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-4", "verdict": "right"}
+{"question": "mnnit-seq-rucksack-1", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-5", "verdict": "right"}
+{"question": "mnnit-seq-rucksack-2", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-6", "verdict": "right"}
+{"question": "mnnit-seq-rucksack-3", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-7", "verdict": "right"}
+{"question": "mnnit-seq-rucksack-4", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c073-8", "verdict": "right"}
