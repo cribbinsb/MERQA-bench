@@ -345,21 +345,21 @@
    "parts": [
     {
      "type": "short_answer",
-     "q": "Before the blind water tasting on day 3, which brand did Shure say was their favourite?",
+     "q": "After the blind water tasting on day 3, what decided who had won?",
      "rule": "Answer in a few words, with one answer only.",
-     "value": "Yibao (C'estbon)",
+     "value": "Whose phone had the most battery left",
      "accept": [
-      "yibao|yi|cestbon|c'estbon|estbon|怡宝"
+      "battery|batteries|charge|charged|power"
      ],
      "reject": [
-      "nongfu|wahaha|ganten|baisui|genki|yuanqi|evian"
+      "scissors|dice|vote|another round"
      ],
      "views": [
       [
        [
         "ego-jake-3-11172702",
-        1462,
-        1480
+        2340,
+        2368
        ]
       ]
      ],
@@ -368,13 +368,43 @@
      ],
      "steps": [
       "find",
-      "find"
+      "follow"
      ],
      "combine": false
     },
     {
      "type": "count",
-     "q": "Which cup turned out to have it in?",
+     "q": "How many people had tied for the best score?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "views": [
+      [
+       [
+        "ego-jake-3-11172702",
+        2240,
+        2275
+       ]
+      ]
+     ],
+     "any": true,
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "count",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "Jake gave the wrong brand for one cup when reading out the answers, then put it right. Which cup?",
      "rule": "Give the cup's number.",
      "value": 5,
      "any": true,
@@ -382,7 +412,7 @@
       [
        [
         "ego-jake-3-11172702",
-        2183,
+        2155,
         2197
        ]
       ]
@@ -393,7 +423,8 @@
      ],
      "steps": [
       "find",
-      "find"
+      "find",
+      "compare"
      ],
      "combine": false,
      "builds_on": [
@@ -402,7 +433,7 @@
     },
     {
      "type": "short_answer",
-     "q": "What had Jake first told everyone was in that cup?",
+     "q": "What had Jake first said was in it?",
      "rule": "Give the brand, with one answer only.",
      "value": "Wahaha",
      "accept": [
@@ -430,55 +461,26 @@
      ],
      "combine": false,
      "builds_on": [
-      2
-     ]
-    },
-    {
-     "type": "count",
-     "q": "How many people tied for the best score?",
-     "rule": "Give a whole number.",
-     "value": 3,
-     "views": [
-      [
-       [
-        "ego-jake-3-11172702",
-        2240,
-        2275
-       ]
-      ]
-     ],
-     "any": true,
-     "complete": "watched",
-     "needs": [
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "count",
-      "compare"
-     ],
-     "combine": false,
-     "builds_on": [
-      1
+      3
      ]
     },
     {
      "type": "short_answer",
-     "q": "What settled the tie?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "Whose phone had the most battery left",
+     "q": "And what was really in it?",
+     "rule": "Give the brand, with one answer only.",
+     "value": "Yibao (C'estbon)",
      "accept": [
-      "battery|batteries|charge|charged|power"
+      "yibao|yi|cestbon|c'estbon|estbon|怡宝"
      ],
      "reject": [
-      "scissors|dice|vote|another round"
+      "nongfu|wahaha|ganten|baisui|genki|yuanqi|evian"
      ],
      "views": [
       [
        [
         "ego-jake-3-11172702",
-        2340,
-        2368
+        2183,
+        2197
        ]
       ]
      ],
@@ -487,10 +489,12 @@
      ],
      "steps": [
       "find",
-      "find"
+      "find",
+      "compare"
      ],
      "combine": false,
      "builds_on": [
+      3,
       4
      ]
     }
@@ -507,35 +511,18 @@
    "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
    "parts": [
     {
-     "type": "short_answer",
-     "q": "Cooking on the evening of day 1, Alice gets somebody to take her bracelet off so it won't get wet. Who?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "Tasha",
-     "accept": [
-      "tasha"
+     "type": "find_one",
+     "q": "Cooking on the evening of day 1, Alice has her bracelet taken off so that it won't get wet. When does she put it back on?",
+     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
+     "in_words": "Alice puts her bracelet and rings back on",
+     "at_utc": [
+      "2000-01-01T20:36:21Z",
+      "2000-01-01T20:36:28Z"
      ],
-     "reject": [
-      "jake",
-      "alice",
-      "lucia",
-      "katrina",
-      "shure",
-      "choiszt|nicous|violet|jack|visitor"
+     "seen_on": [
+      "ego-alice-1-20000000"
      ],
-     "views": [
-      [
-       [
-        "ego-tasha-1-19024314",
-        2288,
-        2296
-       ],
-       [
-        "ego-alice-1-19024000",
-        2288,
-        2296
-       ]
-      ]
-     ],
+     "within": 10,
      "needs": [
       "image",
       "motion",
@@ -543,9 +530,10 @@
      ],
      "steps": [
       "find",
+      "find",
       "follow"
      ],
-     "combine": true
+     "combine": false
     },
     {
      "type": "short_answer",
@@ -614,35 +602,8 @@
      ]
     },
     {
-     "type": "find_one",
-     "q": "When did she put the bracelet back on?",
-     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
-     "in_words": "Alice puts her bracelet and rings back on",
-     "at_utc": [
-      "2000-01-01T20:36:21Z",
-      "2000-01-01T20:36:28Z"
-     ],
-     "seen_on": [
-      "ego-alice-1-20000000"
-     ],
-     "within": 10,
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find",
-      "find",
-      "follow"
-     ],
-     "combine": false,
-     "builds_on": [
-      1
-     ]
-    },
-    {
      "type": "short_answer",
-     "q": "What fell out when she next opened the fridge?",
+     "q": "What fell out when she next opened the fridge, after putting it back on?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "A carton of milk",
      "accept": [
@@ -670,7 +631,7 @@
      ],
      "combine": false,
      "builds_on": [
-      4
+      1
      ]
     }
    ]
@@ -681,7 +642,7 @@
    "only": [
     "hdepic-p01-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers.",
    "parts": [
     {
      "type": "count",
@@ -1013,7 +974,7 @@
    "only": [
     "hdepic-p02-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers.",
    "parts": [
     {
      "type": "short_answer",
@@ -1186,32 +1147,8 @@
    "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
    "parts": [
     {
-     "type": "find_one",
-     "q": "Two people are getting ready to make spring rolls. When does one of them scald a hand?",
-     "rule": "Give the moment as a range on either camera.",
-     "in_words": "Hot water splashes over one cook's hand",
-     "within": 8,
-     "views": [
-      [
-       [
-        "comind-4fbe9724-back",
-        1356,
-        1362
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find"
-     ],
-     "combine": false
-    },
-    {
      "type": "short_answer",
-     "q": "Which of the two had last filled the kettle that water came from?",
+     "q": "Two people are getting ready to make spring rolls when hot water splashes over one cook's hand. Which of the two had last filled the kettle it came from?",
      "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
      "value": "The one in the chunky grey-beige jumper and light blue jeans",
      "accept": [
@@ -1241,48 +1178,11 @@
       "follow",
       "describe"
      ],
-     "combine": true,
-     "builds_on": [
-      1
-     ]
+     "combine": true
     },
     {
      "type": "short_answer",
-     "q": "Where had they found it when they went to fill it?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "On the counter to the right of the hob",
-     "accept": [
-      "right|beside|next|near|by|side hob|stove|cooker|oven|cooktop|stovetop|pan"
-     ],
-     "reject": [
-      "left|cupboard|sink|table|shelf"
-     ],
-     "views": [
-      [
-       [
-        "comind-4fbe9724-back",
-        1038,
-        1046
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion",
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow"
-     ],
-     "combine": false,
-     "builds_on": [
-      2
-     ]
-    },
-    {
-     "type": "short_answer",
-     "q": "Who had left it there?",
+     "q": "They'd had to look for the kettle first. Who had left it where it was found?",
      "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
      "value": "The one who got scalded, in a striped T-shirt and dark blue jeans",
      "accept": [
@@ -1308,39 +1208,6 @@
       "find",
       "follow",
       "describe"
-     ],
-     "combine": false,
-     "builds_on": [
-      3
-     ]
-    },
-    {
-     "type": "duration",
-     "q": "How long was the hurt person told to keep the hand under the tap?",
-     "rule": "Answer in minutes.",
-     "value": 10,
-     "unit": "minutes",
-     "within": 0.5,
-     "views": [
-      [
-       [
-        "comind-4fbe9724-back",
-        1434,
-        1444
-       ],
-       [
-        "comind-4fbe9724-front",
-        1434,
-        1444
-       ]
-      ]
-     ],
-     "needs": [
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow"
      ],
      "combine": false,
      "builds_on": [
@@ -1411,102 +1278,8 @@
      "combine": false
     },
     {
-     "type": "list",
-     "q": "After that, three different things cover the pan, one after another. Give them in order.",
-     "rule": "Give a list with one entry for each, and nothing else.",
-     "ordered": true,
-     "value": [
-      "A small metal lid",
-      "The lid of the rice pot",
-      "A white dinner plate"
-     ],
-     "accept": [
-      [
-       "small|smaller|little|metal|steel|silver lid|cover"
-      ],
-      [
-       "rice|other|bigger|larger|large|big|pot|saucepan lid|cover"
-      ],
-      [
-       "plate|dish"
-      ]
-     ],
-     "views": [
-      [
-       [
-        "comind-5533b1d7-front",
-        1638,
-        1650
-       ]
-      ],
-      [
-       [
-        "comind-5533b1d7-front",
-        1904,
-        1912
-       ]
-      ],
-      [
-       [
-        "comind-5533b1d7-front",
-        1974,
-        1984
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion",
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow",
-      "order",
-      "describe"
-     ],
-     "combine": false,
-     "builds_on": [
-      1
-     ]
-    },
-    {
      "type": "short_answer",
-     "q": "The first of those had been tried on something else, long before. What was wrong with it there?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "It was too small for the rice pot",
-     "accept": [
-      "small|smaller|narrow|fit|little|size"
-     ],
-     "reject": [
-      "big|large|dirty|hot|broken"
-     ],
-     "views": [
-      [
-       [
-        "comind-5533b1d7-front",
-        366,
-        394
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion",
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow"
-     ],
-     "combine": false,
-     "builds_on": [
-      2
-     ]
-    },
-    {
-     "type": "short_answer",
-     "q": "While that first batch was out, a cup was fetched for a sauce and later put away unused. Which sauce?",
+     "q": "While it was out, a cup was fetched to mix a sauce in. Which sauce?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "Sriracha mayo",
      "accept": [
@@ -1541,7 +1314,7 @@
     },
     {
      "type": "short_answer",
-     "q": "What did they settle on instead?",
+     "q": "In the end, who did they decide would mix it?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "Everyone could mix their own",
      "accept": [
@@ -1573,37 +1346,34 @@
      ],
      "combine": false,
      "builds_on": [
-      4
+      2
      ]
-    }
-   ]
-  },
-  {
-   "id": "kitchen-mousse",
-   "footage": "comind",
-   "only": [
-    "comind-9a667685-"
-   ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet.",
-   "parts": [
+    },
     {
      "type": "count",
-     "q": "Two people make chocolate mousse. How many separate times do they turn the bowl of whipped egg whites upside down to test it?",
+     "q": "After the first batch went back in, how many different things were used to cover the pan, one after another?",
      "rule": "Give a whole number.",
-     "value": 2,
+     "value": 3,
      "views": [
       [
        [
-        "comind-9a667685-front",
-        1010,
-        1015
+        "comind-5533b1d7-front",
+        1638,
+        1650
        ]
       ],
       [
        [
-        "comind-9a667685-front",
-        1058,
-        1068
+        "comind-5533b1d7-front",
+        1904,
+        1912
+       ]
+      ],
+      [
+       [
+        "comind-5533b1d7-front",
+        1974,
+        1984
        ]
       ]
      ],
@@ -1614,47 +1384,28 @@
      ],
      "steps": [
       "find",
-      "find",
-      "count"
-     ],
-     "combine": false
-    },
-    {
-     "type": "short_answer",
-     "q": "What had been whisked in that same bowl earlier?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "The egg yolks and sugar",
-     "accept": [
-      "yolk|yolks|yellow|yellows"
-     ],
-     "reject": [
-      "cream|creme|butter|chocolate"
-     ],
-     "views": [
-      [
-       [
-        "comind-9a667685-front",
-        427,
-        528
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find",
-      "follow"
+      "follow",
+      "count",
+      "compare"
      ],
      "combine": false,
      "builds_on": [
       1
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "kitchen-mousse",
+   "footage": "comind",
+   "only": [
+    "comind-9a667685-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. For the part that asks about something that didn't happen, Claude looked at a still every 4 seconds of everything it covers, on both cameras.",
+   "parts": [
     {
      "type": "short_answer",
-     "q": "What did they say the whites would only do if the bowl was clean?",
+     "q": "Two people making chocolate mousse talk about washing a bowl before they whip egg whites in it. What do they say the whites will only do if it's clean?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "Foam up",
      "accept": [
@@ -1679,10 +1430,7 @@
       "find",
       "follow"
      ],
-     "combine": false,
-     "builds_on": [
-      2
-     ]
+     "combine": false
     },
     {
      "type": "duration",
@@ -1722,22 +1470,923 @@
      ]
     },
     {
+     "type": "find_one",
+     "q": "When does the mousse go into the fridge?",
+     "rule": "Give the moment as a range on either camera.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meet-robot",
+   "footage": "notsofar",
+   "only": [
+    "notsofar-mtg-3204",
+    "notsofar-mtg-3205"
+   ],
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet.",
+   "parts": [
+    {
      "type": "short_answer",
-     "q": "What is the last ingredient scooped into it with?",
+     "q": "A company making robots for kitchens gives its robot a nickname. Which famous person are they thinking of?",
      "rule": "Answer in a few words, with one answer only.",
-     "value": "A beater from the electric mixer",
+     "value": "Jamie Oliver",
      "accept": [
-      "beater|beaters|whisk|whisks|mixer"
+      "jamie|oliver"
      ],
      "reject": [
-      "spoon|spatula|ladle|fork"
+      "gordon|ramsay|susan|jeeves|james"
      ],
      "views": [
       [
        [
-        "comind-9a667685-front",
-        1516,
-        1526
+        "notsofar-mtg-32050",
+        99,
+        129
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What do they want it to have in place of a face?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A screen",
+     "accept": [
+      "screen|display|monitor"
+     ],
+     "reject": [
+      "shelf|shelves|oven|tray"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32050",
+        266,
+        281
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "They later plan a stand at a big expo. Somebody leaves that meeting to take a call. Once back, what do they want the robot to carry for people to take away?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Flyers",
+     "accept": [
+      "flyer|flyers|flier|fliers|leaflet|leaflets|brochure|brochures|pamphlet|pamphlets"
+     ],
+     "reject": [
+      "sandwich|sandwiches|food|qr"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32051",
+        114,
+        119
+       ],
+       [
+        "notsofar-mtg-32051",
+        187,
+        221
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Why can't they have the stand on a corner?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Its place was already fixed, as that's settled a year ahead",
+     "accept": [
+      "year|advance|fixed|settled|decided|booked|set|established|assigned|allocated|arranged|already"
+     ],
+     "reject": [
+      "money|expensive|cost|stair|stairs"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32051",
+        325,
+        338
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "At the meeting about renting out kitchens, what else is it said to have been trained to do, besides cook?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Clean",
+     "accept": [
+      "clean|cleaning|cleans"
+     ],
+     "reject": [
+      "serve|chop|drive"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32054",
+        153,
+        160
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meet-uncle",
+   "footage": "notsofar",
+   "only": [
+    "notsofar-mtg-3204",
+    "notsofar-mtg-3205"
+   ],
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "At a meeting of a company that makes kitchen robots, somebody puts forward a relative's firm. What does the firm do?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Cleaning",
+     "accept": [
+      "clean|cleaning|cleaner|cleaners"
+     ],
+     "reject": [
+      "delivery|insurance|repair|repairs"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32055",
+        65,
+        84
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "They own up later that it was a lie. What does the relative really want?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A job",
+     "accept": [
+      "job|work|employment"
+     ],
+     "reject": [
+      "money|loan|house"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32055",
+        293,
+        304
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "In another meeting, the same person asks to bring a pet to work. What kind of animal is it?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "An iguana",
+     "accept": [
+      "iguana|lizard"
+     ],
+     "reject": [
+      "dog|cat|parrot"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32053",
+        76,
+        92
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What's the pet called?",
+     "rule": "Give its name.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Why does that same person want the company's main office moved?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The long drive in from the suburbs, in heavy traffic",
+     "accept": [
+      "traffic|commute|commuting|drive|driving|journey"
+     ],
+     "reject": [
+      "iguana|airport|restaurant|restaurants"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32042",
+        14,
+        38
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meet-refund",
+   "footage": "notsofar",
+   "only": [
+    "notsofar-mtg-3204",
+    "notsofar-mtg-3205"
+   ],
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A shop complains to the makers of a kitchen robot that it throws food about in customers' homes. What does one of the makers want to know first, because of insurance?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Whether anybody's been hurt",
+     "accept": [
+      "hurt|injured|injury|injuries|harmed|wounded"
+     ],
+     "reject": [
+      "damage|damaged|broken"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32048",
+        111,
+        117
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "count",
+     "q": "How many customers has the shop already paid back?",
+     "rule": "Give a whole number.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "count"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "How many of the shop's customers are said to be particularly unhappy?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "any": true,
+     "views": [
+      [
+       [
+        "notsofar-mtg-32048",
+        297,
+        304
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "When does one customer need a repair, outside the hours the makers offer?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "On Sunday morning",
+     "accept": [
+      "sunday"
+     ],
+     "reject": [
+      "saturday|monday|friday|evening"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32048",
+        310,
+        327
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What does somebody guess they want it to cook then?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Pancakes",
+     "accept": [
+      "pancake|pancakes"
+     ],
+     "reject": [
+      "egg|eggs|waffle|waffles"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32048",
+        323,
+        332
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meet-interview",
+   "footage": "notsofar",
+   "only": [
+    "notsofar-mtg-3204",
+    "notsofar-mtg-3205"
+   ],
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "count",
+     "q": "Somebody being interviewed for a job is asked whether they're related to a man the interviewer knew in Illinois. How many people had they once supervised?",
+     "rule": "Give a whole number.",
+     "value": 2,
+     "any": true,
+     "views": [
+      [
+       [
+        "notsofar-mtg-32046",
+        59,
+        71
+       ],
+       [
+        "notsofar-mtg-32046",
+        133,
+        142
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What job were they being interviewed for?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Floor manager of the company's showroom",
+     "accept": [
+      "floor manager|managing|management",
+      "showroom manager|managing|management"
+     ],
+     "reject": [
+      "marketing|chef|cook"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32046",
+        8,
+        30
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "How much pay were they offered?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "count",
+     "q": "When that company planned who to hire, how many salespeople did they reckon it would need there?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "any": true,
+     "views": [
+      [
+       [
+        "notsofar-mtg-32045",
+        92,
+        111
+       ]
+      ]
+     ],
+     "complete": "watched",
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Which website did somebody tell them to forget, as a place to look for people?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "LinkedIn",
+     "accept": [
+      "linkedin"
+     ],
+     "reject": [
+      "facebook|indeed|tiktok|youtube"
+     ],
+     "views": [
+      [
+       [
+        "notsofar-mtg-32045",
+        184,
+        193
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lesson-console",
+   "footage": "holoassist",
+   "only": [
+    "holo-z106-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Somebody in headset glasses is told to change a Nintendo Switch's game card. Which older console do they compare the card with?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The Game Boy",
+     "accept": [
+      "game boy",
+      "gameboy"
+     ],
+     "reject": [
+      "playstation|xbox|wii"
+     ],
+     "views": [
+      [
+       [
+        "holo-z106-08",
+        206,
+        252
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "Which game was on the card they took out?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Super Mario",
+     "accept": [
+      "mario"
+     ],
+     "reject": [
+      "zelda|pokemon|tetris"
+     ],
+     "views": [
+      [
+       [
+        "holo-z106-08",
+        236,
+        250
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The same person is taught to use a big printer. What does the teacher tell them to switch on by mistake, before the printer?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The camera",
+     "accept": [
+      "camera"
+     ],
+     "reject": [
+      "light|computer|coffee"
+     ],
+     "views": [
+      [
+       [
+        "holo-z106-05",
+        6,
+        15
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they change that printer's yellow cartridge?",
+     "rule": "Give the moment as a range on the recording.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "At the coffee machine, where do they tip the used capsules?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Into a bin in a drawer under the worktop",
+     "accept": [
+      "bin|drawer|trash|rubbish|garbage|waste"
+     ],
+     "reject": [
+      "sink|cup|recycling"
+     ],
+     "views": [
+      [
+       [
+        "holo-z106-04",
+        99,
+        108
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drive-arcade",
+   "footage": "l2d",
+   "only": [
+    "l2d-1-250"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 8 seconds of the whole drive.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A test car pulls out of a side road opposite some small shops, with a red flag and a green flag outside. What name is over the entrance?",
+     "rule": "Give the name as it's written.",
+     "value": "RODGAU-PASSAGE",
+     "accept": [
+      "rodgau passage",
+      "rodgaupassage"
+     ],
+     "views": [
+      [
+       [
+        "l2d-1-250",
+        410,
+        430
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false
+    },
+    {
+     "type": "find_one",
+     "q": "When does the car next come past those shops?",
+     "rule": "Give the moment as a range on the recording.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "Out among open fields, it's stuck at a red light while the lane beside it gets to go. About how long does it stand there?",
+     "rule": "Answer in seconds.",
+     "value": 65,
+     "unit": "seconds",
+     "within": 6,
+     "views": [
+      [
+       [
+        "l2d-1-250",
+        748,
+        814
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What colour is the container on the first lorry that goes past it there?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Green",
+     "accept": [
+      "green"
+     ],
+     "reject": [
+      "white|red|blue"
+     ],
+     "views": [
+      [
+       [
+        "l2d-1-250",
+        774,
+        779
        ]
       ]
      ],
@@ -1752,17 +2401,583 @@
      ],
      "combine": false,
      "builds_on": [
-      4
+      3
      ]
     },
     {
      "type": "find_one",
-     "q": "When does the mousse go into the fridge?",
-     "rule": "Give the moment as a range on either camera.",
+     "q": "When does it pull up for the last time, in a back lane behind a small red car?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "The car stops in a lane, with a small red car parked ahead",
+     "within": 8,
+     "views": [
+      [
+       [
+        "l2d-1-250",
+        1432,
+        1440
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-footbridge",
+   "footage": "commons_walks",
+   "only": [
+    "walk-gdansk"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "On an evening walk, when does the person filming start over a footbridge with a big lit wheel straight ahead?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "The camera goes up a footbridge, towards a white and pink wheel",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-gdansk",
+        2206,
+        2222
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "find_first",
+     "q": "When had that wheel first come into view?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "The lit wheel comes into view across the water",
+     "complete": "watched",
+     "views": [
+      [
+       [
+        "walk-gdansk",
+        2081,
+        2092
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Just after that, the camera turned to a white boat close by. What name is on it?",
+     "rule": "Give the name as it's written.",
+     "value": "ONYX",
+     "accept": [
+      "onyx"
+     ],
+     "views": [
+      [
+       [
+        "walk-gdansk",
+        2093,
+        2101
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they walk back over that footbridge?",
+     "rule": "Give the moment as a range on the recording.",
      "complete": "watched",
      "needs": [
       "image",
       "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Later they come to a big building lit up gold, by the water. When do they go in under its arch?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "They go through an arch in the gold-lit building, with a tower ahead",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-gdansk",
+        3040,
+        3056
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-columns",
+   "footage": "commons_walks",
+   "only": [
+    "walk-toledo"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "On a wet walk through an old hill town, when does the person filming go into a courtyard ringed with stone columns, where boards of photos are on show?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "They go in through the gate and round the courtyard",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-toledo",
+        2372,
+        2430
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "What's next to the potted palm in there?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A statue of somebody in a red-brown cloak",
+     "accept": [
+      "statue|sculpture|figure"
+     ],
+     "reject": [
+      "fountain|piano|bicycle"
+     ],
+     "views": [
+      [
+       [
+        "walk-toledo",
+        2388,
+        2399
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Just before that, they'd crossed a square with a row of parked cars. When do they come back to that square?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "They come out of a lane into the same square again",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-toledo",
+        3201,
+        3226
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "And when do they go back into the courtyard?",
+     "rule": "Give the moment as a range on the recording.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk-panel",
+   "footage": "commons_walks",
+   "only": [
+    "walk-berlin"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "On a long walk through a city in the rain, when does the person filming go through a huge stone gate with a chariot and horses on top?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "They walk between the columns of the gate",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-berlin",
+        3217,
+        3233
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "Later they stop at a glass panel by the road. What does the photo at its top show?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The same gate, years ago",
+     "accept": [
+      "gate|brandenburg"
+     ],
+     "reject": [
+      "reichstag|parliament|church|bridge"
+     ],
+     "views": [
+      [
+       [
+        "walk-berlin",
+        3690,
+        3702
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Which two years are printed above the photo?",
+     "rule": "Give both years.",
+     "value": "1961 and 1989",
+     "accept": [
+      "1961 1989"
+     ],
+     "views": [
+      [
+       [
+        "walk-berlin",
+        3690,
+        3702
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "text"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "Soon after, when do they first walk in among grey blocks that are taller than they are?",
+     "rule": "Give the moment as a range on the recording.",
+     "in_words": "Tall grey blocks close in on both sides of the path",
+     "within": 8,
+     "views": [
+      [
+       [
+        "walk-berlin",
+        3910,
+        3928
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": false,
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visit-owner",
+   "footage": "policefile",
+   "only": [
+    "visit-body"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on. Two speech recognisers were run over the whole recording. Nobody has listened to it yet.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Officers come to a house to inspect how a dog is kept, and have to wait for its owner. Whose house does the man at the door say it is?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "His son's",
+     "accept": [
+      "son|sons"
+     ],
+     "reject": [
+      "daughter|daughters|parents|wife"
+     ],
+     "views": [
+      [
+       [
+        "visit-body",
+        152,
+        163
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false
+    },
+    {
+     "type": "short_answer",
+     "q": "And whose does the dog's owner say it is?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Their parents'",
+     "accept": [
+      "parent|parents|mother|father|mum|mom|dad"
+     ],
+     "reject": [
+      "son|brother|landlord"
+     ],
+     "views": [
+      [
+       [
+        "visit-body",
+        294,
+        304
+       ]
+      ],
+      [
+       [
+        "visit-body",
+        1473,
+        1477
+       ]
+      ]
+     ],
+     "any": true,
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "compare"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What's the dog called?",
+     "rule": "Give its name.",
+     "value": "cant_tell",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion",
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "On which day had officers already tried to check that everything was ready?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Wednesday",
+     "accept": [
+      "wednesday"
+     ],
+     "reject": [
+      "monday|tuesday|thursday|friday|saturday|sunday|yesterday"
+     ],
+     "views": [
+      [
+       [
+        "visit-body",
+        1073,
+        1079
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": false,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "The owner says there's still time left that day. What time does somebody say it is?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "3:50",
+     "accept": [
+      "350",
+      "3 50",
+      "15 50",
+      "1550",
+      "ten|10 four|4"
+     ],
+     "reject": [
+      "five",
+      "5 o'clock"
+     ],
+     "views": [
+      [
+       [
+        "visit-body",
+        1868,
+        1876
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
      ],
      "steps": [
       "find",
