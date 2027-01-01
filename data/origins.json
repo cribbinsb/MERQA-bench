@@ -592,6 +592,126 @@
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
  },
+ "alerts-pie": {
+  "name": "Standing alerts: PIE",
+  "url": "https://github.com/aras62/PIE",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "PIE's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT"
+ },
+ "alerts-roundabout": {
+  "name": "Standing alerts: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "alerts-starss23": {
+  "name": "Standing alerts: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "STARSS23's sound labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "alerts-notsofar": {
+  "name": "Standing alerts: NOTSOFAR-1",
+  "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "NOTSOFAR-1's transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-kabr": {
+  "name": "Standing alerts: KABR",
+  "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "KABR's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
+ },
+ "alerts-okutama": {
+  "name": "Standing alerts: Okutama-Action",
+  "url": "https://github.com/miquelmarti/Okutama-Action",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Okutama-Action's labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC-SA 3.0"
+ },
+ "alerts-hdepic": {
+  "name": "Standing alerts: HD-EPIC",
+  "url": "https://hd-epic.github.io/site",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HD-EPIC's labels and narrations",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "alerts-holoassist": {
+  "name": "Standing alerts: HoloAssist",
+  "url": "https://holoassist.github.io",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "HoloAssist's labels and transcripts",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "alerts-comind": {
+  "name": "Standing alerts: CoMind",
+  "url": "https://comind.ethz.ch/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The same as the \"find every time\" and yes or no questions that they come from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY 4.0"
+ },
+ "alerts-mnnit": {
+  "name": "Standing alerts: MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "An AI model watched every clip and wrote down what each person picked up and where it went. Claude looked at still frames, and used only what they also showed. The dataset only says whether each clip has shoplifting in it, and we didn't use that as an answer.",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
+ "alerts-astoria": {
+  "name": "Standing alerts: Astoria",
+  "url": "https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The same as the yes or no question that it comes from: an AI model's record of the footage, checked against the video again",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC-SA 4.0"
+ },
+ "alerts-meva_uav": {
+  "name": "Standing alerts: MEVA drone footage",
+  "url": "https://mevadata.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "MEVA's activity labels and the drones' recorded positions",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-commons_walks": {
+  "name": "Standing alerts: walks and drives from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at a still from every 12 to 15 seconds of each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, and each one's page on Commons names its author"
+ },
+ "alerts-commons_views": {
+  "name": "Standing alerts: journeys and events from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 3.0, except the Yurikamome one, which is CC BY 4.0. Each one's page on Commons names its author"
+ },
+ "alerts-commons_sharealike": {
+  "name": "Standing alerts: share-alike videos from Commons",
+  "url": "https://commons.wikimedia.org/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "Claude looked at stills from all through each recording, and at more of them around every answer. For things that never happen, an object detector went through it too",
+  "changed": "The dataset has no such rules. We made them from our own questions about the footage, whose answers cover all of it.",
+  "terms": "CC BY-NC 4.0 for our wording. Each video has its own licence, given with it. Most are share-alike, CC BY-SA 4.0 or 3.0, and the rest are CC BY 3.0 or CC0. The share-alike videos, and our converted copies of them, stay under that same licence. Each one's page on Commons names its author"
+ },
  "holoassist-written": {
   "name": "Written for MERQA-bench",
   "wrote": "Claude (an AI model), from HoloAssist's labels",
@@ -620,7 +740,7 @@
   "answers": "NOTSOFAR-1's transcripts. Professional transcribers made them from microphones worn by the speakers. For most meetings, two worked separately and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
   "changed": "The dataset has no questions. We chose parts that start and end in silence and have no unclear words, took out the marks for noises and broken-off words, and replaced the speakers' names with letters.",
   "terms": "CC BY-NC 4.0 for our wording. The transcripts are CC BY 4.0"
-  },
+ },
  "meva-doors": {
   "name": "Doors, flow and gatherings in MEVA",
   "url": "https://mevadata.org/",
