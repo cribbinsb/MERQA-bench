@@ -63,6 +63,30 @@
   "changed": "The dataset has no questions. We made them from the labels and the footage.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
  },
+ "edinburgh_office": {
+  "name": "University of Edinburgh office monitoring",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at. A person detector was run to look for mistakes in the labels.",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "edinburgh_office-safety": {
+  "name": "University of Edinburgh office monitoring: safety questions",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at. A person detector was run to look for mistakes in the labels.",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "edinburgh_ceilidh": {
+  "name": "University of Edinburgh ceilidh dances",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/CEILIDHDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which mark where each dancer is in every picture, and still frames that Claude looked at",
+  "changed": "The set has no questions. We wrote them from the labels and the footage.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
  "commons_walks": {
   "name": "City walks and drives from Wikimedia Commons",
   "url": "https://commons.wikimedia.org/",
@@ -628,6 +652,22 @@
   "answers": "The people crossing that we found in the dataset's labels, and in a person detector's results over all the footage",
   "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-SA 4.0"
+ },
+ "alerts-edinburgh_office": {
+  "name": "Standing alerts: University of Edinburgh office monitoring",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at",
+  "changed": "The set has no such rules. We wrote them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
+ },
+ "alerts-edinburgh_office-safety": {
+  "name": "Standing alerts: University of Edinburgh office monitoring, safety",
+  "url": "https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/",
+  "wrote": "Claude (an AI model)",
+  "answers": "The set's own labels, which say how many people are in the room in every picture, and still frames that Claude looked at",
+  "changed": "The set has no such rules. We wrote them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage and its labels are CC BY-NC-SA 3.0"
  },
  "holoassist-written": {
   "name": "Written for MERQA-bench",

@@ -24,11 +24,11 @@ WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
     "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
-    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
+    "edinburgh_ceilidh": "Edinburgh ceilidh", "edinburgh_office": "Edinburgh offices", "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "fire_alarms": "Fire alarms", "mixed_sounds": "Synthetic alarms and gunshots", "room_fires": "Test-room fires", "trauma_room": "Trauma room", "wildfires": "Wildfire cameras", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
-SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
+SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "edinburgh_office-safety", "wildfires", "room_fires", "trauma_room", "fire_alarms", "mixed_sounds", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
