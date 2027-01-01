@@ -58,18 +58,17 @@ class Maker:
         return (out - out.min()) / (out.max() - out.min())
 
     def spots(self, f):
-        """Round spots of many sizes, as (distance inside the edge, when each comes)."""
-        np = self.np
-        rng, m, when = f["rng"], np.zeros((self.h, self.w), np.float32), np.ones((self.h, self.w), np.float32)
+        """Round spots of many sizes: for each, where it is, how far each point is inside its edge (0 to 1), and when it comes."""
+        np, rng, out = self.np, f["rng"], []
         x0, y0, sx, sy = f.get("at", [0.5, 0.5, 0.35, 0.35])
-        yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
-        for k in range(f["n"]):
+        for _ in range(f["n"]):
             r = float(f["size"] * rng.lognormal(0, 0.45))
             cx, cy, e = self.w * (x0 + sx * rng.normal()), self.h * (y0 + sy * rng.normal()), rng.uniform(0.75, 1.3)
-            d = 1 - np.sqrt(((xx - cx) * e) ** 2 + ((yy - cy) / e) ** 2) / r
-            when = np.where(d > np.maximum(m, 0), float(rng.random()) * 0.7, when)
-            m = np.maximum(m, d)
-        return m, when
+            when, (a, b), (c, d) = float(rng.random()) * 0.7, *((max(0, int(m - 1.4 * r)), max(0, min(n, int(m + 1.4 * r) + 1))) for m, n in ((cy, self.h), (cx, self.w)))
+            if a < b and c < d:
+                yy, xx = np.mgrid[a:b, c:d].astype(np.float32)
+                out.append(((slice(a, b), slice(c, d)), 1 - np.sqrt(((xx - cx) * e) ** 2 + ((yy - cy) / e) ** 2) / r, when))
+        return out
 
     def noisy(self, colour):
         """Eight copies of a still picture with a little noise, as a camera's own picture has."""
@@ -105,20 +104,23 @@ class Maker:
         return self.mix(im, np.clip((reach - f["depth"]) / soft + 0.5, 0, 1), f["tex"][int(t * FPS) % 8])
 
     def grown(self, f, s, soft):
-        """How much of each spot has come so far. They come one after another."""
+        """How much of the picture the spots hide so far. They come one after another, and each grows."""
         np = self.np
         if s >= 1 and "whole" in f:
             return f["whole"]
-        g = np.clip((s - f["when"]) / 0.3, 0, 1)
-        out = np.clip((f["m"] - 1 + g) / soft, 0, 1) * (g > 0) * f.get("solid", 0.97)
+        m = np.zeros((self.h, self.w), np.float32)
+        for at, inside, when in f["spots"]:
+            if s > when:
+                m[at] = np.maximum(m[at], inside - 1 + min(1, (s - when) / 0.3))
+        out = np.clip(m / soft, 0, 1) * f.get("solid", 0.97)
         if s >= 1:
             f["whole"] = out
         return out
 
     def spray(self, f, im, s, t):
         np = self.np
-        if "m" not in f:
-            f["m"], f["when"] = self.spots(f)
+        if "spots" not in f:
+            f["spots"] = self.spots(f)
             tex = np.zeros((self.h, self.w, 3), np.float32) + np.array(f["colour"], np.float32)
             tex[..., 0] += 14 * (self.field(f["rng"], 90) - 0.5)
             f["tex"] = self.noisy(tex)
@@ -127,9 +129,12 @@ class Maker:
     def water(self, f, im, s, t):
         """Drops on the lens: each blurs, brightens and bends what's behind it."""
         np, cv = self.np, self.cv
-        if "m" not in f:
-            f["m"], f["when"] = self.spots(f)
-            gy, gx = np.gradient(cv.GaussianBlur(np.maximum(f["m"], 0), (0, 0), 5))
+        if "spots" not in f:
+            f["spots"] = self.spots(f)
+            whole = np.zeros((self.h, self.w), np.float32)
+            for at, inside, _ in f["spots"]:
+                whole[at] = np.maximum(whole[at], inside)
+            gy, gx = np.gradient(cv.GaussianBlur(whole, (0, 0), 5))
             yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
             f["map"] = cv.convertMaps((xx + gx * 1800).astype(np.float32), (yy + gy * 1800).astype(np.float32), cv.CV_16SC2)
         small = cv.resize(im, (self.w // 4, self.h // 4), interpolation=cv.INTER_AREA)
