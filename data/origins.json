@@ -841,5 +841,21 @@
   "answers": "MultiSensor-Home's activity labels. Claude looked at stills of each recording that fits",
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "alerts-roundabout": {
+  "name": "Standing alerts: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "alerts-starss23": {
+  "name": "Standing alerts: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "STARSS23's sound labels",
+  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
  }
 }

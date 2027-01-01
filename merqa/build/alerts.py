@@ -1,6 +1,6 @@
 """Standing alerts: a rule is given first, the footage then plays in order, and the system speaks up each time the rule is met.
 
-data/written/alerts.json lists the rules. Most are other questions, asked again as rules: "from" names one whose labels are complete, and its
+data/written/alerts.json and the other alerts-*.json files list the rules. Most are other questions, asked again as rules: "from" names one whose labels are complete, and its
 moments are looked up. "ask" and "rule" replace its wording, which a "no" question needs. Others have moments of their own, for rules with a
 time limit: [clip, start, end, when the limit is reached].
 
@@ -17,7 +17,7 @@ from pathlib import Path
 from ..data import read_json, write_json
 from .common import Out
 
-SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "juelich", "factory", "caucafall", "gmdcsa")
+SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "juelich", "factory", "caucafall", "gmdcsa", "roundabout", "starss23")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
@@ -34,10 +34,10 @@ def main():
         qs |= {x["id"]: (s, x) for x in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
     out, made, never = Out("alerts", clips, a.out), Counter(), Counter()
-    written = read_json(data / "written/alerts.json")
-    ours = written["sets"]
+    written = [read_json(f) for f in sorted((data / "written").glob("alerts*.json"))]
+    ours = {k: v for w in written for k, v in w["sets"].items()}
     out.ds.collections |= sets | ours
-    for r in written["rules"]:
+    for r in (r for w in written for r in w["rules"]):
         if "from" in r:
             s, q = qs[r["from"]]
             ans = answers[r["from"]]

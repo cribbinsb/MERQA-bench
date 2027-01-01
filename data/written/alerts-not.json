@@ -1,0 +1,15 @@
+{
+ "sets": {},
+ "rules": [
+  {"from": "chirla-no-shorts"},
+  {"from": "chirla-not-denim"},
+  {"from": "chirla-dark-top-long"},
+  {"from": "roundabout-van-colour", "ask": "Tell me when a van that isn't mostly white comes past, on any of the four cameras."},
+  {"from": "roundabout-pickup-colour", "ask": "Tell me when a pickup truck that isn't white, black, grey or silver comes past, on any of the four cameras."},
+  {"from": "roundabout-red-cab", "ask": "Tell me when a lorry with a red cab comes past, on any of the four cameras, unless it's a cement mixer or a tipper."},
+  {"from": "roundabout-bright-red", "ask": "Tell me when a bright red car comes past camera 1. Leave out dark red and maroon ones."},
+  {"from": "roundabout-mixer-colour", "ask": "Tell me when a cement mixer lorry that isn't red and white comes past, on any of the four cameras."},
+  {"from": "starss23-music-quiet"},
+  {"from": "starss23-laugh-quiet-12", "ask": "Tell me when someone laughs while nobody is talking."}
+ ]
+}
