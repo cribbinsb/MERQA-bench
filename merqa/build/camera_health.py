@@ -11,7 +11,7 @@ it's about, as "G341 move", with a number after it if that camera has the same f
 "start", "end" or all of it. The answer to a duration is worked out from its fault, and so is the count of "faulty_at", a time of day.
 "missed" marks a question about what a faulty camera didn't show.
 
-MEVA's own faults are listed under "real", as [MEVA clip, start, end].
+MEVA's own faults are listed under "real", as a list of [MEVA clip, start, end]. A reworded question keeps its old "id".
 
 An alert can have "limit", the seconds a fault has to last before the rule is met, or "after", the same for single faults.
 
@@ -35,7 +35,7 @@ STEPS = {"find_all": ["find"], "find_one": ["find"], "find_first": ["find", "ord
 
 class Group:
     def __init__(self, name, spec, clips, made, real):
-        self.name, self.spec, self.clips, self.real = name, spec, [], real
+        self.name, self.spec, self.clips = name, spec, []
         files = {j["src"]: j for j in made if j["group"] == name}
         for c in clips:
             at = c.pop("at")
@@ -43,6 +43,8 @@ class Group:
                 c = {**c, "id": f"camera_health-{j['name']}", "dataset": "camera_health",
                      "video": {"file": f"{FOLDER}/{j['name']}.mp4", "url": f"{OURS}/{FOLDER}/{j['name']}.mp4", "page": PAGE, "bytes": j["bytes"], "sha256": j["sha256"], "licence": "CC-BY-4.0"}}
             self.clips.append({**c, "at": at})
+        ours = {k: f"camera_health-{j['name']}" for k, j in files.items()}  # some of them went through our program, unchanged
+        self.real = {k: [[ours.get(i, i), s, e] for i, s, e in v] for k, v in real.items()}
         self.faults = {}
         for f in spec["faults"]:
             key = f"{f['camera']} {f['kind']}"
@@ -60,8 +62,7 @@ class Group:
     def views(self, key, part, scope):
         """Where a fault, or its start or end, can be seen."""
         if key in self.real:
-            i, s, e = self.real[key]
-            return [{"clip": i, "start": s, "end": min(e, s + 3) if part == "start" else e}]
+            return [{"clip": i, "start": s, "end": min(e, s + 3) if part == "start" else e} for i, s, e in self.real[key][:1 if part == "start" else None]]
         f = self.faults[key]
         start, end = self.when(f["start"]), self.last(f)
         if part == "start":
@@ -128,7 +129,7 @@ def main():
                 if left is not None:
                     raise SystemExit(f"{x['q']}: {k} never lasts that long")
             ans["events"], rule = kept, f"{rule} {ONCE}".strip()
-        q = {"id": hashlib.sha1(f"{x['q']}|{x['group']}|{cams}|{x.get('from')}|{x.get('to')}".encode()).hexdigest()[:10], "type": kind, "category": "cctv", "question": x["q"], "rule": rule, "scope": scope, "use": ["video"],
+        q = {"id": x.get("id") or hashlib.sha1(f"{x['q']}|{x['group']}|{cams}|{x.get('from')}|{x.get('to')}".encode()).hexdigest()[:10], "type": kind, "category": "cctv", "question": x["q"], "rule": rule, "scope": scope, "use": ["video"],
              "taxonomy": {"needs": x.get("needs", ["motion"]), "combine": x.get("combine", False), "steps": x.get("steps", STEPS[kind])}}
         if kind == "duration" and "value" not in x:
             secs, soft = g.seconds(x["faults"][0])
