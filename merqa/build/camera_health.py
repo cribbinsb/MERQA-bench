@@ -28,6 +28,7 @@ from .camera_health_footage import sheet
 from .common import LETTERS, Out, rng_for
 
 FOLDER, PAGE = "CameraHealth/videos", "https://mevadata.org/"
+OURS = "https://huggingface.co/datasets/MERQA-bench/footage/resolve/main"
 STEPS = {"find_all": ["find"], "find_one": ["find"], "find_first": ["find", "order"], "find_last": ["find", "order"], "count": ["find", "count"], "yes_no": ["find"], "duration": ["find", "order"], "short_answer": ["find", "describe"],
          "list": ["find", "find", "describe"], "choice": ["find", "describe"], "choose_all": ["find", "find", "describe"], "read_text": ["find"], "alert": ["find"]}
 
@@ -39,8 +40,8 @@ class Group:
         for c in clips:
             at = c.pop("at")
             if j := files.get(c["id"]):
-                c = {**c, "id": f"camera_health-{j['name']}", "dataset": "camera_health", "group": f"camera_health-{name}",
-                     "video": {"file": f"{FOLDER}/{j['name']}.mp4", "url": None, "page": PAGE, "bytes": j["bytes"], "sha256": j["sha256"], "licence": "CC-BY-4.0"}}
+                c = {**c, "id": f"camera_health-{j['name']}", "dataset": "camera_health",
+                     "video": {"file": f"{FOLDER}/{j['name']}.mp4", "url": f"{OURS}/{FOLDER}/{j['name']}.mp4", "page": PAGE, "bytes": j["bytes"], "sha256": j["sha256"], "licence": "CC-BY-4.0"}}
             self.clips.append({**c, "at": at})
         self.faults = {}
         for f in spec["faults"]:

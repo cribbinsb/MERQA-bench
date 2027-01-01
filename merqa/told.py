@@ -19,7 +19,7 @@ import shutil
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from . import evidence, ondemand, picture, sequence, transcript, verify
+from . import evidence, ondemand, picture, sequence, table, transcript, verify
 from .data import digest, read_json, write_json
 from .repair import IN_CLIP, join, other_views, shown
 from .taxonomy import MOMENTS
@@ -117,6 +117,8 @@ def claim(q, a, value, events, all_of_it):
         return "What the question asks for never appears in these clips."
     if q["type"] == "yes_no":
         return f"The answer is {value}."
+    if table.asks_rows(q):
+        return f"The rows that the question asks for are {', '.join(map(str, value))}" + (", and no others." if all_of_it else ". You aren't shown the rest, so ignore whether others fit too.")
     look = group(q, a)
     if look == "people" and q.get("options") and re.search(r"\b(last|first) time\b|\bfirst\b|\bago\b|^When\b", q["question"] + " ".join(q["options"].values())):
         return f"The answer is {value}: {q['options'][value]}. The marked moment is the one that it's about. Judge whether it shows what the question describes, and whether its time fits the answer, counting from asked_at. You aren't shown the rest, so ignore whether it also happened earlier or later."
@@ -262,7 +264,7 @@ def packet(ds, x, p, names, cuts):
         about.append({"clip": n, **({"recording": c} if c in said else {}), "camera": y.get("camera"), "starts_at": verify.clock(s) + " in its recording", "seconds": round(e - s, 1), **({"recording_started_utc": y["start_utc"]} if y.get("start_utc") else {}), **({"only_to_see_who": True} if x["group"] == "people" and not any(c == d for d, _, _ in ds.scope(q)) else {}), **({"the_time_in_the_question": at[0]} if at else {})})
     part = x.get("part")
     return {"packet": p, "kind": "told", "type": q["type"], "question": q["question"], "rule": (q.get("rule") or "").replace("from the start of the clip", IN_CLIP), **({"options": q["options"]} if q.get("options") else {}), **({"asked_at": q["now"]} if q.get("now") else {}),
-            "claim": claim(q, a, x["value"], x["events"], bool(part)), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}),
+            "claim": claim(q, a, x["value"], x["events"], bool(part)), **({"picture": f"{p}-picture.jpg"} if q.get("picture") else {}), **({"earlier": told} if (told := sequence.told(ds, q)) else {}), **({"table": table.told(q["table"])} if q.get("table") else {}),
             **({"camera_layout": m} if x["group"] == "layout" and (m := layout(ds, q, cuts)) else {}), "clips": names, "about": about, "marked": marked,
             **({"all_footage": True} if part and part[1] == 1 and not x.get("some") else {}), **({"part": f"{part[0]} of {part[1]}", "judge": "only whether the claim holds in this part" if part[2] == "all" else "cant_tell, if this part has nothing about it"} if part and part[1] > 1 else {})}
 

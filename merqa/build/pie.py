@@ -90,7 +90,7 @@ def main():
         car[cid] = d
     out, old = Out("pie", clips, a.out), existing(a.out, "pie")
     end = {c["id"]: c["part"]["end"] for c in clips}
-    still, left, right, uturn = {}, {}, {}, {}
+    zero, still, left, right, uturn = {}, {}, {}, {}, {}
     for n, ids in drives.items():
         g = np.vstack([car[c][:, 3:] - np.median(car[c][:, 3:], 0) for c in ids])
         axis = np.linalg.eigh(np.cov(np.clip(g, -60, 60).T))[1][:, -1]
@@ -98,7 +98,9 @@ def main():
         for c in ids:
             t = [(s, min(e, end[c]), x) for s, e, x in turns(car[c][:, 3:], car[c][:, 0], axis, RIGHT[n])]
             lab = lambda name, xs: out.fixes.label(name, c, xs)
-            still[c] = lab("stopped", [(s, min(e, end[c]), True) for s, e in stops(car[c][:, 0])])
+            # The speed reads zero while the car creeps, so data/fixes has what the picture shows for the stops of five seconds or more.
+            zero[c] = [(s, min(e, end[c]), True) for s, e in stops(car[c][:, 0])]
+            still[c] = lab("stopped", zero[c])
             uturn[c] = lab("uturn", [(s, e, True) for s, e, x in t if abs(x) >= UTURN])
             # Unclear turns are unclear as either kind; a U-turn found while looking for turns costs nothing.
             left[c], right[c] = (lab(name, [(s, e, TURN <= way * x < UTURN) for s, e, x in t if way * x >= MAYBE]) for name, way in (("left", -1), ("right", 1)))
@@ -131,7 +133,7 @@ def main():
             ig = [view(c, s, e)[0] for c in ids for s, e, ok in still[c] if least * 0.8 <= e - s and not (ok and e - s >= least * 1.15)]
             if 2 <= len(ev) <= 60:
                 add("stops", key, {"events": ev, "ignore": ig}, type="find_all", question=f"Find every time the car that is filming stays stopped for at least {least} seconds {w}.",
-                    rule="From when the car stops moving to when it moves off.", scope=scope, taxonomy=tax(["find"]))
+                    rule="From when the car stops moving to when it moves off. Creeping forward ends a stop, but a roll of under a second doesn't.", scope=scope, taxonomy=tax(["find"]))
     jobs = [(f"{way}-{k}", ids, scope, w, way, t) for k, ids, scope, w in where for way, t in (("left", left), ("right", right))]
     for key, ids, scope, w, way, t in pick("turns", jobs):
         if made["turns"] < WANT["turns"] or len(ids) > 1:
@@ -155,6 +157,7 @@ def main():
                 continue
             add("longest", key, {"value": LETTERS[four.index(best)], "events": [view(c, s, e) for _, s, e in four], "evidence": "all"}, type="choice", use=["video"],
                 question="The car that is filming stops around each of these times. Which stop lasts longest?", options={l: f"The stop that begins at about {clock(s)}" for l, (_, s, _) in zip(LETTERS, four)},
+                rule="A stop lasts from when the car stands still until it moves again. Creeping forward ends it, but a roll of under a second doesn't.",
                 scope=[{"clip": c}], taxonomy=tax(["find", "compare"]))
 
     for key, c in pick("order", [(f"order-{c}", c) for c in everything]):
@@ -181,7 +184,7 @@ def main():
         used = []  # one question for each place
         step = [(c, t, *car[c][t * FPS, 1:3]) for c in ids for t in range(0, len(car[c]) // FPS)]
         at = np.array([[la * 111200, lo * 111200 * np.cos(np.radians(43.65))] for _, _, la, lo in step])
-        for key, c, s, e in pick("again", [(f"again-{c}-{int(s)}", c, s, e) for c in ids for s, e, ok in still[c] if ok and e - s >= 5]):
+        for key, c, s, e in pick("again", [(f"again-{c}-{int(s)}", c, s, e) for c in ids for s, e, ok in zero[c] if e - s >= 5 and any(a < (s + e) / 2 < b for a, b, ok in still[c] if ok)]):
             if made["again"] >= WANT["again"] or made_by["again", n] >= 0.5 * WANT["again"] or made_by["again", c] >= 2:
                 break
             i = next(k for k, x in enumerate(step) if x[0] == c and x[1] == int((s + e) / 2))

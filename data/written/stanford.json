@@ -1,0 +1,1839 @@
+{
+ "clips": [
+  {
+   "id": "circle-1",
+   "file": "StanfordDrone/clips/circle-1.mov",
+   "category": "drone",
+   "group": "deathcircle",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/deathCircle/video1/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "c7a50cabf312dae6b045fac3a753ab42d686cea3d32d2debf06d59ee736f8682"
+  },
+  {
+   "id": "circle-2",
+   "file": "StanfordDrone/clips/circle-2.mov",
+   "category": "drone",
+   "group": "deathcircle",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/deathCircle/video3/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "99e566ddf5941ca135b4faa6715d4f555284141fadc0553f9c3e2268154a534f"
+  },
+  {
+   "id": "crossroads-1",
+   "file": "StanfordDrone/clips/crossroads-1.mov",
+   "category": "drone",
+   "group": "little",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/little/video3/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "1a0d8e116f0dd5a1db70bff72c080f86346195ae568af38fa20591c2078acdff"
+  },
+  {
+   "id": "crossroads-2",
+   "file": "StanfordDrone/clips/crossroads-2.mov",
+   "category": "drone",
+   "group": "little",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/little/video0/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "1d634be17bf310884fefdffc8ab5ff43525533c4626a926959a2555007372cc5"
+  },
+  {
+   "id": "square-1",
+   "file": "StanfordDrone/clips/square-1.mov",
+   "category": "drone",
+   "group": "bookstore",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/bookstore/video0/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "a6e23e10555da4c7cf34bd56ced099ec5f074b1a16ccbe22ab88c5ac2fc55b95"
+  },
+  {
+   "id": "square-2",
+   "file": "StanfordDrone/clips/square-2.mov",
+   "category": "drone",
+   "group": "bookstore",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/bookstore/video1/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "e153257a79b233334077165a775e3fb627dbdc575477834256b0ca05526b00a3"
+  },
+  {
+   "id": "square-3",
+   "file": "StanfordDrone/clips/square-3.mov",
+   "category": "drone",
+   "group": "bookstore",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/bookstore/video3/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "6cf7b84d0d2cc52721b1096e5c490f8443933cdaedf5bdbfd45d2060681f307b"
+  },
+  {
+   "id": "plaza-1",
+   "file": "StanfordDrone/clips/plaza-1.mov",
+   "category": "drone",
+   "group": "coupa",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/coupa/video2/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "bdf0ab542797f184eaca87995c920dd573dd96188d8960dd0068081f2af1b944"
+  },
+  {
+   "id": "island-1",
+   "file": "StanfordDrone/clips/island-1.mov",
+   "category": "drone",
+   "group": "gates",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/gates/video3/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "e02a8d86e1992f3c885726e3cd6571498d817365d5f903db07cec9eccea12d39"
+  },
+  {
+   "id": "island-2",
+   "file": "StanfordDrone/clips/island-2.mov",
+   "category": "drone",
+   "group": "gates",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/gates/video4/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "3365eb8bbc3a42826349226717eb0144282954843118af18e537e134fb6e725e"
+  },
+  {
+   "id": "paths-1",
+   "file": "StanfordDrone/clips/paths-1.mov",
+   "category": "drone",
+   "group": "hyang",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/hyang/video4/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "8974c92a21400a2aae867a08ea703216b989136b16886e3de55cfa0e597f870d"
+  },
+  {
+   "id": "street-1",
+   "file": "StanfordDrone/clips/street-1.mov",
+   "category": "drone",
+   "group": "nexus",
+   "camera": "drone, looking straight down",
+   "page": "https://cvgl.stanford.edu/projects/uav_data/",
+   "member": "videos/nexus/video8/video.mov",
+   "licence": "CC BY-NC-SA 3.0",
+   "sha256": "28ed006a04e3a0cdfbd345368a1ec2e3713e54afd1a4903342304a836830a270"
+  }
+ ],
+ "sets": {
+  "junctions": [
+   "circle-1",
+   "circle-2",
+   "crossroads-1",
+   "crossroads-2",
+   "island-1"
+  ],
+  "squares": [
+   "square-1",
+   "square-2",
+   "square-3"
+  ]
+ },
+ "questions": [
+  {
+   "id": "crossroads-1-q1",
+   "clip": "crossroads-1",
+   "type": "find_one",
+   "q": "Find a moment when somebody on wheels goes across the path of somebody on foot, with less than a second between them.",
+   "rule": "It counts if one of them passes over a spot less than a second before or after the other does, going in a different direction. Going along side by side, or one behind the other, doesn't count. Nobody has to be at fault.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     94.0,
+     98.0
+    ],
+    [
+     206.2,
+     210.3
+    ],
+    [
+     228.6,
+     232.6
+    ],
+    [
+     284.6,
+     288.6
+    ],
+    [
+     288.7,
+     292.7
+    ],
+    [
+     298.8,
+     302.8
+    ]
+   ],
+   "ignore": [
+    [
+     "crossroads-1",
+     88.0,
+     92.0
+    ],
+    [
+     "crossroads-1",
+     89.7,
+     93.7
+    ],
+    [
+     "crossroads-1",
+     89.9,
+     93.9
+    ],
+    [
+     "crossroads-1",
+     305.1,
+     309.1
+    ],
+    [
+     "crossroads-1",
+     305.2,
+     309.2
+    ],
+    [
+     "crossroads-1",
+     349.9,
+     353.9
+    ],
+    [
+     "crossroads-1",
+     350.2,
+     354.2
+    ],
+    [
+     "crossroads-1",
+     364.1,
+     368.1
+    ],
+    [
+     "crossroads-1",
+     381.7,
+     385.7
+    ],
+    [
+     "crossroads-1",
+     382.0,
+     386.0
+    ],
+    [
+     "crossroads-1",
+     432.8,
+     436.8
+    ]
+   ]
+  },
+  {
+   "id": "crossroads-1-q2",
+   "clip": "crossroads-1",
+   "type": "find_one",
+   "q": "Find somebody who rides round the wrong side of the island.",
+   "rule": "Here people should go round with the island on their left, as the arrows on the road show. It counts if they ride past at least a quarter of the island with it on their right.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     117.9,
+     122.8
+    ],
+    [
+     113.3,
+     116.7
+    ],
+    [
+     164.5,
+     167.4
+    ],
+    [
+     465.4,
+     468.4
+    ],
+    [
+     167.7,
+     170.5
+    ],
+    [
+     72.8,
+     76.0
+    ],
+    [
+     251.5,
+     254.9
+    ],
+    [
+     154.3,
+     159.0
+    ],
+    [
+     111.2,
+     116.9
+    ],
+    [
+     156.5,
+     161.9
+    ]
+   ],
+   "ignore": [
+    [
+     "crossroads-1",
+     46.6,
+     52.5
+    ],
+    [
+     "crossroads-1",
+     278.5,
+     284.8
+    ],
+    [
+     "crossroads-1",
+     171.0,
+     177.1
+    ],
+    [
+     "crossroads-1",
+     76.7,
+     81.7
+    ],
+    [
+     "crossroads-1",
+     62.8,
+     67.5
+    ]
+   ]
+  },
+  {
+   "id": "crossroads-1-q3",
+   "clip": "crossroads-1",
+   "type": "duration",
+   "q": "A bus drives past the island and stops. How long does it stand still before it moves off?",
+   "rule": "Time it from when the bus stops to when it starts to move again. Answer in seconds.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 23,
+   "unit": "seconds",
+   "within": 4
+  },
+  {
+   "id": "crossroads-1-q4",
+   "clip": "crossroads-1",
+   "type": "duration",
+   "q": "Three people stop to talk at a corner of the crossroads, one of them with a bike. How long do they stay there?",
+   "rule": "Time it from when the three are standing together to when the first of them leaves. Answer in seconds.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 61,
+   "unit": "seconds",
+   "within": 9
+  },
+  {
+   "id": "crossroads-1-q5",
+   "clip": "crossroads-1",
+   "type": "choice",
+   "q": "On which road do the fewest bikes and skateboards come and go?",
+   "rule": "Count everyone who rides in or out of the crossroads by that road, over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "The road at the top of the picture",
+    "The road on the left",
+    "The road on the right",
+    "The road at the bottom of the picture"
+   ]
+  },
+  {
+   "id": "crossroads-1-q6",
+   "clip": "crossroads-1",
+   "type": "estimate",
+   "q": "About how many bikes ride in or out of the crossroads by the road on the left?",
+   "rule": "Count each time a bike passes, in either direction. Leave out skateboards. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 101
+  },
+  {
+   "id": "crossroads-1-q7",
+   "clip": "crossroads-1",
+   "type": "find_one",
+   "q": "Find the time when the only car of the recording drives through the crossroads.",
+   "rule": "Don't count the bus. The car is small and white.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     314,
+     329
+    ]
+   ]
+  },
+  {
+   "id": "crossroads-2-q1",
+   "clip": "crossroads-2",
+   "type": "find_one",
+   "q": "Find a moment when somebody crossing the road on foot and somebody on a bike pass the same spot within about a second of each other.",
+   "rule": "It counts if one of them passes over a spot within about a second of the other, going in a different direction. Going along side by side, or one behind the other, doesn't count. Nobody has to be at fault.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     16.1,
+     20.1
+    ],
+    [
+     26.7,
+     30.7
+    ],
+    [
+     44.1,
+     48.1
+    ]
+   ],
+   "ignore": [
+    [
+     "crossroads-2",
+     11.7,
+     15.7
+    ],
+    [
+     "crossroads-2",
+     12.0,
+     16.0
+    ]
+   ]
+  },
+  {
+   "id": "crossroads-2-q2",
+   "clip": "crossroads-2",
+   "type": "find_one",
+   "q": "Two people on bikes turn left at the island together. Find them cutting the corner, so that the island is on their right instead of their left.",
+   "rule": "Here people should go round with the island on their left, as the arrows on the road show. It counts if they ride past at least a quarter of the island with it on their right.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "circle-1-q1",
+   "clip": "circle-1",
+   "type": "duration",
+   "q": "A white van pulls up at the edge of the roundabout and waits there. How long does it stand still?",
+   "rule": "Time it from when the van stops to when it starts to move again. Answer in seconds.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 126,
+   "unit": "seconds",
+   "within": 12
+  },
+  {
+   "id": "circle-1-q2",
+   "clip": "circle-1",
+   "type": "find_one",
+   "q": "Find the white cart that has been parked on the bottom road since the beginning driving away.",
+   "rule": "The cart stands beside the word painted on the road.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     266,
+     274
+    ]
+   ]
+  },
+  {
+   "id": "circle-1-q3",
+   "clip": "circle-1",
+   "type": "choice",
+   "q": "In which of these minutes is the road at the bottom of the picture busiest?",
+   "rule": "Count everybody and everything that passes along it, in both directions.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "From 6:00 to 7:00",
+    "From 5:00 to 6:00",
+    "From 1:00 to 2:00",
+    "From 0:00 to 1:00"
+   ]
+  },
+  {
+   "id": "circle-1-q4",
+   "clip": "circle-1",
+   "type": "choice",
+   "q": "How does the traffic at the roundabout change during the recording?",
+   "rule": "Think of everybody riding or driving through it.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "It's light for the first few minutes, and then gets much heavier",
+    "It's heavy for the first few minutes, and then gets much lighter",
+    "It stays about the same all the way through",
+    "It's heaviest in the first minute and the last"
+   ]
+  },
+  {
+   "id": "square-1-q1",
+   "clip": "square-1",
+   "type": "find_one",
+   "q": "Find a moment when a bike or skateboard crosses the path of somebody on foot with less than a second between them.",
+   "rule": "It counts if one of them passes over a spot less than a second before or after the other does, going in a different direction. Going along side by side, or one behind the other, doesn't count. Nobody has to be at fault.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     103.6,
+     107.7
+    ],
+    [
+     157.4,
+     161.4
+    ],
+    [
+     241.5,
+     247.2
+    ],
+    [
+     260.5,
+     264.6
+    ],
+    [
+     272.1,
+     276.1
+    ],
+    [
+     290.4,
+     294.4
+    ],
+    [
+     303.4,
+     309.8
+    ],
+    [
+     361.9,
+     365.9
+    ],
+    [
+     368.1,
+     372.6
+    ]
+   ],
+   "ignore": [
+    [
+     "square-1",
+     119.3,
+     123.3
+    ],
+    [
+     "square-1",
+     119.5,
+     123.5
+    ],
+    [
+     "square-1",
+     150.5,
+     154.5
+    ],
+    [
+     "square-1",
+     195.6,
+     199.6
+    ],
+    [
+     "square-1",
+     215.8,
+     219.8
+    ],
+    [
+     "square-1",
+     216.0,
+     220.0
+    ],
+    [
+     "square-1",
+     310.6,
+     314.6
+    ],
+    [
+     "square-1",
+     320.0,
+     324.0
+    ],
+    [
+     "square-1",
+     335.4,
+     339.4
+    ],
+    [
+     "square-1",
+     375.3,
+     379.3
+    ],
+    [
+     "square-1",
+     377.1,
+     381.1
+    ],
+    [
+     "square-1",
+     377.4,
+     381.4
+    ],
+    [
+     "square-1",
+     421.5,
+     425.5
+    ],
+    [
+     "square-1",
+     421.9,
+     425.9
+    ]
+   ]
+  },
+  {
+   "id": "square-1-q2",
+   "clip": "square-1",
+   "type": "find_one",
+   "q": "Find two carts or vans passing each other on the curved road at the bottom.",
+   "rule": "They drive in opposite directions.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     102,
+     111
+    ]
+   ]
+  },
+  {
+   "id": "square-1-q3",
+   "clip": "square-1",
+   "type": "choice",
+   "q": "Which way do more bikes ride along the curved road at the bottom?",
+   "rule": "Count them over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "From right to left",
+    "From left to right",
+    "About the same number each way",
+    "No bikes use that road"
+   ]
+  },
+  {
+   "id": "square-1-q4",
+   "clip": "square-1",
+   "type": "estimate",
+   "q": "About how many bikes and skateboards ride along the curved road at the bottom?",
+   "rule": "Count each one that passes the middle of the road, in either direction. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 57
+  },
+  {
+   "id": "square-2-q1",
+   "clip": "square-2",
+   "type": "find_all",
+   "q": "Find every time a cart or van drives along the curved road at the bottom.",
+   "rule": "Give one answer for each vehicle, for as long as it's on the road. Bikes don't count.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     168.9,
+     180.3
+    ],
+    [
+     303.3,
+     315.8
+    ],
+    [
+     400.5,
+     413.1
+    ]
+   ],
+   "ignore": [
+    [
+     "square-2",
+     186,
+     200
+    ],
+    [
+     "square-2",
+     430,
+     437
+    ]
+   ]
+  },
+  {
+   "id": "square-2-q2",
+   "clip": "square-2",
+   "type": "find_one",
+   "q": "Somebody walks across the curved road at the bottom just as a bike comes along it. Find the closest they come to each other.",
+   "rule": "It counts if one of them passes over a spot less than a second before or after the other does, going in a different direction. Going along side by side, or one behind the other, doesn't count. Nobody has to be at fault.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     46.5,
+     50.7
+    ]
+   ],
+   "ignore": [
+    [
+     "square-2",
+     35.5,
+     39.5
+    ],
+    [
+     "square-2",
+     64.7,
+     68.7
+    ],
+    [
+     "square-2",
+     337.6,
+     341.6
+    ],
+    [
+     "square-2",
+     337.8,
+     341.8
+    ],
+    [
+     "square-2",
+     357.5,
+     361.5
+    ],
+    [
+     "square-2",
+     454.0,
+     458.0
+    ],
+    [
+     "square-2",
+     454.5,
+     458.5
+    ]
+   ]
+  },
+  {
+   "id": "island-1-q1",
+   "clip": "island-1",
+   "type": "find_one",
+   "q": "Find somebody who rides round the wrong side of the round stone bed in the middle.",
+   "rule": "Here people should go round with the stone bed on their left. It counts if they ride past at least a quarter of it with it on their right.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     180.3,
+     191.1
+    ],
+    [
+     41.4,
+     45.4
+    ],
+    [
+     287.4,
+     291.4
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "id": "island-1-q2",
+   "clip": "island-1",
+   "type": "choice",
+   "q": "Which road or path out of this junction is used the most?",
+   "rule": "Count everybody who comes or goes that way, on foot or on wheels, over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "The road on the right",
+    "The road at the top",
+    "The road on the left",
+    "The path at the bottom"
+   ]
+  },
+  {
+   "id": "island-1-q3",
+   "clip": "island-1",
+   "type": "choice",
+   "q": "How does the number of people passing through the junction change during the recording?",
+   "rule": "Count people on foot and on wheels.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "It's busy for about the first three minutes and then gets quieter",
+    "It's quiet for about the first three minutes and then gets busier",
+    "It stays about the same all the way through",
+    "It's quiet at first, busy in the middle and quiet again at the end"
+   ]
+  },
+  {
+   "id": "island-1-q4",
+   "clip": "island-1",
+   "type": "choice",
+   "q": "On the road on the right, which way do most people go?",
+   "rule": "Count people on foot and on wheels, over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "Towards the junction",
+    "Away from the junction",
+    "About the same number each way",
+    "Mostly one way in the first half and mostly the other way in the second half"
+   ]
+  },
+  {
+   "id": "island-1-q5",
+   "clip": "island-1",
+   "type": "estimate",
+   "q": "About how many people come into the junction by the road on the right?",
+   "rule": "Count people on foot and on wheels, over the whole recording. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 110
+  },
+  {
+   "id": "island-2-q1",
+   "clip": "island-2",
+   "type": "find_one",
+   "q": "Two people on bikes ride together round the wrong side of the round stone bed. Find them.",
+   "rule": "Here people should go round with the stone bed on their left. These two pass it on their right.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     55.6,
+     62.5
+    ]
+   ],
+   "ignore": [
+    [
+     "island-2",
+     40,
+     47
+    ]
+   ]
+  },
+  {
+   "id": "paths-1-q1",
+   "clip": "paths-1",
+   "type": "choice",
+   "q": "On the walkway at the top right, which way do most people go?",
+   "rule": "The walkway is the pale paved one at the top right, with trees along it. Count everybody who walks along it, over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "Towards the wide path on the left",
+    "Away from the wide path on the left",
+    "About the same number each way",
+    "Mostly one way in the first half and mostly the other way in the second half"
+   ]
+  },
+  {
+   "id": "paths-1-q2",
+   "clip": "paths-1",
+   "type": "choice",
+   "q": "How does the number of people walking along the walkway at the top right change during the recording?",
+   "rule": "The walkway is the pale paved one at the top right, with trees along it. Compare one minute with another.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "It's highest in the first minute and then falls",
+    "It's lowest in the first minute and then rises",
+    "It stays about the same",
+    "It's highest in the middle"
+   ]
+  },
+  {
+   "id": "paths-1-q3",
+   "clip": "paths-1",
+   "type": "estimate",
+   "q": "About how many people walk along the walkway at the top right?",
+   "rule": "The walkway is the pale paved one at the top right, with trees along it. Count everybody who passes the middle of it, in either direction. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 105
+  },
+  {
+   "id": "paths-1-q4",
+   "clip": "paths-1",
+   "type": "choice",
+   "q": "What happens between 2:50 and 4:00 at the corner where the walkway at the top right meets the wide path?",
+   "rule": "Count the people standing around there.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "A crowd gathers",
+    "A crowd that was there breaks up",
+    "A few people stand there, and the number hardly changes",
+    "Nobody stops there"
+   ]
+  },
+  {
+   "id": "plaza-1-q1",
+   "clip": "plaza-1",
+   "type": "duration",
+   "q": "A few people stop on the right-hand side of the square and stand there together. How long do they stand still?",
+   "rule": "They stand out in the open, near the right-hand edge of the picture. Time it from when they stop to when the group splits up or walks on. Answer in seconds.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 90,
+   "unit": "seconds",
+   "within": 10
+  },
+  {
+   "id": "plaza-1-q2",
+   "clip": "plaza-1",
+   "type": "find_one",
+   "q": "Find a time when the square is completely empty.",
+   "rule": "There's nobody in view at all, on foot or on a bike.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     9.5,
+     18
+    ],
+    [
+     347.5,
+     352
+    ]
+   ],
+   "ignore": [
+    [
+     "plaza-1",
+     358,
+     399
+    ]
+   ]
+  },
+  {
+   "id": "plaza-1-q3",
+   "clip": "plaza-1",
+   "type": "find_one",
+   "q": "Find the time when a cart or small vehicle drives through the square.",
+   "rule": "Bikes don't count.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     72.9,
+     78.2
+    ]
+   ]
+  },
+  {
+   "id": "plaza-1-q4",
+   "clip": "plaza-1",
+   "type": "estimate",
+   "q": "About how many bikes go through the square?",
+   "rule": "Count everyone who rides or pushes a bike across it, over the whole recording. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 31
+  },
+  {
+   "id": "street-1-q1",
+   "clip": "street-1",
+   "type": "find_all",
+   "q": "Find every time a car drives through the car park.",
+   "rule": "Give one answer for each car that's moving.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     17.2,
+     24
+    ],
+    [
+     60,
+     71.3
+    ],
+    [
+     153.8,
+     161.3
+    ],
+    [
+     226.4,
+     233.7
+    ]
+   ]
+  },
+  {
+   "id": "street-1-q2",
+   "clip": "street-1",
+   "type": "find_one",
+   "q": "Find the blue car driving through the car park.",
+   "rule": "The car is moving.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     226.4,
+     233.7
+    ]
+   ]
+  },
+  {
+   "id": "street-1-q3",
+   "clip": "street-1",
+   "type": "yes_no",
+   "q": "Do any of the cars that are parked at the start drive off during the recording?",
+   "rule": "Only the cars that are in the parking spaces in view at the start.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": "no"
+  },
+  {
+   "id": "street-1-q4",
+   "clip": "street-1",
+   "type": "choice",
+   "q": "Four cars drive through the car park. Which way do they go?",
+   "rule": "Cars come into the car park by the lane on the right, and go out by the lane further left.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "Two come in and two go out",
+    "All four come in",
+    "Three come in and one goes out",
+    "One comes in and three go out"
+   ]
+  },
+  {
+   "id": "circle-1-q5",
+   "clip": "circle-1",
+   "type": "find_one",
+   "q": "Find a truck with a trailer squeezing past the white van that's standing at the edge of the roundabout.",
+   "rule": "The truck comes round the island and leaves by the road at the bottom.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     262,
+     275
+    ]
+   ]
+  },
+  {
+   "id": "circle-1-q6",
+   "clip": "circle-1",
+   "type": "find_one",
+   "q": "Most people who ride down the road at the top pass to the left of the tree and the white pickup that stand in the middle of it. Find somebody riding down past them on the right.",
+   "rule": "Left and right are as you see them in the picture. They come down the picture, towards the roundabout, on a bike.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     6.7,
+     12.5
+    ],
+    [
+     119.5,
+     123.3
+    ]
+   ]
+  },
+  {
+   "id": "circle-2-q1",
+   "clip": "circle-2",
+   "type": "choice",
+   "q": "In which of these minutes is the road at the bottom of the picture busiest?",
+   "rule": "Count everybody who passes along it, in both directions, on foot or on wheels. The camera turns a little during the recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "From 0:00 to 1:00",
+    "From 1:00 to 2:00",
+    "From 3:00 to 4:00",
+    "From 5:00 to 6:00"
+   ]
+  },
+  {
+   "id": "square-3-q1",
+   "clip": "square-3",
+   "type": "find_all",
+   "q": "Find every time a car, cart or van drives along the road that runs across the bottom.",
+   "rule": "Give one answer for each vehicle, for as long as it's in view. Bikes don't count.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     161.2,
+     171.4
+    ],
+    [
+     195.1,
+     217.9
+    ],
+    [
+     285,
+     306.3
+    ],
+    [
+     388.8,
+     403.4
+    ]
+   ]
+  },
+  {
+   "id": "square-3-q2",
+   "clip": "square-3",
+   "type": "find_one",
+   "q": "Find somebody on foot who steps out into the road just as a pickup has gone by.",
+   "rule": "They cross where the road bends, at the bottom left.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     194.5,
+     200.5
+    ]
+   ]
+  },
+  {
+   "id": "square-3-q3",
+   "clip": "square-3",
+   "type": "estimate",
+   "q": "About how many bikes and skateboards ride along the road that runs across the bottom?",
+   "rule": "Count each one that passes the middle of the road, in either direction. A close estimate is enough.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "route": "written",
+   "complete": "source",
+   "value": 93
+  },
+  {
+   "id": "square-3-q4",
+   "clip": "square-3",
+   "type": "find_one",
+   "q": "Find a moment when a bike crosses the path of somebody on foot with less than a second between them.",
+   "rule": "It counts if one of them passes over a spot less than a second before or after the other does, going in a different direction. Going along side by side, or one behind the other, doesn't count. Nobody has to be at fault.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "route": "written",
+   "complete": "source",
+   "at": [
+    [
+     11.0,
+     15.0
+    ],
+    [
+     26.1,
+     30.1
+    ]
+   ],
+   "ignore": [
+    [
+     "square-3",
+     90.0,
+     94.0
+    ],
+    [
+     "square-3",
+     148.2,
+     152.2
+    ],
+    [
+     "square-3",
+     148.5,
+     152.5
+    ],
+    [
+     "square-3",
+     164.6,
+     168.6
+    ],
+    [
+     "square-3",
+     164.9,
+     168.9
+    ],
+    [
+     "square-3",
+     177.0,
+     181.0
+    ],
+    [
+     "square-3",
+     177.2,
+     181.2
+    ],
+    [
+     "square-3",
+     195.2,
+     199.2
+    ],
+    [
+     "square-3",
+     356.1,
+     360.1
+    ],
+    [
+     "square-3",
+     356.2,
+     360.2
+    ],
+    [
+     "square-3",
+     384.9,
+     388.9
+    ],
+    [
+     "square-3",
+     385.4,
+     389.4
+    ],
+    [
+     "square-3",
+     441.9,
+     445.9
+    ],
+    [
+     "square-3",
+     442.6,
+     446.6
+    ],
+    [
+     "square-3",
+     443.1,
+     447.1
+    ],
+    [
+     "square-3",
+     443.2,
+     447.2
+    ]
+   ]
+  },
+  {
+   "id": "paths-1-q5",
+   "clip": "paths-1",
+   "type": "choice",
+   "q": "On the path at the bottom of the picture, which way do most people go?",
+   "rule": "Count everybody who passes along it, on foot or on a bike, over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "Down the picture, away from the crossing",
+    "Up the picture, towards the crossing",
+    "About the same number each way",
+    "Mostly one way in the first half and mostly the other way in the second half"
+   ]
+  },
+  {
+   "id": "island-1-q6",
+   "clip": "island-1",
+   "type": "choice",
+   "q": "In which of these minutes is the road on the right busiest?",
+   "rule": "Count everybody who passes along it, in both directions, on foot or on wheels.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "From 1:00 to 2:00",
+    "From 2:00 to 3:00",
+    "From 3:00 to 4:00",
+    "From 4:00 to 5:00"
+   ]
+  },
+  {
+   "id": "crossroads-1-q8",
+   "clip": "crossroads-1",
+   "type": "choice",
+   "q": "On the road at the bottom of the picture, which way do more bikes go?",
+   "rule": "Count them over the whole recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "route": "written",
+   "complete": "source",
+   "options": [
+    "Towards the crossroads",
+    "Away from the crossroads",
+    "About the same number each way",
+    "Mostly one way in the first half and mostly the other way in the second half"
+   ]
+  },
+  {
+   "id": "junctions-q1",
+   "type": "find_one",
+   "q": "In one of these recordings a van is left standing at the edge of the roundabout. Find it standing there.",
+   "rule": "It's a van, not a cart, and it isn't parked in a bay.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "in": "junctions",
+   "views": [
+    [
+     [
+      "circle-1",
+      207,
+      333
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "squares-q1",
+   "type": "find_one",
+   "q": "Find the time when a white pickup with an open back drives along the road in one of these squares.",
+   "rule": "Vans, carts and trucks with a closed box on the back don't count.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written",
+   "complete": "source",
+   "in": "squares",
+   "views": [
+    [
+     [
+      "square-3",
+      195.1,
+      217.9
+     ]
+    ]
+   ]
+  }
+ ]
+}
