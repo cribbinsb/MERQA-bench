@@ -3,9 +3,9 @@ import re
 from collections import defaultdict
 from datetime import datetime
 
-from . import picture, sequence, words
+from . import picture, sequence, transcript, words
 from .score import CANT_TELL, DIDNT_HAPPEN, clean_reply, length, overlap, tiling_score, views
-from .taxonomy import CATEGORIES, LEVELS, MAX_HOURS, MOMENTS, NEEDS, STEPS, TYPES, UNITS, place
+from .taxonomy import CATEGORIES, LEVELS, MAX_HOURS, MOMENTS, NEEDS, OWN_TRACK, STEPS, TYPES, UNITS, place
 
 LETTERS = "ABCDEFGH"  # a choice question uses the first four to eight
 MAX_TILING = 0.3
@@ -16,7 +16,7 @@ QUESTION_KEYS = {"id", "type", "category", "question", "picture", "rule", "merge
 ANSWER_KEYS = {"id", "group", "events", "ignore", "value", "evidence", "checking", "pair_id", "provenance", "picture_from", "in_words",
                "accept", "reject", "within", "ordered"}
 MARKING = {"find_one": {"within"}, "duration": {"within"}, "short_answer": {"accept", "reject"}, "list": {"accept", "reject", "ordered"}}  # what only these types have
-NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate", "choose_all", "alert"}
+NEEDS_COMPLETE = {"find_all", "find_first", "find_last", "count", "estimate", "choose_all", "alert", "transcribe"}
 COMPLETE = ("source", "watched")  # who says the labels are complete
 
 
@@ -93,8 +93,10 @@ def check_question(ds, q):
         return e
     if "picture" in q and (bad := picture.problem(ds, q, scope)):
         e.append(bad)
-    if q["type"] == "alert" and (q.get("sequence") or q.get("level")):
-        e.append("an alert can't be part of a sequence or a level")
+    if q["type"] in OWN_TRACK and (q.get("sequence") or q.get("level")):
+        e.append(f"{q['type']} can't be part of a sequence or a level")
+    if q["type"] == "transcribe" and len(scope) != 1:
+        e.append("a transcription covers one part of one clip")
     if "sequence" in q and (bad := sequence.problem(q["sequence"])):
         e.append(bad)
     if "picture" in q and "video" not in use:
@@ -151,6 +153,8 @@ def check_answer(ds, q, a, tiling=True):
             e.append("find_one needs an event, or complete labels that show it never happens")
     elif value is None:
         e.append("missing value")
+    elif kind == "transcribe":
+        e += check_marking(kind, a) + check_transcript(value)
     elif value not in (CANT_TELL, DIDNT_HAPPEN):
         e += check_marking(kind, a)
         if kind == "yes_no" and value not in ("yes", "no"):
@@ -198,6 +202,22 @@ def check_marking(kind, a):
         elif kind == "list" and (not text(value) or not isinstance(a.get("ordered"), bool) or not words.list_matches(value, a["accept"], a["ordered"], a.get("reject", ()))):
             e.append("needs a list of items that its own accepted wordings match, and ordered as true or false")
     return e
+
+
+def check_transcript(value):
+    """A text, or a list of turns by at least two speakers. Nothing in it may look like one of the dataset's own marks."""
+    if isinstance(value, list):
+        if not all(isinstance(t, dict) and set(t) == {"speaker", "text"} and all(isinstance(x, str) and x.strip() for x in t.values()) for t in value):
+            return ["each turn needs a speaker and a text"]
+        if not 2 <= len({t["speaker"] for t in value}) <= 12:
+            return ["a transcript by speaker needs two to twelve speakers"]
+    elif not isinstance(value, str):
+        return ["value must be a text, or a list of turns"]
+    if re.search(r"[<>\[\]*]", transcript.text(value)):
+        return ["the transcript has marks in it that aren't words"]
+    if not transcript.mark(value, "")[1]:
+        return ["the transcript has no words"]
+    return ["its own answer isn't marked right"] if transcript.mark(value, transcript.text(value))[0] else []
 
 
 def check_met(kind, a):

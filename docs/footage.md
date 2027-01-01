@@ -17,7 +17,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
 | [HD-EPIC](https://hd-epic.github.io/site) | 41 | CC BY-NC 4.0 | Yes |
 | [MINERVA](https://github.com/google-deepmind/neptune) | 34 | Questions CC BY 4.0. Videos belong to their uploaders on YouTube | By hand |
-| [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | 25 | CC BY 4.0 | Yes |
+| [NOTSOFAR-1](https://huggingface.co/datasets/microsoft/NOTSOFAR) | 29 | CC BY 4.0 | Yes |
 | [Out the Window](https://github.com/stresearch/otw) | 12 | CC BY 4.0 | By hand |
 | [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos) | 11 | CC0 | Yes |
 | [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), crowds | 0.1 | CC BY-NC-SA 3.0. We leave out two clips that came from elsewhere, MOT17-02 and MOT17-05 | By hand. They come as pictures, and `merqa/build/mot.py --videos` makes them into videos |

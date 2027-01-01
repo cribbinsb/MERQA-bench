@@ -1,7 +1,7 @@
 """Dense crowds, from MOT17 and MOT20: how many people there are, and which way they come and go.
 
 The labels follow every person by hand, frame by frame, so even a crowd of a thousand has an exact answer. Nobody can count that many reliably,
-so most answers are estimates, marked by how close they are. A few are asked again over hundreds of hours of other datasets' footage.
+so most answers are estimates, marked by how close they are. data/written/mot-more.json has a few that compare places and times. Some are asked again over hundreds of hours of other datasets' footage.
 Run it after the other importers, because it uses their clips.
 
 MOT17-02 and MOT17-05 are left out: their footage came from elsewhere, under terms of its own. The test clips have no public labels.
@@ -18,6 +18,7 @@ from configparser import ConfigParser
 from pathlib import Path
 
 from ..data import read_json, write_json
+from . import written
 from .common import Out
 from .hard import OTHERS
 
@@ -185,6 +186,7 @@ def main():
     hall = close(*(max(max(crowds[n].view(x)) for n in ("MOT20-01", "MOT20-02")) for x in SHOWS))
     if hall:
         add("mix-hall-most", "estimate", f"{HALL} About how many people are in view at once when it's busiest, in either of them?", f"{WHO} {GUESS}", ["find", "find", "count", "compare"], {"value": hall}, mix, "mot20-hall", "cctv")
+    written.add(out, written.read(a.out, "mot"))
     out.save()
     write_json(Path(a.out, "sources/mot/clips.json"), clips)  # the others belong to their own sources
     print(dict(made), f"mix: {sum(out.ds.duration(c) for c in out.ds.collections['mot-mix']) / 3600:.0f} hours")

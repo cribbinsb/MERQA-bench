@@ -1,6 +1,7 @@
 """Simple replies that need no footage. A real system must beat all of them."""
 from collections import Counter
 
+from . import transcript
 from .score import CANT_TELL, tiles
 from .taxonomy import FIND_TYPES, MOMENTS
 
@@ -29,7 +30,7 @@ def always(word):
 
 def commonest(ds, q):
     """The commonest answer to each question type. It looks at the answers, so it's an upper limit."""
-    if q["type"] in MOMENTS:
+    if q["type"] in (*MOMENTS, "transcribe"):
         return cant_tell(ds, q)
     if q["type"] == "choose_all":
         return {"answer": list(q["options"]), "ranges": []}
@@ -44,6 +45,8 @@ def commonest(ds, q):
 def tiling(ds, q):
     if q["type"] == "alert":
         return {"alerts": [{"clip": c, "at": s, "raised": s} for c, s, _ in tiles(ds.scope(q))]}
+    if q["type"] == "transcribe":
+        return cant_tell(ds, q)
     base = {} if q["type"] in FIND_TYPES else {"answer": list(q["options"])} if q["type"] == "choose_all" else {"answer": "yes" if q["type"] == "yes_no" else "A" if q["type"] == "choice" else 1}
     return {**base, "ranges": _ranges(tiles(ds.scope(q)))}
 
@@ -63,7 +66,7 @@ def perfect(ds, q):
         from .score import target, views
         out["ranges"] = _ranges(target(ds, q["type"], [views(e) for e in a["events"]])[:1])
     if q["type"] not in FIND_TYPES:
-        out["answer"] = a["value"]
+        out["answer"] = transcript.text(a["value"]) if q["type"] == "transcribe" else a["value"]
     return out
 
 

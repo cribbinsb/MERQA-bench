@@ -9,14 +9,15 @@ import statistics
 import unicodedata
 from collections import defaultdict
 
-from . import words
-from .taxonomy import APART, AXES, CATEGORIES, FIND_TYPES, place, supported
+from . import transcript, words
+from .taxonomy import ANSWERS, APART, AXES, CATEGORIES, FIND_TYPES, FORMATS, answer_kind, place, supported
 
 CANT_TELL = "cant_tell"
 DIDNT_HAPPEN = "didnt_happen"  # allowed on every question, like cant_tell, so that neither is a clue
 RANKED = ("ap", "found5", "found12", "found50", "reached_half", "wrong_per_hour")
 SURVEILLANCE = ("cctv", "indoor")
 EARLY, LATE, NEAR = 1, 60, 2  # seconds. For alerts: how much too soon is still in time, as labels aren't exact; how late one can be; and how far from the event it can point
+LONG = 180  # seconds. Transcriptions of at least this much are a group of their own
 EPS = 1e-6  # seconds; times like 265.91 - 255.91 don't come out as exactly 10
 
 
@@ -247,7 +248,13 @@ def clean_reply(question, reply):
         answer = CANT_TELL
     if isinstance(answer, str) and answer.strip().casefold().replace("’", "'") in (DIDNT_HAPPEN, "didn't happen"):
         answer = DIDNT_HAPPEN
-    if question["type"] in FIND_TYPES:
+    if question["type"] == "transcribe":
+        if isinstance(answer, list) and all(isinstance(x, str) for x in answer):
+            answer = "\n".join(answer)
+        if not isinstance(answer, str):
+            return None
+        answer = "" if answer in (CANT_TELL, DIDNT_HAPPEN) else answer
+    elif question["type"] in FIND_TYPES:
         if "ranges" not in reply and answer != DIDNT_HAPPEN:  # which says the same as an empty list
             return None
     elif answer is None or isinstance(answer, bool):
@@ -296,6 +303,12 @@ def score_question(ds, question, answer, reply):
         out["alerts"] = {"events": len(events), "told": len(told), "wrong": wrong, "late": late, "hours": hours, "delays": [round(x, 2) for x in told.values()]}
         out["valid"] = cleaned is not None
         out["score"] = float(out["valid"] and (len(told) / len(events) if events else not wrong))
+        return out
+    if kind == "transcribe":
+        wrong, n = transcript.mark(answer["value"], cleaned[1] if cleaned else "")
+        seconds = sum(map(length, ds.scope(question)))
+        out["transcript"] = {"errors": wrong, "words": n, "kind": "long" if seconds >= LONG else "one_text" if isinstance(answer["value"], str) else "by_speaker"}
+        out.update(valid=cleaned is not None, answer=cleaned and cleaned[1], score=max(0.0, 1 - wrong / n))
         return out
     m = Matcher(events, views(answer.get("ignore", [])), ds.scope(question))
     if kind in FIND_TYPES:
@@ -364,8 +377,8 @@ def mean(xs):
 
 
 def alone(rows):
-    """The questions that aren't part of a sequence, or alerts. Only these count in the headline and everything broken down from it."""
-    return [r for r in rows if not r.get("sequence") and "alerts" not in r]
+    """The questions that aren't part of a sequence, or scored on a track of their own. Only these count in the headline and everything broken down from it."""
+    return [r for r in rows if not r.get("sequence") and "alerts" not in r and "transcript" not in r]
 
 
 def headline(rows, key="score"):
@@ -420,6 +433,17 @@ def score_alerts(rows, samples=1000):
             "never": len(never), "never_quiet": mean([r["score"] for r in never])}
 
 
+def score_transcripts(rows, samples=1000):
+    """The average score of the transcriptions that the system's profile covers, and the error rate over all their words together."""
+    rows = [r for r in rows if "transcript" in r]
+    average, rate = lambda x: mean([r["score"] for r in x]), lambda x: sum(r["transcript"]["errors"] for r in x) / sum(r["transcript"]["words"] for r in x) if x else None
+    def block(x):
+        x = [r for r in x if r["in_range"]]
+        return {"n": len(x), "words": sum(r["transcript"]["words"] for r in x), "score": average(x), "range": resample(x, average, samples), "error_rate": rate(x), "error_range": resample(x, rate, samples)}
+    return {**block(rows), "n": len(rows), "n_in_range": sum(r["in_range"] for r in rows), "answered": sum(r["valid"] and r["in_range"] for r in rows),
+            "kinds": {k: block([r for r in rows if r["transcript"]["kind"] == k]) for k in ("one_text", "by_speaker", "long")}}
+
+
 def score_all(ds, replies, profile=None, samples=1000):
     """Score a run. Questions outside the declared profile count 0 in the MERQA score. Sequences are scored apart, and change nothing else."""
     profile = profile or {}
@@ -432,7 +456,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         a, p, s = ds.answers[qid], placed[qid], q.get("sequence")
         ok = able[qid] and not (s and s["id"] in cut)
         r = score_question(ds, q, a, replies.get(qid) if ok else None)
-        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
+        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), answer_kind=answer_kind(q, a), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
         if s:
             r["sequence"] = {"id": s["id"], "part": s["part"]}
@@ -448,7 +472,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         return {"n": len(sel), "n_in_range": len(inner), "groups": len({r["group"] for r in sel}),
                 "score": mean([r["score"] for r in inner]), "guess": mean([r["guess"] for r in inner]),
                 "range": resample(inner, lambda x: mean([r["score"] for r in x]), samples)}
-    axes = {"category": CATEGORIES, **AXES, "type": sorted({r["type"] for r in rows}),
+    axes = {"category": CATEGORIES, **AXES, "similar_haystack": AXES["haystack"], "format": [f for f in FORMATS if f != "separate"], "answer_kind": ANSWERS, "type": sorted({r["type"] for r in rows}),
             "source": sorted({r["source"] or "?" for r in rows})}
     answered = [r for r in inside if r["type"] not in FIND_TYPES]
     said = [r for r in answered if r["answer"] == CANT_TELL]
@@ -470,7 +494,7 @@ def score_all(ds, replies, profile=None, samples=1000):
                       "said_wrongly": mean([float(r["answer"] == CANT_TELL) for r in answered if r["truth"] != CANT_TELL]),
                       "times_said": len(said)},
         "axes": {ax: {v: block([r for r in rows if (r[ax] or "?") == v]) for v in vals} for ax, vals in axes.items()},
-        "sequences": score_sequences(every, samples), "hard": score_sequences(every, samples, "hard"), "alerts": score_alerts(every, samples), "profile": profile, "rows": every,
+        "sequences": score_sequences(every, samples), "hard": score_sequences(every, samples, "hard"), "alerts": score_alerts(every, samples), "transcripts": score_transcripts(every, samples), "profile": profile, "rows": every,
     }
 
 

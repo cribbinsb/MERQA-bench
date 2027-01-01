@@ -66,13 +66,13 @@ def save(ds, source, out, fixes):
         print(f"  {x['id']}: {x['problem']}")
 
 
-SETTLE = "If the footage can't settle it, the answer is \"can't tell\"."  # on every question that has an answer, so that it isn't a clue
+SETTLE = "If the footage can't settle it, the answer is \"can't tell\"."  # on every question that has an answer, so that it isn't a clue. Something is always said where a transcript is asked for
 INTO = "Times such as 5:38 are minutes and seconds from the start of the clip."
 INTO_SOURCES = ("bddx", "cuts", "l2d", "mot", "pie", "roundabout", "streetscene", "toulouse")  # elsewhere, a time like that may be read off a clock in the picture
 
 
 def settle(q):
-    if q["type"] not in MOMENTS and SETTLE not in (q.get("rule") or ""):
+    if q["type"] not in (*MOMENTS, "transcribe") and SETTLE not in (q.get("rule") or ""):
         q["rule"] = f"{q.get('rule') or ''} {SETTLE}".strip()
 
 

@@ -10,7 +10,7 @@ import pytest
 from merqa import cli, convert, explore, fetch
 from merqa.history import append
 from merqa.baselines import run
-from merqa.data import write_json
+from merqa.data import Dataset, write_json
 from test_score import random_dataset
 
 
@@ -287,6 +287,44 @@ def test_explorer_site(tmp_path):
     assert json.loads(post({"Origin": "http://127.0.0.1:8779"}).read())["status"] == "flagged"
     assert json.loads(get("issues?" + i).read())["issues"][0]["by"] == "ann"
     assert get("media/s/other.mp4").status == 404 and get("../s/clips.json").status == 404 and get("", Host="elsewhere.example").status == 403
+
+
+def test_explorer_fetches_only_what_a_question_needs(tmp_path):
+    """A page finds everything it shows in the few files that its question names, and nothing is left from an earlier build."""
+    ds, _ = saved(tmp_path)
+    (tmp_path / "q").rename(tmp_path / "candidates")
+    for n, c in enumerate(ds.clips.values()):
+        c["video"] = {"file": f"set/{n}.mp4", "licence": "CC0"}
+    write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
+    f = next(iter(sorted((tmp_path / "candidates").rglob("questions.json"))))
+    qs = json.loads(f.read_text())
+    write_json(tmp_path / "s/collections.json", {"all/of it": list(ds.clips)})
+    qs[0]["scope"] = [{"collection": "all/of it"}]
+    write_json(f, qs)
+    data = tmp_path / "site/data"
+    data.mkdir(parents=True)
+    (data / "clips.json").write_text("{}")
+    explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site")
+    read = lambda name: json.loads((data / name).read_text())
+    for r in read("index.json")["questions"]:
+        d = read(f"questions/{r['file']}.json")[r["id"]]
+        clips = {c for s in d["sets"] for c in read(f"clips/{s}.json")}
+        scope = [x for e in d["scope"] for x in (read(f"scopes/{e['file']}.json") if "file" in e else [e["clip"]])]
+        assert scope and set(scope) <= clips
+    assert not (data / "clips.json").exists() and "{{" not in (tmp_path / "site/index.html").read_text().split("-->", 1)[1]
+
+
+def test_explorer_lists_a_conversation_over_its_most_footage():
+    """As a normal run does, whichever copy was checked. Other questions are listed in the copy that passed."""
+    clip = lambda i: {"id": i, "part": {"start": 0, "end": 100}}
+    ds = Dataset({i: clip(i) for i in "xyz"})
+    for i, scope, more in (("own", "x", {"sequence": {"id": "s1", "part": 1, "of": 1}}), ("mix", "xyz", {"sequence": {"id": "s2", "part": 1, "of": 1}, "nest": "own"}), ("a", "x", {}), ("b", "xy", {"nest": "a"}), ("c", "xyz", {"nest": "a"})):
+        ds.questions[i], ds.answers[i] = {"id": i, "scope": [{"clip": c} for c in scope], **more}, {"provenance": {}}
+
+    class Past:
+        def mark(self, ds):
+            ds.verification = {i: {"status": "passed_model" if i in ("own", "b") else "unreviewed"} for i in ds.questions}
+    assert explore.chosen(ds, Past()) == {"mix", "b"}
 
 
 def test_explorer_warns_before_distressing_footage(tmp_path):

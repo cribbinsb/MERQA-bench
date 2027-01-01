@@ -17,7 +17,7 @@ from pathlib import Path
 from ..data import read_json, write_json
 from .common import Out
 
-SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "edinburgh_office")
+SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "edinburgh_office")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
@@ -29,7 +29,8 @@ def main():
     data, clips, qs, answers, sets = Path(a.out), [], {}, {}, {}
     for s in SOURCES:
         clips += read_json(data / f"sources/{s}/clips.json")
-        sets |= read_json(data / f"sources/{s}/collections.json")
+        if (f := data / f"sources/{s}/collections.json").exists():
+            sets |= read_json(f)
         qs |= {x["id"]: (s, x) for x in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
     out, made, never = Out("alerts", clips, a.out), Counter(), Counter()

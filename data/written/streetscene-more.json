@@ -190,6 +190,70 @@
    "complete": "watched",
    "origin": "streetscene",
    "checked": "Claude looked at stills around both ends of the stay."
+  },
+  {
+   "id": "wait-lorry",
+   "type": "find_one",
+   "q": "Find a lorry with a large white box body standing still in the lane at the bottom of the picture, half out of view, while cars go past it the other way.",
+   "rule": "From when it stops until it moves off.",
+   "clip": "street-01",
+   "at": [
+    [
+     347.5,
+     365
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "streetscene-waits",
+   "checked": "Claude looked at stills every two seconds."
+  },
+  {
+   "id": "wait-lorry-long",
+   "type": "duration",
+   "q": "At about 5:42 a lorry with a large white box body drives down the road, and stops at the bottom of the picture. How long does it stand there?",
+   "rule": "From stopping until starting to move off. Give the time in seconds.",
+   "scope": [
+    [
+     "street-01"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "street-01",
+      347.5,
+      365
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 17.5,
+   "within": 4,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "streetscene-waits",
+   "checked": "Claude looked at stills every two seconds."
   }
  ]
 }
