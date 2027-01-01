@@ -7,7 +7,7 @@ from .taxonomy import AXES, CATEGORIES
 
 MIN_N = 50
 NAMES = {"cctv": "CCTV", "text": "text only", "tiny": "tiny, under 5 min", "small": "small, to 1 h", "medium": "medium, 1–10 h",
-         "large": "large, 10–100 h", "huge": "huge, over 100 h",
+         "large": "large, 10–100 h", "huge": "huge, 100 h or more",
          "moments": "find moments", "options": "pick from options", "exact": "exact answer", "cant_tell": "can’t tell", "nothing": "nothing happened"}
 CSS = """
 :root{--s:#fff;--page:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--base:#c2c2c2;--c1:#257de0;--lo:#cce3fd}
@@ -144,7 +144,7 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
         more += [(f"Find-all lists ({rk['n']} questions): average precision", rk["ap"]), ("… events found in the first 5 ranges", rk["found5"]), ("… in the first 12", rk["found12"]),
                  ("… in the first 50", rk["found50"]), ("… lists that find at least half the events", rk["reached_half"])]
     axes = {"category": "Camera category", "understanding": "Understanding", "reasoning": "Reasoning", "devices": "Devices",
-            "haystack": "Haystack size", "similar_haystack": "Footage from the same kind of camera", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "format": "Answer format", "type": "Question type",
+            "haystack": "Haystack size", "similar_haystack": "Footage from the same kind of camera", "left_to_search": "Footage left to search, once the question has said where", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "format": "Answer format", "type": "Question type",
             "answer_kind": "Kind of answer"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items() if a in res["axes"])
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""

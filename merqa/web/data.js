@@ -10,7 +10,7 @@ export const AXES = {
   reasoning: { name: 'Reasoning', about: 'How many steps the answer takes', values: {
     search: ['Search', 'Find one thing'], detail: ['Detail', 'Find it, then describe something about it'], combine_facts: ['Combine facts', 'Count, order or compare several findings'], multi_step: ['Multi-step', 'Follow something across a gap or between cameras, or three or more finds'] } },
   haystack: { name: 'Haystack', about: 'How much footage has to be searched, added up over every camera', values: {
-    tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 700 hours'] } },
+    tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 hours or more'] } },
   asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
     text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'], text_and_table: ['Text and a table', 'A table of times is part of the question, such as a door’s badge log'] } },
   asked_as: { name: 'Asked as', about: 'Whether it stands alone or is one part of a conversation', values: {
@@ -47,7 +47,7 @@ const load = path => once[path] ??= get(path).catch(e => { delete once[path]; th
 
 export async function start() {
   const d = db.index = await load('data/index.json');
-  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
+  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67, 236 or 713 hours of mixed footage. Many of the 713-hour ones first say where to look, and each page says how much that leaves to search' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
   d.questions.forEach((q, i) => {
     q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
     q.sense = SENSE[q.understanding];
