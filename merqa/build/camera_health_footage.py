@@ -336,8 +336,12 @@ def plan(data, standard):
 
 if __name__ == "__main__":
     if sys.argv[1] == "plan":
-        jobs = plan(sys.argv[2], sys.argv[3])
-        Path(sys.argv[2], "written/camera_health-files.json").write_text("[\n" + ",\n".join(json.dumps(j) for j in jobs) + "\n]\n")
+        jobs, f = plan(sys.argv[2], sys.argv[3]), Path(sys.argv[2], "written/camera_health-files.json")
+        old = {j["name"]: j for j in json.loads(f.read_text())} if f.exists() else {}
+        for j in jobs:  # a file whose recipe hasn't changed keeps its size and checksum. Encoding again gives other ones
+            if (o := old.get(j["name"])) and all(o.get(k) == v for k, v in j.items()):
+                j |= {k: o[k] for k in ("bytes", "sha256") if k in o}
+        f.write_text("[\n" + ",\n".join(json.dumps(j) for j in jobs) + "\n]\n")
         print(len(jobs), "files,", sum(bool(j["faults"]) for j in jobs), "with a fault")
     else:
         print(make(json.loads(Path(sys.argv[2]).read_text()), sys.argv[3], sys.argv[4]), "pictures")
