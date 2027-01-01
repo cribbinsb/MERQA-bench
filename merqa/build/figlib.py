@@ -26,7 +26,6 @@ VIDEOS = {
     "ridge-06": ("20251102_ScissorsFire_mp-n-mobo-c", -1300, 2340),
     "ridge-07": ("20240806_Border68FireMayBeHardToFind_om-w-mobo-m", -2400, -300),
     "ridge-08": ("20180806_Holy_sp-s-mobo-c", -1100, 2000),
-    "ridge-09": ("20200806_SpringsFire_lp-w-mobo-c", -1900, 1300),
     "ridge-10": ("20201202_WillowFire-nightime-near-CDF-HQ_sm-n-mobo-c", -1700, 1900),
     "ridge-11": ("20250530_HendersonFire_bh-w-mobo-c", -2400, -300),
     "ridge-12": ("20220727-Casnerfire-bm-s-mobo-c", -2000, 1800),
@@ -38,16 +37,13 @@ VIDEOS = {
     "ridge-18": ("20230716-FIRE-bh-w-mobo-c", -2400, -300),
     "ridge-19": ("20240813_PapaFire_rm-w-mobo-c", -900, 1800),
     "ridge-20": ("20251102_ScissorsFire_vo-e-mobo-c", -2000, 1300),
-    "ridge-21": ("20240701_Kitchenfire_mlo-s-mobo-c", -1500, 1500),
     "ridge-22": ("20240701_Kitchenfire_ws-w-mobo-c", -1500, 2000),
     "ridge-23": ("20250107_EatonFire_wilson-s-mobo-c", -1500, 2300),
     "ridge-24": ("20201206_JEEP-ON-FIRE_om-w-mobo-c", -2400, -300),
-    "ridge-25": ("20200806_SpringsFire_om-n-mobo-c", -1900, 1300),
     "ridge-26": ("20240616_BuckmanFire_pi-s-mobo-c", -2400, -300),
     "ridge-27": ("20190716_Riverfire_rm-w-mobo-c", -2400, -300),
     "ridge-28": ("20201202_WillowFire-nightime-near-CDF-HQ_lp-w-mobo-c", -1400, 2000),
     "ridge-29": ("20240924_OtayLakesFire_om-w-mobo-c", -2200, 1800),
-    "ridge-30": ("20240625_DelMarFire_tdlln-n-mobo-c", -1900, 2340),
 }
 
 
