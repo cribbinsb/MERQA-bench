@@ -510,6 +510,13 @@
    "views": [
     [
      [
+      "shop-23",
+      0.5,
+      3.5
+     ]
+    ],
+    [
+     [
       "shop-31",
       7.2,
       8.7
@@ -549,14 +556,7 @@
    ],
    "route": "written",
    "rule": "What they do with it afterwards doesn't matter. Bottles don't count.",
-   "complete": "watched",
-   "ignore": [
-    [
-     "shop-23",
-     0.5,
-     3.8
-    ]
-   ]
+   "complete": "watched"
   },
   {
    "id": "kettle",
@@ -1863,44 +1863,6 @@
     "Puts it in his bag",
     "Puts it in his pocket",
     "Hands it to somebody"
-   ],
-   "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
-  },
-  {
-   "id": "held-longest",
-   "type": "choice",
-   "q": "Which of these does the man hold for longest before it goes in his bag?",
-   "views": [
-    [
-     [
-      "shop-37",
-      27.3,
-      32
-     ]
-    ]
-   ],
-   "scope": [
-    [
-     "shop-37"
-    ]
-   ],
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find",
-    "follow"
-   ],
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "options": [
-    "The black computer mouse",
-    "The round cream ball",
-    "The dark wallet",
-    "The clear water bottle"
    ],
    "rule": "If what's asked about never happened, the answer is \"didn't happen\"."
   },

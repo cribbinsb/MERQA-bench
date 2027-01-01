@@ -856,3 +856,10 @@
 {"question": "l2d-reverse-1-410", "version": 2, "date": "2026-12-31", "verifier": "gemini-helium-medium-803cdd3c", "run": "2026-12-31-51a3aac5", "packet": "c26-1", "verdict": "differs", "note": "It answered: that it didn't happen."}
 {"question": "l2d-long-reverse-set-3", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c098-1", "verdict": "differs", "note": "It answered: that it didn't happen."}
 {"question": "l2d-long-stop-set-5", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c098-2", "verdict": "right", "note": "It also said: In cars-r41-3 at 18.0s there is a hard cut from the vineyard road to the already-stopped car behind the white van, so the exact start of the stop before the cut is not shown."}
+{"question": "l2d-long-stop-set-5", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c032-1", "verdict": "right"}
+{"question": "l2d-after-0-990-1156", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c042-1", "verdict": "right"}
+{"question": "l2d-after-0-080-493", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c101-1", "verdict": "right"}
+{"question": "l2d-after-0-070-872", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c101-2", "verdict": "right"}
+{"question": "l2d-after-0-940-206", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c173-1", "verdict": "right"}
+{"question": "l2d-reverse-1-410", "version": 3, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c173-2", "verdict": "right"}
+{"question": "l2d-after-1-070-245", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c173-3", "verdict": "right"}

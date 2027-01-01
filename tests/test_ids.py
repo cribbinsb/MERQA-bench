@@ -37,3 +37,29 @@ def test_drone_clips_start_when_their_file_names_say():
         day, at = Path(c["video"]["file"]).name.split(".")[:2]
         local = datetime.fromisoformat(c["start_utc"]).astimezone(ZoneInfo(c["timezone"])).replace(tzinfo=None)
         assert abs((local - datetime.strptime(f"{day} {at}", "%Y-%m-%d %H-%M-%S")).total_seconds()) < 60
+
+
+def test_copies_agree_with_their_originals():
+    """A correction belongs in the original, and its copies are then built again. One made to only one of them leaves two answers to the same question."""
+    ds, same = Dataset.load("data/candidates", "data/sources"), lambda a, b, keys: [k for k in keys if a.get(k) != b.get(k)]
+    written = json.loads(Path("data/written/choose.json").read_text())
+    views = {(v["clip"], v["start"], v["end"]) for i, a in ds.answers.items() if not i.startswith("choose-") for e in a.get("events", []) + [a.get("ignore") or []] for v in e}
+    views |= {tuple(v) if isinstance(v, list) else (v["clip"], v["start"], v["end"])
+              for e in [*(e for o in written["options"].values() for e in o.get("events", [])), *(e for q in written["questions"] for m in q.get("moments", {}).values() for e in m)] for v in e}
+    wrong = []
+    for i, q in ds.questions.items():
+        a, source = ds.answers[i], i.split("-")[0]
+        if source in ("haystack", "hard") and "nest" in q:
+            first = q["nest"]
+            keys = ("value", "events", "ignore", "evidence", "accept", "in_words")
+        elif source == "cuts":
+            first, keys = a["provenance"]["from"], ("value", "events") if a["value"] != "cant_tell" else ()
+        else:
+            if source == "choose" and not {(v["clip"], v["start"], v["end"]) for e in a["events"] for v in e} <= views:
+                wrong.append((i, "a moment that's no longer in the question it came from"))
+            continue
+        if first not in ds.questions:
+            wrong.append((i, f"{first} was left out"))
+        elif bad := same(q, ds.questions[first], ("type", "options", "unit")) + same(a, ds.answers[first], keys):
+            wrong.append((i, first, bad))
+    assert not wrong

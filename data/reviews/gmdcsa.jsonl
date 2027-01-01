@@ -1,0 +1,16 @@
+{"question": "gmdcsa-q14", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c113-1", "verdict": "right"}
+{"question": "gmdcsa-q15", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c113-2", "verdict": "right"}
+{"question": "gmdcsa-q16", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c113-3", "verdict": "right"}
+{"question": "gmdcsa-q01", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c117-1", "verdict": "right"}
+{"question": "gmdcsa-q02", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c182-1", "verdict": "right"}
+{"question": "gmdcsa-q03", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c182-2", "verdict": "right"}
+{"question": "gmdcsa-q04", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c182-3", "verdict": "right"}
+{"question": "gmdcsa-q05", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c182-4", "verdict": "undecided", "note": "It answered: that it can't tell."}
+{"question": "gmdcsa-q06", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-1", "verdict": "differs", "note": "It answered: gmdcsa-084 0.0 to 3.5 s."}
+{"question": "gmdcsa-q07", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-2", "verdict": "right"}
+{"question": "gmdcsa-q08", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-3", "verdict": "right"}
+{"question": "gmdcsa-q09", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-4", "verdict": "right"}
+{"question": "gmdcsa-q10", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-5", "verdict": "right"}
+{"question": "gmdcsa-q11", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-6", "verdict": "differs", "note": "It found only some of the moments, or others as well. It answered: gmdcsa-030 4.0 to 11.0 s, gmdcsa-041 4.0 to 9.0 s."}
+{"question": "gmdcsa-q12", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-7", "verdict": "right"}
+{"question": "gmdcsa-q13", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c191-8", "verdict": "right"}

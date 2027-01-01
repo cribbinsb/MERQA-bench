@@ -28,7 +28,7 @@ class Codes:
         self.words = defaultdict(set)  # dataset -> every word in its questions
         for q in ds.questions.values():
             said = set(re.findall(r"\w+", " ".join([q["question"], q.get("rule") or "", *(q.get("options") or {}).values()])))
-            for d in {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}:
+            for d in {ds.clips[c].get("dataset") for c, _, _ in ds.scope(q)}:
                 self.words[d] |= said
 
     def camera(self, dataset, name):

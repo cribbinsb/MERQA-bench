@@ -1436,3 +1436,4 @@
 {"question": "holoassist-act-spoon", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c125-5", "verdict": "right"}
 {"question": "holoassist-act-stick", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c125-6", "verdict": "right"}
 {"question": "holoassist-act-sugar", "version": 1, "date": "2027-01-01", "verifier": "gemini-helium-medium-67feb436", "run": "2027-01-01-11ba4ab0", "packet": "c125-7", "verdict": "differs", "note": "It answered: holo-r076-04 150.0 to 153.0 s."}
+{"question": "holoassist-act-sugar", "version": 2, "date": "2027-01-01", "verifier": "gemini-helium-medium-857ed88e", "run": "2027-01-01-7a04cc5e", "packet": "c090-1", "verdict": "right"}

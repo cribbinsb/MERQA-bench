@@ -2017,6 +2017,13 @@
       2.3,
       4
      ]
+    ],
+    [
+     [
+      "gmdcsa-084",
+      0.9,
+      2.8
+     ]
     ]
    ],
    "checked": "The dataset's short description of each recording, checked by Claude against stills of all of them.",
@@ -2158,18 +2165,16 @@
       10,
       11.2
      ]
-    ],
-    [
-     [
-      "gmdcsa-055",
-      1.6,
-      3.1
-     ]
     ]
    ],
    "ignore": [
     [
      "gmdcsa-051",
+     0,
+     99
+    ],
+    [
+     "gmdcsa-055",
      0,
      99
     ]
