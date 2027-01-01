@@ -19,6 +19,8 @@ AXES = {
 }
 VERIFICATION = ("passed", "passed_model", "evidence_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
 AXES["verification"] = VERIFICATION
+FORMATS = {"moments": FIND_TYPES, "options": ("choice", "yes_no", "choose_all"), "exact": ("count", "duration", "estimate", "read_text", "short_answer", "list"), "separate": OWN_TRACK}
+ANSWERS = ("ordinary", "cant_tell", "nothing")
 UNITS = ("seconds", "minutes", "hours")  # what a duration is given in
 LEVELS = ("hard",)  # a set that's scored and reported by itself. Everything else has no level
 MAX_HOURS = 1000
@@ -55,6 +57,25 @@ def asked_with(question):
     return "text_and_picture" if question.get("picture") else "text"
 
 
+def answer_format(kind):
+    """What sort of reply a question type asks for."""
+    return next(f for f, types in FORMATS.items() if kind in types)
+
+
+def answer_kind(question, answer):
+    """Whether there's something to find. It gives the answer away, so it's only for score files and sites that show the answers, and place() leaves it out."""
+    value = answer.get("value")
+    if value == "cant_tell":
+        return "cant_tell"
+    return "nothing" if value == "didnt_happen" or question["type"] in MOMENTS and not answer.get("events") else "ordinary"
+
+
+def needs(question):
+    """What a question needs, for filters and groups. Motion includes what one frame shows, so image isn't counted beside it."""
+    n = question["taxonomy"]["needs"]
+    return [x for x in n if x != "image" or "motion" not in n]
+
+
 def device(clip):
     """A camera and its own microphone are one device."""
     return clip["dataset"], clip.get("camera") or clip["id"]
@@ -70,6 +91,7 @@ def place(ds, question):
     return {
         "category": question["category"],
         "type": question["type"],
+        "format": answer_format(question["type"]),
         "devices": "combine" if t["combine"] else "single" if n == 1 else "search_many",
         "understanding": understanding(t["needs"]),
         "reasoning": reasoning(t["steps"]),
@@ -81,6 +103,7 @@ def place(ds, question):
         "checks": v["checks"],
         "hours": hours,
         "similar_hours": similar,
+        "similar_haystack": haystack(similar),
         "n_devices": n,
     }
 

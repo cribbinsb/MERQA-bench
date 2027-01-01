@@ -22,28 +22,33 @@ export class FootageMap {
       this.runs = []; // stretches of time with footage; the gaps between them are closed up
       for (const s of [...all].sort((a, b) => a.a - b.a)) { const r = this.runs.at(-1); if (r && s.a - r.b < 120) r.b = Math.max(r.b, s.b); else this.runs.push({ a: s.a, b: s.b }); }
     }
-    this.all = all; this.draw();
+    this.all = all; this.key = null; this.draw();
   }
 
   draw() {
     if (this.el.hidden || !this.box.clientWidth) return;
-    this.cells = []; this.lanes ? this.byTime() : this.endToEnd();
+    // Where everything goes only changes with the width. A mix has nearly 10,000 recordings, so it's worked out once.
+    if (this.key === this.box.clientWidth) { const { g } = canvas(this.box, this.high); this.paint(g); return this.times?.(g); }
+    this.cells = []; this.times = null; this.key = this.box.clientWidth; this.lanes ? this.byTime() : this.endToEnd();
   }
 
   byTime() {
-    const row = this.rows.length > 14 ? 11 : 18, total = this.runs.reduce((n, r) => n + r.b - r.a, 0), gap = Math.min(8, 160 / this.runs.length), { g, w } = canvas(this.box, this.rows.length * row + 20);
+    const row = this.rows.length > 14 ? 11 : 18, total = this.runs.reduce((n, r) => n + r.b - r.a, 0), gap = Math.min(8, 160 / this.runs.length), { g, w } = canvas(this.box, this.high = this.rows.length * row + 20);
     const scale = (w - gap * (this.runs.length - 1)) / total; let x = 0;
     for (const r of this.runs) { r.x = x; x += (r.b - r.a) * scale + gap; }
     this.side.hidden = false; this.side.replaceChildren(...this.rows.map(r => h('span', { style: { height: row + 'px' }, title: r }, r)));
     const nominal = this.all[0].c.nominal;
     this.note.textContent = `${this.rows.length === 1 ? 'One camera' : this.rows.length + ' cameras'}, by time${this.runs.length > 1 ? '. Gaps with no footage are closed up' : ''}. Choose a place to play it.`;
     for (const s of this.all) { const r = this.runs.find(r => s.a >= r.a && s.a <= r.b); this.cells.push({ id: s.clip, c: s.c, x: r.x + (s.a - r.a) * scale, y: this.rows.indexOf(s.row) * row, w: Math.max(1.5, (s.b - s.a) * scale), h: row - 2, t0: s.start, t1: s.end }); }
-    this.paint(g);
+    this.paint(g); this.times = g => this.ticks(g, w, this.rows.length * row + 14, nominal); this.times(g);
+  }
+
+  ticks(g, w, y, nominal) {
     g.fillStyle = css('--ink-2'); g.font = '500 11.5px "Barlow Semi Condensed", sans-serif'; let edge = -1, day = '';
     for (const r of this.runs) {
       const d = this.all[0].c.utc ? new Date(r.a * 1000) : null, date = d && (nominal ? `Day ${d.getUTCDate()}` : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }));
       const text = d ? (date !== day ? date + ' ' : '') + utcTime(d).slice(0, 5) : '0:00', wide = g.measureText(text).width;
-      if (r.x > edge && r.x + wide <= w) { g.fillText(text, r.x, this.rows.length * row + 14); edge = r.x + wide + 10; day = date; }
+      if (r.x > edge && r.x + wide <= w) { g.fillText(text, r.x, y); edge = r.x + wide + 10; day = date; }
     }
   }
 
@@ -57,7 +62,7 @@ export class FootageMap {
       for (const s of list) { let a = s.start; while (a < s.end - 1e-6) { if (x >= w - .5) { x = 0; y += row; } const len = Math.min(s.end - a, (w - x) / scale); this.cells.push({ id: s.clip, c: s.c, x, y, w: Math.max(.5, len * scale), h: row - 3, t0: a, t1: a + len }); x += len * scale; a += len; } }
       y += row; blocks.push([d, y - top]); if (names.size > 1) y += 6;
     }
-    const { g } = canvas(this.box, y);
+    const { g } = canvas(this.box, this.high = y);
     this.side.hidden = names.size < 2; this.side.replaceChildren(...blocks.map(([d, n]) => h('span', { style: { height: n + 'px', 'margin-bottom': '6px' } }, label('s', d))));
     this.note.textContent = `${this.all.length.toLocaleString('en-GB')} recordings, laid end to end. Choose a place to play it.`;
     if (this.box.clientWidth !== w) return this.again ? null : (this.again = 1, this.draw(), this.again = 0);

@@ -7,7 +7,7 @@ from merqa.baselines import BASELINES, run
 from merqa.check import check_answer, check_dataset, check_question, check_replies
 from merqa.data import Dataset
 from merqa.score import Matcher, compare, score_all, score_question, text_score, tiling_score
-from merqa.taxonomy import place, supported
+from merqa.taxonomy import answer_kind, place, supported
 from merqa.transcript import errors, mark, normalise
 
 S = [("a", 0, 300), ("b", 0, 300)]
@@ -293,3 +293,9 @@ def test_transcriptions_are_kept_apart():
     assert (got["merqa"], got["n"]) == (1, 1)
     assert (got["transcripts"]["score"], got["transcripts"]["error_rate"]) == (0.375, 7 / 6)  # a question can't score below 0, but all its errors count in the rate
     assert score_all(ds, [], samples=20)["transcripts"]["error_rate"] == 1
+
+
+def test_kind_of_answer():
+    q = lambda t: {"type": t}
+    assert answer_kind(q("find_all"), {"events": []}) == answer_kind(q("alert"), {"events": []}) == answer_kind(q("choice"), {"value": "didnt_happen"}) == "nothing"
+    assert answer_kind(q("yes_no"), {"value": "no"}) == answer_kind(q("count"), {"value": 0}) == "ordinary" and answer_kind(q("count"), {"value": "cant_tell"}) == "cant_tell"

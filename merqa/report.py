@@ -7,7 +7,8 @@ from .taxonomy import AXES, CATEGORIES
 
 MIN_N = 50
 NAMES = {"cctv": "CCTV", "text": "text only", "tiny": "tiny, under 5 min", "small": "small, to 1 h", "medium": "medium, 1–10 h",
-         "large": "large, 10–100 h", "huge": "huge, over 100 h"}
+         "large": "large, 10–100 h", "huge": "huge, over 100 h",
+         "moments": "find moments", "options": "pick from options", "exact": "exact answer", "cant_tell": "can’t tell", "nothing": "nothing happened"}
 CSS = """
 :root{--s:#fff;--page:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--base:#c2c2c2;--c1:#257de0;--lo:#cce3fd}
 @media(prefers-color-scheme:dark){:root{--s:#191919;--page:#0b0b0b;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--base:#474747;--c1:#338ced;--lo:#0e3d7e}}
@@ -143,8 +144,9 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
         more += [(f"Find-all lists ({rk['n']} questions): average precision", rk["ap"]), ("… events found in the first 5 ranges", rk["found5"]), ("… in the first 12", rk["found12"]),
                  ("… in the first 50", rk["found50"]), ("… lists that find at least half the events", rk["reached_half"])]
     axes = {"category": "Camera category", "understanding": "Understanding", "reasoning": "Reasoning", "devices": "Devices",
-            "haystack": "Haystack size", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "type": "Question type"}
-    prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items())
+            "haystack": "Haystack size", "similar_haystack": "Footage from the same kind of camera", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "format": "Answer format", "type": "Question type",
+            "answer_kind": "Kind of answer"}
+    prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items() if a in res["axes"])
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
     multi = (conversations("Hard set", "conversations of three to five linked questions, most needing several cameras.", res.get("hard") or {"n": 0})
              + conversations("Multi-part questions", "sequences of two or more parts, asked one at a time. The hard set isn't among them.", sq) + alerts(res.get("alerts")) + transcripts(res.get("transcripts")))

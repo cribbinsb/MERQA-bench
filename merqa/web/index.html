@@ -4,27 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MERQA-bench explorer</title>
-<meta name="description" content="Look through the MERQA-bench questions and play the footage they ask about.">
+<!-- merqa explore fills in the numbers in {{double brackets}} from the questions. -->
+<meta name="description" content="A test of finding things in video and sound, and answering questions about them. {{count}} questions, over up to {{most}} hours of footage each, marked by a program.">
+<meta property="og:title" content="MERQA-bench: finding answers in hours of video and sound">
+<meta property="og:description" content="{{count}} questions, over up to {{most}} hours of footage each, marked by a program with no AI judge. Look through them, play the footage and try to answer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cribbinsb.github.io/MERQA-bench/">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
-<script>try { const t = localStorage.theme; if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script>try { const t = localStorage.theme; if (t) document.documentElement.dataset.theme = t; if (localStorage.welcome === '0') document.documentElement.dataset.quiet = '' } catch {}</script>
 <script type="module" src="app.js"></script>
 </head>
 <body>
+<noscript><p class="noscript">This page needs JavaScript to show the questions. They’re also <a href="https://github.com/cribbinsb/MERQA-bench/tree/main/data/candidates">on GitHub</a>, and the footage is <a href="https://huggingface.co/datasets/MERQA-bench/footage">on Hugging Face</a>.</p></noscript>
 <header class="bar">
   <a class="brand" href="#"><img src="icon.svg" alt="" width="26" height="26"><span>MERQA-bench <b>explorer</b></span></a>
   <label class="search"><span class="hide">Search the questions</span><input id="search" type="search" placeholder="Search the questions, e.g. red van" autocomplete="off"></label>
   <label class="check"><input type="checkbox" id="repeats"> Include repeats</label>
   <label class="check"><input type="checkbox" id="spoil"> Always show answers</label>
   <button id="reset" class="reset" type="button" title="Clear the search and all filters, and put every setting back">Reset</button>
+  <button id="about" class="quiet" type="button" aria-controls="welcome">About</button>
   <button id="theme" class="quiet" type="button">Dark</button>
   <a title="The footage, on Hugging Face" class="project second" href="https://huggingface.co/datasets/MERQA-bench/footage"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M1.5 3.5h13v9h-13zM6.5 6v4l3.5-2z"/></svg>Hugging Face</a>
   <a title="The code and questions, on GitHub" class="project" href="https://github.com/cribbinsb/MERQA-bench"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
 </header>
 <main id="browse">
+  <section class="intro" aria-label="About MERQA-bench">
+    <div id="welcome">
+      <div class="pitch">
+        <p class="lead">MERQA-bench tests how well a system can find things in video and sound, and answer questions about them.</p>
+        <p class="more">Some questions cover one short clip, others up to {{most}} hours from many cameras. A program marks every answer against a fixed key, with no AI judge.</p>
+        <p class="early"><b>This is an early preview.</b> The answers are public, so it’s for development, not for ranking systems. AI models have checked {{model}} of the {{count}} questions. People have checked {{person}}.</p>
+      </div>
+      <div class="tally">
+        <dl>{{kinds}}</dl>
+        {{again}}
+      </div>
+      <button id="close" class="quiet" type="button">Close</button>
+    </div>
+    <h2 id="starthead">Start with</h2>
+    <nav id="starts" aria-labelledby="starthead">
+      <a href="#" data-still="commons_sharealike-taxis-street-09"><b>All questions</b><span>Everything, mixed together</span></a>
+      <a href="#in.asked_as=hard" data-still="meva_uav-view-b5f5bc4555"><b>600-hour hard set</b><span>Linked questions over mixed footage</span></a>
+      <a href="#in.devices=combine" data-still="meva-order-person_talks_on_phone-vehicle_reverses-hour-2018-03-05-19"><b>Several cameras combined</b><span>One camera isn’t enough</span></a>
+      <a href="#in.understanding=sound_and_picture" data-still="egolife-jake-5"><b>Sound and picture</b><span>Something heard and something seen</span></a>
+      <a href="#repeats=1&amp;in.haystack=large,huge&amp;in.type=find_all,find_one,find_first,find_last" data-still="kabr-every-groom-zebra"><b>Long searches</b><span>Find moments in 10 hours or more</span></a>
+      <a href="#repeats=1&amp;in.answer=cant_tell,nothing" data-still="alerts-e4591d354c"><b>Nothing there, or can’t tell</b><span>It didn’t happen, or nobody could know</span></a>
+      <a href="#in.asked_as=alert" data-still="alerts-1d4c7f8de0"><b>Standing alerts</b><span>A rule first, then the footage plays</span></a>
+      <!-- Safety sets go here, once they're in: <a href="#in.s=source,source" data-still="question id"><b>Safety</b><span>...</span></a>, with each source's folder name. -->
+    </nav>
+  </section>
   <section class="over" aria-labelledby="count">
     <div class="overhead">
-      <h1 id="count">Loading the questions…</h1>
+      <h1 id="count"><b>{{count}}</b> questions</h1>
       <div class="seg" role="group" aria-label="Chart">
         <button type="button" data-view="field">Footage to search</button><button type="button" data-view="table">Two-way table</button>
       </div>
@@ -36,7 +69,7 @@
     <aside id="facets" aria-label="Filters"></aside>
     <section class="results" aria-label="Questions">
       <div class="resulthead"><div id="chips"></div><label class="sort">Order <select id="sort"><option value="mix">Mixed</option><option value="new">Recently added</option><option value="small">Least footage first</option><option value="big">Most footage first</option><option value="source">By source</option></select></label></div>
-      <div id="cards"></div><div id="more"></div>
+      <div id="cards"><p class="empty">Loading the questions…</p></div><div id="more"></div>
     </section>
   </div>
 </main>
