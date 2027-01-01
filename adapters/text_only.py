@@ -1,6 +1,6 @@
 """Ask a language model every question without showing it any footage.
 
-It reads only what `merqa export` wrote, and asks a model served by Ollama. See README.md.
+It reads only what `merqa export` wrote, and asks a model on a server with the common chat API, such as llama.cpp, vLLM or Ollama. See README.md.
 """
 import argparse
 import json
@@ -17,7 +17,7 @@ SHOWN = 30  # the most clips listed for one question
 
 TASK = """You are answering questions about video and sound recordings that you can't see or hear. You get only the text of each question and a list of its recordings. Work out the likeliest answer from the wording, the options, the rule, the recordings' lengths and common sense.
 {unsure} Reply only with the JSON asked for."""
-GUESS = "Always commit to your best guess. Never say that you can't tell, and never say that the footage is missing."
+GUESS = "Always commit to your best guess, even if the rule allows \"can't tell\": that isn't accepted here. Never say that the footage is missing."
 MAY_PASS = 'If nobody could settle the question even with the footage, answer "cant_tell". It doesn\'t mean "I\'m not sure": if you\'re only unsure, give your best guess.'
 
 WANTED = {
@@ -119,11 +119,13 @@ class Export:
 
 
 def chat(url, model, messages, form, seed):
-    body = {"model": model, "messages": messages, "format": form, "stream": False, "think": False, "options": {"temperature": 0, "seed": seed, "num_predict": 700}}
-    r = urllib.request.Request(f"{url}/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"})
+    """Put your own system's call here. It returns the reply's text and how many tokens the question took."""
+    body = {"model": model, "messages": messages, "temperature": 0, "seed": seed, "max_tokens": 700, "chat_template_kwargs": {"enable_thinking": False},
+            "response_format": {"type": "json_schema", "json_schema": {"name": "reply", "schema": form, "strict": True}}}
+    r = urllib.request.Request(f"{url}/v1/chat/completions", json.dumps(body).encode(), {"Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=600) as f:
         out = json.load(f)
-    return out["message"]["content"], out.get("prompt_eval_count", 0)
+    return out["choices"][0]["message"]["content"], out.get("usage", {}).get("prompt_tokens", 0)
 
 
 def reply(q, text, letters, scope):

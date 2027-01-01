@@ -9,12 +9,12 @@ This asks a language model every question without showing it any video or sound.
 - **As a baseline.** A system that watches the footage should beat it clearly.
 - **As a starting point.** Put your own system's call in place of `chat`, and give it the footage.
 
-It needs Python and [Ollama](https://ollama.com), and nothing else. Nothing leaves your computer.
+It needs Python, and a server with the common chat API that can hold a reply to a JSON schema, such as [llama.cpp](https://github.com/ggml-org/llama.cpp), vLLM or [Ollama](https://ollama.com). Nothing leaves your computer if the server runs on it.
 
 ```bash
-ollama pull gemma4:12b
+llama-server --model your-model.gguf --jinja -ngl 99 -c 16384 -np 4 --port 8080 &
 merqa export --questions data/candidates --out runs/text
-python3 adapters/text_only.py runs/text --out runs/text/replies.jsonl --model gemma4:12b
+python3 adapters/text_only.py runs/text --out runs/text/replies.jsonl --model your-model --url http://127.0.0.1:8080
 merqa score runs/text/replies.jsonl --questions data/candidates --out runs/text
 ```
 
@@ -22,6 +22,8 @@ If it stops, run it again and it carries on. What was asked and said is kept in 
 
 - **`--order 1`** shuffles the options, so that you can tell a real hint from a liking for one letter. With `--closed`, it asks only questions with set answers.
 - **`--may-pass`** lets the model answer "can't tell". Otherwise it has to guess.
+
+Check a few replies by eye first. Some servers ignore the schema for some models, and then a reply such as "can't tell" to a multiple-choice question can't be read and scores 0.
 
 **What it leaves out:**
 
