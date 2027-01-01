@@ -248,6 +248,38 @@
    "camera": "dashcam",
    "page": "https://commons.wikimedia.org/wiki/File:Elten_to%E2%80%99s-Heerenberg_drive,_jan_8,23.webm",
    "licence": "CC BY-SA 3.0"
+  },
+  {
+   "id": "drive-lelystad",
+   "file": "WikimediaShareAlike/drive-lelystad.webm",
+   "category": "vehicle",
+   "camera": "dashcam",
+   "page": "https://commons.wikimedia.org/wiki/File:Lelystad_to_Elten_June_6,_2022_1.webm",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "id": "cave-train",
+   "file": "WikimediaShareAlike/cave-train.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Postojna_cave_train,_NEW_locomotive,_new_vagons_2019.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "tram-ride-vladivostok",
+   "file": "WikimediaShareAlike/tram-ride-vladivostok.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladisovtok_tram_2019-04_(60_fps)-_ride_into_90-s.webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "tram-ride-setagaya",
+   "file": "WikimediaShareAlike/tram-ride-setagaya.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokyo_tram_Setagaya_line_2019_04_06.webm",
+   "licence": "CC BY 3.0"
   }
  ],
  "questions": [
@@ -4414,6 +4446,585 @@
     "A school",
     "A fire station",
     "A windmill"
+   ]
+  },
+  {
+   "id": "drive-lelystad-01",
+   "clip": "drive-lelystad",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
+   "type": "read_text",
+   "q": "What's the number plate of the car straight ahead while we wait at red lights under a curved lattice bridge?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1344,
+     1361
+    ]
+   ],
+   "rule": "Letters and numbers. Spaces, dots and shields don't matter.",
+   "value": "D QA 7767"
+  },
+  {
+   "id": "drive-lelystad-02",
+   "clip": "drive-lelystad",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
+   "type": "read_text",
+   "q": "What shop's name is in big white letters on the red lorry we go past?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1217,
+     1224
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Boni"
+  },
+  {
+   "id": "drive-lelystad-03",
+   "clip": "drive-lelystad",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
+   "type": "read_text",
+   "q": "What English removal company's lorry do we go past, with a map of Europe on its side?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2901,
+     2906
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "West Cornwall Removals"
+  },
+  {
+   "id": "drive-lelystad-04",
+   "clip": "drive-lelystad",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
+   "type": "find_one",
+   "q": "Find the drive through a motorway rest stop, past a petrol station and rows of parked lorries.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     3336,
+     3426
+    ]
+   ],
+   "rule": "From coming off towards the petrol station until the last of the parked lorries is behind us."
+  },
+  {
+   "id": "drive-lelystad-05",
+   "clip": "drive-lelystad",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
+   "type": "choice",
+   "q": "At the rest stop, which of these do we go past first?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     3336,
+     3350
+    ],
+    [
+     3354,
+     3358
+    ],
+    [
+     3380,
+     3386
+    ],
+    [
+     3392,
+     3414
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A petrol station",
+    "A restaurant with a yellow arch",
+    "A building with a pointed roof and a clock-like box on top",
+    "Rows of parked lorries"
+   ]
+  },
+  {
+   "id": "cave-train-01",
+   "clip": "cave-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "find_one",
+   "q": "Find a train of empty seats coming out of a small tunnel and driving past.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     686,
+     709
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "cave-train-02",
+   "clip": "cave-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "What can be seen on looking down, after the last part of the ride?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     1342,
+     1357
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A narrow walkway beside rushing water",
+    "A car park",
+    "A crowd sitting at tables",
+    "A bonfire",
+    "A row of boats"
+   ]
+  },
+  {
+   "id": "cave-train-03",
+   "clip": "cave-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "Where are most of the people who aren't on the train, when it goes past a big crowd?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     713,
+     746
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "In a modern hall with a dark, angled ceiling",
+    "On a sunny square",
+    "On a beach",
+    "In a church",
+    "On a bridge over a river"
+   ]
+  },
+  {
+   "id": "cave-train-04",
+   "clip": "cave-train",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
+   "type": "choice",
+   "q": "What's the train in the last shot doing?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order",
+    "describe"
+   ],
+   "at": [
+    [
+     1360,
+     1396
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Moving off with its seats empty",
+    "Filling up with people",
+    "Standing still the whole time",
+    "Coming off the rails",
+    "Being washed"
+   ]
+  },
+  {
+   "id": "tram-ride-vladivostok-01",
+   "clip": "tram-ride-vladivostok",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the old-fashioned yellow tram with a rounded roof?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     345,
+     362
+    ],
+    [
+     546,
+     586
+    ],
+    [
+     724,
+     733
+    ],
+    [
+     752,
+     765
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "229"
+  },
+  {
+   "id": "tram-ride-vladivostok-02",
+   "clip": "tram-ride-vladivostok",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What number is on the front of the red and yellow tram?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     163,
+     184
+    ],
+    [
+     452,
+     466
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "281"
+  },
+  {
+   "id": "tram-ride-vladivostok-03",
+   "clip": "tram-ride-vladivostok",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "What's painted on the front of the red tram near the start?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     44,
+     52
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A gold star with leaves",
+    "A white horse",
+    "A blue anchor",
+    "A smiling face",
+    "A green tree"
+   ]
+  },
+  {
+   "id": "tram-ride-vladivostok-04",
+   "clip": "tram-ride-vladivostok",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find two trams on the same hill, one above the other.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     194,
+     220
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-ride-vladivostok-05",
+   "clip": "tram-ride-vladivostok",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the view from a seat inside a tram, looking along the rows.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     598,
+     682
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-ride-setagaya-01",
+   "clip": "tram-ride-setagaya",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the purple tram going past.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     663,
+     676
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-ride-setagaya-02",
+   "clip": "tram-ride-setagaya",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "find_one",
+   "q": "Find the old green tram standing still as an exhibit, with steps up to its door.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     470,
+     478
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "tram-ride-setagaya-03",
+   "clip": "tram-ride-setagaya",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What two English words, in green, are on the white round advert on the side of a pink tram?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     231,
+     236
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Refresh Open"
+  },
+  {
+   "id": "tram-ride-setagaya-04",
+   "clip": "tram-ride-setagaya",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "read_text",
+   "q": "What's written below the round badge on the orange tram that fills the picture from close by?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     598,
+     604
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "309-A"
+  },
+  {
+   "id": "tram-ride-setagaya-05",
+   "clip": "tram-ride-setagaya",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
+   "type": "choice",
+   "q": "Which of these colours is never seen on a tram?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2,
+     770
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Yellow",
+    "Purple",
+    "Turquoise",
+    "Orange",
+    "Pink"
    ]
   }
  ]
