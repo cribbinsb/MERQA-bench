@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from itertools import combinations
 from pathlib import Path
 
+from . import written
 from .common import LETTERS, Out, existing, fair_four, probe, rng_for, tally
 
 URL = "https://zenodo.org/records/23735039/files/{}.zip"
@@ -173,6 +174,7 @@ def main():
             ask("both", f"both-{SOUNDS[k][0]}-{SOUNDS[m][0]}", k, "find_one", f"Find a moment when two sounds overlap: {SOUNDS[k][1]} while {SOUNDS[m][1]}.", ["sound"], ["find", "find", "compare"],
                 {"events": ev}, "If it happens more than once, any one of them is right. Give the part where both can be heard.", scope=[{"collection": "starss23-all"}])
     print(dict(made), {k: len(v) for k, v in rooms.items()})
+    written.add(out, written.read(a.out, "starss23"))
     out.save()
 
 

@@ -1,0 +1,162 @@
+{
+ "sets": {
+  "team": [
+   "notsofar-mtg-32080",
+   "notsofar-mtg-32081",
+   "notsofar-mtg-32082",
+   "notsofar-mtg-32084",
+   "notsofar-mtg-32085",
+   "notsofar-mtg-32087",
+   "notsofar-mtg-32088",
+   "notsofar-mtg-32090",
+   "notsofar-mtg-32091",
+   "notsofar-mtg-32092",
+   "notsofar-mtg-32095"
+  ]
+ },
+ "questions": [
+  {
+   "id": "own-poncho",
+   "type": "find_one",
+   "q": "When the colleagues discuss offers from other companies, Rachel is told that she'd like one of the products on offer. Find where Rachel brings up that same product in another meeting.",
+   "rule": "The same five colleagues hold all of these meetings, about their hiking company. They call each other Beth, Donald, Rachel, Ron and Sarah.",
+   "in": "team",
+   "views": [
+    [
+     [
+      "notsofar-mtg-32080",
+      319.5,
+      338
+     ]
+    ]
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true,
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "notsofar-own",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "checked": "From the dataset's transcripts, which people made. Each meeting's transcript was also read alone, and neither settles it. Nobody has listened to it yet."
+  },
+  {
+   "id": "own-trade-show",
+   "type": "find_first",
+   "q": "Other companies liked something this company did at its trade show, and got in touch because of it. In the meeting that plans the trade show, find the first time anybody suggests doing it.",
+   "rule": "The same five colleagues hold all of these meetings, about their hiking company. They call each other Beth, Donald, Rachel, Ron and Sarah.",
+   "in": "team",
+   "views": [
+    [
+     [
+      "notsofar-mtg-32085",
+      75,
+      83
+     ]
+    ]
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare",
+    "order"
+   ],
+   "combine": true,
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "notsofar-own",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "checked": "From the dataset's transcripts, which people made. Each meeting's transcript was also read alone, and neither settles it. Nobody has listened to it yet."
+  },
+  {
+   "id": "own-celebrity",
+   "type": "find_first",
+   "q": "While discussing where else in the world to sell, somebody asks who would be the local equal of a certain celebrity. Find the first time that celebrity is named in the meeting about marketing.",
+   "rule": "The same five colleagues hold all of these meetings, about their hiking company. They call each other Beth, Donald, Rachel, Ron and Sarah.",
+   "in": "team",
+   "views": [
+    [
+     [
+      "notsofar-mtg-32092",
+      302,
+      314
+     ]
+    ]
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true,
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "notsofar-own",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "checked": "From the dataset's transcripts, which people made. Each meeting's transcript was also read alone, and neither settles it. Nobody has listened to it yet."
+  },
+  {
+   "id": "own-name",
+   "type": "choice",
+   "q": "In the meeting about a logo, Rachel says she has come to terms with a name for the company. What did she say against that name when it was first discussed?",
+   "rule": "The same five colleagues hold all of these meetings, about their hiking company. They call each other Beth, Donald, Rachel, Ron and Sarah.",
+   "in": "team",
+   "views": [
+    [
+     [
+      "notsofar-mtg-32087",
+      212,
+      221
+     ]
+    ],
+    [
+     [
+      "notsofar-mtg-32081",
+      79,
+      89
+     ]
+    ]
+   ],
+   "options": [
+    "It sounds like kicking somebody out",
+    "It's too long to be a name",
+    "It's too personal",
+    "It makes people think of Australia"
+   ],
+   "all": true,
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "combine": true,
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "notsofar-own",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "checked": "From the dataset's transcripts, which people made. Each meeting's transcript was also read alone, and neither settles it. Nobody has listened to it yet."
+  }
+ ]
+}
