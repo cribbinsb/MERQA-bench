@@ -476,7 +476,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         return {"n": len(sel), "n_in_range": len(inner), "groups": len({r["group"] for r in sel}),
                 "score": mean([r["score"] for r in inner]), "guess": mean([r["guess"] for r in inner]),
                 "range": resample(inner, lambda x: mean([r["score"] for r in x]), samples)}
-    axes = {"category": CATEGORIES, **AXES, "similar_haystack": AXES["haystack"], "format": [f for f in FORMATS if f != "separate"], "answer_kind": ANSWERS, "type": sorted({r["type"] for r in rows}),
+    axes = {"category": CATEGORIES, **AXES, "similar_haystack": AXES["haystack"], "left_to_search": AXES["haystack"], "format": [f for f in FORMATS if f != "separate"], "answer_kind": ANSWERS, "type": sorted({r["type"] for r in rows}),
             "source": sorted({r["source"] or "?" for r in rows})}
     answered = [r for r in inside if r["type"] not in FIND_TYPES]
     said = [r for r in answered if r["answer"] == CANT_TELL]

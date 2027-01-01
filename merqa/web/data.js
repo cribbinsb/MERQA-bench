@@ -47,7 +47,7 @@ const load = path => once[path] ??= get(path).catch(e => { delete once[path]; th
 
 export async function start() {
   const d = db.index = await load('data/index.json');
-  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
+  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67, 236 or 713 hours of mixed footage. Many of the 713-hour ones first say where to look, and each page says how much that leaves to search' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
   d.questions.forEach((q, i) => {
     q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
     q.sense = SENSE[q.understanding];

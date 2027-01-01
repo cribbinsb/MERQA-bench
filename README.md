@@ -2,7 +2,7 @@
 
 **Multimodal Evidence Retrieval and Question Answering Benchmark**
 
-MERQA-bench tests how well a system finds things in video and audio, and answers questions about them. The footage comes from CCTV, homes, body-worn and head-worn cameras, cars, drones, films and online video. A question may cover one short clip or more than 600 hours.
+MERQA-bench tests how well a system finds things in video and audio, and answers questions about them. The footage comes from CCTV, homes, body-worn and head-worn cameras, cars, drones, films and online video. A question may cover one short clip or more than 700 hours.
 
 - **Scored entirely by program.** No language model judges answers.
 - **Finding counts as much as answering.** Many questions ask when something happens, and are scored on the times given.
@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,121 different candidate questions (9,797 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,121 different candidate questions (10,587 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -51,7 +51,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 It's [scored by itself](docs/scoring.md#the-hard-set) and isn't in any count or score above.
 
-Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
+Two sources reuse others' footage. `haystack` asks specific questions again over 67, 236 or 713 hours of mixed footage. Of the 847 searches over the 713 hours, 790 questions and the starts of 57 multi-part ones, 607 first say where to look. 508 describe one recording, which leaves under four hours to search once it's found, and usually under one. 99 describe a kind of recording, which leaves 25 or 125. So 713 hours isn't how hard they all are, and scores are [split by what's left](taxonomy.md) too. `cuts` stops the footage early, so that some questions become "can't tell".
 
 Example questions:
 
@@ -120,7 +120,7 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     - 740 of the 780 parts of multi-part questions have passed too.
     - 1,230 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC, EgoLife, MEVA and Jülich's crowd experiments, were found right in one blind run, not two. So were 133 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
-    - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 312 of them a normal run asks one that hasn't been checked itself.
+    - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 987 of them a normal run asks one that hasn't been checked itself.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
     - Five faulty traps were left out, and the hearing test was widened, after seeing the results. [labels.md](docs/labels.md) says what that changed.
     - `merqa history --questions data/candidates` gives the current numbers.
