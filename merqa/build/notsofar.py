@@ -12,6 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ..data import read_json
+from . import written
 from .common import LETTERS, Out, existing, probe, rng_for
 
 URL = "https://huggingface.co/datasets/microsoft/NOTSOFAR/resolve/main/"
@@ -131,6 +132,7 @@ def main():
             per[c, k] += 1
             used[w] += 1 if w else 0
     print(dict(made))
+    written.add(out, written.read(a.out, "notsofar"))
     out.save()
 
 

@@ -48,7 +48,7 @@ export async function start() {
   AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
   d.questions.forEach((q, i) => {
     q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
-    q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase() + (q.asked_with === 'text' ? '' : ` asked with ${label('asked_with', q.asked_with).toLowerCase()}`);
+    q.sense = SENSE[q.understanding];
     q.mix = (Math.imul(i + 1, 2654435761) >>> 0);
     db.byId.set(q.id, q);
     if (q.seq) db.sequences.set(q.seq.id, [...(db.sequences.get(q.seq.id) || []), q]);
