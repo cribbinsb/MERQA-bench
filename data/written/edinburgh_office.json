@@ -1707,7 +1707,7 @@
     "video"
    ],
    "route": "written",
-   "origin": "edinburgh_office",
+   "origin": "edinburgh_office-safety",
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "find_all",
    "q": "Find every time somebody falls or drops to the floor and lies there.",
@@ -1795,7 +1795,7 @@
     "video"
    ],
    "route": "written",
-   "origin": "edinburgh_office",
+   "origin": "edinburgh_office-safety",
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "duration",
    "q": "Somebody ends up on the floor beside the window. How long do they lie there?",
