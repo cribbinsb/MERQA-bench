@@ -1879,6 +1879,48 @@
    "factory-loads-26",
    "factory-loads-27",
    "factory-loads-28"
+  ],
+  "press-late": [
+   "factory-press-11",
+   "factory-press-12",
+   "factory-press-14",
+   "factory-press-16",
+   "factory-press-21",
+   "factory-press-28",
+   "factory-press-32",
+   "factory-press-36",
+   "factory-press-43",
+   "factory-press-44",
+   "factory-press-52",
+   "factory-press-54"
+  ],
+  "loads-few": [
+   "factory-loads-02",
+   "factory-loads-04",
+   "factory-loads-05",
+   "factory-loads-06",
+   "factory-loads-08",
+   "factory-loads-09",
+   "factory-loads-12",
+   "factory-loads-13",
+   "factory-loads-14",
+   "factory-loads-19",
+   "factory-loads-20",
+   "factory-loads-21",
+   "factory-loads-22"
+  ],
+  "aisle-few": [
+   "factory-aisle-03",
+   "factory-aisle-06",
+   "factory-aisle-11",
+   "factory-aisle-13",
+   "factory-aisle-16",
+   "factory-aisle-19",
+   "factory-aisle-21",
+   "factory-aisle-22",
+   "factory-aisle-25",
+   "factory-aisle-28",
+   "factory-aisle-29"
   ]
  },
  "questions": [
@@ -2426,6 +2468,125 @@
    "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows."
   },
   {
+   "id": "press-q12",
+   "type": "yes_no",
+   "q": "Does anyone in a hi-vis vest open the cover of the control box?",
+   "in": "press-part",
+   "rule": "The control box is the pale metal box on the front of the big blue press, with a blue notice on its right half and a hinged cover on its left half. The vest is the sleeveless yellow-green kind with grey bands. Dark overalls with red shoulders aren't one. A cover that's already open when a recording starts doesn't count. Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "factory-press-46",
+      8.5,
+      9.5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows. The moment that settles it was looked at again in stills less than a second apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
+   "id": "press-q13",
+   "type": "yes_no",
+   "q": "Is the cover of the control box on the press ever open?",
+   "in": "press-late",
+   "rule": "The control box is the pale metal box on the front of the big blue press, with a blue notice on its right half and a hinged cover on its left half. Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "factory-press-16",
+      7.5,
+      10.43
+     ]
+    ],
+    [
+     [
+      "factory-press-44",
+      8.5,
+      10.42
+     ]
+    ]
+   ],
+   "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows. The moment that settles it was looked at again in stills less than a second apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
+   "id": "aisle-q08",
+   "type": "yes_no",
+   "q": "Does a forklift drive along the roadway?",
+   "in": "aisle-few",
+   "rule": "The roadway is the grey floor between the broken yellow line on the left and the green path on the right. Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "factory-aisle-13",
+      0,
+      5
+     ]
+    ]
+   ],
+   "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows. The moment that settles it was looked at again in stills less than a second apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
+   "id": "loads-q07",
+   "type": "yes_no",
+   "q": "Does the forklift ever carry more than two orange crates at once?",
+   "in": "loads-few",
+   "rule": "Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "factory-loads-08",
+      0,
+      3.0
+     ]
+    ]
+   ],
+   "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows. The moment that settles it was looked at again in stills less than a second apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
    "id": "floor-q01",
    "type": "find_all",
    "q": "Find every time someone in a hi-vis vest is out on the grey roadway, not on the green path.",
@@ -2914,7 +3075,7 @@
    "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows."
   },
   {
-   "id": "aisle-q05",
+   "id": "aisle-q10",
    "type": "choice",
    "q": "What's lying across the middle of the grey roadway?",
    "clip": "factory-aisle-18",
@@ -3040,7 +3201,7 @@
    "checked": "Claude looked at stills of every clip in the set, close together in time, and wrote down what each one shows."
   },
   {
-   "id": "loads-q02",
+   "id": "loads-q12",
    "type": "choice",
    "q": "How many orange crates are stacked on the forklift?",
    "clip": "factory-loads-28",

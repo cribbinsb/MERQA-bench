@@ -1122,9 +1122,118 @@
    "caucafall-078",
    "caucafall-092",
    "caucafall-095"
+  ],
+  "chair-a": [
+   "caucafall-005",
+   "caucafall-019",
+   "caucafall-026",
+   "caucafall-037",
+   "caucafall-056",
+   "caucafall-072",
+   "caucafall-078",
+   "caucafall-080",
+   "caucafall-094"
+  ],
+  "chair-b": [
+   "caucafall-012",
+   "caucafall-029",
+   "caucafall-038",
+   "caucafall-045",
+   "caucafall-048",
+   "caucafall-049",
+   "caucafall-054",
+   "caucafall-081",
+   "caucafall-098"
+  ],
+  "reds": [
+   "caucafall-004",
+   "caucafall-012",
+   "caucafall-017",
+   "caucafall-032",
+   "caucafall-037",
+   "caucafall-046",
+   "caucafall-079",
+   "caucafall-099",
+   "caucafall-100"
   ]
  },
  "questions": [
+  {
+   "id": "q10",
+   "type": "yes_no",
+   "q": "Does anyone fall off the chair?",
+   "in": "chair-a",
+   "rule": "They must be sitting on it first. Falling from standing doesn't count, and nor does sitting down. Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "caucafall-019",
+      3.0,
+      5.0
+     ]
+    ]
+   ],
+   "checked": "The dataset's own frame labels say when each person is on the floor, and Claude checked them against stills of every recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
+   "id": "q11",
+   "type": "yes_no",
+   "q": "Does anyone fall off the chair?",
+   "in": "chair-b",
+   "rule": "They must be sitting on it first. Falling from standing doesn't count, and nor does sitting down. Answer from this footage only.",
+   "value": "no",
+   "complete": "watched",
+   "checked": "Claude looked at stills of these recordings about half a second apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
+   "id": "q12",
+   "type": "yes_no",
+   "q": "Does anyone in a red top fall to the floor?",
+   "in": "reds",
+   "rule": "Going down on purpose, such as sitting or kneeling, isn't falling. Answer from this footage only.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "caucafall-100",
+      0,
+      1.7
+     ]
+    ]
+   ],
+   "checked": "The dataset's own frame labels say when each person is on the floor, and Claude checked them against stills of every recording.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
   {
    "id": "q01",
    "type": "find_one",

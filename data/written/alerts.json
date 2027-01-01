@@ -125,6 +125,7 @@
   {"source": "caucafall", "ask": "Tell me when someone who fell has been on the floor for 5 seconds.", "rule": "The 5 seconds start when they're down on the floor. Kneeling or bending down isn't a fall.", "scope": [{"collection": "alerts-falls-a"}], "complete": "source", "events": [[["caucafall-018", 2.6, 11.0, 7.6]], [["caucafall-027", 2.5, 10.1, 7.5]], [["caucafall-043", 2.4, 10.7, 7.4]], [["caucafall-063", 2.9, 10.0, 7.9]], [["caucafall-075", 3.8, 12.35, 8.8]], [["caucafall-099", 3.8, 10.95, 8.8]], [["caucafall-082", 3.5, 11.45, 8.5]], [["caucafall-048", 4.6, 12.6, 9.6]], [["caucafall-051", 2.1, 8.1, 7.1]], [["caucafall-047", 3.6, 10.6, 8.6]], [["caucafall-041", 2.3, 8.3, 7.3]], [["caucafall-083", 2.4, 10.35, 7.4]], [["caucafall-009", 3.2, 12.6, 8.2]], [["caucafall-004", 2.8, 10.35, 7.8]], [["caucafall-013", 2.9, 9.45, 7.9]], [["caucafall-019", 4.5, 10.8, 9.5]]], "ignore": [["caucafall-087", 3.4, 8.3], ["caucafall-008", 2.8, 7.4]], "category": "indoor"},
   {"from": "caucafall-q05", "ask": "Tell me when someone who has fallen gets back on their feet.", "rule": "The footage may stop soon after a fall."},
   {"from": "gmdcsa-q01", "ask": "Tell me when someone falls off the chair."},
-  {"from": "gmdcsa-q02", "ask": "Tell me when someone falls to the floor from the bed."}
+  {"from": "gmdcsa-q02", "ask": "Tell me when someone falls to the floor from the bed."},
+  {"from": "gmdcsa-q05", "ask": "Tell me when someone gets back on their feet after a fall to the floor.", "rule": "The footage may stop soon after a fall."}
  ]
 }

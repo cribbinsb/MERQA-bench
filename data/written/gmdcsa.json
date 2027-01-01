@@ -1978,6 +1978,34 @@
    "route": "written"
   },
   {
+   "id": "q16",
+   "type": "yes_no",
+   "q": "After lying on the floor, does anyone get back on their feet?",
+   "in": "bedroom",
+   "rule": "It doesn't matter how they came to be lying there. Answer from this footage only, which may stop soon after a fall.",
+   "value": "yes",
+   "views": [
+    [
+     [
+      "gmdcsa-021",
+      0,
+      99
+     ]
+    ]
+   ],
+   "checked": "Claude looked at stills of this recording a second or less apart.",
+   "use": [
+    "video"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "route": "written"
+  },
+  {
    "id": "q06",
    "type": "find_one",
    "q": "Find someone falling over while looking at a phone in their hand.",
