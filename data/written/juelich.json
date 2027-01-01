@@ -2237,34 +2237,6 @@
    ]
   },
   {
-   "id": "lanes-3-q2",
-   "clip": "lanes-3",
-   "type": "find_first",
-   "q": "Find the first moment when there are 50 people inside the long fenced area.",
-   "rule": "Count the people in green hats inside the long fenced area, not the staff. Give a short range that starts at that moment.",
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find",
-    "count"
-   ],
-   "use": [
-    "video"
-   ],
-   "route": "generated",
-   "origin": "juelich",
-   "complete": "source",
-   "checked": "Worked out from the dataset's tracks of every person. Claude checked that the tracks fit the video, in place and to a fraction of a second, and looked at stills.",
-   "at": [
-    [
-     19.4,
-     25.4
-    ]
-   ]
-  },
-  {
    "id": "lanes-4-q3",
    "clip": "lanes-4",
    "type": "estimate",
