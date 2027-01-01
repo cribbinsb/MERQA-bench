@@ -280,6 +280,30 @@
    "camera": "hand-held",
    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_tram_Setagaya_line_2019_04_06.webm",
    "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-ludwigsburg",
+   "file": "WikimediaShareAlike/walk-ludwigsburg.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_LUDWIGSBURG_-_Germany_-_Pumpkin_Festival_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-riga",
+   "file": "WikimediaShareAlike/walk-riga.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_RIGA_-_Latvia_-_Old_Town_to_Market_Halls_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "id": "walk-singapore",
+   "file": "WikimediaShareAlike/walk-singapore.webm",
+   "category": "general",
+   "camera": "hand-held",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_SINGAPORE_-_Chinatown_to_Marina_Bay_and_Gardens_-_4K_60fps_(UHD).webm",
+   "licence": "CC BY 3.0"
   }
  ],
  "questions": [
@@ -5025,6 +5049,723 @@
     "Turquoise",
     "Orange",
     "Pink"
+   ]
+  },
+  {
+   "id": "walk-ludwigsburg-01",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "choice",
+   "q": "Which of these is built out of pumpkins?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2684,
+     2702
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A mouth with its tongue sticking out",
+    "A steam train",
+    "A castle",
+    "A giraffe",
+    "A bicycle"
+   ]
+  },
+  {
+   "id": "walk-ludwigsburg-02",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find the giant toadstools made of pumpkins.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     2884,
+     2893
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-ludwigsburg-03",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find a wall of shelves filled with pumpkins of all sizes.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     2613,
+     2629
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-ludwigsburg-04",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "choice",
+   "q": "What is the pumpkin figure with a pile of pumpkins at its feet doing with both hands?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2821,
+     2827
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Playing a drum",
+    "Holding an umbrella",
+    "Riding a horse",
+    "Painting a picture",
+    "Throwing a ball"
+   ]
+  },
+  {
+   "id": "walk-ludwigsburg-05",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "choice",
+   "q": "Which of these do we walk past first?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     1365,
+     1415
+    ],
+    [
+     2200,
+     2212
+    ],
+    [
+     2684,
+     2702
+    ],
+    [
+     2884,
+     2893
+    ],
+    [
+     3341,
+     3375
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A row of giant pumpkins on wooden pallets",
+    "A figure made of pumpkins raising one arm behind a table",
+    "The mouth made of pumpkins",
+    "Toadstools made of pumpkins",
+    "Small trees in pots along a wooden fence"
+   ]
+  },
+  {
+   "id": "walk-ludwigsburg-06",
+   "clip": "walk-ludwigsburg",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 20 seconds.",
+   "scope": [
+    [
+     "walk-ludwigsburg",
+     6,
+     3900
+    ]
+   ],
+   "type": "find_one",
+   "q": "Find small trees growing in pots, set out on tables along a wooden fence.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     3339,
+     3376
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-riga-01",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "find_one",
+   "q": "Find a skeleton wearing a helmet, sitting at a table in the street.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     926,
+     931
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-riga-02",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "choice",
+   "q": "What does the animal made of straw in the street wear?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2946,
+     2955
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A red scarf",
+    "A blue hat",
+    "A yellow coat",
+    "A bell on a green ribbon",
+    "Sunglasses"
+   ]
+  },
+  {
+   "id": "walk-riga-03",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "find_one",
+   "q": "Find a blue open-sided cart with a roof, with people sitting along it, going down the street.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     2788,
+     2803
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-riga-04",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "find_one",
+   "q": "Find the visit inside a church lit by orange lamps.",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     1625,
+     1668
+    ]
+   ],
+   "rule": "From going in until coming out."
+  },
+  {
+   "id": "walk-riga-05",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "choice",
+   "q": "What colour is the big cross-shaped sculpture standing in the snow beside a road?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     2106,
+     2142
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Pink",
+    "Green",
+    "Yellow",
+    "Black",
+    "Blue"
+   ]
+  },
+  {
+   "id": "walk-riga-06",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "choice",
+   "q": "What's the big dark red sculpture on a ledge beside the pavement?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     1434,
+     1437
+    ],
+    [
+     1454,
+     1462
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A head",
+    "A hand",
+    "A horse",
+    "A ship",
+    "An anchor"
+   ]
+  },
+  {
+   "id": "walk-riga-07",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "read_text",
+   "q": "What's the name on the sign of the restaurant with an ear of corn standing in for one of the letters?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     3369,
+     3373
+    ]
+   ],
+   "rule": "Only the big word.",
+   "value": "Milda"
+  },
+  {
+   "id": "walk-riga-08",
+   "clip": "walk-riga",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
+   "type": "choice",
+   "q": "Which of these do we come to last?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     926,
+     931
+    ],
+    [
+     1625,
+     1668
+    ],
+    [
+     2106,
+     2142
+    ],
+    [
+     2788,
+     2803
+    ],
+    [
+     4418,
+     4479
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A tall, lit-up Christmas tree in front of the station",
+    "A skeleton in a helmet",
+    "The inside of a church",
+    "A pink sculpture in the snow",
+    "A blue cart full of people"
+   ]
+  },
+  {
+   "id": "walk-singapore-01",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "read_text",
+   "q": "What price is on the red sign for hot drinks inside a food hall?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     3744,
+     3748
+    ]
+   ],
+   "rule": "Write the number. The dollar sign doesn't matter.",
+   "value": "$0.50"
+  },
+  {
+   "id": "walk-singapore-02",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "find_one",
+   "q": "Find a dark statue of a seated person with their chin on their hand.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     4146,
+     4161
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-singapore-03",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "choice",
+   "q": "What are the two dark metal figures by some trees doing?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     3364,
+     3377
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "Handling heavy loads that hang from a pole",
+    "Playing chess",
+    "Dancing",
+    "Riding bicycles",
+    "Reading a newspaper"
+   ]
+  },
+  {
+   "id": "walk-singapore-04",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "find_one",
+   "q": "Find a big round glass funnel with water swirling down inside it.",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find"
+   ],
+   "at": [
+    [
+     5021,
+     5037
+    ]
+   ],
+   "rule": "The part where what's described can be seen."
+  },
+  {
+   "id": "walk-singapore-05",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "choice",
+   "q": "What's the tall, mostly red thing in front of a glass office building at a crossing?",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     3990,
+     4011
+    ],
+    [
+     4027,
+     4037
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A Christmas tree",
+    "A telephone box",
+    "A windmill",
+    "A crane",
+    "A lighthouse"
+   ]
+  },
+  {
+   "id": "walk-singapore-06",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "read_text",
+   "q": "What two words, with an arrow, are on the sign beside a yellow barrier?",
+   "needs": [
+    "image",
+    "text"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "at": [
+    [
+     5281,
+     5286
+    ]
+   ],
+   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "value": "Way out"
+  },
+  {
+   "id": "walk-singapore-07",
+   "clip": "walk-singapore",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "commons_sharealike",
+   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 29 seconds.",
+   "type": "choice",
+   "q": "Which of these do we come to first?",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "order"
+   ],
+   "at": [
+    [
+     1250,
+     1258
+    ],
+    [
+     3364,
+     3377
+    ],
+    [
+     3744,
+     3748
+    ],
+    [
+     4146,
+     4161
+    ],
+    [
+     5021,
+     5037
+    ]
+   ],
+   "rule": "Choose the best answer.",
+   "options": [
+    "A wall covered in brightly painted patterned squares",
+    "Two dark metal figures by some trees",
+    "A red sign for cheap hot drinks",
+    "A statue of a seated person with their chin on their hand",
+    "A glass funnel full of swirling water"
    ]
   }
  ]
