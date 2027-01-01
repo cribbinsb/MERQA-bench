@@ -608,32 +608,6 @@
    "id": "circle-1-q4",
    "clip": "circle-1",
    "type": "choice",
-   "q": "The road at the top is split by painted lines. In which of these minutes do most people go out by its right-hand side?",
-   "rule": "Count everybody and everything on wheels or on foot that leaves the roundabout that way.",
-   "use": [
-    "video"
-   ],
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "count",
-    "compare"
-   ],
-   "route": "written",
-   "complete": "source",
-   "options": [
-    "From 6:00 to 7:00",
-    "From 5:00 to 6:00",
-    "From 0:00 to 1:00",
-    "From 1:00 to 2:00"
-   ]
-  },
-  {
-   "id": "circle-1-q5",
-   "clip": "circle-1",
-   "type": "choice",
    "q": "How does the traffic at the roundabout change during the recording?",
    "rule": "Think of everybody riding or driving through it.",
    "use": [
@@ -841,8 +815,8 @@
    "id": "square-1-q4",
    "clip": "square-1",
    "type": "estimate",
-   "q": "About how many bikes ride along the curved road at the bottom?",
-   "rule": "Count each bike that passes the middle of the road, in either direction. A close estimate is enough.",
+   "q": "About how many bikes and skateboards ride along the curved road at the bottom?",
+   "rule": "Count each one that passes the middle of the road, in either direction. A close estimate is enough.",
    "use": [
     "video"
    ],
@@ -856,7 +830,7 @@
    ],
    "route": "written",
    "complete": "source",
-   "value": 46
+   "value": 57
   },
   {
    "id": "square-2-q1",
@@ -1048,8 +1022,8 @@
    "route": "written",
    "complete": "source",
    "options": [
-    "It's busy for about the first three minutes and then gets much quieter",
-    "It's quiet for about the first three minutes and then gets much busier",
+    "It's busy for about the first three minutes and then gets quieter",
+    "It's quiet for about the first three minutes and then gets busier",
     "It stays about the same all the way through",
     "It's quiet at first, busy in the middle and quiet again at the end"
    ]
@@ -1099,7 +1073,7 @@
    ],
    "route": "written",
    "complete": "source",
-   "value": 104
+   "value": 110
   },
   {
    "id": "island-2-q1",
@@ -1205,7 +1179,7 @@
    ],
    "route": "written",
    "complete": "source",
-   "value": 90
+   "value": 105
   },
   {
    "id": "paths-1-q4",
@@ -1336,7 +1310,7 @@
    ],
    "route": "written",
    "complete": "source",
-   "value": 27
+   "value": 31
   },
   {
    "id": "street-1-q1",
@@ -1450,7 +1424,7 @@
    ]
   },
   {
-   "id": "circle-1-q6",
+   "id": "circle-1-q5",
    "clip": "circle-1",
    "type": "find_one",
    "q": "Find a truck with a trailer squeezing past the white van that's standing at the edge of the roundabout.",
@@ -1475,7 +1449,7 @@
    ]
   },
   {
-   "id": "circle-1-q7",
+   "id": "circle-1-q6",
    "clip": "circle-1",
    "type": "find_one",
    "q": "Most people who ride down the road at the top pass to the left of the tree and the white pickup that stand in the middle of it. Find somebody riding down past them on the right.",
@@ -1572,7 +1546,7 @@
    "id": "square-3-q2",
    "clip": "square-3",
    "type": "find_one",
-   "q": "Find somebody on foot who steps out into the road just as a car has gone by.",
+   "q": "Find somebody on foot who steps out into the road just as a pickup has gone by.",
    "rule": "They cross where the road bends, at the bottom left.",
    "use": [
     "video"
@@ -1598,8 +1572,8 @@
    "id": "square-3-q3",
    "clip": "square-3",
    "type": "estimate",
-   "q": "About how many bikes ride along the road that runs across the bottom?",
-   "rule": "Count each bike that passes the middle of the road, in either direction. A close estimate is enough.",
+   "q": "About how many bikes and skateboards ride along the road that runs across the bottom?",
+   "rule": "Count each one that passes the middle of the road, in either direction. A close estimate is enough.",
    "use": [
     "video"
    ],
@@ -1613,7 +1587,7 @@
    ],
    "route": "written",
    "complete": "source",
-   "value": 83
+   "value": 93
   },
   {
    "id": "square-3-q4",
@@ -1836,8 +1810,8 @@
   {
    "id": "squares-q1",
    "type": "find_one",
-   "q": "Find the time when an ordinary car, not a van or a cart, drives across one of these squares.",
-   "rule": "It's white, with dark windows.",
+   "q": "Find the time when a white pickup with an open back drives along the road in one of these squares.",
+   "rule": "Vans, carts and trucks with a closed box on the back don't count.",
    "use": [
     "video"
    ],
