@@ -1,6 +1,6 @@
 """Transcription: write down every word said in a stated part of a recording. Marked by word error rate; see docs/scoring.md.
 
-The words are NOTSOFAR-1's. Two professionals transcribed each meeting separately, from a microphone worn by each speaker, and a third settled what they
+The words are NOTSOFAR-1's. Two professionals transcribed most meetings separately, from a microphone worn by each speaker, and a third settled what they
 disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, so the training set isn't used. The
 meetings were recorded by several devices at once, and over a third of the questions use one other than the notsofar source does. Those recordings are clips
 of this source.

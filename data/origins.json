@@ -617,7 +617,7 @@
   "name": "Transcription: NOTSOFAR-1",
   "url": "https://github.com/microsoft/NOTSOFAR1-Challenge",
   "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "NOTSOFAR-1's transcripts. Two professionals made each one separately from microphones worn by the speakers, and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
+  "answers": "NOTSOFAR-1's transcripts. Professional transcribers made them from microphones worn by the speakers. For most meetings, two worked separately and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
   "changed": "The dataset has no questions. We chose parts that start and end in silence and have no unclear words, took out the marks for noises and broken-off words, and replaced the speakers' names with letters.",
   "terms": "CC BY-NC 4.0 for our wording. The transcripts are CC BY 4.0"
  }
