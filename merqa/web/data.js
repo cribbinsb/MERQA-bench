@@ -24,7 +24,7 @@ export const AXES = {
   category: { name: 'Footage', about: 'The kind of camera', values: {
     cctv: ['CCTV and street', ''], indoor: ['Indoor cameras', ''], body_worn: ['Body or head worn', ''], vehicle: ['Vehicle', ''], drone: ['Drone', ''], general: ['General video', ''], film: ['Film', ''], audio_only: ['Sound only', 'Scored apart from the rest'] } },
   topic: { name: 'Topic', about: 'What it’s about', values: {
-    safety: ['Safety', 'Dangers at work, and people falling'], rest: ['Anything else', ''] } },
+    safety: ['Safety', 'Fires, smoke and alarms, protective clothing, dangers at work, and people falling'], rest: ['Anything else', ''] } },
   needs: { name: 'Needs', about: 'The smallest set of things that’s enough to answer. A question can need several', many: true, values: {
     image: ['Image', 'Visible in one good still'], motion: ['Motion', 'Needs continuous video, which includes anything one still shows'], text: ['Text', 'Has to be read'], speech: ['Speech', 'What is said, or who says it'], sound: ['Sound', 'Any other sound'] } },
   steps: { name: 'Steps', about: 'The steps that lead to the answer. A question can have several', many: true, values: {

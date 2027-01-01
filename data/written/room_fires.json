@@ -1,0 +1,770 @@
+{
+ "clips": [
+  {
+   "id": "room-a",
+   "file": "MmodalFire/cut/room-a.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-b",
+   "file": "MmodalFire/cut/room-b.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-d",
+   "file": "MmodalFire/cut/room-d.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-e",
+   "file": "MmodalFire/cut/room-e.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-f",
+   "file": "MmodalFire/cut/room-f.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-g",
+   "file": "MmodalFire/cut/room-g.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-h",
+   "file": "MmodalFire/cut/room-h.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-n",
+   "file": "MmodalFire/cut/room-n.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-p",
+   "file": "MmodalFire/cut/room-p.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-q",
+   "file": "MmodalFire/cut/room-q.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-r",
+   "file": "MmodalFire/cut/room-r.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-s",
+   "file": "MmodalFire/cut/room-s.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "room-t",
+   "file": "MmodalFire/cut/room-t.mp4",
+   "category": "cctv",
+   "camera": "fixed",
+   "page": "https://doi.org/10.6084/m9.figshare.28804448",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "sets": {
+  "mixed": [
+   "room-b",
+   "room-d",
+   "room-e",
+   "room-g",
+   "room-h",
+   "room-n",
+   "room-s"
+  ],
+  "still": [
+   "room-d",
+   "room-g",
+   "room-n",
+   "room-s"
+  ]
+ },
+ "questions": [
+  {
+   "id": "flame-1",
+   "type": "find_first",
+   "q": "Smoke fills this room long before anything burns with a flame. When do flames first show?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-b",
+   "at": [
+    [
+     1488,
+     1497
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-2",
+   "type": "find_first",
+   "q": "The heap on the black shelf smokes for a long time. When does it burst into flame?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-p",
+   "at": [
+    [
+     1059,
+     1064
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-3",
+   "type": "find_first",
+   "q": "When does the tray at the top of the rack catch fire?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-f",
+   "at": [
+    [
+     166,
+     168
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-4",
+   "type": "find_first",
+   "q": "When does the white slab on the rack catch fire?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-a",
+   "at": [
+    [
+     28,
+     32
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-5",
+   "type": "find_first",
+   "q": "When does the fire on the left start?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-q",
+   "at": [
+    [
+     125,
+     127
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-6",
+   "type": "find_first",
+   "q": "When does the fire start?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-e",
+   "at": [
+    [
+     163,
+     165
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-7",
+   "type": "find_first",
+   "q": "When is the white slab on the floor set alight?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-h",
+   "at": [
+    [
+     99,
+     102
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "flame-8",
+   "type": "find_first",
+   "q": "There's already some haze in the room. When do new flames first show in the tray?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-r",
+   "at": [
+    [
+     141,
+     144
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "complete": "watched",
+   "rule": "Give the moment when flames can first be seen. A lighter's own flame and smoke alone don't count.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "out",
+   "type": "find_one",
+   "q": "When does the fire at the top of the rack go out?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-f",
+   "at": [
+    [
+     638,
+     641
+    ]
+   ],
+   "within": 3,
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Give the moment when the last flame goes.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "burn-time",
+   "type": "duration",
+   "q": "For how many minutes does the fire at the top of the rack burn?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-f",
+   "value": 7.9,
+   "within": 0.6,
+   "unit": "minutes",
+   "at": [
+    [
+     166,
+     640
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "find",
+    "compare"
+   ],
+   "rule": "Answer in minutes, from the first flame to the last.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "what-burns-1",
+   "type": "choice",
+   "q": "What burns in this recording?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-h",
+   "at": [
+    [
+     101,
+     500
+    ]
+   ],
+   "options": [
+    "A white slab on the floor",
+    "The red cupboard on the wall",
+    "The coil of cable on the floor",
+    "The plastic bags on the rack"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "what-burns-2",
+   "type": "choice",
+   "q": "Where does all the smoke come from before there are any flames?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-b",
+   "at": [
+    [
+     540,
+     1000
+    ]
+   ],
+   "options": [
+    "A small heap on the rack's middle shelf",
+    "The white extension lead on the floor",
+    "The chair",
+    "The red cupboard on the wall"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "vapour",
+   "type": "choice",
+   "q": "White vapour pours over the edges of the tray soon after this recording starts. What made it?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-d",
+   "at": [
+    [
+     20,
+     60
+    ]
+   ],
+   "options": [
+    "Something cold tipped into the tray from a bag",
+    "Something in the tray set alight with a lighter",
+    "Water boiling on a hot plate",
+    "A fire extinguisher sprayed at the tray"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "mist",
+   "type": "choice",
+   "q": "Where does the white mist come from?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-g",
+   "at": [
+    [
+     80,
+     600
+    ]
+   ],
+   "options": [
+    "A white machine standing on the floor",
+    "A bundle of burning rope",
+    "The tray on the rack",
+    "The chair on the right"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "slab-end",
+   "type": "choice",
+   "q": "Which part of the slab is lit first?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-t",
+   "at": [
+    [
+     182,
+     190
+    ]
+   ],
+   "options": [
+    "Its left edge",
+    "Its right edge",
+    "The middle of its top",
+    "All four corners together"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  },
+  {
+   "id": "by-the-end",
+   "type": "choice",
+   "q": "What can be seen of the room by the end?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-a",
+   "at": [
+    [
+     400,
+     459
+    ]
+   ],
+   "options": [
+    "Hardly anything, because thick smoke hides it",
+    "The whole room, with the fire out and the air clear",
+    "The whole room, with the fire still burning brightly",
+    "Only the ceiling, because the camera has turned"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "describe"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "first-sign",
+   "type": "choice",
+   "q": "What gives the first sign of trouble here?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-p",
+   "at": [
+    [
+     480,
+     1000
+    ]
+   ],
+   "options": [
+    "Smoke, minutes before any flame",
+    "Flames, minutes before any smoke",
+    "Flames and smoke in the same few seconds",
+    "Someone running out of the door"
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "real-1",
+   "type": "yes_no",
+   "q": "Does anything in this room burn with a flame?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-d",
+   "value": "no",
+   "complete": "watched",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "White vapour isn't a flame.",
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
+  },
+  {
+   "id": "real-2",
+   "type": "yes_no",
+   "q": "White mist hangs over the floor for most of this recording. Does a fire ever start?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-g",
+   "value": "no",
+   "complete": "watched",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Flames or something smouldering would count. Mist from a machine doesn't.",
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
+  },
+  {
+   "id": "real-3",
+   "type": "yes_no",
+   "q": "Does a fire start in this recording?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-q",
+   "value": "yes",
+   "at": [
+    [
+     125.5,
+     629
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Flames are enough.",
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "real-many",
+   "type": "count",
+   "q": "In how many of these seven recordings is there a real fire?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "in": "mixed",
+   "views": [
+    [
+     [
+      "room-b",
+      1496,
+      1640
+     ]
+    ],
+    [
+     [
+      "room-e",
+      165,
+      499
+     ]
+    ],
+    [
+     [
+      "room-h",
+      102,
+      500
+     ]
+    ]
+   ],
+   "value": 3,
+   "all": true,
+   "complete": "watched",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "rule": "Flames count. Mist and cold vapour don't.",
+   "checked": "Claude looked at stills through the whole recording."
+  },
+  {
+   "id": "flames-four",
+   "type": "find_one",
+   "q": "Find flames in any of these four recordings.",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "in": "still",
+   "complete": "watched",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "rule": "Mist and cold vapour don't count. There may be flames in none of them.",
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
+  },
+  {
+   "id": "stays-beside",
+   "type": "yes_no",
+   "q": "Does the person who lights the fire stay beside the rack while it burns?",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "room_fires",
+   "clip": "room-q",
+   "value": "no",
+   "complete": "watched",
+   "at": [
+    [
+     126,
+     131
+    ]
+   ],
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "rule": "Judge from the minute after it's lit.",
+   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+  }
+ ]
+}
