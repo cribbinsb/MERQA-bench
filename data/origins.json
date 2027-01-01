@@ -620,5 +620,37 @@
   "answers": "NOTSOFAR-1's transcripts. Professional transcribers made them from microphones worn by the speakers. For most meetings, two worked separately and a third settled what they disagreed on. Its paper says that none of them saw a machine's version in the development and evaluation sets, which are the only ones used here",
   "changed": "The dataset has no questions. We chose parts that start and end in silence and have no unclear words, took out the marks for noises and broken-off words, and replaced the speakers' names with letters.",
   "terms": "CC BY-NC 4.0 for our wording. The transcripts are CC BY 4.0"
+  },
+ "meva-doors": {
+  "name": "Doors, flow and gatherings in MEVA",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model), from MEVA's labels and still frames",
+  "answers": "MEVA's activity labels, and still frames of every moment that Claude looked at",
+  "changed": "The dataset has no such questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "roundabout-waits": {
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "name": "Waiting at the roundabout, in RoundaboutHD",
+  "wrote": "Claude (an AI model), from still frames",
+  "answers": "Still frames that Claude looked at, one a second",
+  "changed": "The dataset has no such questions.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "streetscene-waits": {
+  "name": "Waiting in traffic, in Street Scene",
+  "url": "https://zenodo.org/records/10870472",
+  "wrote": "Claude (an AI model), from still frames",
+  "answers": "Still frames that Claude looked at",
+  "changed": "The dataset has no such questions.",
+  "terms": "CC BY-NC 4.0"
+ },
+ "alerts-chirla": {
+  "name": "Standing alerts: CHIRLA",
+  "url": "https://huggingface.co/datasets/bdager/CHIRLA",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "CHIRLA's labels of who is in the picture in every frame",
+  "changed": "The dataset has no such rules. We made them from the labels.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  }
 }
