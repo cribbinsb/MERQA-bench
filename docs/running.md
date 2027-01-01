@@ -75,7 +75,7 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 
-**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. The choice is fixed, so new checks don't change what a run asks. A hard conversation is the exception: it's the version with the most footage. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
+**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored: the version with the most footage. So if your system can only search so much, set `max_haystack_hours` in its profile, or use `--every-copy`. Questions whose footage was stopped early are the exception, because many of those can't be answered, and the longer version would always push them out. There, the choice is by lot, but it's the same every time. New checks never change what a run asks. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
 
 ## 2. Get the times right
 
