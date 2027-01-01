@@ -65,7 +65,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the cocktail line word for word in Katrina's and Lucia's recordings, and the coconut water line in Tasha's, Alice's and Jake's. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "Coconut water",
     "Strawberries",
@@ -143,7 +143,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard \"one bottle is enough\" in Katrina's and Lucia's recordings, and the warning about cut fruit in Tasha's and Jake's. A still shows Tasha's group at the cut fruit. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "Buying fruit that's already been cut up",
     "Putting pineapple in the dessert",
@@ -220,7 +220,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the price in Katrina's and Lucia's recordings, and the greeting in Jake's and Alice's. The 34 seconds come from the transcripts' times. Katrina's group greets staff too, but earlier and about rum, so her recording alone doesn't give it. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": 34,
    "within": 6,
    "unit": "seconds"
@@ -314,7 +314,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Stills show each item in hand or on the shelf. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the question about one box or two in Tasha's, Alice's and Jake's recordings, and the coconut water line in the same three. In Katrina's it heard the word for rum in one of two passes, and garbled it in the other. Stills show the pineapple and the wine in hand. No single recording shows all five. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": [
     "strawberries",
     "rum",
@@ -409,7 +409,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Read from stills: 98.00 under the wine, 8.90 by the mangoes. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "Read from stills: 98.00 on the label under the wine in Lucia's recording, and 8.90 on the one by the mangoes in Tasha's. Each label is in one of the two recordings only. It doesn't rest on hearing.",
    "value": "89.1 yuan",
    "accept": [
     "89 1|10"
@@ -481,7 +481,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. 4.8 and 8.9 yuan. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard 4.8 in Katrina's and Lucia's recordings, and 8.9 in Tasha's and Alice's. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": "13.7 yuan",
    "accept": [
     "13 7|70"
@@ -551,7 +551,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard coconut juice in Katrina's and Lucia's recordings, and coconut water in Tasha's, Alice's and Jake's. No single recording's transcript in the scope holds both halves. The other drinks offered are spoken of by one group only, going by the transcripts. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "A coconut drink",
     "Orange juice",
@@ -609,7 +609,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. None of the three says anything of the kind in between, in any of their transcripts. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the cocktail line word for word. It heard the question about rum in Katrina's recording, but wrote rum as another word that sounds the same. For the \"nothing\", it was run over all of Jake's, Alice's and Tasha's recordings from 17:22:50 to 17:27:50, in overlapping cuts of 12 seconds. Its text and the transcripts were searched for wine, rum, beer, vodka, whisky, champagne, \"drink\" and words that sound like rum. The one hit, \"this one tastes good\", is about milk, as stills show. Some cuts gave only a word or two, so a quiet remark could have been missed. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "complete": "source"
   },
   {
@@ -676,7 +676,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the power bank in Alice's recording and the wrong phone number in Jake's. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "That the phone number he left is wrong",
     "That he has been waiting for 45 minutes",
@@ -754,92 +754,13 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Stills of Jake's recording show all four places, at different times. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard Alice say he seems to have gone out, in her own recording. Stills from Jake's show the alley and the scooter at that time, and the other three places at other times. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "In a narrow alley, beside a rider's scooter",
     "Sitting on the floor, on a video call",
     "On the wooden decking in the yard, with Katrina and Lucia",
     "Walking across the empty yard towards the gate"
    ]
-  },
-  {
-   "id": "own-rider-03",
-   "type": "duration",
-   "q": "Tasha asks whether to call him to eat with them. How long after that does Jake tell Katrina and Lucia \"this is the stage\"?",
-   "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Shure's recording isn't included. Use the first time he says it, and give the time in seconds.",
-   "scope": [
-    [
-     "ego-jake-2-11000000",
-     600.0,
-     1050.0
-    ],
-    [
-     "ego-alice-2-11000000",
-     600.0,
-     1050.0
-    ],
-    [
-     "ego-tasha-2-11000000",
-     600.0,
-     1050.0
-    ],
-    [
-     "ego-lucia-2-11000000",
-     600.0,
-     1050.0
-    ],
-    [
-     "ego-katrina-2-11000000",
-     600.0,
-     1050.0
-    ]
-   ],
-   "views": [
-    [
-     [
-      "ego-tasha-2-11000000",
-      902.0,
-      907.0
-     ],
-     [
-      "ego-alice-2-11000000",
-      902.0,
-      907.0
-     ]
-    ],
-    [
-     [
-      "ego-jake-2-11000000",
-      1004.0,
-      1009.0
-     ],
-     [
-      "ego-katrina-2-11000000",
-      1004.0,
-      1009.0
-     ]
-    ]
-   ],
-   "needs": [
-    "speech"
-   ],
-   "steps": [
-    "find",
-    "find",
-    "compare"
-   ],
-   "combine": true,
-   "use": [
-    "video",
-    "audio"
-   ],
-   "route": "written",
-   "origin": "egolife-own",
-   "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
-   "value": 101,
-   "within": 10,
-   "unit": "seconds"
   },
   {
    "id": "own-rider-04",
@@ -871,7 +792,7 @@
    ],
    "route": "written",
    "origin": "egolife-own",
-   "checked": "The rider says he came at half past ten, in the dataset's transcript and by a second speech model. The first recording that day, Katrina's, starts at 10:39:46, so nothing shows it.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the rider say half past ten. The first recording that day, Katrina's, starts at 10:39:46 by the dataset's own times, so nothing shows the answer. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "complete": "source"
   },
   {
@@ -953,7 +874,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the fighter jet in Katrina's recording, and the fishing net in Lucia's and Alice's. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "How to hang a fishing net on the wall",
     "How to eject the drives from a computer",
@@ -1040,7 +961,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard Jake say he pressed the power button, in his own recording, with the last syllable of \"button\" wrong. In Katrina's it heard the question about the dog, with the breed written as another word that sounds the same. The 31 seconds come from the transcripts' times. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": 31,
    "within": 5,
    "unit": "seconds"
@@ -1125,7 +1046,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Stills show the yard, the people and the dog. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard Jake say he pressed the power button and ask for the drives to be ejected. Stills from Katrina's and Shure's recordings show the yard, the people and the dog in that time. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "People petting a dog in a gravel yard",
     "Two cats beside a path",
@@ -1231,7 +1152,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the photo wall in Lucia's and Alice's recordings, the jet and the question about the dog in Katrina's, the power button in Jake's and the call in Tasha's. It wrote the dog's breed as another word that sounds the same. No single recording's transcript holds all five. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": [
     "photo wall",
     "jet",
@@ -1326,7 +1247,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Katrina and Shure are still with the dog when it ends, and nobody there speaks of it. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard Lucia say she'll tell them the story, in her own recording and Jake's. For the \"no\", it was run over all of Katrina's and Shure's recordings from 17:26:10, just before Jake's mishap, to the end, in overlapping cuts of 12 seconds. Its text and the transcripts were searched for computer, drive, power, button, eject and Jake. The only hits are their jokes about the power of the glasses they wear. Stills show them still with the dog. Some cuts gave only a word or two. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "value": "no",
    "complete": "source"
   },
@@ -1405,7 +1326,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Stills show the whiteboard throughout. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard Tasha say they've started singing downstairs, in her recording and Lucia's. Stills from Katrina's show the whiteboard and pen from 21:25:00 to 21:25:40. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "Standing at a whiteboard, pen in hand",
     "Sitting on the floor with her phone",
@@ -1488,7 +1409,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Stills show him by a bed covered in equipment, just after he says he'll tidy his room. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
+   "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the question about the bracelet in Alice's, Shure's and Tasha's recordings, and Jake saying he'll tidy his room in his. Stills show him by his bed at that time. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
    "options": [
     "Tidying his own room",
     "Copying files on a laptop",
@@ -1548,7 +1469,7 @@
    "route": "written",
    "origin": "egolife-own",
    "all": true,
-   "checked": "Read from stills: 31 on the sign by the scooter, and arrows to 31 and 51 on the pillar. Katrina's recording alone doesn't show which of the two houses is meant, and Jake's alone shows only the one number."
+   "checked": "Read from stills: 31 on the sign by the scooter, and arrows to 31 and 51 on the pillar. Katrina's recording alone doesn't show which of the two houses is meant, and Jake's alone shows only the one number. It doesn't rest on hearing."
   }
  ]
 }

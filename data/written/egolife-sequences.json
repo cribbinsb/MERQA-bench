@@ -36,7 +36,6 @@
    ],
    "route": "written",
    "origin": "egolife-own",
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
    "parts": [
     {
      "type": "find_one",
@@ -63,7 +62,8 @@
       "find"
      ],
      "combine": false,
-     "in_words": "Katrina asks a member of staff for rum."
+     "in_words": "Katrina asks a member of staff for rum.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the question in Katrina's recording, but wrote rum as another word that sounds the same. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -109,7 +109,8 @@
       1
      ],
      "all": true,
-     "in_words": "Alice and Tasha compare boxes of green grapes."
+     "in_words": "Alice and Tasha compare boxes of green grapes.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. The time rests on the question about rum, which it heard in Katrina's recording, written as another word that sounds the same. Stills show Alice and Tasha holding boxes of green grapes, and it heard Alice name the kind. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -160,7 +161,8 @@
      "builds_on": [
       2
      ],
-     "combine": false
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. In Katrina's recording it heard \"I want\" twice and the name of the kind, Sunshine Rose, but garbled the word for grapes. In Tasha's it heard the same name. That the speaker is Katrina rests on the transcripts. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     }
    ]
   },
@@ -200,7 +202,6 @@
    ],
    "route": "written",
    "origin": "egolife-own",
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
    "parts": [
     {
      "type": "find_one",
@@ -222,7 +223,8 @@
       "find"
      ],
      "combine": false,
-     "in_words": "The rider says he has waited 45 minutes."
+     "in_words": "The rider says he has waited 45 minutes.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Jake's recording. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -262,7 +264,8 @@
       1
      ],
      "all": true,
-     "in_words": "Katrina and Lucia agree to change the harder moves."
+     "in_words": "Katrina and Lucia agree to change the harder moves.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the rider's line in Jake's recording, and the line about the harder moves in Lucia's. In Katrina's that line came out garbled in one pass and partly right in another. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -298,7 +301,8 @@
      "builds_on": [
       1
      ],
-     "combine": false
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Tasha's and Alice's recordings. That the speaker is Tasha rests on the transcripts. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     }
    ]
   },
@@ -343,7 +347,6 @@
    ],
    "route": "written",
    "origin": "egolife-own",
-   "checked": "Every line quoted is in the dataset's transcripts. A second speech model heard the deciding ones in the recordings. Each recording was also tried alone, by its transcripts and stills, and none settles it. Nobody has listened to it yet.",
    "parts": [
     {
      "type": "find_one",
@@ -375,7 +378,8 @@
       "find"
      ],
      "combine": false,
-     "in_words": "Lucia says she'll tell them this story when they come back."
+     "in_words": "Lucia says she'll tell them this story when they come back.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Lucia's recording and Jake's. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -421,7 +425,8 @@
       1
      ],
      "all": true,
-     "in_words": "Katrina and Shure are in a yard with a dog."
+     "in_words": "Katrina and Shure are in a yard with a dog.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Lucia's recording and Jake's. Stills show Katrina and Shure in the yard with the dog at that moment, and the other four in the house at about that time. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     },
     {
      "type": "choice",
@@ -457,7 +462,8 @@
      "builds_on": [
       2
      ],
-     "combine": false
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard both jokes in Katrina's recording. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
     }
    ]
   }
