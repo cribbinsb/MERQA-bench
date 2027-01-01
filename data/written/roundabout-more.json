@@ -754,6 +754,234 @@
    "origin": "roundabout",
    "label": "orange van",
    "checked": "RoundaboutHD's labels of every vehicle's kind and colour have none. Claude also looked at every vehicle whose kind and colour come near it or aren't given. The nearest are a red van."
+  },
+  {
+   "id": "wait-pickup",
+   "type": "find_one",
+   "q": "Find a black pickup truck waiting to enter the roundabout while a long white articulated lorry goes past in front of it.",
+   "rule": "From when the pickup truck stops until it moves off.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "roundabout-cam2",
+      212.5,
+      218.5
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-tanker",
+   "type": "find_one",
+   "q": "Find a dark SUV waiting to enter the roundabout while a tanker lorry with a dark red cab goes past in front of it.",
+   "rule": "From when the SUV stops until it moves off.",
+   "scope": [
+    [
+     "roundabout-cam1"
+    ],
+    [
+     "roundabout-cam2"
+    ],
+    [
+     "roundabout-cam3"
+    ],
+    [
+     "roundabout-cam4"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "roundabout-cam3",
+      63.5,
+      76
+     ]
+    ]
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-tanker-long",
+   "type": "duration",
+   "q": "On camera 3, a dark SUV reaches the roundabout at about 1:03 and has to wait. How long does it stand still?",
+   "rule": "Give the time in seconds.",
+   "scope": [
+    [
+     "roundabout-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "roundabout-cam3",
+      63.5,
+      76
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 12.5,
+   "within": 3,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-saloon-long",
+   "type": "duration",
+   "q": "On camera 3, a white saloon car stops beside the grass island at about 8:03, before it enters the roundabout. How long does it stand still?",
+   "rule": "Give the time in seconds.",
+   "scope": [
+    [
+     "roundabout-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "roundabout-cam3",
+      483.5,
+      493.5
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 10,
+   "within": 3,
+   "unit": "seconds",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-count",
+   "type": "count",
+   "q": "On camera 2, how many vehicles are waiting to enter the roundabout from the near side at 3:37?",
+   "rule": "Count vehicles standing still on the road nearest the camera. Give a whole number.",
+   "scope": [
+    [
+     "roundabout-cam2"
+    ]
+   ],
+   "value": 3,
+   "complete": "watched",
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "count"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
+  },
+  {
+   "id": "wait-behind",
+   "type": "choice",
+   "q": "On camera 3, a black car waits to enter the roundabout at about 9:14. What's waiting right behind it?",
+   "scope": [
+    [
+     "roundabout-cam3"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "roundabout-cam3",
+      553,
+      561
+     ]
+    ]
+   ],
+   "all": true,
+   "options": [
+    "A white van",
+    "A red car",
+    "A black pickup truck",
+    "A white saloon car",
+    "Nothing"
+   ],
+   "needs": [
+    "image",
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "roundabout-waits",
+   "checked": "Claude looked at stills every second."
   }
  ]
 }

@@ -6743,6 +6743,203 @@
    "complete": "source",
    "origin": "chirla",
    "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends. No other time is near the limit."
+  },
+  {
+   "id": "empty-024-cam7",
+   "type": "duration",
+   "q": "On camera 7, somebody in a green top goes out near the start and leaves the room empty. How long is it until anyone's in view again?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Give the time in minutes.",
+   "scope": [
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-024-cam7",
+      21.1,
+      343.5
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 5.4,
+   "within": 0.5,
+   "unit": "minutes",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends, and at others in between."
+  },
+  {
+   "id": "empty-004-cam7",
+   "type": "duration",
+   "q": "What's the longest time that camera 7 has nobody in view?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Give the time in seconds.",
+   "scope": [
+    [
+     "chirla-004-cam7"
+    ]
+   ],
+   "views": [
+    [
+     [
+      "chirla-004-cam7",
+      169.8,
+      260.9
+     ]
+    ]
+   ],
+   "all": true,
+   "value": 91,
+   "within": 8,
+   "unit": "seconds",
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "find",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "chirla",
+   "checked": "CHIRLA's labels say who is in the picture in every frame. Claude looked at stills around both ends, and at others in between."
+  },
+  {
+   "id": "busy-000",
+   "type": "choice",
+   "q": "Which of cameras 4, 5, 6 and 7 has the most people in view, on average?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does.",
+   "scope": [
+    [
+     "chirla-000-cam4"
+    ],
+    [
+     "chirla-000-cam5"
+    ],
+    [
+     "chirla-000-cam6"
+    ],
+    [
+     "chirla-000-cam7"
+    ]
+   ],
+   "options": [
+    "Camera 5",
+    "Camera 4",
+    "Camera 6",
+    "Camera 7"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "chirla",
+   "checked": "Counted from CHIRLA's labels, which say who is in the picture in every frame."
+  },
+  {
+   "id": "busy-024",
+   "type": "choice",
+   "q": "Which camera has the most people in view, on average?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does.",
+   "scope": [
+    [
+     "chirla-024-cam1"
+    ],
+    [
+     "chirla-024-cam2"
+    ],
+    [
+     "chirla-024-cam3"
+    ],
+    [
+     "chirla-024-cam4"
+    ],
+    [
+     "chirla-024-cam5"
+    ],
+    [
+     "chirla-024-cam6"
+    ],
+    [
+     "chirla-024-cam7"
+    ]
+   ],
+   "options": [
+    "Camera 3",
+    "Camera 1",
+    "Camera 2",
+    "Camera 4",
+    "Camera 5",
+    "Camera 6",
+    "Camera 7"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "chirla",
+   "checked": "Counted from CHIRLA's labels, which say who is in the picture in every frame."
+  },
+  {
+   "id": "busy-020-cam7",
+   "type": "choice",
+   "q": "In which minute are the most people in view on camera 7, on average?",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does.",
+   "scope": [
+    [
+     "chirla-020-cam7",
+     0,
+     420
+    ]
+   ],
+   "options": [
+    "From 6:00 to 7:00",
+    "From 1:00 to 2:00",
+    "From 2:00 to 3:00",
+    "From 4:00 to 5:00",
+    "From 5:00 to 6:00"
+   ],
+   "needs": [
+    "image"
+   ],
+   "steps": [
+    "count",
+    "compare"
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "generated",
+   "origin": "chirla",
+   "checked": "Counted from CHIRLA's labels, which say who is in the picture in every frame."
   }
  ]
 }
