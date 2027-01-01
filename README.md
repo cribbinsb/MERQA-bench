@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,121 different candidate questions (10,587 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,118 different candidate questions (10,588 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -110,15 +110,15 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 
     | | Questions |
     |---|---|
-    | Passed | 5,467 |
-    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,825 |
-    | Have an open problem | 211 |
-    | Corrected, and need checking again | 335 |
-    | No result yet, including the 799 newest and the 81 about matching people | 1,283 |
-    | **All** | **9,121** |
+    | Passed | 5,466 |
+    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,822 |
+    | Have an open problem | 203 |
+    | Corrected, and need checking again | 341 |
+    | No result yet, including the 799 newest and the 81 about matching people | 1,286 |
+    | **All** | **9,118** |
 
     - 609 of the 780 parts of multi-part questions have passed too. 136 others were corrected, or follow a part that was, and need checking again.
-    - 1,128 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC, EgoLife, MEVA and Jülich's crowd experiments, were found right in one blind run, not two. So were 111 of the parts.
+    - 1,127 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC, EgoLife, MEVA and Jülich's crowd experiments, were found right in one blind run, not two. So were 111 of the parts.
     - For 933 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 987 of them a normal run asks one that hasn't been checked itself.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.

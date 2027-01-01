@@ -1,5 +1,6 @@
 """Question ids are shown to systems, so they mustn't contain the answer."""
 import json
+from collections import defaultdict
 from pathlib import Path
 
 import pytest
@@ -63,3 +64,18 @@ def test_copies_agree_with_their_originals():
         elif bad := same(q, ds.questions[first], ("type", "options", "unit")) + same(a, ds.answers[first], keys):
             wrong.append((i, first, bad))
     assert not wrong
+
+
+def test_a_moment_counts_the_same_in_every_question_of_a_family():
+    """The same question asked over more and more footage. A moment that has to be found in one of them can't be optional or missing in another that covers it, unless it's part of a longer event there."""
+    ds, families, wrong = Dataset.load("data/candidates", "data/sources"), defaultdict(list), []
+    for i, q in ds.questions.items():
+        if "nest" in q and i.startswith("meva-"):
+            families[q["nest"]].append((i, {c for c, _, _ in ds.scope(q)}, [v for e in ds.answers[i]["events"] for v in e]))
+    for family in families.values():
+        for i, _, needed in family:
+            for v in needed:
+                for j, covers, others in family:
+                    if v["clip"] in covers and not any(o["clip"] == v["clip"] and o["start"] < v["end"] and v["start"] < o["end"] for o in others):
+                        wrong.append((v["clip"], v["start"], i, j))
+    assert families and not wrong
