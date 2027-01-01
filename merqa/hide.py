@@ -58,10 +58,11 @@ BEST = ("passed", "passed_model", "evidence_model", "doubted", "flagged", "outda
 
 
 def one_each(ds, checked=False):
-    """Drop all but one of the questions made from the same original, because one would give away the other. Of a sequence asked over
-    several amounts of footage, the one with the most is kept, or with checked, the one whose parts' checks went best. Other sequences are left alone.
+    """Drop all but one of the questions made from the same original, because one would give away the other. The one over
+    the most footage is kept, or with checked, the one whose check went best. Sequences asked only once are left alone.
 
-    The pick is fixed, so later checks don't change which questions a run asks. With checked, the copy whose check went best comes first.
+    Questions whose footage was stopped early are an exception. Many of those can't be answered, and always keeping the most footage would lose them
+    all, so among those and their originals the pick is by lot. It's the same every time, and no check changes what a run asks.
     """
     rank = (lambda i: BEST.index(ds.verification[i]["status"])) if checked else lambda i: 0
     families, many, worst = defaultdict(list), defaultdict(dict), Counter()
@@ -84,8 +85,15 @@ def one_each(ds, checked=False):
                 break
             root = up
         families[root].append(i)
+    size = lambda i: sum(e - b for _, b, e in ds.scope(ds.questions[i])) if ds.questions.get(i, {}).get("scope") else 0
     for ids in families.values():
-        for i in sorted(ids, key=lambda i: (rank(i), code("pick", i)))[1:]:
+        if len(ids) == 1:
+            continue
+        long, lot = {i: size(i) for i in ids}, lambda i: code("pick", i)
+        cut = {i for i in ids if (up := (ds.answers.get(i) or {}).get("provenance", {}).get("from")) in long and long[i] < long[up]}
+        drawn = min(ids, key=lot)
+        usual = drawn if drawn in cut else min(set(ids) - cut, key=lambda i: (-long[i], lot(i)))
+        for i in sorted(ids, key=lambda i: (rank(i), i != usual, lot(i)))[1:]:
             del ds.questions[i]
             ds.answers.pop(i, None)
     return ds

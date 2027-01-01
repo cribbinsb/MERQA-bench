@@ -125,11 +125,12 @@ def added(folder):
 
 
 def chosen(ds, past):
-    """The copy of each question that's shown first: the one whose check went best. A conversation is the exception. It's the one over the most footage, which a normal run asks."""
+    """The copy of each question that's shown first: the one over the most footage, which is what a normal run asks. Where the footage was also stopped early, it's the one whose check went best."""
     past.mark(ds)
-    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers)))
-    best = hide.one_each(ds, checked=True)
-    return {i for i, q in usual.questions.items() if q.get("sequence")} | {i for i, q in best.questions.items() if not q.get("sequence")}
+    short = {root(ds, i) for i, a in ds.answers.items() if a.get("provenance", {}).get("source") == "cuts"}
+    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers))).questions
+    family = {i: root(ds, i) for i in ds.questions}
+    return {i for i in usual if family[i] not in short} | {i for i in hide.one_each(ds, checked=True).questions if family[i] in short}
 
 
 def welcome(rows):
