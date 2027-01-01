@@ -362,7 +362,7 @@
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "find_one",
    "q": "The room is empty to begin with. Find when that ends.",
-   "rule": "From when the door opens until whoever comes in has reached the desk.",
+   "rule": "From when the door opens until whoever comes in has put their bag down.",
    "needs": [
     "motion"
    ],
@@ -495,7 +495,7 @@
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "choice",
    "q": "On which of these days does someone come in earliest in the morning?",
-   "rule": "Go by the time of day. All three recordings start at 9:00 with the room empty.",
+   "rule": "Go by the time of day. All four recordings start at 9:00 with the room empty. One is of a different office.",
    "needs": [
     "motion"
    ],
@@ -521,14 +521,18 @@
     ],
     [
      "office-03-04"
+    ],
+    [
+     "office-04-14"
     ]
    ],
+   "combine": true,
    "options": [
     "Friday 4 March",
     "Friday 26 February",
-    "Monday 29 February"
-   ],
-   "combine": true
+    "Monday 29 February",
+    "Thursday 14 April"
+   ]
   },
   {
    "id": "longest-22feb",
@@ -750,8 +754,7 @@
     "Monday 22 February",
     "Wednesday 24 February",
     "Thursday 3 March"
-   ],
-   "combine": true
+   ]
   },
   {
    "id": "over-75",
@@ -796,7 +799,6 @@
    ],
    "in": "room-1",
    "complete": "source",
-   "combine": true,
    "value": 3,
    "all": true
   },
@@ -1098,6 +1100,69 @@
    ]
   },
   {
+   "id": "nobody-at-all",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_office",
+   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
+   "type": "choice",
+   "q": "In which of these recordings is there never anybody in the room?",
+   "rule": "Each option is the day and the time when the recording starts.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find"
+   ],
+   "views": [
+    [
+     [
+      "office-04-20",
+      0,
+      897
+     ]
+    ]
+   ],
+   "in": "room-3",
+   "options": [
+    "20 April, 8:45",
+    "20 April, 10:00",
+    "21 April, 9:00",
+    "22 April, 8:45"
+   ]
+  },
+  {
+   "id": "comes-back",
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_office",
+   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
+   "type": "yes_no",
+   "q": "Once the person in the red cardigan has gone home, does anybody come in while it's being recorded?",
+   "rule": "They put on a coat and rucksack to go home. Look at both recordings from that day.",
+   "needs": [
+    "motion"
+   ],
+   "steps": [
+    "find",
+    "follow"
+   ],
+   "scope": [
+    [
+     "office-04-29"
+    ],
+    [
+     "office-04-29-later"
+    ]
+   ],
+   "complete": "source",
+   "value": "no"
+  },
+  {
    "id": "most-28apr",
    "use": [
     "video"
@@ -1207,7 +1272,6 @@
    ],
    "in": "room-1",
    "complete": "source",
-   "combine": true,
    "value": 3,
    "all": true
   },
@@ -1271,7 +1335,7 @@
      [
       "office-04-29",
       5545,
-      7040
+      7008
      ]
     ],
     [
@@ -1505,8 +1569,8 @@
     [
      [
       "office-03-01",
-      4760,
-      5340
+      4736,
+      5338
      ]
     ]
    ],
@@ -1635,8 +1699,7 @@
     "Thursday 25 February",
     "Tuesday 1 March",
     "Wednesday 2 March"
-   ],
-   "combine": true
+   ]
   },
   {
    "id": "falls",
@@ -1911,8 +1974,7 @@
     "On the desk, on the round table, on the floor",
     "On the desk, on the floor, on the round table",
     "On the round table, on the desk, on the floor"
-   ],
-   "combine": true
+   ]
   },
   {
    "id": "blind-down",
@@ -1935,8 +1997,8 @@
     [
      [
       "office-02-26",
-      4019,
-      4049
+      3971,
+      3983
      ]
     ]
    ],
@@ -1968,7 +2030,7 @@
      [
       "office-02-26",
       15485,
-      15497
+      15494
      ]
     ]
    ],
@@ -1999,8 +2061,8 @@
     [
      [
       "office-02-29",
-      2532,
-      2557
+      2539,
+      2558
      ]
     ]
    ],
@@ -2177,8 +2239,8 @@
     [
      [
       "office-04-21",
-      28630,
-      28652
+      28638,
+      28644
      ]
     ]
    ],
@@ -2197,7 +2259,7 @@
    "origin": "edinburgh_office",
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "yes_no",
-   "q": "On Thursday 21 April a visitor leaves an orange book on the round table. Is it still on that table when the next recording starts?",
+   "q": "On Thursday 21 April an orange book is put on the round table. Is it still on that table when the next recording starts?",
    "rule": "Look at the start of the recording from 22 April.",
    "needs": [
     "image"
@@ -2223,8 +2285,7 @@
      "office-04-22"
     ]
    ],
-   "value": "yes",
-   "combine": true
+   "value": "yes"
   },
   {
    "id": "bag-chair",
@@ -2235,8 +2296,8 @@
    "origin": "edinburgh_office",
    "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
    "type": "find_one",
-   "q": "Find when the things on the chair in the corner are taken off it for the last time.",
-   "rule": "From when someone reaches the chair until it's empty.",
+   "q": "Find when the black rucksack is taken off the chair in the corner for the last time.",
+   "rule": "From when someone reaches for it until they've put it on or carried it away.",
    "needs": [
     "motion"
    ],
@@ -2247,8 +2308,8 @@
     [
      [
       "office-04-13",
-      28294,
-      28354
+      28346,
+      28355
      ]
     ]
    ],
