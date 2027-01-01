@@ -23,12 +23,12 @@ def one(word):
 
 
 def tokens(s):
-    s = "".join(c for c in unicodedata.normalize("NFKD", str(s)) if not unicodedata.combining(c)).casefold().replace("’", "'")  # café and cafe are the same
+    s = "".join(c for c in unicodedata.normalize("NFKD", str(s)) if not unicodedata.combining(c)).casefold().replace("’", "'").replace("ı", "i")  # café and cafe are the same
     return [one(w) for w in re.findall(r"[^\W_]+", re.sub(r"'s\b|(?<=s)'(?=\s|$)", "", s))]
 
 
 def has(said, wording):
-    want = [{one(w) for w in x.casefold().split("|")} for x in wording.removeprefix("=").split()]
+    want = [{one(w) for w in x.casefold().replace("ı", "i").split("|")} for x in wording.removeprefix("=").split()]
     if wording.startswith("=") and set(said) - SMALL - set().union(*want):
         return False
     return all(w & set(said) for w in want)

@@ -47,7 +47,7 @@ def test_tiling_is_low_when_scope_is_long():
 
 
 @pytest.mark.parametrize("reply,truth,want", [
-    ("AB12 CDE", "AB12CDE", 1), ("ab12cdf", "AB12CDE", 6 / 7), ("AB12CDE", "AB1?CDE", 1),
+    ("AB12 CDE", "AB12CDE", 1), ("ab12cdf", "AB12CDE", 6 / 7), ("AB12CDE", "AB1?CDE", 1), ("LOKANTASI", "Lokantası", 1),
     ("ZZZZZZZ", "AB12CDE", 0), ("", "AB12CDE", 0), ("A" * 100 + "AB12CDE", "AB12CDE", 0)])
 def test_text(reply, truth, want):
     assert text_score(reply, truth) == pytest.approx(want)

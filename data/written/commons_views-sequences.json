@@ -129,13 +129,13 @@
      ],
      "at": [
       [
-       1827,
-       1867
+       1834,
+       1864
       ]
      ],
-     "rule": "From when it stops until it moves in. Give the time in seconds.",
-     "value": 40,
-     "within": 6,
+     "rule": "From when it stops until it moves in. Creeping forward before that is not waiting. Give the time in seconds.",
+     "value": 30,
+     "within": 5,
      "unit": "seconds",
      "builds_on": [
       1

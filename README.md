@@ -11,17 +11,17 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,027 different candidate questions (8,707 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,024 different candidate questions (8,704 with the ones asked again over other footage), plus 258 multi-part ones, 106 standing alerts and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
-| Body-worn and head-worn | 1,714 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
+| Body-worn and head-worn | 1,713 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
 | Fixed CCTV and street | 1,764 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, Wikimedia Commons |
 | Indoor cameras | 1,447 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting |
 | General video | 730 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites and more from Wikimedia Commons |
-| Vehicle | 604 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
+| Vehicle | 602 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
 | Film | 250 | MF2, MINERVA |
 | Drone | 1,262 | KABR, MEVA drones, Okutama-Action, ReVA |
 | Sound only (scored apart) | 256 | NOTSOFAR-1 meetings |
@@ -34,14 +34,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 106 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 25 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
-**The newest questions haven't had a blind check.** These are 879 of the questions, 55 parts of multi-part ones, and all the alerts. 468 of the questions, and 27 of the parts, are about videos from Wikimedia Commons: city walks, drives, trains, ships, building sites, workshops, street scenes and events, and a few from cameras at homes. 86 more, and the other 28 parts, are about recordings that police agencies in California and Florida released. The other 325 ask for:
-
-- every option that's true, from a list (55)
-- something that never happens in the footage, or a similar thing that does (90)
-- how many different people or vehicles there were, counting each once (24)
-- how long something stayed (27)
-- short hand actions (101)
-- things left, taken or moved (28)
+**The newest questions haven't had a blind check.** These are 221 of the questions, and all the alerts. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. More than half of the other 46 ask for short hand actions.
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
@@ -107,19 +100,19 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 ## Know before you use it
 
 - **Most questions are generated** from other datasets' labels. Some are imported ready-made, and over a thousand were written for this benchmark. Each question records where it came from, who wrote it, and every change since. `merqa history` shows them, and so does the [explorer](https://cribbinsb.github.io/MERQA-bench/).
-- **About two in five of the questions haven't passed a check**, not counting copies or the hard set. To pass, an AI model that wasn't told the answer has to find the same one from the footage, in two separate runs for most of them. Only AI models have checked them.
+- **More than a third of the questions haven't passed a check**, not counting copies or the hard set. To pass, an AI model that wasn't told the answer has to find the same one from the footage, in two separate runs for most of them. Only AI models have checked them.
 
     | | Questions |
     |---|---|
-    | Passed | 4,510 |
+    | Passed | 5,061 |
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
-    | Have an open problem | 206 |
-    | Corrected, and need checking again | 68 |
-    | No result yet, including the 879 newest | 1,365 |
-    | **All** | **8,027** |
+    | Have an open problem | 208 |
+    | Corrected, and need checking again | 113 |
+    | No result yet, including the 221 newest | 764 |
+    | **All** | **8,024** |
 
-    - 646 of the 754 parts of multi-part questions have passed too.
-    - 117 of those that passed, nearly all about Street Scene and MNNIT shoplifting, were found right in one blind run, not two. So were 39 of the parts.
+    - 713 of the 754 parts of multi-part questions have passed too.
+    - 668 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC and MNNIT shoplifting, were found right in one blind run, not two. So were 106 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` and the explorer use that version. Normal runs keep to a fixed choice, so for 214 of them they ask one that hasn't passed.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.

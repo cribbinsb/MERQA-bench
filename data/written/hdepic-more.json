@@ -1618,6 +1618,13 @@
     ],
     [
      [
+      "hdepic-p04-05",
+      723.5,
+      726
+     ]
+    ],
+    [
+     [
       "hdepic-p04-08",
       491.72,
       493.35
@@ -1697,13 +1704,6 @@
    "views": [
     [
      [
-      "hdepic-p02-01",
-      1547.23,
-      1550.02
-     ]
-    ],
-    [
-     [
       "hdepic-p02-12",
       207.93,
       209.13
@@ -1718,7 +1718,14 @@
     ]
    ],
    "in": "p02",
-   "checked": "Claude looked at still frames of every moment listed."
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "hdepic-p02-01",
+     1547,
+     1550.02
+    ]
+   ]
   },
   {
    "id": "act-tablet-in",
@@ -1875,6 +1882,11 @@
    ],
    "ignore": [
     [
+     "hdepic-p02-18",
+     905.78,
+     907.88
+    ],
+    [
      "hdepic-p02-19",
      119.57,
      122.95
@@ -1886,6 +1898,11 @@
     ],
     [
      "hdepic-p02-19",
+     526,
+     530.5
+    ],
+    [
+     "hdepic-p02-19",
      530.76,
      531.97
     ],
@@ -1893,6 +1910,11 @@
      "hdepic-p02-19",
      531.95,
      533.15
+    ],
+    [
+     "hdepic-p02-19",
+     538,
+     541
     ]
    ],
    "in": "p02",
@@ -2759,8 +2781,8 @@
     [
      [
       "hdepic-p03-16",
-      539.95,
-      541.15
+      538.5,
+      540.7
      ]
     ]
    ],
@@ -2810,7 +2832,7 @@
      [
       "hdepic-p03-19",
       351.67,
-      352.91
+      358.49
      ]
     ],
     [
@@ -2851,8 +2873,15 @@
     ],
     [
      [
+      "hdepic-p01-09",
+      902,
+      905.6
+     ]
+    ],
+    [
+     [
       "hdepic-p01-24",
-      997.13,
+      995.5,
       998.33
      ]
     ],
@@ -2878,7 +2907,7 @@
    "id": "act-beer-open",
    "type": "find_one",
    "q": "Find the moment when someone takes the cap off a bottle of beer with a bottle opener.",
-   "rule": "The someone is whoever is wearing the camera.",
+   "rule": "The someone is whoever is wearing the camera. They try the wrong side of the opener first. The time that works is the one to find.",
    "needs": [
     "motion"
    ],
@@ -2895,8 +2924,8 @@
     [
      [
       "hdepic-p03-05",
-      122.01,
-      126.14
+      125.3,
+      129.3
      ]
     ]
    ],
@@ -2944,13 +2973,20 @@
     [
      [
       "hdepic-p05-25",
-      103.61,
-      105.91
+      104.5,
+      106.6
      ]
     ]
    ],
    "in": "p05",
-   "checked": "Claude looked at still frames of every moment listed."
+   "checked": "Claude looked at still frames of every moment listed.",
+   "ignore": [
+    [
+     "hdepic-p05-04",
+     720,
+     722.3
+    ]
+   ]
   },
   {
    "id": "act-sniff",
@@ -3433,8 +3469,22 @@
     [
      [
       "hdepic-p09-05",
+      214.79,
+      217.9
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-05",
       223.41,
       226.18
+     ]
+    ],
+    [
+     [
+      "hdepic-p09-05",
+      227.42,
+      231.0
      ]
     ]
    ],
@@ -3518,8 +3568,8 @@
     [
      [
       "hdepic-p07-04",
-      1222.55,
-      1232.2
+      1231,
+      1252
      ]
     ]
    ],
@@ -3687,8 +3737,8 @@
     [
      [
       "hdepic-p02-11",
-      26.99,
-      30.42
+      26.5,
+      28.5
      ]
     ],
     [
@@ -3701,15 +3751,15 @@
     [
      [
       "hdepic-p03-18",
-      23.79,
-      26.79
+      23.5,
+      25.3
      ]
     ],
     [
      [
       "hdepic-p07-05",
-      1218.23,
-      1221.23
+      1216.8,
+      1218.8
      ]
     ]
    ],
@@ -4467,6 +4517,13 @@
    "views": [
     [
      [
+      "hdepic-p02-07",
+      299.4,
+      301.5
+     ]
+    ],
+    [
+     [
       "hdepic-p02-14",
       1294.2,
       1296.39
@@ -4783,15 +4840,15 @@
     [
      [
       "hdepic-p01-01",
-      137.06,
-      138.26
+      136.6,
+      137.4
      ]
     ],
     [
      [
       "hdepic-p01-19",
-      114.94,
-      116.49
+      114.9,
+      115.6
      ]
     ]
    ],
@@ -5009,34 +5066,6 @@
    "checked": "Claude looked at still frames of every moment listed."
   },
   {
-   "id": "act-uncork",
-   "type": "find_one",
-   "q": "Find the moment when someone pulls the stopper out of a bottle of oil.",
-   "rule": "The someone is whoever is wearing the camera. Unscrewing a cap does not count.",
-   "needs": [
-    "motion"
-   ],
-   "steps": [
-    "find"
-   ],
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "hdepic-written",
-   "wide": true,
-   "views": [
-    [
-     [
-      "hdepic-p09-11",
-      781.9,
-      783.74
-     ]
-    ]
-   ],
-   "checked": "Claude looked at still frames of every moment listed."
-  },
-  {
    "id": "act-flour-pin",
    "type": "find_one",
    "q": "Find the moment when the person wearing the camera rubs flour along a rolling pin.",
@@ -5179,7 +5208,7 @@
   {
    "id": "act-pastry-drop",
    "type": "find_one",
-   "q": "Find the moment when the person wearing the camera drops a piece of puff pastry by accident.",
+   "q": "Find the moment when the top half of a folded sheet of puff pastry slips out of the hand of the person wearing the camera.",
    "rule": "The pastry falling.",
    "needs": [
     "motion"
@@ -5233,6 +5262,13 @@
       "hdepic-p04-11",
       268.5,
       271.07
+     ]
+    ],
+    [
+     [
+      "hdepic-p04-11",
+      278.5,
+      286.5
      ]
     ],
     [

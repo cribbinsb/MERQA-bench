@@ -66,7 +66,7 @@
     [
      [
       "l2d-1-060",
-      262.1,
+      252,
       561.5
      ]
     ]
@@ -113,36 +113,6 @@
    "complete": "source",
    "origin": "l2d",
    "checked": "L2D records the car's speed and gear ten times a second. No time comes near the limit, even if every gap in the record is counted."
-  },
-  {
-   "id": "long-reverse-set-3",
-   "type": "find_all",
-   "q": "Find every time the car that is filming goes backwards for more than 45 seconds without a break.",
-   "rule": "From when the car starts rolling backwards to when it stops or goes forwards.",
-   "in": "set-3",
-   "needs": [
-    "motion"
-   ],
-   "steps": [
-    "find",
-    "compare"
-   ],
-   "use": [
-    "video"
-   ],
-   "route": "generated",
-   "complete": "source",
-   "origin": "l2d",
-   "checked": "L2D records the car's speed and gear ten times a second. No other time is near the limit.",
-   "views": [
-    [
-     [
-      "l2d-1-450",
-      482.3,
-      544.6
-     ]
-    ]
-   ]
   },
   {
    "id": "long-reverse-set-6",

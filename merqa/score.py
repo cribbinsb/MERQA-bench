@@ -130,7 +130,7 @@ def target(ds, qtype, events):
 
 def text_score(reply, truth):
     """1 minus the edit distance over the longer length. '?' in the truth matches anything."""
-    clean = lambda s, keep="": [c for c in unicodedata.normalize("NFKC", s).casefold() if c.isalnum() or c in keep]
+    clean = lambda s, keep="": [c for c in unicodedata.normalize("NFKC", s).casefold().replace("ı", "i") if c.isalnum() or c in keep]
     a, b = clean(reply), clean(truth, "?")
     if not a or not b:
         return 0.0

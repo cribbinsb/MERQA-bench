@@ -474,8 +474,8 @@
    ],
    "at": [
     [
-     53,
-     63.5
+     52.3,
+     56.2
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -2134,6 +2134,10 @@
    ],
    "at": [
     [
+     868.5,
+     874
+    ],
+    [
      1100,
      1112
     ]
@@ -2385,6 +2389,10 @@
     [
      1558,
      1568
+    ],
+    [
+     1658,
+     1709
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -2559,36 +2567,6 @@
    ],
    "rule": "The length in metres, as it's written.",
    "value": "7864 m"
-  },
-  {
-   "id": "drive-alps-02",
-   "clip": "drive-alps",
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "commons_views",
-   "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
-   "type": "duration",
-   "q": "How long is the car in the last long tunnel?",
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find",
-    "follow"
-   ],
-   "at": [
-    [
-     1096,
-     1204
-    ]
-   ],
-   "rule": "From passing under the sign at its mouth until coming out into the daylight. Give the time in seconds.",
-   "value": 108,
-   "within": 8,
-   "unit": "seconds"
   },
   {
    "id": "drive-alps-03",
@@ -3195,7 +3173,7 @@
    "origin": "commons_views",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
    "type": "choice",
-   "q": "The car comes to the end of a road, and a blue car is parked straight ahead. What's behind the parked car?",
+   "q": "The car comes to the end of a road, and a blue car goes by straight ahead. What's behind the blue car?",
    "needs": [
     "image"
    ],
@@ -3271,8 +3249,8 @@
    ],
    "at": [
     [
-     1067,
-     1076
+     1067.5,
+     1071
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -3436,6 +3414,10 @@
     [
      7418,
      7421.5
+    ],
+    [
+     7466.5,
+     7469.3
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -4613,6 +4595,10 @@
    ],
    "at": [
     [
+     166,
+     170
+    ],
+    [
      217,
      226
     ]
@@ -4951,7 +4937,7 @@
    ],
    "at": [],
    "complete": "watched",
-   "rule": "A fall alone, or someone getting off their unicycle, doesn't count."
+   "rule": "A fall alone doesn't count."
   },
   {
    "id": "ball-hall-04",
@@ -5234,6 +5220,18 @@
     "find"
    ],
    "at": [
+    [
+     153,
+     158
+    ],
+    [
+     359,
+     364
+    ],
+    [
+     385,
+     390
+    ],
     [
      542,
      549
@@ -5617,8 +5615,8 @@
    ],
    "at": [
     [
-     584,
-     588.5
+     584.2,
+     585.8
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -5880,8 +5878,8 @@
    ],
    "at": [
     [
-     717,
-     721
+     719.3,
+     720.7
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -6010,7 +6008,7 @@
    "origin": "commons_views",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
    "type": "find_one",
-   "q": "Find a cyclist in a blue top beside a stone wall.",
+   "q": "Find a cyclist in a bright turquoise top coming the other way.",
    "needs": [
     "image",
     "motion"
@@ -6020,8 +6018,8 @@
    ],
    "at": [
     [
-     698,
-     702
+     699,
+     700.7
     ]
    ],
    "rule": "The part where what's described can be seen."

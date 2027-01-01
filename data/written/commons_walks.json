@@ -231,7 +231,7 @@
    "id": "bamberg-06",
    "clip": "walk-bamberg",
    "type": "find_one",
-   "q": "Find a red and white lifebuoy hanging on the outside of a building.",
+   "q": "Find a red and dark lifebuoy hanging on a low wall beside a tree, in front of a stone building.",
    "needs": [
     "image"
    ],
@@ -741,8 +741,8 @@
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
    "at": [
     [
-     1605,
-     1614
+     1608,
+     1613.5
     ]
    ],
    "wide": true,
@@ -1928,9 +1928,13 @@
     [
      2219,
      2231
+    ],
+    [
+     2534.5,
+     2539
     ]
    ],
-   "value": 3,
+   "value": 4,
    "rule": "Count only rows of booths with several lanes on the motorway. The barrier at the car park where the drive starts doesn't count, and nor does the border crossing with the wide flat roof. Give a whole number.",
    "complete": "watched"
   },
@@ -2145,8 +2149,8 @@
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
    "at": [
     [
-     1620,
-     1626
+     1621.5,
+     1624.7
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -2594,8 +2598,8 @@
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 12 to 15 seconds.",
    "at": [
     [
-     3218,
-     3223
+     3206,
+     3224.5
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -2630,7 +2634,7 @@
    "id": "toledo-07",
    "clip": "walk-toledo",
    "type": "short_answer",
-   "q": "What is the name of the hostel whose tall sign, with letters on black and white squares, hangs over a narrow lane?",
+   "q": "What is the name of the hostel (\"hostal\") whose tall sign, with white letters on black squares, hangs over a narrow lane?",
    "needs": [
     "image",
     "text"
