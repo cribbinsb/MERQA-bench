@@ -95,8 +95,8 @@
    "clip": "theatre-a",
    "at": [
     [
-     155,
-     160
+     153.5,
+     158
     ]
    ],
    "needs": [
@@ -107,7 +107,7 @@
    ],
    "complete": "watched",
    "rule": "Give the moment when they come into view.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: nobody is labelled before 2:34, and a gown is from 2:37, when more of the person is in view."
   },
   {
    "id": "bare-build",
@@ -135,7 +135,7 @@
     "describe"
    ],
    "rule": "Judge from their hands while they handle the dummy.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark bare hands in most seconds of this part and no gloves."
   },
   {
    "id": "gloved-touch",
@@ -161,7 +161,7 @@
    ],
    "complete": "watched",
    "rule": "Give the moment when a gloved hand first reaches the dummy.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark two gloved hands from 4:18 but don't say what they touch. Claude saw that in the stills."
   },
   {
    "id": "empty-room",
@@ -191,7 +191,7 @@
     "compare"
    ],
    "rule": "Answer in seconds. A foot or an arm at the edge of the picture doesn't count as somebody in view.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark nobody from 2:06 to 2:33."
   },
   {
    "id": "who-dressed",
@@ -220,7 +220,7 @@
    ],
    "complete": "watched",
    "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The dummy isn't a person.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: three people without gowns."
   },
   {
    "id": "bare-hands",
@@ -249,7 +249,7 @@
    ],
    "complete": "watched",
    "rule": "Gloves here are blue.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: six bare hands and two in gloves."
   },
   {
    "id": "mixed-up",
@@ -281,7 +281,7 @@
     "describe",
     "compare"
    ],
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark one person without a gown, two gloved hands and up to six bare ones, which fits. They label only some of the gowns, so Claude checked the rest in the stills."
   },
   {
    "id": "white-in",
@@ -307,12 +307,12 @@
    ],
    "complete": "watched",
    "rule": "Give the moment when they come into view.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: somebody without a gown, and two gloved hands, are marked from 0:15."
   },
   {
    "id": "blue-shirt",
    "type": "find_first",
-   "q": "The person in the light blue shirt first works at the bed without a gown. When do they come back wearing one?",
+   "q": "The person in the light blue shirt first works at the bed without a gown. When do they next show their face, now wearing one?",
    "use": [
     "video"
    ],
@@ -333,8 +333,8 @@
     "find"
    ],
    "complete": "watched",
-   "rule": "Give the moment when they come into view with the gown on.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "rule": "Give the moment when their face can first be seen again. Before that, only parts of them show at the edge of the picture.",
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark a second head from 1:43. They don't say who it is, so Claude checked that in the stills."
   },
   {
    "id": "one-glove",
@@ -365,7 +365,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark one gloved hand at 2:10 and don't mark the other. Claude saw that it's bare in the stills."
   },
   {
    "id": "bare-bed",
@@ -393,7 +393,7 @@
     "describe"
    ],
    "rule": "Judge from their hands on the bed.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark bare hands here. The one gloved hand they mark, at 3:12, comes as a second person walks in."
   },
   {
    "id": "half-off",
@@ -424,7 +424,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark both gowns as incomplete but don't say how. Claude saw that in the stills."
   },
   {
    "id": "cap-person",
@@ -450,7 +450,7 @@
    ],
    "complete": "watched",
    "rule": "Give the moment when they come into view.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: the first person without a gown is marked at 1:24."
   },
   {
    "id": "half-gloved",
@@ -479,7 +479,7 @@
    ],
    "complete": "watched",
    "rule": "Gloves here are blue.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: four gloved hands and four bare ones."
   },
   {
    "id": "flower-cap",
@@ -510,7 +510,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree on the number, four bare hands, but don't say whose. Claude saw that in the stills."
   },
   {
    "id": "no-gown-who",
@@ -542,7 +542,7 @@
     "compare"
    ],
    "rule": "A yellow gown worn on both arms counts, even if it's open at the back.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree that one person has no gown but don't say who. Claude saw that in the stills."
   },
   {
    "id": "no-gown-leaves",
@@ -570,7 +570,7 @@
     "find"
    ],
    "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The patient is a dummy, and everybody is taking part in an exercise.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark a person without a gown until 9:30 and not after."
   },
   {
    "id": "head-bare",
@@ -584,8 +584,8 @@
    "clip": "theatre-f",
    "at": [
     [
-     29,
-     33
+     27.5,
+     30.5
     ]
    ],
    "needs": [
@@ -596,7 +596,7 @@
    ],
    "complete": "watched",
    "rule": "The patient is a dummy, and everybody is taking part in an exercise. Gloves here are blue.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, mark bare hands from 0:18 but don't say what they touch. Claude looked at five stills a second to find the first touch."
   },
   {
    "id": "head-gloved",
@@ -623,7 +623,7 @@
     "find"
    ],
    "rule": "Give the first time they do.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree that all the hands are gloved by then but don't say what they touch. Claude saw that in the stills."
   },
   {
    "id": "collar",
@@ -654,7 +654,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, don't cover this. The answer comes from the stills alone."
   },
   {
    "id": "all-gowned",
@@ -675,7 +675,7 @@
     "find"
    ],
    "rule": "A yellow gown worn on both arms counts, even if it's open at the back. The patient is a dummy, and everybody is taking part in an exercise. The dummy isn't counted.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark nobody without a gown, but they leave some people's gowns unmarked. Claude looked at a still about every four seconds."
   },
   {
    "id": "any-gown",
@@ -696,7 +696,7 @@
     "find"
    ],
    "rule": "A gown worn in any way would count.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: somebody without a gown is marked in every second, and no gown ever."
   },
   {
    "id": "which-hoods",
@@ -724,7 +724,7 @@
     "find"
    ],
    "rule": "Patterned caps don't count.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark hooded breathing sets in every second of this recording and in none of the other four."
   },
   {
    "id": "rooms-without",
@@ -770,7 +770,7 @@
     "count"
    ],
    "rule": "A yellow gown worn on both arms counts, even if it's open at the back. A dummy on the bed isn't counted.",
-   "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
+   "checked": "Claude looked at large stills through the whole recording and close together round the answer. R2PPE's labels, one set for each second, agree: they mark people without gowns in these three recordings and not in the other two."
   }
  ]
 }

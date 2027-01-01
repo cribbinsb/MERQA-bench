@@ -609,8 +609,8 @@
    "origin": "mixed_sounds",
    "at": [
     [
-     1500.1,
-     1513.8
+     1500.3,
+     1512.6
     ]
    ],
    "options": [
@@ -628,7 +628,7 @@
     "sound"
    ],
    "clip": "mix-05",
-   "loudness": 6
+   "loudness": 8
   },
   {
    "id": "reverse-8",
@@ -1463,7 +1463,7 @@
   {
    "id": "help-7",
    "type": "find_first",
-   "q": "When does somebody shout for help?",
+   "q": "When does a voice shout \"Help me!\"?",
    "use": [
     "audio"
    ],
@@ -1476,7 +1476,7 @@
     ]
    ],
    "complete": "source",
-   "rule": "Give the moment when it can first be heard.",
+   "rule": "Somebody asks for a hand in ordinary talk later on. That doesn't count.",
    "checked": "The sound was added by our program, which noted when it starts, when it ends and how far it stands out from the background. A sound classifier was run on the result. Nobody has listened to it yet.",
    "needs": [
     "sound"
@@ -1706,7 +1706,7 @@
   {
    "id": "help-27",
    "type": "find_first",
-   "q": "When does somebody shout for help?",
+   "q": "When does a voice shout \"Help me!\"?",
    "use": [
     "audio"
    ],
@@ -1714,12 +1714,12 @@
    "origin": "mixed_sounds",
    "at": [
     [
-     499.7,
-     501.7
+     429.6,
+     431.6
     ]
    ],
    "complete": "source",
-   "rule": "Give the moment when it can first be heard.",
+   "rule": "Somebody asks for a hand in ordinary talk later on. That doesn't count.",
    "checked": "The sound was added by our program, which noted when it starts, when it ends and how far it stands out from the background. A sound classifier was run on the result. Nobody has listened to it yet.",
    "needs": [
     "sound"
@@ -1728,7 +1728,7 @@
     "find"
    ],
    "clip": "mix-27",
-   "loudness": 14
+   "loudness": 18
   },
   {
    "id": "gun-4",

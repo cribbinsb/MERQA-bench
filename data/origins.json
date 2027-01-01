@@ -707,7 +707,7 @@
  "trauma_room": {
   "name": "Written for MERQA-bench",
   "wrote": "Claude (an AI model)",
-  "answers": "Claude, from still frames, checked against R2PPE's labels of gowns, gloves, masks and eyewear",
+  "answers": "Claude, from still frames, compared with R2PPE's labels of gowns, gloves and hoods where they cover the question",
   "changed": "Nothing: it was new.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
  },

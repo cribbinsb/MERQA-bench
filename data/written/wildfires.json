@@ -533,7 +533,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "where-2",
@@ -564,7 +564,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "where-3",
@@ -595,7 +595,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "drift",
@@ -626,7 +626,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "streaks",
@@ -657,7 +657,7 @@
     "find",
     "describe"
    ],
-   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at pictures from all through them and saw none."
+   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at six or more pictures spread through each one and saw none."
   },
   {
    "id": "colour",
@@ -688,7 +688,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "any-1",
@@ -709,7 +709,7 @@
     "find"
    ],
    "rule": "Rain, cloud and mist aren't smoke.",
-   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at pictures from all through them and saw none."
+   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at six or more pictures spread through each one and saw none."
   },
   {
    "id": "any-2",
@@ -730,7 +730,7 @@
     "find"
    ],
    "rule": "Cloud, mist and haze aren't smoke.",
-   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at pictures from all through them and saw none."
+   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at six or more pictures spread through each one and saw none."
   },
   {
    "id": "any-3",
@@ -756,7 +756,7 @@
     "find"
    ],
    "rule": "Smoke from it is enough.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "any-4",
@@ -777,7 +777,7 @@
     "find"
    ],
    "rule": "Town lights aren't a fire.",
-   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at pictures from all through them and saw none."
+   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at six or more pictures spread through each one and saw none."
   },
   {
    "id": "any-5",
@@ -803,7 +803,7 @@
     "find"
    ],
    "rule": "Haze along the whole horizon isn't smoke.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "how-long",
@@ -885,7 +885,7 @@
     "count"
    ],
    "rule": "Cloud and haze aren't smoke.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "many-views",
@@ -931,7 +931,7 @@
     "count"
    ],
    "rule": "Smoke from it is enough. Cloud, rain, mist and haze aren't smoke.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "many-nights",
@@ -977,7 +977,7 @@
     "count"
    ],
    "rule": "Town lights and lamps aren't a fire.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   },
   {
    "id": "none-of-six",
@@ -997,7 +997,7 @@
     "find"
    ],
    "rule": "Cloud, rain, mist and haze aren't smoke. It may be in none of them.",
-   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at pictures from all through them and saw none."
+   "checked": "HPWREN first saw smoke at least five minutes after these recordings end. Claude looked at six or more pictures spread through each one and saw none."
   },
   {
    "id": "dark-day",
@@ -1026,7 +1026,7 @@
     "find"
    ],
    "rule": "This is a time-lapse: one picture was taken a minute, and each is shown for one second.",
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
+   "checked": "Claude looked at pictures from all through each recording. HPWREN's file names say when smoke was first seen."
   }
  ]
 }

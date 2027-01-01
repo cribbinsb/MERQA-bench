@@ -631,16 +631,16 @@
    "seed": 7004,
    "add": [
     {
-     "sound": "clock-2",
+     "sound": "clock-1",
      "at": 1500,
-     "times": 2,
-     "level": 6,
+     "times": 3,
+     "level": 8,
      "place": "room",
      "side": 0,
      "placed": {
-      "start": 1500.1,
-      "end": 1513.83,
-      "stands_out": 35.1
+      "start": 1500.29,
+      "end": 1512.6,
+      "stands_out": 27.1
      }
     },
     {
@@ -1517,16 +1517,16 @@
      }
     },
     {
-     "sound": "help-1",
-     "at": 500,
+     "sound": "help-2",
+     "at": 430,
      "times": 1,
-     "level": 14,
-     "place": "room",
+     "level": 18,
+     "place": "near",
      "side": 0,
      "placed": {
-      "start": 500.19,
-      "end": 501.56,
-      "stands_out": 16.6
+      "start": 430.09,
+      "end": 431.01,
+      "stands_out": 29.2
      }
     }
    ]

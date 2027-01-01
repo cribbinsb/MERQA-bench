@@ -416,7 +416,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "what-burns-2",
@@ -447,7 +447,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "vapour",
@@ -478,7 +478,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "mist",
@@ -509,7 +509,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "slab-end",
@@ -571,7 +571,7 @@
     "find",
     "describe"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "smoke-first",
@@ -602,7 +602,7 @@
     "find",
     "compare"
    ],
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "real-1",
@@ -623,7 +623,7 @@
     "find"
    ],
    "rule": "White vapour isn't a flame.",
-   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds found none. The dataset says what was in the room: dry ice or a humidifier."
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
   },
   {
    "id": "real-2",
@@ -644,7 +644,7 @@
     "find"
    ],
    "rule": "Flames or something smouldering would count. Mist from a machine doesn't.",
-   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds found none. The dataset says what was in the room: dry ice or a humidifier."
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
   },
   {
    "id": "real-3",
@@ -670,7 +670,7 @@
     "find"
    ],
    "rule": "Flames are enough.",
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "real-many",
@@ -716,7 +716,7 @@
     "count"
    ],
    "rule": "Flames count. Mist and cold vapour don't.",
-   "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
+   "checked": "Claude looked at stills through the whole recording."
   },
   {
    "id": "real-none",
@@ -736,7 +736,7 @@
     "find"
    ],
    "rule": "Mist and cold vapour don't count. There may be flames in none of them.",
-   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds found none. The dataset says what was in the room: dry ice or a humidifier."
+   "checked": "Claude looked at stills through the whole recording, and a search for flame colours in a picture every two seconds led to no flames. The dataset says what was in the room: dry ice or a humidifier."
   },
   {
    "id": "walk-away",
