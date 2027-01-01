@@ -809,5 +809,13 @@
   "answers": "The answers to our own questions about five videos of one building site. Claude looked at stills of the whole of each video",
   "changed": "We put several of our single questions together as options, and asked which of them one video shows.",
   "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY-SA 4.0"
+ },
+ "mevid": {
+  "name": "MEVID",
+  "url": "https://github.com/Kitware/MEVID",
+  "wrote": "Claude (an AI model)",
+  "answers": "Claude, who watched the footage and compared it with MEVID's check-in photos. MEVID's labels and the actors' position logs were used to find candidates and to catch mistakes, never as proof",
+  "changed": "The dataset has no such question. We cropped the photos and covered the number cards.",
+  "terms": "CC BY-NC 4.0 for our wording. The photos and the footage are CC BY 4.0"
  }
 }

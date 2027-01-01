@@ -13,6 +13,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [MultiSensor-Home](https://huggingface.co/datasets/thanhhff/MultiSensor-Home1) | 94 | CC BY 4.0 | Yes |
 | [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films | 78 | **Unclear:** CC BY-NC-SA 4.0 or CC BY 4.0. We follow the stricter | Yes |
 | [MEVA](https://mevadata.org/), ground cameras | 64 | CC BY 4.0 | Yes |
+| [MEVID](https://github.com/Kitware/MEVID), check-in photos of MEVA's actors | None. It uses MEVA's | CC BY 4.0. The actors signed consent forms. See [Matching people](#matching-people) | By hand. One short film of the photos we use, `MEVID/photos.mp4` |
 | MEVA, drones | 5 | CC BY 4.0 | Yes, from an archive |
 | [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
 | [HD-EPIC](https://hd-epic.github.io/site) | 41 | CC BY-NC 4.0 | Yes |
@@ -63,6 +64,26 @@ The names don't say which time zone they're in. We took them as the time on the 
 The falls look acted. Don't use the footage to work out who anyone is or how they work.
 
 **Ceilidh.** The pictures come unevenly, about 4.5 a second. Each file keeps the time it was saved, in whole seconds, and that agrees with the clock in the picture. We spread the pictures from each second evenly over it, so times can be out by about 0.2 seconds. Our videos play at the dance's real speed. The publisher's play about twice as fast. The clock in the picture shows a date in 1970, which is wrong.
+
+## Matching people
+
+Some questions give a photo of one of MEVA's actors, and ask when, where or whether they appear. Others give up to five people to watch for.
+
+**What the actors agreed to.** [MEVA's paper](https://arxiv.org/abs/2012.00914) says that the consent documents covered "what types of data would be collected, how the data will be released and may be used", and came with a sample CC BY 4.0 licence. All the actors signed them, under an ethics board's oversight. The check-in photos were taken each day so that people could be matched between cameras. Neither MEVA nor MEVID mentions face recognition by name.
+
+**Don't use this set to find out who anyone is.** It's for testing whether a system can tell that two pictures show the same person. We give no names and none of MEVID's numbers, and we've covered the number cards that people hold.
+
+**This tests matching people, not only faces.** Faces are often small or turned away, so build, hair, clothes and what somebody carries matter too. Each answer's `provenance` has one value for each appearance, so that results can be split:
+
+| Field | Meaning |
+|---|---|
+| `match` | `same clothes` as in the photo, `other clothes, face clear` (at least 24 pixels high), or `other clothes, face small or hidden` |
+| `days_apart` | Days between the photo and the footage |
+| `person_px`, `face_px` | The tallest that the person and their face were measured, in pixels, in the 1280-pixel copies. A `face_px` of 0 means that no face was found |
+
+For the few questions that describe somebody in one recording instead of giving a photo, these compare the two recordings.
+
+**How the answers were made.** MEVID labels only some appearances, so its labels weren't taken as proof. An AI model looked through pictures of everybody found in each recording searched, and compared them with the photos. The position loggers that the actors carried were used to catch mistakes. People who could be mistaken for somebody else were left out, and so were recordings where we couldn't be sure.
 
 ## Police records
 
