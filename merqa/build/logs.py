@@ -9,6 +9,7 @@ Those are then built with the rest. The same facts always give the same logs.
 import argparse
 import hashlib
 import json
+import math
 import random
 import re
 from datetime import datetime, timedelta
@@ -21,12 +22,12 @@ BEFORE = 5  # the longest time from a badge being shown to the door starting to 
 RED, STAIRS = "the red door with the glass panes", "the four outside doors at the foot of the stairs"
 NUMBERED = "Doors 1 to 4 are the ones at the foot of the stairs, from left to right as the camera sees them."
 BADGES = ("Each row is a badge shown at the reader outside a door, at most 5 seconds before the door starts to open, or while it's open. Everyone "
-          "who comes in should show their own. Going out needs no badge. ")
+          "who comes in should show their own. Going out needs no badge. When several people come in together, the log doesn't show whose badge was whose. ")
 CLOCK = "The log's clock agrees with the recordings' to within 2 seconds."
 LOST = "The log's clock is out by a fixed amount of up to 3 minutes, and nobody knows how much or which way."
-OPENING = "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. "
-SEEN = "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes."
-TILL = ("Claude looked at a still every 2.5 seconds of these recordings. When each customer pays is from MEVA's labels. The log was then made by a program to fit, with its mistakes.")
+OPENING = "One opening lasts from when the door starts to move until it's shut again. A door standing slightly ajar is still open. Somebody comes in when their whole body passes the doorway from outside. "
+SEEN = "Claude compared every quarter second of these recordings with the shut doors, and looked at stills of every stretch where anything moved. The log was then made by a program to fit, with its mistakes. An AI model of the same family answered 33 of the log questions and alerts blind, and what it found wrong was corrected in all of them."
+TILL = ("Claude looked at a still every 2.5 seconds of these recordings. When each customer pays is from MEVA's labels. The log was then made by a program to fit, with its mistakes. An AI model of the same family answered 33 of the log questions and alerts blind, and what it found wrong was corrected in all of them.")
 
 # Each stretch of footage: what it's called in a question, and the clips, by the start of their names
 RED_CLIPS = {"b": ["07-16-50", "07-16-55", "07-17-00", "07-17-05"], "c": ["07-17-25", "07-17-30", "07-17-35"],
@@ -45,21 +46,27 @@ EMPTY = {"07-16-50": [(234, 250)], "07-16-55": [(5, 11), (102, 123), (154, 169),
 # Somebody who came in by themselves: the opening, and what fits nobody else coming in during the stretches named
 PEOPLE = [("07-11-10", 111.2, "a black cap and a big tan backpack", "a"), ("07-16-50", 86.4, "a black top with a bright yellow-green collar", "b"),
           ("07-16-50", 175.7, "a dark leather jacket, blue trousers and a backpack", "b"), ("07-16-50", 294.9, "a black cap, with a grey hood over the collar of a dark jacket", "b"),
-          ("07-17-05", 130.4, "a cap, with a sheet of bright green paper in the hand", "b 7 all"), ("07-17-25", 107, "a dark leather jacket, blue trousers and a backpack", "c"),
+          ("07-17-05", 130.4, "a cap, with a sheet of bright green paper in the hand", "b 7 all"), ("07-17-25", 106.3, "a dark leather jacket, blue trousers and a backpack", "c"),
           ("07-17-25", 197.4, "a black top with a bright yellow-green collar", "c"), ("07-17-30", 57.4, "a dark padded jacket, with short reddish hair and a pale shoulder bag", "c 7"),
           ("07-17-30", 173.7, "a red shirt, carrying a pack of water bottles", "c 7 all"), ("07-17-30", 236.5, "a dark coat over a blue checked shirt, with a black bag", "c"),
           ("09-10-35", 275.5, "a bald head, carrying something flat and bright blue", "9"), ("11-16-15", 37.4, "a flat cap and a leather jacket", "11"),
           ("11-16-35", 207.6, "a flat cap and a pale top, with a dark coat over one arm", "11 all"),
-          ("15-15-40", 67, "a white top and a dark waistcoat", "15 all"), ("15-15-40", 150, "a dark coat, with a bright orange bag", "15 all"),
+          ("15-15-40", 67, "a white top and a dark waistcoat", "15 all"), ("15-15-40", 149.0, "a dark coat, with a bright orange bag", "15 all"),
           ("11-11-35", 88.1, "a long dark coat and a red scarf", "noon"), ("11-16-20", 114.9, "a long pale coat and a grey hat", "late"),
           ("11-16-20", 208.5, "a denim jacket over a pale top, with long hair", "late"), ("11-16-25", 126, "a red jumper and a grey hat", "late"),
           ("11-16-30", 283.7, "a red coat with white stripes", "late")]
 # Did somebody who came in go out again by the same door before the stretch ends?
 LEFT = [("b", "07-16-50", 86.4, 1), ("b", "07-16-50", 294.9, 1), ("c", "07-17-30", 57.4, 1), ("a", "07-11-10", 111.2, 1), ("11", "11-16-15", 37.4, 1), ("15", "15-15-40", 67, 1),
-        ("c", "07-17-25", 107, 0), ("c", "07-17-25", 197.4, 0), ("9", "09-10-35", 275.5, 0), ("15", "15-15-40", 150, 0), ("b", "07-17-05", 130.4, 0)]
+        ("c", "07-17-25", 106.3, 0), ("c", "07-17-25", 197.4, 0), ("9", "09-10-35", 275.5, 0), ("15", "15-15-40", 149.0, 0), ("b", "07-17-05", 130.4, 0)]
 # Two entries on one badge: the same person, or not?
-TWICE = [("7", ("07-16-50", 175.7), ("07-17-25", 107), 1), ("7", ("07-16-50", 86.4), ("07-17-25", 197.4), 1), ("11", ("11-16-15", 37.4), ("11-16-35", 207.6), 1),
-         ("7", ("07-16-50", 86.4), ("07-17-25", 107), 0), ("7", ("07-16-50", 294.9), ("07-17-30", 57.4), 0), ("all", ("09-10-35", 275.5), ("15-15-40", 67), 0), ("all", ("07-17-25", 197.4), ("15-15-40", 150), 0)]
+TWICE = [("7", ("07-16-50", 175.7), ("07-17-25", 106.3), 1), ("7", ("07-16-50", 86.4), ("07-17-25", 197.4), 1), ("11", ("11-16-15", 37.4), ("11-16-35", 207.6), 1),
+         ("7", ("07-16-50", 86.4), ("07-17-25", 106.3), 0), ("7", ("07-16-50", 294.9), ("07-17-30", 57.4), 0), ("all", ("09-10-35", 275.5), ("15-15-40", 67), 0), ("all", ("07-17-25", 197.4), ("15-15-40", 149.0), 0)]
+
+# Two people who came in together, one badge each. Either badge could be either person's, and the two differ in what's asked
+TOGETHER = [("9", ("09-10-40", 268.7), "clothes", ("A white jumper and a grey hat", "Grey hair and a grey scarf", "A bald head, carrying something flat and bright blue", "A pale top and a black shoulder bag")),
+            ("all", ("12-10-30", 65.8), "clothes", ("A bright blue jacket and a pale cap", "A maroon top and a dark cap", "A white top and a dark waistcoat", "A black cap and a big tan backpack")),
+            ("7", ("07-17-30", 149.0), "clothes", ("A brown cap", "Dark red trousers with white stripes", "A red shirt, carrying a pack of water bottles", "A black cap and a big tan backpack")),
+            ("c", ("07-17-25", 86.7), "left", None)]
 
 
 def utc(t):
@@ -153,7 +160,7 @@ def badge_log(m, s, rng, tail=0, nobody=0, none=0, fixed=0, sure=(), shown=None,
     """A badge log with so many openings where too few badges were shown, badges that nobody came in on, and openings with no badge at all.
     "sure" are openings that get one badge for everyone, and "never" ones that get none."""
     ins = [o for o in s.things if o["in"]]
-    odd = [o for o in ins if o["out"] and o["in"] == 1 and "comes back in" in o["who"] or o["start"] < 6]  # nothing is asked about these
+    odd = [o for o in ins if o["out"] and o["in"] == 1 and "comes back in" in o["who"] or o["start"] < 6 or o.get("ajar")]  # nothing is asked about these
     gap = lambda a, b: (s.at(b["clip"], b["start"]) - s.at(a["clip"], a["end"])).total_seconds()
     odd += [o for o in ins if any(p is not o and p["door"] == o["door"] and -1 < max(gap(o, p), gap(p, o)) < 8 for p in ins)]  # a badge between them could be for either
     free = [o for o in ins if o not in odd and o not in sure and o not in never]
@@ -168,7 +175,7 @@ def badge_log(m, s, rng, tail=0, nobody=0, none=0, fixed=0, sure=(), shown=None,
         for i in range(k):
             badge = (shown or {}).get((o["clip"], o["start"])) or pool.pop()
             rows.append((s.at(o["clip"], t), [*door_text(s, o), badge], {"opening": o, "followed": o in followed}))
-            t = min(t + rng.uniform(.7, 2), o["end"] - .5)
+            t = min(t + rng.uniform(.7, 2), o["end"] - 1.5)
     for clip, d, t in quiet(s, rng, nobody):
         for i in range(1 if alone else rng.choice([1, 1, 2, 3])):  # so that badges shown together don't always mean that people came in
             rows.append((s.at(clip, t + 1.3 * i), [*door_text(s, {"door": d}), pool.pop()], {"opening": None, "at": (clip, t)}))
@@ -209,7 +216,7 @@ def doors(m):
 
     for w, real in [(("red", "b"), 2), (("red", "c"), 3), (("red", "7"), 4), (("red", "11"), 3), (("red", "all"), 6), (("stairs", "quiet"), 1), (("both", "all"), 9), (("stairs", "noon"), 0)]:
         s, rng = S[w], R(f"forced {w}")
-        ins, outs = [o for o in s.things if o["in"] and "comes back in" not in o["who"] and o["start"] > 6], [o for o in s.things if not o["in"]]
+        ins, outs = [o for o in s.things if o["in"] and "comes back in" not in o["who"] and o["start"] > 6 and not o.get("ajar")], [o for o in s.things if not o["in"]]
         picked = rng.sample(ins, real) + rng.sample(outs, min(len(outs), real + 3))
         rows = [(s.at(o["clip"], o["start"] + rng.uniform(.3, 1.5)), door_text(s, o) + ["Door opened, no badge"], o["in"]) for o in picked]
         rows += [(s.at(c, t), door_text(s, {"door": d}) + ["Door opened, no badge"], 0) for c, d, t in quiet(s, rng, real // 2 + 1)]
@@ -218,16 +225,16 @@ def doors(m):
         m.add(s, "forced", "list", f"Here are the alarms for {s.where}. Which were raised as somebody came in from outside?",
               OPENING + "It still counts if others go out on the same opening.", t, rng, value=rows_where(true, bool))
     for w, real in [(("red", "7"), 4), (("red", "b"), 2), (("red", "9"), 1), (("red", "all"), 5), (("stairs", "late"), 2), (("both", "all"), 6), (("red", "11"), 0)]:
-        s, rng, limit = S[w], R(f"held {w}"), 9 if w == ("stairs", "late") else 10
-        long = [o for o in s.things if o["end"] - o["start"] > limit + 1]
-        short = [o for o in s.things if o["end"] - o["start"] < limit - 2.5
-                 and not any(p["clip"] == o["clip"] and p["door"] == o["door"] and p["start"] - 2 < o["start"] + limit < p["end"] + 2 for p in s.things if p is not o)]
+        s, rng, limit = S[w], R(f"held {w}"), 7 if w == ("stairs", "late") else 8
+        long = [o for o in s.things if o["end"] - o["start"] > limit + 3.2 and not o.get("ajar")]
+        short = [o for o in s.things if o["end"] - o["start"] < limit - 1.5 and not o.get("ajar")
+                 and not any(p["clip"] == o["clip"] and p["door"] == o["door"] and p["start"] - 2 < o["start"] + limit + 2 < p["end"] + 2 for p in s.things if p is not o)]
         picked = [(o, 1) for o in rng.sample(long, real)] + [(o, 0) for o in rng.sample(short, min(len(short), 2 * real + 4))]
-        rows = [(s.at(o["clip"], o["start"] + limit + rng.uniform(0, .9)), door_text(s, o) + [f"Open over {limit} seconds"], yes) for o, yes in picked]
-        t, true = m.table(s, title(s, "Alarms"), f"Each row is an alarm raised because a door seemed to have been open for {limit} seconds without shutting. The sensor sticks, so some are false. " + (NUMBERED if w[0] != "red" else ""),
+        rows = [(s.at(o["clip"], math.ceil(o["start"] + limit + 1.2)), door_text(s, o) + [f"Open over {limit} seconds"], yes) for o, yes in picked]
+        t, true = m.table(s, title(s, "Alarms"), f"Each row is an alarm raised because a door seemed to have been open for over {limit} seconds without shutting. The sensor sticks, so some are false. " + (NUMBERED if w[0] != "red" else ""),
                           [*([] if s.kind == "red" else ["door"]), "alarm"], rows, rng)
         m.add(s, "held", "list", f"Here are the alarms for {s.where}. Which are right that the door had been open for over {limit} seconds?",
-              "From when the door starts to move until it's shut again.", t, rng, value=rows_where(true, bool))
+              "At the time of the alarm, counted from when the door started to move. A door standing slightly ajar is still open.", t, rng, value=rows_where(true, bool))
 
     for w, fixed in [(("red", "b"), 47), (("red", "c"), -83), (("red", "9"), 128), (("red", "11"), -36), (("red", "all"), 95), (("stairs", "noon"), -64), (("stairs", "late"), 29)]:
         s, rng = S[w], R(f"clock {w}")
@@ -241,7 +248,7 @@ def doors(m):
 
     for w, wrong in [(("red", "b"), 3), (("red", "c"), 2), (("red", "7"), 5), (("red", "9"), 2), (("red", "all"), 8), (("red", "11"), 0)]:
         s, rng = S[w], R(f"counter {w}")
-        bad = rng.sample(s.things, wrong)
+        bad = rng.sample([o for o in s.things if not o.get("ajar")], wrong)
         rows = []
         for o in s.things:
             i, u = o["in"], o["out"]
@@ -260,7 +267,7 @@ def doors(m):
         m.add(s, "door", "list", f"Here's the door sensor log for {s.where}. Which rows name the wrong door?", "Go by which door really starts to open then.", t, rng, value=rows_where(true, bool))
     for w, missed in [(("red", "9"), 2), (("red", "11"), 3), (("red", "all"), 7), (("stairs", "all"), 5)]:
         s, rng = S[w], R(f"missed {w}")
-        gone = rng.sample([o for o in s.things if o["start"] > 6 and not any(p is not o and p["clip"] == o["clip"] and p["door"] == o["door"] and abs(p["start"] - o["start"]) < 12 for p in s.things)], missed)
+        gone = rng.sample([o for o in s.things if o["start"] > 6 and not o.get("ajar") and not any(p is not o and p["clip"] == o["clip"] and p["door"] == o["door"] and abs(p["start"] - o["start"]) < 12 for p in s.things)], missed)
         rows = [(s.at(o["clip"], o["start"] + rng.uniform(0, 1)), door_text(s, o) + ["Opened"], 0) for o in s.things if o not in gone]
         rows += [(s.at(c, t), door_text(s, {"door": d}) + ["Opened"], 0) for c, d, t in quiet(s, rng, missed, shut=True)]
         t, _ = m.table(s, title(s, "Door sensor log"), "Each row is a door starting to open. The sensor misses some openings, and reports some that didn't happen. " + (NUMBERED if w[0] != "red" else ""),
@@ -308,28 +315,21 @@ def people(m, S):
         row = rows_where(true, lambda x: x["opening"] is o)[0]
         fix = lambda l: l[0].upper() + l[1:]
         m.add(s, "clothes", "choice", f"Here's the badge log for {s.where}. What did the person who came in on row {row} have on or with them?", "Go by the recording at that time.", t, rng, options=[fix(l) for l in [look, *wrong]])
-    gap = [("7", "07-17-05", 300 + 480, "clothes"), ("7", "07-11-10", 300 + 3600, "left"), ("9", "09-10-15", 300 + 290, "count"), ("7", "07-11-10", 300 + 7200, "twice"), ("9", "09-10-15", 300 + 400, "left")]
-    for name, clip, late, ask in gap:  # a row from a time that no recording covers
-        s, rng = S["red", name], random.Random(f"gap {name} {late}")
-        t, true, *_ = badge_log(m, s, rng, nobody=0)
-        c = next(c for c in s.clips if c.startswith(f"meva-2018-03-{clip}-"))
-        when = utc(s.at(c, late))
-        row = next((n for n, r in enumerate(t["rows"]) if r[0] > when), len(t["rows"]))
-        used = {r[-1] for r in t["rows"]}
-        t["rows"].insert(row, [when, rng.choice([b for b in (f"Badge {n}" for n in range(10, 400)) if b not in used])])
-        row += 1
+    s, rng = S["red", "9"], random.Random("gap")  # a row from a time that no recording covers
+    t, *_ = badge_log(m, s, rng)
+    when, used = utc(s.at(s.get("09-10-15", 44.0)["clip"], 590)), {r[-1] for r in t["rows"]}
+    row = next(n for n, r in enumerate(t["rows"]) if r[0] > when)
+    t["rows"].insert(row, [when, rng.choice([b for b in (f"Badge {n}" for n in range(10, 400)) if b not in used])])
+    m.add(s, "count", "count", f"Here's the badge log for {s.where}. How many people came in on the opening that row {row + 1} is for?", OPENING, t, rng, value="cant_tell")
+    for name, (clip, start), ask, other in TOGETHER:  # two came in together, and nothing shows whose badge it was
+        s, rng = S["red", name], random.Random(f"together {ask} {clip}")
+        o = s.get(clip, start)
+        t, true, *_ = badge_log(m, s, rng, nobody=1, sure=[o])
+        row = rows_where(true, lambda x: x["opening"] is o)[0]
         if ask == "clothes":
-            m.add(s, "clothes", "choice", f"Here's the badge log for {s.where}. What did the person who came in on row {row} have on or with them?", "Go by the recording at that time.", t, rng, value="cant_tell",
-                  options=[x[0].upper() + x[1:] for x in rng.sample(list(dict.fromkeys(looks.values()))[:8], 4)])
-        elif ask == "count":
-            m.add(s, "count", "count", f"Here's the badge log for {s.where}. How many people came in on the opening that row {row} is for?", OPENING, t, rng, value="cant_tell")
-        elif ask == "left":
-            left(m, s, t, row, "cant_tell", rng)
+            m.add(s, "clothes", "choice", f"Here's the badge log for {s.where}. What did the person who came in on row {row} have on or with them?", "Go by the recording at that time.", t, rng, value="cant_tell", options=list(other))
         else:
-            other = next(n for n, x in enumerate(true, 1) if x["opening"]["in"] == 1)
-            other += other >= row
-            t["rows"][other - 1][-1] = t["rows"][row - 1][-1]
-            twice(m, s, t, sorted((row, other)), "cant_tell", rng)
+            left(m, s, t, row, "cant_tell", rng)
     for name, clip, start, yes in LEFT:
         s, rng = S["red", name], random.Random(f"left {clip} {start}")
         o = s.get(clip, start)
@@ -377,7 +377,7 @@ def till_log(m, s, rng, empty=0, missed=0, fixed=0, sure=(), never=(), word="Sal
     """Sales, with some rung up when nobody is there and some customers left out."""
     free = [c for c in s.things if c["end"] < 300 and c not in sure and c not in never]
     gone = rng.sample(free, missed) + list(never)
-    rows = [(s.at(c["clip"], rng.uniform(c["pays"][0] + 1, min(c["pays"][1], c["end"]) - .5)), {"customer": c}) for c in s.things if c not in gone]
+    rows = [(s.at(c["clip"], rng.uniform(max(c["pays"][0] + .5, c["start"] + 3), min(c["pays"][1] - .5, c["end"] - 1.5))), {"customer": c}) for c in s.things if c not in gone]
     spots = [(c, a, b) for c in s.clips for a, b in EMPTY[c[13:21]]]
     for c, a, b in rng.sample(spots, empty):
         rows.append((s.at(c, rng.uniform(a + 3, b - 3)), {"customer": None}))
