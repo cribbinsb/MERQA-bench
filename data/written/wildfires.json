@@ -715,68 +715,6 @@
    "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
   },
   {
-   "id": "same-fire",
-   "type": "choice",
-   "q": "Three cameras on different hills filmed the same fire on the same morning. The clock and the camera's name are at the top left of each picture. By that clock, which camera shows smoke first?",
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "wildfires",
-   "scope": [
-    [
-     "ridge-01"
-    ],
-    [
-     "ridge-21"
-    ],
-    [
-     "ridge-22"
-    ]
-   ],
-   "views": [
-    [
-     [
-      "ridge-01",
-      25,
-      29
-     ]
-    ],
-    [
-     [
-      "ridge-21",
-      25,
-      29
-     ]
-    ],
-    [
-     [
-      "ridge-22",
-      25,
-      29
-     ]
-    ]
-   ],
-   "all": true,
-   "options": [
-    "Los Pinos East",
-    "Mt. Laguna Observatory South",
-    "White Star West",
-    "All three in the same minute"
-   ],
-   "needs": [
-    "image",
-    "text"
-   ],
-   "steps": [
-    "find",
-    "find",
-    "find",
-    "compare"
-   ],
-   "checked": "Claude looked at every picture around the answer, at the size of our standard copy, and at others from the whole recording. HPWREN's file names give the same minute."
-  },
-  {
    "id": "any-1",
    "type": "yes_no",
    "q": "Does smoke from a fire show anywhere?",
