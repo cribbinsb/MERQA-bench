@@ -14,7 +14,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films | 78 | **Unclear:** CC BY-NC-SA 4.0 or CC BY 4.0. We follow the stricter | Yes |
 | [MEVA](https://mevadata.org/), ground cameras | 64 | CC BY 4.0 | Yes |
 | MEVA, drones | 5 | CC BY 4.0 | Yes, from an archive |
-| [Camera faults](#camera-faults), made by us from MEVA | HOURS | CC BY 4.0 | FETCH |
+| [Camera faults](#camera-faults), made by us from MEVA | 24 | CC BY 4.0 | Not yet. `merqa/build/camera_health_footage.py` makes it from MEVA's recordings |
 | [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
 | [HD-EPIC](https://hd-epic.github.io/site) | 41 | CC BY-NC 4.0 | Yes |
 | [MINERVA](https://github.com/google-deepmind/neptune) | 34 | Questions CC BY 4.0. Videos belong to their uploaders on YouTube | By hand |
@@ -83,6 +83,18 @@ We left some parts out: title cards, studio pieces and phone calls to the police
 | `kerb-body`, `kerb-dash` | An argument over a traffic ticket | No |
 | `visit-body` | An argument over a dog that's taken away | No |
 | `centre-dash`, `witness-body` | A car park near a protest, and an interview with a cleaner | No |
+
+## Camera faults
+
+Products for watching cameras claim to notice when one is covered, moved, blurred or frozen. We found no open footage of that over many cameras, so we made some. **The footage is real, and the faults are ours.** They were put into MEVA's recordings by program.
+
+- **Kinds:** something over the lens, all or part of it; paint, dirt or water on it; a knock or a slow turn; out of focus; frozen; jerky; black or no signal; far too bright; upside down or back to front; two cameras' pictures swapped; and a clock in the picture that's wrong. Some are obvious and some slight.
+- **Amount:** seven groups of cameras, each over half an hour to an hour. Two groups are the same hour with different faults, and a third has part of another hour again, with a clock drawn in the picture. No question covers two copies of the same recording.
+- **Files:** 288 recordings of five minutes. 158 have a fault, or a part of one. The other 130 went through the same program without one, so a new file is no sign of a fault. The rest of each group is MEVA's own footage.
+- **Real faults:** MEVA had two, a camera steered to a new view and one that turns green for ten seconds. Questions use both.
+- **Limits:** the faults are drawn, not filmed. A frozen or black picture needs less data than a moving one. We filled those files up to an ordinary size, but the video stream inside still gives it away. MEVA also has the same recordings without the faults. A system mustn't use either.
+
+[camera_health-faults.json](../data/written/camera_health-faults.json) lists the faults, and [camera_health-files.json](../data/written/camera_health-files.json) has the exact recipe of every file. **Both are answers**, so don't give them to a system. Credit MEVA for the footage, and say that it was changed.
 
 ## Downloading
 
