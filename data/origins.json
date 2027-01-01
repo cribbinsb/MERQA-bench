@@ -881,7 +881,7 @@
   "answers": "Claude, looking at still frames of every door opening and every customer at the counter. When customers pay is from MEVA's activity labels. An AI model of the same family answered 33 of them blind, and what it found wrong was corrected.",
   "changed": "The recordings come with no logs. We made the logs to fit what the footage shows, then put mistakes in them. The badge, alarm and sale numbers are made up.",
   "terms": "CC BY-NC 4.0 for our wording and logs. The footage and labels are CC BY 4.0"
-  },
+ },
  "factory": {
   "name": "Safe and Unsafe Behaviours (a factory)",
   "url": "https://data.mendeley.com/datasets/xjmtb22pff/1",
@@ -1034,22 +1034,6 @@
   "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  },
- "alerts-roundabout": {
-  "name": "Standing alerts: RoundaboutHD",
-  "url": "https://researchdata.bath.ac.uk/1574/",
-  "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "RoundaboutHD's vehicle tracks, kinds and colours",
-  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
-  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
- },
- "alerts-starss23": {
-  "name": "Standing alerts: STARSS23",
-  "url": "https://zenodo.org/records/23735039",
-  "wrote": "Our program, which Claude (an AI model) wrote",
-  "answers": "STARSS23's sound labels",
-  "changed": "The dataset has no such rules. We made them from the labels, most of them from our own \"find every time\" questions.",
-  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
- },
  "wildfires": {
   "name": "Written for MERQA-bench",
   "wrote": "Claude (an AI model)",
@@ -1115,5 +1099,21 @@
   "answers": "Our program, which added the sounds to ordinary recordings and noted when each one starts and ends",
   "changed": "Nothing: it was new.",
   "terms": "CC BY-NC 4.0 for our wording."
+ },
+ "camera_health": {
+  "name": "Camera faults",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our own record of each fault. We put the faults into real MEVA recordings by program, so their cameras, kinds and times are exact. Two more were there already, and Claude timed those from stills",
+  "changed": "MEVA has no such questions. The footage is real, apart from the faults.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
+ },
+ "alerts-camera_health": {
+  "name": "Standing alerts: camera faults",
+  "url": "https://mevadata.org/",
+  "wrote": "Claude (an AI model)",
+  "answers": "Our own record of each fault that we put into real MEVA recordings by program, and of two that were there already",
+  "changed": "MEVA has no such rules. The footage is real, apart from the faults.",
+  "terms": "CC BY-NC 4.0 for our wording. The footage is CC BY 4.0"
  }
 }
