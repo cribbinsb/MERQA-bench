@@ -55,6 +55,22 @@
   "changed": "MF2 asks whether single statements are true. We put one true and three false ones about the same film together, and ask which is true. We added full stops where they were missing.",
   "terms": "Treated as CC BY-NC-SA 4.0"
  },
+ "alerts-stanford": {
+  "name": "Standing alerts: paths, squares and junctions from a drone",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Our program, which Claude (an AI model) wrote",
+  "answers": "The Stanford Drone Dataset's boxes, checked in stills by Claude",
+  "changed": "The dataset has no such rules. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
+ "stanford": {
+  "name": "Stanford Drone Dataset",
+  "url": "https://cvgl.stanford.edu/projects/uav_data/",
+  "wrote": "Claude (an AI model), through our program",
+  "answers": "The dataset's boxes, which follow everybody in view. Claude checked many of the answers in stills, and counted traffic by eye",
+  "changed": "The dataset has no questions. We made them from its boxes.",
+  "terms": "CC BY-NC-SA 3.0, as for the dataset"
+ },
  "streetscene": {
   "name": "Street Scene",
   "url": "https://zenodo.org/records/10870472",

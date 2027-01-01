@@ -68,7 +68,7 @@ def save(ds, source, out, fixes):
 
 SETTLE = "If the footage can't settle it, the answer is \"can't tell\"."  # on every question that has an answer, so that it isn't a clue. Something is always said where a transcript is asked for
 INTO = "Times such as 5:38 are minutes and seconds from the start of the clip."
-INTO_SOURCES = ("bddx", "cuts", "juelich", "l2d", "mot", "pie", "roundabout", "streetscene", "toulouse")  # elsewhere, a time like that may be read off a clock in the picture
+INTO_SOURCES = ("bddx", "cuts", "juelich", "l2d", "mot", "pie", "roundabout", "stanford", "streetscene", "toulouse")  # elsewhere, a time like that may be read off a clock in the picture
 
 
 def settle(q):
