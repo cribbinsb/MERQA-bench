@@ -34,7 +34,7 @@ def main():
         qs |= {x["id"]: (s, x) for x in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
     out, made, never = Out("alerts", clips, a.out), Counter(), Counter()
-    written = [read_json(f) for f in sorted((data / "written").glob("alerts*.json"))]
+    written = [read_json(f) for f in sorted((data / "written").glob("alerts*.json"), key=lambda f: f.stem)]
     ours = {k: v for w in written for k, v in w.get("sets", {}).items()}
     out.ds.collections |= sets | ours
     for r in (r for w in written for r in w["rules"]):
