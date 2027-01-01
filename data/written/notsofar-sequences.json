@@ -1,0 +1,121 @@
+{
+ "sequences": [
+  {
+   "id": "own-tasks",
+   "in": "team",
+   "rule": "The same five colleagues hold all of these meetings, about their hiking company. They call each other Beth, Donald, Rachel, Ron and Sarah.",
+   "combine": true,
+   "use": [
+    "audio"
+   ],
+   "route": "written",
+   "origin": "notsofar-own",
+   "complete": "source",
+   "needs": [
+    "speech"
+   ],
+   "checked": "From the dataset's transcripts, which people made. Each meeting's transcript was also read alone, and neither settles it. Nobody has listened to it, so it rests on hearing and is due for the next check by ear.",
+   "parts": [
+    {
+     "type": "choice",
+     "q": "In the meeting about new products, one colleague is put in charge of researching materials. What is that colleague asked to check in the meeting about naming the company?",
+     "views": [
+      [
+       [
+        "notsofar-mtg-32080",
+        220,
+        234
+       ]
+      ],
+      [
+       [
+        "notsofar-mtg-32081",
+        313,
+        318
+       ]
+      ]
+     ],
+     "options": [
+      "Who already uses \"out\" in a name",
+      "Who will use the products",
+      "What the public relations agents think",
+      "How much a new logo would cost"
+     ],
+     "all": true,
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In the same meeting about new products, another colleague is told to list what the company already sells. What is that colleague asked to find out in the meeting about the name?",
+     "views": [
+      [
+       [
+        "notsofar-mtg-32080",
+        200,
+        213
+       ]
+      ],
+      [
+       [
+        "notsofar-mtg-32081",
+        270,
+        299
+       ]
+      ]
+     ],
+     "options": [
+      "Who is going to use the products",
+      "Who already uses \"out\" in a name",
+      "Which words go with climbing and camping",
+      "Whether the name can be shortened"
+     ],
+     "all": true,
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "And what is that second colleague asked to bring when the company talks about moving its offices?",
+     "views": [
+      [
+       [
+        "notsofar-mtg-32080",
+        200,
+        213
+       ]
+      ],
+      [
+       [
+        "notsofar-mtg-32084",
+        300,
+        316
+       ]
+      ]
+     ],
+     "options": [
+      "The paperwork on the production facility's current agreement",
+      "A quote for shuttle buses to work",
+      "Prices from commercial estate agents",
+      "A list of complaints from the staff"
+     ],
+     "all": true,
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}
