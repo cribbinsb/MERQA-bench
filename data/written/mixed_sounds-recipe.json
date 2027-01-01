@@ -390,9 +390,9 @@
   },
   "guns-3s": {
    "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/8b94cbfb-1e86-4adb-a90a-1f485c39df9e_v0.wav",
-   "from": 1.63,
-   "to": 6.56,
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/7baabd4f-9659-41ff-bb10-d5d823d09b94_v1.wav",
+   "from": 1.7,
+   "to": 6.62,
    "shots": 3,
    "bang": true,
    "fade": 0.02,
@@ -414,35 +414,9 @@
    "licence": "CC BY 4.0",
    "page": "https://zenodo.org/records/7004819"
   },
-  "guns-2": {
-   "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/remington_870_12_gauge/579f58f1-7926-4419-93a8-a767a7d388d4_v3.wav",
-   "from": 1.68,
-   "to": 4.65,
-   "shots": 2,
-   "bang": true,
-   "fade": 0.02,
-   "title": "Gunshot/Gunfire Audio Dataset",
-   "author": "Ruksana Kabealo and Steven J. Wyatt",
-   "licence": "CC BY 4.0",
-   "page": "https://zenodo.org/records/7004819"
-  },
   "guns-1": {
    "kind": "gunshots",
    "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/9b5c4fdb-b0ee-447d-ae1b-1d4576660a4e_v5.wav",
-   "from": 1.71,
-   "to": 2.84,
-   "shots": 1,
-   "bang": true,
-   "fade": 0.02,
-   "title": "Gunshot/Gunfire Audio Dataset",
-   "author": "Ruksana Kabealo and Steven J. Wyatt",
-   "licence": "CC BY 4.0",
-   "page": "https://zenodo.org/records/7004819"
-  },
-  "guns-1b": {
-   "kind": "gunshots",
-   "file": "GunshotAudio/x/edge-collected-gunshot-audio/38s&ws_dot38_caliber/9fdf59e0-107c-4ab8-8e5f-828c90bd17a2_v5.wav",
    "from": 1.71,
    "to": 2.84,
    "shots": 1,
@@ -627,8 +601,8 @@
      "side": 0,
      "placed": {
       "start": 415.01,
-      "end": 419.26,
-      "stands_out": 29.0
+      "end": 419.2,
+      "stands_out": 29.8
      }
     },
     {
@@ -686,13 +660,13 @@
      "sound": "smoke-1",
      "at": 4480,
      "times": 7,
-     "level": 0,
+     "level": 5,
      "place": "room",
      "side": 0,
      "placed": {
       "start": 4480.02,
-      "end": 4526.38,
-      "stands_out": 12.2
+      "end": 4526.4,
+      "stands_out": 17.2
      }
     },
     {
@@ -1076,16 +1050,29 @@
      }
     },
     {
-     "sound": "guns-2",
+     "sound": "guns-1",
      "at": 350,
      "times": 1,
      "level": 20,
      "place": "open",
      "side": 0,
      "placed": {
-      "start": 350.03,
-      "end": 352.46,
-      "stands_out": 15.7
+      "start": 350.0,
+      "end": 351.14,
+      "stands_out": 19.2
+     }
+    },
+    {
+     "sound": "guns-1",
+     "at": 352.5,
+     "times": 1,
+     "level": 18,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 352.5,
+      "end": 353.65,
+      "stands_out": 19.8
      }
     }
    ]
@@ -1203,7 +1190,7 @@
      }
     },
     {
-     "sound": "guns-1b",
+     "sound": "guns-1",
      "at": 905,
      "times": 1,
      "level": 20,
@@ -1211,8 +1198,8 @@
      "side": 0,
      "placed": {
       "start": 905.0,
-      "end": 906.2,
-      "stands_out": 21.6
+      "end": 906.17,
+      "stands_out": 23.2
      }
     }
    ]
@@ -1282,13 +1269,13 @@
      "sound": "smoke-1",
      "at": 480,
      "times": 8,
-     "level": 1,
+     "level": 5,
      "place": "room",
      "side": 0,
      "placed": {
       "start": 480.02,
-      "end": 533.14,
-      "stands_out": 15.8
+      "end": 533.17,
+      "stands_out": 19.8
      }
     }
    ]
