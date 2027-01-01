@@ -6,7 +6,7 @@ The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays the
 
 Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt. *Topic* → *Safety* shows the questions about dangers at work and people falling; `SAFETY` in `merqa/explore.py` lists the sets it covers.
 
-**Each question is listed once**, even if it's asked over several amounts of footage: the version whose check went best. *Include repeats* lists them all. The hard set is the exception. It's listed over the 600-hour mix, as a normal run asks it, and says that its check was done over a smaller set of footage.
+**Each question is listed once**, even if it's asked over several amounts of footage: the version with the most, as a normal run asks it. Its page says if the check was done over less footage, and if it first says where to look, about how much that leaves to search. Questions whose footage was stopped early are the exception: there it's the version whose check went best. *Include repeats* lists them all.
 
 *Kind of answer* picks out the questions where nothing happened or the footage can't settle it. That gives those answers away, so a question's own page doesn't show it.
 

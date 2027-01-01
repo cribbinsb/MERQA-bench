@@ -16,7 +16,7 @@ def cant_tell(ds, q):
     return {"ranges": []} if q["type"] in FIND_TYPES else {"answer": CANT_TELL, "ranges": []}
 
 
-def always(word):
+def always(word, number=1):
     def f(ds, q):
         if q["type"] == "yes_no":
             return {"answer": word, "ranges": []}
@@ -24,7 +24,7 @@ def always(word):
             return {"answer": "A", "ranges": []}
         if q["type"] == "choose_all":
             return {"answer": list(q["options"]) if word == "yes" else ["A"], "ranges": []}
-        return {"answer": 1, "ranges": []} if q["type"] in ("count", "duration", "estimate") else cant_tell(ds, q)
+        return {"answer": number, "ranges": []} if q["type"] in ("count", "duration", "estimate") else cant_tell(ds, q)
     return f
 
 
@@ -70,7 +70,8 @@ def perfect(ds, q):
     return out
 
 
-BASELINES = {"cant-tell": cant_tell, "always-yes": always("yes"), "always-no": always("no"),
+BASELINES = {"cant-tell": cant_tell, "always-yes": always("yes"), "always-no": always("no"), "always-2": always("no", 2),  # 2 is the commonest count
+            
              "commonest": commonest, "tiling": tiling, "whole-scope": whole_scope, "perfect": perfect}
 
 

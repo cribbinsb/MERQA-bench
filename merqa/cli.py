@@ -238,7 +238,7 @@ def cmd_export(a):
         scope = [{"clip": c, "start": s, "end": e} for c, s, e in ds.scope(q)]
         used |= {x["clip"] for x in scope}
         named = [e["collection"] for e in q["scope"] if "collection" in e]
-        out.append({k: q[k] for k in ("id", "type", "question", "rule", "options", "use", "now", "time_limit", "merge_gap") if q.get(k) is not None}
+        out.append({k: q[k] for k in ("id", "type", "question", "rule", "unit", "options", "use", "now", "time_limit", "merge_gap") if q.get(k) is not None}
                    | {"scope": codes.scope(q["scope"] if named else scope)})
         out[-1].update(id=codes.questions[q["id"]], **{k: codes.text(q[k]) for k in ("question", "rule") if q.get(k)})
         if q.get("options"):
@@ -271,13 +271,13 @@ def cmd_export(a):
     whole = lambda c, e: {**({"clip": e} if isinstance(e, str) else e), **told[c][e if isinstance(e, str) else e["clip"]]} if c in told else e
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope([whole(c, e) for e in ds.collections[c]]) for c in sorted(cols)})
     plain = {c for q in qs if not ds.dated(q) for c, _, _ in ds.scope(q)} | {x["clip"] for x in pictures.values() if x}
-    write_json(Path(a.out, "clips.json"), [{k: None if k in ("start_utc", "timezone", "clock", "sync_error") and i not in plain else c.get(k) for k in keep} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
+    write_json(Path(a.out, "clips.json"), [{k: None if k in ("start_utc", "timezone", "clock", "sync_error") and i not in plain else c.get(k) for k in keep} | {"camera": codes.camera(c["dataset"], c.get("camera")), "sync": c.get("sync") and hide.code("t", c["sync"])} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
                                          | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
                                          for i, c in ds.clips.items() if i in used])
     cams = defaultdict(set)
     for i in used:
         cams[ds.clips[i]["dataset"]].add(ds.clips[i].get("camera"))
-    sites = [{**v, "site": hide.code("p", d), "cameras": [c for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
+    sites = [{**{k: x for k, x in v.items() if k != "source"}, "site": hide.code("p", d), "cameras": [{**c, "camera": codes.camera(d, c["camera"])} for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
     write_json(Path(a.out, "cameras.json"), sites)
     print(f"{len(single)} of {sum(not q.get('sequence') and q['type'] not in OWN_TRACK for q in ds.questions.values())} questions, {len(alerts)} of {sum(q['type'] == 'alert' for q in ds.questions.values())} standing alerts, {len(said)} of {sum(q['type'] == 'transcribe' for q in ds.questions.values())} transcriptions, {len(many)} of {len(sequence.groups(ds))} sequences, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
     if bare := sum("picture" in q and "file" not in q["picture"] for q in out):

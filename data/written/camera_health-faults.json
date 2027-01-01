@@ -1,0 +1,121 @@
+{
+ "groups": {
+  "a": {
+   "hour": "2018-03-11T16",
+   "cameras": ["G299", "G300", "G301", "G326", "G328", "G329", "G330", "G331", "G336", "G339", "G340", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G505", "G506", "G509", "G638", "G639"],
+   "views": {"G341": [1440, 960, 540], "G638": [1500, 960, 536] },
+   "faults": [
+    {"camera": "G341", "kind": "move", "start": "16:22:40", "end": "16:37:10", "by": [200, -60, 4] },
+    {"camera": "G638", "kind": "move", "start": "16:26:00", "in": 180, "by": [170, 30, 0] },
+    {"camera": "G331", "kind": "cover", "start": "16:31:20", "end": "16:36:05", "side": "left", "amount": 1, "in": 2, "out": 2 },
+    {"camera": "G420", "kind": "lost", "start": "16:18:30", "end": "16:23:50", "way": "black" },
+    {"camera": "G301", "kind": "water", "start": "16:28:00", "end": "16:41:30", "n": 45, "size": 45, "in": 20, "out": 60 },
+    {"camera": "G506", "kind": "blur", "start": "16:20:00", "amount": 5, "in": 90 },
+    {"camera": "G299", "kind": "frozen", "start": "16:24:12", "end": "16:27:40" },
+    {"camera": "G423", "kind": "drop", "start": "16:35:30", "end": "16:39:20", "every": 3 },
+    {"camera": "G328", "kind": "washed", "start": "16:16:40", "end": "16:18:10", "amount": 1, "in": 5, "out": 5 },
+    {"camera": "G326", "kind": "flip", "start": "16:33:00", "end": "16:40:15", "way": "mirror" },
+    {"camera": "G505", "kind": "swap", "start": "16:38:00", "end": "16:43:30", "with": "G331" },
+    {"camera": "G424", "kind": "cover", "start": "16:29:00", "end": "16:33:20", "side": "right", "amount": 0.3, "colour": [90, 120, 136], "in": 1.5, "out": 1.5 },
+    {"camera": "G436", "kind": "lost", "start": "16:41:05", "end": "16:41:35", "way": "black" }
+   ]
+  },
+  "b": {
+   "hour": "2018-03-11T16",
+   "cameras": ["G299", "G300", "G301", "G326", "G328", "G329", "G330", "G331", "G336", "G339", "G340", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G505", "G506", "G509", "G638", "G639"],
+   "views": {"G424": [1660, 960, 540], "G340": [1400, 960, 540] },
+   "faults": [
+    {"camera": "G424", "kind": "move", "start": "16:27:15", "by": [75, 25, 1.5] },
+    {"camera": "G340", "kind": "move", "start": "16:18:00", "end": "16:38:20", "by": [-230, 0, 0], "in": 240 },
+    {"camera": "G330", "kind": "frozen", "start": "16:31:05", "end": "16:34:50" },
+    {"camera": "G299", "kind": "lost", "start": "16:20:30", "end": "16:21:45", "way": "blue" },
+    {"camera": "G419", "kind": "spray", "start": "16:33:10", "n": 60, "size": 70, "colour": [30, 128, 128], "in": 12 },
+    {"camera": "G336", "kind": "spray", "start": "16:19:00", "n": 22, "size": 40, "soft": 0.9, "solid": 0.75, "colour": [75, 118, 138], "in": 30 },
+    {"camera": "G331", "kind": "blur", "start": "16:12:30", "end": "16:17:00", "amount": 3, "in": 6, "out": 3 },
+    {"camera": "G301", "kind": "lost", "start": "16:24:30", "end": "16:26:10", "way": "black" },
+    {"camera": "G341", "kind": "lost", "start": "16:24:30", "end": "16:26:10", "way": "black" },
+    {"camera": "G509", "kind": "flip", "start": "16:21:20", "end": "16:29:00", "way": "upside" },
+    {"camera": "G421", "kind": "washed", "start": "16:38:00", "end": "16:46:00", "amount": 0.6, "in": 60, "out": 10 },
+    {"camera": "G326", "kind": "cover", "start": "16:36:20", "end": "16:36:50", "side": "bottom", "amount": 1, "colour": [28, 124, 134], "in": 1, "out": 1 }
+   ]
+  },
+  "c": {
+   "hour": "2018-03-11T11",
+   "cameras": ["G299", "G300", "G328", "G329", "G330", "G336", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G638", "G639"],
+   "views": {"G328": [1480, 960, 536], "G436": [1440, 960, 540] },
+   "faults": [
+    {"camera": "G328", "kind": "move", "start": "11:26:30", "end": "11:47:00", "by": [-150, 50, -3] },
+    {"camera": "G436", "kind": "move", "start": "11:33:00", "by": [210, -40, 0], "in": 300 },
+    {"camera": "G300", "kind": "frozen", "start": "11:35:40", "end": "11:41:15" },
+    {"camera": "G420", "kind": "spray", "start": "11:41:20", "n": 75, "size": 70, "colour": [120, 110, 150], "in": 10 },
+    {"camera": "G421", "kind": "lost", "start": "11:22:10", "end": "11:24:40", "way": "blue" },
+    {"camera": "G423", "kind": "blur", "start": "11:45:30", "end": "11:52:00", "amount": 8, "in": 20, "out": 4 },
+    {"camera": "G330", "kind": "cover", "start": "11:18:20", "end": "11:21:30", "side": "top", "amount": 0.4, "in": 2, "out": 2 },
+    {"camera": "G638", "kind": "water", "start": "11:28:00", "end": "11:39:00", "n": 35, "size": 50, "in": 30, "out": 40 },
+    {"camera": "G419", "kind": "lost", "start": "11:47:15", "end": "11:48:40", "way": "black" },
+    {"camera": "G419", "kind": "lost", "start": "11:51:30", "end": "11:53:00", "way": "black" },
+    {"camera": "G424", "kind": "drop", "start": "11:31:10", "end": "11:36:00", "every": 4 },
+    {"camera": "G336", "kind": "flip", "start": "11:52:20", "end": "11:57:30", "way": "mirror" },
+    {"camera": "G299", "kind": "washed", "start": "11:50:10", "end": "11:53:20", "amount": 0.9, "in": 3, "out": 3 }
+   ]
+  },
+  "d": {
+   "hour": "2018-03-07T17",
+   "cameras": ["G299", "G300", "G301", "G326", "G329", "G331", "G336", "G339", "G340", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G505", "G506", "G508", "G509", "G638", "G639"],
+   "views": {"G506": [1460, 960, 536] },
+   "faults": [
+    {"camera": "G506", "kind": "move", "start": "17:24:10", "by": [130, 60, -4] },
+    {"camera": "G331", "kind": "cover", "start": "17:32:10", "end": "17:34:40", "side": "right", "amount": 1, "colour": [40, 122, 140], "in": 1, "out": 1 },
+    {"camera": "G508", "kind": "lost", "start": "17:21:30", "end": "17:28:20", "way": "black" },
+    {"camera": "G341", "kind": "water", "start": "17:31:00", "n": 40, "size": 45, "in": 40 },
+    {"camera": "G436", "kind": "frozen", "start": "17:21:05", "end": "17:27:15" },
+    {"camera": "G505", "kind": "blur", "start": "17:02:20", "end": "17:06:30", "amount": 4, "in": 4, "out": 4 },
+    {"camera": "G424", "kind": "washed", "start": "17:22:00", "end": "17:23:30", "amount": 1, "in": 2, "out": 2 },
+    {"camera": "G329", "kind": "spray", "start": "17:26:00", "n": 20, "size": 42, "soft": 0.9, "solid": 0.8, "colour": [60, 122, 134], "in": 20 },
+    {"camera": "G638", "kind": "drop", "start": "17:30:20", "end": "17:33:00", "every": 3 },
+    {"camera": "G420", "kind": "flip", "start": "17:36:10", "end": "17:38:00", "way": "upside" },
+    {"camera": "G419", "kind": "swap", "start": "17:31:40", "end": "17:35:20", "with": "G423" }
+   ]
+  },
+  "e": {
+   "hour": "2018-03-09T10",
+   "cameras": ["G299", "G300", "G301", "G326", "G328", "G329", "G330", "G336", "G339", "G340", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G505", "G506", "G508", "G509", "G638", "G639"],
+   "views": {"G336": [1700, 960, 540] },
+   "faults": [
+    {"camera": "G336", "kind": "move", "start": "10:36:20", "by": [65, -30, 1] },
+    {"camera": "G423", "kind": "lost", "start": "10:17:30", "end": "10:19:10", "way": "black" },
+    {"camera": "G423", "kind": "lost", "start": "10:24:40", "end": "10:26:00", "way": "black" },
+    {"camera": "G423", "kind": "lost", "start": "10:33:15", "end": "10:34:00", "way": "black" },
+    {"camera": "G328", "kind": "spray", "start": "10:13:20", "end": "10:23:30", "n": 45, "size": 75, "colour": [28, 128, 128], "in": 10 },
+    {"camera": "G326", "kind": "cover", "start": "10:32:00", "end": "10:38:30", "side": "top", "amount": 1, "in": 2, "out": 2 },
+    {"camera": "G300", "kind": "cover", "start": "10:12:10", "end": "10:13:30", "side": "bottom", "amount": 0.5, "colour": [105, 116, 142], "in": 1, "out": 1 },
+    {"camera": "G299", "kind": "drop", "start": "10:13:30", "end": "10:18:30", "every": 3.5 },
+    {"camera": "G330", "kind": "frozen", "start": "10:26:40", "end": "10:32:10" },
+    {"camera": "G301", "kind": "blur", "start": "10:34:00", "amount": 3.5, "in": 30 },
+    {"camera": "G505", "kind": "flip", "start": "10:11:00", "end": "10:14:00", "way": "upside" }
+   ]
+  },
+  "f": {
+   "hour": "2018-03-11T11",
+   "cameras": ["G300", "G328", "G336", "G420", "G424", "G638"],
+   "from": "11:19",
+   "to": "11:49",
+   "clock": true,
+   "views": {},
+   "faults": [
+    {"camera": "G328", "kind": "clock", "start": "11:33:00", "out_by": -420 },
+    {"camera": "G420", "kind": "clock", "start": "11:28:20", "end": "11:41:00", "stopped": "11:28:20" },
+    {"camera": "G424", "kind": "clock", "start": "11:19:00", "out_by": 3600 },
+    {"camera": "G336", "kind": "lost", "start": "11:36:00", "end": "11:38:10", "way": "black" },
+    {"camera": "G300", "kind": "frozen", "start": "11:43:10", "end": "11:46:00" }
+   ]
+  },
+  "g": {
+   "hour": ["2018-03-12T10", "2018-03-15T15"],
+   "cameras": ["G299", "G300", "G301", "G326", "G328", "G329", "G330", "G331", "G336", "G339", "G340", "G341", "G419", "G420", "G421", "G423", "G424", "G436", "G505", "G506", "G509", "G638", "G639", "G508"],
+   "views": {},
+   "faults": [],
+   "healthy": 14
+  }
+ }
+}

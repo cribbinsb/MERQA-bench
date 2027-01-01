@@ -8,7 +8,7 @@ A label fix corrects one moment in the source's own labels, so it reaches every 
 
 A question fix corrects one question. Only the newest one for each question counts:
     {"question": "minerva-...", "do": "change", "was": "<made>", "answer": {"value": "B"}, "who": "...", "why": "..."}
-    do is change (with new "answer" or "fields" values), drop, or keep (looked at and right; cancels earlier fixes).
+    do is change (with new "answer" or "fields" values; null takes a field away), drop, or keep (looked at and right; cancels earlier fixes).
 
 "was" is the fingerprint of the generated question the person looked at. If the importer now makes something
 different, the fix isn't applied and the question is left out until somebody looks again.
@@ -126,10 +126,10 @@ class Fixes:
             if not fresh:
                 why = "the generated question has changed since this fix; look again"
             elif f["do"] == "change":
-                q2.update(f.get("fields", {}))
+                q2 = {k: v for k, v in {**q2, **f.get("fields", {})}.items() if v is not None}  # null takes a field away, such as the options when a choice becomes a short answer
                 a2.update(f.get("answer", {}))
                 a2["provenance"]["fixed"] = f["who"]
-                if q2.get("options") != q.get("options"):
+                if q.get("options") and q2.get("options") != q["options"]:
                     a2["provenance"]["drawn"] = q["options"]  # the next build needs what the importer drew, not the correction
                 bad = check_dataset(Dataset(ds.clips, ds.collections, {qid: q2}, {qid: a2}))
                 why = next((f"after the fix: {m}" for i, m in bad if i == qid), None)

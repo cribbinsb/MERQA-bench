@@ -84,16 +84,6 @@
    "starss-room21-mix022",
    "starss-room1-mix004",
    "starss-room13-mix007"
-  ],
-  "rooms-10": [
-   "starss-room9-mix006",
-   "starss-room10-mix007",
-   "starss-room21-mix016",
-   "starss-room26-mix011",
-   "starss-room24-mix005",
-   "starss-room3-mix003",
-   "starss-room23-mix011",
-   "starss-room2-mix001"
   ]
  },
  "questions": [
@@ -175,6 +165,20 @@
     ],
     [
      [
+      "starss-room14-mix002",
+      7.0,
+      7.7
+     ]
+    ],
+    [
+     [
+      "starss-room14-mix002",
+      12.7,
+      13.4
+     ]
+    ],
+    [
+     [
       "starss-room17-mix004",
       11.2,
       12.1
@@ -230,7 +234,7 @@
    "route": "written",
    "origin": "starss23-own",
    "complete": "source",
-   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear."
+   "checked": "Made from the dataset's own labels, which list every sound of this kind but two: the knocks in room 14, which a blind check heard and the sound's own spectrogram shows."
   },
   {
    "id": "rooms-3",
@@ -631,48 +635,6 @@
     "Room 21",
     "Room 1",
     "Room 13"
-   ]
-  },
-  {
-   "id": "rooms-10",
-   "type": "choice",
-   "q": "In which of these rooms does a telephone ring soonest after the recording starts?",
-   "rule": "Time each room from the start of its own recording.",
-   "in": "rooms-10",
-   "views": [
-    [
-     [
-      "starss-room9-mix006",
-      17.5,
-      21.5
-     ]
-    ]
-   ],
-   "needs": [
-    "sound"
-   ],
-   "steps": [
-    "find",
-    "order"
-   ],
-   "combine": false,
-   "use": [
-    "video",
-    "audio"
-   ],
-   "route": "written",
-   "origin": "starss23-own",
-   "complete": "source",
-   "checked": "Made from the dataset's own labels, which list every sound of this kind. Nobody has listened to it again for this question, so it rests on hearing and is due for the next check by ear.",
-   "options": [
-    "Room 9",
-    "Room 10",
-    "Room 21",
-    "Room 26",
-    "Room 24",
-    "Room 3",
-    "Room 23",
-    "Room 2"
    ]
   }
  ]

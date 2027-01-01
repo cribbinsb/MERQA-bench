@@ -6,7 +6,8 @@ MERQA-bench is built on other people's datasets. If you use it in published work
 - [EgoLife](https://huggingface.co/datasets/lmms-lab/EgoLife)
 - [MultiSensor-Home](https://huggingface.co/datasets/thanhhff/MultiSensor-Home1)
 - [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films
-- [MEVA](https://mevadata.org/), ground cameras
+- [MEVA](https://mevadata.org/), ground cameras. The camera faults footage is MEVA's too, [changed by us](docs/footage.md#camera-faults)
+- [MEVID](https://github.com/Kitware/MEVID), photos of MEVA's actors
 - [L2D](https://huggingface.co/datasets/yaak-ai/L2D)
 - [HD-EPIC](https://hd-epic.github.io/site)
 - [MINERVA](https://github.com/google-deepmind/neptune)

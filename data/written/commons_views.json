@@ -2985,7 +2985,7 @@
    "origin": "commons_views",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
    "type": "find_one",
-   "q": "Find a tower block with a huge square hole through the middle of it.",
+   "q": "Find a light brown tower block with a huge square hole through the middle of it.",
    "needs": [
     "image"
    ],
@@ -2993,6 +2993,10 @@
     "find"
    ],
    "at": [
+    [
+     1214,
+     1229
+    ],
     [
      1244,
      1314
@@ -3133,6 +3137,10 @@
     [
      1222,
      1298
+    ],
+    [
+     1416,
+     1440
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -5878,8 +5886,8 @@
    ],
    "at": [
     [
-     719.3,
-     720.7
+     719.9,
+     720.4
     ]
    ],
    "rule": "The part where what's described can be seen."

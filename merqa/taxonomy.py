@@ -86,6 +86,7 @@ def place(ds, question):
     t, scope = question["taxonomy"], ds.scope(question)
     hours = sum(e - s for _, s, e in scope) / 3600
     similar = sum(e - s for c, s, e in scope if ds.clips[c]["category"] == question["category"]) / 3600
+    left = ds.answers.get(question["id"], {}).get("provenance", {}).get("left_hours", hours)  # a question that first says where to look leaves less to search
     n = len({device(ds.clips[c]) for c, _, _ in scope})
     v = ds.verification.get(question["id"], {"status": "unreviewed", "version": None, "issues": 0, "checks": []})
     return {
@@ -104,6 +105,8 @@ def place(ds, question):
         "hours": hours,
         "similar_hours": similar,
         "similar_haystack": haystack(similar),
+        "left_hours": left,
+        "left_to_search": haystack(left),
         "n_devices": n,
     }
 

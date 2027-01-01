@@ -76,6 +76,12 @@ def test_question_fix_survives_a_rebuild_and_the_newest_wins(tmp_path):
     assert "c" not in rebuilt(tmp_path)[0].questions
 
 
+def test_a_choice_can_become_a_short_answer(tmp_path):
+    put(tmp_path, question="c", do="change", was=fresh().answers["c"]["provenance"]["made"], answer={"value": "Red", "accept": ["red"]}, fields={"type": "short_answer", "options": None})
+    ds, todo = rebuilt(tmp_path)
+    assert not todo and "options" not in ds.questions["c"] and ds.answers["c"]["provenance"]["drawn"] == OPT
+
+
 def test_stale_or_broken_fix_leaves_the_question_out(tmp_path):
     put(tmp_path, question="c", do="change", was="something else", answer={"value": "B"})
     put(tmp_path, question="n", do="change", was=fresh().answers["n"]["provenance"]["made"], answer={"value": 7})

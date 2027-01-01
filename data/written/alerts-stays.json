@@ -199,8 +199,8 @@
   },
   {
    "source": "multisensor_home",
-   "ask": "Tell me when a room has been empty for 25 seconds since the last person went out, in any recording from home 2.",
-   "rule": "Time it from when they've gone out of the door. The rule is met when that long has gone by with nobody back in the room, not when they leave. Reporting the right time on any one of the five cameras is enough.",
+   "ask": "Tell me when a room has been empty for 27 seconds since the last person went out, in any recording from home 2.",
+   "rule": "Time it from when they've gone through the door, not from when it shuts. Nobody is back until somebody can be seen in the room. The rule is met when that long has gone by, not when they leave. Reporting the right time on any one of the five cameras is enough.",
    "scope": [
     {
      "collection": "home2-all"
@@ -211,330 +211,261 @@
     [
      [
       "home2-03-67-part2-cam1",
-      40.2,
+      36.8,
       75.48,
-      65.2
+      63.8
      ],
      [
       "home2-03-67-part2-cam2",
-      40.2,
+      36.8,
       75.48,
-      65.2
+      63.8
      ],
      [
       "home2-03-67-part2-cam3",
-      40.2,
+      36.8,
       75.48,
-      65.2
+      63.8
      ],
      [
       "home2-03-67-part2-cam4",
-      40.2,
+      36.8,
       75.48,
-      65.2
+      63.8
      ],
      [
       "home2-03-67-part2-cam5",
-      40.2,
+      36.8,
       75.48,
-      65.2
+      63.8
      ]
     ],
     [
      [
       "home2-03-83-part2-cam1",
-      12.85,
+      9.4,
       42.55,
-      37.85
+      36.4
      ],
      [
       "home2-03-83-part2-cam2",
-      12.85,
+      9.4,
       42.55,
-      37.85
+      36.4
      ],
      [
       "home2-03-83-part2-cam3",
-      12.85,
+      9.4,
       42.55,
-      37.85
+      36.4
      ],
      [
       "home2-03-83-part2-cam4",
-      12.85,
+      9.4,
       42.55,
-      37.85
+      36.4
      ],
      [
       "home2-03-83-part2-cam5",
-      12.85,
+      9.4,
       42.55,
-      37.85
+      36.4
      ]
     ],
     [
      [
       "home2-05-125-part1-cam1",
-      33.26,
+      29.4,
       69.9,
-      58.26
+      56.4
      ],
      [
       "home2-05-125-part1-cam2",
-      33.26,
+      29.4,
       69.9,
-      58.26
+      56.4
      ],
      [
       "home2-05-125-part1-cam3",
-      33.26,
+      29.4,
       69.9,
-      58.26
+      56.4
      ],
      [
       "home2-05-125-part1-cam4",
-      33.26,
+      29.4,
       69.9,
-      58.26
+      56.4
      ],
      [
       "home2-05-125-part1-cam5",
-      33.26,
+      29.4,
       69.9,
-      58.26
+      56.4
+     ]
+    ],
+    [
+     [
+      "home2-06-170-part3-cam1",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam2",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam3",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam4",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam5",
+      7.6,
+      37.5,
+      34.6
      ]
     ],
     [
      [
       "home2-08-216-part2-cam1",
-      31.41,
-      62.19,
-      56.41
+      27.7,
+      63.5,
+      54.7
      ],
      [
       "home2-08-216-part2-cam2",
-      31.41,
-      62.19,
-      56.41
+      27.7,
+      63.5,
+      54.7
      ],
      [
       "home2-08-216-part2-cam3",
-      31.41,
-      62.19,
-      56.41
+      27.7,
+      63.5,
+      54.7
      ],
      [
       "home2-08-216-part2-cam4",
-      31.41,
-      62.19,
-      56.41
+      27.7,
+      63.5,
+      54.7
      ],
      [
       "home2-08-216-part2-cam5",
-      31.41,
-      62.19,
-      56.41
+      27.7,
+      63.5,
+      54.7
      ]
     ],
     [
      [
       "home2-08-228-part2-cam1",
-      32.59,
+      30.1,
       67.77,
-      57.59
+      57.1
      ],
      [
       "home2-08-228-part2-cam2",
-      32.59,
+      30.1,
       67.77,
-      57.59
+      57.1
      ],
      [
       "home2-08-228-part2-cam3",
-      32.59,
+      30.1,
       67.77,
-      57.59
+      57.1
      ],
      [
       "home2-08-228-part2-cam4",
-      32.59,
+      30.1,
       67.77,
-      57.59
+      57.1
      ],
      [
       "home2-08-228-part2-cam5",
-      32.59,
+      30.1,
       67.77,
-      57.59
+      57.1
      ]
     ],
     [
      [
       "home2-09-250-part2-cam1",
-      15.9,
+      12.7,
       43.58,
-      40.9
+      39.7
      ],
      [
       "home2-09-250-part2-cam2",
-      15.9,
+      12.7,
       43.58,
-      40.9
+      39.7
      ],
      [
       "home2-09-250-part2-cam3",
-      15.9,
+      12.7,
       43.58,
-      40.9
+      39.7
      ],
      [
       "home2-09-250-part2-cam4",
-      15.9,
+      12.7,
       43.58,
-      40.9
+      39.7
      ],
      [
       "home2-09-250-part2-cam5",
-      15.9,
+      12.7,
       43.58,
-      40.9
+      39.7
      ]
     ],
     [
      [
       "home2-09-253-part3-cam1",
-      11.52,
+      7.9,
       45.88,
-      36.52
+      34.9
      ],
      [
       "home2-09-253-part3-cam2",
-      11.52,
+      7.9,
       45.88,
-      36.52
+      34.9
      ],
      [
       "home2-09-253-part3-cam3",
-      11.52,
+      7.9,
       45.88,
-      36.52
+      34.9
      ],
      [
       "home2-09-253-part3-cam4",
-      11.52,
+      7.9,
       45.88,
-      36.52
+      34.9
      ],
      [
       "home2-09-253-part3-cam5",
-      11.52,
+      7.9,
       45.88,
-      36.52
+      34.9
      ]
     ]
    ],
-   "ignore": [
-    [
-     "home2-06-170-part3-cam1",
-     10.8,
-     36.72
-    ],
-    [
-     "home2-06-170-part3-cam2",
-     10.8,
-     36.72
-    ],
-    [
-     "home2-06-170-part3-cam3",
-     10.8,
-     36.72
-    ],
-    [
-     "home2-06-170-part3-cam4",
-     10.8,
-     36.72
-    ],
-    [
-     "home2-06-170-part3-cam5",
-     10.8,
-     36.72
-    ]
-   ],
-   "needs": [
-    "motion"
-   ]
-  },
-  {
-   "source": "multisensor_home",
-   "ask": "Tell me when a room has been empty for 20 seconds since the last person went out, in any recording from home 1.",
-   "rule": "Time it from when they've gone out of the door. The rule is met when that long has gone by with nobody back in the room, not when they leave. Reporting the right time on any one of the five cameras is enough.",
-   "scope": [
-    {
-     "collection": "home1-all"
-    }
-   ],
-   "complete": "source",
-   "events": [
-    [
-     [
-      "home1-08-255-part1-cam1",
-      35.93,
-      62.23,
-      55.93
-     ],
-     [
-      "home1-08-255-part1-cam2",
-      35.93,
-      62.23,
-      55.93
-     ],
-     [
-      "home1-08-255-part1-cam3",
-      35.93,
-      62.23,
-      55.93
-     ],
-     [
-      "home1-08-255-part1-cam4",
-      35.93,
-      62.23,
-      55.93
-     ],
-     [
-      "home1-08-255-part1-cam5",
-      35.93,
-      62.23,
-      55.93
-     ]
-    ]
-   ],
-   "ignore": [
-    [
-     "home1-08-252-part1-cam1",
-     23.29,
-     42.29
-    ],
-    [
-     "home1-08-252-part1-cam2",
-     23.29,
-     42.29
-    ],
-    [
-     "home1-08-252-part1-cam3",
-     23.29,
-     42.29
-    ],
-    [
-     "home1-08-252-part1-cam4",
-     23.29,
-     42.29
-    ],
-    [
-     "home1-08-252-part1-cam5",
-     23.29,
-     42.29
-    ]
-   ],
+   "ignore": [],
    "needs": [
     "motion"
    ]
@@ -542,7 +473,7 @@
   {
    "source": "roundabout",
    "ask": "Tell me when a vehicle on the road has stood still for 12 seconds without moving.",
-   "rule": "Vehicles parked in the car parks don't count. Time each vehicle from when it stops. The rule is met when that long has gone by, not when it stops. Alert once for each wait.",
+   "rule": "Only vehicles on the roundabout, or on the roads leading straight into it, count. Car parks and side roads further off don't. Time each vehicle from when it stops. The rule is met when that long has gone by, not when it stops. Alert once for each wait.",
    "scope": [
     {
      "clip": "roundabout-cam2"
@@ -591,17 +522,17 @@
     [
      [
       "astoria-jan14",
-      2446,
+      2449,
       2908,
-      2806
+      2809
      ]
     ],
     [
      [
       "astoria-jan14",
-      2920,
+      2916.5,
       3545,
-      3280
+      3276.5
      ]
     ]
    ],
@@ -643,9 +574,9 @@
     [
      [
       "astoria-july",
-      1575,
+      1563,
       8100,
-      5175
+      5163
      ]
     ]
    ],
@@ -665,9 +596,9 @@
     [
      [
       "astoria-july",
-      767,
+      770,
       1517,
-      1367
+      1370
      ]
     ]
    ],
@@ -675,8 +606,8 @@
   },
   {
    "source": "astoria",
-   "ask": "Tell me when a vehicle has been standing at the crossing on the far left for two and a half minutes.",
-   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. Parked cars along the kerbs don't count. Different vehicles stopping there one after another are timed separately.",
+   "ask": "Tell me when a vehicle has been standing at the crossing on the far left for two minutes.",
+   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. Parked cars along the kerbs don't count. Moving up, even a little, starts the time again. Different vehicles stopping there one after another are timed separately.",
    "scope": [
     {
      "clip": "astoria-jan13"
@@ -687,9 +618,17 @@
     [
      [
       "astoria-jan13",
-      2644.5,
-      2828,
-      2794.5
+      0,
+      143.5,
+      120
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2648,
+      2790,
+      2768
      ]
     ]
    ],
@@ -870,7 +809,7 @@
   {
    "source": "streetscene",
    "ask": "Tell me when a vehicle that has pulled up in this street has been standing for three minutes.",
-   "rule": "Only vehicles that arrive during the recording count, not the ones already parked when it begins. Time each one from when it stops. The rule is met when that long has gone by, not when it stops.",
+   "rule": "Only vehicles that arrive during the recording count, not the ones already parked when it begins. Time each one from when it stops. The rule is met when that long has gone by, not when it stops. One that's only partly in the picture counts too.",
    "scope": [
     {
      "clip": "street-13"

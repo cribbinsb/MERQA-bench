@@ -74,7 +74,7 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 
 **`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. 93 questions about MEVA, RoundaboutHD and WILDTRACK depend on it, such as which other camera shows the same thing, or how far apart two places are. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
 
-**Names are replaced with codes**, because our own ids say which dataset a clip came from. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
+**Names are replaced with codes**, because our own ids say which dataset a clip came from. So are the parts of `camera` that could show it, such as a serial number, unless a question uses that name. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 

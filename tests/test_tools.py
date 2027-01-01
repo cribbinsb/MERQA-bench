@@ -226,6 +226,16 @@ def test_export_uses_codes_and_score_turns_them_back(tmp_path, capsys):
     assert "MERQA 100.0" in capsys.readouterr().out
 
 
+def test_a_camera_keeps_only_what_a_question_calls_it_and_what_gives_nothing_away():
+    from merqa.data import Dataset
+    from merqa.hide import Codes
+    clips = {c: {"id": c, "dataset": d, "part": {"start": 0, "end": 1}} for c, d in (("a", "meva"), ("b", "other"))}
+    camera = Codes(Dataset(clips, {}, {"q": {"question": "What is on G299?", "scope": [{"clip": "a", "start": 0, "end": 1}]}}, {})).camera
+    assert camera("meva", "G299") == "G299" and camera("meva", None) is None and camera("other", "home 1 camera 3") == "home 1 camera 3"
+    assert "G299" not in camera("other", "G299") and "r0027" not in camera("other", "headset r0027") and camera("other", "headset r0027").startswith("headset ")
+    assert camera("meva", "MOT17-04") != camera("other", "MOT17-04")
+
+
 def test_only_one_of_a_family_is_asked():
     from merqa.data import Dataset
     from merqa.hide import one_each
