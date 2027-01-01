@@ -20,7 +20,7 @@
 <noscript><p class="noscript">This page needs JavaScript to show the questions. They’re also <a href="https://github.com/cribbinsb/MERQA-bench/tree/main/data/candidates">on GitHub</a>, and the footage is <a href="https://huggingface.co/datasets/MERQA-bench/footage">on Hugging Face</a>.</p></noscript>
 <header class="bar">
   <a class="brand" href="#"><img src="icon.svg" alt="" width="26" height="26"><span>MERQA-bench <b>explorer</b></span></a>
-  <label class="search"><span class="hide">Search the questions</span><input id="search" type="search" placeholder="Search the questions, e.g. red van" autocomplete="off"></label>
+  <label class="search"><span class="hide">Search the questions</span><input id="search" type="search" placeholder="Search the questions, e.g. red van" title="Put words in quotes to keep them together, or a minus in front to leave one out" autocomplete="off"></label>
   <label class="check"><input type="checkbox" id="repeats"> Include repeats</label>
   <label class="check"><input type="checkbox" id="spoil"> Always show answers</label>
   <button id="reset" class="reset" type="button" title="Clear the search and all filters, and put every setting back">Reset</button>
@@ -57,7 +57,8 @@
   </section>
   <section class="over" aria-labelledby="count">
     <div class="overhead">
-      <h1 id="count"><b>{{count}}</b> questions</h1>
+      <div><h1 id="count"><b>{{count}}</b> questions</h1><p id="matches" hidden></p></div>
+      <button type="button" id="showchart" class="reset" hidden>Show the chart</button>
       <div class="seg" role="group" aria-label="Chart">
         <button type="button" data-view="field">Footage to search</button><button type="button" data-view="table">Two-way table</button>
       </div>
