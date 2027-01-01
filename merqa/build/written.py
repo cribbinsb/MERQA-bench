@@ -21,6 +21,8 @@ data/written/<source>-asked.json has more questions, made from our own earlier t
 
 data/written/<source>-more.json has still more, with "sets" of its own. A source built by a program needs no first file.
 
+data/written/<source>-logs.json has questions that come with a log. merqa.build.logs writes it, so change that and not the file.
+
 data/written/<source>-not.json has searches with a "not", a "without" or an "except" in them. Something nearly fits each of them.
 
 data/written/<source>-sequences.json has multi-part questions, whose parts are asked one after another:
@@ -73,7 +75,7 @@ def read(out, source):
     d = read_json(f) if (f := Path(out, f"written/{source}.json")).exists() else {"questions": []}
     if (more := Path(out, f"written/{source}-asked.json")).exists():
         d["questions"] = d["questions"] + read_json(more)["questions"]
-    for end in ("more", "not"):
+    for end in ("more", "logs", "not"):
         if (more := more.with_name(f"{source}-{end}.json")).exists():
             x = read_json(more)
             d["questions"], d["sets"] = d["questions"] + x["questions"], {**d.get("sets", {}), **x.get("sets", {})}
@@ -106,6 +108,8 @@ def add(out, d):
              "scope": scope, "use": x.get("use", ["video", "audio"]),
              "taxonomy": {"needs": x["needs"], "combine": x.get("combine", False), "steps": x["steps"]}}
         ans = {"events": events, "group": out.ds.clips[first]["group"], "provenance": {"route": x.get("route", "converted"), "complete": x.get("complete"), "origin": x.get("origin", out.source), **{k: x[f] for k, f in (("source_label", "label"), ("split", "split"), ("checked", "checked")) if x.get(f)}}}
+        if x.get("table"):
+            q["table"] = x["table"]
         if s := x.get("sequence"):
             q["sequence"], ans["group"] = s, groups.setdefault(s["id"], ans["group"])  # they belong together, wherever each one's answer is
             if x.get("in_words"):
