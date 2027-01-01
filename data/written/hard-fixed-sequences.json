@@ -1,0 +1,1499 @@
+{
+ "sequences": [
+  {
+   "id": "meva-brown-hat",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Somebody in a mustard coat and a wide-brimmed brown hat crosses a brick courtyard this morning. When do they come into the café?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come in through the café's glass doors",
+     "at_utc": [
+      "2018-03-09T15:14:51Z",
+      "2018-03-09T15:14:56Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-10-00-10-15-00-school-G421"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How long does it take them to reach the sports hall?",
+     "rule": "Answer in seconds, from coming through the café's doors to stepping off the stairs onto the hall's floor.",
+     "value": 64,
+     "unit": "seconds",
+     "within": 8,
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+        291,
+        297
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        52,
+        58
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What have they done with the hat by then?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Taken it off. It's in their hand",
+     "accept": [
+      "hand",
+      "carrying|carried|carry|holding|held|hold",
+      "off|removed"
+     ],
+     "reject": [
+      "still|put on|wearing it"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+        294,
+        298
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        56,
+        63
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they next walk down a staircase?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come down the stairs in a crowd, hat in hand",
+     "at_utc": [
+      "2018-03-09T15:40:04Z",
+      "2018-03-09T15:40:09Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-40-00-10-45-00-school-G419"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-orange-stairs-pair",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Two people, one in a dark coat and grey scarf, one in a thick white jumper, wait at the foot of some orange stairs. When do they leave the building?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go out of the red door",
+     "at_utc": [
+      "2018-03-09T15:14:03Z",
+      "2018-03-09T15:14:08Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How long after that do they walk onto the sports hall's floor?",
+     "rule": "Answer in seconds.",
+     "value": 265,
+     "unit": "seconds",
+     "within": 12,
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+        240,
+        248
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        207,
+        222
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When do they next come in by the door they left by?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They come back in through the red door",
+     "at_utc": [
+      "2018-03-09T15:44:32Z",
+      "2018-03-09T15:44:38Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-40-01-10-45-01-admin-G326"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Which of the two comes in first that time?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The one in the white jumper",
+     "accept": [
+      "white|cream|knit|knitted|jumper|sweater|pullover",
+      "blue|teal|grey|gray hat|beanie"
+     ],
+     "reject": [
+      "scarf|coat"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+        270,
+        278
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Had the same one gone out first?",
+     "value": "no",
+     "complete": "watched",
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-01-10-15-01-admin-G326",
+        239,
+        247
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-40-01-10-45-01-admin-G326",
+        270,
+        278
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-landing-cup",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "A man in a black cap and a pale jacket with red panels follows a crowd down some stairs, holding a cup. When does he go back up?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He climbs the same stairs",
+     "at_utc": [
+      "2018-03-09T15:42:32Z",
+      "2018-03-09T15:42:39Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-40-00-10-45-00-school-G419"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "He's soon on those stairs again. How does he get there?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Through the outside doors on the landing",
+     "accept": [
+      "door|doorway|entrance|exit",
+      "outside|outdoors"
+     ],
+     "reject": [
+      "upstairs|above|lift|elevator"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+        152,
+        161
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+        208,
+        217
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long has he been out of sight?",
+     "rule": "Answer in seconds, from when he disappears up the stairs to when he's seen there again.",
+     "value": 49,
+     "unit": "seconds",
+     "within": 7,
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+        152,
+        161
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-40-00-10-45-00-school-G419",
+        208,
+        217
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When was he first seen on those stairs today?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He goes up them, about twenty minutes before",
+     "complete": "watched",
+     "at_utc": [
+      "2018-03-09T15:21:19Z",
+      "2018-03-09T15:21:24Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-20-00-10-25-00-school-G419"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-grey-woolly-hat",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Somebody in a dark camouflage jacket, white trousers and a grey woolly hat climbs a staircase alone. Which room had they walked through just before?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "The café",
+     "accept": [
+      "cafe|cafeteria|canteen|coffee|snack|lunch|dining",
+      "sofa|settee|armchair|couch"
+     ],
+     "reject": [
+      "gym|sport|hall|classroom|office"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G419",
+        195,
+        202
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G421",
+        166,
+        173
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "find_one",
+     "q": "When had they crossed the brick courtyard outside?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They cross the courtyard towards the doors",
+     "at_utc": [
+      "2018-03-09T15:12:28Z",
+      "2018-03-09T15:12:39Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-10-01-10-15-01-school-G638"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long does it take them to get from there to the sports hall?",
+     "rule": "Answer in seconds, from stepping into the courtyard to first being seen in the hall.",
+     "value": 80,
+     "unit": "seconds",
+     "within": 8,
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-01-10-15-01-school-G638",
+        146,
+        158
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+        227,
+        240
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "yes_no",
+     "q": "Are they still standing in there six minutes later?",
+     "value": "yes",
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-10-00-10-15-00-school-G299",
+        227,
+        240
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-09-10-15-00-10-20-00-school-G299",
+        275,
+        300
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-red-door-two",
+   "now": "2018-03-09T15:45:02Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-09"
+   ],
+   "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Two men come down some orange stairs and go out of a red door, the first in a white baseball cap. When does the other come back in?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He comes back in through the red door",
+     "at_utc": [
+      "2018-03-09T15:39:36Z",
+      "2018-03-09T15:39:42Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-35-01-10-40-01-admin-G326"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "Somebody comes up from the floor below at that moment. What are they carrying?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A white mug",
+     "accept": [
+      "cup|mug|coffee|tea|drink|beverage"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-09-10-35-01-10-40-01-admin-G326",
+        273,
+        280
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When were they last on that landing before then?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They go down the stairs there, 25 minutes before",
+     "complete": "watched",
+     "at_utc": [
+      "2018-03-09T15:13:53Z",
+      "2018-03-09T15:13:59Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-09-10-10-01-10-15-01-admin-G326"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the one in the white cap come back in by that door?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meva-checked-shirt-bicycle",
+   "now": "2018-03-15T20:00:07Z",
+   "footage": "meva",
+   "days": [
+    "2018-03-15"
+   ],
+   "rule": "\"Today\" is 15 March 2018, in local time where it was filmed.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Somebody in a checked shirt and red backpack cycles past a car park where a suitcase goes into a red car. When do they next enter a café?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They walk in through the café's far doors",
+     "at_utc": [
+      "2018-03-15T18:56:28Z",
+      "2018-03-15T18:56:36Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-15-14-55-00-15-00-00-school-G421"
+     ],
+     "within": 6,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How long after that do they next ride into the brick courtyard?",
+     "rule": "Answer in minutes.",
+     "value": 19,
+     "unit": "minutes",
+     "within": 1,
+     "views": [
+      [
+       [
+        "meva-2018-03-15-14-55-00-15-00-00-school-G421",
+        88,
+        98
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G638",
+        47,
+        57
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "Somebody on another bicycle stops beside them there. How long does that person stay?",
+     "rule": "Answer in seconds, from stopping to riding off.",
+     "value": 43,
+     "unit": "seconds",
+     "within": 8,
+     "views": [
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G638",
+        68,
+        122
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Where does the one in the checked shirt go as that person leaves?",
+     "rule": "Answer in a few words, with one answer only. Name the room.",
+     "value": "Into the café",
+     "accept": [
+      "cafe|cafeteria|canteen|coffee|snack|lunch|dining",
+      "sofa|settee|armchair|couch"
+     ],
+     "views": [
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G638",
+        110,
+        122
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G421",
+        115,
+        124
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long is it before they're back at their own bicycle?",
+     "rule": "Answer in seconds, from walking away from the bicycle to reaching it again.",
+     "value": 151,
+     "unit": "seconds",
+     "within": 12,
+     "views": [
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G638",
+        110,
+        118
+       ]
+      ],
+      [
+       [
+        "meva-2018-03-15-15-15-00-15-20-00-school-G638",
+        260,
+        286
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roundabout-blue-hatchback",
+   "footage": "roundabout",
+   "only": [
+    "roundabout-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A sky-blue hatchback goes round a roundabout with a big grey sculpted head, after a silver-cabbed tipper full of gravel. At which roundabout is the hatchback first in front?",
+     "rule": "Answer in a few words, with one answer only. Say what stands in the middle.",
+     "value": "The one with the yellow racing car on it",
+     "accept": [
+      "yellow car|racing|race|racer|racecar|vehicle",
+      "marmon",
+      "racing|race|vintage car",
+      "racecar"
+     ],
+     "reject": [
+      "starburst|head|helmet|studebaker"
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        333,
+        353
+       ]
+      ],
+      [
+       [
+        "roundabout-cam2",
+        396,
+        406
+       ]
+      ],
+      [
+       [
+        "roundabout-cam1",
+        439.5,
+        449
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "duration",
+     "q": "How far behind had it been at the one with the grey head?",
+     "rule": "Answer in seconds, from the front of one crossing the give-way line to the front of the other crossing it.",
+     "value": 12,
+     "unit": "seconds",
+     "within": 3,
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        333,
+        337
+       ]
+      ],
+      [
+       [
+        "roundabout-cam3",
+        345,
+        349
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long after leaving the roundabout before did it overtake?",
+     "rule": "Answer in seconds.",
+     "value": "cant_tell",
+     "unit": "seconds",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does it drive into the roundabout with the tall blue-and-white sculpture that has no starburst on it?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roundabout-tow-truck",
+   "footage": "roundabout",
+   "only": [
+    "roundabout-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "duration",
+     "q": "A white tow truck carries a black car into a roundabout with a big grey sculpted head. How long before it enters the one with the coloured starburst?",
+     "rule": "Answer in seconds, from the front of the truck crossing the first give-way line to its front crossing the second.",
+     "value": 65,
+     "unit": "seconds",
+     "within": 5,
+     "views": [
+      [
+       [
+        "roundabout-cam3",
+        136,
+        143
+       ]
+      ],
+      [
+       [
+        "roundabout-cam2",
+        201,
+        207
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "Just after that, a black pickup has to wait there. What does it wait for?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A long white lorry going round",
+     "accept": [
+      "lorry|truck|semi|trailer|artic|articulated|hgv|juggernaut|rig|freightliner"
+     ],
+     "reject": [
+      "tow|tanker|gravel|dump|tipper"
+     ],
+     "views": [
+      [
+       [
+        "roundabout-cam2",
+        208,
+        221
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does that drive into the roundabout with the yellow racing car?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "The white lorry drives into the roundabout with the racing car",
+     "within": 4,
+     "views": [
+      [
+       [
+        "roundabout-cam1",
+        274,
+        280
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "And when does the tow truck drive into that one?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "complete": "watched",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-quilted-waistcoat",
+   "footage": "chirla",
+   "only": [
+    "chirla-025-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "A curly-haired man takes off a black quilted waistcoat on his way into a narrow room with a 3D printer. Who's the first to put it on after him?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The person in the navy, red and white sweatshirt and light blue jeans",
+     "accept": [
+      "navy|red|white|striped|block|blocked|panelled|colour|color|tricolour|tricolor sweatshirt|jumper|sweater|top|pullover",
+      "light|pale|wide|baggy jean"
+     ],
+     "reject": [
+      "green|flower|flowery|floral|patterned|parka"
+     ],
+     "views": [
+      [
+       [
+        "chirla-025-cam1",
+        99,
+        103
+       ]
+      ],
+      [
+       [
+        "chirla-025-cam2",
+        106,
+        113
+       ]
+      ],
+      [
+       [
+        "chirla-025-cam4",
+        119.5,
+        127
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "Who has it on next?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The person in the green patterned jumper",
+     "accept": [
+      "green",
+      "flower|flowery|floral|patterned jumper|sweater|top|pullover|cardigan"
+     ],
+     "reject": [
+      "navy|parka"
+     ],
+     "views": [
+      [
+       [
+        "chirla-025-cam1",
+        145,
+        150
+       ]
+      ],
+      [
+       [
+        "chirla-025-cam3",
+        151,
+        155
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "What do they swap it for?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A grey parka with a fur-trimmed hood",
+     "accept": [
+      "parka",
+      "fur|furry|hooded|grey|gray|winter|long|big coat|jacket"
+     ],
+     "reject": [
+      "black|quilted"
+     ],
+     "views": [
+      [
+       [
+        "chirla-025-cam3",
+        177,
+        185
+       ],
+       [
+        "chirla-025-cam2",
+        177,
+        188
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      2
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When does the man it belongs to pick it up again?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He takes it off the chair",
+     "within": 4,
+     "views": [
+      [
+       [
+        "chirla-025-cam3",
+        211,
+        213
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-storeroom",
+   "footage": "chirla",
+   "only": [
+    "chirla-024-"
+   ],
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "parts": [
+    {
+     "type": "short_answer",
+     "q": "Somebody walks off down a corridor with a dark glass bottle they were given in a storeroom with a bicycle in it. Who gave it to them?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The bearded man in the olive-green jumper",
+     "accept": [
+      "green|olive|khaki",
+      "beard|bearded"
+     ],
+     "reject": [
+      "black jumper|sweater|top"
+     ],
+     "views": [
+      [
+       [
+        "chirla-024-cam7",
+        540,
+        544.5
+       ]
+      ],
+      [
+       [
+        "chirla-024-cam6",
+        545,
+        548
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true
+    },
+    {
+     "type": "short_answer",
+     "q": "What had he taken off in another room shortly before?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "A bright orange neck warmer",
+     "accept": [
+      "orange",
+      "scarf|snood|gaiter|buff|neckerchief|bandana",
+      "neck warmer"
+     ],
+     "views": [
+      [
+       [
+        "chirla-024-cam4",
+        526,
+        530
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "When had he first switched off the lights in that storeroom?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "He switches the storeroom's lights off",
+     "within": 4,
+     "views": [
+      [
+       [
+        "chirla-024-cam7",
+        20,
+        21
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How long was it dark in there?",
+     "rule": "Answer in seconds, until the lights next came on.",
+     "value": 361,
+     "unit": "seconds",
+     "within": 12,
+     "complete": "watched",
+     "views": [
+      [
+       [
+        "chirla-024-cam7",
+        18,
+        24
+       ]
+      ],
+      [
+       [
+        "chirla-024-cam7",
+        379,
+        384
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "short_answer",
+     "q": "Who switches them off for the last time?",
+     "rule": "Describe them by what they're wearing, in a few words, with one answer only.",
+     "value": "The man in the black jumper, light blue jeans and white trainers",
+     "accept": [
+      "black jumper|sweater|top|sweatshirt|pullover|jean|trainer|sneaker|man|shirt",
+      "white trainer|sneaker|shoe"
+     ],
+     "reject": [
+      "olive|green|orange|woman|skirt"
+     ],
+     "views": [
+      [
+       [
+        "chirla-024-cam7",
+        549,
+        552
+       ]
+      ],
+      [
+       [
+        "chirla-024-cam6",
+        548.5,
+        553
+       ]
+      ]
+     ],
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "combine": true,
+     "builds_on": [
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

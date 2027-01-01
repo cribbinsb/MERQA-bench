@@ -1,4 +1,5 @@
-"""The hard set: conversations of three to five linked questions that need several cameras, from data/written/hard-sequences.json.
+"""The hard set: conversations of three to five linked questions that need several cameras, from data/written/hard-sequences.json and
+then any other data/written/hard-*-sequences.json.
 
 Each is asked twice: over its own footage, and over one big mix of datasets, where "nest" ties each part to its original.
 The mix has everything that can be shared and isn't filmed at the same place and time as the questions. Footage from after a
@@ -49,6 +50,8 @@ SAID = {
     "comind-806c599c": (["2024-09-17", "2024-09-18"], "2024-09-18T21:10:00Z"),
     "comind-39097cb5": (["2024-10-08", "2024-10-09"], "2024-10-09T20:45:00Z"),
     "chirla-004": (["2023-10-10", "2023-10-11"], "2023-10-11T20:20:00Z"),
+    "chirla-024": (["2024-01-16", "2024-01-17"], "2024-01-17T21:25:00Z"),
+    "chirla-025": (["2024-01-30", "2024-01-31"], "2024-01-31T20:35:00Z"),
     "chirla-026": (["2024-02-20", "2024-02-21"], "2024-02-21T21:40:00Z"),
     "chirla-000": (["2023-11-28", "2023-11-29"], "2023-11-29T20:55:00Z"),
     "roundabout": (["2024-06-11", "2024-06-12"], "2024-06-12T21:15:00Z"),
@@ -111,7 +114,7 @@ def main():
     clips = {s: read_json(data / f"sources/{s}/clips.json") for s in OTHERS + ASKED_ABOUT}
     made_up = {"about": ABOUT, "within": {r: at for v in dates.runs([c for v in clips.values() for c in v]).values() for r, at in v}, "collections": {}}
     out, made = Out("hard", [c for v in clips.values() for c in v], data), defaultdict(list)
-    for s in read_json(data / "written/hard-sequences.json")["sequences"]:
+    for s in [s for f in ("hard-sequences.json", *sorted(f.name for f in (data / "written").glob("hard-*-sequences.json"))) for s in read_json(data / "written" / f)["sequences"]]:
         f, source = footage(clips, s), s["footage"]
         own, ((small, _),), ((big, _),) = f["own"], f["small"].items(), f["big"].items()
         out.ds.collections |= f["small"] | f["big"]
