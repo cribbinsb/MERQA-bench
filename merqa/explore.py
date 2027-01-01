@@ -24,7 +24,7 @@ WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
     "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "hard": "Hard conversations", "haystack": "Mixed haystacks",
-    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
+    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD", "stanford": "Stanford Drone",
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
@@ -136,10 +136,10 @@ def welcome(rows):
     """The counts on the front page, worked out from the questions so that they're always right."""
     main, n = [r for r in rows if r["main"]], lambda x: f"{x:,}"
     of, groups = Counter(r["asked_as"] for r in main), {k: len({r["seq"]["id"] for r in main if r["asked_as"] == k}) for k in ("multi", "hard")}
-    kinds = [(of["single"], "stand alone"), (of["multi"], f"are parts of {n(groups['multi'])} multi-part questions"), (of["hard"], f"are parts of {n(groups['hard'])} hard conversations"), (of["transcribe"], "are transcriptions"), (of["alert"], "are standing alerts")]
-    kinds = [f"{n(k)} {what}" for k, what in kinds if k]
-    again = f" Another {n(len(rows) - len(main))} ask the same things over other footage." if len(rows) > len(main) else ""
-    return {"count": n(len(main)), "kinds": " and ".join(", ".join(kinds).rsplit(", ", 1)) + "." + again,
+    kinds = [(of["single"], "Standalone questions", ""), (of["multi"], "Parts of multi-part questions", f"{n(groups['multi'])} in all"), (of["hard"], "Parts of hard conversations", f"{n(groups['hard'])} in all"), (of["transcribe"], "Transcriptions", ""), (of["alert"], "Standing alerts", "")]
+    kinds = "".join(f"<div><dt>{what}{f' <small>{note}</small>' if note else ''}</dt><dd>{n(k)}</dd></div>" for k, what, note in kinds if k)
+    again = f"<p>Another {n(len(rows) - len(main))} ask the same things over other footage.</p>" if len(rows) > len(main) else ""
+    return {"count": n(len(main)), "kinds": kinds, "again": again,
             "most": f"{int(max((r['h'] for r in main), default=0)):,}", "model": n(sum("model" in r["checked"] for r in main)), "person": n(sum("person" in r["checked"] for r in main)) if any("person" in r["checked"] for r in main) else "none"}
 
 
