@@ -1,0 +1,471 @@
+{
+ "sequences": [
+  {
+   "id": "own-shop-1",
+   "scope": [
+    [
+     "ego-jake-1-17110116",
+     628.2,
+     1023.2
+    ],
+    [
+     "ego-alice-1-17104818",
+     641.1,
+     1036.1
+    ],
+    [
+     "ego-tasha-1-17104400",
+     646.0,
+     1041.0
+    ],
+    [
+     "ego-lucia-1-17111717",
+     612.15,
+     1007.15
+    ],
+    [
+     "ego-katrina-1-17105001",
+     639.95,
+     1034.95
+    ]
+   ],
+   "combine": true,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "egolife-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find where Katrina asks a member of staff whether they sell rum.",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. The shoppers have split into two groups: Jake, Alice and Tasha, and Lucia, Katrina and Shure. Shure's recording isn't included. The right time on either camera is enough.",
+     "views": [
+      [
+       [
+        "ego-katrina-1-17105001",
+        725.95,
+        734.95
+       ],
+       [
+        "ego-lucia-1-17111717",
+        698.15,
+        707.15
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false,
+     "in_words": "Katrina asks a member of staff for rum.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the question in Katrina's recording, but wrote rum as another word that sounds the same. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Which fruit are Jake, Alice and Tasha choosing in the twenty seconds after that?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-katrina-1-17105001",
+        725.95,
+        734.95
+       ]
+      ],
+      [
+       [
+        "ego-tasha-1-17104400",
+        741.0,
+        764.0
+       ],
+       [
+        "ego-alice-1-17104818",
+        736.1,
+        759.1
+       ]
+      ]
+     ],
+     "options": [
+      "Green grapes",
+      "Strawberries",
+      "Pineapple",
+      "Small mangoes"
+     ],
+     "needs": [
+      "speech",
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      1
+     ],
+     "all": true,
+     "in_words": "Alice and Tasha compare boxes of green grapes.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. The time rests on the question about rum, which it heard in Katrina's recording, written as another word that sounds the same. Stills show Alice and Tasha holding boxes of green grapes, and it heard Alice name the kind. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Who had asked for that fruit, just before the two groups went their own ways?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-katrina-1-17105001",
+        650.95,
+        655.95
+       ],
+       [
+        "ego-jake-1-17110116",
+        639.2,
+        644.2
+       ],
+       [
+        "ego-tasha-1-17104400",
+        657.0,
+        662.0
+       ],
+       [
+        "ego-alice-1-17104818",
+        652.1,
+        657.1
+       ],
+       [
+        "ego-lucia-1-17111717",
+        623.15,
+        628.15
+       ]
+      ]
+     ],
+     "options": [
+      "Katrina",
+      "Jake",
+      "Alice",
+      "Tasha"
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      2
+     ],
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. In Katrina's recording it heard \"I want\" twice and the name of the kind, Sunshine Rose, but garbled the word for grapes. In Tasha's it heard the same name. That the speaker is Katrina rests on the transcripts. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    }
+   ]
+  },
+  {
+   "id": "own-rider-1",
+   "scope": [
+    [
+     "ego-jake-2-11000000",
+     600.0,
+     1050.0
+    ],
+    [
+     "ego-alice-2-11000000",
+     600.0,
+     1050.0
+    ],
+    [
+     "ego-tasha-2-11000000",
+     600.0,
+     1050.0
+    ],
+    [
+     "ego-lucia-2-11000000",
+     600.0,
+     1050.0
+    ],
+    [
+     "ego-katrina-2-11000000",
+     600.0,
+     1050.0
+    ]
+   ],
+   "combine": true,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "egolife-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find where the delivery rider tells Jake how many minutes he has been waiting.",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Shure's recording isn't included. Mark the first time.",
+     "views": [
+      [
+       [
+        "ego-jake-2-11000000",
+        854.0,
+        859.0
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false,
+     "in_words": "The rider says he has waited 45 minutes.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Jake's recording. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Within ten seconds of that, what do Katrina and Lucia agree to do with the dance they're planning?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-jake-2-11000000",
+        854.0,
+        859.0
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-11000000",
+        856.0,
+        865.0
+       ]
+      ]
+     ],
+     "options": [
+      "Change or leave out the harder moves",
+      "Perform it in the yard, not upstairs",
+      "Stand in a row and not change places",
+      "Leave the coffee table where it is"
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      1
+     ],
+     "all": true,
+     "in_words": "Katrina and Lucia agree to change the harder moves.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the rider's line in Jake's recording, and the line about the harder moves in Lucia's. In Katrina's that line came out garbled in one pass and partly right in another. No single recording's transcript in the scope holds both halves. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Under a minute later, somebody indoors notices that Jake isn't with them, and asks whether to call him to eat. Who?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-tasha-2-11000000",
+        902.0,
+        907.0
+       ],
+       [
+        "ego-alice-2-11000000",
+        902.0,
+        907.0
+       ]
+      ]
+     ],
+     "options": [
+      "Tasha",
+      "Alice",
+      "Katrina",
+      "Lucia"
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      1
+     ],
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Tasha's and Alice's recordings. That the speaker is Tasha rests on the transcripts. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    }
+   ]
+  },
+  {
+   "id": "own-walk-1",
+   "scope": [
+    [
+     "ego-jake-2-17000000",
+     1350.0,
+     1740.0
+    ],
+    [
+     "ego-alice-2-17000000",
+     1350.0,
+     1740.0
+    ],
+    [
+     "ego-lucia-2-17151704",
+     432.8,
+     822.8
+    ],
+    [
+     "ego-katrina-2-17154808",
+     401.6,
+     791.6
+    ],
+    [
+     "ego-shure-2-17000000",
+     1350.0,
+     1740.0
+    ],
+    [
+     "ego-tasha-2-17263802",
+     0.9,
+     141.9
+    ]
+   ],
+   "combine": true,
+   "use": [
+    "video",
+    "audio"
+   ],
+   "route": "written",
+   "origin": "egolife-own",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find where Lucia says she wants to tell somebody a story when they come back.",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. The right time on any camera is enough.",
+     "views": [
+      [
+       [
+        "ego-lucia-2-17151704",
+        730.8,
+        736.8
+       ],
+       [
+        "ego-jake-2-17000000",
+        1648.0,
+        1654.0
+       ],
+       [
+        "ego-alice-2-17000000",
+        1648.0,
+        1654.0
+       ]
+      ]
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find"
+     ],
+     "combine": false,
+     "in_words": "Lucia says she'll tell them this story when they come back.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Lucia's recording and Jake's. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Who is out at that moment, and so will have to be told?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-lucia-2-17151704",
+        730.8,
+        736.8
+       ]
+      ],
+      [
+       [
+        "ego-katrina-2-17154808",
+        695.6,
+        707.6
+       ],
+       [
+        "ego-shure-2-17000000",
+        1644.0,
+        1656.0
+       ]
+      ]
+     ],
+     "options": [
+      "Katrina and Shure",
+      "Alice and Tasha",
+      "Tasha and Shure",
+      "Alice and Katrina"
+     ],
+     "needs": [
+      "speech",
+      "image"
+     ],
+     "steps": [
+      "find",
+      "find",
+      "compare"
+     ],
+     "builds_on": [
+      1
+     ],
+     "all": true,
+     "in_words": "Katrina and Shure are in a yard with a dog.",
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard the line in Lucia's recording and Jake's. Stills show Katrina and Shure in the yard with the dog at that moment, and the other four in the house at about that time. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    },
+    {
+     "type": "choice",
+     "q": "Those two lost their way earlier. What did they joke they'd say they had been doing?",
+     "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names.",
+     "views": [
+      [
+       [
+        "ego-katrina-2-17154808",
+        494.6,
+        511.6
+       ],
+       [
+        "ego-shure-2-17000000",
+        1443.0,
+        1460.0
+       ]
+      ]
+     ],
+     "options": [
+      "Having a stroll and mapping the area",
+      "Buying coffee for everybody",
+      "Collecting a parcel",
+      "Looking for a lost cat"
+     ],
+     "needs": [
+      "speech"
+     ],
+     "steps": [
+      "find",
+      "describe"
+     ],
+     "builds_on": [
+      2
+     ],
+     "combine": false,
+     "checked": "The lines come from the dataset's transcripts. Whisper large-v3 was then run on short cuts around them, without being told what to expect. It heard both jokes in Katrina's recording. Nobody has listened to it, so it rests on hearing and is due for the next check by ear."
+    }
+   ]
+  }
+ ]
+}
