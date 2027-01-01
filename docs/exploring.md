@@ -4,7 +4,7 @@
 
 The public one is at https://cribbinsb.github.io/MERQA-bench/. Footage plays there once it's on Hugging Face, so some sources only show the question for now.
 
-Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt.
+Each question's page also says where it came from, who has reviewed it and what has changed. The **Verification** filter picks out the ones that have passed, or are in doubt. *Topic* → *Safety* shows the questions about dangers at work and people falling; `SAFETY` in `merqa/explore.py` lists the sets it covers.
 
 **Each question is listed once**, even if it's asked over several amounts of footage: the version whose check went best. *Include repeats* lists them all. The hard set is the exception. It's listed over the 600-hour mix, as a normal run asks it, and says that its check was done over a smaller set of footage.
 

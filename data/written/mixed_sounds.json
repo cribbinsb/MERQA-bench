@@ -1463,7 +1463,7 @@
   {
    "id": "help-7",
    "type": "find_first",
-   "q": "When does a voice shout \"Help me!\"?",
+   "q": "When does somebody shout for help?",
    "use": [
     "audio"
    ],
@@ -1476,7 +1476,7 @@
     ]
    ],
    "complete": "source",
-   "rule": "Somebody asks for a hand in ordinary talk later on. That doesn't count.",
+   "rule": "Give the moment when it can first be heard.",
    "checked": "The sound was added by our program, which noted when it starts, when it ends and how far it stands out from the background. A sound classifier was run on the result. Nobody has listened to it yet.",
    "needs": [
     "sound"
@@ -1719,8 +1719,8 @@
     ]
    ],
    "complete": "source",
-   "rule": "Somebody asks for a hand in ordinary talk later on. That doesn't count.",
-   "checked": "The sound was added by our program, which noted when it starts, when it ends and how far it stands out from the background. A sound classifier was run on the result. Nobody has listened to it yet.",
+   "rule": "Give the moment when it can first be heard. Somebody asks for a hand in ordinary talk later on. That doesn't count.",
+   "checked": "The sound was added by our program, which noted when it starts, when it ends and how far it stands out from the background. A sound classifier hears only speech there, but a speech recogniser made out \"Help me!\" in the result. Nobody has listened to it yet.",
    "needs": [
     "sound"
    ],
