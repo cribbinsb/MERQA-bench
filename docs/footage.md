@@ -96,6 +96,8 @@ For the few questions that describe somebody in one recording instead of giving 
 
 **How the answers were made.** MEVID labels only some appearances, so its labels weren't taken as proof. An AI model looked through pictures of everybody found in each recording searched, and compared them with the photos. The position loggers that the actors carried were used to catch mistakes. People who could be mistaken for somebody else were left out, and so were recordings where we couldn't be sure.
 
+**A second check.** Another copy of the model answered 24 of the questions and two of the alerts without seeing our answers. It was from the same model family, so the two can share mistakes, and this isn't a human check. We settled each difference from the footage and the position logs, and then went through the rest of the questions for the same faults. Visits on which somebody is only seen from behind are now optional, as are the few that stayed in doubt. The recordings were also searched a second time for people whom the detector had missed.
+
 ## Police records
 
 **Warning: this footage shows real people in distress. Officers use force, and one man dies.** The explorer shows a warning before each clip that needs one, and no still from it.
