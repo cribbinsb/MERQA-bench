@@ -23,11 +23,12 @@ from .taxonomy import OWN_TRACK, answer_kind, needs, place
 WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
-    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
+    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "camera_health": "Camera faults", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
     "edinburgh_ceilidh": "Edinburgh ceilidh", "edinburgh_office": "Edinburgh offices", "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "mevid": "MEVID", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD", "stanford": "Stanford Drone",
     "starss23": "STARSS23", "fire_alarms": "Fire alarms", "mixed_sounds": "Synthetic alarms and gunshots", "room_fires": "Test-room fires", "trauma_room": "Trauma room", "wildfires": "Wildfire cameras", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
+SHOWN_WITH = {"camera_health": "meva"}  # clips shown among those they were made from, so that the page doesn't point out the ones we changed
 SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "edinburgh_office-safety", "wildfires", "room_fires", "trauma_room", "fire_alarms", "mixed_sounds", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
@@ -193,14 +194,14 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             if len(kin := family[root(ds, i)]) > 1:
                 d["kin"] = [k for k in kin if k != i]
             d["scope"] = [{**e, "file": short(e["collection"])} if "collection" in e else e for e in d["scope"]]
-            d["sets"] = sorted({ds.clips[c]["dataset"] for c in [*clips, *([d["picture"]["clip"]] if d.get("picture", {}).get("clip") else [])]})
+            d["sets"] = sorted({SHOWN_WITH.get(ds.clips[c]["dataset"], ds.clips[c]["dataset"]) for c in [*clips, *([d["picture"]["clip"]] if d.get("picture", {}).get("clip") else [])]})
             if q.get("nest"):  # a check belongs to the amount of footage it was done over
                 rows[-1]["own"] = q["nest"]
             details[source][i] = d
     clips = {}
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
-        v = {"d": x["dataset"], "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
+        v = {"d": SHOWN_WITH.get(x["dataset"], x["dataset"]), "cam": x.get("camera"), "utc": x.get("start_utc"), "len": round(x["part"]["end"] - x["part"]["start"], 3), "g": x["group"], "lic": (x.get("video") or x["audio"]).get("licence"),
              "sync": x.get("sync"), "nominal": x.get("clock") == "nominal", "aud": not x.get("video"), "snd": x.get("has_audio"), "k": f["kind"], "f": f["file"], "at": f["at"], "a": f["sound"], "aa": f["sound"] and f["sound_at"], "page": f["page"], "src": None if f["kind"] else publisher(x, past.origins), "warn": x.get("warning") or WARN.get(x["dataset"])}
         clips[c] = {k: y for k, y in v.items() if y}
     out = Path(out)
