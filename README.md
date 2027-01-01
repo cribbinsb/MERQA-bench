@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,046 different candidate questions (9,726 with the ones asked again over other footage), plus 266 multi-part ones, 481 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,046 different candidate questions (9,726 with the ones asked again over other footage), plus 266 multi-part ones, 480 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -34,7 +34,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 266 multi-part questions come on top of these, with 780 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
 
-481 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 118 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
+480 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 118 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
 121 transcriptions ask for every word said in part of a NOTSOFAR-1 meeting, or in all of it. Some ask for each speaker's words to be kept apart. They're marked by word error rate, [scored apart](docs/scoring.md#transcription), and not in the counts below.
 
