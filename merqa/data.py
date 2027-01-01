@@ -40,11 +40,16 @@ def unpack(file):
     """A dates.json, with when each recording starts worked out: {collection: {"timezone", "runs", "clips", "within", "starts"}}.
 
     The file has when each run of recordings starts in each collection, and once for them all, how many seconds into its run each one does ("within").
+    A collection with footage of a source that's in no other has a "within" of its own for that, so that adding one leaves the others' fingerprints alone.
     """
     late = lambda t, s: (datetime.fromisoformat(t) + timedelta(seconds=s)).isoformat().replace("+00:00", "Z")
-    within = file["within"]
-    same = digest(within)
-    return {n: {**v, "clips": same, "within": within, "starts": {c: late(t, s) for r, t in v["runs"].items() for c, s in within[r].items()}} for n, v in file["collections"].items()}
+    shared, out = file["within"], {}
+    same = digest(shared)
+    for n, v in file["collections"].items():
+        own = v.get("within")
+        within = {**shared, **own} if own else shared
+        out[n] = {**v, "clips": digest([same, own]) if own else same, "within": within, "starts": {c: late(t, s) for r, t in v["runs"].items() for c, s in within[r].items()}}
+    return out
 
 
 def by_id(records):

@@ -207,3 +207,12 @@ def test_no_other_footage_of_the_same_place_is_in_the_mix():
     for q, s in mixes:
         same = {c for c, _, _ in ds.scope(q) if ds.clips[c]["dataset"] == s["footage"]}
         assert same == {c for c, _, _ in ds.scope(ds.questions[q["nest"]])} and all(c.startswith(tuple(s["only"])) for c in same)
+
+
+def test_footage_of_a_new_source_leaves_the_other_mixes_fingerprints_alone():
+    from merqa.data import unpack
+    run = lambda *r: {"timezone": None, "runs": {x: "2024-01-01T10:00:00Z" for x in r}}
+    before = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a")}})
+    after = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a"), "new": {**run("a", "b"), "within": {"b": {"b": 0, "b2": 5}}}}})
+    assert after["old"] == before["old"]
+    assert after["new"]["starts"]["b2"] == "2024-01-01T10:00:05Z" and after["new"]["clips"] != after["old"]["clips"]
