@@ -25,6 +25,16 @@ class Codes:
         self.back = {v: k for d in (self.clips, self.questions) for k, v in d.items()}
         if len(self.back) < len(self.clips) + len(self.questions):
             raise ValueError("two names got the same code")
+        self.words = defaultdict(set)  # dataset -> every word in its questions
+        for q in ds.questions.values():
+            said = set(re.findall(r"\w+", " ".join([q["question"], q.get("rule") or "", *(q.get("options") or {}).values()])))
+            for d in {ds.clips[c]["dataset"] for c, _, _ in ds.scope(q)}:
+                self.words[d] |= said
+
+    def camera(self, dataset, name):
+        """A camera's name, with a code for any part that could show which dataset it's from, such as G299. What a question calls it has to stay."""
+        plain = lambda w: re.fullmatch(r"[a-z]+|\d{1,2}", w) or w in self.words[dataset]
+        return name and re.sub(r"\w+(?:-\w+)*", lambda m: m.group() if all(map(plain, re.findall(r"\w+", m.group()))) else code("v", f"{dataset} {m.group()}"), name)
 
     def scope(self, entries):
         out = []
