@@ -23,7 +23,7 @@ Only three things. Everything else is worked out from them by a program, so two 
 - `speech`: what is said, or who says it.
 - `sound`: any other sound.
 
-Test: show someone only the best single frame. If they can answer, it's `image`, not `motion`. Then take each remaining item away in turn. If the question can still be answered, that item doesn't belong.
+Test: show someone only the best single frame. If they can answer, it's `image`, not `motion`. `motion` includes anything one frame shows, so it doesn't need `image` beside it. Many older questions list both; filters and groups count those as `motion`. Then take each remaining item away in turn. If the question can still be answered, that item doesn't belong.
 
 **`steps`**
 - `find`: locate a moment, person or thing.
@@ -77,7 +77,7 @@ How much footage has to be searched: the scope's length added up over all its de
 | `large` | 10 to 100 hours |
 | `huge` | Over 100 hours. The largest is 665, and the limit is 1,000 |
 
-This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are recorded beside it as `similar_hours`, because unrelated footage is easier to rule out.
+This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are worked out beside it as `similar_hours`, because unrelated footage is easier to rule out. In a 600-hour mix they're between 10 and 243 hours. Reports split scores by that as well, in the same five sizes.
 
 **Asked with**
 
@@ -87,6 +87,7 @@ What the question itself is made of. This isn't about the footage: what has to b
 |---|---|
 | `text` | Only words |
 | `text_and_picture` | The question has a `picture`, such as "the thing outlined in the picture" |
+| `text_and_table` | The question has a `table` of times, such as a door's badge log |
 
 A sound or a video clip as part of a question would become new values here.
 
@@ -99,6 +100,25 @@ A sound or a video clip as part of a question would become new values here.
 | `hard` | The same, in the [hard set](docs/scoring.md#the-hard-set) |
 
 This is a filter in the explorer. In a score, multi-part questions and the hard set are each reported apart instead of as one more breakdown.
+
+**Answer format**
+
+| Value | Question types |
+|---|---|
+| Find moments | `find_all`, `find_one`, `find_first`, `find_last` |
+| Pick from options | `choice`, `yes_no`, `choose_all` |
+| Exact answer | `count`, `duration`, `estimate`, `read_text`, `short_answer`, `list` |
+| Separate tracks | `alert`, `transcribe`, which are scored apart |
+
+**Kind of answer**
+
+| Value | Rule |
+|---|---|
+| Ordinary | Anything else, including "no" and a count of 0 |
+| Can't tell | The answer is `cant_tell` |
+| Nothing happened | A `find` question with no moments, `didnt_happen`, or an alert that never comes true |
+
+This gives the answer away. Only score files, reports and the explorer have it. It's never in the question files or in what a system is given.
 
 **Camera category:** `cctv`, `indoor`, `body_worn`, `vehicle`, `drone`, `general`, `film`, and `audio_only` for sound with no picture. `audio_only` is reported apart and isn't in the MERQA score.
 
@@ -144,7 +164,7 @@ A system declares what it supports, once, before the run:
  "max_devices": 6, "max_haystack_hours": 10, "question_types": ["find_all", "find_first", "find_last", "choice", "yes_no"]}
 ```
 
-`"pictures": false` is for a system that can't be given a picture as part of a question.
+`"pictures": false` is for a system that can't be given a picture as part of a question, and `"tables": false` for one that can't be given a table.
 
 A question is in range only if the system supports everything it requires. The program decides this for whole kinds of question. Nobody can leave out individual questions.
 

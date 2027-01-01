@@ -16,6 +16,7 @@ This writes the files below, and they're all a system may see. Give it nothing e
 | `type` | What kind of reply is wanted, see below |
 | `question`, `rule` | The question, and how to settle borderline cases |
 | `picture` | For some questions, a picture that's part of it. `file` is the JPEG to show your system, with the thing meant outlined in yellow. `clip`, `time` and `box` say where it's from. If it's from a recording that isn't in `scope`, or part of it is blurred, there's only `file`. It's never from the footage in `scope` |
+| `table` | For some questions, a table of times that's part of it, such as a door's badge log. `file` is a CSV, whose first column is the row number. `about` says what a row is, and how far its clock may be out. Times are UTC |
 | `unit` | For `duration`: `seconds`, `minutes` or `hours` |
 | `options` | For `choice` and `choose_all`: four to eight, lettered from A |
 | `scope` | The footage the question covers: clips with `start` and `end`, or a named collection |
@@ -69,13 +70,15 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 
 **`pictures/`** holds the pictures that questions come with. They're cut from the footage, so export with `--media <your footage folder>` to get them. If your system can't take a picture, put `"pictures": false` in its profile.
 
+**`tables/`** holds the tables that questions come with. If your system can't take a table, put `"tables": false` in its profile.
+
 **`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. 93 questions about MEVA, RoundaboutHD and WILDTRACK depend on it, such as which other camera shows the same thing, or how far apart two places are. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
 
 **Names are replaced with codes**, because our own ids say which dataset a clip came from. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 
-**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored. The choice is fixed, so new checks don't change what a run asks. A hard conversation is the exception: it's the version with the most footage. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
+**Related questions:** the data holds several versions of some questions, asked over different footage. Only one of each is exported and scored: the version with the most footage. So if your system can only search so much, set `max_haystack_hours` in its profile, or use `--every-copy`. Questions whose footage was stopped early are the exception, because many of those can't be answered, and the longer version would always push them out. There, the choice is by lot, but it's the same every time. New checks never change what a run asks. With `--verified`, it's the version whose check went best, so that can change as checks come in: score with the same copy of this repository that you exported with. `--every-copy` includes them all, to study haystack size, and has to be given to both commands.
 
 ## 2. Get the times right
 
@@ -106,6 +109,7 @@ One JSON object per line (`.jsonl`), or a JSON list (`.json`). Each part of a mu
 | `estimate` | `answer`: a number, or `cant_tell`. Close is worth something, so always give your best guess |
 | `short_answer` | `answer`: a place, person or thing in a few words, or `cant_tell`. One answer only: "the kitchen or the hall" is wrong |
 | `list` | `answer`: a list of text with one entry for each item, such as `["Alice", "Jake"]`, or `cant_tell`. In order, if the question asks for an order |
+| `list`, if it asks for rows of a table | `answer`: a list of row numbers, such as `[3, 17]`, or `didnt_happen` if no row fits |
 | `transcribe` | `answer`: all the words, as one text. If the question asks to keep speakers apart, one line for each turn, such as `"A: Good morning\nB: Hello"`. Any names will do |
 | `alert` | `alerts`: one for each time the rule was met, or `[]` if it never was |
 

@@ -33,7 +33,7 @@ def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
 
 
-ASKED = ("id", "type", "question", "picture", "rule", "options", "use", "now", "time_limit", "merge_gap")
+ASKED = ("id", "type", "question", "picture", "table", "rule", "options", "use", "now", "time_limit", "merge_gap")
 
 
 def unpack(file):

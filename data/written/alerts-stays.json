@@ -1,0 +1,876 @@
+{
+ "sets": {},
+ "rules": [
+  {
+   "source": "chirla",
+   "ask": "Tell me when this corridor has been empty for 45 seconds.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time it from when the last person goes out of view, or from the start of the recording. The rule is met when that long has gone by, not when they leave. Alert again only after somebody has come back and the place has emptied again.",
+   "scope": [
+    {
+     "clip": "chirla-020-cam5"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-020-cam5",
+      15.1,
+      73.8,
+      60.1
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam5",
+      378.4,
+      452.2,
+      423.4
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when nobody has been in view for a full minute.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time it from when the last person goes out of view, or from the start of the recording. The rule is met when that long has gone by, not when they leave. Alert again only after somebody has come back and the place has emptied again.",
+   "scope": [
+    {
+     "clip": "chirla-020-cam2"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-020-cam2",
+      381.8,
+      454,
+      441.8
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when nobody has been in view for 45 seconds.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time it from when the last person goes out of view, or from the start of the recording. The rule is met when that long has gone by, not when they leave. Alert again only after somebody has come back and the place has emptied again.",
+   "scope": [
+    {
+     "clip": "chirla-024-cam3"
+    }
+   ],
+   "complete": "source",
+   "events": [],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when five or more people are in view at once.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Alert again only if it's been fewer than five for at least 30 seconds.",
+   "scope": [
+    {
+     "clip": "chirla-004-cam3"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-004-cam3",
+      1.25,
+      20.5,
+      1.25
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when five or more people have been in view together for 15 seconds.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time it from when the fifth person comes into view. A break of under two seconds doesn't count. The rule is met when that long has gone by. Alert again only after there have been fewer than five.",
+   "scope": [
+    {
+     "clip": "chirla-020-cam2"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-020-cam2",
+      298.25,
+      329.5,
+      313.25
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when the same person has been in view for a minute and a half without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time each person from when they come into view, or from the start of the recording. Being hidden for under five seconds doesn't break it. The rule is met when that long has gone by. Alert once for each unbroken stay.",
+   "scope": [
+    {
+     "clip": "chirla-000-cam2"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-000-cam2",
+      104.9,
+      297.2,
+      194.9
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when the same person has been in view for two full minutes without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time each person from when they come into view, or from the start of the recording. Being hidden for under five seconds doesn't break it. The rule is met when that long has gone by. Alert once for each unbroken stay.",
+   "scope": [
+    {
+     "clip": "chirla-020-cam7"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-020-cam7",
+      19.6,
+      153,
+      139.6
+     ]
+    ],
+    [
+     [
+      "chirla-020-cam7",
+      304.8,
+      463.4,
+      424.8
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when the same person has been in view for a full minute without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time each person from when they come into view, or from the start of the recording. Being hidden for under five seconds doesn't break it. The rule is met when that long has gone by. Alert once for each unbroken stay.",
+   "scope": [
+    {
+     "clip": "chirla-006-cam2"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "chirla-006-cam2",
+      66.8,
+      147.6,
+      126.8
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "chirla",
+   "ask": "Tell me when the same person has been in view for a full minute without a break.",
+   "rule": "Somebody is in view while their head or body can be made out. A stray hand or foot at the edge doesn't count, and nor does a shadow on frosted glass or a reflection, but being seen through a doorway or window does. Time each person from when they come into view, or from the start of the recording. Being hidden for under five seconds doesn't break it. The rule is met when that long has gone by. Alert once for each unbroken stay.",
+   "scope": [
+    {
+     "clip": "chirla-025-cam1"
+    }
+   ],
+   "complete": "source",
+   "events": [],
+   "ignore": []
+  },
+  {
+   "source": "multisensor_home",
+   "ask": "Tell me when a room has been empty for 27 seconds since the last person went out, in any recording from home 2.",
+   "rule": "Time it from when they've gone through the door, not from when it shuts. Nobody is back until somebody can be seen in the room. The rule is met when that long has gone by, not when they leave. Reporting the right time on any one of the five cameras is enough.",
+   "scope": [
+    {
+     "collection": "home2-all"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "home2-03-67-part2-cam1",
+      36.8,
+      75.48,
+      63.8
+     ],
+     [
+      "home2-03-67-part2-cam2",
+      36.8,
+      75.48,
+      63.8
+     ],
+     [
+      "home2-03-67-part2-cam3",
+      36.8,
+      75.48,
+      63.8
+     ],
+     [
+      "home2-03-67-part2-cam4",
+      36.8,
+      75.48,
+      63.8
+     ],
+     [
+      "home2-03-67-part2-cam5",
+      36.8,
+      75.48,
+      63.8
+     ]
+    ],
+    [
+     [
+      "home2-03-83-part2-cam1",
+      9.4,
+      42.55,
+      36.4
+     ],
+     [
+      "home2-03-83-part2-cam2",
+      9.4,
+      42.55,
+      36.4
+     ],
+     [
+      "home2-03-83-part2-cam3",
+      9.4,
+      42.55,
+      36.4
+     ],
+     [
+      "home2-03-83-part2-cam4",
+      9.4,
+      42.55,
+      36.4
+     ],
+     [
+      "home2-03-83-part2-cam5",
+      9.4,
+      42.55,
+      36.4
+     ]
+    ],
+    [
+     [
+      "home2-05-125-part1-cam1",
+      29.4,
+      69.9,
+      56.4
+     ],
+     [
+      "home2-05-125-part1-cam2",
+      29.4,
+      69.9,
+      56.4
+     ],
+     [
+      "home2-05-125-part1-cam3",
+      29.4,
+      69.9,
+      56.4
+     ],
+     [
+      "home2-05-125-part1-cam4",
+      29.4,
+      69.9,
+      56.4
+     ],
+     [
+      "home2-05-125-part1-cam5",
+      29.4,
+      69.9,
+      56.4
+     ]
+    ],
+    [
+     [
+      "home2-06-170-part3-cam1",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam2",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam3",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam4",
+      7.6,
+      37.5,
+      34.6
+     ],
+     [
+      "home2-06-170-part3-cam5",
+      7.6,
+      37.5,
+      34.6
+     ]
+    ],
+    [
+     [
+      "home2-08-216-part2-cam1",
+      27.7,
+      63.5,
+      54.7
+     ],
+     [
+      "home2-08-216-part2-cam2",
+      27.7,
+      63.5,
+      54.7
+     ],
+     [
+      "home2-08-216-part2-cam3",
+      27.7,
+      63.5,
+      54.7
+     ],
+     [
+      "home2-08-216-part2-cam4",
+      27.7,
+      63.5,
+      54.7
+     ],
+     [
+      "home2-08-216-part2-cam5",
+      27.7,
+      63.5,
+      54.7
+     ]
+    ],
+    [
+     [
+      "home2-08-228-part2-cam1",
+      30.1,
+      67.77,
+      57.1
+     ],
+     [
+      "home2-08-228-part2-cam2",
+      30.1,
+      67.77,
+      57.1
+     ],
+     [
+      "home2-08-228-part2-cam3",
+      30.1,
+      67.77,
+      57.1
+     ],
+     [
+      "home2-08-228-part2-cam4",
+      30.1,
+      67.77,
+      57.1
+     ],
+     [
+      "home2-08-228-part2-cam5",
+      30.1,
+      67.77,
+      57.1
+     ]
+    ],
+    [
+     [
+      "home2-09-250-part2-cam1",
+      12.7,
+      43.58,
+      39.7
+     ],
+     [
+      "home2-09-250-part2-cam2",
+      12.7,
+      43.58,
+      39.7
+     ],
+     [
+      "home2-09-250-part2-cam3",
+      12.7,
+      43.58,
+      39.7
+     ],
+     [
+      "home2-09-250-part2-cam4",
+      12.7,
+      43.58,
+      39.7
+     ],
+     [
+      "home2-09-250-part2-cam5",
+      12.7,
+      43.58,
+      39.7
+     ]
+    ],
+    [
+     [
+      "home2-09-253-part3-cam1",
+      7.9,
+      45.88,
+      34.9
+     ],
+     [
+      "home2-09-253-part3-cam2",
+      7.9,
+      45.88,
+      34.9
+     ],
+     [
+      "home2-09-253-part3-cam3",
+      7.9,
+      45.88,
+      34.9
+     ],
+     [
+      "home2-09-253-part3-cam4",
+      7.9,
+      45.88,
+      34.9
+     ],
+     [
+      "home2-09-253-part3-cam5",
+      7.9,
+      45.88,
+      34.9
+     ]
+    ]
+   ],
+   "ignore": [],
+   "needs": [
+    "motion"
+   ]
+  },
+  {
+   "source": "roundabout",
+   "ask": "Tell me when a vehicle on the road has stood still for 12 seconds without moving.",
+   "rule": "Only vehicles on the roundabout, or on the roads leading straight into it, count. Car parks and side roads further off don't. Time each vehicle from when it stops. The rule is met when that long has gone by, not when it stops. Alert once for each wait.",
+   "scope": [
+    {
+     "clip": "roundabout-cam2"
+    }
+   ],
+   "complete": "source",
+   "events": [
+    [
+     [
+      "roundabout-cam2",
+      216.3,
+      233.3,
+      228.3
+     ]
+    ],
+    [
+     [
+      "roundabout-cam2",
+      233.7,
+      250,
+      245.7
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "astoria",
+   "ask": "Tell me when a vehicle has been standing at the near kerb for six minutes.",
+   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. The near kerb is the one on the camera's side of the road. A vehicle that pulls forward and stops again is timed afresh.",
+   "scope": [
+    {
+     "clip": "astoria-jan14"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "astoria-jan14",
+      0,
+      2285,
+      360
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2449,
+      2908,
+      2809
+     ]
+    ],
+    [
+     [
+      "astoria-jan14",
+      2916.5,
+      3545,
+      3276.5
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "astoria",
+   "ask": "Tell me when the parking space between the dark blue hatchback and the black SUV, in front of the tan houses on the far side, has been empty for 20 minutes.",
+   "rule": "Time it from when a car has pulled out of the space. The rule is met when that long has gone by with nothing parked there.",
+   "scope": [
+    {
+     "clip": "astoria-jan14"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "astoria-jan14",
+      2156,
+      4300,
+      3356
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "astoria",
+   "ask": "Tell me when a vehicle has been standing at the near kerb for a full hour.",
+   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. The near kerb is the one on the camera's side of the road.",
+   "scope": [
+    {
+     "clip": "astoria-july"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "astoria-july",
+      1563,
+      8100,
+      5163
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "astoria",
+   "ask": "Tell me when a van has been parked on the far side of the road for ten minutes.",
+   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. ",
+   "scope": [
+    {
+     "clip": "astoria-july"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "astoria-july",
+      770,
+      1517,
+      1370
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "astoria",
+   "ask": "Tell me when a vehicle has been standing at the crossing on the far left for two minutes.",
+   "rule": "Time each vehicle from when it stops, or from the start of the recording if it's standing there already. The rule is met when that long has gone by, not when it stops. Parked cars along the kerbs don't count. Moving up, even a little, starts the time again. Different vehicles stopping there one after another are timed separately.",
+   "scope": [
+    {
+     "clip": "astoria-jan13"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "astoria-jan13",
+      0,
+      143.5,
+      120
+     ]
+    ],
+    [
+     [
+      "astoria-jan13",
+      2648,
+      2790,
+      2768
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "roundabout",
+   "ask": "Tell me when a vehicle waiting to enter the roundabout has stood still for 45 seconds.",
+   "rule": "Time each vehicle from when it stops. Rolling forward in a queue starts the time again. Vehicles parked beside the road or in car parks don't count.",
+   "scope": [
+    {
+     "clip": "roundabout-cam1"
+    },
+    {
+     "clip": "roundabout-cam2"
+    },
+    {
+     "clip": "roundabout-cam3"
+    },
+    {
+     "clip": "roundabout-cam4"
+    }
+   ],
+   "complete": "source",
+   "events": [],
+   "ignore": []
+  },
+  {
+   "source": "meva",
+   "ask": "Tell me when the wooden bench nearest the camera has been in use for five minutes.",
+   "rule": "Time it from when somebody sits down on an empty bench. It doesn't matter if others join them or take over, as long as the bench is never empty. The rule is met when that long has gone by. The recordings of this camera that follow straight on from each other count as one. Across a gap in the recordings, start the time again.",
+   "scope": [
+    {
+     "clip": "meva-2018-03-07-17-00-00-17-05-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-05-00-17-10-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-20-00-17-25-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-25-00-17-30-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-30-00-17-35-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-35-00-17-40-00-bus-G508"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "meva-2018-03-07-17-05-00-17-10-00-bus-G508",
+      0,
+      300.0,
+      167
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "meva",
+   "ask": "Tell me when the metal seat near the foot of the stairs has been in use for five minutes.",
+   "rule": "Time it from when somebody sits down on an empty seat. It doesn't matter if others join them or take over, as long as the seat is never empty. The rule is met when that long has gone by. The recordings of this camera that follow straight on from each other count as one. Across a gap in the recordings, start the time again.",
+   "scope": [
+    {
+     "clip": "meva-2018-03-07-17-00-00-17-05-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-05-00-17-10-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-20-00-17-25-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-25-00-17-30-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-30-00-17-35-00-bus-G508"
+    },
+    {
+     "clip": "meva-2018-03-07-17-35-00-17-40-00-bus-G508"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "meva-2018-03-07-17-05-00-17-10-00-bus-G508",
+      0,
+      300.0,
+      129
+     ]
+    ],
+    [
+     [
+      "meva-2018-03-07-17-35-00-17-40-00-bus-G508",
+      0,
+      300.0,
+      139
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "meva",
+   "ask": "Tell me when a vehicle that has pulled up in the turning circle has been standing there for five minutes.",
+   "rule": "Only vehicles that arrive during the recordings count, not the ones already parked when they begin. Time each one from when it stops. The rule is met when that long has gone by, not when it stops. The recordings of this camera that follow straight on from each other count as one. Across a gap in the recordings, start the time again.",
+   "scope": [
+    {
+     "clip": "meva-2018-03-09-10-10-00-10-15-00-school-G336"
+    },
+    {
+     "clip": "meva-2018-03-09-10-15-00-10-20-00-school-G336"
+    },
+    {
+     "clip": "meva-2018-03-09-10-20-00-10-25-00-school-G336"
+    },
+    {
+     "clip": "meva-2018-03-09-10-25-00-10-30-00-school-G336"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "meva-2018-03-09-10-25-00-10-30-00-school-G336",
+      0,
+      219,
+      138
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "meva",
+   "ask": "Tell me when a vehicle has been standing out on the roadway for two minutes.",
+   "rule": "The vehicles parked side by side at the left edge of the picture don't count. Time each one from when it stops. The rule is met when that long has gone by, not when it stops. The recordings of this camera that follow straight on from each other count as one. Across a gap in the recordings, start the time again.",
+   "scope": [
+    {
+     "clip": "meva-2018-03-11-16-15-04-16-20-04-school-G300"
+    },
+    {
+     "clip": "meva-2018-03-11-16-20-04-16-25-04-school-G300"
+    },
+    {
+     "clip": "meva-2018-03-11-16-25-04-16-30-04-school-G300"
+    },
+    {
+     "clip": "meva-2018-03-11-16-30-04-16-35-04-school-G300"
+    },
+    {
+     "clip": "meva-2018-03-11-16-35-04-16-40-04-school-G300"
+    },
+    {
+     "clip": "meva-2018-03-11-16-40-04-16-45-04-school-G300"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "meva-2018-03-11-16-25-04-16-30-04-school-G300",
+      0,
+      37,
+      10
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "streetscene",
+   "ask": "Tell me when a vehicle that has pulled up in this street has been standing for three minutes.",
+   "rule": "Only vehicles that arrive during the recording count, not the ones already parked when it begins. Time each one from when it stops. The rule is met when that long has gone by, not when it stops. One that's only partly in the picture counts too.",
+   "scope": [
+    {
+     "clip": "street-13"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "street-13",
+      43.3,
+      342.3,
+      223.3
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "streetscene",
+   "ask": "Tell me when the yellow delivery van has been left with nobody at it for three minutes.",
+   "rule": "Time it from when the driver steps away from the van. The rule is met when that long has gone by without the driver coming back.",
+   "scope": [
+    {
+     "clip": "street-02"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "street-02",
+      407.8,
+      670.6,
+      587.8
+     ]
+    ]
+   ],
+   "ignore": []
+  },
+  {
+   "source": "streetscene",
+   "ask": "Tell me when somebody has been sitting on the low wall by the flower bed on the left for four minutes.",
+   "rule": "Time it from when they sit down. The rule is met when that long has gone by without them getting up.",
+   "scope": [
+    {
+     "clip": "street-03"
+    }
+   ],
+   "complete": "watched",
+   "events": [
+    [
+     [
+      "street-03",
+      256.7,
+      581.2,
+      496.7
+     ]
+    ]
+   ],
+   "ignore": []
+  }
+ ]
+}

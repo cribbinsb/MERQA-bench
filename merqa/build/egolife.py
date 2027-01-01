@@ -18,6 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ..data import read_json, write_json
+from . import written
 from .common import LETTERS, Out, probe, rng_for
 
 URL = "https://huggingface.co/datasets/lmms-lab/EgoLife/resolve/main/{}"
@@ -170,6 +171,7 @@ def main():
                                "taxonomy": {"needs": ["speech", "image"] if kind == "single_span" else ["motion"], "combine": kind == "concurrency", "steps": ["find", "describe"] if kind == "single_span" else ["find", "find", "compare"]}},
                               {"value": LETTERS[o.index(right)], "events": [views], "group": f"ego-day{day}", "provenance": {"route": "converted" if kind == "single_span" else "imported", "origin": "ma-egoqa-who" if kind == "single_span" else "ma-egoqa", "source_label": f"number {n}, counting from 0", "complete": None}})
     print(dict(made), "left out:", dict(left))
+    written.add(out, written.read(a.out, "egolife"))
     out.save()
 
 

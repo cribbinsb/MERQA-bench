@@ -12,19 +12,25 @@ export const AXES = {
   haystack: { name: 'Haystack', about: 'How much footage has to be searched, added up over every camera', values: {
     tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 700 hours'] } },
   asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
-    text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'] } },
+    text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'], text_and_table: ['Text and a table', 'A table of times is part of the question, such as a door’s badge log'] } },
   asked_as: { name: 'Asked as', about: 'Whether it stands alone or is one part of a conversation', values: {
     single: ['On its own', ''], multi: ['Multi-part', 'One of two or more parts, asked one at a time. A later part can only be understood from the earlier ones. Scored apart from the rest'], hard: ['Hard conversation', 'Three to five linked questions, most needing several cameras. Each is asked over its own footage and over a mix of 21 datasets. Scored as a set of its own'], alert: ['Standing alert', 'The rule comes first, then the footage plays in order, and the system says when it comes true. Scored apart from the rest'], transcribe: ['Transcription', 'Every word said in part of a recording has to be written down. Scored apart from the rest'] } },
   devices: { name: 'Cameras', about: 'How many cameras or recorders, and whether they must be used together', values: {
     single: ['One', 'One camera or recorder'], search_many: ['Search several', 'Several to look through, but any one is enough to answer'], combine: ['Combine several', 'Two or more must be used together'] } },
+  format: { name: 'Answer format', about: 'What sort of reply is wanted', values: {
+    moments: ['Find moments', 'Say when it happens'], options: ['Pick from options', 'Multiple choice, yes or no, or every option that’s right'], exact: ['Exact answer', 'A number, a few words or a list, with no options given'], separate: ['Separate tracks', 'Standing alerts and transcriptions, which are scored apart'] } },
   type: { name: 'Question type', about: 'The kind of answer asked for', values: {
     find_all: ['Find every time', ''], find_one: ['Find one moment', ''], find_first: ['Find the first', ''], find_last: ['Find the last', ''], count: ['Count', ''], yes_no: ['Yes or no', ''], choice: ['Multiple choice', ''], read_text: ['Read text', ''], duration: ['How long', 'A number, right if it’s within a set margin'], short_answer: ['A few words', 'A place, person or thing, marked against a fixed list of accepted wordings'], list: ['A list', 'Every item, and nothing else'], estimate: ['Estimate', 'About how many. Full marks within 10%, falling to none at 50% out'], choose_all: ['Choose all', 'Several of the options are right'], alert: ['Standing alert', 'A rule given before the footage plays'], transcribe: ['Transcribe', 'Write down every word said, marked by word error rate'] } },
   category: { name: 'Footage', about: 'The kind of camera', values: {
     cctv: ['CCTV and street', ''], indoor: ['Indoor cameras', ''], body_worn: ['Body or head worn', ''], vehicle: ['Vehicle', ''], drone: ['Drone', ''], general: ['General video', ''], film: ['Film', ''], audio_only: ['Sound only', 'Scored apart from the rest'] } },
+  topic: { name: 'Topic', about: 'What it’s about', values: {
+    safety: ['Safety', 'Fires, smoke and alarms, protective clothing, dangers at work, and people falling'], rest: ['Anything else', ''] } },
   needs: { name: 'Needs', about: 'The smallest set of things that’s enough to answer. A question can need several', many: true, values: {
-    image: ['Image', 'Visible in one good still'], motion: ['Motion', 'Needs continuous video'], text: ['Text', 'Has to be read'], speech: ['Speech', 'What is said, or who says it'], sound: ['Sound', 'Any other sound'] } },
+    image: ['Image', 'Visible in one good still'], motion: ['Motion', 'Needs continuous video, which includes anything one still shows'], text: ['Text', 'Has to be read'], speech: ['Speech', 'What is said, or who says it'], sound: ['Sound', 'Any other sound'] } },
   steps: { name: 'Steps', about: 'The steps that lead to the answer. A question can have several', many: true, values: {
     find: ['Find', ''], describe: ['Describe', ''], count: ['Count', ''], order: ['Order', ''], compare: ['Compare', ''], follow: ['Follow', 'Keep track of the same person or thing across a gap or between cameras'] } },
+  answer: { name: 'Kind of answer', about: 'This gives some answers away', values: {
+    ordinary: ['Ordinary', ''], cant_tell: ['Can’t tell', 'The footage doesn’t settle it'], nothing: ['Nothing happened', 'What’s asked about never happens in the footage'] } },
   s: { name: 'Source', about: 'The dataset it was built from', values: {} },
   made: { name: 'How it was made', about: '', values: {
     generated: ['Generated', 'By program, from a dataset’s labels'], imported: ['Imported', 'Taken ready-made from a dataset'], converted: ['Reworked', 'Adapted from an earlier question, or from a dataset’s own'], written: ['Written', 'Written for this benchmark'] } },
@@ -43,8 +49,8 @@ export async function start() {
   const d = db.index = await load('data/index.json');
   AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67 or 236 hours of mixed footage' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
   d.questions.forEach((q, i) => {
-    q.playable = q.play; q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
-    q.sense = SENSE[q.understanding]; q.low = q.q.toLowerCase() + (q.asked_with === 'text' ? '' : ` asked with ${label('asked_with', q.asked_with).toLowerCase()}`);
+    q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
+    q.sense = SENSE[q.understanding];
     q.mix = (Math.imul(i + 1, 2654435761) >>> 0);
     db.byId.set(q.id, q);
     if (q.seq) db.sequences.set(q.seq.id, [...(db.sequences.get(q.seq.id) || []), q]);
@@ -57,8 +63,10 @@ export async function start() {
 }
 
 export async function detail(q) {
-  const [d, clips, cols, origins, verifiers] = await Promise.all([load(`data/${q.s}.json`), load('data/clips.json'), load('data/collections.json'), load('data/origins.json'), load('data/verifiers.json')]);
-  const x = d[q.id], scope = [];
+  const [d, origins, verifiers] = await Promise.all([load(`data/questions/${q.file}.json`), load('data/origins.json'), load('data/verifiers.json')]);
+  const x = d[q.id], scope = [], cols = {}; // only the lists of clips this question asks about
+  const [sets] = await Promise.all([Promise.all(x.sets.map(s => load(`data/clips/${s}.json`))), ...x.scope.filter(e => e.collection).map(async e => { cols[e.collection] = await load(`data/scopes/${e.file}.json`); })]);
+  const clips = Object.assign({}, ...sets);
   for (const c of Object.values(clips)) c.at ??= 0;
   for (const e of x.scope) for (let c of e.collection ? cols[e.collection] : [e]) {
     if (typeof c === 'string') c = { clip: c };

@@ -602,7 +602,7 @@
   {
    "id": "tape",
    "type": "find_all",
-   "q": "Find every time somebody puts a roll of tape in a bag or a pocket.",
+   "q": "Find every time somebody puts a small beige dome on a white base in a bag or a pocket.",
    "views": [
     [
      [
@@ -616,6 +616,13 @@
       "shop-25",
       21.3,
       22.2
+     ]
+    ],
+    [
+     [
+      "shop-37",
+      24.1,
+      25.9
      ]
     ],
     [
@@ -641,9 +648,9 @@
    "complete": "watched",
    "ignore": [
     [
-     "shop-37",
-     24.3,
-     25.9
+     "shop-28",
+     0.8,
+     1.6
     ]
    ]
   },
@@ -1116,7 +1123,7 @@
   {
    "id": "tape-pocket",
    "type": "choice",
-   "q": "A man puts a roll of tape in his jeans. Which pocket does it go in?",
+   "q": "A man puts a small beige dome on a white base in his jeans. Which pocket does it go in?",
    "views": [
     [
      [
@@ -1775,7 +1782,7 @@
    "route": "written",
    "options": [
     "A flat red packet",
-    "A roll of tape",
+    "A small beige dome on a white base",
     "A white box",
     "A clear water bottle",
     "An orange box"
@@ -1815,7 +1822,7 @@
    "options": [
     "A clear water bottle",
     "A computer mouse",
-    "A roll of tape",
+    "A small beige dome on a white base",
     "An orange box",
     "A red can"
    ],
@@ -2008,7 +2015,7 @@
     "A small white and orange box",
     "A black computer mouse",
     "A brown cardboard box",
-    "A roll of tape",
+    "A small beige dome on a white base",
     "A silver bottle"
    ],
    "rule": "If what's asked about never happened, the answer is \"didn't happen\"."

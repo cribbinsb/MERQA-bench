@@ -1,0 +1,127 @@
+{
+ "sequences": [
+  {
+   "id": "two-in-red",
+   "scope": [
+    [
+     "ceilidh-b"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_ceilidh",
+   "checked": "Worked out from the dancers' marked positions, and Claude looked at still frames of the moment, one every half to one and a half seconds.",
+   "parts": [
+    {
+     "type": "choice",
+     "q": "Where are the two dancers in red when the recording starts?",
+     "rule": "\"Top\" and \"bottom\" are those of the picture. Counted among the five couples.",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       0,
+       3.8
+      ]
+     ],
+     "options": [
+      "Second from the top",
+      "At the top",
+      "Third from the top",
+      "Fourth from the top",
+      "At the bottom"
+     ],
+     "clip": "ceilidh-b"
+    },
+    {
+     "type": "find_one",
+     "q": "Find when those two make an arch for the others to go under.",
+     "rule": "From when they've joined hands until they let go.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "at": [
+      [
+       51.1,
+       55.8
+      ]
+     ],
+     "in_words": "The two in red hold both hands at the bottom of the lines while the others go under their arms.",
+     "builds_on": [
+      1
+     ],
+     "clip": "ceilidh-b"
+    },
+    {
+     "type": "choice",
+     "q": "Just before the lines set off down the outside to that arch, where were the two in red?",
+     "rule": "\"Top\" and \"bottom\" are those of the picture. Counted among the five couples, and when they were last in two lines.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "at": [
+      [
+       44,
+       47.8
+      ]
+     ],
+     "options": [
+      "At the top",
+      "Second from the top",
+      "Third from the top",
+      "Fourth from the top",
+      "At the bottom"
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "clip": "ceilidh-b"
+    },
+    {
+     "type": "choice",
+     "q": "And where are they when the recording ends?",
+     "rule": "\"Top\" and \"bottom\" are those of the picture. Counted among the five couples.",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "follow"
+     ],
+     "at": [
+      [
+       91,
+       97
+      ]
+     ],
+     "options": [
+      "At the bottom",
+      "At the top",
+      "Second from the top",
+      "Third from the top",
+      "Fourth from the top"
+     ],
+     "builds_on": [
+      1
+     ],
+     "clip": "ceilidh-b"
+    }
+   ]
+  }
+ ]
+}

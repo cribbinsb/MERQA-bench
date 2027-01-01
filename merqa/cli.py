@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, suspects, verify
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, suspects, table, verify
 from .data import Dataset, read_json, write_json
 from .score import alone, compare, score_all
 from .taxonomy import AXES, OWN_TRACK, PROFILES, place, supported
@@ -243,6 +243,10 @@ def cmd_export(a):
         out[-1].update(id=codes.questions[q["id"]], **{k: codes.text(q[k]) for k in ("question", "rule") if q.get(k)})
         if q.get("options"):
             out[-1]["options"] = {k: codes.text(v) for k, v in q["options"].items()}
+        if t := q.get("table"):
+            name = f"tables/{codes.questions[q['id']]}.csv"
+            out[-1]["table"] = {"title": t["title"], "about": codes.text(t["about"]), "file": name, "columns": ["row", *t["columns"]], "n_rows": len(t["rows"])}
+            table.save(t, Path(a.out, name))
         if q.get("picture"):
             x, secret = pictures[q["id"]], "hidden" in q["picture"]
             out[-1]["picture"] = {} if secret else {**x, "clip": codes.clips[x["clip"]]}
