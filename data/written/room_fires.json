@@ -382,7 +382,7 @@
    "steps": [
     "find",
     "find",
-    "calculate"
+    "compare"
    ],
    "rule": "Answer in minutes, from the first flame to the last.",
    "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
@@ -476,7 +476,7 @@
    ],
    "steps": [
     "find",
-    "explain"
+    "describe"
    ],
    "checked": "Claude looked at stills a second apart round the answer, and at others from the whole recording."
   },
@@ -749,6 +749,7 @@
    "origin": "room_fires",
    "clip": "room-q",
    "value": "no",
+   "complete": "watched",
    "at": [
     [
      126,

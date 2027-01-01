@@ -15,6 +15,7 @@ same moment, "views" does the same with [[clip, start, end], ...] for each momen
 "origin" names the entry in data/origins.json, if it isn't the source's own. "checked" says how the writer checked the answer.
 Or "scope" lists the footage to search, as [clip] or [clip, start, end].
 "loudness" says how loud an added sound is over the background, in decibels, for the synthetic recordings.
+For a count, "evidence": "any" means that the moments only say where to look, and aren't the things counted.
 "label" is the question's id in the set it was made from, and "split" the part of that set it was in.
 For choice, "options" has the right answer first; it's shuffled here.
 
@@ -119,6 +120,8 @@ def add(out, d):
             ans["value"] = x["value"]
         if x.get("all"):
             ans["evidence"] = "all"
+        elif x.get("evidence"):
+            ans["evidence"] = x["evidence"]
         if x.get("unit"):
             q["unit"] = x["unit"]
         ans |= {k: x[k] for k in ("within", "accept", "reject", "ordered") if k in x}

@@ -120,6 +120,7 @@
    "origin": "trauma_room",
    "clip": "theatre-a",
    "value": "no",
+   "complete": "watched",
    "at": [
     [
      33,
@@ -187,7 +188,7 @@
    "steps": [
     "find",
     "find",
-    "calculate"
+    "compare"
    ],
    "rule": "Answer in seconds. A foot or an arm at the edge of the picture doesn't count as somebody in view.",
    "checked": "Claude looked at large stills through the whole recording and close together round the answer. The dataset's own labels of gowns and gloves, one for each second, agree."
@@ -203,6 +204,7 @@
    "origin": "trauma_room",
    "clip": "theatre-a",
    "value": 3,
+   "evidence": "any",
    "at": [
     [
      84,
@@ -231,6 +233,7 @@
    "origin": "trauma_room",
    "clip": "theatre-b",
    "value": 3,
+   "evidence": "any",
    "at": [
     [
      48,
@@ -375,6 +378,7 @@
    "origin": "trauma_room",
    "clip": "theatre-c",
    "value": "no",
+   "complete": "watched",
    "at": [
     [
      184,
@@ -459,6 +463,7 @@
    "origin": "trauma_room",
    "clip": "theatre-d",
    "value": 2,
+   "evidence": "any",
    "at": [
     [
      128,
