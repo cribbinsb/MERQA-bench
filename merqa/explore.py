@@ -8,7 +8,7 @@ import json
 import shutil
 import subprocess
 import threading
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -18,7 +18,7 @@ from urllib.parse import unquote, urlparse
 from . import hide, join, picture
 from .data import Dataset, read_json
 from .history import History
-from .taxonomy import OWN_TRACK, place
+from .taxonomy import OWN_TRACK, answer_kind, needs, place
 
 WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
@@ -33,6 +33,7 @@ WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
 WARN = {"police": "Real police body-camera footage. It includes shootings, injured people, people being held down and handcuffed, and people in distress."}
 RECORDS = "https://huggingface.co/datasets/MERQA-bench/police-records/resolve/main/"  # the police records are kept apart from the other footage
+PIECE = 50  # questions in one file, so that opening one doesn't fetch its whole source
 YOUTUBE = {"minerva", "police"}  # on a public site, played by YouTube itself
 OUR_FILE_NAMES = {"wildtrack": "The video of {camera}. We use two minutes of it"}  # our copies don't have the publisher's names
 NOT_IN_BROWSERS = {"kabr"}  # the originals' encoding; the converted copies are fine
@@ -123,12 +124,31 @@ def added(folder):
     return out
 
 
+def chosen(ds, past):
+    """The copy of each question that's shown first: the one whose check went best. A conversation is the exception. It's the one over the most footage, which a normal run asks."""
+    past.mark(ds)
+    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers)))
+    best = hide.one_each(ds, checked=True)
+    return {i for i, q in usual.questions.items() if q.get("sequence")} | {i for i, q in best.questions.items() if not q.get("sequence")}
+
+
+def welcome(rows):
+    """The counts on the front page, worked out from the questions so that they're always right."""
+    main, n = [r for r in rows if r["main"]], lambda x: f"{x:,}"
+    of, groups = Counter(r["asked_as"] for r in main), {k: len({r["seq"]["id"] for r in main if r["asked_as"] == k}) for k in ("multi", "hard")}
+    kinds = [(of["single"], "Standalone questions", ""), (of["multi"], "Parts of multi-part questions", f"{n(groups['multi'])} in all"), (of["hard"], "Parts of hard conversations", f"{n(groups['hard'])} in all"), (of["transcribe"], "Transcriptions", ""), (of["alert"], "Standing alerts", "")]
+    kinds = "".join(f"<div><dt>{what}{f' <small>{note}</small>' if note else ''}</dt><dd>{n(k)}</dd></div>" for k, what, note in kinds if k)
+    again = f"<p>Another {n(len(rows) - len(main))} ask the same things over other footage.</p>" if len(rows) > len(main) else ""
+    return {"count": n(len(main)), "kinds": kinds, "again": again,
+            "most": f"{int(max((r['h'] for r in main), default=0)):,}", "model": n(sum("model" in r["checked"] for r in main)), "person": n(sum("person" in r["checked"] for r in main)) if any("person" in r["checked"] for r in main) else "none"}
+
+
 def build(questions, sources, out, media=None, originals=None, url=None, published=None):
     parts = set(Path(questions).resolve().parts)
     if not parts & OPEN:
         raise SystemExit(f"This site shows the answers, so it only takes questions from a folder called {' or '.join(sorted(OPEN))}")
     ds, one = Dataset.load(questions, sources), Dataset.load(questions, sources)
-    main = set(hide.one_each(History(Path(sources).parent).mark(one), checked=True).questions)
+    main = chosen(one, History(Path(sources).parent))
     labels, files, public = ds.labels(), where(ds, media, originals, bool(url), published), bool(url)
     past, family = History(Path(sources).parent), defaultdict(list)
     for i in ds.questions:
@@ -148,9 +168,9 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             if files[pick]["local"]:
                 stills[pick] = files[pick]
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
-                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "needs": q["taxonomy"]["needs"], "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
+                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "similar": round(at["similar_hours"], 5), "format": at["format"], "answer": answer_kind(q, a), "needs": needs(q), "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
                          "main": i in main, "asked_as": q.get("level") or "multi" if q.get("sequence") else q["type"] if q["type"] in OWN_TRACK else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
-                         "cant": a.get("value") == "cant_tell", "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
+                         "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
             d = {k: q[k] for k in ("options", "rule", "scope", "now", "unit") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence", "accept", "reject", "within", "ordered") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
@@ -170,6 +190,10 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
                 d["reviews"] = [{k: v for k, v in r.items() if k != "question" and v} | {"version": r["version"]} for r in past.reviews[i]]
             if len(kin := family[root(ds, i)]) > 1:
                 d["kin"] = [k for k in kin if k != i]
+            d["scope"] = [{**e, "file": short(e["collection"])} if "collection" in e else e for e in d["scope"]]
+            d["sets"] = sorted({ds.clips[c]["dataset"] for c in [*clips, *([d["picture"]["clip"]] if d.get("picture", {}).get("clip") else [])]})
+            if q.get("nest"):  # a check belongs to the amount of footage it was done over
+                rows[-1]["own"] = q["nest"]
             details[source][i] = d
     clips = {}
     for c in sorted(used):
@@ -188,19 +212,36 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
                 f.unlink()
     shutil.copytree(WEB, out, dirs_exist_ok=True)
 
-    stamp = hashlib.sha256()
+    stamp, saved = hashlib.sha256(), set()
 
     def save(name, value):
-        text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+        text, f = json.dumps(value, ensure_ascii=False, separators=(",", ":")), out / "data" / name
         stamp.update(text.encode())
-        (out / "data" / name).write_text(text)
+        f.parent.mkdir(exist_ok=True)
+        f.write_text(text)
+        saved.add(f)
+    at = {}
     for s, d in details.items():
-        save(f"{s}.json", d)
-    save("clips.json", clips)
+        for n, i in enumerate(d):
+            at[i] = f"{s}-{n // PIECE}"
+        for n in range(0, len(d), PIECE):
+            save(f"questions/{s}-{n // PIECE}.json", dict(list(d.items())[n:n + PIECE]))
+    for r in rows:
+        r["file"] = at[r["id"]]
+    for s in sorted({v["d"] for v in clips.values()}):
+        save(f"clips/{s}.json", {c: v for c, v in clips.items() if v["d"] == s})
+    for c in cols:
+        save(f"scopes/{short(c)}.json", ds.collections[c])
     save("origins.json", past.origins)
     save("verifiers.json", past.verifiers)
-    save("collections.json", {c: ds.collections[c] for c in sorted(cols)})
     save("index.json", {"labels": labels, "stamp": stamp.hexdigest()[:12], "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/", "r": RECORDS}, "questions": rows})
+    for f in (out / "data").rglob("*.json"):  # from an earlier build
+        if f not in saved:
+            f.unlink()
+    page = (WEB / "index.html").read_text()
+    for k, v in welcome(rows).items():
+        page = page.replace("{{" + k + "}}", v)
+    (out / "index.html").write_text(page)
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)
     print(f"{len(rows)} questions, {len(used)} clips, {ready} of them ready to play, written to {out}")
     return {(k, f) for x in files.values() for k, f in [(x["kind"], x["file"]), tuple((x["sound"] or ":").split(":", 1))] if k in ("s", "o")}, stills, clips, shots

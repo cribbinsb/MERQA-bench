@@ -97,9 +97,9 @@ def test_nobody_is_told_where_a_hidden_picture_is_from(tmp_path):
     assert "picture_from" in h.log["t-1"][-1]["was"]
     _, stills, shown, shots = explore.build(tmp_path / "data/candidates", tmp_path / "data/sources", tmp_path / "site", media=tmp_path / "media", url="https://x")
     explore.pictures(stills, shown, shots, tmp_path / "site")
-    site = "".join(f.read_text() for f in (tmp_path / "site/data").glob("*.json"))
+    site = "".join(f.read_text() for f in (tmp_path / "site/data").rglob("*.json"))
     assert set(shown) == {"secret-clip"} and "picture_from" not in site and '"other"' not in site and "g.mp4" not in site
-    for f in (tmp_path / "e" / told["picture"]["file"], tmp_path / "site" / read_json(tmp_path / "site/data/t.json")["t-1"]["picture"]["file"]):
+    for f in (tmp_path / "e" / told["picture"]["file"], tmp_path / "site" / read_json(tmp_path / "site/data/questions/t-0.json")["t-1"]["picture"]["file"]):
         w, height = map(int, subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout.split(","))
         assert w < 160 and height < 160 and colour(f)[0] > 200  # cut close
         assert "g.mp4" not in str(f) and b"g.mp4" not in f.read_bytes()
