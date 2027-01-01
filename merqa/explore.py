@@ -24,11 +24,11 @@ WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
     "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
-    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
+    "edinburgh_ceilidh": "Edinburgh ceilidh", "edinburgh_office": "Edinburgh offices", "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD",
     "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
-SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
+SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "edinburgh_office-safety", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
@@ -126,11 +126,12 @@ def added(folder):
 
 
 def chosen(ds, past):
-    """The copy of each question that's shown first: the one whose check went best. A conversation is the exception. It's the one over the most footage, which a normal run asks."""
+    """The copy of each question that's shown first: the one over the most footage, which is what a normal run asks. Where the footage was also stopped early, it's the one whose check went best."""
     past.mark(ds)
-    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers)))
-    best = hide.one_each(ds, checked=True)
-    return {i for i, q in usual.questions.items() if q.get("sequence")} | {i for i, q in best.questions.items() if not q.get("sequence")}
+    short = {root(ds, i) for i, a in ds.answers.items() if a.get("provenance", {}).get("source") == "cuts"}
+    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers))).questions
+    family = {i: root(ds, i) for i in ds.questions}
+    return {i for i in usual if family[i] not in short} | {i for i in hide.one_each(ds, checked=True).questions if family[i] in short}
 
 
 def welcome(rows):

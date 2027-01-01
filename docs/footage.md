@@ -22,6 +22,8 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [KABR](https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos) | 11 | CC0 | Yes |
 | [MOT17](https://motchallenge.net/data/MOT17/) and [MOT20](https://motchallenge.net/data/MOT20/), crowds | 0.1 | CC BY-NC-SA 3.0. We leave out two clips that came from elsewhere, MOT17-02 and MOT17-05 | By hand. They come as pictures, and `merqa/build/mot.py --videos` makes them into videos |
 | [Street Scene](https://zenodo.org/records/10870472), one street from an upstairs window | 3.8 | CC BY-SA 4.0 | By hand. It comes as pictures, and `merqa/build/streetscene.py --videos` makes them into videos |
+| [Office monitoring](https://homepages.inf.ed.ac.uk/rbf/OFFICEDATA/), University of Edinburgh: 20 days in four people's offices | 143.9 | CC BY-NC-SA 3.0. **Our converted copies are under it too.** The people in it agreed to be recorded | By hand. It comes as pictures, and `merqa/build/edinburgh.py --office` makes them into videos. See [below](#edinburgh) |
+| [Ceilidh](https://homepages.inf.ed.ac.uk/rbf/CEILIDHDATA/), University of Edinburgh: 16 dances from above | 0.3 | CC BY-NC-SA 3.0. **Our converted copies are under it too** | By hand. Unpack `alldata.tar`, and `merqa/build/edinburgh.py --ceilidh` makes it into videos |
 | Seven city walks and four drives from [Wikimedia Commons](https://commons.wikimedia.org/): POPtravel (Bamberg, Bangkok, Berlin, Düsseldorf, Gdańsk, Toledo, Zielona Góra), Relaxing Roads 4K (Kraków), smaug4242 (Croatia to Slovenia), Renato Lozinšek (Ljubljana) and brownpau (Virginia) | 9.9 | CC BY 3.0. Commons' reviewers confirmed each licence | By hand, from each clip's `page`. Kraków and Zielona Góra are Commons' own 1080p copies |
 | 36 videos from [Wikimedia Commons](https://commons.wikimedia.org/): railway stations, a yard, trains and trams, a canal lock, a road race, a parade, a night-time crowd, a sports hall, a garden camera, four short clips from cameras at homes and a junction, sailing ships, a vehicle fire filmed from a helmet, a city walk, and nine drives and rides | 16.3 | CC BY 3.0, and CC BY 4.0 for `ride-elevated`. Commons' reviewers confirmed each licence. `CITATIONS.md` names the authors | By hand, from each clip's `page`. Fifteen are Commons' own 720p or 1080p copies |
 | 38 more videos from [Wikimedia Commons](https://commons.wikimedia.org/), most of them filmed by the people who uploaded them: protests and parades, trams, trolleybuses, goods trains, a cave railway and a train going aboard a ship, a building site, locks, workshops, a beehive, a sugar cane field, a judo hall, drives and three long city walks | 12.8 | Each video's own licence, in its entry: mostly CC BY-SA 4.0, the rest CC BY-SA 3.0, CC BY 3.0 or CC0. **The share-alike videos, and our converted copies of them, stay under that same licence.** `CITATIONS.md` names the authors | By hand, from each clip's `page`. 21 are Commons' own smaller copies |
@@ -51,6 +53,16 @@ The repository holds no video. Smaller copies of every source we can share are o
 This table is our reading, not legal advice. Check the publisher's terms before you use or share footage. Some of it shows real incidents, including police use of force.
 
 If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
+
+## Edinburgh
+
+**Offices.** There's about one picture a second, and each is named with the time it was taken. Our videos have one for every second of the day, so a second of video is a second of real time, and a clip's `start_utc` gives the rest. About one second in ten has no picture, and the one before is held. Once it's held for a minute. Longer breaks, on 20 and 29 April, start a new video. We left out six stray pictures at the end of 19 February. The publisher's own videos leave the gaps out, so times in those are different.
+
+The names don't say which time zone they're in. We took them as the time on the wall in Edinburgh, which was an hour ahead of UTC in April.
+
+The falls look acted. Don't use the footage to work out who anyone is or how they work.
+
+**Ceilidh.** The pictures come unevenly, about 4.5 a second. Each file keeps the time it was saved, in whole seconds, and that agrees with the clock in the picture. We spread the pictures from each second evenly over it, so times can be out by about 0.2 seconds. Our videos play at the dance's real speed. The publisher's play about twice as fast. The clock in the picture shows a date in 1970, which is wrong.
 
 ## Police records
 
