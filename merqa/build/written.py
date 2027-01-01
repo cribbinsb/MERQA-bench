@@ -86,7 +86,7 @@ def add(out, d):
     """Add a file's questions to a source whose clips are already known."""
     cat, groups = {c: v["category"] for c, v in out.ds.clips.items()}, {}
     if any(x.get("wide") for x in d["questions"]) and len(cat) > 50:
-        out.ds.collections[f"{out.source}-all"] = list(cat)
+        out.ds.collections.setdefault(f"{out.source}-all", list(cat))  # a builder's own list may be in another order, which older questions rely on
     for name, ids in d.get("sets", {}).items():
         out.ds.collections[f"{out.source}-{name}"] = ids
     for x in d["questions"]:
