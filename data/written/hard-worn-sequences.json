@@ -8,7 +8,7 @@
     "2000-01-04"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. It differed on part 2, which asked for the bite itself. That's never clearly seen, so the part now asks when it was first spoken of.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. At 16:27:48 somebody else asks why it only bites them. The published transcript, from three people's recordings, says that's Jake.",
    "parts": [
     {
      "type": "short_answer",
@@ -170,35 +170,11 @@
     "2000-01-03"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 1 was tightened, because a dark grill is also seen later with nothing said.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. Part 1 then came second, after one about the fire going out that was dropped as too hard to hear, so its wording is a little different now.",
    "parts": [
     {
-     "type": "find_one",
-     "q": "On day 3, somebody goes to check the barbecue fire and says it's completely out, and Jake says there isn't a spark left. When do they say so?",
-     "rule": "Give the moment as a range on any of the six people's recordings that was running then.",
-     "in_words": "Shure says the fire is completely out, and Jake that not a spark is left",
-     "at_utc": [
-      "2000-01-03T20:30:25Z",
-      "2000-01-03T20:30:36Z"
-     ],
-     "seen_on": [
-      "ego-jake-3-20000000"
-     ],
-     "within": 15,
-     "needs": [
-      "image",
-      "motion",
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow"
-     ],
-     "combine": false
-    },
-    {
      "type": "short_answer",
-     "q": "What had Jake already ordered to get it going?",
+     "q": "On the evening of day 3, what does Jake order to get the barbecue fire going?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "A bottle of alcohol",
      "accept": [
@@ -223,12 +199,9 @@
      ],
      "steps": [
       "find",
-      "find"
+      "follow"
      ],
-     "combine": false,
-     "builds_on": [
-      1
-     ]
+     "combine": false
     },
     {
      "type": "count",
@@ -255,7 +228,7 @@
      ],
      "combine": false,
      "builds_on": [
-      2
+      1
      ]
     },
     {
@@ -293,7 +266,7 @@
      ],
      "combine": false,
      "builds_on": [
-      2
+      1
      ]
     },
     {
@@ -328,7 +301,7 @@
      ],
      "combine": false,
      "builds_on": [
-      2
+      1
      ]
     }
    ]
@@ -341,7 +314,7 @@
     "2000-01-03"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -508,7 +481,7 @@
     "2000-01-01"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "find_one",
@@ -642,7 +615,7 @@
    "only": [
     "hdepic-p01-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 5 now says \"in these recordings\", as it only never happens because they stop.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. \"In these recordings\" was added to part 5 afterwards, as it only never happens because they stop.",
    "parts": [
     {
      "type": "count",
@@ -803,7 +776,7 @@
    "only": [
     "hdepic-p09-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. On part 2 it gave the pouring from a jug, a minute after a little was tipped in from a bowl, which is hard to see. The part now asks about the jug. Part 5 now gives its start.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -975,7 +948,7 @@
    "only": [
     "hdepic-p02-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 5 now says \"in these recordings\", as it only never happens because they stop.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. For the part that asks about something that didn't happen, Claude looked at a still every 4 to 8 seconds of everything it covers. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. \"In these recordings\" was added to part 5 afterwards, as it only never happens because they stop.",
    "parts": [
     {
      "type": "short_answer",
@@ -1145,7 +1118,7 @@
    "only": [
     "comind-4fbe9724-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part. Part 3 now says \"in these recordings\", as it only never happens because they stop.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. \"In these recordings\" was added to part 3 afterwards, as it only never happens because they stop.",
    "parts": [
     {
      "type": "short_answer",
@@ -1241,7 +1214,7 @@
    "only": [
     "comind-5533b1d7-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to parts 2 to 4. On part 1 it said 398 seconds, taking the fish to go back in at about 1600 s. Stills every second show it sliding off the plate at 1555 to 1558 s, and only an empty plate at 1600 s, so the answer stands. Part 4's rule now says what counts as a different thing.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part but those named here. On part 1 one said 398 seconds, taking the fish to go back in at about 1600 s. Stills every second show it sliding off the plate at 1555 to 1558 s, and only an empty plate at 1600 s, so the answer stands.",
    "parts": [
     {
      "type": "duration",
@@ -1402,7 +1375,7 @@
    "only": [
     "comind-9a667685-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. For the part that asks about something that didn't happen, Claude looked at a still every 4 seconds of everything it covers, on both cameras. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 3 now says \"in these recordings\", as it only never happens because they stop. Part 2 now gives its start and end.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, on both cameras. What people say comes from Gemini's transcript, and a second speech recogniser was run over the same parts. Nobody has listened to it yet. For the part that asks about something that didn't happen, Claude looked at a still every 4 seconds of everything it covers, on both cameras. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. \"In these recordings\" was added to part 3 afterwards, as it only never happens because they stop. The white bowl was added to part 2 afterwards, to say which pouring is meant.",
    "parts": [
     {
      "type": "short_answer",
@@ -1435,7 +1408,7 @@
     },
     {
      "type": "duration",
-     "q": "The pan of melted chocolate is taken off the heat and set down on a board. About how many minutes later does anything start being poured into it?",
+     "q": "The pan of melted chocolate is taken off the heat and set down on a board. About how many minutes later does the first thing start being poured into it, from a white bowl?",
      "rule": "Answer in minutes.",
      "value": 7,
      "unit": "minutes",
@@ -1497,7 +1470,7 @@
     "notsofar-mtg-3204",
     "notsofar-mtg-3205"
    ],
-   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Its answers to the reworded parts 2 and 5 were the same before the change. In part 5, the published transcript has \"since the robot is also trained\" and two speech recognisers have \"if\".",
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. In part 4, the published transcript has \"since the robot is also trained\" and two speech recognisers have \"if\".",
    "parts": [
     {
      "type": "short_answer",
@@ -1527,39 +1500,6 @@
       "follow"
      ],
      "combine": false
-    },
-    {
-     "type": "short_answer",
-     "q": "Several of them don't want it to have a head. Somebody says it should have \"just\" one thing, \"not a face\". What?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "A screen",
-     "accept": [
-      "screen|display|monitor"
-     ],
-     "reject": [
-      "oven|tray"
-     ],
-     "views": [
-      [
-       [
-        "notsofar-mtg-32050",
-        266,
-        281
-       ]
-      ]
-     ],
-     "needs": [
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "follow",
-      "compare"
-     ],
-     "combine": false,
-     "builds_on": [
-      1
-     ]
     },
     {
      "type": "short_answer",
@@ -1628,7 +1568,7 @@
      ],
      "combine": false,
      "builds_on": [
-      3
+      2
      ]
     },
     {
@@ -1672,7 +1612,7 @@
     "notsofar-mtg-3204",
     "notsofar-mtg-3205"
    ],
-   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. The published transcript, written by people, names the same speaker in parts 1, 2, 3 and 5. Part 4 was replaced, as two answers could be defended.",
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. The published transcript, written by people, names the same speaker in parts 1, 2, 3 and 5.",
    "parts": [
     {
      "type": "short_answer",
@@ -1827,7 +1767,7 @@
     "notsofar-mtg-3204",
     "notsofar-mtg-3205"
    ],
-   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 2 was replaced, as two answers could be defended.",
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -1947,7 +1887,7 @@
     "notsofar-mtg-3204",
     "notsofar-mtg-3205"
    ],
-   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. It differed on part 3, where \"didn't happen\" fitted as well as \"can't tell\", so that part was replaced.",
+   "checked": "Claude read the transcripts of all these meetings that people made for the dataset. A second speech recogniser was run over the meetings the answers rest on. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. \"What was recorded of\" was added to part 3 afterwards, as the recording stops before the interview ends.",
    "parts": [
     {
      "type": "count",
@@ -2014,7 +1954,7 @@
     },
     {
      "type": "find_one",
-     "q": "At what point in the interview are they told what the job pays?",
+     "q": "In what was recorded of the interview, when are they told what the job pays?",
      "rule": "Give the moment as a range on the recording.",
      "complete": "watched",
      "needs": [
@@ -2097,7 +2037,7 @@
    "only": [
     "holo-z106-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 5 asked where the capsule was tipped. It pointed out that the capsule bounces out onto the floor, which stills every 0.15 seconds confirm, so the question and answer were corrected. Part 1 was tightened.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. Part 5 first asked where the capsule was tipped, and one pointed out that it bounces out onto the floor. Stills every 0.15 seconds confirm it, so the question and answer were corrected, and then answered afresh.",
    "parts": [
     {
      "type": "short_answer",
@@ -2260,7 +2200,7 @@
    "only": [
     "l2d-1-250"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 8 seconds of the whole drive. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part that hasn't been reworded since. Part 4's answer stands, but another lorry with no container came first, so the wording was tightened.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 8 seconds of the whole drive. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -2339,40 +2279,6 @@
      ]
     },
     {
-     "type": "short_answer",
-     "q": "Not every lorry it sees there has a container on. What colour is the first container that's driven past it?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "Green",
-     "accept": [
-      "green"
-     ],
-     "reject": [
-      "white|red|blue"
-     ],
-     "views": [
-      [
-       [
-        "l2d-1-250",
-        774,
-        779
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find",
-      "follow",
-      "describe"
-     ],
-     "combine": false,
-     "builds_on": [
-      3
-     ]
-    },
-    {
      "type": "find_one",
      "q": "When does it pull up for the last time, in a back lane behind a small red car?",
      "rule": "Give the moment as a range on the recording.",
@@ -2409,7 +2315,7 @@
    "only": [
     "walk-gdansk"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "find_one",
@@ -2549,7 +2455,7 @@
    "only": [
     "walk-toledo"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "find_one",
@@ -2664,7 +2570,7 @@
    "only": [
     "walk-berlin"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "find_one",
@@ -2791,7 +2697,7 @@
    "only": [
     "visit-body"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on. Two speech recognisers were run over the whole recording. Nobody has listened to it yet. A second copy of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. It gave the same answer to every part.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on. Two speech recognisers were run over the whole recording. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -2946,7 +2852,7 @@
     "2000-01-06"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "count",
@@ -3116,7 +3022,7 @@
     "2000-01-06"
    ],
    "rule": "The six people are Jake, Alice, Tasha, Lucia, Katrina and Shure. They wear the cameras and call each other by these names. Anyone else is a visitor. Day 1 is 1 January 2000.",
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the captions and transcript that come with the dataset. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. In part 3 the word isn't easy to hear. The published transcript has it as 怨恨, grudges or resentment, in four people's recordings.",
    "parts": [
     {
      "type": "short_answer",
@@ -3246,43 +3152,6 @@
      "builds_on": [
       1
      ]
-    },
-    {
-     "type": "count",
-     "q": "Before that, sets of pressed-flower bookmarks and postcards were sold. How many coins did the first two sets fetch together?",
-     "rule": "Give a whole number.",
-     "value": 7,
-     "any": true,
-     "views": [
-      [
-       [
-        "ego-jake-6-16322704",
-        865,
-        902
-       ]
-      ],
-      [
-       [
-        "ego-jake-6-16322704",
-        965,
-        1012
-       ]
-      ]
-     ],
-     "complete": "watched",
-     "needs": [
-      "speech"
-     ],
-     "steps": [
-      "find",
-      "find",
-      "count",
-      "order"
-     ],
-     "combine": false,
-     "builds_on": [
-      4
-     ]
     }
    ]
   },
@@ -3292,7 +3161,7 @@
    "only": [
     "hdepic-p05-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -3363,40 +3232,6 @@
      ]
     },
     {
-     "type": "short_answer",
-     "q": "On the first of those days, what do they spoon onto it from a jar once it's hot?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "Aubergine pickle",
-     "accept": [
-      "pickle|pickles|relish|chutney|aubergine|brinjal"
-     ],
-     "reject": [
-      "yoghurt|yogurt|mango|jam"
-     ],
-     "views": [
-      [
-       [
-        "hdepic-p05-08",
-        240,
-        256
-       ]
-      ]
-     ],
-     "needs": [
-      "image",
-      "motion"
-     ],
-     "steps": [
-      "find",
-      "follow",
-      "describe"
-     ],
-     "combine": false,
-     "builds_on": [
-      2
-     ]
-    },
-    {
      "type": "count",
      "q": "On the last of those days, how many times does the plate go into the microwave?",
      "rule": "Give a whole number.",
@@ -3440,7 +3275,7 @@
    "only": [
     "hdepic-p05-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -3576,12 +3411,12 @@
    "only": [
     "hdepic-p07-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's narrations of every recording in that kitchen. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded. The rule of part 1 afterwards got a sentence on what to count.",
    "parts": [
     {
      "type": "count",
      "q": "Someone spoons balls of cookie dough onto two trays. How many balls go into the oven altogether?",
-     "rule": "Give a whole number.",
+     "rule": "Give a whole number. Count the balls standing on the trays as they go in, not the spoonfuls.",
      "value": 16,
      "any": true,
      "views": [
@@ -3714,7 +3549,7 @@
    "only": [
     "holo-r085-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -3868,7 +3703,7 @@
    "only": [
     "holo-z022-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at the dataset's notes and transcripts of this person's recordings. A second speech recogniser was run over what people say. Nobody has listened to it yet. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -4011,7 +3846,7 @@
    "only": [
     "drive-plitvice"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole drive.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole drive. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -4049,7 +3884,9 @@
      "rule": "Answer in a few words, with one answer only.",
      "value": "A petrol station with parking for lorries",
      "accept": [
-      "petrol|gas|fuel|filling|service|services|station|garage|rest"
+      "petrol|gas|fuel|filling|service|services|station|garage|rest|area|parking|forecourt",
+      "truck stop",
+      "lorry park"
      ],
      "reject": [
       "border|hotel|supermarket"
@@ -4155,7 +3992,7 @@
    "only": [
     "l2d-0-470"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 8 seconds of the whole drive.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 8 seconds of the whole drive. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "short_answer",
@@ -4272,7 +4109,7 @@
    "only": [
     "walk-dusseldorf"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part as it's now worded.",
    "parts": [
     {
      "type": "find_one",
@@ -4413,7 +4250,7 @@
    "only": [
     "walk-bangkok"
    ],
-   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk.",
+   "checked": "Claude looked at still frames, every 1 to 15 seconds, of the moments each answer rests on, and at a still every 10 seconds of the whole walk. Other copies of Claude, from the same model family as the writer and so not an independent check, answered these questions without seeing the answers. They gave the same answer to every part but those named here. No blind answer on this version of part 2.",
    "parts": [
     {
      "type": "find_one",
@@ -4440,32 +4277,28 @@
      "combine": false
     },
     {
-     "type": "short_answer",
-     "q": "Which country's flags are flying beside it?",
-     "rule": "Answer in a few words, with one answer only.",
-     "value": "Thailand",
-     "accept": [
-      "thailand|thai"
-     ],
-     "reject": [
-      "netherlands|dutch|france|costa"
-     ],
+     "type": "count",
+     "q": "How many flags are flying from the poles beside it?",
+     "rule": "Give a whole number.",
+     "value": 3,
+     "any": true,
      "views": [
       [
        [
         "walk-bangkok",
-        1244,
-        1270
+        1236,
+        1248
        ]
       ]
      ],
+     "complete": "watched",
      "needs": [
       "image",
       "motion"
      ],
      "steps": [
       "find",
-      "describe"
+      "count"
      ],
      "combine": false,
      "builds_on": [
