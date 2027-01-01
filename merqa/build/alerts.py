@@ -17,7 +17,7 @@ from pathlib import Path
 from ..data import read_json, write_json
 from .common import Out
 
-SOURCES = ("meva", "multisensor_home", "l2d", "streetscene")
+SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "edinburgh_office")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 

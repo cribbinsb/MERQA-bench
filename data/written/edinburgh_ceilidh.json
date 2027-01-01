@@ -388,7 +388,8 @@
     "count"
    ],
    "wide": true,
-   "value": 5
+   "value": 5,
+   "complete": "watched"
   },
   {
    "id": "red-bottom",
@@ -411,7 +412,8 @@
     "count"
    ],
    "wide": true,
-   "value": 5
+   "value": 5,
+   "complete": "watched"
   },
   {
    "id": "already-going",
@@ -432,7 +434,8 @@
     "count"
    ],
    "wide": true,
-   "value": 1
+   "value": 1,
+   "complete": "watched"
   },
   {
    "id": "red-finish",
@@ -481,13 +484,8 @@
     "count"
    ],
    "clip": "ceilidh-a",
-   "at": [
-    [
-     17.3,
-     30.3
-    ]
-   ],
-   "value": 3
+   "value": 3,
+   "complete": "watched"
   },
   {
    "id": "wheel-way",
@@ -549,7 +547,8 @@
      28.1
     ]
    ],
-   "value": 2
+   "value": 2,
+   "complete": "watched"
   },
   {
    "id": "wheel-long",
@@ -715,7 +714,8 @@
     "count"
    ],
    "clip": "ceilidh-h",
-   "value": 3
+   "value": 3,
+   "complete": "watched"
   },
   {
    "id": "joins-line",
@@ -795,13 +795,8 @@
     "count"
    ],
    "clip": "ceilidh-f",
-   "at": [
-    [
-     5.9,
-     11.2
-    ]
-   ],
-   "value": 4
+   "value": 4,
+   "complete": "watched"
   }
  ]
 }
