@@ -23,11 +23,12 @@ from .taxonomy import OWN_TRACK, answer_kind, needs, place
 WEB = Path(__file__).parent / "web"
 OPEN = {"candidates", "development"}
 NAMES = {
-    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "hard": "Hard conversations", "haystack": "Mixed haystacks",
-    "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
+    "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
+    "edinburgh_ceilidh": "Edinburgh ceilidh", "edinburgh_office": "Edinburgh offices", "hdepic": "HD-EPIC", "holoassist": "HoloAssist", "juelich": "Queues and crowds from above", "kabr": "KABR", "l2d": "L2D", "meva": "MEVA", "meva_uav": "MEVA drones", "mf2": "MF2 films", "minerva": "MINERVA", "mnnit": "MNNIT shop table", "mot": "MOT17 and MOT20",
     "multisensor_home": "MultiSensor-Home", "notsofar": "NOTSOFAR-1", "okutama": "Okutama-Action", "otw": "Out the Window", "pie": "PIE", "police": "Police videos", "policefile": "Police records", "reva": "ReVA", "roundabout": "RoundaboutHD",
-    "starss23": "STARSS23", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
+    "starss23": "STARSS23", "fire_alarms": "Fire alarms", "mixed_sounds": "Synthetic alarms and gunshots", "room_fires": "Test-room fires", "trauma_room": "Trauma room", "wildfires": "Wildfire cameras", "streetscene": "Street Scene", "toulouse": "Toulouse Campus", "transcribe": "Transcription", "wildtrack": "WILDTRACK",
 }
+SAFETY = {"factory", "caucafall", "gmdcsa", "sites-safety", "edinburgh_office-safety", "wildfires", "room_fires", "trauma_room", "fire_alarms", "mixed_sounds", "choose-commons_sharealike"}  # origins of the questions about safety. Their choose- and alerts- ones count too
 # On a public site these show the question and a link to the publisher, but no footage: their terms for the video are unclear, or it's distressing.
 WITHHELD = {"agentvid", "agh", "chad", "chicago", "wildtrack"}
 # These have no still, and don't load until the viewer has read this and chosen to watch.
@@ -125,11 +126,12 @@ def added(folder):
 
 
 def chosen(ds, past):
-    """The copy of each question that's shown first: the one whose check went best. A conversation is the exception. It's the one over the most footage, which a normal run asks."""
+    """The copy of each question that's shown first: the one over the most footage, which is what a normal run asks. Where the footage was also stopped early, it's the one whose check went best."""
     past.mark(ds)
-    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers)))
-    best = hide.one_each(ds, checked=True)
-    return {i for i, q in usual.questions.items() if q.get("sequence")} | {i for i, q in best.questions.items() if not q.get("sequence")}
+    short = {root(ds, i) for i, a in ds.answers.items() if a.get("provenance", {}).get("source") == "cuts"}
+    usual = hide.one_each(Dataset(ds.clips, ds.collections, dict(ds.questions), dict(ds.answers))).questions
+    family = {i: root(ds, i) for i in ds.questions}
+    return {i for i in usual if family[i] not in short} | {i for i in hide.one_each(ds, checked=True).questions if family[i] in short}
 
 
 def welcome(rows):
@@ -168,10 +170,10 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             if files[pick]["local"]:
                 stills[pick] = files[pick]
             rows.append({"id": i, "s": source, "q": q["question"], "type": q["type"], "category": q["category"], **{k: at[k] for k in ("devices", "understanding", "reasoning", "haystack", "asked_with", "verification")},
-                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "similar": round(at["similar_hours"], 5), "format": at["format"], "answer": answer_kind(q, a), "needs": needs(q), "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"),
+                         "h": round(at["hours"], 5), "n": at["n_devices"], "c": len(clips), "similar": round(at["similar_hours"], 5), "format": at["format"], "answer": answer_kind(q, a), "needs": needs(q), "steps": sorted(set(q["taxonomy"]["steps"])), "made": a["provenance"].get("route"), "topic": "safety" if {o := a["provenance"].get("origin") or "", o.removeprefix("choose-").removeprefix("alerts-")} & SAFETY else "rest",
                          "main": i in main, "asked_as": q.get("level") or "multi" if q.get("sequence") else q["type"] if q["type"] in OWN_TRACK else "single", **({"seq": q["sequence"]} if q.get("sequence") else {}), "play": round(sum(files[c]["kind"] is not None for c in clips) / len(clips), 3), "still": short(pick) if files[pick]["local"] else None,
                          "v": past.version(i), "added": when.get(i, 0), "checked": sorted({c["kind"] for c in at["checks"] if c["current"]}) or ["nothing"]})
-            d = {k: q[k] for k in ("options", "rule", "scope", "now", "unit") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence", "accept", "reject", "within", "ordered") if a.get(k) not in (None, [])}
+            d = {k: q[k] for k in ("options", "rule", "scope", "now", "unit", "table") if q.get(k) is not None} | {k: a[k] for k in ("events", "ignore", "value", "evidence", "accept", "reject", "within", "ordered") if a.get(k) not in (None, [])}
             d |= {"steps": q["taxonomy"]["steps"], "complete": a["provenance"].get("complete")}
             d |= {"from": {k: v for k, v in (("key", a["provenance"].get("origin")), ("id", a["provenance"].get("source_label")), ("checked", a["provenance"].get("checked"))) if v},
                   "log": [{k: {j: v for j, v in x[k].items() if j != "picture_from"} if k == "was" else x[k] for k in ("version", "date", "change", "by", "why", "was") if k in x} for x in past.log.get(i, [])]}

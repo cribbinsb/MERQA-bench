@@ -87,6 +87,7 @@ What the question itself is made of. This isn't about the footage: what has to b
 |---|---|
 | `text` | Only words |
 | `text_and_picture` | The question has a `picture`, such as "the thing outlined in the picture" |
+| `text_and_table` | The question has a `table` of times, such as a door's badge log |
 
 A sound or a video clip as part of a question would become new values here.
 
@@ -163,7 +164,7 @@ A system declares what it supports, once, before the run:
  "max_devices": 6, "max_haystack_hours": 10, "question_types": ["find_all", "find_first", "find_last", "choice", "yes_no"]}
 ```
 
-`"pictures": false` is for a system that can't be given a picture as part of a question.
+`"pictures": false` is for a system that can't be given a picture as part of a question, and `"tables": false` for one that can't be given a table.
 
 A question is in range only if the system supports everything it requires. The program decides this for whole kinds of question. Nobody can leave out individual questions.
 

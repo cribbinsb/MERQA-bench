@@ -233,6 +233,21 @@ def test_only_one_of_a_family_is_asked():
     assert len(one_each(ds).questions) == 2 and "d" in ds.questions
 
 
+def test_a_normal_run_asks_the_copy_over_the_most_footage():
+    from merqa.data import Dataset
+    from merqa.hide import one_each
+    clips = {c: {"id": c, "part": {"start": 0, "end": n}} for c, n in (("short", 10), ("long", 1000))}
+    scopes = {"a": ["short"], "b": ["long"], "c": ["short"], "d": ["short", "long"]}
+    ds = lambda: Dataset(clips, {}, {i: {"scope": [{"clip": c} for c in s], **({} if i == "a" else {"nest": "a"})} for i, s in scopes.items()}, {i: {} for i in scopes})
+    assert list(one_each(ds()).questions) == ["d"]
+    # Stopped early, and now it can't be answered. The longer ones mustn't always win.
+    kept = set()
+    for n in range(20):
+        x = Dataset(clips, {}, {f"o{n}": {"scope": [{"clip": "short"}]}, f"cut{n}": {"scope": [{"clip": "short", "start": 0, "end": 5}]}}, {f"o{n}": {}, f"cut{n}": {"provenance": {"from": f"o{n}"}}})
+        kept |= {i.rstrip("0123456789") for i in one_each(x).questions}
+    assert kept == {"o", "cut"}
+
+
 def test_the_copy_that_passed_is_the_one_used_for_verified():
     from merqa.data import Dataset
     from merqa.hide import one_each
@@ -314,17 +329,17 @@ def test_explorer_fetches_only_what_a_question_needs(tmp_path):
     assert not (data / "clips.json").exists() and "{{" not in (tmp_path / "site/index.html").read_text().split("-->", 1)[1]
 
 
-def test_explorer_lists_a_conversation_over_its_most_footage():
-    """As a normal run does, whichever copy was checked. Other questions are listed in the copy that passed."""
+def test_explorer_lists_the_copy_over_the_most_footage():
+    """As a normal run does, whichever copy was checked. Where footage was stopped early, it's the copy that passed."""
     clip = lambda i: {"id": i, "part": {"start": 0, "end": 100}}
     ds = Dataset({i: clip(i) for i in "xyz"})
-    for i, scope, more in (("own", "x", {"sequence": {"id": "s1", "part": 1, "of": 1}}), ("mix", "xyz", {"sequence": {"id": "s2", "part": 1, "of": 1}, "nest": "own"}), ("a", "x", {}), ("b", "xy", {"nest": "a"}), ("c", "xyz", {"nest": "a"})):
-        ds.questions[i], ds.answers[i] = {"id": i, "scope": [{"clip": c} for c in scope], **more}, {"provenance": {}}
+    for i, scope, more in (("own", "x", {"sequence": {"id": "s1", "part": 1, "of": 1}}), ("mix", "xyz", {"sequence": {"id": "s2", "part": 1, "of": 1}, "nest": "own"}), ("a", "x", {}), ("b", "xy", {"nest": "a"}), ("c", "xyz", {"nest": "a"}), ("d", "xy", {}), ("e", "x", {})):
+        ds.questions[i], ds.answers[i] = {"id": i, "scope": [{"clip": c} for c in scope], **more}, {"provenance": {"source": "cuts", "from": "d"} if i == "e" else {}}
 
     class Past:
         def mark(self, ds):
-            ds.verification = {i: {"status": "passed_model" if i in ("own", "b") else "unreviewed"} for i in ds.questions}
-    assert explore.chosen(ds, Past()) == {"mix", "b"}
+            ds.verification = {i: {"status": "passed_model" if i in ("own", "b", "d") else "unreviewed"} for i in ds.questions}
+    assert explore.chosen(ds, Past()) == {"mix", "c", "d"}
 
 
 def test_explorer_warns_before_distressing_footage(tmp_path):
