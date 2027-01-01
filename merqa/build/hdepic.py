@@ -330,8 +330,7 @@ def main():
                f"The picture is from the same recording, just {'before' if scope['start'] else 'after'} the footage to search. {MOVE_RULE}", picture={"clip": c, "time": round(at, 3), "box": box}):
             kinds[kind] += 1
             values[len(ev)] += kind == "count"
-    if (more := Path(a.out, "written/hdepic-more.json")).exists():
-        written.add(out, read_json(more))
+    written.add(out, written.read(a.out, "hdepic"))
     print(dict(made), dict(kinds), dict(values))
     out.save()
 

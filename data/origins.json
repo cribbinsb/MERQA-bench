@@ -673,5 +673,77 @@
   "answers": "CHIRLA's labels of who is in the picture in every frame",
   "changed": "The dataset has no such rules. We made them from the labels.",
   "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "roundabout-not": {
+  "name": "Searches with a \"not\" in them: RoundaboutHD",
+  "url": "https://researchdata.bath.ac.uk/1574/",
+  "wrote": "Claude (an AI model)",
+  "answers": "RoundaboutHD's vehicle tracks, kinds and colours. Claude looked at stills of every vehicle asked about, and corrected or set aside those the labels had wrong",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are under its own terms, given as MIT for the archive"
+ },
+ "mnnit-not": {
+  "name": "Searches with a \"not\" in them: MNNIT shoplifting",
+  "url": "https://data.mendeley.com/datasets/r3yjf35hzr/1",
+  "wrote": "Claude (an AI model)",
+  "answers": "A list of what each person wears, picks up and carries, which Claude made from still frames and an AI model's notes on every clip",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The videos are CC BY 4.0"
+ },
+ "starss23-not": {
+  "name": "Searches with a \"not\" in them: STARSS23",
+  "url": "https://zenodo.org/records/23735039",
+  "wrote": "Claude (an AI model)",
+  "answers": "STARSS23's labels of what sounds and when. Nobody listened again to check",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are MIT-style"
+ },
+ "notsofar-not": {
+  "name": "Searches with a \"not\" in them: NOTSOFAR-1",
+  "url": "https://huggingface.co/datasets/microsoft/NOTSOFAR",
+  "wrote": "Claude (an AI model)",
+  "answers": "NOTSOFAR-1's transcripts, which people made. Nobody listened again to check",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "hdepic-not": {
+  "name": "Searches with a \"not\" in them: HD-EPIC",
+  "url": "https://hd-epic.github.io/site",
+  "wrote": "Claude (an AI model)",
+  "answers": "HD-EPIC's labels of when each ingredient is weighed and added",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY-NC 4.0"
+ },
+ "chirla-not": {
+  "name": "Searches with a \"not\" in them: CHIRLA",
+  "url": "https://huggingface.co/datasets/bdager/CHIRLA",
+  "wrote": "Claude (an AI model)",
+  "answers": "CHIRLA's labels of who is where in every frame, and people's clothes as Claude described them from stills",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
+ },
+ "kabr-not": {
+  "name": "Searches with a \"not\" in them: KABR",
+  "url": "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos",
+  "wrote": "Claude (an AI model)",
+  "answers": "KABR's labels of what the animal in the middle does in every frame",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC0"
+ },
+ "holoassist-not": {
+  "name": "Searches with a \"not\" in them: HoloAssist",
+  "url": "https://holoassist.github.io",
+  "wrote": "Claude (an AI model)",
+  "answers": "HoloAssist's labels of each step, compared with its written account of each recording that fits",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CDLA-Permissive-2.0"
+ },
+ "multisensor_home-not": {
+  "name": "Searches with a \"not\" in them: MultiSensor-Home",
+  "url": "https://huggingface.co/datasets/thanhhff/MultiSensor-Home1",
+  "wrote": "Claude (an AI model)",
+  "answers": "MultiSensor-Home's activity labels. Claude looked at stills of each recording that fits",
+  "changed": "The dataset has no such question. Each was worked out from a list of everything that fits or nearly fits.",
+  "terms": "CC BY-NC 4.0 for our wording. The labels are CC BY 4.0"
  }
 }
