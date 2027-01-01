@@ -17,7 +17,7 @@ from pathlib import Path
 from ..data import digest, read_json, write_json
 from .common import Out
 
-SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla")
+SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "juelich", "factory", "caucafall", "gmdcsa", "edinburgh_office")
 FIND = "Find every time "
 ONCE = "Raise one alert for each time it happens, as soon as the footage played so far shows it. It may never happen."
 
@@ -52,7 +52,7 @@ def main():
             prov = {"complete": r["complete"]}
         key = hashlib.sha1((f"{ask}|{scope}" + (f"|{digest(r['table'])}" if r.get("table") else "")).encode()).hexdigest()[:10]
         ok = out.add({"id": key, "type": "alert", "category": r.get("category") or next(c for c in clips if c["dataset"] == s)["category"], "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax, **({"table": r["table"]} if r.get("table") else {})},
-                     {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": r.get("origin", f"alerts-{s}")}})
+                     {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{r.get('origin', s)}"}})
         made[s] += ok
         never[s] += ok and not events
     out.save()

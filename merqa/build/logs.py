@@ -104,7 +104,7 @@ class Maker:
         scope = [[c] for c in s.clips]
         key = hashlib.sha1(json.dumps([kind, q, table, scope]).encode()).hexdigest()[:8]
         if alert:
-            return self.alerts.append({"source": "meva", "origin": "alerts-logs", "ask": q, "rule": rule, "scope": [{"clip": c} for c in s.clips], "complete": "watched", "table": table, **more})
+            return self.alerts.append({"source": "meva", "origin": "logs", "ask": q, "rule": rule, "scope": [{"clip": c} for c in s.clips], "complete": "watched", "table": table, **more})
         self.questions.append({"id": f"log-{key}", "type": type, "q": q, "rule": rule, "scope": scope, "use": ["video"], "needs": ["image", "motion"], "steps": ["find", "compare"],
                                "route": "generated", "origin": "meva-logs", "complete": "watched", "checked": TILL if s.kind == "till" else SEEN, "table": table, **more})
 

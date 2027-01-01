@@ -1,0 +1,309 @@
+{
+ "sequences": [
+  {
+   "id": "on-the-floor",
+   "scope": [
+    [
+     "office-02-25"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_office-safety",
+   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when someone falls off their chair.",
+     "rule": "From when they start to slide off it until they're lying on the floor.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "views": [
+      [
+       [
+        "office-02-25",
+        10449,
+        10455
+       ]
+      ]
+     ],
+     "in_words": "Someone in a blue jumper slides sideways off the desk chair onto the floor."
+    },
+    {
+     "type": "duration",
+     "q": "How long do they lie there before they start to get up?",
+     "rule": "Give the time in seconds.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "views": [
+      [
+       [
+        "office-02-25",
+        10452,
+        10482
+       ]
+      ]
+     ],
+     "builds_on": [
+      1
+     ],
+     "value": 31,
+     "within": 5,
+     "unit": "seconds"
+    },
+    {
+     "type": "yes_no",
+     "q": "Does anybody come to help in that time?",
+     "rule": "Anyone else coming into the room counts.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find"
+     ],
+     "views": [
+      [
+       [
+        "office-02-25",
+        10452,
+        10483
+       ]
+      ]
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "value": "no",
+     "complete": "source"
+    },
+    {
+     "type": "choice",
+     "q": "What do they do within ten seconds of getting up?",
+     "rule": "",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "views": [
+      [
+       [
+        "office-02-25",
+        10484,
+        10493
+       ]
+      ]
+     ],
+     "builds_on": [
+      2
+     ],
+     "options": [
+      "Sit down at the computer again",
+      "Leave the room",
+      "Use the telephone",
+      "Open the window",
+      "Sit in a purple chair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lunch-out",
+   "scope": [
+    [
+     "office-02-22"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_office",
+   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when the room is left empty for longest.",
+     "rule": "The moment of leaving: from when the door is opened until they're out of sight.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "views": [
+      [
+       [
+        "office-02-22",
+        14676,
+        14681
+       ]
+      ]
+     ],
+     "in_words": "Someone in a dark jacket goes out at five past two, and the room stays empty for an hour."
+    },
+    {
+     "type": "yes_no",
+     "q": "Does the light in the room go off while nobody's there?",
+     "rule": "Daylight doesn't count.",
+     "needs": [
+      "image"
+     ],
+     "steps": [
+      "find"
+     ],
+     "views": [
+      [
+       [
+        "office-02-22",
+        14680,
+        18313
+       ]
+      ]
+     ],
+     "builds_on": [
+      1
+     ],
+     "value": "yes"
+    },
+    {
+     "type": "choice",
+     "q": "What does the person who comes in next bring that isn't in the room while it's empty?",
+     "rule": "",
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "compare"
+     ],
+     "views": [
+      [
+       [
+        "office-02-22",
+        18314,
+        18360
+       ]
+      ]
+     ],
+     "builds_on": [
+      1
+     ],
+     "options": [
+      "A black rucksack",
+      "A red gift bag",
+      "A white coat",
+      "A purple chair",
+      "A laptop computer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "three-at-the-table",
+   "scope": [
+    [
+     "office-04-28"
+    ]
+   ],
+   "use": [
+    "video"
+   ],
+   "route": "written",
+   "origin": "edinburgh_office",
+   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
+   "parts": [
+    {
+     "type": "find_one",
+     "q": "Find when the third person comes into the room.",
+     "rule": "From when they come through the door until they've sat down.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "count"
+     ],
+     "views": [
+      [
+       [
+        "office-04-28",
+        12802,
+        12844
+       ]
+      ]
+     ],
+     "in_words": "Someone in a red and grey jacket comes in while two people are already there, and sits down at the front of the table."
+    },
+    {
+     "type": "find_one",
+     "q": "Two visitors are at the table then. Find when the first of them leaves.",
+     "rule": "From when they stand up until they're out of sight.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "follow"
+     ],
+     "views": [
+      [
+       [
+        "office-04-28",
+        14157,
+        14169
+       ]
+      ]
+     ],
+     "in_words": "Someone with a beard, in dark clothes, gets up from the left of the table and goes out.",
+     "builds_on": [
+      1
+     ]
+    },
+    {
+     "type": "duration",
+     "q": "How much longer does the other visitor stay?",
+     "rule": "From then until they go out. Give the time in minutes.",
+     "needs": [
+      "motion"
+     ],
+     "steps": [
+      "follow"
+     ],
+     "views": [
+      [
+       [
+        "office-04-28",
+        14169,
+        14654
+       ]
+      ]
+     ],
+     "builds_on": [
+      1,
+      2
+     ],
+     "value": 8,
+     "within": 1,
+     "unit": "minutes"
+    }
+   ]
+  }
+ ]
+}

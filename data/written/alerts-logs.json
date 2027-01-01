@@ -2,7 +2,7 @@
  "rules": [
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the red door with the glass panes with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -132,7 +132,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the red door with the glass panes with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -221,7 +221,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the red door with the glass panes with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -344,7 +344,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the four outside doors at the foot of the stairs with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -427,7 +427,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the red door with the glass panes with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -790,7 +790,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when somebody has come in by the red door with the glass panes with no badge shown for that opening.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -908,7 +908,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the red door with the glass panes on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -1137,7 +1137,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the red door with the glass panes on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -1264,7 +1264,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the four outside doors at the foot of the stairs on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -1546,7 +1546,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the red door with the glass panes and the four outside doors at the foot of the stairs on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -1835,7 +1835,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the red door with the glass panes on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -2218,7 +2218,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when more people have come in by the four outside doors at the foot of the stairs on one opening than badges were shown.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it once the door has shut, as a badge can be shown until then.",
    "scope": [
@@ -2309,7 +2309,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the red door with the glass panes and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -2439,7 +2439,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the red door with the glass panes and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -2524,7 +2524,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the red door with the glass panes and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -2651,7 +2651,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the four outside doors at the foot of the stairs and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -2763,7 +2763,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the red door with the glass panes and the four outside doors at the foot of the stairs and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -3082,7 +3082,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a badge has been shown for the red door with the glass panes and nobody has come in by that door within 15 seconds.",
    "rule": "One opening lasts from when the door starts to move until it's shut again. Somebody comes in when their whole body passes the doorway from outside. Raise it when the 15 seconds are up. Somebody going out doesn't count as coming in.",
    "scope": [
@@ -3172,7 +3172,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a sale is rung up at the café counter with the till at the left edge of the picture and there's no customer at it.",
    "rule": "People who work there don't count as customers. Go by the moment of the sale.",
    "scope": [
@@ -3350,7 +3350,7 @@
   },
   {
    "source": "meva",
-   "origin": "alerts-logs",
+   "origin": "logs",
    "ask": "Tell me when a sale is rung up at the café counter with the till at the left edge of the picture and there's no customer at it.",
    "rule": "People who work there don't count as customers. Go by the moment of the sale.",
    "scope": [
