@@ -154,7 +154,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "Two people, one in a dark coat and grey scarf, one in a thick white jumper, wait at the foot of some orange stairs. When do they leave the building?",
+     "q": "Two people, one in a dark coat and grey scarf, one in a thick white jumper, wait at the foot of orange stairs today. When do they leave the building?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They go out of the red door",
      "at_utc": [
@@ -322,7 +322,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "A man in a black cap and a pale jacket with red panels follows a crowd down some stairs, holding a cup. When does he go back up?",
+     "q": "A man in a black cap and a pale jacket with red panels follows a crowd down some stairs today, holding a cup. When does he go back up?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "He climbs the same stairs",
      "at_utc": [
@@ -462,7 +462,7 @@
    "parts": [
     {
      "type": "short_answer",
-     "q": "Somebody in a dark camouflage jacket, white trousers and a grey woolly hat climbs a staircase alone. Which room had they walked through just before?",
+     "q": "Somebody in a dark camouflage jacket, white trousers and a grey woolly hat climbs a staircase alone today. Which room had they walked through just before?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "The café",
      "accept": [
@@ -610,7 +610,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "Two men come down some orange stairs and go out of a red door, the first in a white baseball cap. When does the other come back in?",
+     "q": "Today two men come down some orange stairs and go out of a red door, the first in a white baseball cap. When does the other come back in?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "He comes back in through the red door",
      "at_utc": [
@@ -720,7 +720,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "Somebody in a checked shirt and red backpack cycles past a car park where a suitcase goes into a red car. When do they next enter a café?",
+     "q": "Today somebody in a checked shirt and red backpack cycles past a car park where a suitcase goes into a red car. When do they next enter a café?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They walk in through the café's far doors",
      "at_utc": [
@@ -1507,7 +1507,7 @@
    "parts": [
     {
      "type": "find_one",
-     "q": "Two people in sunglasses, one with a topknot and a backpack, come down a staircase and go out of some double doors. When are they next seen sitting down?",
+     "q": "Two people in sunglasses, one with a topknot and a backpack, go down a staircase and out of some double doors today. When are they next seen sitting down?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They sit down on the café's blue sofa",
      "at_utc": [
@@ -1664,7 +1664,7 @@
    "parts": [
     {
      "type": "short_answer",
-     "q": "Somebody in a yellow jacket with AUSTRALIA across the back leaves a café beside somebody in a long dark coat. What's the one in the coat carrying?",
+     "q": "Somebody in a yellow jacket with AUSTRALIA across the back leaves a café today beside somebody in a long dark coat. What's the one in the coat carrying?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "A big white sign with writing on it",
      "accept": [
@@ -1973,7 +1973,33 @@
     },
     {
      "type": "find_one",
-     "q": "When do the coolers come back into the café?",
+     "q": "When's one of those next carried into the café?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "Somebody in a red hooded top carries one in and across the café",
+     "at_utc": [
+      "2018-03-13T21:27:13Z",
+      "2018-03-13T21:27:24Z"
+     ],
+     "seen_on": [
+      "meva-2018-03-13-17-25-00-17-29-46-school-G421"
+     ],
+     "within": 5,
+     "needs": [
+      "image",
+      "motion"
+     ],
+     "steps": [
+      "find",
+      "order"
+     ],
+     "combine": true,
+     "builds_on": [
+      3
+     ]
+    },
+    {
+     "type": "find_one",
+     "q": "And when's the other one brought back in there?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "complete": "watched",
      "needs": [
@@ -1986,7 +2012,7 @@
      ],
      "combine": true,
      "builds_on": [
-      3
+      4
      ]
     }
    ]
@@ -2584,31 +2610,29 @@
      ]
     },
     {
-     "type": "count",
-     "q": "How many separate times do they sit down at it altogether?",
-     "rule": "Give a whole number.",
-     "value": 3,
-     "complete": "watched",
+     "type": "short_answer",
+     "q": "Where had they gone when they'd got up from it the time before?",
+     "rule": "Answer in a few words, with one answer only.",
+     "value": "Out through the glass-paned door",
+     "accept": [
+      "door|doorway|doors"
+     ],
+     "reject": [
+      "sofa|couch|window|patio|curtain|curtains"
+     ],
      "views": [
       [
        [
-        "home1-03-59-part2-cam4",
-        32,
-        42
+        "home1-03-60-part2-cam4",
+        22,
+        32
        ]
       ],
       [
        [
-        "home1-03-62-part1-cam4",
-        2,
-        8
-       ]
-      ],
-      [
-       [
-        "home1-03-63-part1-cam4",
-        0,
-        8
+        "home1-03-60-part2-cam2",
+        33,
+        44
        ]
       ]
      ],
@@ -2618,7 +2642,8 @@
      ],
      "steps": [
       "find",
-      "count"
+      "order",
+      "follow"
      ],
      "combine": true,
      "builds_on": [
