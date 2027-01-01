@@ -108,15 +108,15 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 
     | | Questions |
     |---|---|
-    | Passed | 5,037 |
-    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,845 |
+    | Passed | 5,034 |
+    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,839 |
     | Have an open problem | 207 |
-    | Corrected, and need checking again | 157 |
-    | No result yet, including the 1,257 newest | 1,800 |
+    | Corrected, and need checking again | 168 |
+    | No result yet, including the 1,257 newest | 1,798 |
     | **All** | **9,046** |
 
-    - 713 of the 780 parts of multi-part questions have passed too.
-    - 668 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC and MNNIT shoplifting, were found right in one blind run, not two. So were 106 of the parts.
+    - 711 of the 780 parts of multi-part questions have passed too.
+    - 665 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC and MNNIT shoplifting, were found right in one blind run, not two. So were 104 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
     - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 293 of them a normal run asks one that hasn't been checked itself.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
