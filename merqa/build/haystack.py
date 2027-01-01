@@ -9,7 +9,8 @@ The biggest mix has all the footage that we may share, and its questions are in 
     {"sources": [...], "recordings": 10259, "trim": {clip: [start, end]}, "places": {"name": "A sentence saying where."}, "ask": {original id: {"place", "q"}}}
 
 "trim" leaves out the titles and credits that the originals leave out too. "place" puts a sentence before the question, for one that's only true of
-one recording, and "q" words it again. Every part of a multi-part question is listed, and only its first has a place.
+one recording, and "q" words it again. Each answer's provenance then has "left_hours": the footage still to search once that place is
+found, or that kind of recording for places ending in "-all". It's with the answers so that systems don't see it. Every part of a multi-part question is listed, and only its first has a place.
 
     python -m merqa.build.haystack --out data
 """
@@ -41,8 +42,9 @@ PICK = {
 
 def big(out, data, written):
     """Ask the listed questions over all the footage that we may share."""
-    clips, qs, answers, made = {}, {}, {}, Counter()
+    clips, qs, answers, cols, made = {}, {}, {}, {}, Counter()
     for s in written["sources"]:
+        cols |= read_json(f) if (f := data / f"sources/{s}/collections.json").exists() else {}
         clips |= {c["id"]: c for c in read_json(data / f"sources/{s}/clips.json")}
         qs |= {q["id"]: q for q in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
@@ -51,14 +53,19 @@ def big(out, data, written):
     out.ds.clips |= clips
     trim = written["trim"]
     out.ds.collections["haystack-public"] = [{"clip": c, "start": trim[c][0], "end": trim[c][1]} if c in trim else c for c in sorted(clips)]
+    left = {}  # by question, and by multi-part question, because only the first part says where
+    hours = lambda ds, scope: round(sum(e - s for _, s, e in ds.scope({"scope": scope})) / 3600, 4)
     code = lambda x: hashlib.sha1(x.encode()).hexdigest()[:10]
     for i, how in written["ask"].items():
         q, ans = qs[i], answers[i]
         said = " ".join(x for x in (written["places"].get(how.get("place")), how.get("q") or q["question"]) if x)
+        told = q.get("sequence", q)["id"]
+        if place := how.get("place"):
+            left[told] = hours(Dataset(clips, cols, {}, {}), [{"collection": place}] if place.endswith("-all") else q["scope"])
         q = {**q, "id": f"public-{code(i)}", "question": said, "scope": [{"collection": "haystack-public"}], "nest": i}
         if q.get("sequence"):
             q["sequence"] = {**q["sequence"], "id": f"haystack-public-{code(q['sequence']['id'])}"}
-        made[out.add(q, {**{k: v for k, v in ans.items() if k != "id"}, "provenance": dict(ans["provenance"])})] += 1
+        made[out.add(q, {**{k: v for k, v in ans.items() if k != "id"}, "provenance": {**ans["provenance"], **({"left_hours": left[told]} if told in left else {})}})] += 1
     return made[True]
 
 
