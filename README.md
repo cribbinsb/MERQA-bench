@@ -11,14 +11,14 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,118 different candidate questions (10,588 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,115 different candidate questions (10,585 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,748 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 2,341 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
+| Fixed CCTV and street | 2,338 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
 | Indoor cameras | 1,747 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
 | General video | 840 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites, alarms and more from Wikimedia Commons, some with sounds we added |
 | Vehicle | 597 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
@@ -110,12 +110,12 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 
     | | Questions |
     |---|---|
-    | Passed | 5,466 |
-    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,822 |
+    | Passed | 5,451 |
+    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,781 |
     | Have an open problem | 203 |
-    | Corrected, and need checking again | 341 |
-    | No result yet, including the 799 newest and the 81 about matching people | 1,286 |
-    | **All** | **9,118** |
+    | Corrected, and need checking again | 397 |
+    | No result yet, including the 799 newest and the 81 about matching people | 1,283 |
+    | **All** | **9,115** |
 
     - 609 of the 780 parts of multi-part questions have passed too. 136 others were corrected, or follow a part that was, and need checking again.
     - 1,127 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC, EgoLife, MEVA and Jülich's crowd experiments, were found right in one blind run, not two. So were 111 of the parts.

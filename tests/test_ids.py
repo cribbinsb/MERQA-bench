@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from merqa.build.meva import ACTS
 from merqa.data import Dataset
 
 SETS = sorted(Path("data/candidates").glob("*"))
@@ -66,16 +67,26 @@ def test_copies_agree_with_their_originals():
     assert not wrong
 
 
-def test_a_moment_counts_the_same_in_every_question_of_a_family():
-    """The same question asked over more and more footage. A moment that has to be found in one of them can't be optional or missing in another that covers it, unless it's part of a longer event there."""
-    ds, families, wrong = Dataset.load("data/candidates", "data/sources"), defaultdict(list), []
+def test_a_moment_counts_the_same_in_every_question_about_an_action():
+    """Find every time, the first or the last, how many, whether there's any, and which camera. A moment that has to be found in one MEVA question about an action can't be optional or missing in another that covers it, and an optional one can't be missing. Being part of a longer event is enough."""
+    ds, actions, wrong = Dataset.load("data/candidates", "data/sources"), defaultdict(list), []
     for i, q in ds.questions.items():
-        if "nest" in q and i.startswith("meva-"):
-            families[q["nest"]].append((i, {c for c, _, _ in ds.scope(q)}, [v for e in ds.answers[i]["events"] for v in e]))
-    for family in families.values():
-        for i, _, needed in family:
-            for v in needed:
-                for j, covers, others in family:
-                    if v["clip"] in covers and not any(o["clip"] == v["clip"] and o["start"] < v["end"] and v["start"] < o["end"] for o in others):
-                        wrong.append((v["clip"], v["start"], i, j))
-    assert families and not wrong
+        kind, _, rest = i.removeprefix("meva-").partition("-")
+        action = next((a for a in ACTS if rest.startswith(a + "-")), None)
+        if i.startswith("meva-") and action and kind in ("nest", "all", "first", "last", "count", "any", "which"):
+            needed, optional = [v for e in ds.answers[i].get("events") or [] for v in e], ds.answers[i].get("ignore") or []
+            actions[action].append((i, {c for c, _, _ in ds.scope(q)}, needed, optional))
+
+    def among(v, moments):
+        return any(o["clip"] == v["clip"] and o["start"] < v["end"] and v["start"] < o["end"] for o in moments)
+
+    for asked in actions.values():
+        for v in {(v["clip"], v["start"], v["end"]): v for _, _, needed, optional in asked for v in needed + optional}.values():
+            stands = defaultdict(list)
+            for i, covers, needed, optional in asked:
+                if v["clip"] in covers:
+                    stands["needed" if among(v, needed) else "optional" if among(v, optional) else "missing"].append(i)
+            stands["missing"] = [i for i in stands["missing"] if not i.startswith("meva-which-")]  # these only list the moments on the camera that is the answer
+            if sum(map(bool, stands.values())) > 1:
+                wrong.append((v, {k: x[0] for k, x in stands.items() if x}))
+    assert len(actions) > 20 and not wrong
