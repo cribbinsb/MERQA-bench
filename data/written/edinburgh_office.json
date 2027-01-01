@@ -341,8 +341,8 @@
     [
      [
       "office-02-25",
-      4121,
-      4132
+      4121.5,
+      4125.5
      ]
     ]
    ],
@@ -1879,8 +1879,8 @@
     [
      [
       "office-02-22",
-      10659,
-      10666
+      10660,
+      10663.5
      ]
     ]
    ],
@@ -1998,7 +1998,14 @@
      [
       "office-02-26",
       3971,
-      3983
+      3975.5
+     ]
+    ],
+    [
+     [
+      "office-02-26",
+      3971,
+      3981
      ]
     ]
    ],
@@ -2029,8 +2036,8 @@
     [
      [
       "office-02-26",
-      15485,
-      15494
+      15487.5,
+      15492.5
      ]
     ]
    ],
@@ -2218,39 +2225,6 @@
    ]
   },
   {
-   "id": "book",
-   "use": [
-    "video"
-   ],
-   "route": "written",
-   "origin": "edinburgh_office",
-   "checked": "Claude looked at still frames of the moment, and the set's own labels say how many people are in the room in every picture.",
-   "type": "find_one",
-   "q": "Find when an orange book is first put on the round table.",
-   "rule": "From when it comes into sight until it's let go.",
-   "needs": [
-    "image",
-    "motion"
-   ],
-   "steps": [
-    "find"
-   ],
-   "views": [
-    [
-     [
-      "office-04-21",
-      28638,
-      28644
-     ]
-    ]
-   ],
-   "scope": [
-    [
-     "office-04-21"
-    ]
-   ]
-  },
-  {
    "id": "book-next-day",
    "use": [
     "video"
@@ -2308,8 +2282,8 @@
     [
      [
       "office-04-13",
-      28346,
-      28355
+      28348,
+      28352.5
      ]
     ]
    ],

@@ -345,7 +345,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
    "type": "read_text",
-   "q": "What's the number plate of the taxi that says it loves hybrids?",
+   "q": "What's the number plate of the last taxi to go by that says it loves hybrids?",
    "needs": [
     "image",
     "text"
@@ -645,8 +645,12 @@
    ],
    "at": [
     [
-     238,
-     254
+     239.7,
+     240.8
+    ],
+    [
+     250.3,
+     253.8
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -1890,8 +1894,12 @@
    ],
    "at": [
     [
-     73,
-     85
+     73.3,
+     74.7
+    ],
+    [
+     79.9,
+     84.6
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -2003,8 +2011,8 @@
    ],
    "at": [
     [
-     159,
-     161
+     159.7,
+     160.3
     ]
    ],
    "complete": "watched",
@@ -2192,7 +2200,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
    "type": "choice",
-   "q": "What does the person turning the wheel in the dark shed look like it's made from?",
+   "q": "What does the wheel that someone turns in the dark shed look like it's made from?",
    "needs": [
     "image"
    ],
@@ -2259,7 +2267,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
    "type": "find_one",
-   "q": "Find a finished pot, still smoking, being held up with a stick.",
+   "q": "Find a finished pot, still smoking, being held up with long metal tongs.",
    "needs": [
     "image",
     "motion"
@@ -2890,8 +2898,8 @@
    ],
    "at": [
     [
-     839,
-     843
+     835,
+     842.7
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -3502,7 +3510,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
    "type": "read_text",
-   "q": "What's the number plate of the black car that stops close to the camera while a tram crosses behind it?",
+   "q": "What's the number plate of the black BMW that stops close to the camera while a tram crosses behind it?",
    "needs": [
     "image",
     "text"
@@ -3513,8 +3521,8 @@
    ],
    "at": [
     [
-     2459,
-     2463.8
+     2463,
+     2464.5
     ]
    ],
    "rule": "Letters and numbers. Spaces, dots and shields don't matter.",
@@ -3530,7 +3538,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 10 seconds.",
    "type": "read_text",
-   "q": "Where does the sign on the front of the number 7 tram in the underground station say it's going?",
+   "q": "Where does the sign on the back of the number 7 tram leaving the underground station say it's going?",
    "needs": [
     "image",
     "text"
@@ -3541,8 +3549,8 @@
    ],
    "at": [
     [
-     810,
-     822
+     811,
+     826
     ]
    ],
    "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
@@ -3794,7 +3802,7 @@
     ]
    ],
    "type": "choice",
-   "q": "What makes the carriages of the last train different from everything before?",
+   "q": "What are the carriages of the last train like?",
    "needs": [
     "image",
     "motion"
@@ -3882,8 +3890,8 @@
    ],
    "at": [
     [
-     702,
-     709.5
+     431.3,
+     435.5
     ]
    ],
    "rule": "The part where what's described can be seen."
@@ -3954,7 +3962,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 7 seconds.",
    "type": "read_text",
-   "q": "What number is the red and white bus that drives past a big glass building, with a row of parked bikes beside it?",
+   "q": "What number is the short red and white bus, not one of the long bendy ones, that drives past a big glass building, with a row of parked bikes beside it?",
    "needs": [
     "image",
     "text"
@@ -4056,7 +4064,7 @@
     ]
    ],
    "type": "read_text",
-   "q": "What number is on the front of the red engine that comes right up to the camera?",
+   "q": "What number is on the front of the first red engine that comes right up to the camera?",
    "needs": [
     "image",
     "text"
@@ -4449,7 +4457,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 4 seconds.",
    "type": "choice",
-   "q": "What does the round mirror on a pole stand in front of, in the town near the end?",
+   "q": "What does the mirror on a pole stand in front of, in the town near the end?",
    "needs": [
     "image"
    ],
@@ -4510,7 +4518,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 28 seconds.",
    "type": "read_text",
-   "q": "What shop's name is in big white letters on the red lorry we go past?",
+   "q": "What shop's name is in big white letters on the red lorry that goes past us?",
    "needs": [
     "image",
     "text"
@@ -4553,7 +4561,7 @@
      2906
     ]
    ],
-   "rule": "Write it as it's shown. Capitals, spaces and dashes don't matter.",
+   "rule": "Write it as it's shown, but stop at the word \"Removals\". Capitals, spaces and dashes don't matter.",
    "value": "West Cornwall Removals"
   },
   {
@@ -4806,7 +4814,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 3 seconds.",
    "type": "read_text",
-   "q": "What number is on the front of the red and yellow tram?",
+   "q": "What number is on the front of the first red and yellow tram?",
    "needs": [
     "image",
     "text"
@@ -5044,7 +5052,7 @@
    ],
    "rule": "Choose the best answer.",
    "options": [
-    "Yellow",
+    "Brown",
     "Purple",
     "Turquoise",
     "Orange",
@@ -5474,7 +5482,7 @@
    "origin": "commons_sharealike",
    "checked": "Claude looked at still frames of the moment and of the whole recording, one every 22 seconds.",
    "type": "read_text",
-   "q": "What's the name on the sign of the restaurant with an ear of corn standing in for one of the letters?",
+   "q": "What's the name on the sign of the restaurant with an ear of wheat standing in for one of the letters?",
    "needs": [
     "image",
     "text"
@@ -5969,7 +5977,7 @@
   {
    "id": "site-b-07",
    "type": "choice",
-   "q": "How does the worker steady the bundle of steel bars as it hangs from the crane?",
+   "q": "How does the worker steady the bundle of steel bars once it has come down to their height?",
    "clip": "site-b",
    "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
    "at": [
@@ -6125,7 +6133,7 @@
   {
    "id": "site-d-06",
    "type": "choice",
-   "q": "What colour is the helmet of the worker who has a hand on the yellow machine as the crane lowers it?",
+   "q": "What colour is the helmet of the worker on the right of the yellow machine, who keeps a hand on it as the crane lowers it?",
    "clip": "site-d",
    "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
    "at": [
@@ -6212,12 +6220,20 @@
    "checked": "Claude looked at stills of the whole video, and closer ones of each part asked about.",
    "at": [
     [
+     299,
+     303
+    ],
+    [
      304,
      332
     ],
     [
      364,
-     390
+     403
+    ],
+    [
+     632,
+     651
     ]
    ],
    "use": [

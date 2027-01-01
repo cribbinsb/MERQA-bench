@@ -11,15 +11,15 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,127 different candidate questions (9,807 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,121 different candidate questions (9,797 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,748 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 2,344 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
-| Indoor cameras | 1,750 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
+| Fixed CCTV and street | 2,341 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
+| Indoor cameras | 1,747 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
 | General video | 840 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites, alarms and more from Wikimedia Commons, some with sounds we added |
 | Vehicle | 597 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
 | Film | 250 | MF2, MINERVA |
@@ -40,7 +40,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 121 transcriptions ask for every word said in part of a NOTSOFAR-1 meeting, or in all of it. Some ask for each speaker's words to be kept apart. They're marked by word error rate, [scored apart](docs/scoring.md#transcription), and not in the counts below.
 
-**The newest questions haven't had a blind check.** These are 1,257 of the questions, 26 parts of multi-part ones, and all the transcriptions and alerts, apart from the ones about matching people. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. 131 compare a made-up log with MEVA footage. An AI model answered 30 of an earlier version of those blind, which led to two corrections, but not the final ones. 120 are searches with a "not", a "without" or an "except" in them, most of them resting on existing labels. Another 130 are about queues and crowds filmed from above in staged experiments, 92 are about safety (a factory floor, building sites and acted falls), another 170 are about wildfires, small test fires, alarms and protective clothing in a trauma room, 81 of them about sounds that we added to recordings, 71 are about people coming and going in four offices, and ceilidh dances, all seen from above, 61 are about doors, queues, gatherings and traffic on fixed cameras, 49 are about people, bikes and vehicles on a campus filmed from straight above, [170 are about cameras that go wrong](docs/footage.md#camera-faults), such as a covered lens or a frozen picture, 9 are about when a car was standing still, and 33 need several people's recordings or meetings at once, or search several rooms for a sound. More than half of the other 46 ask for short hand actions.
+**The newest questions haven't had a blind check.** These are 799 of the questions, 3 parts of multi-part ones, and all the transcriptions and alerts, apart from the ones about matching people. 131 of the questions compare a made-up log with MEVA footage. An AI model answered 30 of an earlier version of those blind, which led to two corrections, but not the final ones. 120 are searches with a "not", a "without" or an "except" in them, most of them resting on existing labels. [170 are about cameras that go wrong](docs/footage.md#camera-faults), such as a covered lens or a frozen picture. Another 170 are about wildfires, small test fires, alarms and protective clothing in a trauma room, 81 of them about sounds that we added to recordings. 49 are about people, bikes and vehicles on a campus filmed from straight above, 45 are about doors, queues, gatherings and traffic on fixed cameras, 42 are about queues and crowds filmed from above in staged experiments, 23 are about people coming and going in an office, seen from above, and 9 are about when a car was standing still. More than half of the other 40 ask for short hand actions.
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
@@ -110,17 +110,17 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
 
     | | Questions |
     |---|---|
-    | Passed | 5,034 |
-    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,839 |
-    | Have an open problem | 207 |
-    | Corrected, and need checking again | 168 |
-    | No result yet, including the 1,257 newest and the 81 about matching people | 1,879 |
-    | **All** | **9,127** |
+    | Passed | 5,616 |
+    | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,828 |
+    | Have an open problem | 211 |
+    | Corrected, and need checking again | 183 |
+    | No result yet, including the 799 newest and the 81 about matching people | 1,283 |
+    | **All** | **9,121** |
 
-    - 711 of the 780 parts of multi-part questions have passed too.
-    - 665 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC and MNNIT shoplifting, were found right in one blind run, not two. So were 104 of the parts.
+    - 740 of the 780 parts of multi-part questions have passed too.
+    - 1,230 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC, EgoLife, MEVA and Jülich's crowd experiments, were found right in one blind run, not two. So were 133 of the parts.
     - For 1,084 of those that passed, about CHIRLA, CoMind and the Astoria webcam, one of the two checks was by the AI model that wrote the question from a full record of the footage.
-    - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 293 of them a normal run asks one that hasn't been checked itself.
+    - A question asked over several amounts of footage counts as passed if one of its versions has. `--verified` uses that version. Normal runs and the explorer use the one over the most footage, except where the footage was also stopped early, so for 312 of them a normal run asks one that hasn't been checked itself.
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
     - Five faulty traps were left out, and the hearing test was widened, after seeing the results. [labels.md](docs/labels.md) says what that changed.
     - `merqa history --questions data/candidates` gives the current numbers.

@@ -183,9 +183,9 @@
   "factory-vest-road": {"text": "Someone in a hi-vis vest walks or stands on the grey roadway", "from": "factory-floor-q01"},
   "factory-grey-top": {"text": "Someone in a pale grey top walks away down the roadway while a person in black uses the green path", "from": "factory-floor-q02"},
   "factory-pair": {"text": "Two workers with red shoulders walk away together down the roadway", "from": "factory-floor-q03"},
-  "factory-blue-top": {"text": "Someone in a bright blue top crosses from the roadway to the green path", "from": "factory-floor-q04"},
-  "factory-group": {"text": "Three people stand in a group on the roadway", "from": "factory-floor-q05"},
-  "factory-trolley": {"text": "Someone pushes a blue trolley", "from": "factory-floor-q06"},
+  "factory-blue-top": {"text": "Someone in a bright blue top walks down the roadway beside the green path", "from": "factory-floor-q04"},
+  "factory-group": {"text": "Two people stand together on the roadway while a third walks past", "from": "factory-floor-q05"},
+  "factory-trolley": {"text": "Someone moves a blue trolley along", "from": "factory-floor-q06"},
   "gmdcsa-phone": {"text": "Looking at a phone", "from": "gmdcsa-q06"},
   "gmdcsa-reach": {"text": "Reaching down for a bottle on the floor", "from": "gmdcsa-q07"},
   "gmdcsa-shirt": {"text": "Hanging up a shirt", "from": "gmdcsa-q09"},
@@ -265,7 +265,7 @@
   {"source": "factory", "question": "Which of these happen at the press in these recordings?", "clips": ["factory-press-02", "factory-press-11", "factory-press-13", "factory-press-28", "factory-press-39", "factory-press-56"], "true": ["factory-open-vest", "factory-three"], "false": ["factory-open-plain", "factory-left", "factory-shut", "factory-strip"]},
   {"source": "factory", "question": "Which of these happen on the factory floor in these recordings?", "clips": ["factory-floor-10", "factory-floor-27", "factory-floor-28", "factory-floor-37", "factory-floor-38", "factory-floor-43"], "true": ["factory-vest-road", "factory-pair", "factory-trolley"], "false": ["factory-grey-top", "factory-blue-top", "factory-group"]},
   {"source": "gmdcsa", "question": "Which of these was the person doing just before a fall?", "clips": ["gmdcsa-028", "gmdcsa-047", "gmdcsa-049", "gmdcsa-064", "gmdcsa-094", "gmdcsa-101", "gmdcsa-106", "gmdcsa-129", "gmdcsa-151"], "true": ["gmdcsa-phone", "gmdcsa-reach", "gmdcsa-window", "gmdcsa-read"], "false": ["gmdcsa-shirt", "gmdcsa-drink", "gmdcsa-pillow", "gmdcsa-eat"]},
-  {"source": "gmdcsa", "question": "Which of these was someone doing just before they fell?", "clips": ["gmdcsa-019", "gmdcsa-031", "gmdcsa-048", "gmdcsa-053", "gmdcsa-055", "gmdcsa-060", "gmdcsa-143"], "true": ["gmdcsa-shirt", "gmdcsa-drink", "gmdcsa-read", "gmdcsa-eat"], "false": ["gmdcsa-phone", "gmdcsa-reach", "gmdcsa-window", "gmdcsa-pillow"]},
+  {"source": "gmdcsa", "question": "Which of these was someone doing just before they fell?", "clips": ["gmdcsa-019", "gmdcsa-031", "gmdcsa-048", "gmdcsa-041", "gmdcsa-053", "gmdcsa-060", "gmdcsa-143"], "true": ["gmdcsa-shirt", "gmdcsa-drink", "gmdcsa-read", "gmdcsa-eat"], "false": ["gmdcsa-phone", "gmdcsa-reach", "gmdcsa-window", "gmdcsa-pillow"]},
   {"source": "commons_sharealike", "question": "Which of these can be seen in this video of a building site?", "clips": ["site-a"], "true": ["site-ladder", "site-line", "site-bag"], "false": ["site-arm", "site-orange-panels", "site-yellow-machine", "site-rope", "site-dog"]},
   {"source": "commons_sharealike", "question": "Which of these does this building-site video show?", "clips": ["site-e"], "true": ["site-rope", "site-jacket", "site-dog"], "false": ["site-ladder", "site-line", "site-orange-panels", "site-yellow-machine", "site-platform"]}
  ]

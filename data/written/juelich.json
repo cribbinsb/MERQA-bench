@@ -932,7 +932,7 @@
    "clip": "gate-04",
    "type": "find_first",
    "q": "Find the first moment when fewer than 40 people are left waiting to go through the gate.",
-   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -960,7 +960,7 @@
    "clip": "gate-13",
    "type": "find_first",
    "q": "Find the first moment when fewer than 30 people are left waiting to go through the gate.",
-   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -988,7 +988,7 @@
    "clip": "gate-12",
    "type": "find_first",
    "q": "Find the first moment when fewer than 20 people are left waiting to go through the gate.",
-   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1016,7 +1016,7 @@
    "clip": "gate-09",
    "type": "find_first",
    "q": "Find the first moment when fewer than 10 people are left waiting to go through the gate.",
-   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1044,7 +1044,7 @@
    "clip": "foyer-10",
    "type": "find_first",
    "q": "Find the first moment when fewer than 20 people are left waiting to go through the entrance.",
-   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1072,7 +1072,7 @@
    "clip": "hall-2",
    "type": "find_first",
    "q": "Find the first moment when fewer than 50 people are left waiting to go through the gap.",
-   "rule": "Somebody is waiting until they have gone into the gap between the two metal structures. Count only the crowd in front of the gap, in green hats. Leave out the staff in blue and the people standing off to the sides. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until they have gone into the gap between the two metal structures. Count only the crowd in front of the gap, in green hats. Leave out the staff in blue and the people standing off to the sides. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1100,7 +1100,7 @@
    "clip": "lanes-1",
    "type": "find_first",
    "q": "Find the first moment when fewer than 30 people are left waiting to go through the lanes.",
-   "rule": "Somebody is waiting until they have left the fenced area through the lanes at its end. Count the people in green hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until they have left the fenced area through the lanes at its end. Count the people in green hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1128,7 +1128,7 @@
    "clip": "foyer-05",
    "type": "find_first",
    "q": "Find the first moment when fewer than 15 people are left waiting to go through the entrance.",
-   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until they have gone in between the white metal bars of the entrance. Count the people in orange hats, not the staff in blue. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -1659,7 +1659,7 @@
    "clip": "foyer-08",
    "type": "find_one",
    "q": "Find the moment when people start going through the entrance again after the crowd has been held back.",
-   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give a short range that starts when the first person goes through again.",
+   "rule": "Someone goes through when they go in between the white metal bars of the entrance. Give the 6 seconds that start when the first person goes through again.",
    "needs": [
     "image",
     "motion"
@@ -1686,7 +1686,7 @@
    "clip": "hall-1",
    "type": "find_one",
    "q": "Find the moment when people start going through the gap again after the crowd has been held back.",
-   "rule": "Someone goes through when they go into the gap between the two metal structures. Give a short range that starts when the first person goes through again.",
+   "rule": "Someone goes through when they go into the gap between the two metal structures. Give the 6 seconds that start when the first person goes through again.",
    "needs": [
     "image",
     "motion"
@@ -2111,7 +2111,7 @@
    "clip": "gate-16",
    "type": "find_first",
    "q": "Find the first moment when fewer than 10 people are left waiting to go through the gate.",
-   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give a short range that starts at that moment.",
+   "rule": "Somebody is waiting until their head reaches the gap between the white metal bars of the gate. Count the people in orange hats, not the staff. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2507,7 +2507,7 @@
    "clip": "platform-02",
    "type": "find_first",
    "q": "Find the first moment when there are 30 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2535,7 +2535,7 @@
    "clip": "platform-07",
    "type": "find_first",
    "q": "Find the first moment when there are 60 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2563,7 +2563,7 @@
    "clip": "platform-10",
    "type": "find_first",
    "q": "Find the first moment when there are 40 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2591,7 +2591,7 @@
    "clip": "platform-13",
    "type": "find_first",
    "q": "Find the first moment when there are 80 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2619,7 +2619,7 @@
    "clip": "platform-06",
    "type": "find_first",
    "q": "Find the first moment when there are 20 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2647,7 +2647,7 @@
    "clip": "platform-14",
    "type": "find_first",
    "q": "Find the first moment when there are 60 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
@@ -2675,7 +2675,7 @@
    "clip": "platform-05",
    "type": "find_first",
    "q": "Find the first moment when there are 40 people on the platform.",
-   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give a short range that starts at that moment.",
+   "rule": "Count the people on the raised platform, in green hats. Somebody is on it once they have stepped up from the stairs at the right-hand end. Give the 6 seconds that start at that moment.",
    "needs": [
     "image",
     "motion"
