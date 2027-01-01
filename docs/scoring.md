@@ -16,6 +16,7 @@ Everything is scored by [merqa/score.py](../merqa/score.py), with no language mo
 | `estimate` | 1 if the number is within 10% of ours, falling steadily to 0 at 50% out |
 | `short_answer` | 1 if it matches the question's fixed list of accepted wordings, otherwise 0 |
 | `list` | 1 if every item is there once and nothing else is, and in the right order if the question asks for one. Otherwise 0 |
+| `list` of table rows | F1 over the rows, like `choose_all` |
 | `transcribe` | 1 minus the word error rate, and never below 0. [Scored apart](#transcription) |
 
 **`didnt_happen` can be said of any question**, and `cant_tell` of any that isn't a `find` question. Each is right only where it's our answer. On a `find` question, `didnt_happen` means the same as an empty list.

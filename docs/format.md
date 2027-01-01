@@ -77,6 +77,7 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **`scope`** lists clips with `start` and `end` in clip time, or collections, or both. At most 1,000 hours.
 - **`taxonomy`** is explained in [taxonomy.md](../taxonomy.md). It's never given to a system.
 - **`picture`** is a picture that's part of the question, such as "the thing outlined in the picture". See below.
+- **`table`** is a table of times that's part of the question, such as a door's badge log. See below.
 - **`nest`** links copies of a question asked over different amounts of footage.
 - **`sequence`** marks one part of a multi-part question. See below.
 - **`level`** is `hard` for the hard set, which is scored by itself. Other questions don't have it. It isn't exported.
@@ -94,7 +95,22 @@ A clip is one continuous recording from one device. The file it sits in is only 
 - **It must come from outside the footage in `scope`**, or it could give the answer away. It can be another time in the same clip, or another camera or recording. The question's rule says how it relates to the footage to search.
 - **If its clip isn't in `scope` at all, or anything in it is blurred, where it's from is kept with the answer.** Otherwise someone could look up the original. The question then has only a fingerprint, `"picture": {"hidden": "03b9..."}`, and the answer has the rest as `picture_from`. Such pictures are cut close, and systems and visitors see only the finished image. `picture.hide()` makes the fingerprint, and `merqa check` compares them.
 - **`blur`** is optional, and only in `picture_from`: a list of boxes like `box`, to hide such things as faces and number plates. They're blurred before anything is shown.
-- **Nothing is stored about it in `taxonomy`.** The question's *Asked with* value, `text_and_picture`, is worked out from this field. Every other question is `text`.
+- **Nothing is stored about it in `taxonomy`.** The question's *Asked with* value, `text_and_picture`, is worked out from this field. Questions with neither a picture nor a table are `text`.
+
+### Table
+
+```json
+"table": {"title": "Badge log, red door", "about": "One row for each badge read. This clock may be up to 2 seconds out.",
+          "columns": ["time", "reader", "badge"], "rows": [["2018-03-09T15:10:14Z", "outside", "Badge 4"]]}
+```
+
+- **Any record with times will do**: badges, door sensors, sales, alarms. The first column is always `time`, in UTC, and rows are in time order. Everything is text.
+- **Rows are numbered from 1**, and questions call them by number.
+- **`about`** says what a row is and how far its clock may be from the cameras'. If working that out is the question, it says so.
+- **A question that asks for rows is a `list`** whose `value` is their numbers, such as `[3, 17]`. It has no `accept` or `ordered`, needs `provenance.complete`, and is marked by F1. If no row fits, it's `didnt_happen`.
+- **Nothing in a question or its table says which rows we made up to be wrong.** If it matters, that's in the answer.
+
+[footage.md](footage.md#made-up-logs) says how our logs are made.
 
 ### Multi-part questions
 

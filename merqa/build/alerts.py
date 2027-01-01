@@ -14,7 +14,7 @@ import hashlib
 from collections import Counter
 from pathlib import Path
 
-from ..data import read_json, write_json
+from ..data import digest, read_json, write_json
 from .common import Out
 
 SOURCES = ("meva", "multisensor_home", "l2d", "streetscene", "chirla", "juelich", "factory", "caucafall", "gmdcsa", "edinburgh_office")
@@ -37,7 +37,8 @@ def main():
     written = read_json(data / "written/alerts.json")
     ours = written["sets"]
     out.ds.collections |= sets | ours
-    for r in written["rules"]:
+    logs = data / "written/alerts-logs.json"  # those that come with a log, written by merqa.build.logs
+    for r in written["rules"] + (read_json(logs)["rules"] if logs.exists() else []):
         if "from" in r:
             s, q = qs[r["from"]]
             ans = answers[r["from"]]
@@ -49,8 +50,8 @@ def main():
             s, ask, rule, scope, tax, use = r["source"], r["ask"], r["rule"], r["scope"], {"needs": ["motion"], "combine": False, "steps": ["find"]}, ["video"]
             events, ignore = [[dict(zip(("clip", "start", "end", "met"), v)) for v in e] for e in r["events"]], [dict(zip(("clip", "start", "end"), v)) for v in r["ignore"]]
             prov = {"complete": r["complete"]}
-        key = hashlib.sha1(f"{ask}|{scope}".encode()).hexdigest()[:10]
-        ok = out.add({"id": key, "type": "alert", "category": r.get("category") or next(c for c in clips if c["dataset"] == s)["category"], "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax},
+        key = hashlib.sha1((f"{ask}|{scope}" + (f"|{digest(r['table'])}" if r.get("table") else "")).encode()).hexdigest()[:10]
+        ok = out.add({"id": key, "type": "alert", "category": r.get("category") or next(c for c in clips if c["dataset"] == s)["category"], "question": ask, "rule": f"{rule} {ONCE}".strip(), "scope": scope, "use": use, "taxonomy": tax, **({"table": r["table"]} if r.get("table") else {})},
                      {"events": events, "ignore": ignore, "provenance": {"route": "generated", **prov, "origin": f"alerts-{r.get('origin', s)}"}})
         made[s] += ok
         never[s] += ok and not events

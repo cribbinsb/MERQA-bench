@@ -32,7 +32,7 @@ function index(questions, label) {
   if (docs) return;
   docs = new Map(); vocabulary = new Set();
   for (const q of questions) {
-    const d = { text: read(q.q), kind: read([label('s', q.s), q.s, KINDS[q.s], KINDS[q.category], KINDS[q.asked_as], KINDS[q.understanding], q.asked_with === 'text' ? '' : 'picture'].filter(Boolean).join(' ').replaceAll('_', ' ')) };
+    const d = { text: read(q.q), kind: read([label('s', q.s), q.s, KINDS[q.s], KINDS[q.category], KINDS[q.asked_as], KINDS[q.understanding], { text_and_picture: 'picture', text_and_table: 'table log rows' }[q.asked_with]].filter(Boolean).join(' ').replaceAll('_', ' ')) };
     docs.set(q.id, d); for (const t of [d.text, d.kind]) for (const w of t.words) vocabulary.add(w);
   }
 }
