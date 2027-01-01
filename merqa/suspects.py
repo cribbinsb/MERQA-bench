@@ -43,7 +43,7 @@ def find(ds, runs, limit=100, controls=0.25, done=(), seed=0):
     for qid, q in ds.questions.items():
         if q["type"] in ("choose_all", "alert", "transcribe"):  # the review page has no way to answer these
             continue
-        if q.get("picture"):  # the review page doesn't show it
+        if q.get("picture") or q.get("table"):  # the review page doesn't show them
             continue
         a, given = ds.answers[qid], {}
         for name, (replies, able) in runs.items():

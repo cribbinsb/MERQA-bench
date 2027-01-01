@@ -46,6 +46,11 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [CHIRLA](https://huggingface.co/datasets/bdager/CHIRLA), seven cameras in a university office | 4.3 | CC BY 4.0. Its makers rule out surveillance, and identifying real people without their consent | By hand |
 | [Astoria webcam](https://archive.org/details/july-23-2022-24-hour-webcam-stream-astoria-queens-nyc), a street in New York on three days | 1.7 | CC BY-NC-SA 4.0 | By hand. Each day is one file of 24 hours. `merqa/build/astoria.py` says how to cut out the parts we use |
 | [CoMind](https://comind.ethz.ch/), pairs of people cooking, seen by two fixed cameras | 25 | CC BY 4.0. The people filmed agreed to non-profit public research | Yes |
+| [FIgLib](https://www.hpwren.ucsd.edu/FIgLib/), 26 time-lapse recordings from HPWREN's cameras on hilltops in southern California, 18 of them with a wildfire | 0.4 | CC BY-NC 4.0. Its makers ask for credit, and say that the pictures aren't meant for making decisions and mustn't be used to monitor, track or identify people | By hand. It comes as pictures, one a minute. `merqa/build/figlib.py` makes them into videos and shows each for one second, so a second of video is a minute of real time |
+| [R2PPE](https://zenodo.org/records/13851664), a hospital's trauma room seen from above while staff practise with and without protective clothing | 0.9 | CC BY-NC 4.0 | By hand. We use nine of its recordings, and renamed them because their names say what people wear |
+| [MmodalFire](https://doi.org/10.6084/m9.figshare.28804448), small fires, smoke, dry ice and mist in a test room | 3.5 | CC BY 4.0 | By hand. We cut 13 parts from its long recordings |
+| Three videos from [Wikimedia Commons](https://commons.wikimedia.org/): a fire alarm in a shopping centre, a fire drill, and fire engines called out by an alarm | 0.1 | CC BY 3.0, and CC BY 4.0 for the drill | By hand |
+| **Synthetic:** alarms, sirens, breaking glass, shouts and gunshots that we added to 27 ordinary recordings. None of it really happened there. The backgrounds are city walks, trams, a station and a yard from Wikimedia Commons, and kitchens from CoMind. The added sounds are from [FSD50K](https://zenodo.org/records/4060432) and the [Gunshot/Gunfire Audio Dataset](https://zenodo.org/records/7004819) | 10.8 | Backgrounds CC BY 3.0 and CC BY 4.0. Sounds CC0, CC BY 3.0 and CC BY 4.0. `data/written/mixed_sounds-recipe.json` credits each one | By hand. `merqa/build/mixed_sounds.py` makes them from that file, which also gives each sound's time and loudness |
 | [BDD-X](https://github.com/JinkyuKimUCB/BDD-X-dataset), over [BDD100K](http://bdd-data.berkeley.edu/) videos | 0.8 | UC Berkeley's: free to use, change and share for education, research and not-for-profit purposes, if its notices go with every copy | By hand |
 | [WILDTRACK](https://www.epfl.ch/labs/cvlab/data/data-wildtrack/) | 0.1 | **Unclear:** none stated; free to download, please cite. We use two-minute pieces from four of its cameras | By hand |
 | [AGH parking](https://qoe.agh.edu.pl/parking-database) | 0.1 | Free to the research community, please cite. Re-hosting not mentioned | By hand |
@@ -53,6 +58,17 @@ The repository holds no video. Smaller copies of every source we can share are o
 This table is our reading, not legal advice. Check the publisher's terms before you use or share footage. Some of it shows real incidents, including police use of force.
 
 If you're in some of this footage, or hold rights in it, and want it removed, write privately to bernandocribbenza@gmail.com.
+
+## Made-up logs
+
+Some MEVA questions come with a log: badges shown at a door, a door sensor, door alarms, a people counter or a till. **No such logs exist for this footage. We made them all.** The badges, alarms and sales are invented. Badges are numbers, such as Badge 14, and stand for nobody.
+
+- **What really happened** is in `data/written/log-facts.json`: 99 door openings in 40 five-minute recordings, with how many people went in and out, and 25 customers at a café counter in four. Claude compared every quarter second of the door recordings with a picture of the doors shut, and looked at stills of every stretch where anything moved. An AI model of the same family then answered 33 of the questions and alerts blind. It was right about two things we had wrong, which we corrected. Nobody has watched the footage at full speed.
+- **A door standing slightly ajar counts as open.** A few openings nearly shut and then didn't, or opened again within a second. No question turns on those.
+- **The logs fit those facts, except where we put a mistake in**: a missing badge, a badge with nobody behind it, a false alarm, a wrong number or the wrong door. Only the answer says which rows these are.
+- **Times are up to 2 seconds out**, and the log says so. In some questions the whole clock is wrong by up to 3 minutes. The log says that too, but not by how much.
+
+`python -m merqa.build.logs` makes the logs and their questions, always the same ones. Run it before `merqa.build.meva` and `merqa.build.alerts` if the facts change.
 
 ## Edinburgh
 

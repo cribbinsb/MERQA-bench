@@ -12,7 +12,7 @@ export const AXES = {
   haystack: { name: 'Haystack', about: 'How much footage has to be searched, added up over every camera', values: {
     tiny: ['Tiny', 'Under 5 minutes'], small: ['Small', '5 minutes to 1 hour'], medium: ['Medium', '1 to 10 hours'], large: ['Large', '10 to 100 hours'], huge: ['Huge', '100 to 700 hours'] } },
   asked_with: { name: 'Asked with', about: 'What the question itself is made of. What has to be understood in the footage is under Understanding and Needs', values: {
-    text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'] } },
+    text: ['Text only', 'The question is only words'], text_and_picture: ['Text and a picture', 'A picture is part of the question, such as “the thing outlined in the picture”'], text_and_table: ['Text and a table', 'A table of times is part of the question, such as a door’s badge log'] } },
   asked_as: { name: 'Asked as', about: 'Whether it stands alone or is one part of a conversation', values: {
     single: ['On its own', ''], multi: ['Multi-part', 'One of two or more parts, asked one at a time. A later part can only be understood from the earlier ones. Scored apart from the rest'], hard: ['Hard conversation', 'Three to five linked questions, most needing several cameras. Each is asked over its own footage and over a mix of 21 datasets. Scored as a set of its own'], alert: ['Standing alert', 'The rule comes first, then the footage plays in order, and the system says when it comes true. Scored apart from the rest'], transcribe: ['Transcription', 'Every word said in part of a recording has to be written down. Scored apart from the rest'] } },
   devices: { name: 'Cameras', about: 'How many cameras or recorders, and whether they must be used together', values: {
@@ -24,7 +24,7 @@ export const AXES = {
   category: { name: 'Footage', about: 'The kind of camera', values: {
     cctv: ['CCTV and street', ''], indoor: ['Indoor cameras', ''], body_worn: ['Body or head worn', ''], vehicle: ['Vehicle', ''], drone: ['Drone', ''], general: ['General video', ''], film: ['Film', ''], audio_only: ['Sound only', 'Scored apart from the rest'] } },
   topic: { name: 'Topic', about: 'What it’s about', values: {
-    safety: ['Safety', 'Dangers at work, and people falling'], rest: ['Anything else', ''] } },
+    safety: ['Safety', 'Fires, smoke and alarms, protective clothing, dangers at work, and people falling'], rest: ['Anything else', ''] } },
   needs: { name: 'Needs', about: 'The smallest set of things that’s enough to answer. A question can need several', many: true, values: {
     image: ['Image', 'Visible in one good still'], motion: ['Motion', 'Needs continuous video, which includes anything one still shows'], text: ['Text', 'Has to be read'], speech: ['Speech', 'What is said, or who says it'], sound: ['Sound', 'Any other sound'] } },
   steps: { name: 'Steps', about: 'The steps that lead to the answer. A question can have several', many: true, values: {

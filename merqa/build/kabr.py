@@ -11,6 +11,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from . import written
 from .common import LETTERS, Out, existing, fair, last_options, probe, rng_for, share_out
 
 URL = "https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos/resolve/main/{}"
@@ -165,6 +166,7 @@ def main():
             ask(kind, name(j), "yes_no", f"Is there a moment when the animal in the middle of the picture {DOES[k][1]}?", ["find"],
                 {"value": kind, "events": [view(c, s, e) for w, s, e in acts[c] if w == k]}, [k], c=c)
     print(dict(made), dict(spread))
+    written.add(out, written.read(a.out, "kabr"))
     out.save()
 
 

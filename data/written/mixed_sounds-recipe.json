@@ -1,0 +1,1535 @@
+{
+ "sounds": {
+  "smoke-1": {
+   "kind": "smoke alarm",
+   "file": "FSD50K_clips/wav/345497.wav",
+   "from": 2.6,
+   "to": 9.4,
+   "title": "smoke_alarm.wav",
+   "author": "wjoojoo",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/345497/"
+  },
+  "smoke-2": {
+   "kind": "smoke alarm",
+   "file": "FSD50K_clips/wav/369847.wav",
+   "from": 0,
+   "to": 16,
+   "title": "Smoke detector alarm, distant neighboring room perspective.wav",
+   "author": "SpliceSound",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/369847/"
+  },
+  "fire-1": {
+   "kind": "fire alarm",
+   "file": "FSD50K_clips/wav/182401.wav",
+   "from": 4,
+   "to": 12,
+   "title": "Fire Alarm",
+   "author": "taurindb",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/182401/"
+  },
+  "fire-2": {
+   "kind": "fire alarm",
+   "file": "FSD50K_clips/wav/124734.wav",
+   "from": 0,
+   "to": 7.8,
+   "title": "Veloce Alarm.wav",
+   "author": "freeicecream12@gmail.com",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/124734/"
+  },
+  "fire-3": {
+   "kind": "fire alarm",
+   "file": "FSD50K_clips/wav/210513.wav",
+   "from": 0,
+   "to": 9.6,
+   "title": "Fire Alarm.wav",
+   "author": "nigelcoop",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/210513/"
+  },
+  "reverse-1": {
+   "kind": "reversing beeper",
+   "file": "FSD50K_clips/wav/196567.wav",
+   "from": 0,
+   "to": 16,
+   "title": "truck backup beeps",
+   "author": "tambascot",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/196567/"
+  },
+  "reverse-2": {
+   "kind": "reversing beeper",
+   "file": "FSD50K_clips/wav/81179.wav",
+   "from": 0,
+   "to": 9.7,
+   "title": "Trash Truck Reverse Beep.wav",
+   "author": "mkoenig",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/81179/"
+  },
+  "siren-1": {
+   "kind": "siren",
+   "file": "FSD50K_clips/wav/277508.wav",
+   "from": 0,
+   "to": 12,
+   "title": "UK ambulance siren pass by.wav",
+   "author": "kwahmah_02",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/277508/",
+   "fade": 1.5
+  },
+  "siren-2": {
+   "kind": "siren",
+   "file": "FSD50K_clips/wav/159753.wav",
+   "from": 0,
+   "to": 12,
+   "title": "MISC_Police_Siren_Wailer_Static_001.wav",
+   "author": "conleec",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/159753/",
+   "fade": 1
+  },
+  "siren-3": {
+   "kind": "siren",
+   "file": "FSD50K_clips/wav/315758.wav",
+   "from": 0,
+   "to": 12,
+   "title": "Fire Truck Siren",
+   "author": "contramundum",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/315758/",
+   "fade": 1
+  },
+  "glass-1": {
+   "kind": "breaking glass",
+   "file": "FSD50K_clips/wav/389793.wav",
+   "from": 0,
+   "to": 2.2,
+   "title": "Breaking Glass Window.wav",
+   "author": "krnash",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/389793/",
+   "bang": true
+  },
+  "glass-2": {
+   "kind": "breaking glass",
+   "file": "FSD50K_clips/wav/434450.wav",
+   "from": 1.2,
+   "to": 3,
+   "title": "Glass Smash 5",
+   "author": "MysteryPancake",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/434450/",
+   "bang": true
+  },
+  "glass-3": {
+   "kind": "breaking glass",
+   "file": "FSD50K_clips/wav/389804.wav",
+   "from": 0.25,
+   "to": 1,
+   "title": "Shattering Glass.wav",
+   "author": "krnash",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/389804/",
+   "bang": true
+  },
+  "help-1": {
+   "kind": "shout for help",
+   "file": "FSD50K_clips/wav/316648.wav",
+   "from": 0,
+   "to": 1.9,
+   "title": "yell kid male help help.aiff",
+   "author": "benjaminharveydesign",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/316648/"
+  },
+  "help-2": {
+   "kind": "shout for help",
+   "file": "FSD50K_clips/wav/360851.wav",
+   "from": 0,
+   "to": 1.05,
+   "title": "help me.wav",
+   "author": "Deathstardude",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/360851/"
+  },
+  "scream-1": {
+   "kind": "scream",
+   "file": "FSD50K_clips/wav/221152.wav",
+   "from": 0,
+   "to": 3,
+   "title": "woman scream",
+   "author": "irenearandapares",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/221152/"
+  },
+  "scream-2": {
+   "kind": "scream",
+   "file": "FSD50K_clips/wav/381893.wav",
+   "from": 0,
+   "to": 3,
+   "title": "Scary Woman Scream",
+   "author": "marsebastia",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/381893/"
+  },
+  "phone-1": {
+   "kind": "telephone",
+   "file": "FSD50K_clips/wav/269380.wav",
+   "from": 0,
+   "to": 8,
+   "title": "rotary phone ring.wav",
+   "author": "lwdickens",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/269380/"
+  },
+  "phone-2": {
+   "kind": "telephone",
+   "file": "FSD50K_clips/wav/79440.wav",
+   "from": 0,
+   "to": 8,
+   "title": "telephone ring.wav",
+   "author": "xyzr_kx",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/79440/"
+  },
+  "phone-3": {
+   "kind": "telephone",
+   "file": "FSD50K_clips/wav/164690.wav",
+   "from": 0,
+   "to": 8,
+   "title": "Phone_ring.wav",
+   "author": "Adam_N",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/164690/"
+  },
+  "clock-1": {
+   "kind": "alarm clock",
+   "file": "FSD50K_clips/wav/96890.wav",
+   "from": 0,
+   "to": 4.2,
+   "title": "Alarm Clock.mp3",
+   "author": "TinyJiro",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/96890/"
+  },
+  "clock-2": {
+   "kind": "alarm clock",
+   "file": "FSD50K_clips/wav/329895.wav",
+   "from": 1.2,
+   "to": 8.2,
+   "title": "Herätyskello, pirisevä / Alarm clock, mechanical, ringing alarm, a close sound (Junghans)",
+   "author": "YleArkisto",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/329895/"
+  },
+  "microwave-1": {
+   "kind": "microwave",
+   "file": "FSD50K_clips/wav/232929.wav",
+   "from": 2.8,
+   "to": 6.3,
+   "title": "Microwave Finish.mp3",
+   "author": "bmusic92",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/232929/"
+  },
+  "microwave-2": {
+   "kind": "microwave",
+   "file": "FSD50K_clips/wav/175395.wav",
+   "from": 1.9,
+   "to": 5.7,
+   "title": "MIcrowave Beeps",
+   "author": "stwrongtone",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/175395/"
+  },
+  "bell-1": {
+   "kind": "bicycle bell",
+   "file": "FSD50K_clips/wav/360842.wav",
+   "from": 0,
+   "to": 3,
+   "title": "Bicycle Bell.wav",
+   "author": "sjpicket2",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/360842/"
+  },
+  "bell-2": {
+   "kind": "bicycle bell",
+   "file": "FSD50K_clips/wav/328826.wav",
+   "from": 0,
+   "to": 3,
+   "title": "bicycle_bell_01.wav",
+   "author": "magedu",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/328826/"
+  },
+  "bell-3": {
+   "kind": "bicycle bell",
+   "file": "FSD50K_clips/wav/383631.wav",
+   "from": 0,
+   "to": 3,
+   "title": "bicycle-bell_19.wav",
+   "author": "newagesoup",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/383631/"
+  },
+  "door-1": {
+   "kind": "door",
+   "file": "FSD50K_clips/wav/403355.wav",
+   "from": 0,
+   "to": 2,
+   "title": "Door_Slam01.flac",
+   "author": "corpocracy",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/403355/",
+   "bang": true
+  },
+  "door-2": {
+   "kind": "door",
+   "file": "FSD50K_clips/wav/421487.wav",
+   "from": 0,
+   "to": 2,
+   "title": "Front door slam.flac",
+   "author": "vacuumfan7072",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/421487/",
+   "bang": true
+  },
+  "works-1": {
+   "kind": "fireworks",
+   "file": "FSD50K_clips/wav/328861.wav",
+   "from": 0.5,
+   "to": 18.5,
+   "title": "Fireworks, Standard and Whistle, A.wav",
+   "author": "InspectorJ",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/328861/",
+   "fade": 0.3
+  },
+  "works-2": {
+   "kind": "fireworks",
+   "file": "FSD50K_clips/wav/198354.wav",
+   "from": 2,
+   "to": 20,
+   "title": "fireworks impact26.wav",
+   "author": "schafferdavid",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/198354/",
+   "fade": 0.3
+  },
+  "works-3": {
+   "kind": "fireworks",
+   "file": "FSD50K_clips/wav/238953.wav",
+   "from": 6,
+   "to": 24,
+   "title": "Fireworks Rocket Sparkles People",
+   "author": "qubodup",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/238953/",
+   "fade": 0.3
+  },
+  "works-4": {
+   "kind": "fireworks",
+   "file": "FSD50K_clips/wav/198354.wav",
+   "from": 6,
+   "to": 18,
+   "title": "fireworks impact26.wav",
+   "author": "schafferdavid",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/198354/",
+   "fade": 0.3
+  },
+  "nails": {
+   "kind": "nail gun",
+   "file": "FSD50K_clips/wav/218779.wav",
+   "from": 0,
+   "to": 6,
+   "title": "Nail Gun Multiple Shots.wav",
+   "author": "18hiltc",
+   "licence": "CC BY 3.0",
+   "page": "https://freesound.org/s/218779/"
+  },
+  "hammer": {
+   "kind": "hammering",
+   "file": "FSD50K_clips/wav/419927.wav",
+   "from": 0,
+   "to": 5,
+   "title": "Hammering Nails.wav",
+   "author": "14FPanskaSilovsky_Petr",
+   "licence": "CC0",
+   "page": "https://freesound.org/s/419927/"
+  },
+  "guns-6": {
+   "kind": "gunshots",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/04187ca0-da31-406a-960b-cb24a97e27a2_v0.wav",
+   "from": 1.71,
+   "to": 4.01,
+   "shots": 6,
+   "bang": true,
+   "fade": 0.02,
+   "title": "Gunshot/Gunfire Audio Dataset",
+   "author": "Ruksana Kabealo and Steven J. Wyatt",
+   "licence": "CC BY 4.0",
+   "page": "https://zenodo.org/records/7004819"
+  },
+  "guns-5": {
+   "kind": "gunshots",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/3fe57c53-ba00-4e91-b719-8239eebdbebd_v0.wav",
+   "from": 1.63,
+   "to": 3.61,
+   "shots": 5,
+   "bang": true,
+   "fade": 0.02,
+   "title": "Gunshot/Gunfire Audio Dataset",
+   "author": "Ruksana Kabealo and Steven J. Wyatt",
+   "licence": "CC BY 4.0",
+   "page": "https://zenodo.org/records/7004819"
+  },
+  "guns-3s": {
+   "kind": "gunshots",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/7baabd4f-9659-41ff-bb10-d5d823d09b94_v1.wav",
+   "from": 1.7,
+   "to": 6.62,
+   "shots": 3,
+   "bang": true,
+   "fade": 0.02,
+   "title": "Gunshot/Gunfire Audio Dataset",
+   "author": "Ruksana Kabealo and Steven J. Wyatt",
+   "licence": "CC BY 4.0",
+   "page": "https://zenodo.org/records/7004819"
+  },
+  "guns-3": {
+   "kind": "gunshots",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/glock_17_9mm_caliber/10b9773c-446d-4272-b88b-2f6af91dc413_v0.wav",
+   "from": 1.63,
+   "to": 4.07,
+   "shots": 3,
+   "bang": true,
+   "fade": 0.02,
+   "title": "Gunshot/Gunfire Audio Dataset",
+   "author": "Ruksana Kabealo and Steven J. Wyatt",
+   "licence": "CC BY 4.0",
+   "page": "https://zenodo.org/records/7004819"
+  },
+  "guns-1": {
+   "kind": "gunshots",
+   "file": "GunshotAudio/x/edge-collected-gunshot-audio/ruger_ar_556_dot223_caliber/9b5c4fdb-b0ee-447d-ae1b-1d4576660a4e_v5.wav",
+   "from": 1.71,
+   "to": 2.84,
+   "shots": 1,
+   "bang": true,
+   "fade": 0.02,
+   "title": "Gunshot/Gunfire Audio Dataset",
+   "author": "Ruksana Kabealo and Steven J. Wyatt",
+   "licence": "CC BY 4.0",
+   "page": "https://zenodo.org/records/7004819"
+  }
+ },
+ "mixes": [
+  {
+   "id": "mix-01",
+   "background": "WikimediaLong/walk-zielona-gora.mp4",
+   "background_clip": "walk-zielona-gora",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ZIELONA_GORA_-_Poland_-_4K_60fps_(UHD)_tour.webm",
+   "start": 0,
+   "seconds": 900,
+   "seed": 7000,
+   "add": [
+    {
+     "sound": "bell-1",
+     "at": 120,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": -0.6,
+     "placed": {
+      "start": 120.54,
+      "end": 121.98,
+      "stands_out": 24.3
+     }
+    },
+    {
+     "sound": "smoke-1",
+     "at": 312,
+     "times": 5,
+     "level": 8,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 312.01,
+      "end": 344.88,
+      "stands_out": 31.1
+     }
+    },
+    {
+     "sound": "phone-1",
+     "at": 640,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0.5,
+     "placed": {
+      "start": 641.4,
+      "end": 648.0,
+      "stands_out": 38.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-02",
+   "background": "WikimediaLong/walk-zielona-gora.mp4",
+   "background_clip": "walk-zielona-gora",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ZIELONA_GORA_-_Poland_-_4K_60fps_(UHD)_tour.webm",
+   "start": 900,
+   "seconds": 1500,
+   "seed": 7001,
+   "add": [
+    {
+     "sound": "phone-2",
+     "at": 410,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 410.92,
+      "end": 418.0,
+      "stands_out": 31.4
+     }
+    },
+    {
+     "sound": "clock-1",
+     "at": 790,
+     "times": 3,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 790.29,
+      "end": 802.64,
+      "stands_out": 27.5
+     }
+    },
+    {
+     "sound": "microwave-1",
+     "at": 1130,
+     "times": 1,
+     "level": 6,
+     "place": "room",
+     "side": 0.4,
+     "placed": {
+      "start": 1130.1,
+      "end": 1133.57,
+      "stands_out": 20.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-03",
+   "background": "WikimediaLong/walk-dusseldorf.mp4",
+   "background_clip": "walk-dusseldorf",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_DÜSSELDORF_-_Germany_-_Central_City_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "start": 645,
+   "seconds": 1500,
+   "seed": 7002,
+   "add": [
+    {
+     "sound": "siren-1",
+     "at": 300,
+     "times": 1,
+     "level": 9,
+     "place": "far",
+     "side": -0.7,
+     "placed": {
+      "start": 300.47,
+      "end": 308.83,
+      "stands_out": 12.2
+     }
+    },
+    {
+     "sound": "reverse-1",
+     "at": 700,
+     "times": 1,
+     "level": 8,
+     "place": "near",
+     "side": 0.6,
+     "placed": {
+      "start": 700.11,
+      "end": 715.83,
+      "stands_out": 18.8
+     }
+    },
+    {
+     "sound": "fire-1",
+     "at": 1180,
+     "times": 4,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 1180.13,
+      "end": 1212.09,
+      "stands_out": 27.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-04",
+   "background": "WikimediaLong/walk-dusseldorf.mp4",
+   "background_clip": "walk-dusseldorf",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_DÜSSELDORF_-_Germany_-_Central_City_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "start": 2145,
+   "seconds": 1200,
+   "seed": 7003,
+   "add": [
+    {
+     "sound": "guns-3s",
+     "at": 415,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 415.01,
+      "end": 419.2,
+      "stands_out": 29.8
+     }
+    },
+    {
+     "sound": "works-1",
+     "at": 800,
+     "times": 1,
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 800.07,
+      "end": 817.91,
+      "stands_out": 16.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-05",
+   "background": "WikimediaLong/walk-berlin.mp4",
+   "background_clip": "walk-berlin",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BERLIN_-_Germany_-_Long_Tour_in_the_Rain_-_4K_60fps_(UHD).webm",
+   "start": 0,
+   "seconds": 5580,
+   "seed": 7004,
+   "add": [
+    {
+     "sound": "clock-1",
+     "at": 1500,
+     "times": 3,
+     "level": 8,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 1500.29,
+      "end": 1512.6,
+      "stands_out": 27.1
+     }
+    },
+    {
+     "sound": "glass-1",
+     "at": 2210,
+     "times": 1,
+     "level": 16,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 2210.13,
+      "end": 2212.09,
+      "stands_out": 14.5
+     }
+    },
+    {
+     "sound": "smoke-1",
+     "at": 4480,
+     "times": 7,
+     "level": 5,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 4480.02,
+      "end": 4526.4,
+      "stands_out": 17.2
+     }
+    },
+    {
+     "sound": "phone-3",
+     "at": 4800,
+     "times": 1,
+     "level": 5,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 4800.35,
+      "end": 4802.68,
+      "stands_out": 16.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-06",
+   "background": "WikimediaFixed/yard-night.mp4",
+   "background_clip": "yard-night",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Florence_Back_Yard_Cam.webm",
+   "start": 0,
+   "seconds": 5400,
+   "seed": 7005,
+   "add": [
+    {
+     "sound": "works-2",
+     "at": 1210,
+     "times": 1,
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 1210.06,
+      "end": 1227.97,
+      "stands_out": 19.9
+     }
+    },
+    {
+     "sound": "guns-6",
+     "at": 3327,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 3327.01,
+      "end": 3328.63,
+      "stands_out": 21.3
+     }
+    },
+    {
+     "sound": "door-1",
+     "at": 4200,
+     "times": 1,
+     "level": 14,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 4200.19,
+      "end": 4200.46,
+      "stands_out": 12.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-07",
+   "background": "WikimediaFixed/yard-night.mp4",
+   "background_clip": "yard-night",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hurricane_Florence_Back_Yard_Cam.webm",
+   "start": 5400,
+   "seconds": 2850,
+   "seed": 7006,
+   "add": [
+    {
+     "sound": "glass-1",
+     "at": 1300,
+     "times": 1,
+     "level": 20,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 1300.13,
+      "end": 1302.09,
+      "stands_out": 21.6
+     }
+    },
+    {
+     "sound": "help-1",
+     "at": 1314,
+     "times": 1,
+     "level": 12,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 1314.19,
+      "end": 1315.45,
+      "stands_out": 23.4
+     }
+    },
+    {
+     "sound": "siren-3",
+     "at": 1620,
+     "times": 2,
+     "level": 9,
+     "place": "far",
+     "side": 0,
+     "placed": {
+      "start": 1620.27,
+      "end": 1643.57,
+      "stands_out": 16.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-08",
+   "background": "WikimediaFixed/rail-yard.mp4",
+   "background_clip": "rail-yard",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2ES4K_with_trains,_Tuapse_freight_station.webm",
+   "start": 0,
+   "seconds": 960,
+   "seed": 7007,
+   "add": [
+    {
+     "sound": "reverse-2",
+     "at": 181,
+     "times": 1,
+     "level": 0,
+     "place": "near",
+     "side": -0.5,
+     "placed": {
+      "start": 181.0,
+      "end": 190.69,
+      "stands_out": 10.8
+     }
+    },
+    {
+     "sound": "reverse-2",
+     "at": 402,
+     "times": 2,
+     "level": 2,
+     "place": "far",
+     "side": 0,
+     "placed": {
+      "start": 402.0,
+      "end": 421.66,
+      "stands_out": 11.4
+     }
+    },
+    {
+     "sound": "reverse-2",
+     "at": 733,
+     "times": 1,
+     "level": 8,
+     "place": "near",
+     "side": 0.5,
+     "placed": {
+      "start": 733.0,
+      "end": 742.7,
+      "stands_out": 19.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-09",
+   "background": "WikimediaLong/walk-bamberg.mp4",
+   "background_clip": "walk-bamberg",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BAMBERG_-_Germany_-_4K_60fps_(UHD).webm",
+   "start": 805,
+   "seconds": 1800,
+   "seed": 7008,
+   "add": []
+  },
+  {
+   "id": "mix-10",
+   "background": "WikimediaFixed/walk-istanbul.mp4",
+   "background_clip": "walk-istanbul",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ISTANBUL_-_Turkey_-_Galata_Tower,_Taksim,_Dolmabah%C3%A7e_-_4K_60fps_(UHD).webm",
+   "start": 770,
+   "seconds": 1500,
+   "seed": 7009,
+   "add": [
+    {
+     "sound": "guns-1",
+     "at": 620,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 620.0,
+      "end": 621.17,
+      "stands_out": 29.5
+     }
+    },
+    {
+     "sound": "scream-1",
+     "at": 633,
+     "times": 1,
+     "level": 12,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 633.02,
+      "end": 634.46,
+      "stands_out": 29.3
+     }
+    },
+    {
+     "sound": "nails",
+     "at": 1100,
+     "times": 1,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 1100.18,
+      "end": 1103.67,
+      "stands_out": 20.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-11",
+   "background": "WikimediaFixed/walk-istanbul.mp4",
+   "background_clip": "walk-istanbul",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_ISTANBUL_-_Turkey_-_Galata_Tower,_Taksim,_Dolmabah%C3%A7e_-_4K_60fps_(UHD).webm",
+   "start": 2275,
+   "seconds": 1000,
+   "seed": 7010,
+   "add": [
+    {
+     "sound": "works-3",
+     "at": 300,
+     "times": 1,
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 300.06,
+      "end": 317.98,
+      "stands_out": 25.9
+     }
+    },
+    {
+     "sound": "hammer",
+     "at": 700,
+     "times": 1,
+     "level": 12,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 700.52,
+      "end": 704.99,
+      "stands_out": 14.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-12",
+   "background": "WikimediaLong/walk-gdansk.mp4",
+   "background_clip": "walk-gdansk",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_GDANSK_-_Poland_-_Evening_Tour_in_Fall_-_4K_60fps_(UHD).webm",
+   "start": 970,
+   "seconds": 1600,
+   "seed": 7011,
+   "add": [
+    {
+     "sound": "siren-2",
+     "at": 400,
+     "times": 2,
+     "level": 9,
+     "place": "far",
+     "side": 0,
+     "placed": {
+      "start": 400.56,
+      "end": 424.07,
+      "stands_out": 16.5
+     }
+    },
+    {
+     "sound": "smoke-2",
+     "at": 960,
+     "times": 3,
+     "level": -6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 960.01,
+      "end": 1006.74,
+      "stands_out": 16.2
+     }
+    },
+    {
+     "sound": "bell-2",
+     "at": 1300,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 1300.21,
+      "end": 1301.05,
+      "stands_out": 28.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-13",
+   "background": "WikimediaLong/walk-toledo.mp4",
+   "background_clip": "walk-toledo",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_TOLEDO_-_Spain_-_Rainy_winter_tour_-_4K_60fps_(UHD).webm",
+   "start": 750,
+   "seconds": 1200,
+   "seed": 7012,
+   "add": [
+    {
+     "sound": "clock-1",
+     "at": 200,
+     "times": 3,
+     "level": 8,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 200.29,
+      "end": 212.64,
+      "stands_out": 25.1
+     }
+    },
+    {
+     "sound": "fire-3",
+     "at": 640,
+     "times": 6,
+     "level": 0,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 640.0,
+      "end": 696.88,
+      "stands_out": 16.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-14",
+   "background": "WikimediaLong/walk-toledo.mp4",
+   "background_clip": "walk-toledo",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_TOLEDO_-_Spain_-_Rainy_winter_tour_-_4K_60fps_(UHD).webm",
+   "start": 2465,
+   "seconds": 700,
+   "seed": 7013,
+   "add": [
+    {
+     "sound": "door-2",
+     "at": 120,
+     "times": 1,
+     "level": 14,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 120.05,
+      "end": 120.7,
+      "stands_out": 23.3
+     }
+    },
+    {
+     "sound": "guns-1",
+     "at": 350,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 350.0,
+      "end": 351.14,
+      "stands_out": 19.2
+     }
+    },
+    {
+     "sound": "guns-1",
+     "at": 352.5,
+     "times": 1,
+     "level": 18,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 352.5,
+      "end": 353.65,
+      "stands_out": 19.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-15",
+   "background": "WikimediaFixed/trams-dublin.mp4",
+   "background_clip": "trams-dublin",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Dublin_2013-09-27-rS8TRMujarE.webm",
+   "start": 335,
+   "seconds": 1200,
+   "seed": 7014,
+   "add": [
+    {
+     "sound": "glass-2",
+     "at": 500,
+     "times": 1,
+     "level": 12,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 500.1,
+      "end": 501.49,
+      "stands_out": 19.1
+     }
+    },
+    {
+     "sound": "scream-2",
+     "at": 515,
+     "times": 1,
+     "level": 8,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 515.19,
+      "end": 517.43,
+      "stands_out": 18.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-16",
+   "background": "WikimediaFixed/trams-dublin.mp4",
+   "background_clip": "trams-dublin",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Dublin_2013-09-27-rS8TRMujarE.webm",
+   "start": 1535,
+   "seconds": 915,
+   "seed": 7015,
+   "add": [
+    {
+     "sound": "bell-1",
+     "at": 120,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 120.54,
+      "end": 121.98,
+      "stands_out": 27.9
+     }
+    },
+    {
+     "sound": "bell-3",
+     "at": 430,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 430.02,
+      "end": 431.01,
+      "stands_out": 26.2
+     }
+    },
+    {
+     "sound": "bell-1",
+     "at": 750,
+     "times": 1,
+     "level": 5,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 750.54,
+      "end": 751.98,
+      "stands_out": 15.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-17",
+   "background": "WikimediaLong/walk-bangkok.mp4",
+   "background_clip": "walk-bangkok",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BANGKOK_-_Thailand_-_Modern_City_Center_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "start": 2325,
+   "seconds": 1400,
+   "seed": 7016,
+   "add": [
+    {
+     "sound": "guns-5",
+     "at": 500,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 500.01,
+      "end": 501.3,
+      "stands_out": 33.0
+     }
+    },
+    {
+     "sound": "guns-1",
+     "at": 905,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 905.0,
+      "end": 906.17,
+      "stands_out": 23.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-18",
+   "background": "WikimediaLong/walk-bangkok.mp4",
+   "background_clip": "walk-bangkok",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_in_BANGKOK_-_Thailand_-_Modern_City_Center_Tour_(2019)_-_4K_60fps_(UHD).webm",
+   "start": 980,
+   "seconds": 1000,
+   "seed": 7017,
+   "add": [
+    {
+     "sound": "siren-2",
+     "at": 260,
+     "times": 1,
+     "level": 8,
+     "place": "far",
+     "side": 0,
+     "placed": {
+      "start": 260.56,
+      "end": 272.06,
+      "stands_out": 17.0
+     }
+    },
+    {
+     "sound": "reverse-1",
+     "at": 610,
+     "times": 1,
+     "level": 6,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 610.11,
+      "end": 625.83,
+      "stands_out": 15.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-19",
+   "background": "WikimediaShareAlike/trolley-buses.mp4",
+   "background_clip": "trolley-buses",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Winterthur_Trolleybuses_2012-03-11-VJHqHR0Q_8U.webm",
+   "start": 0,
+   "seconds": 750,
+   "seed": 7018,
+   "add": [
+    {
+     "sound": "smoke-1",
+     "at": 95,
+     "times": 3,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 95.02,
+      "end": 114.25,
+      "stands_out": 18.7
+     }
+    },
+    {
+     "sound": "smoke-1",
+     "at": 480,
+     "times": 8,
+     "level": 5,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 480.02,
+      "end": 533.17,
+      "stands_out": 19.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-20",
+   "background": "WikimediaShareAlike/trolley-buses.mp4",
+   "background_clip": "trolley-buses",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Winterthur_Trolleybuses_2012-03-11-VJHqHR0Q_8U.webm",
+   "start": 770,
+   "seconds": 610,
+   "seed": 7019,
+   "add": []
+  },
+  {
+   "id": "mix-21",
+   "background": "WikimediaFixed/station-a.mp4",
+   "background_clip": "station-a",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cardiff_Central_trains_freight_and_Hitachi_800_March_22nd_2018.webm",
+   "start": 0,
+   "seconds": 540,
+   "seed": 7020,
+   "add": [
+    {
+     "sound": "fire-2",
+     "at": 190,
+     "times": 8,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 190.01,
+      "end": 251.18,
+      "stands_out": 22.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-22",
+   "background": "WikimediaShareAlike/trams-zurich.mp4",
+   "background_clip": "trams-zurich",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trams_in_Zurich_2012-03-10_and_2012-03-11-77L3RmQysJ0.webm",
+   "start": 1775,
+   "seconds": 840,
+   "seed": 7021,
+   "add": [
+    {
+     "sound": "works-4",
+     "at": 200,
+     "times": 1,
+     "level": 9,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 200.11,
+      "end": 212.0,
+      "stands_out": 19.0
+     }
+    },
+    {
+     "sound": "guns-3",
+     "at": 560,
+     "times": 1,
+     "level": 20,
+     "place": "open",
+     "side": 0,
+     "placed": {
+      "start": 560.02,
+      "end": 561.73,
+      "stands_out": 25.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-23",
+   "background": "WikimediaFixed/canal-lock.mp4",
+   "background_clip": "canal-lock",
+   "licence": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paatela_Lock_of_the_Keitele_Canal.webm",
+   "start": 0,
+   "seconds": 430,
+   "seed": 7022,
+   "add": [
+    {
+     "sound": "help-2",
+     "at": 210,
+     "times": 1,
+     "level": 10,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 210.09,
+      "end": 211.01,
+      "stands_out": 17.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-24",
+   "background": "CoMind/806c599c-ebb7-4bd8-9372-84582bdf0a4c/gopro_back_sync.mp4",
+   "background_clip": "comind-806c599c-back",
+   "licence": "CC-BY-4.0",
+   "page": "https://comind.ethz.ch/dataset/806c599c-ebb7-4bd8-9372-84582bdf0a4c/mp4s/gopro_back_sync.mp4",
+   "start": 0,
+   "seconds": 830,
+   "seed": 7023,
+   "add": [
+    {
+     "sound": "phone-1",
+     "at": 180,
+     "times": 1,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 181.4,
+      "end": 188.12,
+      "stands_out": 17.6
+     }
+    },
+    {
+     "sound": "smoke-1",
+     "at": 520,
+     "times": 6,
+     "level": 8,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 520.02,
+      "end": 559.6,
+      "stands_out": 18.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-25",
+   "background": "CoMind/3ef7356e-3b75-4eab-add9-363b0cdc2b99/gopro_back_sync.mp4",
+   "background_clip": "comind-3ef7356e-back",
+   "licence": "CC-BY-4.0",
+   "page": "https://comind.ethz.ch/dataset/3ef7356e-3b75-4eab-add9-363b0cdc2b99/mp4s/gopro_back_sync.mp4",
+   "start": 530,
+   "seconds": 975,
+   "seed": 7024,
+   "add": [
+    {
+     "sound": "microwave-2",
+     "at": 240,
+     "times": 1,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 240.0,
+      "end": 243.74,
+      "stands_out": 13.9
+     }
+    },
+    {
+     "sound": "clock-2",
+     "at": 610,
+     "times": 3,
+     "level": 6,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 610.1,
+      "end": 630.83,
+      "stands_out": 22.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-26",
+   "background": "CoMind/222861ac-b5d7-4f92-b682-d6c639ede7eb/gopro_back_sync.mp4",
+   "background_clip": "comind-222861ac-back",
+   "licence": "CC-BY-4.0",
+   "page": "https://comind.ethz.ch/dataset/222861ac-b5d7-4f92-b682-d6c639ede7eb/mp4s/gopro_back_sync.mp4",
+   "start": 450,
+   "seconds": 940,
+   "seed": 7025,
+   "add": [
+    {
+     "sound": "glass-3",
+     "at": 300,
+     "times": 1,
+     "level": 16,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 300.06,
+      "end": 300.43,
+      "stands_out": 15.0
+     }
+    },
+    {
+     "sound": "smoke-2",
+     "at": 560,
+     "times": 2,
+     "level": 2,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 560.01,
+      "end": 590.77,
+      "stands_out": 14.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "mix-27",
+   "background": "CoMind/43276420-701f-4731-b9ab-bebc7fd14994/gopro_back_sync.mp4",
+   "background_clip": "comind-43276420-back",
+   "licence": "CC-BY-4.0",
+   "page": "https://comind.ethz.ch/dataset/43276420-701f-4731-b9ab-bebc7fd14994/mp4s/gopro_back_sync.mp4",
+   "start": 0,
+   "seconds": 690,
+   "seed": 7026,
+   "add": [
+    {
+     "sound": "door-1",
+     "at": 260,
+     "times": 1,
+     "level": 14,
+     "place": "room",
+     "side": 0,
+     "placed": {
+      "start": 260.19,
+      "end": 260.48,
+      "stands_out": 23.6
+     }
+    },
+    {
+     "sound": "help-2",
+     "at": 430,
+     "times": 1,
+     "level": 18,
+     "place": "near",
+     "side": 0,
+     "placed": {
+      "start": 430.09,
+      "end": 431.01,
+      "stands_out": 29.2
+     }
+    }
+   ]
+  }
+ ]
+}

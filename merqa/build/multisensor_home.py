@@ -11,6 +11,7 @@ from pathlib import Path
 
 from ..data import read_json
 from ..fixes import Fixes
+from . import written
 from .common import LETTERS, Out, existing, fair_four, like, probe, rng_for, tally
 
 URL = "https://huggingface.co/datasets/thanhhff/MultiSensor-Home{0}/resolve/main/MultiSensor-Home{0}.zip"
@@ -156,6 +157,7 @@ def main():
             made[k] += 1
             used.add(r)
     print(dict(made))
+    written.add(out, written.read(a.out, "multisensor_home"))
     out.save()
 
 

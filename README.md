@@ -11,32 +11,34 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,411 different candidate questions (9,091 with the ones asked again over other footage), plus 266 multi-part ones, 146 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 8,832 different candidate questions (9,512 with the ones asked again over other footage), plus 266 multi-part ones, 208 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
 | Category | Questions | Footage from |
 |---|---|---|
-| Body-worn and head-worn | 1,732 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 1,860 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), Wikimedia Commons |
-| Indoor cameras | 1,693 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
-| General video | 752 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites and more from Wikimedia Commons |
+| Body-worn and head-worn | 1,748 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
+| Fixed CCTV and street | 2,093 | MEVA, RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
+| Indoor cameras | 1,750 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
+| General video | 840 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites, alarms and more from Wikimedia Commons, some with sounds we added |
 | Vehicle | 602 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
 | Film | 250 | MF2, MINERVA |
-| Drone | 1,262 | KABR, MEVA drones, Okutama-Action, ReVA |
-| Sound only (scored apart) | 260 | NOTSOFAR-1 meetings |
+| Drone | 1,265 | KABR, MEVA drones, Okutama-Action, ReVA |
+| Sound only (scored apart) | 284 | NOTSOFAR-1 meetings |
 
 About 900 of the drone questions are ReVA's own. We corrected about half of them after checks found faults, mostly a second option that was also right. They're simple, and each covers 24 seconds of a flight.
 
 144 questions come with a picture of what to look for: a thing (55, HD-EPIC), a vehicle seen by another camera (46, RoundaboutHD) or a person seen by another camera, with the face blurred (43, CHIRLA). If your system can't take pictures, put `"pictures": false` in its profile.
 
+131 questions and 20 alerts about MEVA come with a log, such as badges shown at a door or sales at a till, to compare with the footage. [We made the logs up](docs/footage.md#made-up-logs) and put mistakes in them. If your system can't take a table, put `"tables": false` in its profile.
+
 266 multi-part questions come on top of these, with 780 parts between them. Their parts are asked one at a time, and a later one can say "he" or "just after that". They're scored apart and don't change the MERQA score; see [docs/running.md](docs/running.md).
 
-146 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 38 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
+208 standing alerts are rules given before the footage plays, such as *Tell me when someone gets into a vehicle*. The system says when each one comes true, and 53 never do. They're [scored apart](docs/scoring.md#standing-alerts) too, and aren't in the counts below.
 
 121 transcriptions ask for every word said in part of a NOTSOFAR-1 meeting, or in all of it. Some ask for each speaker's words to be kept apart. They're marked by word error rate, [scored apart](docs/scoring.md#transcription), and not in the counts below.
 
-**The newest questions haven't had a blind check.** These are 608 of the questions, 26 parts of multi-part ones, and all the alerts and transcriptions. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. Another 130 are about queues and crowds filmed from above in staged experiments, 92 are about safety (a factory floor, building sites and acted falls), 71 are about people coming and going in four offices, and ceilidh dances, all seen from above, 61 are about doors, queues, gatherings and traffic on fixed cameras, and 33 need several people's recordings or meetings at once, or search several rooms for a sound. More than half of the other 46 ask for short hand actions.
+**The newest questions haven't had a blind check.** These are 1,029 of the questions, 26 parts of multi-part ones, and all the alerts and transcriptions. 175 of the questions are about videos from Wikimedia Commons, mostly long city walks, drives and train and tram rides. 131 compare a made-up log with MEVA footage. An AI model answered 30 of an earlier version of those blind, which led to two corrections, but not the final ones. 120 are searches with a "not", a "without" or an "except" in them, most of them resting on existing labels. Another 130 are about queues and crowds filmed from above in staged experiments, 92 are about safety (a factory floor, building sites and acted falls), another 170 are about wildfires, small test fires, alarms and protective clothing in a trauma room, 81 of them about sounds that we added to recordings, 71 are about people coming and going in four offices, and ceilidh dances, all seen from above, 61 are about doors, queues, gatherings and traffic on fixed cameras, and 33 need several people's recordings or meetings at once, or search several rooms for a sound. More than half of the other 46 ask for short hand actions.
 
 **The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
@@ -87,7 +89,7 @@ To look through the questions and play their footage in a browser, use `merqa ex
 
 ## Footage
 
-This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 359 GB in all:
+This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 368 GB in all:
 
 ```bash
 hf download MERQA-bench/footage --repo-type dataset --local-dir standard
@@ -110,8 +112,8 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     | Weaker support: two checks agreed that the marked moments are real, or were told the answer and agreed that the footage supports it | 1,878 |
     | Have an open problem | 208 |
     | Corrected, and need checking again | 113 |
-    | No result yet, including the 608 newest | 1,151 |
-    | **All** | **8,411** |
+    | No result yet, including the 1,029 newest | 1,572 |
+    | **All** | **8,832** |
 
     - 713 of the 780 parts of multi-part questions have passed too.
     - 668 of those that passed, mostly about Wikimedia Commons videos, police recordings, Street Scene, HD-EPIC and MNNIT shoplifting, were found right in one blind run, not two. So were 106 of the parts.
