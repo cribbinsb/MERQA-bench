@@ -49,7 +49,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 It's [scored by itself](docs/scoring.md#the-hard-set) and isn't in any count or score above.
 
-Two sources reuse others' footage. `haystack` asks specific questions again over 67 or 236 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
+Two sources reuse others' footage. `haystack` asks specific questions again over 67, 236 or 713 hours of mixed footage. `cuts` stops the footage early, so that some questions become "can't tell".
 
 Example questions:
 

@@ -1,0 +1,2653 @@
+{
+ "sources": [
+  "astoria",
+  "bddx",
+  "chirla",
+  "comind",
+  "commons_sharealike",
+  "commons_views",
+  "commons_walks",
+  "egolife",
+  "hdepic",
+  "holoassist",
+  "kabr",
+  "l2d",
+  "meva",
+  "meva_uav",
+  "mf2",
+  "mnnit",
+  "mot",
+  "multisensor_home",
+  "notsofar",
+  "okutama",
+  "otw",
+  "pie",
+  "reva",
+  "roundabout",
+  "starss23",
+  "streetscene",
+  "toulouse"
+ ],
+ "trim": {
+  "cane": [
+   0.0,
+   340.0
+  ],
+  "drive-krakow": [
+   25.0,
+   2702.71
+  ],
+  "freight-junction": [
+   2.0,
+   714.0
+  ],
+  "freight-yard": [
+   2.0,
+   1090.0
+  ],
+  "helmet-fire": [
+   152.0,
+   611.0
+  ],
+  "parade-gams": [
+   8.0,
+   648.0
+  ],
+  "rail-yard": [
+   0.0,
+   976.0
+  ],
+  "site-e": [
+   8.0,
+   650.0
+  ],
+  "station-a": [
+   0.0,
+   635.0
+  ],
+  "track-subte": [
+   9.0,
+   853.0
+  ],
+  "trains-snow": [
+   0.0,
+   629.0
+  ],
+  "tram-cab": [
+   1.0,
+   471.0
+  ],
+  "walk-ludwigsburg": [
+   6.0,
+   3900.0
+  ]
+ },
+ "places": {
+  "comind-01d63ce5": "Two people in black smart glasses are cooking in a small kitchen, one in a brown cardigan and the other in a dark green sleeveless top.",
+  "comind-13175f01": "Two people in black smart glasses are cooking against an orange-red wall, one in a dark navy top that hangs off one shoulder and the other in a grey hoodie.",
+  "comind-199d1b52": "Two people in black smart glasses are cooking, one in a bright green T-shirt and the other in a navy T-shirt that says GRANADA.",
+  "comind-1df816f6": "Two people in black smart glasses are making gnocchi from scratch, both of them in dark T-shirts.",
+  "comind-222861ac": "Two people in black smart glasses are cooking in a cramped, cluttered kitchen, one in an olive-green tank top and the other in grey.",
+  "comind-2fc0aa53": "Two people in black smart glasses are cooking, one in a dark plaid shirt and the other in a cream top.",
+  "comind-39097cb5": "Two people in black smart glasses are cooking in a kitchen with black cupboards, one in a dark green top and the other in a black half-zip pullover.",
+  "comind-3ef7356e": "Two people in black smart glasses are cooking side by side, one in a black T-shirt and the other in a cream sweatshirt.",
+  "comind-43276420": "Two people in black smart glasses are baking in a big shared kitchen with a blackboard and a dark red sofa, one of them in a dark brown top.",
+  "comind-4fbe9724": "Two people in black smart glasses are cooking in a kitchen with a red tiled floor, one in a striped shirt and the other in a brown jumper.",
+  "comind-5533b1d7": "Two people in black smart glasses are cooking in a kitchen with bright green cupboards.",
+  "comind-5f8dc440": "Two people in black smart glasses are making sushi, one in a dark teal shirt and the other in a light brown T-shirt.",
+  "comind-63a789f1": "Two people in black smart glasses are cooking, one in a pale yellow-green T-shirt and the other in a black T-shirt.",
+  "comind-806c599c": "Two people in black smart glasses are cooking, one in a light blue sweatshirt and the other in a dark half-zip sweater.",
+  "comind-833eac29": "Two people in black smart glasses are cooking in front of a lime green wall, one in a pale pink T-shirt and the other in a black T-shirt.",
+  "comind-9a667685": "Two people in black smart glasses are cooking and baking in a kitchen with a red tiled floor, one of them in an orange jumper.",
+  "comind-9fcdca26": "Two people in black smart glasses are cooking, one in a dark red university sweatshirt and the other in a cream cable-knit jumper.",
+  "comind-a20c8ae1": "Two people in black smart glasses are cooking, one in a blue Adidas hoodie and the other in an olive-grey hoodie.",
+  "comind-a5081f80": "Two people in black smart glasses are cooking, one in a maroon sweatshirt and the other in a black zip-up jacket and a green skirt.",
+  "comind-b1ade277": "Two people in black smart glasses are cooking with a blender, one in a sage green T-shirt and the other in a dark grey sweatshirt.",
+  "comind-d90d7d88": "Three people in black smart glasses are cooking together, one in light blue, one in rusty red and one in olive green.",
+  "comind-e30c47bf": "Two people in black smart glasses are cooking, one in a light blue hoodie and black shorts and the other in a cream sweatshirt.",
+  "comind-e5a6754a": "Two people in black smart glasses are cooking in a kitchen with a pale tiled floor, one in a black hoodie and the other in a light grey top.",
+  "comind-f794039a": "Two people in black smart glasses are cooking, one of them in a black MIAMI basketball jersey.",
+  "comind-f87737d4": "Two people in black smart glasses are cooking, one in a black jumper with a white scribble pattern and the other in a dark T-shirt.",
+  "taxis-street": "A long line of taxis drives past the camera on a cobbled street, in a protest.",
+  "tractors-square": "A long line of farm tractors drives past the camera along a city street, in a protest.",
+  "hall-tracks": "A camera stands beside a big steel railway bridge next to a cathedral, filming trains.",
+  "hive": "A beekeeper in a white suit inspects a hive beside a wooden fence.",
+  "tiles": "Someone in a red woolly hat shows pieces of old clay tile in a bare wood.",
+  "drive-suburb-road": "A car drives along a wide American suburban road in winter, with a small weather and map panel in the corner of the picture.",
+  "drive-city-china": "A camera inside a driverless taxi in a Chinese city shows the steering wheel turning by itself.",
+  "judo": "Children are fighting at a judo tournament in a sports hall.",
+  "parade-gams": "A carnival parade goes through a village street past wooden houses.",
+  "parade-stuttgart": "A carnival parade goes down a city shopping street, past a thick crowd.",
+  "trams-zurich": "A film shows the blue and white trams of Zurich, from the street and from inside.",
+  "trolley-buses": "A film shows the trolleybuses of Winterthur, white and red buses that run from overhead wires.",
+  "drive-border": "A short drive crosses the border from Germany into the Netherlands, and stops behind a police car.",
+  "tram-ride-vladivostok": "A film shows old trams on the steep hills of Vladivostok.",
+  "walk-riga": "Someone with a camera walks through the old town of Riga to the market halls.",
+  "walk-singapore": "Someone with a camera walks through Singapore, from Chinatown to the bay.",
+  "cul-de-sac": "A doorbell camera looks out on a quiet American street of sand-coloured houses, where a pickup truck turns round.",
+  "porch": "A camera looks down on a front porch with a wooden bench, and someone comes to the door and takes things.",
+  "bridge-junction": "A box lorry runs into a low railway bridge beside a set of traffic lights.",
+  "canal-lock": "A boat goes through a canal lock cut into the rock, with a small white control cabin above it.",
+  "station-c": "A camera stands on the footbridge or platform of a small Russian station with a long yellow-edged platform, and goods trains go through.",
+  "rail-yard": "A camera beside the tracks films trains going in and out of a goods yard at Tuapse.",
+  "road-race": "Hundreds of runners go past a bend in a park, in a big road race in Japan.",
+  "drive-bay": "A dashcam drive goes over the Bay Bridge, through San Francisco and back again.",
+  "drive-alps": "A dashcam drive goes from Austria to Slovenia through the Alps.",
+  "ride-island": "Someone rides a scooter along Bermuda's narrow roads.",
+  "ride-elevated": "The view is from the front of a train that runs on rubber tyres on a raised concrete track, over a big bridge in Tokyo.",
+  "drive-suburbs": "A dashcam drive goes through the leafy western suburbs of Perth, in Australia.",
+  "drive-motorways": "A three-hour summer drive crosses the whole of Slovenia, from Italy to Hungary.",
+  "trains-snow": "A camera beside a snowy track films trains coming out of thick fog.",
+  "trams-dublin": "A film shows the silver trams of Dublin.",
+  "trams-prague": "A film shows the trams and underground trains of Prague.",
+  "parade-boats": "Boats on wheels carry an ice hockey team past cheering crowds, in a victory parade.",
+  "crowd-night": "A huge crowd of American football fans fills a city street at night.",
+  "tram-cab": "The view is from the driver's seat of an old tram, over the controls.",
+  "track-subte": "The view is from the front of an underground train in Buenos Aires.",
+  "helmet-fire": "A camera on a firefighter's helmet films a burning vehicle on a motorway.",
+  "ride-hill-town": "Someone films a ride through a shuttered-up hill town in Nepal.",
+  "drive-coast": "A speeded-up dashcam drive goes along dusty roads in West Africa, from Dakar to Bissau.",
+  "drive-pass": "A red car climbs a narrow mountain road with the camera on its bonnet.",
+  "ships-sail": "Dozens of big sailing ships are out at sea together.",
+  "walk-istanbul": "Someone with a camera walks through Istanbul.",
+  "walk-bamberg": "Someone with a camera walks through Bamberg, an old German town on a river.",
+  "walk-bangkok": "Someone with a camera walks through the modern centre of Bangkok.",
+  "walk-berlin": "Someone with a camera walks through Berlin in the rain.",
+  "walk-dusseldorf": "Someone with a camera walks through the centre of Düsseldorf.",
+  "walk-gdansk": "Someone with a camera walks through Gdansk as it gets dark.",
+  "walk-toledo": "Someone with a camera walks through the narrow streets of Toledo on a wet winter day.",
+  "walk-zielona-gora": "Someone with a camera walks through the town of Zielona Góra.",
+  "drive-krakow": "A dashcam drive goes round the city of Kraków.",
+  "drive-foggy-ljubljana": "A dashcam drive goes through thick fog in the dark in Ljubljana.",
+  "comind-845323e6": "Two people in black smart glasses are cooking in a flat with pictures all over its walls, one in a short cream T-shirt and the other in a pale grey sweatshirt.",
+  "comind-9db1ea2e": "Two people in black smart glasses are cooking, filmed from behind a tall steel mill and a white stick blender with a coiled cable.",
+  "comind-f6968635": "Two people in black smart glasses are cooking, one in a black turtleneck and the other in a dark grey T-shirt, with a bright pink lid close to the camera.",
+  "comind-a9e48896": "Two people in black smart glasses are cooking, one in a grey hoodie that says NAPAPIJRI and the other in a plain dark grey jumper.",
+  "astoria-july": "A camera at a window looks down on a street of brick row houses, and the date in the picture is 23 July 2022.",
+  "astoria-jan13": "A camera at a window looks down on a street of brick row houses, and the date in the picture is 13 January 2023.",
+  "astoria-jan14": "A camera at a window looks down on a street of brick row houses, and the date in the picture is 14 January 2023.",
+  "streetscene-all": "A camera high up looks down on a two-lane street with bike lanes, across from a building with a red tiled roof.",
+  "mnnit-all": "People take turns at an office table covered in things from a shop, such as bottles, boxes and bags.",
+  "mot20-03": "A camera looks down at night on a paved area with a zebra crossing at the top left and a tall pale tower in the middle.",
+  "mot20-05": "A camera looks down on a night-time crowd standing and walking around a small lit-up plinth on open paving.",
+  "holoassist-all": "In some recordings, an instructor talks somebody wearing a camera through a job.",
+  "notsofar-all": "Some recordings are sound only, of people in meetings."
+ },
+ "ask": {
+  "astoria-own-july-01": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-02": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-03": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-08": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-10": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-13": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-14": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-15": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-16": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-17": {
+   "place": "astoria-july"
+  },
+  "astoria-own-july-23": {
+   "place": "astoria-july"
+  },
+  "astoria-own-jan14-13": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-15": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-18": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-20": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-22": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-25": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-27": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-32": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-33": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan14-35": {
+   "place": "astoria-jan14"
+  },
+  "astoria-own-jan13-05": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-08": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-09": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-11": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-14": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-16": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-17": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-18": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-22": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-27": {
+   "place": "astoria-jan13"
+  },
+  "astoria-own-jan13-30": {
+   "place": "astoria-jan13"
+  },
+  "astoria-stay-far-kerb": {
+   "place": "astoria-july"
+  },
+  "astoria-stay-first-stop": {
+   "place": "astoria-jan14"
+  },
+  "astoria-wait-van-red": {
+   "place": "astoria-july"
+  },
+  "astoria-wait-van-two": {
+   "place": "astoria-july"
+  },
+  "astoria-wait-van-two-long": {
+   "place": "astoria-july"
+  },
+  "astoria-wait-silver-long": {
+   "place": "astoria-july"
+  },
+  "astoria-wait-queue-off": {
+   "place": "astoria-jan14"
+  },
+  "astoria-wait-queue-long": {
+   "place": "astoria-jan14"
+  },
+  "comind-own-13175f01-03": {
+   "place": "comind-13175f01"
+  },
+  "comind-own-13175f01-04": {
+   "place": "comind-13175f01"
+  },
+  "comind-own-13175f01-09": {
+   "place": "comind-13175f01"
+  },
+  "comind-own-13175f01-22": {
+   "place": "comind-13175f01"
+  },
+  "comind-own-13175f01-23": {
+   "place": "comind-13175f01"
+  },
+  "comind-own-199d1b52-02": {
+   "place": "comind-199d1b52"
+  },
+  "comind-own-199d1b52-04": {
+   "place": "comind-199d1b52"
+  },
+  "comind-own-199d1b52-11": {
+   "place": "comind-199d1b52"
+  },
+  "comind-own-199d1b52-12": {
+   "place": "comind-199d1b52"
+  },
+  "comind-own-199d1b52-14": {
+   "place": "comind-199d1b52"
+  },
+  "comind-own-1df816f6-01": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-1df816f6-02": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-1df816f6-04": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-1df816f6-09": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-1df816f6-10": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-1df816f6-16": {
+   "place": "comind-1df816f6"
+  },
+  "comind-own-222861ac-01": {
+   "place": "comind-222861ac"
+  },
+  "comind-own-222861ac-14": {
+   "place": "comind-222861ac"
+  },
+  "comind-own-222861ac-16": {
+   "place": "comind-222861ac"
+  },
+  "comind-own-2fc0aa53-11": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-12": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-13": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-14": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-15": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-16": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-17": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-18": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-2fc0aa53-19": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-own-39097cb5-11": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-12": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-13": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-14": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-15": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-16": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-39097cb5-17": {
+   "place": "comind-39097cb5"
+  },
+  "comind-own-3ef7356e-02": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-04": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-05": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-08": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-09": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-10": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-12": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-15": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-16": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-18": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-3ef7356e-21": {
+   "place": "comind-3ef7356e"
+  },
+  "comind-own-43276420-01": {
+   "place": "comind-43276420"
+  },
+  "comind-own-43276420-02": {
+   "place": "comind-43276420"
+  },
+  "comind-own-43276420-14": {
+   "place": "comind-43276420"
+  },
+  "comind-own-43276420-15": {
+   "place": "comind-43276420"
+  },
+  "comind-own-43276420-16": {
+   "place": "comind-43276420"
+  },
+  "comind-own-4fbe9724-10": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-own-4fbe9724-11": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-own-4fbe9724-12": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-own-4fbe9724-13": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-own-4fbe9724-14": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-own-5533b1d7-07": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-08": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-09": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-12": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-14": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-16": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-19": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5533b1d7-20": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-own-5f8dc440-01": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-own-5f8dc440-02": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-own-5f8dc440-04": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-own-5f8dc440-12": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-own-5f8dc440-14": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-own-806c599c-14": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-15": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-16": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-17": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-18": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-20": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-21": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-806c599c-22": {
+   "place": "comind-806c599c"
+  },
+  "comind-own-833eac29-03": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-05": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-06": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-07": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-09": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-16": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-833eac29-17": {
+   "place": "comind-833eac29"
+  },
+  "comind-own-845323e6-10": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-845323e6-12": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-845323e6-17": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-845323e6-21": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-845323e6-22": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-845323e6-23": {
+   "place": "comind-845323e6"
+  },
+  "comind-own-9a667685-02": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-03": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-04": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-07": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-08": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-10": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-12": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9a667685-13": {
+   "place": "comind-9a667685"
+  },
+  "comind-own-9db1ea2e-04": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-08": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-10": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-13": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-19": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-21": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9db1ea2e-22": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-own-9fcdca26-08": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-09": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-10": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-15": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-16": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-17": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-18": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-9fcdca26-19": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-own-a20c8ae1-02": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-03": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-04": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-09": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-13": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-14": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a20c8ae1-15": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-own-a5081f80-01": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-02": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-03": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-04": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-05": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-06": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-07": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-12": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a5081f80-13": {
+   "place": "comind-a5081f80"
+  },
+  "comind-own-a9e48896-10": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-a9e48896-11": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-a9e48896-12": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-a9e48896-13": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-a9e48896-14": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-a9e48896-15": {
+   "place": "comind-a9e48896"
+  },
+  "comind-own-b1ade277-01": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-04": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-05": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-14": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-15": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-16": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-b1ade277-17": {
+   "place": "comind-b1ade277"
+  },
+  "comind-own-d90d7d88-04": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-own-d90d7d88-05": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-own-d90d7d88-06": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-own-d90d7d88-09": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-own-d90d7d88-10": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-own-e30c47bf-01": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-02": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-03": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-04": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-05": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-06": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-07": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-08": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-09": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e30c47bf-10": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-own-e5a6754a-02": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-04": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-05": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-10": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-11": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-14": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-e5a6754a-16": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-own-f6968635-01": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-05": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-06": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-07": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-08": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-09": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-10": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-11": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-12": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-13": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-14": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f6968635-20": {
+   "place": "comind-f6968635"
+  },
+  "comind-own-f794039a-01": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-03": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-14": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-15": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-16": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-21": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-22": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-24": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f794039a-25": {
+   "place": "comind-f794039a"
+  },
+  "comind-own-f87737d4-02": {
+   "place": "comind-f87737d4"
+  },
+  "comind-own-f87737d4-04": {
+   "place": "comind-f87737d4"
+  },
+  "comind-own-f87737d4-13": {
+   "place": "comind-f87737d4"
+  },
+  "comind-own-f87737d4-14": {
+   "place": "comind-f87737d4"
+  },
+  "comind-own-f87737d4-15": {
+   "place": "comind-f87737d4"
+  },
+  "comind-own-01d63ce5-01": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-08": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-09": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-10": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-11": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-12": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-13": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-01d63ce5-15": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-own-63a789f1-01": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-02": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-03": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-13": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-14": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-15": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-16": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-17": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-18": {
+   "place": "comind-63a789f1"
+  },
+  "comind-own-63a789f1-19": {
+   "place": "comind-63a789f1"
+  },
+  "commons_sharealike-taxis-street-01": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-taxis-street-02": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-taxis-street-03": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-taxis-street-04": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-taxis-street-05": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-taxis-street-07": {
+   "place": "taxis-street"
+  },
+  "commons_sharealike-tractors-square-01": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-02": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-03": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-04": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-05": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-06": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-tractors-square-07": {
+   "place": "tractors-square"
+  },
+  "commons_sharealike-gate-lower-01": {},
+  "commons_sharealike-hall-tracks-01": {
+   "place": "hall-tracks"
+  },
+  "commons_sharealike-hall-tracks-02": {
+   "place": "hall-tracks"
+  },
+  "commons_sharealike-hall-tracks-03": {
+   "place": "hall-tracks"
+  },
+  "commons_sharealike-hall-tracks-04": {
+   "place": "hall-tracks"
+  },
+  "commons_sharealike-hall-tracks-06": {
+   "place": "hall-tracks"
+  },
+  "commons_sharealike-pots-03": {},
+  "commons_sharealike-tiles-01": {
+   "place": "tiles"
+  },
+  "commons_sharealike-hive-01": {
+   "place": "hive"
+  },
+  "commons_sharealike-hive-02": {
+   "place": "hive"
+  },
+  "commons_sharealike-drive-suburb-road-01": {
+   "place": "drive-suburb-road"
+  },
+  "commons_sharealike-drive-suburb-road-02": {
+   "place": "drive-suburb-road"
+  },
+  "commons_sharealike-drive-suburb-road-03": {
+   "place": "drive-suburb-road"
+  },
+  "commons_sharealike-drive-suburb-road-04": {
+   "place": "drive-suburb-road"
+  },
+  "commons_sharealike-drive-city-china-01": {
+   "place": "drive-city-china"
+  },
+  "commons_sharealike-drive-city-china-02": {
+   "place": "drive-city-china"
+  },
+  "commons_sharealike-drive-city-china-04": {
+   "place": "drive-city-china"
+  },
+  "commons_sharealike-judo-02": {
+   "place": "judo"
+  },
+  "commons_sharealike-parade-gams-02": {
+   "place": "parade-gams"
+  },
+  "commons_sharealike-parade-gams-03": {},
+  "commons_sharealike-parade-gams-04": {},
+  "commons_sharealike-parade-stuttgart-01": {
+   "place": "parade-stuttgart"
+  },
+  "commons_sharealike-parade-stuttgart-04": {
+   "place": "parade-stuttgart"
+  },
+  "commons_sharealike-trams-zurich-01": {
+   "place": "trams-zurich"
+  },
+  "commons_sharealike-trams-zurich-02": {
+   "place": "trams-zurich"
+  },
+  "commons_sharealike-trams-zurich-03": {
+   "place": "trams-zurich"
+  },
+  "commons_sharealike-trams-zurich-04": {
+   "place": "trams-zurich"
+  },
+  "commons_sharealike-trams-zurich-06": {
+   "place": "trams-zurich"
+  },
+  "commons_sharealike-trolley-buses-01": {
+   "place": "trolley-buses"
+  },
+  "commons_sharealike-trolley-buses-03": {
+   "place": "trolley-buses"
+  },
+  "commons_sharealike-trolley-buses-04": {
+   "place": "trolley-buses"
+  },
+  "commons_sharealike-trolley-buses-05": {
+   "place": "trolley-buses"
+  },
+  "commons_sharealike-trolley-buses-06": {
+   "place": "trolley-buses"
+  },
+  "commons_sharealike-freight-yard-04": {},
+  "commons_sharealike-snow-blower-03": {},
+  "commons_sharealike-drive-border-01": {
+   "place": "drive-border"
+  },
+  "commons_sharealike-drive-border-02": {
+   "place": "drive-border"
+  },
+  "commons_sharealike-cave-train-01": {},
+  "commons_sharealike-tram-ride-vladivostok-01": {
+   "place": "tram-ride-vladivostok"
+  },
+  "commons_sharealike-tram-ride-vladivostok-02": {
+   "place": "tram-ride-vladivostok"
+  },
+  "commons_sharealike-tram-ride-vladivostok-04": {},
+  "commons_sharealike-tram-ride-vladivostok-05": {
+   "place": "tram-ride-vladivostok"
+  },
+  "commons_sharealike-walk-ludwigsburg-02": {},
+  "commons_sharealike-walk-ludwigsburg-03": {},
+  "commons_sharealike-walk-ludwigsburg-06": {},
+  "commons_sharealike-walk-riga-01": {},
+  "commons_sharealike-walk-riga-03": {},
+  "commons_sharealike-walk-riga-04": {
+   "place": "walk-riga"
+  },
+  "commons_sharealike-walk-riga-07": {
+   "place": "walk-riga"
+  },
+  "commons_sharealike-walk-singapore-01": {
+   "place": "walk-singapore"
+  },
+  "commons_sharealike-walk-singapore-02": {},
+  "commons_sharealike-walk-singapore-04": {},
+  "commons_sharealike-walk-singapore-06": {
+   "place": "walk-singapore"
+  },
+  "commons_views-porch-01": {
+   "place": "porch"
+  },
+  "commons_views-cul-de-sac-01": {
+   "place": "cul-de-sac"
+  },
+  "commons_views-cul-de-sac-02": {
+   "place": "cul-de-sac"
+  },
+  "commons_views-bridge-junction-01": {
+   "place": "bridge-junction"
+  },
+  "commons_views-bridge-junction-02": {},
+  "commons_views-canal-lock-01": {
+   "place": "canal-lock"
+  },
+  "commons_views-canal-lock-02": {
+   "place": "canal-lock"
+  },
+  "commons_views-canal-lock-03": {
+   "place": "canal-lock"
+  },
+  "commons_views-station-c-01": {
+   "place": "station-c"
+  },
+  "commons_views-station-c-02": {
+   "place": "station-c"
+  },
+  "commons_views-station-c-04": {
+   "place": "station-c"
+  },
+  "commons_views-trains-ring-a-06": {},
+  "commons_views-trains-ring-b-01": {},
+  "commons_views-trains-ring-b-02": {},
+  "commons_views-rail-yard-01": {
+   "place": "rail-yard"
+  },
+  "commons_views-rail-yard-02": {
+   "place": "rail-yard"
+  },
+  "commons_views-rail-yard-03": {
+   "place": "rail-yard"
+  },
+  "commons_views-road-race-01": {
+   "place": "road-race"
+  },
+  "commons_views-road-race-02": {
+   "place": "road-race"
+  },
+  "commons_views-road-race-03": {
+   "place": "road-race"
+  },
+  "commons_views-road-race-06": {
+   "place": "road-race"
+  },
+  "commons_views-road-race-07": {
+   "place": "road-race"
+  },
+  "commons_views-drive-bay-01": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-02": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-03": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-04": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-05": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-06": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-07": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-09": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-bay-10": {
+   "place": "drive-bay"
+  },
+  "commons_views-drive-alps-01": {
+   "place": "drive-alps"
+  },
+  "commons_views-drive-alps-03": {
+   "place": "drive-alps"
+  },
+  "commons_views-drive-alps-04": {
+   "place": "drive-alps"
+  },
+  "commons_views-drive-alps-05": {},
+  "commons_views-drive-alps-06": {
+   "place": "drive-alps"
+  },
+  "commons_views-ride-island-01": {
+   "place": "ride-island"
+  },
+  "commons_views-ride-island-02": {
+   "place": "ride-island"
+  },
+  "commons_views-ride-island-03": {},
+  "commons_views-ride-island-04": {},
+  "commons_views-ride-elevated-01": {
+   "place": "ride-elevated"
+  },
+  "commons_views-ride-elevated-02": {
+   "place": "ride-elevated"
+  },
+  "commons_views-ride-elevated-03": {
+   "place": "ride-elevated"
+  },
+  "commons_views-ride-elevated-04": {},
+  "commons_views-drive-suburbs-01": {
+   "place": "drive-suburbs"
+  },
+  "commons_views-drive-suburbs-02": {
+   "place": "drive-suburbs"
+  },
+  "commons_views-drive-suburbs-03": {
+   "place": "drive-suburbs"
+  },
+  "commons_views-drive-suburbs-04": {},
+  "commons_views-drive-suburbs-07": {
+   "place": "drive-suburbs"
+  },
+  "commons_views-drive-motorways-01": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-02": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-03": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-04": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-05": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-06": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-07": {
+   "place": "drive-motorways"
+  },
+  "commons_views-drive-motorways-09": {
+   "place": "drive-motorways"
+  },
+  "commons_views-coal-hills-05": {},
+  "commons_views-trains-snow-01": {
+   "place": "trains-snow"
+  },
+  "commons_views-trains-snow-02": {},
+  "commons_views-trains-snow-04": {
+   "place": "trains-snow"
+  },
+  "commons_views-trams-dublin-01": {
+   "place": "trams-dublin"
+  },
+  "commons_views-trams-dublin-02": {},
+  "commons_views-trams-dublin-04": {
+   "place": "trams-dublin"
+  },
+  "commons_views-trams-dublin-05": {},
+  "commons_views-trams-prague-01": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-prague-02": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-prague-03": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-prague-04": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-prague-05": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-prague-07": {
+   "place": "trams-prague"
+  },
+  "commons_views-trams-tokyo-04": {},
+  "commons_views-trams-tokyo-05": {},
+  "commons_views-parade-boats-01": {},
+  "commons_views-parade-boats-02": {},
+  "commons_views-parade-boats-03": {
+   "place": "parade-boats"
+  },
+  "commons_views-parade-boats-04": {
+   "place": "parade-boats"
+  },
+  "commons_views-parade-boats-05": {
+   "place": "parade-boats"
+  },
+  "commons_views-parade-boats-07": {},
+  "commons_views-crowd-night-01": {
+   "place": "crowd-night"
+  },
+  "commons_views-crowd-night-02": {
+   "place": "crowd-night"
+  },
+  "commons_views-crowd-night-03": {
+   "place": "crowd-night"
+  },
+  "commons_views-tram-cab-01": {
+   "place": "tram-cab"
+  },
+  "commons_views-tram-cab-03": {
+   "place": "tram-cab"
+  },
+  "commons_views-tram-cab-04": {
+   "place": "tram-cab"
+  },
+  "commons_views-track-subte-01": {},
+  "commons_views-track-subte-03": {
+   "place": "track-subte"
+  },
+  "commons_views-helmet-fire-01": {
+   "place": "helmet-fire"
+  },
+  "commons_views-helmet-fire-03": {
+   "place": "helmet-fire"
+  },
+  "commons_views-helmet-fire-04": {
+   "place": "helmet-fire"
+  },
+  "commons_views-helmet-fire-05": {
+   "place": "helmet-fire"
+  },
+  "commons_views-ride-hill-town-01": {
+   "place": "ride-hill-town"
+  },
+  "commons_views-ride-hill-town-02": {
+   "place": "ride-hill-town"
+  },
+  "commons_views-drive-coast-01": {
+   "place": "drive-coast"
+  },
+  "commons_views-drive-coast-02": {
+   "place": "drive-coast"
+  },
+  "commons_views-drive-coast-03": {
+   "place": "drive-coast"
+  },
+  "commons_views-drive-coast-04": {},
+  "commons_views-drive-pass-01": {
+   "place": "drive-pass"
+  },
+  "commons_views-drive-pass-02": {
+   "place": "drive-pass"
+  },
+  "commons_views-drive-pass-03": {
+   "place": "drive-pass"
+  },
+  "commons_views-drive-pass-04": {
+   "place": "drive-pass"
+  },
+  "commons_views-ships-sail-01": {
+   "place": "ships-sail"
+  },
+  "commons_views-ships-sail-03": {},
+  "commons_views-ships-sail-04": {},
+  "commons_views-walk-istanbul-01": {
+   "place": "walk-istanbul"
+  },
+  "commons_views-walk-istanbul-02": {
+   "place": "walk-istanbul"
+  },
+  "commons_views-walk-istanbul-04": {
+   "place": "walk-istanbul"
+  },
+  "commons_views-walk-istanbul-05": {},
+  "commons_views-walk-istanbul-06": {
+   "place": "walk-istanbul"
+  },
+  "commons_walks-bamberg-01": {},
+  "commons_walks-bamberg-03": {},
+  "commons_walks-bamberg-04": {
+   "place": "walk-bamberg"
+  },
+  "commons_walks-bamberg-05": {
+   "place": "walk-bamberg"
+  },
+  "commons_walks-bamberg-06": {},
+  "commons_walks-bamberg-09": {
+   "place": "walk-bamberg"
+  },
+  "commons_walks-bangkok-01": {},
+  "commons_walks-bangkok-02": {},
+  "commons_walks-bangkok-03": {},
+  "commons_walks-bangkok-04": {
+   "place": "walk-bangkok"
+  },
+  "commons_walks-bangkok-05": {
+   "place": "walk-bangkok"
+  },
+  "commons_walks-bangkok-06": {},
+  "commons_walks-bangkok-07": {
+   "place": "walk-bangkok"
+  },
+  "commons_walks-bangkok-08": {
+   "place": "walk-bangkok"
+  },
+  "commons_walks-dusseldorf-01": {},
+  "commons_walks-dusseldorf-02": {},
+  "commons_walks-dusseldorf-03": {
+   "place": "walk-dusseldorf"
+  },
+  "commons_walks-dusseldorf-04": {},
+  "commons_walks-dusseldorf-05": {
+   "place": "walk-dusseldorf"
+  },
+  "commons_walks-dusseldorf-06": {
+   "place": "walk-dusseldorf"
+  },
+  "commons_walks-dusseldorf-09": {
+   "place": "walk-dusseldorf"
+  },
+  "commons_walks-berlin-01": {},
+  "commons_walks-berlin-02": {},
+  "commons_walks-berlin-03": {},
+  "commons_walks-berlin-04": {},
+  "commons_walks-berlin-05": {
+   "place": "walk-berlin"
+  },
+  "commons_walks-berlin-06": {
+   "place": "walk-berlin"
+  },
+  "commons_walks-berlin-07": {
+   "place": "walk-berlin"
+  },
+  "commons_walks-gdansk-03": {},
+  "commons_walks-gdansk-04": {},
+  "commons_walks-gdansk-06": {
+   "place": "walk-gdansk"
+  },
+  "commons_walks-gdansk-10": {
+   "place": "walk-gdansk"
+  },
+  "commons_walks-foggy-ljubljana-01": {
+   "place": "drive-foggy-ljubljana"
+  },
+  "commons_walks-foggy-ljubljana-02": {
+   "place": "drive-foggy-ljubljana"
+  },
+  "commons_walks-foggy-ljubljana-03": {
+   "place": "drive-foggy-ljubljana"
+  },
+  "commons_walks-foggy-ljubljana-04": {
+   "place": "drive-foggy-ljubljana"
+  },
+  "commons_walks-krakow-01": {
+   "place": "drive-krakow"
+  },
+  "commons_walks-krakow-02": {
+   "place": "drive-krakow"
+  },
+  "commons_walks-krakow-03": {
+   "place": "drive-krakow"
+  },
+  "commons_walks-krakow-04": {
+   "place": "drive-krakow"
+  },
+  "commons_walks-krakow-07": {
+   "place": "drive-krakow"
+  },
+  "commons_walks-toledo-01": {},
+  "commons_walks-toledo-02": {},
+  "commons_walks-toledo-04": {
+   "place": "walk-toledo"
+  },
+  "commons_walks-toledo-05": {
+   "place": "walk-toledo"
+  },
+  "commons_walks-toledo-06": {
+   "place": "walk-toledo"
+  },
+  "commons_walks-toledo-07": {
+   "place": "walk-toledo"
+  },
+  "commons_walks-zielona-gora-01": {},
+  "commons_walks-zielona-gora-02": {},
+  "commons_walks-zielona-gora-03": {},
+  "commons_walks-zielona-gora-04": {},
+  "commons_walks-zielona-gora-05": {
+   "place": "walk-zielona-gora"
+  },
+  "hdepic-moment-d999aca6e9": {
+   "q": "In first-person footage, find the moment when someone watches a magpie in the garden through the window."
+  },
+  "hdepic-moment-d0a5805746": {
+   "q": "In first-person footage, find the moment when someone flattens a cardboard tray by treading on it."
+  },
+  "hdepic-moment-589e5bfab0": {
+   "q": "In first-person footage, find the moment when someone changes the kitchen scales from ounces to grams."
+  },
+  "hdepic-moment-e72de4e06a": {
+   "q": "In first-person footage, find the moment when someone dabs a cooked pizza with kitchen roll to soak up water."
+  },
+  "hdepic-moment-e02acb8fe0": {
+   "q": "In first-person footage, find the moment when someone presses the button on a smoke alarm to quieten it."
+  },
+  "hdepic-moment-974862b586": {
+   "q": "In first-person footage, find the moment when someone flicks through a recipe book for jams and preserves."
+  },
+  "hdepic-moment-490a49772c": {
+   "q": "In first-person footage, find the moment when someone takes the cinnamon stick out of a curry with a wooden spoon."
+  },
+  "hdepic-moment-d02c50e5ba": {
+   "q": "In first-person footage, find the moment when someone picks up bacon that they knocked out of the pan by accident."
+  },
+  "hdepic-moment-93df322cb4": {
+   "q": "In first-person footage, find the moment when someone bends down to eye level to see how much wine is in a glass jug."
+  },
+  "hdepic-moment-381eb6dd1e": {
+   "q": "In first-person footage, find the moment when someone mashes frozen banana with a fork."
+  },
+  "hdepic-moment-39fcea7f10": {
+   "q": "In first-person footage, find the moment when someone takes a piece of fly paper out of a plant pot."
+  },
+  "hdepic-moment-40b036e2e2": {
+   "q": "In first-person footage, find the moment when someone pulls a strand off a pile of candy floss on a stick."
+  },
+  "hdepic-moment-41d04fa4a6": {
+   "q": "In first-person footage, find the moment when someone switches on a candy floss machine."
+  },
+  "hdepic-moment-e271c98c93": {
+   "q": "In first-person footage, find the moment when someone reads the expiry date on a can by tilting it to the light."
+  },
+  "hdepic-moment-e1d46d4878": {
+   "q": "In first-person footage, find the moment when someone turns a meat pie upside down to see if its base is cooked."
+  },
+  "hdepic-moment-a64c0a793a": {
+   "q": "In first-person footage, find the moment when someone folds a small stepladder flat."
+  },
+  "hdepic-moment-7becda4895": {
+   "q": "In first-person footage, find the moment when someone writes the word \"biscuits\" on a notepad."
+  },
+  "hdepic-moment-ac8981dc4f": {
+   "q": "In first-person footage, find the moment when someone throws a towel into a washing machine that's hidden behind a cupboard door."
+  },
+  "hdepic-moment-d3a9dc2bf9": {
+   "q": "In first-person footage, find the moment when someone counts the cheese straws in a plastic box."
+  },
+  "hdepic-moment-72747a2408": {
+   "q": "In first-person footage, find the moment when someone puts an apple turnover in the fridge."
+  },
+  "hdepic-moment-f24f729faf": {
+   "q": "In first-person footage, find the moment when someone tries to lift a large mixing bowl off a saucepan and finds it stuck."
+  },
+  "hdepic-moment-8ca4df2872": {
+   "q": "In first-person footage, find the moment when someone unsticks mushrooms from foil with a spatula."
+  },
+  "hdepic-moment-c6031b664b": {
+   "q": "In first-person footage, find the moment when someone adds apple cider vinegar to a pan of food."
+  },
+  "hdepic-moment-fd56f91f9f": {
+   "q": "In first-person footage, find the moment when someone plugs a charger into the back of a vacuum cleaner."
+  },
+  "hdepic-moment-fcccb56c38": {
+   "q": "In first-person footage, find the moment when someone lifts up tea towels in a cupboard to get at the placemats under them."
+  },
+  "hdepic-moment-bc03a6a4fa": {
+   "q": "In first-person footage, find the moment when someone puts a butterfly-shaped chopstick holder on the table."
+  },
+  "hdepic-moment-c10de83748": {
+   "q": "In first-person footage, find the moment when someone digs through a basket of napkins to find a pen."
+  },
+  "hdepic-moment-d84116286a": {
+   "q": "In first-person footage, find the moment when someone knocks packages onto the floor while pulling out a large ladle."
+  },
+  "hdepic-moment-436ed04c4e": {
+   "q": "In first-person footage, find the moment when someone closes a drawer with their knee."
+  },
+  "hdepic-moment-a3eb192189": {
+   "q": "In first-person footage, find the moment when someone picks up the honey and the Marmite at the same time, one in each hand."
+  },
+  "hdepic-moment-59e61d65c0": {
+   "q": "In first-person footage, find the moment when someone finds that the kettle isn't plugged in, and plugs it in."
+  },
+  "hdepic-moment-02b69dfd36": {
+   "q": "In first-person footage, find the moment when someone brushes teriyaki sauce onto salmon skewers."
+  },
+  "hdepic-moment-1b5facee7e": {
+   "q": "In first-person footage, find the moment when someone moves salmon skewers along on a baking tray to fit in a fourth."
+  },
+  "hdepic-moment-43ed5a6d5c": {
+   "q": "In first-person footage, find the moment when someone digs through chilli peppers to choose one."
+  },
+  "hdepic-moment-36f01c8431": {
+   "q": "In first-person footage, find the moment when someone unties the cord around a chocolate machine's cables."
+  },
+  "hdepic-moment-83fc5e2632": {
+   "q": "In first-person footage, find the moment when someone looks through a cupboard and a drawer for a funnel."
+  },
+  "hdepic-moment-da647ae83f": {
+   "q": "In first-person footage, find the moment when someone strains the flowers out of a hibiscus drink with a slotted spoon."
+  },
+  "hdepic-moment-6631423af1": {
+   "q": "In first-person footage, find the moment when someone mashes a clump of peri-peri seasoning with a tablespoon."
+  },
+  "hdepic-add-b2f59cd18b": {
+   "q": "In first-person footage, find the moment when the person adds the grana padano to the dish \"Pesto\"."
+  },
+  "hdepic-add-2229ea9b8b": {
+   "q": "In first-person footage, find the moment when the person adds the spinach to the dish \"Carbonara with Side Salad\"."
+  },
+  "hdepic-add-e8d1adcb88": {
+   "q": "In first-person footage, find the moment when the person adds the carrots to the dish \"Tuna Pasta Salad\"."
+  },
+  "hdepic-add-6d76c2f315": {
+   "q": "In first-person footage, find the moment when the person adds the salt to the dish \"Kadhai Paneer\"."
+  },
+  "hdepic-add-2f78a393d8": {
+   "q": "In first-person footage, find the moment when the person adds the olive oil cooking spray to the dish \"Salmon Teriyaki Skewers with Vegetables\"."
+  },
+  "hdepic-add-ced77a9b45": {
+   "q": "In first-person footage, find the moment when the person adds the garlic paste to the dish \"Mushroom Doner Kebab\"."
+  },
+  "hdepic-add-40ec5e1444": {
+   "q": "In first-person footage, find the moment when the person adds the onion salt to the dish \"Chopped Chickpea Salad\"."
+  },
+  "hdepic-add-987ee82b87": {
+   "q": "In first-person footage, find the moment when the person adds the mango chutney to the dish \"Chickpea and Spinach Curry with Rice\"."
+  },
+  "hdepic-add-16b196bce9": {
+   "q": "In first-person footage, find the moment when the person adds the red onions to the dish \"Mushroom Doner Kebab\"."
+  },
+  "hdepic-add-d313b9c72f": {
+   "q": "In first-person footage, find the moment when the person adds the cocoa powder to the dish \"Lazy Cake\"."
+  },
+  "hdepic-add-0146691e91": {
+   "q": "In first-person footage, find the moment when the person adds the cashew nuts to the dish \"Peas Pulao\"."
+  },
+  "hdepic-add-db0b57b813": {
+   "q": "In first-person footage, find the moment when the person adds the blue cheese to the dish \"Chopped Chickpea Salad\"."
+  },
+  "hdepic-add-78e8e2d785": {
+   "q": "In first-person footage, find the moment when the person adds the yoghurt to the dish \"Mango Lassi\"."
+  },
+  "hdepic-add-376e25bf3b": {
+   "q": "In first-person footage, find the moment when the person adds the garlic to the dish \"Vermicelli Rice with Meat\"."
+  },
+  "hdepic-add-336c8f8c4a": {
+   "q": "In first-person footage, find the moment when the person adds the ghee to the dish \"Mangsho Bhuna\"."
+  },
+  "hdepic-add-d5dc916273": {
+   "q": "In first-person footage, find the moment when the person adds the ghee to the dish \"Peas Pulao\"."
+  },
+  "hdepic-add-589eeffdc9": {
+   "q": "In first-person footage, find the moment when the person adds the courgette to the dish \"Thai Red Curry\"."
+  },
+  "hdepic-add-1c8a3c6d22": {
+   "q": "In first-person footage, find the moment when the person puts the potatoes into the saucepan to boil for \"Beef Stroganoff\"."
+  },
+  "hdepic-add-cbe1594526": {
+   "q": "In first-person footage, find the moment when the person adds the salt to the dish \"Sfesiha (Lebanese Meat Pies)\"."
+  },
+  "hdepic-add-b97e47ec95": {
+   "q": "In first-person footage, find the moment when the person adds the avocado to the dish \"Chicken Tabbouleh Salad\"."
+  },
+  "hdepic-add-43a011cb32": {
+   "q": "In first-person footage, find the moment when the person adds the olive oil to the dish \"Scrambled Eggs with Green Peppers and Mushrooms\"."
+  },
+  "hdepic-add-2c61af7ce9": {
+   "q": "In first-person footage, find the moment when the person adds the chicken breasts to the dish \"Thai Red Curry\"."
+  },
+  "hdepic-add-3a8b6c13b8": {
+   "q": "In first-person footage, find the moment when the person adds the ginger to the dish \"Aloo Stuffing for Masala Dosa\"."
+  },
+  "hdepic-add-8b7cfdd9df": {
+   "q": "In first-person footage, find the moment when the person adds the biscuits to the dish \"Lazy Cake\"."
+  },
+  "hdepic-add-fd728d6347": {
+   "q": "In first-person footage, find the moment when the person adds the vegetable oil to the dish \"Vermicelli Rice with Meat\"."
+  },
+  "hdepic-add-1cb70f4c27": {
+   "q": "In first-person footage, find the moment when the person adds the garlic paste to the dish \"Kadhai Paneer\"."
+  },
+  "hdepic-add-32b57a0922": {
+   "q": "In first-person footage, find the moment when the person adds the shiitake mushrooms to the dish \"Mushroom Risotto\"."
+  },
+  "hdepic-add-d6654e23cb": {
+   "q": "In first-person footage, find the moment when the person adds the eggs to the dish \"Bacon and Egg Sandwich\"."
+  },
+  "hdepic-add-a2678b555f": {
+   "q": "In first-person footage, find the moment when the person adds the butternut squash to the dish \"Red Lentils Squash Curry\"."
+  },
+  "hdepic-add-0dbcf3871c": {
+   "q": "In first-person footage, find the moment when the person adds the onions to the dish \"Mangsho Bhuna\"."
+  },
+  "hdepic-add-682cfb2184": {
+   "q": "In first-person footage, find the moment when the person adds the onion to the dish \"Sfesiha (Lebanese Meat Pies)\"."
+  },
+  "hdepic-add-315f8808c0": {
+   "q": "In first-person footage, find the moment when the person adds the olive oil cooking spray to the dish \"Chicken Tabbouleh Salad\"."
+  },
+  "hdepic-add-4aaee18b78": {
+   "q": "In first-person footage, find the moment when the person adds the strawberry granola to the dish \"Granola with Almond Milk and Cinnamon\"."
+  },
+  "hdepic-add-fbcd84567d": {
+   "q": "In first-person footage, find a moment when the person adds carrots to the dish \"Spaghetti Bolognese\"."
+  },
+  "hdepic-add-69df741a02": {
+   "q": "In first-person footage, find the moment when the person adds the onion powder to the dish \"Grilled Chicken Wrap\"."
+  },
+  "hdepic-add-5e1e648212": {
+   "q": "In first-person footage, find the moment when the person adds the green peppers to the dish \"Scrambled Eggs with Green Peppers and Mushrooms\"."
+  },
+  "hdepic-add-6f40d884a0": {
+   "q": "In first-person footage, find a moment when the person adds chestnut mushrooms to the dish \"Spaghetti Bolognese\"."
+  },
+  "hdepic-add-b8a6902e66": {
+   "q": "In first-person footage, find the moment when the person adds the olive oil to the dish \"Mushroom, Tomato, Sweetcorn and Onion Saute\"."
+  },
+  "hdepic-add-4931279ff2": {
+   "q": "In first-person footage, find the moment when the person adds the tuna to the dish \"Tuna Pasta Salad\"."
+  },
+  "hdepic-add-7175838929": {
+   "q": "In first-person footage, find the moment when the person adds the bacon to the dish \"Bacon and Egg Sandwich\"."
+  },
+  "hdepic-add-95b0f2f776": {
+   "q": "In first-person footage, find the moment when the person adds the ground cinnamon to the dish \"Granola with Almond Milk and Cinnamon\"."
+  },
+  "hdepic-add-9afe0a32c0": {
+   "q": "In first-person footage, find the moment when the person adds the parmesan to the dish \"Pesto\"."
+  },
+  "hdepic-add-1fc4867835": {
+   "q": "In first-person footage, find the moment when the person adds the biscuits to the dish \"Date Balls\"."
+  },
+  "hdepic-add-774c4a39b9": {
+   "q": "In first-person footage, find the moment when the person adds the sesame oil to the dish \"Fish Cakes and Vegetables\"."
+  },
+  "hdepic-add-ee9722c4dd": {
+   "q": "In first-person footage, find the moment when the person adds the aubergine to the dish \"Pizza with Aubergine and Egg\"."
+  },
+  "hdepic-add-49a1be398e": {
+   "q": "In first-person footage, find the moment when the person adds the chestnut mushrooms to the dish \"Beef Stroganoff\"."
+  },
+  "hdepic-add-6787fa6415": {
+   "q": "In first-person footage, find the moment when the person adds the brown onions to the dish \"Aloo Stuffing for Masala Dosa\"."
+  },
+  "hdepic-add-e095c7b44a": {
+   "q": "In first-person footage, find the moment when the person puts the cooked cod fishcakes on the plates for \"Fish Cakes and Vegetables\"."
+  },
+  "hdepic-add-b0a291c9c4": {
+   "q": "In first-person footage, find the moment when the person adds the sweetcorn to the dish \"Southwestern Salad\"."
+  },
+  "hdepic-add-31bf545239": {
+   "q": "In first-person footage, find the moment when the person adds the salted butter to the dish \"Uttapam Pancake\"."
+  },
+  "hdepic-more-coffee-light-on": {
+   "q": "In first-person footage, somebody spends over 40 minutes cleaning a kitchen. Find when they switch on the light under the wall cupboards above the coffee machine."
+  },
+  "hdepic-more-hood-light-on": {
+   "q": "In first-person footage, somebody wipes the wall and cupboards round a hob. Find when they switch on the lamp in the cooker hood."
+  },
+  "hdepic-more-coffee-light-off": {
+   "q": "In first-person footage, somebody spends over 40 minutes cleaning a kitchen. Find when they switch off the light under the wall cupboards above the coffee machine again."
+  },
+  "hdepic-more-salmon-out": {
+   "q": "In first-person footage, somebody roasts salmon skewers on a tray lined with foil. Find every time the tray with the skewers comes out of the oven."
+  },
+  "hdepic-more-refill-bottle": {
+   "q": "In first-person footage, find somebody topping up a small bottle of washing-up liquid from a large white container at the sink."
+  },
+  "hdepic-act-scale-battery": {
+   "q": "In first-person footage, find the moment when someone turns kitchen scales upside down to look at the battery."
+  },
+  "hdepic-act-lunch-bag": {
+   "q": "In first-person footage, find the moment when someone unzips a lunch bag."
+  },
+  "hdepic-act-jar-label": {
+   "q": "In first-person footage, find a moment when someone picks at the label of an empty jam jar at the sink to get it off."
+  },
+  "hdepic-act-bin-bag": {
+   "q": "In first-person footage, find the moment when someone tucks a new green bag over the rim of a food waste bin."
+  },
+  "hdepic-act-basil": {
+   "q": "In first-person footage, find the moment when someone picks leaves off a basil plant and lays them on a pan lid."
+  },
+  "hdepic-act-coriander": {
+   "q": "In first-person footage, find the moment when someone picks fresh coriander leaves off a plant growing in a pot."
+  },
+  "hdepic-act-multivitamin": {
+   "q": "In first-person footage, find the moment when someone tips a vitamin tablet out of its bottle into their hand."
+  },
+  "hdepic-act-ice-out": {
+   "q": "In first-person footage, find a moment when someone pushes ice cubes out of an ice tray."
+  },
+  "hdepic-act-stock-crush": {
+   "q": "In first-person footage, find the moment when someone crumbles a stock cube with the fingers and thumbs of both hands over the food."
+  },
+  "hdepic-act-kick-toy": {
+   "q": "In first-person footage, find the moment when someone kicks a dog's toy under the table so as not to trip on it."
+  },
+  "hdepic-act-dog-bed": {
+   "q": "In first-person footage, find the moment when someone tidies a dog's bed and then goes to wash their hands."
+  },
+  "hdepic-act-corn-clip": {
+   "q": "In first-person footage, find the moment when the person wearing the camera clips a bag of frozen sweetcorn shut."
+  },
+  "hdepic-act-gasket": {
+   "q": "In first-person footage, find the moment when someone pulls the rubber seal out of the lid of a pressure cooker."
+  },
+  "hdepic-act-magnet": {
+   "q": "In first-person footage, find the moment when someone slides a magnet up the fridge door to line it up with others."
+  },
+  "hdepic-act-yolks": {
+   "q": "In first-person footage, find the moment when someone pokes a fork into egg yolks in a measuring jug to break them."
+  },
+  "hdepic-act-cashew": {
+   "q": "In first-person footage, find the moment when someone splits a cashew nut in half with their fingers."
+  },
+  "hdepic-act-avocado": {
+   "q": "In first-person footage, find the moment when someone tips an avocado stone out of a dirty bowl into the bin."
+  },
+  "hdepic-act-garlic-stab": {
+   "q": "In first-person footage, find the moment when someone jabs at a frozen block of garlic in a pan with a wooden spoon to break it up."
+  },
+  "hdepic-act-skewer-glove": {
+   "q": "In first-person footage, find a time when someone pulls a kebab skewer free after it has stuck to their oven glove."
+  },
+  "hdepic-act-wine-glasses": {
+   "q": "In first-person footage, find the moment when someone pushes wine glasses aside in a cupboard to make room for tumblers."
+  },
+  "hdepic-act-dumplings": {
+   "q": "In first-person footage, find the moment when someone counts dumplings through their plastic bag by tapping along it with their thumbs."
+  },
+  "hdepic-act-lemon-pips": {
+   "q": "In first-person footage, find the moment when someone knocks a lemon squeezer against the edge of a bin to empty out the pips."
+  },
+  "hdepic-act-carrot-end": {
+   "q": "In first-person footage, find the moment when the end of a carrot jumps off the board as it is cut, and lands on the floor."
+  },
+  "hdepic-act-date-floor": {
+   "q": "In first-person footage, find the moment when someone picks up a date that has fallen on the floor and rinses it under the tap."
+  },
+  "hdepic-act-seed-tea": {
+   "q": "In first-person footage, find the moment when someone fishes a lemon pip out of their tea with a spoon."
+  },
+  "hdepic-act-hot-tin": {
+   "q": "In first-person footage, find the moment when the person wearing the camera tries to lift a muffin tray and finds it is still too hot."
+  },
+  "hdepic-act-charge-check": {
+   "q": "In first-person footage, find the moment when someone crouches down to check whether a vacuum cleaner has finished charging."
+  },
+  "hdepic-act-pastry-drop": {
+   "q": "In first-person footage, find the moment when the top half of a folded sheet of puff pastry slips out of the hand of the person wearing the camera."
+  },
+  "hdepic-act-dishwasher-knock": {
+   "q": "In first-person footage, find the moment when the person wearing the camera sets off the dishwasher by accident and switches it off again."
+  },
+  "holoassist-quote-z185-06-5": {},
+  "holoassist-quote-z112-06-11": {},
+  "holoassist-quote-r197-01-6": {},
+  "holoassist-quote-z089-02-1": {},
+  "holoassist-quote-r015-01-10": {},
+  "holoassist-quote-r074-01-12": {},
+  "holoassist-quote-z129-01-3": {},
+  "holoassist-quote-z109-06-2": {},
+  "holoassist-quote-z082-08-5": {},
+  "holoassist-quote-z039-06-8": {},
+  "holoassist-quote-z100-07-9": {},
+  "holoassist-quote-z071-02-9": {},
+  "holoassist-quote-r152-01-2": {},
+  "holoassist-quote-r087-08-9": {},
+  "holoassist-quote-z162-09-1": {},
+  "holoassist-quote-z140-06-4": {},
+  "holoassist-quote-z013-06-31": {},
+  "holoassist-quote-r215-02-0": {},
+  "holoassist-quote-r087-05-40": {},
+  "holoassist-quote-z185-06-16": {},
+  "holoassist-quote-r185-01-6": {},
+  "holoassist-quote-r101-04-5": {},
+  "holoassist-quote-z056-01-11": {},
+  "holoassist-quote-z109-02-5": {},
+  "holoassist-quote-z149-01-14": {},
+  "holoassist-quote-r138-02-25": {},
+  "holoassist-quote-z073-07-17": {},
+  "holoassist-quote-z161-05-8": {},
+  "holoassist-quote-z153-08-6": {},
+  "holoassist-quote-z166-04-12": {},
+  "holoassist-quote-r214-01-11": {},
+  "holoassist-quote-r041-01-6": {},
+  "holoassist-quote-r096-01-3": {},
+  "holoassist-quote-z014-04-50": {},
+  "holoassist-quote-z025-04-21": {},
+  "holoassist-quote-r128-02-58": {},
+  "holoassist-quote-z163-09-12": {},
+  "holoassist-quote-z075-08-14": {},
+  "holoassist-quote-z014-02-11": {},
+  "holoassist-quote-r087-03-8": {},
+  "holoassist-quote-z048-07-18": {},
+  "holoassist-quote-r005-01-24": {},
+  "holoassist-quote-r137-01-22": {},
+  "holoassist-quote-z031-02-22": {},
+  "holoassist-quote-r026-01-73": {},
+  "holoassist-quote-z060-06-6": {},
+  "holoassist-quote-r215-02-6": {},
+  "holoassist-quote-z066-06-17": {},
+  "holoassist-quote-z163-07-8": {},
+  "holoassist-quote-z140-06-9": {},
+  "holoassist-quote-r124-01-32": {},
+  "holoassist-quote-z117-02-4": {},
+  "holoassist-quote-r200-04-5": {},
+  "holoassist-quote-z052-04-16": {},
+  "holoassist-quote-z023-06-24": {},
+  "holoassist-quote-z090-07-3": {},
+  "holoassist-quote-z176-13-5": {},
+  "holoassist-quote-z094-08-11": {},
+  "holoassist-quote-r200-01-86": {},
+  "holoassist-quote-z050-03-1": {},
+  "holoassist-quote-r138-01-4": {},
+  "holoassist-quote-z090-10-7": {},
+  "holoassist-quote-z157-04-14": {},
+  "holoassist-quote-z209-03-2": {},
+  "holoassist-quote-r210-01-0": {},
+  "holoassist-quote-z060-06-17": {},
+  "holoassist-quote-r074-05-41": {},
+  "holoassist-quote-z131-06-7": {},
+  "holoassist-quote-r119-02-7": {},
+  "holoassist-quote-z027-01-12": {},
+  "holoassist-quote-z123-05-2": {},
+  "holoassist-quote-r091-01-21": {},
+  "holoassist-quote-z134-04-2": {},
+  "holoassist-quote-z076-09-5": {},
+  "holoassist-quote-z014-03-11": {},
+  "holoassist-task-r061-02-3": {},
+  "holoassist-task-z062-06-4": {},
+  "holoassist-task-z074-06-3": {},
+  "holoassist-task-r189-01-7": {},
+  "holoassist-task-z109-06-5": {},
+  "holoassist-task-r015-01-27": {},
+  "holoassist-task-z182-04-3": {},
+  "holoassist-task-r026-01-132": {},
+  "holoassist-task-z090-04-19": {},
+  "holoassist-task-z095-07-24": {},
+  "holoassist-task-r198-01-17": {},
+  "holoassist-task-z014-02-21": {},
+  "holoassist-task-z025-04-1": {},
+  "holoassist-task-z038-01-4": {},
+  "holoassist-task-r129-02-11": {},
+  "holoassist-task-r128-01-2": {},
+  "holoassist-task-r070-03-31": {},
+  "holoassist-task-z023-10-20": {},
+  "holoassist-task-z035-07-22": {},
+  "holoassist-task-z083-02-4": {},
+  "holoassist-task-z111-01-12": {},
+  "holoassist-task-z038-05-12": {},
+  "holoassist-task-r195-02-10": {},
+  "holoassist-task-z082-08-13": {},
+  "holoassist-task-r138-01-19": {},
+  "holoassist-task-r129-02-16": {},
+  "holoassist-task-z035-07-21": {},
+  "holoassist-task-r078-02-30": {},
+  "holoassist-task-r204-01-25": {},
+  "holoassist-task-r091-01-36": {},
+  "holoassist-task-z067-02-8": {},
+  "holoassist-task-z075-06-2": {},
+  "holoassist-task-z026-03-3": {},
+  "holoassist-task-r037-01-23": {},
+  "holoassist-every-opens-the-front-panel-door": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-takes-the-seat-off": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-takes-the-shift-arm-off-the-quad-bike": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-puts-in-a-graphics-card": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-adds-coffee-beans": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-turns-on-a-circuit-breaker": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-takes-the-belt-out-of-the-machine": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-locks-the-front-panel-door": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-fits-the-hand-grip": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-adds-milk-to-the-coffee": {
+   "place": "holoassist-all"
+  },
+  "holoassist-every-closes-the-front-panel-door": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-cream": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-sugar": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-stick": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-sleeve": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-lid": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-fridge": {
+   "place": "holoassist-all"
+  },
+  "holoassist-act-spoon": {
+   "place": "holoassist-all"
+  },
+  "meva_uav-moment-9dac9e67bc": {},
+  "meva_uav-moment-ca5dcbaa90": {},
+  "mnnit-helmet": {
+   "place": "mnnit-all"
+  },
+  "mnnit-camera": {
+   "place": "mnnit-all"
+  },
+  "mnnit-shirt": {
+   "place": "mnnit-all"
+  },
+  "mnnit-arrives-with": {
+   "place": "mnnit-all"
+  },
+  "mnnit-jacket": {
+   "place": "mnnit-all"
+  },
+  "mnnit-blue-bottle": {
+   "place": "mnnit-all"
+  },
+  "mnnit-there-and-back": {
+   "place": "mnnit-all"
+  },
+  "mnnit-brown-box": {
+   "place": "mnnit-all"
+  },
+  "mnnit-empty-handed": {
+   "place": "mnnit-all"
+  },
+  "mnnit-parcel": {
+   "place": "mnnit-all"
+  },
+  "mnnit-steel-bottle": {
+   "place": "mnnit-all"
+  },
+  "mnnit-steel-bottle-back": {
+   "place": "mnnit-all"
+  },
+  "mnnit-water-bottle": {
+   "place": "mnnit-all"
+  },
+  "mnnit-glass": {
+   "place": "mnnit-all"
+  },
+  "mnnit-kettle": {
+   "place": "mnnit-all"
+  },
+  "mnnit-tape": {
+   "place": "mnnit-all"
+  },
+  "mnnit-cutter": {
+   "place": "mnnit-all"
+  },
+  "mnnit-bag-pocket": {
+   "place": "mnnit-all"
+  },
+  "mnnit-seated-pair": {
+   "place": "mnnit-all"
+  },
+  "mnnit-pink": {
+   "place": "mnnit-all"
+  },
+  "mot-20-03-people": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-at-25": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-at-65": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-arrive-L": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-arrive-T": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-arrive-B": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-leave-T": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-cross-LT": {
+   "place": "mot20-03"
+  },
+  "mot-20-03-cross-BT": {
+   "place": "mot20-03"
+  },
+  "mot-20-05-people": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-arrive-L": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-arrive-R": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-arrive-B": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-leave-T": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-cross-LT": {
+   "place": "mot20-05"
+  },
+  "mot-20-05-cross-BT": {
+   "place": "mot20-05"
+  },
+  "notsofar-all-feature-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"feature\" in any of those."
+  },
+  "notsofar-all-flight-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"flight\" in any of those."
+  },
+  "notsofar-all-casting-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"casting\" in any of those."
+  },
+  "notsofar-count-rottweilers-mtg-32029": {
+   "place": "notsofar-all",
+   "q": "How many times is the word \"rottweilers\" said in any of those?"
+  },
+  "notsofar-count-gazpacho-mtg-30915": {
+   "place": "notsofar-all",
+   "q": "How many times is the word \"gazpacho\" said in any of those?"
+  },
+  "notsofar-all-killer-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"killer\" in any of those."
+  },
+  "notsofar-all-record-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"record\" in any of those."
+  },
+  "notsofar-all-recognition-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"recognition\" in any of those."
+  },
+  "notsofar-all-one-intentionally-mtg-30900": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"intentionally\" in any of those."
+  },
+  "notsofar-all-trains-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"trains\" in any of those."
+  },
+  "notsofar-all-colorful-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"colorful\" in any of those."
+  },
+  "notsofar-all-bathroom-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"bathroom\" in any of those."
+  },
+  "notsofar-all-babies-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"babies\" in any of those."
+  },
+  "notsofar-all-circumstances-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"circumstances\" in any of those."
+  },
+  "notsofar-all-lighter-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"lighter\" in any of those."
+  },
+  "notsofar-all-lessons-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"lessons\" in any of those."
+  },
+  "notsofar-count-carousel-mtg-30832": {
+   "place": "notsofar-all",
+   "q": "How many times is the word \"carousel\" said in any of those?"
+  },
+  "notsofar-all-contest-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"contest\" in any of those."
+  },
+  "notsofar-all-lights-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"lights\" in any of those."
+  },
+  "notsofar-count-ordinance-mtg-32186": {
+   "place": "notsofar-all",
+   "q": "How many times is the word \"ordinance\" said in any of those?"
+  },
+  "notsofar-all-screenwriters-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"screenwriters\" in any of those."
+  },
+  "notsofar-all-stopped-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"stopped\" in any of those."
+  },
+  "notsofar-all-conclude-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"conclude\" in any of those."
+  },
+  "notsofar-all-scared-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"scared\" in any of those."
+  },
+  "notsofar-all-one-prescribe-mtg-31035": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"prescribe\" in any of those."
+  },
+  "notsofar-all-speakers-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"speakers\" in any of those."
+  },
+  "notsofar-all-one-deceased-mtg-30917": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"deceased\" in any of those."
+  },
+  "notsofar-all-painting-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"painting\" in any of those."
+  },
+  "notsofar-all-billboards-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"billboards\" in any of those."
+  },
+  "notsofar-all-external-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"external\" in any of those."
+  },
+  "notsofar-all-trampolines-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"trampolines\" in any of those."
+  },
+  "notsofar-all-facility-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"facility\" in any of those."
+  },
+  "notsofar-all-surely-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"surely\" in any of those."
+  },
+  "notsofar-all-spoken-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"spoken\" in any of those."
+  },
+  "notsofar-all-closely-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"closely\" in any of those."
+  },
+  "notsofar-all-throwing-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"throwing\" in any of those."
+  },
+  "notsofar-all-goodbye-all": {
+   "place": "notsofar-all",
+   "q": "Find every time someone says the word \"goodbye\" in any of those."
+  },
+  "otw-needle-phone": {},
+  "otw-needle-scooter": {},
+  "otw-needle-grain": {},
+  "otw-needle-field": {},
+  "reva-moravian": {},
+  "reva-jets": {},
+  "reva-slides": {},
+  "reva-pitch": {},
+  "reva-tanks": {},
+  "reva-pink": {},
+  "reva-kidney": {},
+  "reva-covered": {},
+  "reva-silos": {},
+  "reva-green": {},
+  "reva-site": {},
+  "reva-tents": {},
+  "reva-heaps": {},
+  "reva-cyan": {},
+  "reva-vee": {},
+  "reva-pond": {},
+  "reva-pyramid": {},
+  "reva-barns": {},
+  "reva-club": {},
+  "reva-read-moravian": {},
+  "reva-read-jets": {},
+  "streetscene-cross-all": {
+   "place": "streetscene-all"
+  },
+  "streetscene-delivery": {
+   "place": "streetscene-all"
+  },
+  "streetscene-bike-dog": {
+   "place": "streetscene-all"
+  },
+  "streetscene-yellow-helmet": {
+   "place": "streetscene-all"
+  },
+  "streetscene-motorbike": {
+   "place": "streetscene-all"
+  },
+  "streetscene-glide": {
+   "place": "streetscene-all"
+  },
+  "streetscene-ticket": {
+   "place": "streetscene-all"
+  },
+  "streetscene-driver-out": {
+   "place": "streetscene-all"
+  },
+  "streetscene-load-cover": {
+   "place": "streetscene-all"
+  },
+  "streetscene-white-turn": {
+   "place": "streetscene-all"
+  },
+  "streetscene-black-turn": {
+   "place": "streetscene-all"
+  },
+  "streetscene-driveway": {
+   "place": "streetscene-all"
+  },
+  "streetscene-digger": {
+   "place": "streetscene-all"
+  },
+  "streetscene-box": {
+   "place": "streetscene-all"
+  },
+  "streetscene-umbrella": {
+   "place": "streetscene-all"
+  },
+  "streetscene-pair": {
+   "place": "streetscene-all"
+  },
+  "streetscene-green-top": {
+   "place": "streetscene-all"
+  },
+  "streetscene-pink-dog": {
+   "place": "streetscene-all"
+  },
+  "streetscene-bus-school": {
+   "place": "streetscene-all"
+  },
+  "streetscene-mixer-blue": {
+   "place": "streetscene-all"
+  },
+  "streetscene-lorry-green": {
+   "place": "streetscene-all"
+  },
+  "astoria-seq-own-july-1-1": {
+   "place": "astoria-july"
+  },
+  "astoria-seq-own-july-1-2": {},
+  "astoria-seq-own-july-1-3": {},
+  "astoria-seq-own-july-2-1": {
+   "place": "astoria-july"
+  },
+  "astoria-seq-own-july-2-2": {},
+  "astoria-seq-own-july-2-3": {},
+  "astoria-seq-own-jan14-1-1": {
+   "place": "astoria-jan14"
+  },
+  "astoria-seq-own-jan14-1-2": {},
+  "astoria-seq-own-jan14-1-3": {},
+  "astoria-seq-own-jan14-1-4": {},
+  "astoria-seq-own-jan14-2-1": {
+   "place": "astoria-jan14"
+  },
+  "astoria-seq-own-jan14-2-2": {},
+  "astoria-seq-own-jan14-2-3": {},
+  "astoria-seq-own-jan14-3-1": {
+   "place": "astoria-jan14"
+  },
+  "astoria-seq-own-jan14-3-2": {},
+  "astoria-seq-own-jan14-3-3": {},
+  "astoria-seq-own-jan13-1-1": {
+   "place": "astoria-jan13"
+  },
+  "astoria-seq-own-jan13-1-2": {},
+  "astoria-seq-own-jan13-1-3": {},
+  "astoria-seq-own-jan13-2-1": {
+   "place": "astoria-jan13"
+  },
+  "astoria-seq-own-jan13-2-2": {},
+  "astoria-seq-own-jan13-2-3": {},
+  "astoria-seq-own-jan13-3-1": {
+   "place": "astoria-jan13"
+  },
+  "astoria-seq-own-jan13-3-2": {},
+  "astoria-seq-own-jan13-3-3": {},
+  "astoria-seq-own-jan13-5-1": {
+   "place": "astoria-jan13"
+  },
+  "astoria-seq-own-jan13-5-2": {},
+  "comind-seq-own-13175f01-2-1": {
+   "place": "comind-13175f01"
+  },
+  "comind-seq-own-13175f01-2-2": {},
+  "comind-seq-own-13175f01-2-3": {},
+  "comind-seq-own-13175f01-4-1": {
+   "place": "comind-13175f01"
+  },
+  "comind-seq-own-13175f01-4-2": {},
+  "comind-seq-own-13175f01-4-3": {},
+  "comind-seq-own-13175f01-4-4": {},
+  "comind-seq-own-199d1b52-1-1": {
+   "place": "comind-199d1b52"
+  },
+  "comind-seq-own-199d1b52-1-2": {},
+  "comind-seq-own-199d1b52-1-3": {},
+  "comind-seq-own-199d1b52-1-4": {},
+  "comind-seq-own-199d1b52-2-1": {
+   "place": "comind-199d1b52"
+  },
+  "comind-seq-own-199d1b52-2-2": {},
+  "comind-seq-own-199d1b52-2-3": {},
+  "comind-seq-own-1df816f6-1-1": {
+   "place": "comind-1df816f6"
+  },
+  "comind-seq-own-1df816f6-1-2": {},
+  "comind-seq-own-1df816f6-1-3": {},
+  "comind-seq-own-1df816f6-1-4": {},
+  "comind-seq-own-1df816f6-3-1": {
+   "place": "comind-1df816f6"
+  },
+  "comind-seq-own-1df816f6-3-2": {},
+  "comind-seq-own-1df816f6-3-3": {},
+  "comind-seq-own-2fc0aa53-4-1": {
+   "place": "comind-2fc0aa53"
+  },
+  "comind-seq-own-2fc0aa53-4-2": {},
+  "comind-seq-own-2fc0aa53-4-3": {},
+  "comind-seq-own-39097cb5-1-1": {
+   "place": "comind-39097cb5"
+  },
+  "comind-seq-own-39097cb5-1-2": {},
+  "comind-seq-own-39097cb5-1-3": {},
+  "comind-seq-own-39097cb5-4-1": {
+   "place": "comind-39097cb5"
+  },
+  "comind-seq-own-39097cb5-4-2": {},
+  "comind-seq-own-39097cb5-4-3": {},
+  "comind-seq-own-43276420-2-1": {
+   "place": "comind-43276420"
+  },
+  "comind-seq-own-43276420-2-2": {},
+  "comind-seq-own-43276420-2-3": {},
+  "comind-seq-own-43276420-2-4": {},
+  "comind-seq-own-43276420-3-1": {
+   "place": "comind-43276420"
+  },
+  "comind-seq-own-43276420-3-2": {},
+  "comind-seq-own-43276420-3-3": {},
+  "comind-seq-own-4fbe9724-2-1": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-seq-own-4fbe9724-2-2": {},
+  "comind-seq-own-4fbe9724-2-3": {},
+  "comind-seq-own-4fbe9724-3-1": {
+   "place": "comind-4fbe9724"
+  },
+  "comind-seq-own-4fbe9724-3-2": {},
+  "comind-seq-own-4fbe9724-3-3": {},
+  "comind-seq-own-5533b1d7-4-1": {
+   "place": "comind-5533b1d7"
+  },
+  "comind-seq-own-5533b1d7-4-2": {},
+  "comind-seq-own-5533b1d7-4-3": {},
+  "comind-seq-own-5f8dc440-2-1": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-seq-own-5f8dc440-2-2": {},
+  "comind-seq-own-5f8dc440-2-3": {},
+  "comind-seq-own-5f8dc440-4-1": {
+   "place": "comind-5f8dc440"
+  },
+  "comind-seq-own-5f8dc440-4-2": {},
+  "comind-seq-own-5f8dc440-4-3": {},
+  "comind-seq-own-806c599c-1-1": {
+   "place": "comind-806c599c"
+  },
+  "comind-seq-own-806c599c-1-2": {},
+  "comind-seq-own-806c599c-1-3": {},
+  "comind-seq-own-833eac29-3-1": {
+   "place": "comind-833eac29"
+  },
+  "comind-seq-own-833eac29-3-2": {},
+  "comind-seq-own-833eac29-3-3": {},
+  "comind-seq-own-833eac29-3-4": {},
+  "comind-seq-own-845323e6-2-1": {
+   "place": "comind-845323e6"
+  },
+  "comind-seq-own-845323e6-2-2": {},
+  "comind-seq-own-845323e6-2-3": {},
+  "comind-seq-own-845323e6-3-1": {
+   "place": "comind-845323e6"
+  },
+  "comind-seq-own-845323e6-3-2": {},
+  "comind-seq-own-845323e6-3-3": {},
+  "comind-seq-own-9a667685-2-1": {
+   "place": "comind-9a667685"
+  },
+  "comind-seq-own-9a667685-2-2": {},
+  "comind-seq-own-9a667685-2-3": {},
+  "comind-seq-own-9a667685-4-1": {
+   "place": "comind-9a667685"
+  },
+  "comind-seq-own-9a667685-4-2": {},
+  "comind-seq-own-9db1ea2e-1-1": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-seq-own-9db1ea2e-1-2": {},
+  "comind-seq-own-9db1ea2e-1-3": {},
+  "comind-seq-own-9db1ea2e-2-1": {
+   "place": "comind-9db1ea2e"
+  },
+  "comind-seq-own-9db1ea2e-2-2": {},
+  "comind-seq-own-9db1ea2e-2-3": {},
+  "comind-seq-own-9fcdca26-1-1": {
+   "place": "comind-9fcdca26"
+  },
+  "comind-seq-own-9fcdca26-1-2": {},
+  "comind-seq-own-9fcdca26-1-3": {},
+  "comind-seq-own-a20c8ae1-3-1": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-seq-own-a20c8ae1-3-2": {},
+  "comind-seq-own-a20c8ae1-3-3": {},
+  "comind-seq-own-a20c8ae1-4-1": {
+   "place": "comind-a20c8ae1"
+  },
+  "comind-seq-own-a20c8ae1-4-2": {},
+  "comind-seq-own-a20c8ae1-4-3": {},
+  "comind-seq-own-a5081f80-2-1": {
+   "place": "comind-a5081f80"
+  },
+  "comind-seq-own-a5081f80-2-2": {},
+  "comind-seq-own-a5081f80-2-3": {},
+  "comind-seq-own-a9e48896-2-1": {
+   "place": "comind-a9e48896"
+  },
+  "comind-seq-own-a9e48896-2-2": {},
+  "comind-seq-own-a9e48896-2-3": {},
+  "comind-seq-own-a9e48896-3-1": {
+   "place": "comind-a9e48896"
+  },
+  "comind-seq-own-a9e48896-3-2": {},
+  "comind-seq-own-a9e48896-3-3": {},
+  "comind-seq-own-b1ade277-3-1": {
+   "place": "comind-b1ade277"
+  },
+  "comind-seq-own-b1ade277-3-2": {},
+  "comind-seq-own-b1ade277-3-3": {},
+  "comind-seq-own-b1ade277-4-1": {
+   "place": "comind-b1ade277"
+  },
+  "comind-seq-own-b1ade277-4-2": {},
+  "comind-seq-own-d90d7d88-2-1": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-seq-own-d90d7d88-2-2": {},
+  "comind-seq-own-d90d7d88-2-3": {},
+  "comind-seq-own-d90d7d88-3-1": {
+   "place": "comind-d90d7d88"
+  },
+  "comind-seq-own-d90d7d88-3-2": {},
+  "comind-seq-own-d90d7d88-3-3": {},
+  "comind-seq-own-d90d7d88-3-4": {},
+  "comind-seq-own-e30c47bf-5-1": {
+   "place": "comind-e30c47bf"
+  },
+  "comind-seq-own-e30c47bf-5-2": {},
+  "comind-seq-own-e30c47bf-5-3": {},
+  "comind-seq-own-e5a6754a-2-1": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-seq-own-e5a6754a-2-2": {},
+  "comind-seq-own-e5a6754a-4-1": {
+   "place": "comind-e5a6754a"
+  },
+  "comind-seq-own-e5a6754a-4-2": {},
+  "comind-seq-own-e5a6754a-4-3": {},
+  "comind-seq-own-f794039a-1-1": {
+   "place": "comind-f794039a"
+  },
+  "comind-seq-own-f794039a-1-2": {},
+  "comind-seq-own-f794039a-1-3": {},
+  "comind-seq-own-f794039a-1-4": {},
+  "comind-seq-own-f87737d4-2-1": {
+   "place": "comind-f87737d4"
+  },
+  "comind-seq-own-f87737d4-2-2": {},
+  "comind-seq-own-f87737d4-2-3": {},
+  "comind-seq-own-f87737d4-2-4": {},
+  "comind-seq-own-f87737d4-3-1": {
+   "place": "comind-f87737d4"
+  },
+  "comind-seq-own-f87737d4-3-2": {},
+  "comind-seq-own-f87737d4-3-3": {},
+  "comind-seq-own-01d63ce5-3-1": {
+   "place": "comind-01d63ce5"
+  },
+  "comind-seq-own-01d63ce5-3-2": {},
+  "comind-seq-own-01d63ce5-3-3": {},
+  "comind-seq-own-63a789f1-4-1": {
+   "place": "comind-63a789f1"
+  },
+  "comind-seq-own-63a789f1-4-2": {},
+  "comind-seq-own-63a789f1-4-3": {},
+  "commons_views-seq-car-park-1": {
+   "place": "drive-bay"
+  },
+  "commons_views-seq-car-park-2": {},
+  "commons_views-seq-car-park-3": {},
+  "commons_views-seq-motorhome-1": {
+   "place": "drive-alps"
+  },
+  "commons_views-seq-motorhome-2": {},
+  "commons_views-seq-motorhome-3": {},
+  "commons_views-seq-green-truck-1": {
+   "place": "ride-island"
+  },
+  "commons_views-seq-green-truck-2": {},
+  "commons_views-seq-green-truck-3": {},
+  "commons_walks-seq-bronze-head-1": {
+   "place": "walk-bamberg"
+  },
+  "commons_walks-seq-bronze-head-2": {},
+  "commons_walks-seq-bronze-head-3": {},
+  "commons_walks-seq-pavilion-1": {
+   "place": "walk-bangkok"
+  },
+  "commons_walks-seq-pavilion-2": {},
+  "commons_walks-seq-pavilion-3": {},
+  "commons_walks-seq-time-zones-1": {
+   "place": "walk-berlin"
+  },
+  "commons_walks-seq-time-zones-2": {},
+  "commons_walks-seq-time-zones-3": {},
+  "commons_walks-seq-sitting-figure-1": {
+   "place": "walk-zielona-gora"
+  },
+  "commons_walks-seq-sitting-figure-2": {},
+  "commons_walks-seq-sitting-figure-3": {}
+ }
+}

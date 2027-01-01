@@ -78,6 +78,11 @@ merqa repair $Q --key repair1-key.json --replies repair1/replies/run1 --model ex
 - A question passes when two runs find it right and nobody has an open issue with it. A disagreement raises an issue.
 - Everything a model was shown and said is kept in `data/runs`, whether or not the run counted.
 - The blind check covers the marked moments, not the whole haystack. It can't find a match that everybody missed elsewhere, except where the packet shows everything that the question covers.
+- **The questions over the 713-hour mix** (ids starting `haystack-public-`) keep their originals' answers, and say where that was checked. None was put to a fresh check over the whole mix. Instead we looked for other matches that would make an answer wrong:
+  - We searched the captions, transcripts and questions of every source that has them.
+  - A picture model compared stills, about one every five seconds, with the question's words and with its own moment. A second model judged the 50 closest recordings by each, and Claude looked at the closest 15 by each and at whatever else the second model marked. Anything doubtful was left out, or got a sentence first that says which recording is meant.
+  - In a trial on 58 searches with known lookalikes, pictures alone missed two: a brief action and somebody far away. So questions like those are asked only where narrations can rule out others, or with a sentence that says where.
+  - Speech in films, walks and other footage without a transcript wasn't searched.
 - **Some questions are checked with the answer known**, by `merqa/told.py`, because no blind check can take them: they search too much, need a map of the cameras, or defeated a blind check. The checker is told the answer, sees the footage behind it, and says whether it's supported, contradicted, or can't be told. Some packets have a wrong answer or the wrong moment put in, and a group of questions counts only if at least 90% of those, out of at least 10, weren't called supported. A checker who knows the answer is easily led, so this gives "evidence confirmed" at most, never a pass, and the record says that it was told. `merqa verify --replies` marks these too.
 - The two plans are [verifying.md](verifying.md) and [repairing.md](repairing.md). [checking.md](checking.md) has both in one, for a folder whose clips are made only when the checker asks for them (`merqa/ondemand.py`).
 - Such a folder can use traps from an earlier check again: ones that both of its runs got right. They're judged as one group. They show up a run that guesses or doesn't look, but don't measure skill, and the run's record says so.
@@ -179,7 +184,7 @@ python -m merqa.build.kabr --root KABR_raw --out data
 
 - Rebuilding without changes gives the same questions, and ids stay the same where possible.
 - Run `cuts` after the other importers, then `haystack`, `hard`, `choose`, `alerts` and `transcribe`, because they use other sources' questions or clips.
-- `cuts` and `haystack` leave out multi-part questions.
+- `cuts` leaves out multi-part questions. `haystack` asks some of them, but only over its biggest mix.
 - Finish with `merqa record`, then `merqa check --questions data/candidates`.
 
 **Adding a source:** read its licence first, then copy the nearest importer. Use `Out` from [merqa/build/common.py](../merqa/build/common.py), which rejects questions that break the rules. Look at the footage before trusting labels: past problems include clocks out by 9 seconds, events too small to see, and labels lasting far longer than the action.

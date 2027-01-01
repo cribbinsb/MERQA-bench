@@ -75,7 +75,7 @@ How much footage has to be searched: the scope's length added up over all its de
 | `small` | 5 minutes to 1 hour |
 | `medium` | 1 to 10 hours |
 | `large` | 10 to 100 hours |
-| `huge` | Over 100 hours. The largest is 665, and the limit is 1,000 |
+| `huge` | Over 100 hours. The largest is 713, and the limit is 1,000 |
 
 This is separate from the reasoning axis. "Find the man in the yellow hat" is a simple search, but a very different test in 5 minutes and in 300 hours. For sound-only questions, it counts hours of sound. The size is the total. Hours from the same camera category are worked out beside it as `similar_hours`, because unrelated footage is easier to rule out. In a 600-hour mix they're between 10 and 243 hours. Reports split scores by that as well, in the same five sizes.
 
