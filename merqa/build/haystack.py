@@ -6,7 +6,7 @@ Ids are hashed, because a source's name would say which part of the haystack to 
 
 The biggest mix has all the footage that we may share, and its questions are in data/written/haystack.json:
 
-    {"sources": [...], "trim": {clip: [start, end]}, "places": {"name": "A sentence saying where."}, "ask": {original id: {"place", "q"}}}
+    {"sources": [...], "recordings": 10259, "trim": {clip: [start, end]}, "places": {"name": "A sentence saying where."}, "ask": {original id: {"place", "q"}}}
 
 "trim" leaves out the titles and credits that the originals leave out too. "place" puts a sentence before the question, for one that's only true of
 one recording, and "q" words it again. Every part of a multi-part question is listed, and only its first has a place.
@@ -46,6 +46,8 @@ def big(out, data, written):
         clips |= {c["id"]: c for c in read_json(data / f"sources/{s}/clips.json")}
         qs |= {q["id"]: q for q in read_json(data / f"candidates/{s}/questions.json")}
         answers |= {x["id"]: x for x in read_json(data / f"candidates/{s}/answers.json")}
+    if len(clips) != written["recordings"]:  # we looked for lookalikes in these recordings, and new ones would change what every question covers
+        raise SystemExit(f"The biggest mix has {written['recordings']} recordings, but its sources now have {len(clips)}. Leave the new ones out, or make a new mix.")
     out.ds.clips |= clips
     trim = written["trim"]
     out.ds.collections["haystack-public"] = [{"clip": c, "start": trim[c][0], "end": trim[c][1]} if c in trim else c for c in sorted(clips)]
