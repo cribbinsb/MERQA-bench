@@ -10,7 +10,7 @@ import unicodedata
 from collections import defaultdict
 
 from . import transcript, words
-from .taxonomy import APART, AXES, CATEGORIES, FIND_TYPES, place, supported
+from .taxonomy import ANSWERS, APART, AXES, CATEGORIES, FIND_TYPES, FORMATS, answer_kind, place, supported
 
 CANT_TELL = "cant_tell"
 DIDNT_HAPPEN = "didnt_happen"  # allowed on every question, like cant_tell, so that neither is a clue
@@ -456,7 +456,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         a, p, s = ds.answers[qid], placed[qid], q.get("sequence")
         ok = able[qid] and not (s and s["id"] in cut)
         r = score_question(ds, q, a, replies.get(qid) if ok else None)
-        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
+        r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), answer_kind=answer_kind(q, a), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
         if s:
             r["sequence"] = {"id": s["id"], "part": s["part"]}
@@ -472,7 +472,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         return {"n": len(sel), "n_in_range": len(inner), "groups": len({r["group"] for r in sel}),
                 "score": mean([r["score"] for r in inner]), "guess": mean([r["guess"] for r in inner]),
                 "range": resample(inner, lambda x: mean([r["score"] for r in x]), samples)}
-    axes = {"category": CATEGORIES, **AXES, "type": sorted({r["type"] for r in rows}),
+    axes = {"category": CATEGORIES, **AXES, "similar_haystack": AXES["haystack"], "format": [f for f in FORMATS if f != "separate"], "answer_kind": ANSWERS, "type": sorted({r["type"] for r in rows}),
             "source": sorted({r["source"] or "?" for r in rows})}
     answered = [r for r in inside if r["type"] not in FIND_TYPES]
     said = [r for r in answered if r["answer"] == CANT_TELL]
