@@ -13,7 +13,7 @@ The repository holds no video. Smaller copies of every source we can share are o
 | [MultiSensor-Home](https://huggingface.co/datasets/thanhhff/MultiSensor-Home1) | 94 | CC BY 4.0 | Yes |
 | [MF2](https://huggingface.co/datasets/sardinelab/MF2-movie-facts-and-fibs) films | 78 | **Unclear:** CC BY-NC-SA 4.0 or CC BY 4.0. We follow the stricter | Yes |
 | [MEVA](https://mevadata.org/), ground cameras | 64 | CC BY 4.0 | Yes |
-| [MEVID](https://github.com/Kitware/MEVID), check-in photos of MEVA's actors | None. It uses MEVA's | CC BY 4.0. The actors signed consent forms. See [Matching people](#matching-people) | By hand. One short film of the photos we use, `MEVID/photos.mp4` |
+| [MEVID](https://github.com/Kitware/MEVID), check-in photos of MEVA's actors | None. It uses MEVA's | CC BY 4.0. The actors signed consent forms. See [Matching people](#matching-people) | Yes, from our page on Hugging Face. One short film of the photos we use, `MEVID/photos.mp4` |
 | MEVA, drones | 5 | CC BY 4.0 | Yes, from an archive |
 | [Camera faults](#camera-faults), made by us from MEVA | 24 | CC BY 4.0 | Yes, from our page on Hugging Face |
 | [L2D](https://huggingface.co/datasets/yaak-ai/L2D) | 42 | Apache 2.0 | Yes |
@@ -165,7 +165,7 @@ merqa fetch --questions data/candidates/kabr --media media --dry-run   # see how
 merqa fetch --questions data/candidates/kabr --media media
 ```
 
-All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC, the police records and the camera faults have them so far.
+All footage together is about 0.9 TB, so start with one source. Files already there with the right size are skipped. Add `--deep` to check hashes too. Only HD-EPIC, the police records, the camera faults and MEVID's photos have them so far.
 
 Without those copies, about a quarter of the questions can't be used with `merqa fetch` alone: those from sources marked *by hand*, those from EgoLife, and all the `haystack` ones, which mix in some by-hand sources. The hard set's mix needs nearly every source.
 

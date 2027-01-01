@@ -20,7 +20,8 @@ from ..picture import hide
 from .common import Out
 
 FILM = {"id": "mevid-photos", "dataset": "mevid", "category": "cctv", "group": "mevid-photos", "camera": "photos",
-        "video": {"file": "MEVID/photos.mp4", "licence": "CC-BY-4.0"}, "has_audio": False}
+        "video": {"file": "MEVID/photos.mp4", "url": "https://huggingface.co/datasets/MERQA-bench/footage/resolve/main/MEVID/photos.mp4",
+                  "page": "https://github.com/Kitware/MEVID", "bytes": 31675626, "sha256": "fe3616d91ed1dab60124da6fd6c2f9428c8209f879e054d29ac3d4bc6f5ff94b", "licence": "CC-BY-4.0"}, "has_audio": False}
 WHO = "The actor in the picture agreed to be filmed and photographed. The picture was taken indoors at another time, perhaps on another day, and the grey patch covers a card. They may be dressed differently in the footage, so go by the face, hair and build as well as the clothes."
 SEEN = "Somebody is in view while enough of them shows to tell who it is."
 BEHIND = "A visit on which they're only ever seen from behind counts neither way."
