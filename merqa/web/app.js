@@ -75,7 +75,7 @@ function chart() {
 }
 
 // A check belongs to the amount of footage it was done over, so a copy over more footage says where its check was.
-const checked = q => { const o = q.own && db.byId.get(q.own); return label('verification', q.verification) + (o && q.verification === 'unreviewed' ? ` over this much footage. Over ${hours(o.h)}: ${label('verification', o.verification)}` : ''); };
+const checked = q => { const o = q.own && db.byId.get(q.own); return label('verification', q.verification) + (o && q.verification !== o.verification ? ` over this much footage. Over ${hours(o.h)}: ${label('verification', o.verification)}` : ''); };
 const gauge = q => { const i = Object.keys(AXES.haystack.values).indexOf(q.haystack); return h('span', { class: 'gauge', title: `${label('haystack', q.haystack)} haystack` }, [0, 1, 2, 3, 4].map(k => h('i', { class: k <= i ? 'on' : '' }))); };
 function card(q) {
   const parts = q.seq && together(q), hit = new Set(parts && list.filter(x => x.seq?.id === q.seq.id));
