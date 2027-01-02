@@ -17,7 +17,7 @@ AXES = {
     "haystack": ("tiny", "small", "medium", "large", "huge"),
     "asked_with": ASKED_WITH,
 }
-VERIFICATION = ("passed", "passed_model", "evidence_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
+VERIFICATION = ("passed", "passed_model", "evidence_person", "evidence_model", "flagged", "doubted", "outdated", "unreviewed")  # worked out from the reviews of a question's present version; see history.py
 AXES["verification"] = VERIFICATION
 FORMATS = {"moments": FIND_TYPES, "options": ("choice", "yes_no", "choose_all"), "exact": ("count", "duration", "estimate", "read_text", "short_answer", "list"), "separate": OWN_TRACK}
 ANSWERS = ("ordinary", "cant_tell", "nothing")

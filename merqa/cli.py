@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, suspects, table, verify
+from . import audit, baselines, check, convert, explore, fetch, hide, history, join, pack, picture, repair, report, review, sequence, spotcheck, suspects, table, verify
 from .data import Dataset, read_json, write_json
 from .score import alone, compare, score_all
 from .taxonomy import AXES, OWN_TRACK, PROFILES, place, supported
@@ -472,6 +472,14 @@ def cmd_review(a):
     review.serve(ds, items, a.media, a.out, a.who, a.data, a.port, sampled=not a.suspects)
 
 
+def cmd_spotcheck(a):
+    if a.step == "serve":
+        return spotcheck.serve(a.out, a.media, a.port)
+    if a.step == "make":
+        return spotcheck.make(a.questions, a.sources, a.media, a.out, a.count, a.seed, a.skip)
+    print(spotcheck.record(a.out, Path(a.sources).parent, a.who) if a.step == "record" else spotcheck.report(a.out))
+
+
 def cmd_explore(a):
     if not (a.media or a.originals):
         raise SystemExit("Say where the footage is, with --media, --originals or both")
@@ -547,6 +555,10 @@ def main(argv=None):
     s = add("review", cmd_review, "Check labels against the footage in a browser, and save fixes")
     s.add_argument("--source", help="check a random sample of this source"); s.add_argument("--suspects", help="check a list from merqa suspects"); s.add_argument("--data", default="data", help="folder whose fixes are added to"); s.add_argument("--media", required=True); s.add_argument("--out", required=True); s.add_argument("--who", required=True)
     s.add_argument("--events", type=int, default=100); s.add_argument("--scopes", type=int, default=10); s.add_argument("--port", type=int, default=8765)
+    s = add("spotcheck", cmd_spotcheck, "A page where a person checks a random sample of all the questions, to find how many are wrong")
+    s.add_argument("step", choices=("make", "serve", "report", "record"), help="make the sample, open the page, show the error rate so far, or add the verdicts to the questions' records")
+    s.add_argument("--out", required=True, help="folder for the sample and the answers; keep it outside the repository"); s.add_argument("--media", help="footage made by merqa convert"); s.add_argument("--count", type=int, default=100); s.add_argument("--seed", type=int, default=1)
+    s.add_argument("--skip", nargs="*", default=[], help="leave out footage with any of these in its clip names"); s.add_argument("--port", type=int, default=8771); s.add_argument("--who", default="Maintainer")
     s = add("explore", cmd_explore, "Make a website for looking through the questions and playing their footage")
     s.add_argument("--media", help="footage made by merqa convert, pack or join"); s.add_argument("--originals", help="original footage, played on this machine only, where there's no converted copy yet")
     s.add_argument("--media-url", help="make the public version: footage is played from this address, and sources we can't share have none"); s.add_argument("--published", help="a folder with files.json and packed.json, listing what that address has, if the joined files aren't on this machine"); s.add_argument("--out", required=True)

@@ -228,6 +228,7 @@ A question's status is worked out from its open issues and the reviews of its pr
 |---|---|
 | `passed` | A person found it right, and nobody found a problem |
 | `passed_model` | The same, but only AI models have checked it. Where a verifier has `agree`, that many separate runs must find it right |
+| `evidence_person` | A person found it right, but saw only part of the footage or had been shown the answer. It's never a pass |
 | `evidence_model` | AI models confirmed that moments it claims are real, but nobody looked for ones that were missed. Read a count as "at least". Its review notes say how many were confirmed. Or, for some questions that no blind check can take, AI models that **were told the answer** found that the footage supports it, and `told` says so |
 | `doubted` | A reviewer found a problem or couldn't confirm it |
 | `flagged` | It has an open issue |

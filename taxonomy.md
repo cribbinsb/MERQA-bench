@@ -133,7 +133,9 @@ Whether the question and its answer have been checked since they were written, w
 | `doubted` | A person or model found a problem or couldn't confirm it, or confirmed an issue |
 | `flagged` | It has an open issue: a possible problem that nobody has settled yet |
 | `passed` | A person found it right |
-| `passed_model` | An AI model found it right, and no person has checked it |
+| `passed_model` | An AI model found it right, and no person has checked all of it |
+| `evidence_person` | A person found it right, but saw only part of the footage or had been shown the answer |
+| `evidence_model` | The same, for AI models |
 | `outdated` | Only an earlier version was checked |
 | `unreviewed` | Nothing has checked it |
 

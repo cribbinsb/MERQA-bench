@@ -98,6 +98,14 @@ def test_review_status(h):
             h.add_review({"question": "t-0", "version": 1, "verifier": who(h), "verdict": "right", **bad})
 
 
+def test_a_persons_partial_check_is_never_called_an_ais(h):
+    say = lambda by, kind, **k: h.add_review({"question": "t-0", "version": 1, "verifier": who(h, by, kind), "verdict": "right", "note": "n", **k})
+    say("ann", "person", part=True, told=True)
+    assert h.status("t-0") == "evidence_person" and "told" not in h.verified("t-0")  # that flag is for models
+    say("m", "model")
+    assert h.status("t-0") == "passed_model"
+
+
 def test_verdicts_file_is_all_or_nothing(tmp_path, h, capsys):
     ds = build()
     write_json(tmp_path / "candidates/t/questions.json", list(ds.questions.values()))

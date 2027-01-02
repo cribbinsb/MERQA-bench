@@ -298,8 +298,9 @@ def pictures(stills, clips, shots, out, jobs=4):
     print(f"{len(todo) - len(bad)} pictures made, {len(bad)} failed" + (f", such as {bad[0]}" if bad else ""), flush=True)
 
 
-def serve(out, allowed, media, originals, port=8770, data=None, who="Local reviewer"):
-    """A small local server. Python's own can't send part of a file, which players need for jumping about."""
+def serve(out, allowed, media, originals, port=8770, data=None, who="Local reviewer", more=None):
+    """A small local server. Python's own can't send part of a file, which players need for jumping about.
+    more(path, posted) can answer requests of its own: it returns something to send as JSON, or None to leave the request to the rest."""
     out, roots, lock = Path(out).resolve(), {"s": media, "o": originals}, threading.Lock()
 
     class H(BaseHTTPRequestHandler):
@@ -337,6 +338,13 @@ def serve(out, allowed, media, originals, port=8770, data=None, who="Local revie
         def do_POST(self):
             """Log an issue from the page. The history is read afresh each time, because other tools add to it."""
             size = int(self.headers.get("Content-Length") or 0)
+            if more and self.ours() and self.headers.get("Origin") and size <= 20000:
+                try:
+                    with lock:
+                        said = more(urlparse(self.path).path, json.loads(self.rfile.read(size)))
+                except (ValueError, KeyError, TypeError) as e:
+                    return self.say({"error": str(e)}, 400)
+                return self.fail(404) if said is None else self.say(said)
             if not self.ours() or not self.headers.get("Origin") or urlparse(self.path).path != "/issue" or not data or size > 20000:
                 self.close_connection = True
                 return self.fail(403)
@@ -356,6 +364,8 @@ def serve(out, allowed, media, originals, port=8770, data=None, who="Local revie
             if not self.ours():
                 return self.fail(403)
             u = urlparse(self.path)
+            if more and (said := more(u.path, None)) is not None:
+                return self.say(said)
             if u.path == "/issues" and data:
                 past, i = History(data), unquote(u.query)
                 return self.say({"issues": past.issues(i), "status": past.status(i)})

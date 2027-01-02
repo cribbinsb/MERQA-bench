@@ -21,7 +21,7 @@ merqa = "merqa.cli:main"
 include = ["merqa*"]
 
 [tool.setuptools.package-data]
-merqa = ["spelling.json", "web/*", "web/fonts/*"]
+merqa = ["spelling.json", "web/*", "web/fonts/*", "spotcheck_page/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

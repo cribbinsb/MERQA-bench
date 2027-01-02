@@ -79,7 +79,7 @@ def links(files, media, out):
     return made
 
 
-BEST = ("passed", "passed_model", "evidence_model", "doubted", "flagged", "outdated", "unreviewed")  # checked first, and a known problem isn't hidden behind an unchecked copy
+BEST = ("passed", "passed_model", "evidence_person", "evidence_model", "doubted", "flagged", "outdated", "unreviewed")  # checked first, and a known problem isn't hidden behind an unchecked copy
 
 
 def one_each(ds, checked=False):
