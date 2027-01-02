@@ -8,6 +8,22 @@ export function ahead(a, b) {
   return a.sync && a.sync === b.sync ? 0 : null;
 }
 
+// Turns quiet recordings up. Some are 30 dB below the rest, and can't be followed at full volume.
+let room;
+function level(m) {
+  const tap = room.createMediaElementSource(m), hear = room.createAnalyser(), up = room.createGain(), cap = room.createDynamicsCompressor(), b = new Float32Array(hear.fftSize = 8192);
+  cap.threshold.value = -12; cap.ratio.value = 20; cap.knee.value = 6; cap.attack.value = .002; cap.release.value = .2;
+  tap.connect(hear); hear.connect(up); up.connect(cap); cap.connect(room.destination);
+  let top = .01;  // the loudest it has been lately
+  const beat = setInterval(() => {
+    if (m.paused || m.seeking) return;
+    hear.getFloatTimeDomainData(b); let sum = 0; for (const x of b) sum += x * x;
+    const now = Math.sqrt(sum / b.length); top = Math.max(now, top * .99, .001);
+    up.gain.setTargetAtTime(Math.min(60, Math.max(1, .12 / top)), room.currentTime, now >= top ? .05 : .6);
+  }, 100);
+  return () => { clearInterval(beat); for (const n of [tap, hear, up, cap]) n.disconnect(); };
+}
+
 const agreed = new Set();  // warnings already accepted, until the page is reloaded
 
 export class Player {
@@ -47,8 +63,7 @@ export class Player {
     this.screens.dataset.n = ids.length;
     this.screens.replaceChildren(...this.views.map((v, i) => this.screen(v, i, still)));
     this.box.classList.toggle('dead', !this.media.length);
-    this.muted = false; this.loud(); this.closeRow.hidden = this.clip.len < 180;
-    this.sound.disabled = !this.views.some(v => v.clip.snd); this.sound.title = this.sound.disabled ? 'This footage has no sound' : '';
+    this.sound.disabled = !this.views.some(v => v.clip.snd); this.muted = false; this.loud(); this.closeRow.hidden = this.clip.len < 180;
     this.seek(t); if (play) this.start();
   }
 
@@ -66,19 +81,21 @@ export class Player {
       const f = h('iframe', { allow: 'autoplay; fullscreen; encrypted-media', allowfullscreen: true, title: 'YouTube video' }); v.frame = f;
       return h('div', { class: 'screen' }, f, h('a', { class: 'cam', href: `${c.page}&t=${Math.floor(this.t)}s`, target: '_blank', rel: 'noopener' }, 'Open on YouTube'));
     }
-    const m = h(c.aud ? 'audio' : 'video', { src: src(c.k + ':' + c.f), preload: 'auto', playsinline: '' }); m.view = v; v.m = m; this.media.push(m);
+    const m = h(c.aud ? 'audio' : 'video', { crossorigin: 'anonymous', src: src(c.k + ':' + c.f), preload: 'auto', playsinline: '' }); m.view = v; v.m = m; this.media.push(m);
     const box = h('div', { class: 'screen' + (c.aud ? ' heard' : '') }, m);
     if (c.aud) box.append(still ? h('div', { class: 'wave', style: { '--wave': `url("${new URL(`stills/${still}.jpg`, document.baseURI)}")` } }, v.head = h('i')) : h('div', { class: 'note' }, 'Sound only'));
     if (this.views.length > 1 || c.cam) box.append(name);
     if (c.k === 'o') box.append(h('span', { class: 'orig', title: 'There’s no AV1 copy of this one yet' }, 'Original file'));
-    if (c.a) { const a = new Audio(src(c.a)); a.preload = 'auto'; a.view = v; a.side = true; this.media.push(a); }
+    if (c.a) { const a = new Audio(); a.crossOrigin = 'anonymous'; a.src = src(c.a); a.preload = 'auto'; a.view = v; a.side = true; this.media.push(a); }
     m.addEventListener('error', () => { if (m.src && this.media.includes(m)) box.append(h('div', { class: 'note' }, h('b', {}, 'This footage didn’t play'), h('p', {}, 'The file may be missing, or your browser may not play AV1. Safari only does on newer Apple devices.'))); });
     m.addEventListener('loadeddata', () => box.classList.add('ready')); m.addEventListener('waiting', () => box.classList.add('wait')); for (const k of ['playing', 'seeked', 'canplay']) m.addEventListener(k, () => box.classList.remove('wait'));
     if (i) box.addEventListener('dblclick', () => this.openClip(v.id, this.t + v.shift));
     return box;
   }
 
-  loud() { this.media.forEach((m, i) => { m.muted = this.muted || (m.side ? m.view !== this.views[0] : i > 0); }); this.sound.setAttribute('aria-pressed', String(!this.muted && !this.sound.disabled)); this.sound.textContent = this.muted ? 'Sound off' : 'Sound'; }
+  loud() { this.media.forEach((m, i) => { m.muted = this.muted || (m.side ? m.view !== this.views[0] : i > 0); }); this.sound.setAttribute('aria-pressed', String(!this.muted && !this.sound.disabled)); this.sound.textContent = this.sound.disabled ? 'No sound in this recording' : this.muted ? 'Sound off' : 'Sound'; if (this.on) this.lift(); }
+  // Only once somebody has pressed play: before that, a browser keeps the sound back.
+  lift() { room ??= new AudioContext(); room.resume(); for (const m of this.media) if (!m.muted && !m.level && (m.side || m.view.clip.snd)) m.level = level(m); }
   spot(m) { return ((m.side ? m.view.clip.aa : m.view.clip.at) || 0) + this.t + m.view.shift; }
   inside(m) { const t = this.t + m.view.shift; return t >= 0 && t < m.view.clip.len; }
 
@@ -94,12 +111,12 @@ export class Player {
   start() {
     if (!this.lead) return;
     if (this.t >= this.clip.len - .1) this.seek(0);
-    this.on = true; this.box.classList.add('on'); this.play_.setAttribute('aria-label', 'Pause');
+    this.on = true; this.lift(); this.box.classList.add('on'); this.play_.setAttribute('aria-label', 'Pause');
     for (const m of this.media) { m.playbackRate = this.rate; if (this.inside(m)) m.play().catch(e => { if (m === this.lead && e.name === 'NotAllowedError') this.pause(); }); }
     cancelAnimationFrame(this.raf); this.tick();
   }
   pause() { this.on = false; this.box.classList.remove('on'); this.play_.setAttribute('aria-label', 'Play'); this.media.forEach(m => m.pause()); cancelAnimationFrame(this.raf); }
-  stop() { this.pause(); for (const m of this.media.splice(0)) { m.pause(); m.removeAttribute('src'); m.load(); } this.screens.replaceChildren(); this.views = []; }
+  stop() { this.pause(); for (const m of this.media.splice(0)) { m.level?.(); m.pause(); m.removeAttribute('src'); m.load(); } this.screens.replaceChildren(); this.views = []; }
 
   tick() {
     if (!this.on) return;
