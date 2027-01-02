@@ -22,6 +22,7 @@ from .history import History
 from .taxonomy import OWN_TRACK, answer_kind, needs, place
 
 WEB = Path(__file__).parent / "web"
+RESULTS = Path(__file__).parents[1] / "results"
 OPEN = {"candidates", "development"}
 NAMES = {
     "agentvid": "AgentVidBench", "alerts": "Standing alerts", "agh": "AGH parking", "astoria": "Astoria webcam", "bddx": "BDD-X", "camera_health": "Camera faults", "caucafall": "CAUCAFall", "chad": "CHAD", "chicago": "Chicago body-worn", "choose": "What happened when", "chirla": "CHIRLA", "comind": "CoMind", "commons_sharealike": "Streets and building sites", "commons_views": "Trains, roads and front doors", "commons_walks": "City walks and drives", "cuts": "Cut short", "egolife": "EgoLife", "factory": "Factory safety", "gmdcsa": "GMDCSA-24 falls", "hard": "Hard conversations", "haystack": "Mixed haystacks",
@@ -230,6 +231,9 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             if f.stem not in shots:
                 f.unlink()
     shutil.copytree(WEB, out, dirs_exist_ok=True)
+    for f in RESULTS.glob("*/report.html"):  # the intro links to these
+        (out / "results").mkdir(exist_ok=True)
+        shutil.copy(f, out / "results" / f"{f.parent.name}.html")
 
     stamp, saved = hashlib.sha256(), set()
 

@@ -309,7 +309,7 @@ def test_explorer_site(tmp_path):
     out = tmp_path / "site"
     allowed, *_ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
     index = json.loads((out / "data/index.json").read_text())
-    assert len(index["questions"]["id"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
+    assert len(index["questions"]["id"]) == 120 and (out / "results/text-only-gemma-4-12b.html").exists() and allowed == {("s", first["video"]["file"])}
     threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779, tmp_path, "ann"), daemon=True).start()
 
     def get(path, **headers):

@@ -18,7 +18,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 | Category | Questions | Footage from |
 |---|---|---|
 | Body-worn and head-worn | 1,748 | HoloAssist, EgoLife, HD-EPIC, police body-worn |
-| Fixed CCTV and street | 2,338 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
+| Fixed CCTV and street | 2,335 | MEVA (some with camera faults that we added), RoundaboutHD, Street Scene, MOT17, MOT20, CHAD, WILDTRACK, Toulouse Campus, AGH, Astoria webcam, a factory (Safe and Unsafe Behaviours), FIgLib (wildfire lookouts), MmodalFire (small test fires), R2PPE (a trauma room), Wikimedia Commons |
 | Indoor cameras | 1,747 | STARSS23, MultiSensor-Home, CHIRLA, CoMind, MNNIT shoplifting, Jülich's crowd experiments, CAUCAFall, GMDCSA-24, University of Edinburgh offices and ceilidh dances |
 | General video | 840 | MINERVA, Out the Window, AgentVidBench, MOT17, city walks, trains, building sites, alarms and more from Wikimedia Commons, some with sounds we added |
 | Vehicle | 597 | L2D, PIE, BDD-X, drives and streets from Wikimedia Commons, police dash cameras |
@@ -88,6 +88,33 @@ A reply is one JSON object per line. Times are seconds from the start of the cli
 To look through the questions and play their footage in a browser, use `merqa explore`; see [docs/exploring.md](docs/exploring.md).
 
 [docs/running.md](docs/running.md) explains the files and how to connect a system.
+
+## First baseline
+
+**A language model that saw and heard nothing scored 20.3 out of 100.** Gemma 4 12B was given only each question's text, its options, and the times of its recordings. This isn't a video system's score, and none has been measured yet. It shows how far guessing gets.
+
+| | MERQA score |
+|---|---|
+| Gemma 4 12B, no footage | **20.3** (95% range 19.0 to 21.4) |
+| Always the commonest answer | 19.5 |
+| Chance | 15.4 |
+
+| Category | Questions | Gemma, no footage | Commonest | Chance |
+|---|---|---|---|---|
+| Drone | 1,314 | 42.7 | 24.8 | 23.7 |
+| Film | 250 | 24.8 | 22.4 | 23.3 |
+| CCTV | 2,335 | 20.3 | 21.6 | 14.2 |
+| Indoor | 1,747 | 18.8 | 20.8 | 14.6 |
+| General | 840 | 18.2 | 17.0 | 11.5 |
+| Body-worn | 1,748 | 17.9 | 16.3 | 13.8 |
+| Vehicle | 597 | 9.6 | 14.1 | 10.7 |
+| Sound only (scored apart) | 284 | 9.1 | 20.1 | 8.5 |
+
+- **Drone questions are the easiest to guess.** Most are ReVA's multiple-choice ones.
+- **It was run on labels version `6ff9a2f2928d`**, on 2 January 2027. The hard set's 263 newest questions weren't in it, nor any later corrections. Rescore it before comparing it with a newer run.
+- The categories are plain averages. The headline [limits how much one source or a small category counts](docs/scoring.md#the-headline).
+
+[The results page](results/text-only-gemma-4-12b/README.md) has the full report, the replies, what the model wasn't shown, and how to repeat it.
 
 ## Footage
 
