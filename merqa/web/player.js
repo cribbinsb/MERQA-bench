@@ -10,16 +10,23 @@ export function ahead(a, b) {
 
 // Turns quiet recordings up. Some are 30 dB below the rest, and can't be followed at full volume.
 let room;
-function level(m) {
+// Three rising notes, by the same way out as the recordings: if they can't be heard, it's the computer's sound, not the footage.
+async function notes(done) {
+  room ??= new AudioContext(); await room.resume();
+  [440, 554, 659].forEach((f, i) => { const o = room.createOscillator(), g = room.createGain(), t = room.currentTime + .1 + i * .35; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.35, t + .03); g.gain.setValueAtTime(.35, t + .27); g.gain.linearRampToValueAtTime(0, t + .32); o.connect(g); g.connect(room.destination); o.start(t); o.stop(t + .33); });
+  setTimeout(done, 1300);
+}
+function level(m, show) {
   const tap = room.createMediaElementSource(m), hear = room.createAnalyser(), up = room.createGain(), cap = room.createDynamicsCompressor(), b = new Float32Array(hear.fftSize = 8192);
   cap.threshold.value = -12; cap.ratio.value = 20; cap.knee.value = 6; cap.attack.value = .002; cap.release.value = .2;
   tap.connect(hear); hear.connect(up); up.connect(cap); cap.connect(room.destination);
   let top = .01;  // the loudest it has been lately
   const beat = setInterval(() => {
-    if (m.paused || m.seeking) return;
+    if (m.paused || m.seeking) { show(0); return; }
     hear.getFloatTimeDomainData(b); let sum = 0; for (const x of b) sum += x * x;
     const now = Math.sqrt(sum / b.length); top = Math.max(now, top * .99, .001);
     up.gain.setTargetAtTime(Math.min(60, Math.max(1, .12 / top)), room.currentTime, now >= top ? .05 : .6);
+    show(now < 1e-4 ? 0 : Math.min(1, Math.max(.05, 1 + Math.log10(now * up.gain.value * 4) / 1.5)));
   }, 100);
   return () => { clearInterval(beat); for (const n of [tap, hear, up, cap]) n.disconnect(); };
 }
@@ -33,12 +40,14 @@ export class Player {
     this.play_ = h('button', { type: 'button', class: 'play', 'aria-label': 'Play', onclick: () => this.toggle() });
     this.time = h('div', { class: 'time' }); this.where = h('div', { class: 'where' });
     this.sound = h('button', { type: 'button', onclick: () => { this.muted = !this.muted; this.loud(); } }, 'Sound');
+    this.meter = h('span', { class: 'meter', title: 'How loud the recording is now' }, this.bar = h('i'));
+    this.tryOut = h('button', { type: 'button', title: 'Plays three notes, whatever the recording', onclick: () => { this.pause(); this.tryOut.textContent = 'Playing 3 notes'; notes(() => this.tryOut.textContent = 'Test sound'); } }, 'Test sound');
     this.speed = h('select', { 'aria-label': 'Speed', onchange: e => { this.rate = +e.target.value; this.media.forEach(m => m.playbackRate = this.rate); } }, [.25, .5, 1, 2, 4, 8].map(r => h('option', { value: r, selected: r === 1 }, `${r}×`)));
     this.jumps = h('span', { class: 'jumps' }, h('button', { type: 'button', onclick: () => this.next(-1) }, 'Previous moment'), h('button', { type: 'button', onclick: () => this.next(1) }, 'Next moment'));
     this.whole = h('div', { class: 'track whole' }); this.close = h('div', { class: 'track close' });
     this.box = h('section', { class: 'player', 'aria-label': 'Footage' }, this.screens, h('div', { class: 'deck' },
       this.closeRow = h('div', { class: 'row' }, h('span', {}, 'Close up'), this.close), h('div', { class: 'row' }, h('span', {}, 'Whole clip'), this.whole),
-      h('div', { class: 'buttons' }, this.play_, h('button', { type: 'button', onclick: () => this.seek(this.t - 5) }, '−5 s'), h('button', { type: 'button', onclick: () => this.seek(this.t + 5) }, '+5 s'), this.time, this.jumps, h('span', { class: 'grow' }), this.speed, this.sound,
+      h('div', { class: 'buttons' }, this.play_, h('button', { type: 'button', onclick: () => this.seek(this.t - 5) }, '−5 s'), h('button', { type: 'button', onclick: () => this.seek(this.t + 5) }, '+5 s'), this.time, this.jumps, h('span', { class: 'grow' }), this.speed, this.sound, this.meter, this.tryOut,
         h('button', { type: 'button', onclick: () => document.fullscreenElement ? document.exitFullscreen() : this.box.requestFullscreen?.() }, 'Full screen')), this.where));
     box.append(this.box); this.media = [];
     for (const [el, close] of [[this.whole, false], [this.close, true]]) {
@@ -93,9 +102,9 @@ export class Player {
     return box;
   }
 
-  loud() { this.media.forEach((m, i) => { m.muted = this.muted || (m.side ? m.view !== this.views[0] : i > 0); }); this.sound.setAttribute('aria-pressed', String(!this.muted && !this.sound.disabled)); this.sound.textContent = this.sound.disabled ? 'No sound in this recording' : this.muted ? 'Sound off' : 'Sound'; if (this.on) this.lift(); }
+  loud() { this.media.forEach((m, i) => { m.muted = this.muted || (m.side ? m.view !== this.views[0] : i > 0); }); this.sound.setAttribute('aria-pressed', String(!this.muted && !this.sound.disabled)); this.sound.textContent = this.sound.disabled ? 'No sound in this recording' : this.muted ? 'Sound off' : 'Sound'; this.meter.hidden = this.sound.disabled; if (this.on) this.lift(); }
   // Only once somebody has pressed play: before that, a browser keeps the sound back.
-  lift() { room ??= new AudioContext(); room.resume(); for (const m of this.media) if (!m.muted && !m.level && (m.side || m.view.clip.snd)) m.level = level(m); }
+  lift() { room ??= new AudioContext(); room.resume(); for (const m of this.media) if (!m.muted && !m.level && (m.side || m.view.clip.snd)) m.level = level(m, v => this.bar.style.width = `${v * 100}%`); }
   spot(m) { return ((m.side ? m.view.clip.aa : m.view.clip.at) || 0) + this.t + m.view.shift; }
   inside(m) { const t = this.t + m.view.shift; return t >= 0 && t < m.view.clip.len; }
 
