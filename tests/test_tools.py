@@ -286,7 +286,7 @@ def test_explorer_site(tmp_path):
     out = tmp_path / "site"
     allowed, *_ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
     index = json.loads((out / "data/index.json").read_text())
-    assert len(index["questions"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
+    assert len(index["questions"]["id"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
     threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779, tmp_path, "ann"), daemon=True).start()
 
     def get(path, **headers):
@@ -325,17 +325,26 @@ def test_explorer_fetches_only_what_a_question_needs(tmp_path):
     qs = json.loads(f.read_text())
     write_json(tmp_path / "s/collections.json", {"all/of it": list(ds.clips)})
     qs[0]["scope"] = [{"collection": "all/of it"}]
-    write_json(f, qs)
+    key = json.loads(f.with_name("answers.json").read_text())
+    first = next(a for a in key if a["id"] == qs[0]["id"])
+    write_json(f, [*qs, {**qs[0], "id": "small copy", "scope": [{"clip": next(iter(ds.clips))}], "nest": qs[0]["id"]}])
+    write_json(f.with_name("answers.json"), [*key, {**first, "id": "small copy"}])
     data = tmp_path / "site/data"
     data.mkdir(parents=True)
     (data / "clips.json").write_text("{}")
     explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site")
     read = lambda name: json.loads((data / name).read_text())
-    for r in read("index.json")["questions"]:
-        d = read(f"questions/{r['file']}.json")[r["id"]]
+    listed = read("index.json")["questions"]
+    for i, file in zip(listed["id"], listed["file"], strict=True):
+        d = read(f"questions/{file}.json")[i]
         clips = {c for s in d["sets"] for c in read(f"clips/{s}.json")}
         scope = [x for e in d["scope"] for x in (read(f"scopes/{e['file']}.json") if "file" in e else [e["clip"]])]
         assert scope and set(scope) <= clips
+    # A repeat is in a file of its own, and the page of the question it repeats can still name it.
+    again = read("repeats.json")
+    assert again["id"] == ["small copy"] and "small copy" not in listed["id"]
+    at = listed["id"].index(qs[0]["id"])
+    assert read(f"questions/{listed['file'][at]}.json")[qs[0]["id"]]["kin"] == [{"id": "small copy", "h": again["h"][0], "s": again["s"][0]}]
     assert not (data / "clips.json").exists() and "{{" not in (tmp_path / "site/index.html").read_text().split("-->", 1)[1]
 
 

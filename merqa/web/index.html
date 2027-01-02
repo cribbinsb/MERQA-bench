@@ -41,6 +41,16 @@
         <dl>{{kinds}}</dl>
         {{again}}
       </div>
+      <details class="scoring">
+        <summary>How scoring works</summary>
+        <ol>
+          <li><b>Footage</b> The system gets a set of recordings, from a few seconds to {{most}} hours long in all.</li>
+          <li><b>Question</b> It’s asked something about them. Some questions come with a picture or a table.</li>
+          <li><b>Reply</b> It answers in a fixed form, such as a time in a recording, one of the options, a number or a few words. It can also say that it didn’t happen, or that nobody could tell.</li>
+          <li><b>Score</b> A program compares the reply with the answer key. A time has to be close enough to the real moment, and words have to match a list of accepted wordings.</li>
+        </ol>
+        <p><b>Why no AI judge?</b> An AI judge can mark the same answer differently on different days, and replacing it changes everyone’s scores. Here the same reply always gets the same score, and anyone can run the program to see why. <a href="https://github.com/cribbinsb/MERQA-bench/blob/main/docs/scoring.md">The full rules</a></p>
+      </details>
       <button id="close" class="quiet" type="button">Close</button>
     </div>
     <h2 id="starthead">Start with</h2>
@@ -49,8 +59,8 @@
       <a href="#in.asked_as=hard" data-still="meva_uav-view-b5f5bc4555"><b>600-hour hard set</b><span>Linked questions over mixed footage</span></a>
       <a href="#in.devices=combine" data-still="meva-order-person_talks_on_phone-vehicle_reverses-hour-2018-03-05-19"><b>Several cameras combined</b><span>One camera isn’t enough</span></a>
       <a href="#in.understanding=sound_and_picture" data-still="egolife-jake-5"><b>Sound and picture</b><span>Something heard and something seen</span></a>
-      <a href="#repeats=1&amp;in.haystack=large,huge&amp;in.type=find_all,find_one,find_first,find_last" data-still="kabr-every-groom-zebra"><b>Long searches</b><span>Find moments in 10 hours or more</span></a>
-      <a href="#repeats=1&amp;in.answer=cant_tell,nothing" data-still="alerts-e4591d354c"><b>Nothing there, or can’t tell</b><span>It didn’t happen, or nobody could know</span></a>
+      <a href="#in.haystack=large,huge&amp;in.format=moments" data-still="kabr-every-groom-zebra"><b>Long searches</b><span>Find moments in 10 hours or more</span></a>
+      <a href="#in.answer=cant_tell,nothing" data-still="alerts-e4591d354c"><b>Nothing there, or can’t tell</b><span>It didn’t happen, or nobody could know</span></a>
       <a href="#in.asked_as=alert" data-still="alerts-1d4c7f8de0"><b>Standing alerts</b><span>A rule first, then the footage plays</span></a>
       <a href="#in.topic=safety" data-still="factory-loads-q12"><b>Safety</b><span>Fires, smoke, alarms, falls, factories and building sites</span></a>
       <!-- To add a set to Safety, put its origin in SAFETY in merqa/explore.py. -->

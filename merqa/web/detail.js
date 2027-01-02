@@ -173,8 +173,8 @@ export class Detail {
   }
 
   about() {
-    const { q, d } = this, lic = [...new Set(this.ids().map(i => d.clips[i].lic).filter(Boolean))], kin = (d.kin || []).map(i => db.byId.get(i)).filter(Boolean).sort((a, b) => a.h - b.h);
-    return h('section', { class: 'about' }, kin.length ? [h('h2', {}, 'Also asked over other footage'), h('ul', {}, kin.map(k => h('li', {}, h('a', { href: this.address({ q: k.id }) }, `${hours(k.h)}, ${label('s', k.s)}`), k.q !== q.q && h('small', {}, k.q))))] : '',
+    const { q, d } = this, lic = [...new Set(this.ids().map(i => d.clips[i].lic).filter(Boolean))], kin = [...(d.kin || [])].sort((a, b) => a.h - b.h);
+    return h('section', { class: 'about' }, kin.length ? [h('h2', {}, 'Also asked over other footage'), h('ul', {}, kin.map(k => h('li', {}, h('a', { href: this.address({ q: k.id }) }, `${hours(k.h)}, ${label('s', k.s)}`), k.q && h('small', {}, k.q))))] : '',
       h('h2', {}, 'About this question'), h('dl', {}, h('dt', {}, 'Footage from'), h('dd', {}, label('s', q.s)), h('dt', {}, 'Made'), h('dd', {}, label('made', q.made), h('small', {}, AXES.made.values[q.made]?.[1] || '')), h('dt', {}, 'Checked for misses'), h('dd', {}, { source: 'By the source dataset', watched: 'By watching it all' }[d.complete] || 'Not recorded'),
         h('dt', {}, 'Footage licence'), h('dd', {}, lic.length > 3 ? `${lic.length} different licences` : lic.join('; ')), h('dt', {}, 'ID'), h('dd', { class: 'id' }, `${q.id}, version ${q.v}`)),
       ...this.past());
@@ -182,7 +182,7 @@ export class Detail {
 
   // At the top of every question: its version, whether it's been verified, and by what.
   standing() {
-    const { q, d } = this, own = q.own && q.verification !== db.byId.get(q.own)?.verification && db.byId.get(q.own), who = { person: 'Human', model: 'AI' }, said = { right: 'right', wrong: 'wrong', unclear: 'couldn’t confirm', bad: 'poor question', differs: 'disagreed', undecided: 'couldn’t say' };
+    const { q, d } = this, own = q.own, who = { person: 'Human', model: 'AI' }, said = { right: 'right', wrong: 'wrong', unclear: 'couldn’t confirm', bad: 'poor question', differs: 'disagreed', undecided: 'couldn’t say' };
     return h('section', { class: `standing ${q.verification}` }, h('p', {}, h('b', {}, label('verification', q.verification)), ` Version ${q.v}, ${d.log.at(-1)?.date || ''}. `,
       h('button', { type: 'button', onclick: () => { const x = this.box.querySelector('.past'); x.open = true; this.box.querySelector('#past').scrollIntoView({ behavior: 'smooth' }); } }, `History (${plural(d.log.length, 'change')}, ${plural(d.reviews?.length || 0, 'check')})`)),
       d.checks ? h('table', {}, h('tr', {}, ['Checked by', '', 'Version', 'Verdict'].map(x => h('th', {}, x))), d.checks.map(c => h('tr', { class: c.current ? '' : 'old' }, h('td', {}, who[c.kind]), h('td', {}, h('a', { href: '#past', onclick: e => { e.preventDefault(); const x = this.box.querySelector('.who'); x.open = true; x.scrollIntoView({ behavior: 'smooth' }); } }, c.by)), h('td', {}, c.version ? `v${c.version}${c.current ? '' : ', out of date'}` : 'draft, out of date'), h('td', {}, said[c.verdict] + (c.part ? ' (part)' : ''))))) : h('p', {}, own ? `No person or AI has checked it over these ${hours(q.h)}.` : 'No person or AI has checked it.'),

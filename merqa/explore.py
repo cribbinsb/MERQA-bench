@@ -5,6 +5,7 @@ It shows the answers, so it refuses questions that are meant to stay private.
 """
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import threading
@@ -146,6 +147,11 @@ def welcome(rows):
             "most": f"{int(max((r['h'] for r in main), default=0)):,}", "model": n(sum("model" in r["checked"] for r in main)), "person": n(sum("person" in r["checked"] for r in main)) if any("person" in r["checked"] for r in main) else "none"}
 
 
+def columns(rows):
+    """The same rows with each field's name given once, which makes a much smaller file."""
+    return {k: [r.get(k) for r in rows] for k in dict.fromkeys(k for r in rows for k in r if k != "main")}
+
+
 def build(questions, sources, out, media=None, originals=None, url=None, published=None):
     parts = set(Path(questions).resolve().parts)
     if not parts & OPEN:
@@ -192,12 +198,22 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
                 d["checks"] = at["checks"]
                 d["reviews"] = [{k: v for k, v in r.items() if k != "question" and v} | {"version": r["version"]} for r in past.reviews[i]]
             if len(kin := family[root(ds, i)]) > 1:
-                d["kin"] = [k for k in kin if k != i]
+                d["kin"] = [{"id": k} for k in kin if k != i]
             d["scope"] = [{**e, "file": short(e["collection"])} if "collection" in e else e for e in d["scope"]]
             d["sets"] = sorted({SHOWN_WITH.get(ds.clips[c]["dataset"], ds.clips[c]["dataset"]) for c in [*clips, *([d["picture"]["clip"]] if d.get("picture", {}).get("clip") else [])]})
             if q.get("nest"):  # a check belongs to the amount of footage it was done over
-                rows[-1]["own"] = q["nest"]
+                rows[-1]["own"] = {"id": q["nest"]}
             details[source][i] = d
+    # A page has the repeats only when they're asked for, so what it says about them goes with the questions that mention them.
+    known = {r["id"]: r for r in rows}
+    for r in rows:
+        if "own" in r:
+            o = known.get(r.pop("own")["id"])
+            if o and o["verification"] != r["verification"]:
+                r["own"] = {k: o[k] for k in ("id", "h", "verification")}
+        for k in details[r["s"]][r["id"]].get("kin", []):
+            o = known[k["id"]]
+            k |= {"h": o["h"], "s": o["s"], **({"q": o["q"]} if o["q"] != r["q"] else {})}
     clips = {}
     for c in sorted(used):
         x, f = ds.clips[c], files[c]
@@ -231,18 +247,21 @@ def build(questions, sources, out, media=None, originals=None, url=None, publish
             save(f"questions/{s}-{n // PIECE}.json", dict(list(d.items())[n:n + PIECE]))
     for r in rows:
         r["file"] = at[r["id"]]
+    page, front = (WEB / "index.html").read_text(), welcome(rows)
+    tiles = {i: known[i]["still"] for i in re.findall('data-still="([^"]+)"', page) if i in known}
+    listed, repeats = (columns([r for r in rows if r["main"] is x]) for x in (True, False))
     for s in sorted({v["d"] for v in clips.values()}):
         save(f"clips/{s}.json", {c: v for c, v in clips.items() if v["d"] == s})
     for c in cols:
         save(f"scopes/{short(c)}.json", ds.collections[c])
     save("origins.json", past.origins)
     save("verifiers.json", past.verifiers)
-    save("index.json", {"labels": labels, "stamp": stamp.hexdigest()[:12], "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/", "r": RECORDS}, "questions": rows})
+    save("repeats.json", repeats)
+    save("index.json", {"labels": labels, "stamp": stamp.hexdigest()[:12], "names": NAMES, "public": public, "media": {"s": url.rstrip("/") + "/" if url else "media/s/", "o": "media/o/", "r": RECORDS}, "tiles": tiles, "questions": listed})
     for f in (out / "data").rglob("*.json"):  # from an earlier build
         if f not in saved:
             f.unlink()
-    page = (WEB / "index.html").read_text()
-    for k, v in welcome(rows).items():
+    for k, v in front.items():
         page = page.replace("{{" + k + "}}", v)
     (out / "index.html").write_text(page)
     ready = sum(f["kind"] is not None for c, f in files.items() if c in used)

@@ -1,8 +1,8 @@
 // Every question as a dot: left to right by how much footage it has to search, in rows by any axis.
 import { AXES, SENSES, canvas, css, db, h, hours, label, num, tip } from './data.js';
 
-const BANDS = [['tiny', 10 / 3600, 5 / 60, 1.15], ['small', 5 / 60, 1, 1.45], ['medium', 1, 10, 1.15], ['large', 10, 100, 1.05], ['huge', 100, 700, .8]];
-const TICKS = [[1 / 60, '1 min'], [.25, '15 min'], [3, '3 h'], [30, '30 h'], [200, '200 h']];
+const BANDS = [['tiny', 10 / 3600, 5 / 60, 1.15], ['small', 5 / 60, 1, 1.45], ['medium', 1, 10, 1.15], ['large', 10, 100, 1.05], ['huge', 100, 1000, 1.15]];
+const TICKS = [[1 / 60, '1 min'], [.25, '15 min'], [3, '3 h'], [30, '30 h'], [200, '200 h'], [700, '700 h']];
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 
 export class Field {
@@ -83,7 +83,7 @@ export class Field {
     for (const b of this.bands.slice(1)) { const x = Math.round(b.x0 - 7) + .5; g.moveTo(x, 0); g.lineTo(x, this.height); }
     g.stroke();
     g.fillStyle = ink; g.font = `500 12px "Barlow Semi Condensed", sans-serif`; g.textAlign = 'center';
-    for (const [hr, name] of TICKS) { const b = this.bands.find(b => hr >= b.lo && hr < b.hi), x = b.x0 + (Math.log(hr) - Math.log(b.lo)) / (Math.log(b.hi) - Math.log(b.lo)) * (b.x1 - b.x0); g.fillText(name, x, this.height + 16); g.fillRect(x, this.height, 1, 4); }
+    let last = -99; for (const [hr, name] of TICKS) { const b = this.bands.find(b => hr >= b.lo && hr < b.hi), x = b.x0 + (Math.log(hr) - Math.log(b.lo)) / (Math.log(b.hi) - Math.log(b.lo)) * (b.x1 - b.x0); if (x - last < 40) continue; last = x; g.fillText(name, x, this.height + 16); g.fillRect(x, this.height, 1, 4); }
     const rad = this.s * .4, now = t < 1 ? new Map() : null;
     const put = (list, colour) => { g.fillStyle = colour; g.beginPath(); for (const [x, y] of list) { g.moveTo(x + rad, y); g.arc(x, y, rad, 0, 7); } g.fill(); };
     const sets = { off: [], eyes: [], ears: [], both: [] };
