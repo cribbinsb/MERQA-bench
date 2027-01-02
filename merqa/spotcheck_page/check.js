@@ -69,7 +69,7 @@ function show() {
   kids.push(h('input', { id: 'note', placeholder: 'Note, if you like', value: $('note')?.value || '', 'aria-label': 'Note' }), h('p', { class: 'soft' }, extent()),
     h('div', { class: 'foot' }, button('R', 'Replay', () => go(piece)), at > 0 && button('B', 'Back one', () => start(at - 1)), at < items.length - 1 && said[it.id] && button('F', 'Forward one', () => start(at + 1))), h('p', { class: 'bad', id: 'trouble' }));
   side.replaceChildren(...kids.filter(Boolean));
-  player.mark(asking || hidden ? [] : q.marks); near();
+  player.mark(asking || hidden ? [] : ['find_first', 'find_last'].includes(q.type) ? q.marks.filter(m => q.play.some(p => p.moment === m.k)) : q.marks);  // for a first or last time, only that one near();
 }
 
 // The log or other table that comes with a question, with the rows nearest to what's playing picked out.
