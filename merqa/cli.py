@@ -226,6 +226,8 @@ def cmd_stats(a):
 
 def cmd_export(a):
     """What a system is given: no taxonomy, answers or nesting."""
+    if a.links and not a.media:
+        raise SystemExit("--links needs --media, the folder with the footage to link to")
     ds, p = load(a), profile(a.profile)
     pictures, ds.answers = {i: ds.picture(q) for i, q in ds.questions.items()}, {}  # some pictures' sources are kept with the answers
     if a.media:
@@ -263,6 +265,9 @@ def cmd_export(a):
     said = [made[q["id"]] for q in qs if q["type"] == "transcribe"]
     alerts = [made[q["id"]] for q in qs if q["type"] == "alert"]
     keep = ("id", "camera", "start_utc", "timezone", "clock", "sync_error", "sync", "has_audio", "part")
+    if a.links:  # the usual order goes by dataset
+        for x in (single, many, alerts, said):
+            x.sort(key=lambda q: q["id"])
     write_json(Path(a.out, "questions.json"), single)
     write_json(Path(a.out, "sequences.json"), many)  # apart, so that nobody asks a part by itself by mistake
     write_json(Path(a.out, "alerts.json"), alerts)  # apart too, as the footage has to be played in order
@@ -271,15 +276,20 @@ def cmd_export(a):
     whole = lambda c, e: {**({"clip": e} if isinstance(e, str) else e), **told[c][e if isinstance(e, str) else e["clip"]]} if c in told else e
     write_json(Path(a.out, "collections.json"), {codes.collections[c]: codes.scope([whole(c, e) for e in ds.collections[c]]) for c in sorted(cols)})
     plain = {c for q in qs if not ds.dated(q) for c, _, _ in ds.scope(q)} | {x["clip"] for x in pictures.values() if x}
-    write_json(Path(a.out, "clips.json"), [{k: None if k in ("start_utc", "timezone", "clock", "sync_error") and i not in plain else c.get(k) for k in keep} | {"camera": codes.camera(c["dataset"], c.get("camera")), "sync": c.get("sync") and hide.code("t", c["sync"])} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": (c.get("video") or {}).get("file"), "audio_file": (c.get("audio") or {}).get("file")}
-                                         | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
-                                         for i, c in ds.clips.items() if i in used])
+    path = lambda c, k: (c.get(k) or {}).get("file")
+    names = hide.links({f for i in used for k in ("video", "audio") if (f := path(ds.clips[i], k))}, a.media, a.out) if a.links else {}
+    clips = [{k: None if k in ("start_utc", "timezone", "clock", "sync_error") and i not in plain else c.get(k) for k in keep} | {"camera": codes.camera(c["dataset"], c.get("camera")), "sync": c.get("sync") and hide.code("t", c["sync"])} | ({"site": hide.code("p", c["dataset"])} if c["dataset"] in ds.layouts else {}) | {"id": codes.clips[i], "file": names.get(f := path(c, "video"), f), "audio_file": names.get(f := path(c, "audio"), f)}
+             | ({"audio_start": c.get("audio_start", c["part"]["start"])} if c.get("audio") else {})
+             for i, c in ds.clips.items() if i in used]
+    write_json(Path(a.out, "clips.json"), sorted(clips, key=lambda c: c["id"]) if a.links else clips)
     cams = defaultdict(set)
     for i in used:
         cams[ds.clips[i]["dataset"]].add(ds.clips[i].get("camera"))
     sites = [{**{k: x for k, x in v.items() if k != "source"}, "site": hide.code("p", d), "cameras": [{**c, "camera": codes.camera(d, c["camera"])} for c in v["cameras"] if c["camera"] in cams[d]]} for d, v in sorted(ds.layouts.items()) if d in cams]
     write_json(Path(a.out, "cameras.json"), sites)
     print(f"{len(single)} of {sum(not q.get('sequence') and q['type'] not in OWN_TRACK for q in ds.questions.values())} questions, {len(alerts)} of {sum(q['type'] == 'alert' for q in ds.questions.values())} standing alerts, {len(said)} of {sum(q['type'] == 'transcribe' for q in ds.questions.values())} transcriptions, {len(many)} of {len(sequence.groups(ds))} sequences, {len(used)} clips, {len(sites)} camera layouts, written to {a.out}")
+    if gone := sum(not Path(a.out, n).exists() for n in names.values()):
+        print(f"{gone} of {len(names)} footage files aren't in {a.media}, so their links weren't made")
     if bare := sum("picture" in q and "file" not in q["picture"] for q in out):
         print(f"{bare} questions have a picture that wasn't made. Give --media, the folder with the footage, to make them")
 
@@ -332,7 +342,7 @@ def show_score(res, title):
     n = len({x["category"] for x in alone(res["rows"])} - {"audio_only"})
     part = "" if n >= 7 else f" on {n} of 7 categories, so not a full MERQA score"
     print(f"{title}: MERQA {f(res['merqa'])}{part}" + (f" ({f(r[0])} to {f(r[1])})" if r else "")
-          + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}.")
+          + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}, scoring rule {res['rule']}.")
     k, t, s = res["ranked"], res["trained"], res["surveillance"]
     if s["n"]:
         print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
@@ -512,7 +522,7 @@ def main(argv=None):
     s.add_argument("verdicts", help='a JSON or JSONL list of {"id", "verdict", "note"}; verdict is right, wrong, unclear or bad, and all but right need a note. "issues" can settle open ones: {"<issue>": {"outcome", "note"}}'); s.add_argument("--who", help="a person's name"); s.add_argument("--verifier", help="or the id of a listed verifier"); s.add_argument("--date", help="when they checked, if not today")
     add("stats", cmd_stats, "Count questions on every axis")
     s = add("export", cmd_export, "Write the files a system is given")
-    s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="the folder with the footage, so clips point into packed files, and questions' pictures can be made")
+    s.add_argument("--profile"); s.add_argument("--out", required=True); s.add_argument("--only", help="a JSON list of question ids"); s.add_argument("--media", help="the folder with the footage, so clips point into packed files, and questions' pictures can be made"); s.add_argument("--links", action="store_true", help="give the footage coded names, through links to --media, so that paths don't show which dataset it's from")
     s = add("score", cmd_score, "Score a system's replies")
     s.add_argument("replies", nargs="+", help="if a question is answered twice, the last file wins"); s.add_argument("--profile", help="a ready-made profile or a JSON file"); s.add_argument("--out"); s.add_argument("--title")
     s = add("rescore", cmd_rescore, "Score saved runs again after the labels change")

@@ -70,7 +70,14 @@ F1 = 2 × right ÷ (2 × right + wrong + missed).
 
 ## The headline
 
-The **MERQA score** is the plain average of seven category scores: CCTV, indoor, body-worn, vehicle, drone, general and film. Each category score is the average of its questions, so a small category counts as much as a large one. Sound-only questions are reported apart.
+The **MERQA score** is the average of seven category scores: CCTV, indoor, body-worn, vehicle, drone, general and film. Sound-only questions are reported apart. Two limits keep it from resting on too little:
+
+- **Within a category, no source counts as more than 200 questions.** One with more is averaged as if it had 200. Copies over more footage, cut questions and `choose_all` questions count with the source they were made from.
+- **A category left with fewer than 500 questions after that counts for proportionally less.** With 250, it counts half as much as one with 500 or more.
+
+So 900 short multiple-choice questions from one drone dataset can't decide the drone score, and 250 film questions don't weigh as much as 2,000 from CCTV.
+
+This is **scoring rule 2**. Until 2 January 2027 the score was the plain average of the categories (rule 1). `scores.json` records its `rule`, and `merqa compare` refuses results made under an older one: run `merqa rescore` on them, which needs only the saved replies. The scores for each category, source and axis are still plain averages over their questions, under both rules.
 
 | Number | Meaning |
 |---|---|
@@ -89,7 +96,7 @@ The **MERQA score** is the plain average of seven category scores: CCTV, indoor,
 
 Scores are also split by category, question type, source and the axes in [taxonomy.md](../taxonomy.md): devices, understanding, reasoning, haystack size, footage from the same kind of camera, footage left to search, what the question is asked with, answer format, kind of answer, and verification. Treat any group with fewer than 50 questions as too small to read.
 
-Only the MERQA and in-range scores are averages of the category scores. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise. For `choose_all` a guess is every option picked, which scores 0.63 on average.
+Only the MERQA, in-range and surveillance scores, and the ones for declared training footage, are averaged by those limits. The others are plain averages over the questions they apply to. "Above guessing" takes a guess to be right half the time for `yes_no`, one in the number of options for `choice`, and never otherwise. For `choose_all` a guess is every option picked, which scores 0.63 on average.
 
 ## Multi-part questions
 

@@ -2,7 +2,7 @@
 from collections import defaultdict
 from html import escape
 
-from .score import alone, mean
+from .score import CATEGORY_FULL, SOURCE_MOST, alone, mean
 from .taxonomy import AXES, CATEGORIES
 
 MIN_N = 50
@@ -145,7 +145,7 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
                  ("… in the first 50", rk["found50"]), ("… lists that find at least half the events", rk["reached_half"])]
     axes = {"category": "Camera category", "understanding": "Understanding", "reasoning": "Reasoning", "devices": "Devices",
             "haystack": "Haystack size", "similar_haystack": "Footage from the same kind of camera", "left_to_search": "Footage left to search, once the question has said where", "asked_with": "What the question is asked with", "verification": "Verification of the answers", "format": "Answer format", "type": "Question type",
-            "answer_kind": "Kind of answer"}
+            "answer_kind": "Kind of answer", "source": "Source"}
     prof = "".join(f"<h3>{t}</h3>{bars(res['axes'][a], min_n)}" for a, t in axes.items() if a in res["axes"])
     warn = f"<p>{res['missing_or_invalid']} replies were missing, late or invalid, and scored 0.</p>" if res["missing_or_invalid"] else ""
     multi = (conversations("Hard set", "conversations of three to five linked questions, most needing several cameras.", res.get("hard") or {"n": 0})
@@ -155,9 +155,12 @@ def render(res, title="MERQA-bench run", min_n=MIN_N):
             if res["profile"].get("trained_on") else "")
     said = f"<p>Declared limits: {escape(', '.join(f'{k} {v}' for k, v in limits.items()))}</p>" if limits else ""
     wrong = f"<p>Wrong ranges per hour of footage before half the events were found, on the lists that got that far: {rk['wrong_per_hour']:.2g}</p>" if rk["wrong_per_hour"] is not None else ""
+    less = [f"{name(c)} at {100 * v['weight']:.0f}%" for c, v in res["counts_as"].items() if v["weight"] < 1]
+    weights = (f"No source counts as more than {SOURCE_MOST} questions of its category, and a category left with fewer than {CATEGORY_FULL} counts for proportionally less"
+               f"{': here, ' + ', '.join(less) if less else ''}. The bars below are plain averages. Scoring rule {res['rule']}.")
     return f"""<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width"><title>{escape(title)}</title><style>{CSS}</style><main>
 <h1>{escape(title)}</h1><section><div class=tiles>{tile('MERQA score', res['merqa'], res['merqa_range'])}{tile('In-range score', res['in_range'], res['in_range_range'])}{tile('Surveillance (CCTV and indoor), in range', sv['score'], sv['range']) if sv['n'] else ''}{tile('Questions covered', res['coverage'], None, '%')}</div>
-<p>{res['n']} questions. The MERQA score averages the camera categories present, and counts unsupported questions as 0.</p>{said}{seen}{warn}</section>{multi}
+<p>{res['n']} questions. The MERQA score averages the camera categories present, and counts unsupported questions as 0. {weights}</p>{said}{seen}{warn}</section>{multi}
 <section><h2>Profile</h2><p>Bar: score out of 100 on supported questions. Thin line: 95% range. Upright mark: score from guessing. Groups under {min_n} questions aren't scored.</p>{prof}</section>
 <section><h2>Understanding by reasoning</h2><p>Score out of 100. Small cells show only the number of questions.</p>{heat(rows, 'understanding', 'reasoning', min_n)}</section>
 <section><h2>Devices by understanding</h2>{heat(rows, 'devices', 'understanding', min_n)}</section>{curve(rows)}
