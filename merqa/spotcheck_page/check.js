@@ -13,6 +13,8 @@ $('film').append(parts);
 function moved(id, t) {
   const s = it?.play[piece];
   if (!ready || !s || id !== s.clips[0]) return;
+  const on = FIND.has(it.type) && player.marks.some(m => m.clip === id && t >= m.start && t < m.end);
+  $('film').classList.toggle('now', on);
   if (player.on && t >= s.start - .5 && t < s.end) seen[piece].add(Math.floor(t));
   const crossed = player.on && last < s.end && t >= s.end && t - last < 1.5;  // and not when somebody chose to look further on
   last = t;
@@ -30,7 +32,7 @@ function go(n, play = true) {
 
 const words = v => v === 'cant_tell' ? 'Can’t tell from the footage' : v === 'didnt_happen' ? 'It doesn’t happen' : it.options?.[v] ? `${v}: ${it.options[v]}` : v === 'yes' ? 'Yes' : v === 'no' ? 'No' : String(v);
 function ours() {
-  if (FIND.has(it.type)) return !it.events ? 'It never happens in this footage' : it.whole ? `It happens at ${plural(new Set(it.marks.map(m => m.k)).size, 'place')}, marked in orange` : 'It happens here, at the part marked in orange';
+  if (FIND.has(it.type)) return !it.events ? 'It never happens in this footage' : it.whole ? `It happens at ${plural(new Set(it.marks.map(m => m.k)).size, 'place')}, marked in orange` : 'It happens here, while it says “This is the moment”';
   if (it.value == null) return 'No answer';
   if (Array.isArray(it.value)) return it.table ? `Row${it.value.length > 1 ? 's' : ''} ${it.value.join(', ')}` : it.value.length ? it.value.map(words).join(it.options ? '\n' : ', ') : 'None of them';
   return words(it.value) + (it.type === 'duration' && it.value !== 'cant_tell' && it.value !== 'didnt_happen' ? ` ${it.unit}` : it.type === 'estimate' ? ' (about)' : '');
@@ -69,7 +71,9 @@ function show() {
   kids.push(h('input', { id: 'note', placeholder: 'Note, if you like', value: $('note')?.value || '', 'aria-label': 'Note' }), h('p', { class: 'soft' }, extent()),
     h('div', { class: 'foot' }, button('R', 'Replay', () => go(piece)), at > 0 && button('B', 'Back one', () => start(at - 1)), at < items.length - 1 && said[it.id] && button('F', 'Forward one', () => start(at + 1))), h('p', { class: 'bad', id: 'trouble' }));
   side.replaceChildren(...kids.filter(Boolean));
-  player.mark(asking || hidden ? [] : ['find_first', 'find_last'].includes(q.type) ? q.marks.filter(m => q.play.some(p => p.moment === m.k)) : q.marks); near();  // for a first or last time, only that one
+  // In orange: for a "find" question, the moments to judge. For the others, just what to watch: marks on the answer itself can be far longer, or somewhere else.
+  const shown = FIND.has(q.type);
+  player.mark(shown ? ['find_first', 'find_last'].includes(q.type) ? q.marks.filter(m => q.play.some(p => p.moment === m.k)) : q.marks : q.play.map((p, i) => ({ clip: p.clips[0], start: p.start, end: p.end, k: i + 1 }))); near();
 }
 
 // The log or other table that comes with a question, with the rows nearest to what's playing picked out.

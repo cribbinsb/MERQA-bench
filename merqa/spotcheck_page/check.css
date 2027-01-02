@@ -15,3 +15,5 @@ html, body { height: 100%; margin: 0; overflow: auto } body { display: block; ba
 .log { max-height: 280px; overflow: auto; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px } .log table { border-collapse: collapse; width: 100% } .log td, .log th { padding: 4px 8px; text-align: left; border-bottom: 1px solid var(--line) } .log .near { background: color-mix(in srgb, var(--needle) 22%, transparent) } .log .hit { box-shadow: inset 5px 0 #2e9e5b }
 .bad { color: #d04437 }
 @media (max-width: 900px) { #main { grid-template-columns: 1fr } .top progress { min-width: 60px } }
+#film.now .screens::after { content: 'This is the moment'; position: absolute; z-index: 5; right: 10px; top: 10px; padding: 3px 9px; border-radius: 4px; background: #f0761a; color: #111; font-weight: 600 }
+#film .screens { position: relative }
