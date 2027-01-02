@@ -56,7 +56,7 @@ function show() {
   const kids = [q.earlier.length ? h('div', { class: 'earlier' }, h('div', { class: 'soft' }, 'Asked just before this:'), q.earlier.map(e => h('div', {}, e.question, ' ', h('b', {}, e.answer)))) : '',
     h('p', { class: 'soft', style: { 'user-select': 'all' } }, `Question ${at + 1} · ${q.id}`), h('h1', {}, q.question), q.picture && h('img', { class: 'shot', src: q.picture, alt: 'The picture that comes with the question' }), q.rule && h('p', { class: 'rule' }, q.rule), q.table && table()];
   if (asking) {
-    kids.push(h('p', {}, h('b', {}, 'What’s your answer?')), h('div', { class: 'say' + (q.type === 'choice' ? ' long' : '') },
+    kids.push(h('p', {}, h('b', {}, 'What’s your answer?'), ' You’ll see ours only if it’s different.'), h('div', { class: 'say' + (q.type === 'choice' ? ' long' : '') },
       (q.type === 'choice' ? Object.entries(q.options).map(([k, t]) => [k, `${k}: ${t}`, k]) : [['Y', 'Yes', 'yes'], ['N', 'No', 'no']]).map(([k, t, v]) => button(k, t, () => answer(v))),
       button('3', 'Can’t tell from this', () => answer('cant_tell')), q.type === 'choice' && button('0', 'It doesn’t happen', () => answer('didnt_happen')), button('4', 'Bad question', () => save('bad')), button('5', 'Skip', () => save('skip'))));
   } else if (hidden) {
