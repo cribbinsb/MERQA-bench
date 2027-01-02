@@ -1,0 +1,17 @@
+html, body { height: 100%; margin: 0; overflow: auto } body { display: block; background: var(--bg); color: var(--ink); font-size: 17px }
+.top { display: flex; align-items: center; gap: 16px; padding: 10px 20px } .top progress { flex: 1; max-width: 420px; height: 10px; accent-color: var(--eyes) }
+#main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, 460px); gap: 20px; padding: 0 20px 20px; align-items: start } #main.start { display: block; max-width: 640px; margin: 8vh auto }
+#main.start #film { display: none }
+#side h1 { font-size: 23px; line-height: 1.3; margin: 0 0 10px } #side p { margin: 0 0 12px; line-height: 1.45 }
+.rule, .soft { color: var(--ink-2); font-size: 15px } .earlier { border-left: 3px solid var(--line); padding-left: 12px; margin: 0 0 12px; font-size: 15px }
+.ours { background: var(--lift); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 14px } .ours b { font-size: 19px } .ours small { display: block; color: var(--ink-2); font-size: 14px; margin-bottom: 2px }
+#side button { font: inherit; color: var(--ink); background: var(--lift); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; cursor: pointer; text-align: left }
+#side button:hover { border-color: var(--ink-2) } #side button:focus-visible { outline: 3px solid var(--eyes); outline-offset: 1px }
+#side button kbd { float: right; font: 13px var(--narrow); color: var(--ink-2); margin-left: 10px }
+.say { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px } .say.long { grid-template-columns: 1fr } .say .right, .say .main { border-left: 6px solid #2e9e5b !important } .say .wrong { border-left: 6px solid #d04437 !important }
+.parts { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 } .parts button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--lift); color: var(--ink); cursor: pointer } .parts [aria-current] { border-color: var(--needle); box-shadow: inset 0 -3px var(--needle) }
+#note { width: 100%; box-sizing: border-box; font: inherit; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--lift); color: var(--ink); margin-bottom: 12px }
+.foot { display: flex; gap: 8px } .foot button { padding: 8px 12px !important; font-size: 15px !important } .shot { max-width: 100%; max-height: 260px; border-radius: 6px; margin-bottom: 12px }
+.log { max-height: 280px; overflow: auto; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px } .log table { border-collapse: collapse; width: 100% } .log td, .log th { padding: 4px 8px; text-align: left; border-bottom: 1px solid var(--line) } .log .near { background: color-mix(in srgb, var(--needle) 22%, transparent) } .log .hit { box-shadow: inset 5px 0 #2e9e5b }
+.bad { color: #d04437 }
+@media (max-width: 900px) { #main { grid-template-columns: 1fr } .top progress { min-width: 60px } }

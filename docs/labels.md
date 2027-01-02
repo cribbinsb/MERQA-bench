@@ -189,3 +189,18 @@ python -m merqa.build.kabr --root KABR_raw --out data
 - Finish with `merqa record`, then `merqa check --questions data/candidates`.
 
 **Adding a source:** read its licence first, then copy the nearest importer. Use `Out` from [merqa/build/common.py](../merqa/build/common.py), which rejects questions that break the rules. Look at the footage before trusting labels: past problems include clocks out by 9 seconds, events too small to see, and labels lasting far longer than the action.
+
+## How many answers are wrong
+
+`merqa spotcheck` draws a random sample of every question and plays each one's footage on a page, for a person to judge with a click or two.
+
+```
+merqa spotcheck make $Q --media media --out spotcheck       # outside the repository
+merqa spotcheck serve --media media --out spotcheck         # then open http://127.0.0.1:8771
+merqa spotcheck report --out spotcheck                      # the error rate so far, with its 95% range
+merqa spotcheck record --out spotcheck                      # add the verdicts to the questions' reviews
+```
+
+- Every question that can be checked quickly has the same chance of being picked, and the order is such that stopping early still leaves a fair sample. `sample.json` counts what was left out, and why. The error rate says nothing about those.
+- Multiple choice and yes or no questions are answered before our answer is shown. The rest show it, so a "right" there is recorded as `told`, and never passes a question by itself.
+- Where the footage is long, only marked moments are played. That's recorded as `part`, with what was played in the note, because it can't show that nothing was missed elsewhere.
