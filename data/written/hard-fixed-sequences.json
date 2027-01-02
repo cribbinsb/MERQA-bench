@@ -151,7 +151,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that. No blind answer on this version of parts 2 and 3.",
    "parts": [
     {
      "type": "find_one",
@@ -461,7 +461,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 4 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 4 was reworded or replaced after that. No blind answer on this version of part 4.",
    "parts": [
     {
      "type": "short_answer",
@@ -610,7 +610,7 @@
     "2018-03-09"
    ],
    "rule": "\"Today\" is 9 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2 and 3 were reworded or replaced after that. No blind answer on this version of parts 2 and 3.",
    "parts": [
     {
      "type": "find_one",
@@ -721,7 +721,7 @@
     "2018-03-15"
    ],
    "rule": "\"Today\" is 15 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1 and 2 were reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1 and 2 were reworded or replaced after that. They were then answered afresh in the same way, with the same answers.",
    "parts": [
     {
      "type": "find_one",
@@ -895,7 +895,7 @@
    "only": [
     "roundabout-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that. It was then answered afresh in the same way, with the same answer.",
    "parts": [
     {
      "type": "short_answer",
@@ -1008,7 +1008,7 @@
    "only": [
     "roundabout-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that. No blind answer on this version of part 3.",
    "parts": [
     {
      "type": "duration",
@@ -1133,7 +1133,7 @@
    "only": [
     "chirla-025-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that. No blind answer on this version of part 3.",
    "parts": [
     {
      "type": "short_answer",
@@ -1300,7 +1300,7 @@
    "only": [
     "chirla-024-"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 1 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 1 was reworded or replaced after that. It was then answered afresh in the same way, with the same answer.",
    "parts": [
     {
      "type": "short_answer",
@@ -1492,11 +1492,11 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1, 2 and 4 were reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 1, 2 and 4 were reworded or replaced after that. They were then answered afresh in the same way, with the same answers. Part 1's wording was then made clearer.",
    "parts": [
     {
      "type": "find_one",
-     "q": "Two people in sunglasses, one with a topknot and backpack, go down a staircase and out of double doors today. When do they next sit down on a sofa?",
+     "q": "Two people in sunglasses, one with a topknot and backpack, go down a staircase and out of double doors today. When are they next seen sitting down on a sofa?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They sit down on the café's blue sofa",
      "at_utc": [
@@ -1880,7 +1880,7 @@
     "2018-03-13"
    ],
    "rule": "\"Today\" is 13 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2, 4 and 5 were reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Parts 2, 4 and 5 were reworded or replaced after that. They were then answered afresh in the same way, with the same answers.",
    "parts": [
     {
      "type": "find_one",
@@ -2018,7 +2018,7 @@
     "2018-03-13"
    ],
    "rule": "\"Today\" is 13 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that. It was then answered afresh in the same way, with the same answer.",
    "parts": [
     {
      "type": "count",
@@ -2130,7 +2130,7 @@
     "2018-03-12"
    ],
    "rule": "\"Today\" is 12 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 2 was reworded or replaced after that. It was then answered afresh in the same way, with the same answer.",
    "parts": [
     {
      "type": "duration",
@@ -2512,7 +2512,7 @@
     "home1-03-62",
     "home1-03-63"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 3 was reworded or replaced after that. It was then answered afresh in the same way, with the same answer. Its wording was then made clearer.",
    "parts": [
     {
      "type": "short_answer",
@@ -2582,7 +2582,7 @@
     },
     {
      "type": "short_answer",
-     "q": "When they'd last got up from it, before shutting the curtains, where did they go straight away?",
+     "q": "When they'd last got up from it, before shutting the curtains, what did they go out through?",
      "rule": "Answer in a few words, with one answer only.",
      "value": "Out through the glass-paned door",
      "accept": [
@@ -3123,7 +3123,7 @@
     "2018-03-07"
    ],
    "rule": "\"Today\" is 07 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -3270,15 +3270,15 @@
     "2018-03-07"
    ],
    "rule": "\"Today\" is 07 March 2018, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. Part 4 asked whether something was still being worn, and our answer was wrong, so it was replaced. No blind answer on the new part 4. Part 2's wording was then made clearer, and part 3's time corrected by 3 seconds.",
    "parts": [
     {
      "type": "short_answer",
      "q": "Several people wait inside double doors at the foot of a pale staircase this afternoon. What does the one in a red woolly hat put round their shoulders?",
      "rule": "Answer in a few words, with one answer only.",
-     "value": "A black coat",
+     "value": "A black shawl",
      "accept": [
-      "coat|jacket|cape|cloak|shawl|black|dark"
+      "coat|jacket|cape|cloak|shawl|wrap|poncho|black|dark"
      ],
      "reject": [
       "white|bag|backpack|rucksack"
@@ -3304,7 +3304,7 @@
     },
     {
      "type": "find_one",
-     "q": "When do they go out of those doors?",
+     "q": "When does the one in the red hat go out of those doors?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "They go out by the left-hand door",
      "at_utc": [
@@ -3332,10 +3332,10 @@
      "type": "find_one",
      "q": "When do they next come into the café?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
-     "in_words": "They come in with two others",
+     "in_words": "They come in by the right-hand doors, ahead of two others",
      "at_utc": [
-      "2018-03-07T22:37:26Z",
-      "2018-03-07T22:37:32Z"
+      "2018-03-07T22:37:23Z",
+      "2018-03-07T22:37:26Z"
      ],
      "seen_on": [
       "meva-2018-03-07-17-35-00-17-40-00-school-G421"
@@ -3356,27 +3356,26 @@
      ]
     },
     {
-     "type": "yes_no",
-     "q": "Are they still wearing what they'd put on as they come in there?",
-     "rule": "Having it over an arm isn't wearing it.",
-     "value": "no",
-     "complete": "watched",
-     "views": [
-      [
-       [
-        "meva-2018-03-07-17-35-00-17-40-00-school-G421",
-        150,
-        166
-       ]
-      ]
+     "type": "find_one",
+     "q": "When do they take off what they'd put round their shoulders?",
+     "rule": "Give the moment as a range on any recording from there that was running then.",
+     "in_words": "They pull it off as they walk in from the doors, and hang it over an arm",
+     "at_utc": [
+      "2018-03-07T22:37:32Z",
+      "2018-03-07T22:37:36Z"
      ],
+     "seen_on": [
+      "meva-2018-03-07-17-35-00-17-40-00-school-G421"
+     ],
+     "within": 4,
      "needs": [
       "image",
       "motion"
      ],
      "steps": [
+      "find",
       "follow",
-      "describe"
+      "order"
      ],
      "combine": true,
      "builds_on": [
@@ -3430,7 +3429,7 @@
     "2016-04-29"
    ],
    "rule": "\"Today\" is 29 April 2016, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "find_one",
@@ -3606,7 +3605,7 @@
     "2016-02-26"
    ],
    "rule": "\"Today\" is 26 February 2016, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "duration",
@@ -3784,7 +3783,7 @@
     "2016-02-22"
    ],
    "rule": "\"Today\" is 22 February 2016, in local time where it was filmed.",
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. The rule of part 2 and the wording of part 5 were then made clearer.",
    "parts": [
     {
      "type": "find_one",
@@ -3811,7 +3810,7 @@
     {
      "type": "count",
      "q": "How many other people had already come to see the same person today?",
-     "rule": "Count everybody who comes into the room, other than the person whose desk it is.",
+     "rule": "Count everybody who comes into the room, other than the person whose desk it is. Count each person once, however often they come.",
      "value": 2,
      "complete": "watched",
      "any": true,
@@ -3920,7 +3919,7 @@
     },
     {
      "type": "find_one",
-     "q": "Later the person working there puts on a hi-vis vest. When do they leave?",
+     "q": "Later the person working there puts on a hi-vis vest. When are they seen going out in it?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "complete": "watched",
      "needs": [
@@ -3945,7 +3944,7 @@
    "only": [
     "entry-1"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "duration",
@@ -4101,7 +4100,7 @@
    "only": [
     "site-b"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills. The wording of parts 3 and 4 was then made clearer.",
    "parts": [
     {
      "type": "count",
@@ -4176,7 +4175,7 @@
     },
     {
      "type": "find_one",
-     "q": "When does the lorry drive away again?",
+     "q": "When's the lorry seen driving away?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "complete": "watched",
      "needs": [
@@ -4194,7 +4193,7 @@
     },
     {
      "type": "find_one",
-     "q": "When's the last bundle lifted off the lorry?",
+     "q": "When does the last lift shown leave the lorry?",
      "rule": "Give the moment as a range on any recording from there that was running then.",
      "in_words": "The crane lifts it up past the lorry's cab",
      "within": 4,
@@ -4260,7 +4259,7 @@
     "home2-09-249",
     "home2-09-250"
    ],
-   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames.",
+   "checked": "Claude looked at still frames, every 1 to 6 seconds, of everything each answer rests on, then went through the questions again on a fresh set of frames. An AI model of the same family, Claude, then answered them from the footage without seeing the answers, and Claude settled every difference from more stills.",
    "parts": [
     {
      "type": "short_answer",
