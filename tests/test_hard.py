@@ -173,16 +173,20 @@ def test_the_traps_look_like_the_rest(hard):
     """Both special answers are offered in the same words on every part that takes them."""
     for q in hard.questions.values():
         assert "If it never happened, the answer is \"didn't happen\"." in q["rule"]
-        assert q["type"] == "find_one" or "the answer is \"can't tell\"" in q["rule"]
+        assert q["type"] in ("find_one", "find_first") or "the answer is \"can't tell\"" in q["rule"]
+
+
+def written():
+    return [s for f in Path("data/written").glob("hard*-sequences.json") for s in json.loads(f.read_text())["sequences"]]
 
 
 def test_dates_alone_cant_separate_the_mix():
     """Unrelated footage is on the days asked about too, isn't from after the question, and no camera is in two places at once."""
     ds = Dataset.load("data/candidates", "data/sources")
-    days = {s["id"]: s.get("days") for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"]}
+    days = {s["id"]: s.get("days") for s in written()}
     at = lambda t: datetime.fromisoformat(t).timestamp()
     mixes = {e["collection"]: q for q in ds.questions.values() for e in q["scope"] if e.get("collection", "").startswith("hard-mix-")}
-    assert len(mixes) == 23 and mixes.keys() == ds.dates.keys()
+    assert len(mixes) == 63 and mixes.keys() == ds.dates.keys()
     for name, q in mixes.items():
         assert not check_dates(ds, name)
         told, made = ds.told(name), ds.dates[name]["starts"]
@@ -201,9 +205,19 @@ def test_dates_alone_cant_separate_the_mix():
 def test_no_other_footage_of_the_same_place_is_in_the_mix():
     """Where only some of a source's recordings were searched for the answer, the rest could hold another, so they're left out."""
     ds = Dataset.load("data/candidates", "data/sources")
-    only = {f"hard-seq-{s['id']}-1": s for s in json.loads(Path("data/written/hard-sequences.json").read_text())["sequences"] if "only" in s}
+    only = {f"hard-seq-{s['id']}-1": s for s in written() if "only" in s}
     mixes = [(q, only[q["nest"]]) for q in ds.questions.values() if q.get("nest") in only]
-    assert len(mixes) == 12
+    assert len(mixes) == 49
     for q, s in mixes:
         same = {c for c, _, _ in ds.scope(q) if ds.clips[c]["dataset"] == s["footage"]}
         assert same == {c for c, _, _ in ds.scope(ds.questions[q["nest"]])} and all(c.startswith(tuple(s["only"])) for c in same)
+
+
+def test_footage_of_a_new_source_leaves_the_other_mixes_fingerprints_alone():
+    from merqa.data import digest, unpack
+    run = lambda *r: {"timezone": None, "runs": {x: "2024-01-01T10:00:00Z" for x in r}}
+    before = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a")}})
+    after = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a"), "new": {**run("a", "b"), "within": {"b": {"b": 0, "b2": 5}}}}})
+    assert after["old"] == before["old"]
+    assert after["new"]["starts"]["b2"] == "2024-01-01T10:00:05Z" and after["new"]["clips"] != after["old"]["clips"]
+    assert after["new"]["clips"] == digest(after["new"]["within"])  # what goes on record has to match its own fingerprint

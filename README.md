@@ -11,7 +11,7 @@ MERQA-bench tests how well a system finds things in video and audio, and answers
 
 **[Explore the questions in your browser](https://cribbinsb.github.io/MERQA-bench/)** · **[Footage on Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage)**
 
-> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,115 different candidate questions (10,585 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 31 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
+> **Status: early preview, don't quote scores yet.** The tools work, and there are 9,115 different candidate questions (10,585 with the ones asked again over other footage), plus 266 multi-part ones, 492 standing alerts, 121 transcriptions and a separate hard set of 92 conversations. They were mostly built from existing datasets' labels, and no source has passed its label check yet. There is no held-out set yet.
 
 ## What's in it
 
@@ -42,7 +42,7 @@ About 900 of the drone questions are ReVA's own. We corrected about half of them
 
 **The newest questions haven't had a blind check.** These are 799 of the questions, 3 parts of multi-part ones, and all the transcriptions and alerts, apart from the ones about matching people. 131 of the questions compare a made-up log with MEVA footage. An AI model answered 30 of an earlier version of those blind, which led to two corrections, but not the final ones. 120 are searches with a "not", a "without" or an "except" in them, most of them resting on existing labels. [170 are about cameras that go wrong](docs/footage.md#camera-faults), such as a covered lens or a frozen picture. Another 170 are about wildfires, small test fires, alarms and protective clothing in a trauma room, 81 of them about sounds that we added to recordings. 49 are about people, bikes and vehicles on a campus filmed from straight above, 45 are about doors, queues, gatherings and traffic on fixed cameras, 42 are about queues and crowds filmed from above in staged experiments, 23 are about people coming and going in an office, seen from above, and 9 are about when a car was standing still. More than half of the other 40 ask for short hand actions.
 
-**The hard set** is 31 conversations of three to five linked questions, 135 in all, about footage from seven datasets. They're asked over about 600 hours from 21 datasets. Most need several cameras, and no camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
+**The hard set** is 92 conversations of three to five linked questions, 398 in all, about footage from 16 datasets. Each is asked over 541 to 810 hours from 21 or 22 datasets, mostly about 650. Most need several cameras or recordings, and the rest a long stretch of one. No camera or time is given away. Answers are a time, a length of time, a number, a list, or a few words matched against a fixed list, never multiple choice. Some things asked about never happened, or can't be told. For example:
 
 > 1. *A woman in a red ski jacket with white panels drove to the school in a silver car this morning. When did she go into the building?*
 > 2. *When did she come out again?*
@@ -91,7 +91,7 @@ To look through the questions and play their footage in a browser, use `merqa ex
 
 ## Footage
 
-This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all of the hard set, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 383 GB in all:
+This repository holds questions, answers and tools, **not video**. The footage for about five in six questions, and for all but one of the hard set's conversations, is on [Hugging Face](https://huggingface.co/datasets/MERQA-bench/footage) as smaller AV1 copies, 383 GB in all:
 
 ```bash
 hf download MERQA-bench/footage --repo-type dataset --local-dir standard
@@ -99,7 +99,7 @@ hf download MERQA-bench/footage --repo-type dataset --local-dir standard
 
 Then give the tools `--media standard`. Its page lists the sources, in case you only want some.
 
-The released police recordings are [on a page of their own](https://huggingface.co/datasets/MERQA-bench/police-records), because some are violent. `merqa fetch --questions data/candidates/policefile --media standard` downloads them, 3 GB in all.
+The released police recordings, which the other hard conversation is about, are [on a page of their own](https://huggingface.co/datasets/MERQA-bench/police-records), because some are violent. `merqa fetch --questions data/candidates/policefile --media standard` downloads them, 3 GB in all.
 
 The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Chicago body-worn recordings, MINERVA, three police videos from YouTube and WILDTRACK. `merqa fetch` downloads the first and the Chicago recordings from their publishers. The rest have to be fetched by hand. [docs/footage.md](docs/footage.md) lists every source with its licence.
 
@@ -124,10 +124,11 @@ The other questions use footage we can't share: AgentVidBench, AGH, CHAD, the Ch
     - Some corrections change answers that were published with the footage. The original is kept in each question's history.
     - Five faulty traps were left out, and the hearing test was widened, after seeing the results. [labels.md](docs/labels.md) says what that changed.
     - `merqa history --questions data/candidates` gives the current numbers.
-- **134 of the hard set's 135 questions have passed a blind check.** An AI model answered them from the footage, with sound where there is any, without being told the answers. It searched only each question's own footage, not the 600-hour mix.
+- **134 of the hard set's first 135 questions have passed a blind check.** An AI model answered them from the footage, with sound where there is any, without being told the answers. It searched only each question's own footage, not the whole mix.
     - For the 84 about MEVA and EgoLife, the checker was a different model from the one that wrote them. 83 have passed.
     - For the 51 about the other five datasets, it was the same model that wrote them, in a separate session that wasn't told so, except for 5 that a closely related model checked again after a correction. All 51 have passed. That's a weaker check, and the reviews say so. A different model had found the same answers for most of them, but from still frames only.
     - The other one asks which room a guitar turns up in. Its last check described the same room as our answer, but in words that the scorer doesn't accept, so it hasn't passed.
+- **The hard set's 263 newest questions, in 61 conversations, count as not verified.** Claude wrote them from still frames and transcripts, and nobody has listened to the ones about speech. Other copies of Claude have answered 203 of them as they're now worded, or nearly, without being told the answers, and we settled the differences from the footage. That isn't an independent check, so none is marked as passed. The other 60 have no settled blind answer yet. Each answer's `checked` note says what was done.
 - **Models may have seen some of it.** Much of the footage, and the imported questions, were already public. Report a run without footage next to your score.
 - **You can't get everything automatically.** About one question in eight needs footage that you must fetch by hand.
 - **All the answers here are public.** Use this version for development, not for ranking systems.

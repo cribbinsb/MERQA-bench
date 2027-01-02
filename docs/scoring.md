@@ -117,11 +117,11 @@ Each part is scored by the same rules as any other question. Then three numbers 
 
 ## The hard set
 
-31 conversations of three to five linked questions, 135 parts in all. Most need several cameras, and a later part usually needs the earlier answers. **They're scored by themselves**, with the same numbers as the multi-part questions above, and aren't in those or in any other number. `scores.json` has them under `hard`.
+92 conversations of three to five linked questions, 398 parts in all. Most need several cameras or recordings, and a later part usually needs the earlier answers. **They're scored by themselves**, with the same numbers as the multi-part questions above, and aren't in those or in any other number. `scores.json` has them under `hard`.
 
-- Each is asked over a mix of 21 datasets and about 600 hours. That's what a normal run is given.
-- `--every-copy` adds a second copy of each, over its own source's footage only (half an hour to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
-- With 31 conversations, the 95% range is wide. Read "all parts" beside "every part right".
+- Each is asked over a mix of 21 or 22 datasets and 541 to 810 hours. That's what a normal run is given.
+- `--every-copy` adds a second copy of each, over its own source's footage only (five minutes to 70 hours). Its scope would show where to look, so the two copies must be run as separate conversations with nothing shared.
+- With 92 conversations, the 95% range is still wide. Read "all parts" beside "every part right".
 
 ## Transcription
 
