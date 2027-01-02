@@ -59,7 +59,7 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 
 | Field | Meaning |
 |---|---|
-| `file`, `audio_file` | Paths inside the footage folder. `audio_file` is for sound kept in a separate file |
+| `file`, `audio_file` | Paths inside the footage folder, or inside the export with `--links`. `audio_file` is for sound kept in a separate file |
 | `part` | Where the clip sits in `file`, in seconds. If there's only an `audio_file`, where it sits in that |
 | `audio_start` | Where the clip starts in `audio_file`, in seconds. It isn't always `part.start`, because joining moves the video and not the sound |
 | `camera`, `has_audio` | The device, and whether the clip has sound |
@@ -74,7 +74,19 @@ In the hard set's mixes, every entry also has its own `start_utc`, `timezone` an
 
 **`cameras.json`** says where the cameras are, for sources where that's known: position, direction and the areas each one sees. A clip's `site` says which layout it belongs to, and its `camera` which camera. [format.md](format.md) explains the fields. 93 questions about MEVA, RoundaboutHD and WILDTRACK depend on it, such as which other camera shows the same thing, or how far apart two places are. If your system uses it, put `"camera_layout": true` in its profile, so that the score says so.
 
-**Names are replaced with codes**, because our own ids say which dataset a clip came from. So are the parts of `camera` that could show it, such as a serial number, unless a question uses that name. File paths still show it, so your system mustn't use them as a clue. `merqa score` turns the codes back.
+**Names are replaced with codes**, because our own ids say which dataset a clip came from. So are the parts of `camera` that could show it, such as a serial number, unless a question uses that name. `merqa score` turns the codes back.
+
+**File paths still show the dataset**, so your system mustn't use them as a clue. To hide them too, export with links:
+
+```bash
+merqa export --questions data/candidates --media footage --links --out runs/mine
+```
+
+- `footage/` in the export then holds a link to each file, with a code for a name. `file` and `audio_file` are paths inside the export folder, such as `footage/f0c1d2e3a4b5.mp4`.
+- The questions and clips are put in order of their codes, because the usual order goes by dataset.
+- Open the files by these names, and don't look up where the links lead. They're symbolic links, so they don't work if the footage is moved, and they need copying as files (`cp -rL`) to go to another machine.
+- Pictures and tables have coded names in every export.
+- What the footage shows can still give its source away, and so can its real dates.
 
 **Answer each question on its own.** Some questions give away others, so nothing learned from one question's wording may be used on another. The one exception is the earlier parts of the same sequence. Indexing the footage once and reusing that is fine.
 

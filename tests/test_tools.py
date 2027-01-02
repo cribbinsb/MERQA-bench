@@ -226,6 +226,28 @@ def test_export_uses_codes_and_score_turns_them_back(tmp_path, capsys):
     assert "MERQA 100.0" in capsys.readouterr().out
 
 
+def test_export_links_hide_where_footage_is_from(tmp_path):
+    ds, args = saved(tmp_path)
+    args += ["--out", str(tmp_path / "e"), "--links"]
+    with pytest.raises(SystemExit, match="--media"):
+        cli.main(["export", *args])
+    for c in ds.clips.values():
+        c["video"]["file"] = f"{c['dataset']}/{c['id']}.mp4"
+        f = tmp_path / "media" / c["video"]["file"]
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(c["video"]["file"])
+    write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
+    for _ in range(2):  # a second export into the same folder replaces the links
+        cli.main(["export", *args, "--media", str(tmp_path / "media")])
+    clips = json.loads((tmp_path / "e/clips.json").read_text())
+    from merqa.hide import Codes
+    back = Codes(ds).back
+    for c in clips:
+        real = ds.clips[back[c["id"]]]["video"]["file"]
+        assert (tmp_path / "e" / c["file"]).read_text() == real and c["file"].startswith("footage/f") and ds.clips[back[c["id"]]]["dataset"] not in c["file"]
+    assert clips == sorted(clips, key=lambda c: c["id"]) and len(list((tmp_path / "e/footage").iterdir())) == len({c["file"] for c in clips})
+
+
 def test_a_camera_keeps_only_what_a_question_calls_it_and_what_gives_nothing_away():
     from merqa.data import Dataset
     from merqa.hide import Codes
@@ -233,6 +255,7 @@ def test_a_camera_keeps_only_what_a_question_calls_it_and_what_gives_nothing_awa
     camera = Codes(Dataset(clips, {}, {"q": {"question": "What is on G299?", "scope": [{"clip": "a", "start": 0, "end": 1}]}}, {})).camera
     assert camera("meva", "G299") == "G299" and camera("meva", None) is None and camera("other", "home 1 camera 3") == "home 1 camera 3"
     assert "G299" not in camera("other", "G299") and "r0027" not in camera("other", "headset r0027") and camera("other", "headset r0027").startswith("headset ")
+    assert "agentvid" not in camera("agentvid", "agentvid-37")
     assert camera("meva", "MOT17-04") != camera("other", "MOT17-04")
 
 

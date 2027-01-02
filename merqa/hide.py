@@ -7,6 +7,7 @@ import hashlib
 import os
 import re
 from collections import Counter, defaultdict
+from pathlib import Path
 
 
 def salt():
@@ -33,7 +34,7 @@ class Codes:
 
     def camera(self, dataset, name):
         """A camera's name, with a code for any part that could show which dataset it's from, such as G299. What a question calls it has to stay."""
-        plain = lambda w: re.fullmatch(r"[a-z]+|\d{1,2}", w) or w in self.words[dataset]
+        plain = lambda w: re.fullmatch(r"[a-z]+|\d{1,2}", w) and w != dataset.lower() or w in self.words[dataset]
         return name and re.sub(r"\w+(?:-\w+)*", lambda m: m.group() if all(map(plain, re.findall(r"\w+", m.group()))) else code("v", f"{dataset} {m.group()}"), name)
 
     def scope(self, entries):
@@ -62,6 +63,20 @@ class Codes:
             if isinstance(out.get(k), list):
                 out[k] = [{**r, "clip": self.back.get(r["clip"], r["clip"])} if isinstance(r, dict) and isinstance(r.get("clip"), str) else r for r in out[k]]
         return out
+
+
+def links(files, media, out):
+    """Give each footage file a coded name, as a link in out/footage, because its path says which dataset it's from. Returns {path: coded path, from out}."""
+    folder = Path(out, "footage")
+    folder.mkdir(parents=True, exist_ok=True)
+    for p in folder.iterdir():
+        if p.is_symlink():  # left by an earlier export
+            p.unlink()
+    made = {f: "footage/" + code("f", f) + Path(f).suffix.lower() for f in sorted(files)}
+    for f, name in made.items():
+        if (real := Path(media, f)).exists():
+            Path(out, name).symlink_to(real.resolve())
+    return made
 
 
 BEST = ("passed", "passed_model", "evidence_model", "doubted", "flagged", "outdated", "unreviewed")  # checked first, and a known problem isn't hidden behind an unchecked copy
