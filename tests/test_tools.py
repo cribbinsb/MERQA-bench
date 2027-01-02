@@ -226,6 +226,28 @@ def test_export_uses_codes_and_score_turns_them_back(tmp_path, capsys):
     assert "MERQA 100.0" in capsys.readouterr().out
 
 
+def test_export_links_hide_where_footage_is_from(tmp_path):
+    ds, args = saved(tmp_path)
+    args += ["--out", str(tmp_path / "e"), "--links"]
+    with pytest.raises(SystemExit, match="--media"):
+        cli.main(["export", *args])
+    for c in ds.clips.values():
+        c["video"]["file"] = f"{c['dataset']}/{c['id']}.mp4"
+        f = tmp_path / "media" / c["video"]["file"]
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(c["video"]["file"])
+    write_json(tmp_path / "s/clips.json", list(ds.clips.values()))
+    for _ in range(2):  # a second export into the same folder replaces the links
+        cli.main(["export", *args, "--media", str(tmp_path / "media")])
+    clips = json.loads((tmp_path / "e/clips.json").read_text())
+    from merqa.hide import Codes
+    back = Codes(ds).back
+    for c in clips:
+        real = ds.clips[back[c["id"]]]["video"]["file"]
+        assert (tmp_path / "e" / c["file"]).read_text() == real and c["file"].startswith("footage/f") and ds.clips[back[c["id"]]]["dataset"] not in c["file"]
+    assert clips == sorted(clips, key=lambda c: c["id"]) and len(list((tmp_path / "e/footage").iterdir())) == len({c["file"] for c in clips})
+
+
 def test_a_camera_keeps_only_what_a_question_calls_it_and_what_gives_nothing_away():
     from merqa.data import Dataset
     from merqa.hide import Codes
@@ -233,6 +255,7 @@ def test_a_camera_keeps_only_what_a_question_calls_it_and_what_gives_nothing_awa
     camera = Codes(Dataset(clips, {}, {"q": {"question": "What is on G299?", "scope": [{"clip": "a", "start": 0, "end": 1}]}}, {})).camera
     assert camera("meva", "G299") == "G299" and camera("meva", None) is None and camera("other", "home 1 camera 3") == "home 1 camera 3"
     assert "G299" not in camera("other", "G299") and "r0027" not in camera("other", "headset r0027") and camera("other", "headset r0027").startswith("headset ")
+    assert "agentvid" not in camera("agentvid", "agentvid-37")
     assert camera("meva", "MOT17-04") != camera("other", "MOT17-04")
 
 
@@ -286,7 +309,7 @@ def test_explorer_site(tmp_path):
     out = tmp_path / "site"
     allowed, *_ = explore.build(tmp_path / "candidates", tmp_path / "s", out, media=tmp_path / "media")
     index = json.loads((out / "data/index.json").read_text())
-    assert len(index["questions"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
+    assert len(index["questions"]["id"]) == 120 and (out / "index.html").exists() and allowed == {("s", first["video"]["file"])}
     threading.Thread(target=explore.serve, args=(out, allowed, tmp_path / "media", None, 8779, tmp_path, "ann"), daemon=True).start()
 
     def get(path, **headers):
@@ -325,17 +348,26 @@ def test_explorer_fetches_only_what_a_question_needs(tmp_path):
     qs = json.loads(f.read_text())
     write_json(tmp_path / "s/collections.json", {"all/of it": list(ds.clips)})
     qs[0]["scope"] = [{"collection": "all/of it"}]
-    write_json(f, qs)
+    key = json.loads(f.with_name("answers.json").read_text())
+    first = next(a for a in key if a["id"] == qs[0]["id"])
+    write_json(f, [*qs, {**qs[0], "id": "small copy", "scope": [{"clip": next(iter(ds.clips))}], "nest": qs[0]["id"]}])
+    write_json(f.with_name("answers.json"), [*key, {**first, "id": "small copy"}])
     data = tmp_path / "site/data"
     data.mkdir(parents=True)
     (data / "clips.json").write_text("{}")
     explore.build(tmp_path / "candidates", tmp_path / "s", tmp_path / "site")
     read = lambda name: json.loads((data / name).read_text())
-    for r in read("index.json")["questions"]:
-        d = read(f"questions/{r['file']}.json")[r["id"]]
+    listed = read("index.json")["questions"]
+    for i, file in zip(listed["id"], listed["file"], strict=True):
+        d = read(f"questions/{file}.json")[i]
         clips = {c for s in d["sets"] for c in read(f"clips/{s}.json")}
         scope = [x for e in d["scope"] for x in (read(f"scopes/{e['file']}.json") if "file" in e else [e["clip"]])]
         assert scope and set(scope) <= clips
+    # A repeat is in a file of its own, and the page of the question it repeats can still name it.
+    again = read("repeats.json")
+    assert again["id"] == ["small copy"] and "small copy" not in listed["id"]
+    at = listed["id"].index(qs[0]["id"])
+    assert read(f"questions/{listed['file'][at]}.json")[qs[0]["id"]]["kin"] == [{"id": "small copy", "h": again["h"][0], "s": again["s"][0]}]
     assert not (data / "clips.json").exists() and "{{" not in (tmp_path / "site/index.html").read_text().split("-->", 1)[1]
 
 

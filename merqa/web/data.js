@@ -39,7 +39,7 @@ export const AXES = {
 export const SENSE = { still_image: 'eyes', action: 'eyes', reading: 'eyes', speech: 'ears', sound: 'ears', sound_and_picture: 'both' };
 export const SENSES = { eyes: 'Seen', ears: 'Heard', both: 'Seen and heard' };
 
-export const db = { questions: [], byId: new Map(), sequences: new Map(), index: null };
+export const db = { questions: [], byId: new Map(), sequences: new Map(), index: null, whole: false };
 // A browser may keep an old copy of one file and get another fresh, which wouldn't fit together. So the list is always asked for again, and the rest by the build they belong to.
 const get = async path => { const r = await (db.index ? fetch(`${path}?v=${db.index.stamp}`) : fetch(path, { cache: 'no-cache' })); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
 const once = {};
@@ -47,11 +47,23 @@ const load = path => once[path] ??= get(path).catch(e => { delete once[path]; th
 
 export async function start() {
   const d = db.index = await load('data/index.json');
-  AXES.s.values = Object.fromEntries([...new Set(d.questions.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67, 236 or 713 hours of mixed footage. Many of the 713-hour ones first say where to look, and each page says how much that leaves to search' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
-  d.questions.forEach((q, i) => {
+  add(d.questions, true); delete d.questions;
+}
+
+// The same questions over other amounts of footage. They're fetched only when somebody asks for them, or opens a link to one.
+export const repeats = () => db.whole ? null : load('data/repeats.json').then(list => { if (!db.whole) { db.whole = true; add(list, false); } });
+
+// Each field comes as one list, over every question, with null where a question hasn't got it.
+const rows = cols => cols.id.map((_, i) => { const q = {}; for (const k in cols) if (cols[k][i] !== null) q[k] = cols[k][i]; return q; });
+
+function add(cols, main) {
+  const list = cols.id ? rows(cols) : [], d = db.index, from = db.questions.length, all = db.questions = [...db.questions, ...list];
+  AXES.s.values = Object.fromEntries([...new Set(all.map(q => q.s))].sort((a, b) => (d.names[a] || a).localeCompare(d.names[b] || b)).map(s => [s, [d.names[s] || s, s === 'haystack' ? 'Questions from other sources, asked again over 67, 236 or 713 hours of mixed footage. Many of the 713-hour ones first say where to look, and each page says how much that leaves to search' : s === 'cuts' ? 'Questions whose footage was stopped early, so some can’t be answered' : s === 'alerts' ? 'Rules made from other sources’ questions' : s === 'choose' ? 'What happened in a stretch of time, picked from a list' : s === 'hard' ? 'Written for this benchmark about MEVA and EgoLife, and asked again over a mix of 21 datasets' : '']]));
+  list.forEach((q, i) => {
+    q.main = main;
     q.play = q.play === 1 ? 'all' : q.play ? 'some' : 'none';
     q.sense = SENSE[q.understanding];
-    q.mix = (Math.imul(i + 1, 2654435761) >>> 0);
+    q.mix = (Math.imul(from + i + 1, 2654435761) >>> 0);
     db.byId.set(q.id, q);
     if (q.seq) db.sequences.set(q.seq.id, [...(db.sequences.get(q.seq.id) || []), q]);
   });
@@ -59,7 +71,6 @@ export async function start() {
     parts.sort((a, b) => a.seq.part - b.seq.part);
     for (const q of parts) q.mix = parts[0].mix; // so that they stay together when sorted
   }
-  db.questions = d.questions;
 }
 
 export async function detail(q) {

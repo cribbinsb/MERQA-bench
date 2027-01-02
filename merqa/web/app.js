@@ -1,5 +1,5 @@
 // The browsing page: filters, charts and cards. The address holds everything chosen, so any view can be shared.
-import { AXES, db, h, has, hours, label, num, plural, start, together } from './data.js';
+import { AXES, db, h, has, hours, label, num, plural, repeats, start, together } from './data.js';
 import { Field, legend, table } from './field.js';
 import { Detail } from './detail.js';
 import { search, marked } from './search.js';
@@ -75,7 +75,7 @@ function chart() {
 }
 
 // A check belongs to the amount of footage it was done over, so a copy over more footage says where its check was.
-const checked = q => { const o = q.own && db.byId.get(q.own); return label('verification', q.verification) + (o && q.verification !== o.verification ? ` over this much footage. Over ${hours(o.h)}: ${label('verification', o.verification)}` : ''); };
+const checked = q => { const o = q.own; return label('verification', q.verification) + (o ? ` over this much footage. Over ${hours(o.h)}: ${label('verification', o.verification)}` : ''); };
 const gauge = q => { const i = Object.keys(AXES.haystack.values).indexOf(q.haystack); return h('span', { class: 'gauge', title: `${label('haystack', q.haystack)} haystack` }, [0, 1, 2, 3, 4].map(k => h('i', { class: k <= i ? 'on' : '' }))); };
 function card(q) {
   const parts = q.seq && together(q), hit = new Set(parts && list.filter(x => x.seq?.id === q.seq.id));
@@ -93,8 +93,16 @@ function more() {
   $('cards').append(...next.map(card)); $('more').hidden = shown >= cards.length;
 }
 
+// The page stays as it is while they come, apart from saying so.
+function fetchRepeats() {
+  const wait = S.q ? $('detail') : $('cards'), say = text => wait.replaceChildren(h('p', { class: 'empty' }, text));
+  $('browse').hidden = !!S.q; $('detail').hidden = !S.q; $('repeats').checked = S.repeats;
+  detail?.close(); if (!S.q) $('more').hidden = true; say(S.q ? 'Loading the question…' : 'Loading the repeats…');
+  repeats().then(render, e => { console.error(e); say('The repeats didn’t load. Reload the page to try again.'); });
+}
+
 function render() {
-  const main = pool.length;
+  if (!db.whole && (S.repeats || S.q && !db.byId.has(S.q))) return fetchRepeats();
   filter();
   $('browse').hidden = !!S.q; $('detail').hidden = !S.q;
   resettable();
@@ -132,7 +140,7 @@ function reset() {
 function tiles() {
   for (const a of document.querySelectorAll('#starts a')) {
     const p = new URLSearchParams(a.getAttribute('href').slice(1)), want = Object.keys(AXES).filter(x => p.get('in.' + x)).map(x => [x, p.get('in.' + x).split(',')]);
-    const n = db.questions.filter(q => (q.main || p.has('repeats')) && want.every(([x, vs]) => vs.some(v => has(q, x, v)))).length, still = db.byId.get(a.dataset.still)?.still;
+    const n = db.questions.filter(q => (q.main || p.has('repeats')) && want.every(([x, vs]) => vs.some(v => has(q, x, v)))).length, still = db.index.tiles[a.dataset.still];
     if (still) a.prepend(h('img', { src: `stills/${still}.jpg`, alt: '', decoding: 'async', onerror: e => e.target.remove() }));
     a.append(h('em', {}, `${num(n)} question${n === 1 ? '' : 's'}`));
   }

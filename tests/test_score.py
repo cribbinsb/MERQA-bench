@@ -6,7 +6,7 @@ import pytest
 from merqa.baselines import BASELINES, run
 from merqa.check import check_answer, check_dataset, check_question, check_replies
 from merqa.data import Dataset
-from merqa.score import Matcher, compare, score_all, score_question, text_score, tiling_score
+from merqa.score import Matcher, compare, footage_from, headline, score_all, score_question, text_score, tiling_score
 from merqa.taxonomy import answer_kind, place, supported
 from merqa.transcript import errors, mark, normalise
 
@@ -187,6 +187,29 @@ def test_perfect_and_cheap_baselines():
     assert compare(got["tiling"], got["perfect"], 50)["difference"] == pytest.approx(1 - got["tiling"]["merqa"])
     json.dumps(got["tiling"])
     assert not check_replies(ds, run("perfect", ds))
+
+
+def test_no_source_or_small_category_counts_too_much():
+    row = lambda category, source, score, n: [{"category": category, "from": source, "score": score}] * n
+    assert headline(row("drone", "big", 1, 900) + row("drone", "other", 0, 300)) == pytest.approx(.5)  # 200 questions each
+    full = row("cctv", "a", 0, 200) + row("cctv", "b", 0, 200) + row("cctv", "c", 0, 200)
+    assert headline(full + row("film", "x", 1, 125) + row("film", "y", 1, 125)) == pytest.approx(1 / 3)  # film counts half as much
+    assert headline(full + row("audio_only", "z", 1, 200)) == 0 and headline(row("audio_only", "z", 1, 9)) == 1 and headline([]) is None
+
+
+def test_a_haystack_copy_counts_with_the_source_it_came_from():
+    for origin, source, want in (("otw-earlier", "haystack", "otw"), ("choose-commons_sharealike", "choose", "commons_sharealike"), ("meva-stays", "meva", "meva"), (None, "x", "x")):
+        assert footage_from({"source": source, "origin": origin}) == want
+
+
+def test_scores_made_by_another_rule_are_not_compared():
+    ds = data(make(id="x", type="yes_no", value="yes"))
+    new = score_all(ds, [{"id": "x", "answer": "yes"}], samples=5)
+    old = {k: v for k, v in new.items() if k != "rule"}
+    assert compare(new, new, 5)["difference"] == 0
+    for pair in ((old, new), (new, old), (old, old)):
+        with pytest.raises(ValueError, match="rescore"):
+            compare(*pair, 5)
 
 
 def test_ranked_lists():

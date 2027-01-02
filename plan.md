@@ -328,7 +328,7 @@ Replying with 10-second tiles across the whole scope scores well when the scope 
 So the checker works out the tiling score for every `find_all` question and rejects it above 0.3. Short clips are grouped, so that one question covers several clips.
 
 ### Headline
-- **MERQA score:** the plain average of the seven category scores. A category score is the average of its questions.
+- **MERQA score:** the average of the seven category scores. No source counts as more than 200 questions of its category, and a category left with fewer than 500 counts for proportionally less.
 - Uncertainty comes from resampling recording groups, not questions.
 - When comparing two systems, use the same questions for both and report the difference with its range.
 
@@ -468,5 +468,5 @@ Stages 6 and 7 can overlap. If time is short, release development and held-out f
 1. Who writes and checks the held-out and lockbox questions? At least three people are needed, and none can be tuning a system on them.
 2. Who runs held-out and lockbox scoring?
 3. Is the target mix on the four axes right? In particular, 15% multi-step, 25% needing several devices together, and 30% over 10 hours.
-4. Should all seven categories count equally, when some are much smaller?
+4. Settled on 2 January 2027: small categories count for less. See [docs/scoring.md](docs/scoring.md#the-headline).
 5. Can we record new footage, especially with sound from several cameras?

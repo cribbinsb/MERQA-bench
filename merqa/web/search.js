@@ -2,7 +2,8 @@
 const plain = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'").replace(/'s\b/g, '').replace(/'/g, '');
 const split = s => plain(s).match(/[\p{L}\p{N}]+/gu) || [];
 const SMALL = new Set('a an and at in is of on or the to was with'.split(' ')), ALONE = new Set(['evening', 'during', 'something', 'nothing', 'anything', 'everything']);
-const KINDS = { cctv: 'cctv', indoor: 'indoor', body_worn: 'body worn bodycam', vehicle: 'vehicle dashcam', drone: 'drone aerial', film: 'film movie', audio_only: 'audio only', hard: 'hard conversation', multi: 'multi-part', alert: 'standing alert', transcribe: 'transcription transcribe', speech: 'speech', sound: 'sound', sound_and_picture: 'sound', mnnit: 'shoplifting shop' };
+const KINDS = { cctv: 'cctv', indoor: 'indoor', body_worn: 'body worn bodycam', vehicle: 'vehicle dashcam', drone: 'drone aerial', film: 'film movie', audio_only: 'audio only', hard: 'hard conversation', multi: 'multi-part', alert: 'standing alert', transcribe: 'transcription transcribe', speech: 'speech', sound: 'sound', sound_and_picture: 'sound', mnnit: 'shoplifting shop',
+  cant_tell: 'cant tell', nothing: 'nothing', safety: 'safety', moments: 'moments', options: 'options multiple choice', exact: 'exact' };
 
 // A word and what it could be a form of: sitting, sit; reversing, reverse; buses, bus.
 const known = new Map();
@@ -29,10 +30,11 @@ function read(text) {
 
 let docs, vocabulary;
 function index(questions, label) {
-  if (docs) return;
-  docs = new Map(); vocabulary = new Set();
+  docs ??= new Map(); vocabulary ??= new Set();
+  if (docs.size === questions.length) return;
   for (const q of questions) {
-    const d = { text: read(q.q), kind: read([label('s', q.s), q.s, KINDS[q.s], KINDS[q.category], KINDS[q.asked_as], KINDS[q.understanding], { text_and_picture: 'picture', text_and_table: 'table log rows' }[q.asked_with]].filter(Boolean).join(' ').replaceAll('_', ' ')) };
+    if (docs.has(q.id)) continue; // the repeats come later, if they're asked for
+    const d = { text: read(q.q), kind: read([label('s', q.s), q.s, KINDS[q.s], KINDS[q.category], KINDS[q.asked_as], KINDS[q.understanding], KINDS[q.answer], KINDS[q.topic], KINDS[q.format], { text_and_picture: 'picture', text_and_table: 'table log rows' }[q.asked_with]].filter(Boolean).join(' ').replaceAll('_', ' ')) };
     docs.set(q.id, d); for (const t of [d.text, d.kind]) for (const w of t.words) vocabulary.add(w);
   }
 }

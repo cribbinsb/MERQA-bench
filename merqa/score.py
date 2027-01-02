@@ -7,7 +7,7 @@ import math
 import random
 import statistics
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from . import table, transcript, words
 from .taxonomy import ANSWERS, APART, AXES, CATEGORIES, FIND_TYPES, FORMATS, answer_kind, place, supported
@@ -385,12 +385,33 @@ def alone(rows):
     return [r for r in rows if not r.get("sequence") and "alerts" not in r and "transcript" not in r]
 
 
-def headline(rows, key="score"):
-    """Plain average of the category scores. Audio-only questions are left out, unless there's nothing else."""
-    g = defaultdict(list)
+RULE, SOURCE_MOST, CATEGORY_FULL = 2, 200, 500  # raise RULE whenever how the headline is averaged changes. 1 was the plain average of the categories
+
+
+def footage_from(provenance):
+    """The source whose footage and question this is, for the three builders that ask other sources' questions again in another form."""
+    source, origin = provenance.get("source"), provenance.get("origin")
+    return origin.removeprefix("choose-").split("-")[0] if source in ("haystack", "cuts", "choose") and origin else source
+
+
+def weigh(rows):
+    """{category: {source: how many questions it counts as}}. Audio-only questions are left out, unless there's nothing else."""
+    g = defaultdict(Counter)
     for r in [r for r in rows if r["category"] not in APART] or rows:
-        g[r["category"]].append(r[key])
-    return mean([mean(v) for v in g.values()])
+        g[r["category"]][r.get("from")] += 1
+    return {c: {s: min(n, SOURCE_MOST) for s, n in v.items()} for c, v in g.items()}
+
+
+def headline(rows, key="score"):
+    """The average of the category scores. No source counts as more than 200 questions of its category, and a category left with fewer than 500 counts for proportionally less."""
+    g, total, full = defaultdict(list), 0, 0
+    for r in rows:
+        g[r["category"], r.get("from")].append(r[key])
+    for c, v in weigh(rows).items():
+        n = sum(v.values())
+        total += min(n, CATEGORY_FULL) * sum(k * mean(g[c, s]) for s, k in v.items()) / n
+        full += min(n, CATEGORY_FULL)
+    return total / full if full else None
 
 
 def resample(rows, stat, n=1000, seed=0):
@@ -462,6 +483,7 @@ def score_all(ds, replies, profile=None, samples=1000):
         r = score_question(ds, q, a, replies.get(qid) if ok else None)
         r.update(p, in_range=ok, asked=ds.asked(q), group=a["group"], truth=a.get("value"), answer_kind=answer_kind(q, a), trained=trained_on(profile, ds, q, a), guess=guess_rate(q, a),
                  source=a.get("provenance", {}).get("source"), nest=q.get("nest") or (qid if qid in nested else None))
+        r["from"] = footage_from(a.get("provenance", {}))
         if s:
             r["sequence"] = {"id": s["id"], "part": s["part"]}
         if q.get("level"):
@@ -484,7 +506,7 @@ def score_all(ds, replies, profile=None, samples=1000):
     g = mean([r["guess"] for r in inside]) or 0
     s = mean([r["score"] for r in inside])
     return {
-        "labels": ds.labels(), "merqa": headline(rows), "merqa_range": resample(rows, headline, samples),
+        "labels": ds.labels(), "rule": RULE, "counts_as": {c: {"questions": sum(v.values()), "weight": min(sum(v.values()), CATEGORY_FULL) / CATEGORY_FULL} for c, v in weigh(rows).items()}, "merqa": headline(rows), "merqa_range": resample(rows, headline, samples),
         "in_range": headline(inside), "in_range_range": resample(inside, headline, samples),
         "surveillance": {"n": len(fixed), "score": headline(fixed), "range": resample(fixed, headline, samples)},
         "trained": {"n": len(seen), "score": headline(seen), "score_without": headline([r for r in inside if not r["trained"]])},
@@ -506,6 +528,8 @@ def compare(a, b, samples=1000):
     """Difference in MERQA score between two results on the same questions, b minus a."""
     if a.get("labels") != b.get("labels"):
         raise ValueError("the two results used different versions of the labels; run merqa rescore on both")
+    if a.get("rule", 1) != b.get("rule", 1) or b.get("rule", 1) != RULE:
+        raise ValueError("a result was made when the MERQA score was averaged another way; run merqa rescore on both")
     declared = lambda x: {k: v for k, v in (x.get("profile") or {}).items() if k not in ("system", "trained_on", "camera_layout")}
     if declared(a) != declared(b):
         raise ValueError("the two runs declared different capabilities; score both with the same profile")
