@@ -342,7 +342,7 @@ def show_score(res, title):
     n = len({x["category"] for x in alone(res["rows"])} - {"audio_only"})
     part = "" if n >= 7 else f" on {n} of 7 categories, so not a full MERQA score"
     print(f"{title}: MERQA {f(res['merqa'])}{part}" + (f" ({f(r[0])} to {f(r[1])})" if r else "")
-          + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}.")
+          + f". In-range {f(res['in_range'])}, covering {100 * res['coverage']:.0f}% of questions. Labels version {res['labels']}, scoring rule {res['rule']}.")
     k, t, s = res["ranked"], res["trained"], res["surveillance"]
     if s["n"]:
         print(f"  Surveillance (CCTV and indoor), in range: {f(s['score'])} on {s['n']} questions")
