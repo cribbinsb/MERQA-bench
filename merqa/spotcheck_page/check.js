@@ -54,7 +54,7 @@ function show() {
   keys = {};
   const q = it, asking = q.first && !open, hidden = !open && !FIND.has(q.type);
   const kids = [q.earlier.length ? h('div', { class: 'earlier' }, h('div', { class: 'soft' }, 'Asked just before this:'), q.earlier.map(e => h('div', {}, e.question, ' ', h('b', {}, e.answer)))) : '',
-    h('h1', {}, q.question), q.picture && h('img', { class: 'shot', src: q.picture, alt: 'The picture that comes with the question' }), q.rule && h('p', { class: 'rule' }, q.rule), q.table && table()];
+    h('p', { class: 'soft', style: { 'user-select': 'all' } }, `Question ${at + 1} · ${q.id}`), h('h1', {}, q.question), q.picture && h('img', { class: 'shot', src: q.picture, alt: 'The picture that comes with the question' }), q.rule && h('p', { class: 'rule' }, q.rule), q.table && table()];
   if (asking) {
     kids.push(h('p', {}, h('b', {}, 'What’s your answer?')), h('div', { class: 'say' + (q.type === 'choice' ? ' long' : '') },
       (q.type === 'choice' ? Object.entries(q.options).map(([k, t]) => [k, `${k}: ${t}`, k]) : [['Y', 'Yes', 'yes'], ['N', 'No', 'no']]).map(([k, t, v]) => button(k, t, () => answer(v))),
@@ -69,7 +69,7 @@ function show() {
   kids.push(h('input', { id: 'note', placeholder: 'Note, if you like', value: $('note')?.value || '', 'aria-label': 'Note' }), h('p', { class: 'soft' }, extent()),
     h('div', { class: 'foot' }, button('R', 'Replay', () => go(piece)), at > 0 && button('B', 'Back one', () => start(at - 1)), at < items.length - 1 && said[it.id] && button('F', 'Forward one', () => start(at + 1))), h('p', { class: 'bad', id: 'trouble' }));
   side.replaceChildren(...kids.filter(Boolean));
-  player.mark(asking || hidden ? [] : ['find_first', 'find_last'].includes(q.type) ? q.marks.filter(m => q.play.some(p => p.moment === m.k)) : q.marks);  // for a first or last time, only that one near();
+  player.mark(asking || hidden ? [] : ['find_first', 'find_last'].includes(q.type) ? q.marks.filter(m => q.play.some(p => p.moment === m.k)) : q.marks); near();  // for a first or last time, only that one
 }
 
 // The log or other table that comes with a question, with the rows nearest to what's playing picked out.
