@@ -591,6 +591,13 @@
   "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 20 other datasets as well.",
   "terms": "CC BY-NC 4.0"
  },
+ "hard-more": {
+  "name": "The hard set: more conversations of our own, about worn, moving and fixed cameras",
+  "wrote": "Claude (an AI model) wrote it for this benchmark, from still frames and from the datasets' own labels, captions, narrations and transcripts",
+  "answers": "Written from still frames by an AI model, with one or two speech recognisers, and a transcript where there was one, for what people say. Nobody has listened to them. Other copies of the same model answered most parts without seeing the answers, which isn't an independent check. Where they disagreed, the footage was looked at again, and the wrong or unclear parts were corrected, replaced or dropped. Each question says what was checked and whether that version has been answered this way.",
+  "changed": "Nothing: the questions are our own. The mixed copies ask the same thing over 20 or 21 other datasets as well.",
+  "terms": "CC BY-NC 4.0"
+ },
  "astoria-stays": {
   "name": "How long vehicles stay, on the Astoria webcam",
   "wrote": "Claude (an AI model), from still frames",

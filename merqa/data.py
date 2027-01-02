@@ -48,7 +48,7 @@ def unpack(file):
     for n, v in file["collections"].items():
         own = v.get("within")
         within = {**shared, **own} if own else shared
-        out[n] = {**v, "clips": digest([same, own]) if own else same, "within": within, "starts": {c: late(t, s) for r, t in v["runs"].items() for c, s in within[r].items()}}
+        out[n] = {**v, "clips": digest(within) if own else same, "within": within, "starts": {c: late(t, s) for r, t in v["runs"].items() for c, s in within[r].items()}}
     return out
 
 

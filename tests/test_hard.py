@@ -186,7 +186,7 @@ def test_dates_alone_cant_separate_the_mix():
     days = {s["id"]: s.get("days") for s in written()}
     at = lambda t: datetime.fromisoformat(t).timestamp()
     mixes = {e["collection"]: q for q in ds.questions.values() for e in q["scope"] if e.get("collection", "").startswith("hard-mix-")}
-    assert len(mixes) == 40 and mixes.keys() == ds.dates.keys()
+    assert len(mixes) == 63 and mixes.keys() == ds.dates.keys()
     for name, q in mixes.items():
         assert not check_dates(ds, name)
         told, made = ds.told(name), ds.dates[name]["starts"]
@@ -207,16 +207,17 @@ def test_no_other_footage_of_the_same_place_is_in_the_mix():
     ds = Dataset.load("data/candidates", "data/sources")
     only = {f"hard-seq-{s['id']}-1": s for s in written() if "only" in s}
     mixes = [(q, only[q["nest"]]) for q in ds.questions.values() if q.get("nest") in only]
-    assert len(mixes) == 28
+    assert len(mixes) == 49
     for q, s in mixes:
         same = {c for c, _, _ in ds.scope(q) if ds.clips[c]["dataset"] == s["footage"]}
         assert same == {c for c, _, _ in ds.scope(ds.questions[q["nest"]])} and all(c.startswith(tuple(s["only"])) for c in same)
 
 
 def test_footage_of_a_new_source_leaves_the_other_mixes_fingerprints_alone():
-    from merqa.data import unpack
+    from merqa.data import digest, unpack
     run = lambda *r: {"timezone": None, "runs": {x: "2024-01-01T10:00:00Z" for x in r}}
     before = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a")}})
     after = unpack({"within": {"a": {"a": 0}}, "collections": {"old": run("a"), "new": {**run("a", "b"), "within": {"b": {"b": 0, "b2": 5}}}}})
     assert after["old"] == before["old"]
     assert after["new"]["starts"]["b2"] == "2024-01-01T10:00:05Z" and after["new"]["clips"] != after["old"]["clips"]
+    assert after["new"]["clips"] == digest(after["new"]["within"])  # what goes on record has to match its own fingerprint

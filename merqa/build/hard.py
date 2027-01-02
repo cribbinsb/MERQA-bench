@@ -1,5 +1,5 @@
-"""The hard set: conversations of three to six linked questions, over several cameras or a long stretch, from data/written/hard-sequences.json
-and any file like it with a longer name, such as hard-worn-sequences.json (worn cameras, kitchens, meetings, walks and drives).
+"""The hard set: conversations of three to five linked questions, over several cameras or a long stretch, from data/written/hard-sequences.json
+and then any other data/written/hard-*-sequences.json: hard-fixed (fixed cameras) and hard-worn (worn and moving ones, and meetings).
 
 Each is asked twice: over its own footage, and over one big mix of datasets, where "nest" ties each part to its original.
 The mix has everything that can be shared and isn't filmed at the same place and time as the questions. Footage from after a
