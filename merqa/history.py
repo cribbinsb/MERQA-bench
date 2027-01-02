@@ -231,6 +231,8 @@ class History:
         runs = Counter((v["method"], v.get("prompt"), v.get("agree", 1)) for r in right for v in [self.verifiers[r["verifier"]]])
         if any(n >= need for (_, _, need), n in runs.items()):
             return "passed_model"
+        if any(r["kind"] == "person" and r["verdict"] == "right" for r in rows):
+            return "evidence_person"  # they saw only part of the footage, or knew the answer
         # A one-sided check can only say that the moments claimed are real, not that none are missing.
         if self.confirmed(qid) or self.backed(qid):
             return "evidence_model"
@@ -246,11 +248,11 @@ class History:
         return len({k[3] for k, runs in same.items() if len(runs) >= k[2]})
 
     def backed(self, qid):
-        """Whether enough separate runs that were told the answer found that the footage supports it. Somebody who knows the answer is easily led, so this is never a pass."""
+        """Whether enough separate runs of an AI model that was told the answer found that the footage supports it. Somebody who knows the answer is easily led, so this is never a pass."""
         same = defaultdict(set)
         for r in self.standing(qid):
             v = self.verifiers[r["verifier"]]
-            if r.get("told") and r["verdict"] == "right":
+            if r.get("told") and r["verdict"] == "right" and r["kind"] == "model":
                 same[v["method"], v.get("prompt"), v.get("agree", 1)].add(r.get("sitting") or r.get("run"))
         return any(len(runs) >= k[2] for k, runs in same.items())
 

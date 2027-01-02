@@ -202,5 +202,5 @@ merqa spotcheck record --out spotcheck                      # add the verdicts t
 ```
 
 - Every question that can be checked quickly has the same chance of being picked, and the order is such that stopping early still leaves a fair sample. `sample.json` counts what was left out, and why. The error rate says nothing about those.
-- Multiple choice and yes or no questions are answered before our answer is shown. The rest show it, so a "right" there is recorded as `told`, and never passes a question by itself.
+- Multiple choice and yes or no questions are answered before our answer is shown. The rest show it, so a "right" there is recorded as `told`. It gives `evidence_person`, and never passes a question by itself.
 - Where the footage is long, only marked moments are played. That's recorded as `part`, with what was played in the note, because it can't show that nothing was missed elsewhere.
